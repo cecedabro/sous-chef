@@ -8,12 +8,13 @@ Beverage made from coffee granules mixed with hot water or milk. [Wikipedia](htt
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[ice](../ingredients/ice.md)**: 3 of our 11 recipes with instant coffee have it, 23.1 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 6 of our 11 recipes with instant coffee have it, 4.8 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 3 of our 11 recipes with instant coffee have it, 21.8 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 6 of our 11 recipes with instant coffee have it, 4.9 times as often as by chance
 - **[coffee creamer](../ingredients/coffee-creamer.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[hot chocolate mix](../ingredients/hot-chocolate-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[coffee liqueur](../ingredients/coffee-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes

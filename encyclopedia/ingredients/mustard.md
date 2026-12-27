@@ -12,7 +12,8 @@ tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -53,10 +54,10 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## In threes
 
+- [lemon juice](../ingredients/lemon-juice.md) + [mustard](../ingredients/mustard.md) + [vinegar](../ingredients/vinegar.md): 4 recipes
 - [apple cider vinegar](../ingredients/apple-cider-vinegar.md) + [garlic powder](../ingredients/garlic-powder.md) + [mustard](../ingredients/mustard.md): 3 recipes
 - [carrot](../ingredients/carrot.md) + [mayonnaise](../ingredients/mayonnaise.md) + [mustard](../ingredients/mustard.md): 3 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [mustard](../ingredients/mustard.md): 3 recipes
-- [lemon juice](../ingredients/lemon-juice.md) + [mustard](../ingredients/mustard.md) + [vinegar](../ingredients/vinegar.md): 3 recipes
 - [lettuce](../ingredients/lettuce.md) + [mayonnaise](../ingredients/mayonnaise.md) + [mustard](../ingredients/mustard.md): 3 recipes
 
 ## In spice mixes and flavour bases
@@ -113,13 +114,13 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## Recipes (55)
 
 - [Christmas Ham](../../catalogue/recipes/c/christmas-ham.md)
+- [Aardappelsalade](../../catalogue/recipes/nl/aardappelsalade.md)
 - [Hotdog](../../catalogue/recipes/nl/hotdog.md)
 - [Brown Sauce (Hartshorne)](../../catalogue/recipes/b/brown-sauce-hartshorne.md)
-- [Aardappelsalade](../../catalogue/recipes/nl/aardappelsalade.md)
 - [Eiersalade](../../catalogue/recipes/nl/eiersalade.md)
 - [Groninger mosterdsoep](../../catalogue/recipes/nl/groninger-mosterdsoep.md)
-- [Mayonaise](../../catalogue/recipes/nl/mayonaise.md)
 - [Patatas bravas](../../catalogue/recipes/nl/patatas-bravas.md)
+- [Vinaigrette](../../catalogue/recipes/nl/vinaigrette.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

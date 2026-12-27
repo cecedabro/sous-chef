@@ -12,7 +12,8 @@ decilitre: about 85.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -20,14 +21,14 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[white chocolate](../ingredients/white-chocolate.md)**: 5 of our 270 recipes with vanilla extract have it, 9.8 times as often as by chance
 - **[cocoa mass](../ingredients/cocoa-mass.md)**: 5 of our 270 recipes with vanilla extract have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: 25 of our 270 recipes with vanilla extract have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 18 of our 270 recipes with vanilla extract have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 18 of our 270 recipes with vanilla extract have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[blueberry](../ingredients/blueberry.md)**: 3 of our 270 recipes with vanilla extract have it, 7.8 times as often as by chance
 - **[almond extract](../ingredients/almond-extract.md)**: 6 of our 270 recipes with vanilla extract have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[baking soda](../ingredients/baking-soda.md)**: 59 of our 270 recipes with vanilla extract have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[corn syrup](../ingredients/corn-syrup.md)**: 9 of our 270 recipes with vanilla extract have it, 7.1 times as often as by chance
-- **[dark chocolate](../ingredients/dark-chocolate.md)**: 8 of our 270 recipes with vanilla extract have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[marshmallow](../ingredients/marshmallow.md)**: 7 of our 270 recipes with vanilla extract have it, 6.5 times as often as by chance
 - **[pecan](../ingredients/pecan.md)**: 11 of our 270 recipes with vanilla extract have it, 6.4 times as often as by chance
+- **[cake flour](../ingredients/cake-flour.md)**: 4 of our 270 recipes with vanilla extract have it, 6.3 times as often as by chance
 - **[custard powder](../ingredients/custard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[butter extract](../ingredients/butter-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes

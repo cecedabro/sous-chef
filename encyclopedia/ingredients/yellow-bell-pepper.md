@@ -8,7 +8,8 @@ piece large: about 186 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -17,6 +18,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 | boiled | 16 | 8 | 2 | 3 | 3 | 12 |
 
 0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 7 recipes with yellow bell pepper have it, 2.4 times as often as by chance
 
 ## Nutrition per 100 g
 
@@ -58,8 +63,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (6)
+## Recipes (7)
 
+- [Wortelsoep](../../catalogue/recipes/nl/wortelsoep.md)
 - [Pizza with Peppers](../../catalogue/recipes/p/pizza-with-peppers.md)
 - [Shrimp and Cheese Grits](../../catalogue/recipes/s/shrimp-and-cheese-grits.md)
 - [Poisson Braise (Ivorian Grilled Fish)](../../catalogue/recipes/p/poisson-braise-ivorian-grilled-fish.md)

@@ -8,7 +8,8 @@ Soft Italian dairy product made by acid-heat coagulation of cream. [Wikipedia](h
 
 ## Diet
 
-vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -17,13 +18,13 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 ## Goes with
 
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: 7 of our 22 recipes with mascarpone have it, 21.8 times as often as by chance
-- **[chocolate](../ingredients/chocolate.md)**: 3 of our 22 recipes with mascarpone have it, 17.5 times as often as by chance
+- **[chocolate](../ingredients/chocolate.md)**: 3 of our 22 recipes with mascarpone have it, 19.9 times as often as by chance
 - **[pasta](../ingredients/pasta.md)**: 3 of our 22 recipes with mascarpone have it, 15.2 times as often as by chance
 - **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 22 recipes with mascarpone have it, 14.8 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 7 of our 22 recipes with mascarpone have it, 12.5 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 8 of our 22 recipes with mascarpone have it, 12.5 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 9 of our 22 recipes with mascarpone have it, 12.0 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 22 recipes with mascarpone have it, 4.4 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 22 recipes with mascarpone have it, 2.8 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 22 recipes with mascarpone have it, 2.7 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 22 recipes with mascarpone have it, 2.1 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 7 of our 22 recipes with mascarpone have it, 1.6 times as often as by chance
 - **[ladyfinger](../ingredients/ladyfinger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes

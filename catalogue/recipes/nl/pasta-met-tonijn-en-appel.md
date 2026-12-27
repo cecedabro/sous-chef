@@ -27,7 +27,6 @@ Pasta met tonijn en appel is een fris-zurig pastagerecht.
 - 1 eetlepel kappertjes
 - citroensap
 - (olijf)olie, (liefst zwarte) peper en zout
-- Pan om pasta in te koken
 - Hapjespan met een niet al te lage rand
 
 ## Procedure

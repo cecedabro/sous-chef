@@ -1,10 +1,10 @@
 # Nutrition
 
-The richest of our ingredients per 100 g, herbs, spices and baking goods left out. Per 100 g is not per portion. From the French, Norwegian and British tables; the page of each ingredient says which one ([sources](../../data/README.md)).
+The richest of our ingredients per 100 g, herbs, spices and baking goods left out. Per 100 g is not per portion. From seven national food tables; the page of each ingredient says which one ([sources](../../data/README.md)).
 
 ## Protein
 
-[egg white powder](../ingredients/egg-white-powder.md) (81.1 g), [stockfish](../ingredients/stockfish.md) (79.2 g), [dried fish](../ingredients/dried-fish.md) (79 g), [wheat gluten](../ingredients/wheat-gluten.md) (75.16 g), [salt cod](../ingredients/salt-cod.md) (62.82 g), [dried shrimp](../ingredients/dried-shrimp.md) (55.8 g), [egg powder](../ingredients/egg-powder.md) (48.4 g), [yeast extract](../ingredients/yeast-extract.md) (40.7 g), [partridge](../ingredients/partridge.md) (36.7 g), [soybean](../ingredients/soybean.md) (36.49 g), [pork rind](../ingredients/pork-rind.md) (36.2 g), [parmesan](../ingredients/parmesan.md) (36.2 g)
+[egg white powder](../ingredients/egg-white-powder.md) (81.1 g), [stockfish](../ingredients/stockfish.md) (79.2 g), [dried fish](../ingredients/dried-fish.md) (79 g), [wheat gluten](../ingredients/wheat-gluten.md) (75.16 g), [salt cod](../ingredients/salt-cod.md) (62.82 g), [dried shrimp](../ingredients/dried-shrimp.md) (55.8 g), [egg powder](../ingredients/egg-powder.md) (48.4 g), [yeast extract](../ingredients/yeast-extract.md) (40.7 g), [mixed meat](../ingredients/mixed-meat.md) (39.3 g), [partridge](../ingredients/partridge.md) (36.7 g), [soybean](../ingredients/soybean.md) (36.49 g), [pork rind](../ingredients/pork-rind.md) (36.2 g)
 
 ## Fibre
 
@@ -24,7 +24,7 @@ The richest of our ingredients per 100 g, herbs, spices and baking goods left ou
 
 ## Zinc
 
-[oyster](../ingredients/oyster.md) (22.5 mg), [wheat germ](../ingredients/wheat-germ.md) (14 mg), [hemp seed](../ingredients/hemp-seed.md) (9.9 mg), [wheat bran](../ingredients/wheat-bran.md) (9.2 mg), [crab](../ingredients/crab.md) (7.7 mg), [dried shiitake](../ingredients/dried-shiitake.md) (6.94 mg), [flank steak](../ingredients/flank-steak.md) (6.8 mg), [chicken heart](../ingredients/chicken-heart.md) (6.59 mg), [pumpkin seed](../ingredients/pumpkin-seed.md) (6.15039 mg), [rice bran](../ingredients/rice-bran.md) (6.04 mg), [elk](../ingredients/elk.md) (6 mg), [cashew](../ingredients/cashew.md) (5.78 mg)
+[oyster](../ingredients/oyster.md) (22.5 mg), [wheat germ](../ingredients/wheat-germ.md) (14 mg), [hemp seed](../ingredients/hemp-seed.md) (9.9 mg), [wheat bran](../ingredients/wheat-bran.md) (9.2 mg), [crab](../ingredients/crab.md) (7.7 mg), [dried shiitake](../ingredients/dried-shiitake.md) (6.94 mg), [flank steak](../ingredients/flank-steak.md) (6.8 mg), [chicken heart](../ingredients/chicken-heart.md) (6.59 mg), [mixed meat](../ingredients/mixed-meat.md) (6.5 mg), [pumpkin seed](../ingredients/pumpkin-seed.md) (6.15039 mg), [rice bran](../ingredients/rice-bran.md) (6.04 mg), [elk](../ingredients/elk.md) (6 mg)
 
 ## Iodine
 

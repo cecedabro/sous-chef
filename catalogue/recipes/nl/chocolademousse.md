@@ -31,3 +31,7 @@ quality: "B"
 
 1. Bij het serveren kan men het in een glas serveren met daarop enkele dotjes slagroom.
 1. Daarnaast kan men er ook chocoladeschilfers opstrooien.
+
+## Warnings
+
+- Chocolademousse bevat rauwe eieren en is daarom niet geschikt voor kleine kinderen, zwangere vrouwen, bejaarden en andere risicogroepen. Eventueel kunnen gepasteuriseerd eiwit en eigeel gebruikt worden.

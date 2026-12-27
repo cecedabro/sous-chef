@@ -6,7 +6,7 @@ revision: 428745
 license: "CC BY-SA 4.0"
 category: "Bean recipes"
 servings: "4"
-time: "1 nacht + 40 minutes bereiding"
+time: "8 hours + 40 minutes bereiding"
 quality: "A"
 ---
 

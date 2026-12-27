@@ -12,7 +12,8 @@ decilitre: about 93.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -42,7 +43,7 @@ Sugar, Demerara (as-sold; same food).
 | Carbohydrate | 104.5 g |
 | Sugars | 104.5 g |
 | Fibre | 0 g |
-| Salt | below 0.0125 g |
+| Salt | 0.0125 g (calculated) |
 | Calcium | 29 mg |
 | Iron | 0.9 mg |
 | Magnesium | 9 mg |

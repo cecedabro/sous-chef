@@ -12,7 +12,8 @@ decilitre: about 142 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -24,10 +25,10 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[ketchup](../ingredients/ketchup.md)**: 5 of our 45 recipes with molasses have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 45 recipes with molasses have it, 6.7 times as often as by chance
 - **[baking soda](../ingredients/baking-soda.md)**: 9 of our 45 recipes with molasses have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 14 of our 45 recipes with molasses have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[yeast](../ingredients/yeast.md)**: 3 of our 45 recipes with molasses have it, 5.2 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 45 recipes with molasses have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 14 of our 45 recipes with molasses have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[mustard](../ingredients/mustard.md)**: 3 of our 45 recipes with molasses have it, 5.1 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 45 recipes with molasses have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[bacon](../ingredients/bacon.md)**: 5 of our 45 recipes with molasses have it, 4.7 times as often as by chance
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes

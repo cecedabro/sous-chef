@@ -6,7 +6,7 @@ revision: 428101
 license: "CC BY-SA 4.0"
 category: "Meat recipes"
 servings: "4"
-time: "ca 3 15 minutes voorbereiden, ca 2.5 a 3 hours stoven"
+time: "ca 3 15 minutes voorbereiden, ca 2.5 to 3 hours stoven"
 quality: "A"
 ---
 

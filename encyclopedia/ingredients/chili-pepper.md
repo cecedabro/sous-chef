@@ -12,7 +12,8 @@ decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -25,9 +26,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[garam masala](../ingredients/garam-masala.md)**: 7 of our 98 recipes with chili pepper have it, 8.9 times as often as by chance
 - **[fish sauce](../ingredients/fish-sauce.md)**: 6 of our 98 recipes with chili pepper have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[mixed meat](../ingredients/mixed-meat.md)**: 7 of our 98 recipes with chili pepper have it, 7.8 times as often as by chance
-- **[avocado](../ingredients/avocado.md)**: 4 of our 98 recipes with chili pepper have it, 7.2 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 11 of our 98 recipes with chili pepper have it, 6.6 times as often as by chance
 - **[bean sprout](../ingredients/bean-sprout.md)**: 4 of our 98 recipes with chili pepper have it, 6.0 times as often as by chance
+- **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 98 recipes with chili pepper have it, 5.6 times as often as by chance
 - **[candlenut](../ingredients/candlenut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[tamarind](../ingredients/tamarind.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes

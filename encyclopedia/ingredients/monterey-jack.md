@@ -12,7 +12,8 @@ decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Diet
 
-vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -24,7 +25,7 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 - **[salsa](../ingredients/salsa.md)**: 3 of our 24 recipes with monterey jack have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[chicken breast](../ingredients/chicken-breast.md)**: 4 of our 24 recipes with monterey jack have it, 7.6 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: 3 of our 24 recipes with monterey jack have it, 7.0 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 24 recipes with monterey jack have it, 6.3 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 24 recipes with monterey jack have it, 5.9 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 6 of our 24 recipes with monterey jack have it, 3.9 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 24 recipes with monterey jack have it, 3.1 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 4 of our 24 recipes with monterey jack have it, 3.0 times as often as by chance
@@ -64,17 +65,17 @@ Cheese, monterey (as-sold; same food).
 | Protein | 24.48 g |
 | Fat | 30.28 g |
 | Saturated fat | 19.066 g |
-| Carbohydrate | below 0.68 g |
+| Carbohydrate | 0.68 g (calculated) |
 | Sugars | 0.5 g |
 | Fibre | 0 g |
-| Salt | below 1.5 g |
+| Salt | 1.5 g (calculated) |
 | Calcium | 746 mg |
 | Iron | 0.72 mg |
 | Magnesium | 27 mg |
 | Potassium | 81 mg |
 | Zinc | 3 mg |
 | Selenium | 14.5 µg |
-| Vitamin A | below 205 µg |
+| Vitamin A | 205 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.015 mg |
 | Vitamin B2 (riboflavin) | 0.39 mg |
 | Vitamin B3 (niacin) | 0.093 mg |

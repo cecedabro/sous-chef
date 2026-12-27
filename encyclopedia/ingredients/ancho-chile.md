@@ -8,7 +8,8 @@ piece: about 17 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -42,9 +43,9 @@ Peppers, ancho, dried (dried; same food).
 | Protein | 11.86 g |
 | Fat | 8.2 g |
 | Saturated fat | 0.82 g |
-| Carbohydrate | below 29.82 g |
+| Carbohydrate | 29.82 g (calculated) |
 | Fibre | 21.6 g |
-| Salt | below 0.1075 g |
+| Salt | 0.1075 g (calculated) |
 | Calcium | 61 mg |
 | Iron | 10.93 mg |
 | Magnesium | 113 mg |

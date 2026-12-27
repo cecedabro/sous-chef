@@ -12,7 +12,8 @@ decilitre: about 76.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -24,16 +25,16 @@ Winged beans, mature seeds, raw (raw; same food).
 | Protein | 29.65 g |
 | Fat | 16.32 g |
 | Saturated fat | 2.303 g |
-| Carbohydrate | below 15.81 g |
+| Carbohydrate | 15.81 g (calculated) |
 | Fibre | 25.9 g |
-| Salt | below 0.095 g |
+| Salt | 0.095 g (calculated) |
 | Calcium | 440 mg |
 | Iron | 13.44 mg |
 | Magnesium | 179 mg |
 | Potassium | 977 mg |
 | Zinc | 4.48 mg |
 | Selenium | 8.2 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 1.03 mg |
 | Vitamin B2 (riboflavin) | 0.45 mg |
 | Vitamin B3 (niacin) | 3.09 mg |

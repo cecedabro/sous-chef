@@ -35,17 +35,17 @@ Syrups, grenadine (as-sold; same food).
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | below 66.91 g |
+| Carbohydrate | 66.91 g (calculated) |
 | Sugars | 46.55 g |
 | Fibre | 0 g |
-| Salt | below 0.0675 g |
+| Salt | 0.0675 g (calculated) |
 | Calcium | 6 mg |
 | Iron | 0.05 mg |
 | Magnesium | 4 mg |
 | Potassium | 28 mg |
 | Zinc | 0.13 mg |
 | Selenium | 0.6 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0.01 mg |
 | Vitamin B3 (niacin) | 0 mg |

@@ -70,7 +70,7 @@ def surprise(k, start, seed=None):
     because.append(f'{n[start]} + {n[c]}: never together in our {len(k.recipes)} recipes, and no link in FlavorGraph. New for our data; someone may well have made it')
     if methods: because.append(f'{method}: named in {methods[method][0]} of the {methods[method][1]} recipes with {n[start]}, more than usual')
     raw = any(k.group[i] in MEAT_FISH for i in (start, bridge, c))
-    return Idea(start, bridge, c, method, because, 'Has meat or fish: use the core temperatures in catalogue/safety.md.' if raw else 'Not checked for allergies or food safety.')
+    return Idea(start, bridge, c, method, because, 'Has meat or fish: use the core temperatures in safety/README.md.' if raw else 'Not checked for allergies or food safety.')
 
 def show(k, i):
     n = k.names; title = f'{n[i.start]} + {n[i.surprise]}, joined by {n[i.bridge]}. Method: {i.method}'

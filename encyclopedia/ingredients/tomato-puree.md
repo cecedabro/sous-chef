@@ -12,22 +12,23 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[oregano](../ingredients/oregano.md)**: 6 of our 25 recipes with tomato purée have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[basil](../ingredients/basil.md)**: 5 of our 25 recipes with tomato purée have it, 7.6 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 25 recipes with tomato purée have it, 6.4 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 25 recipes with tomato purée have it, 6.1 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 5 of our 25 recipes with tomato purée have it, 5.7 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 3 of our 25 recipes with tomato purée have it, 5.4 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 25 recipes with tomato purée have it, 5.2 times as often as by chance
-- **[lemon](../ingredients/lemon.md)**: 5 of our 25 recipes with tomato purée have it, 5.1 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 25 recipes with tomato purée have it, 5.0 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 3 of our 25 recipes with tomato purée have it, 4.7 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 25 recipes with tomato purée have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[rice](../ingredients/rice.md)**: 4 of our 25 recipes with tomato purée have it, 3.8 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 7 of our 26 recipes with tomato purée have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[red wine](../ingredients/red-wine.md)**: 3 of our 26 recipes with tomato purée have it, 8.4 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 5 of our 26 recipes with tomato purée have it, 7.3 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 8 of our 26 recipes with tomato purée have it, 7.0 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 3 of our 26 recipes with tomato purée have it, 5.9 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 4 of our 26 recipes with tomato purée have it, 5.8 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 26 recipes with tomato purée have it, 5.8 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 5 of our 26 recipes with tomato purée have it, 5.5 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 3 of our 26 recipes with tomato purée have it, 5.2 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 5 of our 26 recipes with tomato purée have it, 4.9 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 26 recipes with tomato purée have it, 4.8 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 26 recipes with tomato purée have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[chile flakes](../ingredients/chile-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
@@ -91,7 +92,7 @@ Tomato purée (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.080. A nutrient that is not listed is not known.
 
-## Recipes (25)
+## Recipes (26)
 
 - [Spaghetti Sauce](../../catalogue/recipes/s/spaghetti-sauce.md)
 - [Ham Sauce (Modern)](../../catalogue/recipes/h/ham-sauce-modern.md)

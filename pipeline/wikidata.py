@@ -13,6 +13,8 @@ def ask(host, **p):
         r = json.loads(get(f'https://{host}/w/api.php?' + urllib.parse.urlencode({**p, 'format': 'json', 'formatversion': 2, 'maxlag': 5})))
         if 'error' not in r:
             return r
+        if r['error'].get('code') not in ('maxlag', 'ratelimited'):
+            raise Trouble(f'{host} says: {r["error"].get("info")}')
         time.sleep(15 * (n + 1))                                 # "maxlag": their servers are busy, wait
     raise Trouble(f'{host} is too busy. Run it again later.')
 
@@ -40,7 +42,12 @@ def items(numbers):
     for at in range(0, len(numbers), 50):
         r = ask('www.wikidata.org', action='wbgetentities', ids='|'.join(numbers[at:at + 50]), props='labels|descriptions|aliases|claims|sitelinks', languages='en|nl', sitefilter='enwiki|nlwiki')
         for q, e in r['entities'].items():
+            if 'missing' in e:
+                raise Trouble(f'Wikidata has no item {q} (any more). Look it up and correct data/links/wikidata.csv')
             out[q] = item(e, schemes)
+            for asked in numbers[at:at + 50]:                    # two items were made one: it answers under its new number
+                if e.get('redirects', {}).get('from') == asked:
+                    out[asked] = out[q]
         time.sleep(1)
     return out
 

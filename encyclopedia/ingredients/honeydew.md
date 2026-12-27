@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Cucumis melo*. [Wikipedia](https://en.wikipedia.org/wiki/Cucumis_melo) · [Nederlands](https://nl.wikipedia.org/wiki/Suikermeloen) · [Wikidata Q81602](https://www.wikidata.org/wiki/Q81602)
+Latin: *Cucumis melo*. [Wikipedia](https://en.wikipedia.org/wiki/Cucumis_melo) · [Nederlands](https://nl.wikipedia.org/wiki/Suikermeloen) · [Wikidata Q81602](https://www.wikidata.org/wiki/Q81602)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ slice: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 

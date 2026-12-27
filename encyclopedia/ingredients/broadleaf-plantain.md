@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Plantago major*. [Wikipedia](https://en.wikipedia.org/wiki/Plantago_major) · [Nederlands](https://nl.wikipedia.org/wiki/Plantago_major) · [Wikidata Q157154](https://www.wikidata.org/wiki/Q157154)
+Latin: *Plantago major*. [Wikipedia](https://en.wikipedia.org/wiki/Plantago_major) · [Nederlands](https://nl.wikipedia.org/wiki/Plantago_major) · [Wikidata Q157154](https://www.wikidata.org/wiki/Q157154)
 
 ## In the wild
 

@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Cinnamomum cassia*. [Wikipedia](https://en.wikipedia.org/wiki/Cinnamomum_cassia) · [Nederlands](https://nl.wikipedia.org/wiki/Cinnamomum_cassia) · [Wikidata Q204148](https://www.wikidata.org/wiki/Q204148)
+Latin: *Cinnamomum cassia*. [Wikipedia](https://en.wikipedia.org/wiki/Cinnamomum_cassia) · [Nederlands](https://nl.wikipedia.org/wiki/Cinnamomum_cassia) · [Wikidata Q204148](https://www.wikidata.org/wiki/Q204148)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 

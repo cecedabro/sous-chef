@@ -12,7 +12,8 @@ decilitre: about 101 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Diet
 
-vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -25,11 +26,11 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 - **[croutons](../ingredients/croutons.md)**: 3 of our 85 recipes with cream have it, 11.5 times as often as by chance
 - **[date](../ingredients/date.md)**: 3 of our 85 recipes with cream have it, 7.9 times as often as by chance
 - **[strawberry](../ingredients/strawberry.md)**: 4 of our 85 recipes with cream have it, 6.0 times as often as by chance
-- **[crème fraîche](../ingredients/creme-fraiche.md)**: 3 of our 85 recipes with cream have it, 5.3 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 9 of our 85 recipes with cream have it, 4.6 times as often as by chance
-- **[chocolate](../ingredients/chocolate.md)**: 3 of our 85 recipes with cream have it, 4.5 times as often as by chance
+- **[crème fraîche](../ingredients/creme-fraiche.md)**: 3 of our 85 recipes with cream have it, 5.5 times as often as by chance
+- **[chocolate](../ingredients/chocolate.md)**: 3 of our 85 recipes with cream have it, 5.2 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 12 of our 85 recipes with cream have it, 4.9 times as often as by chance
 - **[white wine](../ingredients/white-wine.md)**: 7 of our 85 recipes with cream have it, 4.4 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 9 of our 85 recipes with cream have it, 4.2 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 8 of our 85 recipes with cream have it, 4.2 times as often as by chance
 - **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 3 of our 85 recipes with cream have it, 4.0 times as often as by chance
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: 5 of our 85 recipes with cream have it, 4.0 times as often as by chance
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes

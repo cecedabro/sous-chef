@@ -8,7 +8,8 @@ Edible kelp. [Wikipedia](https://en.wikipedia.org/wiki/Kombu) · [Nederlands](ht
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -43,17 +44,17 @@ Seaweed, kelp, raw (raw; same food).
 | Protein | 1.68 g |
 | Fat | 0.56 g |
 | Saturated fat | 0.247 g |
-| Carbohydrate | below 8.27 g |
+| Carbohydrate | 8.27 g (calculated) |
 | Sugars | 0.6 g |
 | Fibre | 1.3 g |
-| Salt | below 0.5825 g |
+| Salt | 0.5825 g (calculated) |
 | Calcium | 168 mg |
 | Iron | 2.85 mg |
 | Magnesium | 121 mg |
 | Potassium | 89 mg |
 | Zinc | 1.23 mg |
 | Selenium | 0.7 µg |
-| Vitamin A | below 11.7 µg |
+| Vitamin A | 11.7 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.05 mg |
 | Vitamin B2 (riboflavin) | 0.15 mg |
 | Vitamin B3 (niacin) | 0.47 mg |

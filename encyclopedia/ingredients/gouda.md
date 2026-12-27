@@ -12,7 +12,8 @@ slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Diet
 
-vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -25,6 +26,10 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 | as-sold | 6 | 18 | 1 | 17 | 41 | 51 |
 
 0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
+
+## Goes with
+
+- **[flour](../ingredients/flour.md)**: 4 of our 7 recipes with gouda have it, 2.9 times as often as by chance
 
 ## Nutrition per 100 g
 
@@ -72,10 +77,15 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/Gouda-cheese](https://www.britannica.com/topic/Gouda-cheese)
 
-## Recipes (2)
+## Recipes (7)
 
+- [Kapsalon](../../catalogue/recipes/nl/kapsalon.md)
+- [Gebakken kaas](../../catalogue/recipes/nl/gebakken-kaas.md)
+- [Witlof met kaas](../../catalogue/recipes/nl/witlof-met-kaas.md)
 - [Cookies with Pineapple Jam Filling (Nastar)](../../catalogue/recipes/c/cookies-with-pineapple-jam-filling-nastar.md)
+- [Mosselen au gratin](../../catalogue/recipes/nl/mosselen-au-gratin.md)
 - [Kaaskroketten](../../catalogue/recipes/nl/kaaskroketten.md)
+- [Zaadjestaart](../../catalogue/recipes/nl/zaadjestaart.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

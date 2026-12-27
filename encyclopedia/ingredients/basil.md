@@ -12,7 +12,8 @@ decilitre: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -22,12 +23,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[mozzarella](../ingredients/mozzarella.md)**: 20 of our 112 recipes with basil have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[ricotta](../ingredients/ricotta.md)**: 10 of our 112 recipes with basil have it, 13.1 times as often as by chance
 - **[plum tomato](../ingredients/plum-tomato.md)**: 7 of our 112 recipes with basil have it, 12.6 times as often as by chance
-- **[olive](../ingredients/olive.md)**: 4 of our 112 recipes with basil have it, 10.8 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 32 of our 112 recipes with basil have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[capers](../ingredients/capers.md)**: 7 of our 112 recipes with basil have it, 9.5 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 7 of our 112 recipes with basil have it, 9.8 times as often as by chance
+- **[olive](../ingredients/olive.md)**: 3 of our 112 recipes with basil have it, 8.7 times as often as by chance
 - **[pine nut](../ingredients/pine-nut.md)**: 4 of our 112 recipes with basil have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[spaghetti](../ingredients/spaghetti.md)**: 6 of our 112 recipes with basil have it, 8.1 times as often as by chance
-- **[tomato purée](../ingredients/tomato-puree.md)**: 5 of our 112 recipes with basil have it, 7.6 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 24 of our 112 recipes with basil have it, 8.1 times as often as by chance
 - **[green curry paste](../ingredients/green-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[red curry paste](../ingredients/red-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
@@ -55,7 +56,7 @@ Basil can also be bought dried and stored in a jar, which is best kept in a cool
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Basil), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Summer is basil season. In September (northern hemisphere) the plant will flower, indicating the end of its season. Basil will not survive frost and thrives on sunlight, but many people manage to grow or keep basil inside during the winter months.
 

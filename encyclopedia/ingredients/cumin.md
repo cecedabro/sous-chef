@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Cuminum cyminum*. [Wikipedia](https://en.wikipedia.org/wiki/Cumin) · [Nederlands](https://nl.wikipedia.org/wiki/Komijn) · [Wikidata Q132624](https://www.wikidata.org/wiki/Q132624)
+Latin: *Cuminum cyminum*. [Wikipedia](https://en.wikipedia.org/wiki/Cumin) · [Nederlands](https://nl.wikipedia.org/wiki/Komijn) · [Wikidata Q132624](https://www.wikidata.org/wiki/Q132624)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -77,17 +78,17 @@ Spices, cumin seed (as-sold; same food).
 | Protein | 17.81 g |
 | Fat | 22.27 g |
 | Saturated fat | 1.535 g |
-| Carbohydrate | below 33.74 g |
+| Carbohydrate | 33.74 g (calculated) |
 | Sugars | 2.25 g |
 | Fibre | 10.5 g |
-| Salt | below 0.42 g |
+| Salt | 0.42 g (calculated) |
 | Calcium | 931 mg |
 | Iron | 66.36 mg |
 | Magnesium | 366 mg |
 | Potassium | 1788 mg |
 | Zinc | 4.8 mg |
 | Selenium | 5.2 µg |
-| Vitamin A | below 127 µg |
+| Vitamin A | 127 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.628 mg |
 | Vitamin B2 (riboflavin) | 0.327 mg |
 | Vitamin B3 (niacin) | 4.579 mg |

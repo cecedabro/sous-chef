@@ -24,17 +24,17 @@ Cranberry sauce, canned, sweetened (tinned; same food).
 | Protein | 0.9 g |
 | Fat | 0.15 g |
 | Saturated fat | 0.007 g |
-| Carbohydrate | below 39.3 g |
+| Carbohydrate | 39.3 g (calculated) |
 | Sugars | 31.75 g |
 | Fibre | 1.1 g |
-| Salt | below 0.0125 g |
+| Salt | 0.0125 g (calculated) |
 | Calcium | 3 mg |
 | Iron | 0.41 mg |
 | Magnesium | 2 mg |
 | Potassium | 28 mg |
 | Zinc | 0.03 mg |
 | Selenium | 0.4 µg |
-| Vitamin A | below 3.3 µg |
+| Vitamin A | 3.3 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.015 mg |
 | Vitamin B2 (riboflavin) | 0.021 mg |
 | Vitamin B3 (niacin) | 0.1 mg |

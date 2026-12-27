@@ -12,7 +12,8 @@ piece: about 195 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -29,7 +30,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[peach](../ingredients/peach.md)**: 3 of our 43 recipes with orange have it, 14.1 times as often as by chance
 - **[lemon](../ingredients/lemon.md)**: 22 of our 43 recipes with orange have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
 - **[strawberry](../ingredients/strawberry.md)**: 3 of our 43 recipes with orange have it, 9.0 times as often as by chance
-- **[red wine](../ingredients/red-wine.md)**: 5 of our 43 recipes with orange have it, 8.8 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 5 of our 43 recipes with orange have it, 8.5 times as often as by chance
 - **[lime](../ingredients/lime.md)**: 4 of our 43 recipes with orange have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[banana](../ingredients/banana.md)**: 4 of our 43 recipes with orange have it, 6.1 times as often as by chance
 - **[raisin](../ingredients/raisin.md)**: 6 of our 43 recipes with orange have it, 5.6 times as often as by chance
@@ -111,8 +112,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Fruity White Sangria](../../catalogue/recipes/f/fruity-white-sangria.md)
 - [Herbal Iced Tea](../../catalogue/recipes/h/herbal-iced-tea.md)
 - [Long Island Roast Duckling with Citrus](../../catalogue/recipes/l/long-island-roast-duckling-with-citrus.md)
+- [Sangria](../../catalogue/recipes/nl/sangria.md)
 - [Boilo (Hot Spiced Citrus Whiskey)](../../catalogue/recipes/b/boilo-hot-spiced-citrus-whiskey.md)
-- [Citrus Energy Drink](../../catalogue/recipes/c/citrus-energy-drink.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

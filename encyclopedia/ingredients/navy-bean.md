@@ -36,17 +36,17 @@ Beans, navy, mature seeds, raw (raw; same food).
 | Protein | 22.33 g |
 | Fat | 1.5 g |
 | Saturated fat | 0.17 g |
-| Carbohydrate | below 45.45 g |
+| Carbohydrate | 45.45 g (calculated) |
 | Sugars | 3.88 g |
 | Fibre | 15.3 g |
-| Salt | below 0.0125 g |
+| Salt | 0.0125 g (calculated) |
 | Calcium | 147 mg |
 | Iron | 5.49 mg |
 | Magnesium | 175 mg |
 | Potassium | 1185 mg |
 | Zinc | 3.65 mg |
 | Selenium | 11 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.775 mg |
 | Vitamin B2 (riboflavin) | 0.164 mg |
 | Vitamin B3 (niacin) | 2.188 mg |

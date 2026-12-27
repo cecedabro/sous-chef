@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Aegopodium podagraria*. [Wikipedia](https://en.wikipedia.org/wiki/Aegopodium_podagraria) · [Nederlands](https://nl.wikipedia.org/wiki/Zevenblad) · [Wikidata Q217778](https://www.wikidata.org/wiki/Q217778)
+Latin: *Aegopodium podagraria*. [Wikipedia](https://en.wikipedia.org/wiki/Aegopodium_podagraria) · [Nederlands](https://nl.wikipedia.org/wiki/Zevenblad) · [Wikidata Q217778](https://www.wikidata.org/wiki/Q217778)
 
 ## In the wild
 

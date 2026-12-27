@@ -12,7 +12,8 @@ decilitre: about 65.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -28,9 +29,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[leek](../ingredients/leek.md)**: 7 of our 11 recipes with celeriac have it, 40.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 11 recipes with celeriac have it, 14.5 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 11 recipes with celeriac have it, 14.3 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 8 of our 11 recipes with celeriac have it, 46.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 11 recipes with celeriac have it, 14.5 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 11 recipes with celeriac have it, 14.4 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 8 of our 11 recipes with celeriac have it, 12.0 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 3 of our 11 recipes with celeriac have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[potato](../ingredients/potato.md)**: 4 of our 11 recipes with celeriac have it, 5.4 times as often as by chance
@@ -65,7 +66,11 @@ When picking celery root, look for firm, dense, non-dehydrated bulbs. You'll wan
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Celery_Root), CC BY-SA 4.0.
 
-## Season
+## In season in the Netherlands
+
+spring. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
+
+## What the cookbook says about the season
 
 Celery roots are available year-round with a peak in the fall and winter.
 
@@ -119,10 +124,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 - [Selderijsalade](../../catalogue/recipes/nl/selderijsalade.md)
 - [Erwtensoep (Split Pea Soup)](../../catalogue/recipes/e/erwtensoep-split-pea-soup.md)
-- [Rijst met gehakt en groenten](../../catalogue/recipes/nl/rijst-met-gehakt-en-groenten.md)
 - [Knolselderijsoep](../../catalogue/recipes/nl/knolselderijsoep.md)
 - [Zupa Ogórkowa (Polish Cucumber Soup)](../../catalogue/recipes/z/zupa-ogorkowa-polish-cucumber-soup.md)
 - [Erwtensoep](../../catalogue/recipes/nl/erwtensoep.md)
+- [Rijst met gehakt en groenten](../../catalogue/recipes/nl/rijst-met-gehakt-en-groenten.md)
 - [Chicken and Dumplings](../../catalogue/recipes/c/chicken-and-dumplings.md)
 - [Rosół (Polish Meat Soup)](../../catalogue/recipes/r/roso-polish-meat-soup.md)
 

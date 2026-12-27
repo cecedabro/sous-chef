@@ -33,8 +33,5 @@ Speculaaskruiden, koekkruiden of koekspecerijen is een specerijmix voor zoete ge
 
 ### Recepten met speculaaskruiden
 
-1. category= KB-speculaaskruiden
-1. mode=unordered
 1. order=ascending
 1. suppresserrors = true
-1. ordermethod = sortkey

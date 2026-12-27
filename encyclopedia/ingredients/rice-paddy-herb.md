@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Limnophila aromatica*. [Wikipedia](https://en.wikipedia.org/wiki/Limnophila_aromatica) · [Wikidata Q1134038](https://www.wikidata.org/wiki/Q1134038)
+Latin: *Limnophila aromatica*. [Wikipedia](https://en.wikipedia.org/wiki/Limnophila_aromatica) · [Wikidata Q1134038](https://www.wikidata.org/wiki/Q1134038)
 
 ## Nutrition per 100 g
 

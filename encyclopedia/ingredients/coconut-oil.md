@@ -12,14 +12,15 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[chile powder](../ingredients/chile-powder.md)**: 3 of our 13 recipes with coconut oil have it, 11.9 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 3 of our 13 recipes with coconut oil have it, 7.2 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 3 of our 13 recipes with coconut oil have it, 6.7 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 3 of our 13 recipes with coconut oil have it, 5.2 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 3 of our 13 recipes with coconut oil have it, 5.3 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 4 of our 13 recipes with coconut oil have it, 4.8 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 13 recipes with coconut oil have it, 4.7 times as often as by chance
 - **[coconut flour](../ingredients/coconut-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes

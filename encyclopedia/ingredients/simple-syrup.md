@@ -4,13 +4,14 @@
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[lime juice](../ingredients/lime-juice.md)**: 5 of our 5 recipes with simple syrup have it, 55.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[mint](../ingredients/mint.md)**: 3 of our 5 recipes with simple syrup have it, 34.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
+- **[mint](../ingredients/mint.md)**: 3 of our 5 recipes with simple syrup have it, 34.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
 - **[gin](../ingredients/gin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[pisco](../ingredients/pisco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[sparkling water](../ingredients/sparkling-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes

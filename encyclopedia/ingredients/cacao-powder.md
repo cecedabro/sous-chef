@@ -8,11 +8,12 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 3 of our 3 recipes with cacao powder have it, 5.1 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 3 of our 3 recipes with cacao powder have it, 5.2 times as often as by chance
 - **[goji berry](../ingredients/goji-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[sweetener](../ingredients/sweetener.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[coconut flour](../ingredients/coconut-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

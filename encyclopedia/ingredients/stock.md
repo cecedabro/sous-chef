@@ -20,18 +20,18 @@ Flavored liquid that can be served as a drink or used in cooking. [Wikipedia](ht
 
 ## Goes with
 
-- **[squash](../ingredients/squash.md)**: 4 of our 113 recipes with stock have it, 21.4 times as often as by chance
-- **[juniper berry](../ingredients/juniper-berry.md)**: 4 of our 113 recipes with stock have it, 21.4 times as often as by chance
-- **[risotto rice](../ingredients/risotto-rice.md)**: 3 of our 113 recipes with stock have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[endive](../ingredients/endive.md)**: 3 of our 113 recipes with stock have it, 11.3 times as often as by chance
-- **[caraway](../ingredients/caraway.md)**: 6 of our 113 recipes with stock have it, 9.8 times as often as by chance
-- **[pumpkin](../ingredients/pumpkin.md)**: 6 of our 113 recipes with stock have it, 9.4 times as often as by chance
-- **[baguette](../ingredients/baguette.md)**: 4 of our 113 recipes with stock have it, 8.3 times as often as by chance
-- **[sliced almond](../ingredients/sliced-almond.md)**: 3 of our 113 recipes with stock have it, 7.5 times as often as by chance
-- **[ham](../ingredients/ham.md)**: 8 of our 113 recipes with stock have it, 7.1 times as often as by chance
-- **[savory](../ingredients/savory.md)**: 3 of our 113 recipes with stock have it, 6.6 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 113 recipes with stock have it, 6.3 times as often as by chance
-- **[pine nut](../ingredients/pine-nut.md)**: 3 of our 113 recipes with stock have it, 6.3 times as often as by chance
+- **[squash](../ingredients/squash.md)**: 4 of our 112 recipes with stock have it, 21.6 times as often as by chance
+- **[juniper berry](../ingredients/juniper-berry.md)**: 4 of our 112 recipes with stock have it, 21.6 times as often as by chance
+- **[risotto rice](../ingredients/risotto-rice.md)**: 3 of our 112 recipes with stock have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[endive](../ingredients/endive.md)**: 3 of our 112 recipes with stock have it, 11.4 times as often as by chance
+- **[caraway](../ingredients/caraway.md)**: 6 of our 112 recipes with stock have it, 9.9 times as often as by chance
+- **[stewing beef](../ingredients/stewing-beef.md)**: 3 of our 112 recipes with stock have it, 8.7 times as often as by chance
+- **[baguette](../ingredients/baguette.md)**: 4 of our 112 recipes with stock have it, 8.4 times as often as by chance
+- **[pumpkin](../ingredients/pumpkin.md)**: 5 of our 112 recipes with stock have it, 8.2 times as often as by chance
+- **[sliced almond](../ingredients/sliced-almond.md)**: 3 of our 112 recipes with stock have it, 7.6 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 8 of our 112 recipes with stock have it, 7.2 times as often as by chance
+- **[savory](../ingredients/savory.md)**: 3 of our 112 recipes with stock have it, 6.7 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 112 recipes with stock have it, 6.3 times as often as by chance
 
 ## Cuisines that use it most
 
@@ -68,15 +68,15 @@ Broth or stock, meat and vegetables, dehydrated and reconstituted (as-sold; same
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 25909. A nutrient that is not listed is not known.
 
-## Recipes (113)
+## Recipes (112)
 
 - [Polenta](../../catalogue/recipes/nl/polenta.md)
 - [Vleesfondue](../../catalogue/recipes/nl/vleesfondue.md)
+- [Brodo](../../catalogue/recipes/nl/brodo.md)
 - [Tomatensoep](../../catalogue/recipes/nl/tomatensoep.md)
 - [Veloutésaus](../../catalogue/recipes/nl/veloutesaus.md)
 - [Stracciatella II](../../catalogue/recipes/s/stracciatella-ii.md)
 - [Italian Tricolor Soup](../../catalogue/recipes/i/italian-tricolor-soup.md)
-- [Brodo](../../catalogue/recipes/nl/brodo.md)
 - [Groentesoep](../../catalogue/recipes/nl/groentesoep.md)
 
 ---

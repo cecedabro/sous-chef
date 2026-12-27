@@ -12,22 +12,23 @@ decilitre: about 100.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[cucumber](../ingredients/cucumber.md)**: 5 of our 32 recipes with white vinegar have it, 9.9 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 4 of our 32 recipes with white vinegar have it, 8.8 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 32 recipes with white vinegar have it, 4.7 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 32 recipes with white vinegar have it, 4.5 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 32 recipes with white vinegar have it, 3.4 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 4 of our 32 recipes with white vinegar have it, 3.1 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 6 of our 32 recipes with white vinegar have it, 2.9 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 32 recipes with white vinegar have it, 2.7 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 4 of our 32 recipes with white vinegar have it, 2.3 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 32 recipes with white vinegar have it, 2.1 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 32 recipes with white vinegar have it, 1.9 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 5 of our 32 recipes with white vinegar have it, 1.8 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 5 of our 33 recipes with white vinegar have it, 9.6 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 4 of our 33 recipes with white vinegar have it, 8.6 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 33 recipes with white vinegar have it, 4.5 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 33 recipes with white vinegar have it, 4.3 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 33 recipes with white vinegar have it, 3.3 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 4 of our 33 recipes with white vinegar have it, 3.0 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 6 of our 33 recipes with white vinegar have it, 2.8 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 3 of our 33 recipes with white vinegar have it, 2.6 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 33 recipes with white vinegar have it, 2.6 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 4 of our 33 recipes with white vinegar have it, 2.2 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 4 of our 33 recipes with white vinegar have it, 2.1 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 33 recipes with white vinegar have it, 2.1 times as often as by chance
 - **[pickling spice](../ingredients/pickling-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -51,17 +52,17 @@ Vinegar, distilled (as-sold; same food).
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | below 0.04 g |
+| Carbohydrate | 0.04 g (calculated) |
 | Sugars | 0.04 g |
 | Fibre | 0 g |
-| Salt | below 0.005 g |
+| Salt | 0.005 g (calculated) |
 | Calcium | 6 mg |
 | Iron | 0.03 mg |
 | Magnesium | 1 mg |
 | Potassium | 2 mg |
 | Zinc | 0.01 mg |
 | Selenium | 0.5 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |
 | Vitamin B3 (niacin) | 0 mg |
@@ -75,7 +76,7 @@ Vinegar, distilled (as-sold; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172237. A nutrient that is not listed is not known.
 
-## Recipes (32)
+## Recipes (33)
 
 - [Eärgon Salsa](../../catalogue/recipes/e/eargon-salsa.md)
 - [Tomato Juice](../../catalogue/recipes/t/tomato-juice.md)

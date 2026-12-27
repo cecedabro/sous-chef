@@ -4,7 +4,7 @@
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -32,7 +32,7 @@ Horseradish sauce (as-sold; same food).
 | Carbohydrate | 17.9 g |
 | Sugars | 15 g |
 | Fibre | 2.5 g |
-| Salt | below 2.275 g |
+| Salt | 2.275 g (calculated) |
 | Calcium | 43 mg |
 | Iron | 0.6 mg |
 | Magnesium | 18 mg |

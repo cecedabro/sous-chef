@@ -11,7 +11,7 @@ Counted in our own 26 open recipes, so this shows what those cooks do, not a who
 - [parsley](../ingredients/parsley.md): in 11 recipes, 5 times as often as in all recipes
 - [cinnamon](../ingredients/cinnamon.md): in 9 recipes, 4 times as often as in all recipes
 - [cilantro](../ingredients/cilantro.md): in 5 recipes, 3 times as often as in all recipes
-- [cayenne pepper](../ingredients/cayenne-pepper.md): in 4 recipes, 2.8 times as often as in all recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md): in 4 recipes, 2.9 times as often as in all recipes
 - [black pepper](../ingredients/black-pepper.md): in 17 recipes, 2.1 times as often as in all recipes
 - [vanilla extract](../ingredients/vanilla-extract.md): in 3 recipes, 1.8 times as often as in all recipes
 

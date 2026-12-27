@@ -12,22 +12,23 @@ decilitre: about 38.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[simple syrup](../ingredients/simple-syrup.md)**: 3 of our 74 recipes with mint have it, 34.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[bulgur](../ingredients/bulgur.md)**: 3 of our 74 recipes with mint have it, 21.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 74 recipes with mint have it, 16.4 times as often as by chance
-- **[mango](../ingredients/mango.md)**: 3 of our 74 recipes with mint have it, 10.1 times as often as by chance
-- **[pine nut](../ingredients/pine-nut.md)**: 3 of our 74 recipes with mint have it, 9.5 times as often as by chance
-- **[ice cream](../ingredients/ice-cream.md)**: 3 of our 74 recipes with mint have it, 9.5 times as often as by chance
-- **[sparkling water](../ingredients/sparkling-water.md)**: 4 of our 74 recipes with mint have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[cucumber](../ingredients/cucumber.md)**: 10 of our 74 recipes with mint have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[yogurt](../ingredients/yogurt.md)**: 13 of our 74 recipes with mint have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[dill](../ingredients/dill.md)**: 7 of our 74 recipes with mint have it, 7.6 times as often as by chance
-- **[garam masala](../ingredients/garam-masala.md)**: 4 of our 74 recipes with mint have it, 6.7 times as often as by chance
-- **[lime](../ingredients/lime.md)**: 6 of our 74 recipes with mint have it, 6.5 times as often as by chance
+- **[simple syrup](../ingredients/simple-syrup.md)**: 3 of our 73 recipes with mint have it, 34.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[bulgur](../ingredients/bulgur.md)**: 3 of our 73 recipes with mint have it, 21.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 73 recipes with mint have it, 16.6 times as often as by chance
+- **[mango](../ingredients/mango.md)**: 3 of our 73 recipes with mint have it, 10.2 times as often as by chance
+- **[pine nut](../ingredients/pine-nut.md)**: 3 of our 73 recipes with mint have it, 9.7 times as often as by chance
+- **[sparkling water](../ingredients/sparkling-water.md)**: 4 of our 73 recipes with mint have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[cucumber](../ingredients/cucumber.md)**: 10 of our 73 recipes with mint have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[yogurt](../ingredients/yogurt.md)**: 13 of our 73 recipes with mint have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[dill](../ingredients/dill.md)**: 7 of our 73 recipes with mint have it, 7.7 times as often as by chance
+- **[garam masala](../ingredients/garam-masala.md)**: 4 of our 73 recipes with mint have it, 6.8 times as often as by chance
+- **[lime](../ingredients/lime.md)**: 6 of our 73 recipes with mint have it, 6.6 times as often as by chance
+- **[red onion](../ingredients/red-onion.md)**: 6 of our 73 recipes with mint have it, 5.5 times as often as by chance
 - **[grape leaf](../ingredients/grape-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[ground lamb](../ingredients/ground-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[rice paper](../ingredients/rice-paper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -108,16 +109,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 2927173](https://www.gbif.org/species/2927173) · [NCBI taxonomy 21819](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=21819) · [World Flora Online wfo-4000023748](https://www.worldfloraonline.org/taxon/wfo-4000023748)
 
-## Recipes (74)
+## Recipes (73)
 
 - [Creme de Papaya](../../catalogue/recipes/c/creme-de-papaya.md)
 - [Meringata di Frutta in Coppa (Meringue with Fruit and Cream)](../../catalogue/recipes/m/meringata-di-frutta-in-coppa-meringue-with-fruit-and-cream.md)
-- [Couscoussalade](../../catalogue/recipes/nl/couscoussalade.md)
 - [Summer Pudding](../../catalogue/recipes/s/summer-pudding.md)
 - [Yogurt Dip](../../catalogue/recipes/y/yogurt-dip.md)
 - [Algerian Mint Tea](../../catalogue/recipes/a/algerian-mint-tea.md)
 - [Ayran (Turkish Yogurt Drink)](../../catalogue/recipes/a/ayran-turkish-yogurt-drink.md)
 - [Jal-jeera (Cumin Mango Lemonade)](../../catalogue/recipes/j/jal-jeera-cumin-mango-lemonade.md)
+- [Ayran](../../catalogue/recipes/nl/ayran.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -12,7 +12,8 @@ decilitre: about 92 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -24,18 +25,18 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[chana dal](../ingredients/chana-dal.md)**: 8 of our 764 recipes with vegetable oil have it, 5.5 times as often as by chance
-- **[buckwheat](../ingredients/buckwheat.md)**: 3 of our 764 recipes with vegetable oil have it, 5.5 times as often as by chance
-- **[tamarind paste](../ingredients/tamarind-paste.md)**: 6 of our 764 recipes with vegetable oil have it, 4.8 times as often as by chance
-- **[curry leaf](../ingredients/curry-leaf.md)**: 27 of our 764 recipes with vegetable oil have it, 4.7 times as often as by chance
-- **[mung bean](../ingredients/mung-bean.md)**: 4 of our 764 recipes with vegetable oil have it, 4.4 times as often as by chance
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 11 of our 764 recipes with vegetable oil have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[ground chicken](../ingredients/ground-chicken.md)**: 3 of our 764 recipes with vegetable oil have it, 4.2 times as often as by chance
-- **[fresh turmeric](../ingredients/fresh-turmeric.md)**: 3 of our 764 recipes with vegetable oil have it, 4.2 times as often as by chance
-- **[black cardamom](../ingredients/black-cardamom.md)**: 3 of our 764 recipes with vegetable oil have it, 4.2 times as often as by chance
-- **[asafoetida](../ingredients/asafoetida.md)**: 19 of our 764 recipes with vegetable oil have it, 3.9 times as often as by chance
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 19 of our 764 recipes with vegetable oil have it, 3.8 times as often as by chance
-- **[urad dal](../ingredients/urad-dal.md)**: 6 of our 764 recipes with vegetable oil have it, 3.7 times as often as by chance
+- **[buckwheat](../ingredients/buckwheat.md)**: 3 of our 763 recipes with vegetable oil have it, 5.6 times as often as by chance
+- **[chana dal](../ingredients/chana-dal.md)**: 8 of our 763 recipes with vegetable oil have it, 5.6 times as often as by chance
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: 6 of our 763 recipes with vegetable oil have it, 4.8 times as often as by chance
+- **[curry leaf](../ingredients/curry-leaf.md)**: 27 of our 763 recipes with vegetable oil have it, 4.7 times as often as by chance
+- **[mung bean](../ingredients/mung-bean.md)**: 4 of our 763 recipes with vegetable oil have it, 4.4 times as often as by chance
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 11 of our 763 recipes with vegetable oil have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[ground chicken](../ingredients/ground-chicken.md)**: 3 of our 763 recipes with vegetable oil have it, 4.2 times as often as by chance
+- **[fresh turmeric](../ingredients/fresh-turmeric.md)**: 3 of our 763 recipes with vegetable oil have it, 4.2 times as often as by chance
+- **[black cardamom](../ingredients/black-cardamom.md)**: 3 of our 763 recipes with vegetable oil have it, 4.2 times as often as by chance
+- **[asafoetida](../ingredients/asafoetida.md)**: 19 of our 763 recipes with vegetable oil have it, 3.9 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 19 of our 763 recipes with vegetable oil have it, 3.8 times as often as by chance
+- **[corn tortilla](../ingredients/corn-tortilla.md)**: 8 of our 763 recipes with vegetable oil have it, 3.7 times as often as by chance
 - **[spelt flour](../ingredients/spelt-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[wax bean](../ingredients/wax-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[black lentil](../ingredients/black-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -98,7 +99,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica topic/vegetable-oil](https://www.britannica.com/topic/vegetable-oil)
 
-## Recipes (764)
+## Recipes (763)
 
 - [Fried Onion Blooms](../../catalogue/recipes/f/fried-onion-blooms.md)
 - [Toad in the Hole](../../catalogue/recipes/t/toad-in-the-hole.md)

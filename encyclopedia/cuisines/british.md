@@ -5,15 +5,14 @@ Counted in our own 82 open recipes, so this shows what those cooks do, not a who
 ## Spices and herbs that stand out
 
 - [mixed spice](../ingredients/mixed-spice.md): in 5 recipes, 20 times as often as in all recipes
-- [thyme](../ingredients/thyme.md): in 5 recipes, 1.5 times as often as in all recipes
 
 ## Other ingredients that stand out
 
 - [suet](../ingredients/suet.md): in 3 recipes, 19 times as often as in all recipes
-- [mixed fruit](../ingredients/mixed-fruit.md): in 4 recipes, 16 times as often as in all recipes
+- [mixed fruit](../ingredients/mixed-fruit.md): in 4 recipes, 19 times as often as in all recipes
 - [rhubarb](../ingredients/rhubarb.md): in 3 recipes, 16 times as often as in all recipes
 - [golden syrup](../ingredients/golden-syrup.md): in 3 recipes, 14 times as often as in all recipes
-- [self rising flour](../ingredients/self-rising-flour.md): in 8 recipes, 8 times as often as in all recipes
+- [self rising flour](../ingredients/self-rising-flour.md): in 8 recipes, 7 times as often as in all recipes
 - [lard](../ingredients/lard.md): in 3 recipes, 7 times as often as in all recipes
 - [caster sugar](../ingredients/caster-sugar.md): in 10 recipes, 7 times as often as in all recipes
 - [currant](../ingredients/currant.md): in 3 recipes, 7 times as often as in all recipes

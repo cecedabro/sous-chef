@@ -8,7 +8,8 @@ Preparations of fruits. [Wikipedia](https://en.wikipedia.org/wiki/Fruit_preserve
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -22,14 +23,14 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 - **[dried apple](../ingredients/dried-apple.md)**: 4 of our 26 recipes with jam have it, 65.2 times as often as by chance
 - **[cornbread](../ingredients/cornbread.md)**: 4 of our 26 recipes with jam have it, 65.2 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 26 recipes with jam have it, 9.1 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 26 recipes with jam have it, 8.7 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 7 of our 26 recipes with jam have it, 8.7 times as often as by chance
 - **[walnut](../ingredients/walnut.md)**: 3 of our 26 recipes with jam have it, 8.4 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 26 recipes with jam have it, 6.7 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 26 recipes with jam have it, 6.6 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 5 of our 26 recipes with jam have it, 3.6 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 3 of our 26 recipes with jam have it, 3.4 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 26 recipes with jam have it, 3.0 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 13 of our 26 recipes with jam have it, 2.5 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 13 of our 26 recipes with jam have it, 2.6 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 11 of our 26 recipes with jam have it, 2.2 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 26 recipes with jam have it, 1.9 times as often as by chance
 - **[waffle](../ingredients/waffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes

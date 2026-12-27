@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Glechoma hederacea*. [Wikipedia](https://en.wikipedia.org/wiki/Glechoma_hederacea) · [Nederlands](https://nl.wikipedia.org/wiki/Hondsdraf) · [Wikidata Q162544](https://www.wikidata.org/wiki/Q162544)
+Latin: *Glechoma hederacea*. [Wikipedia](https://en.wikipedia.org/wiki/Glechoma_hederacea) · [Nederlands](https://nl.wikipedia.org/wiki/Hondsdraf) · [Wikidata Q162544](https://www.wikidata.org/wiki/Q162544)
 
 ## In the wild
 

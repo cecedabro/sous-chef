@@ -4,7 +4,7 @@
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -34,17 +34,17 @@ Puddings, vanilla, dry mix, regular (dried; same food).
 | Protein | 0.3 g |
 | Fat | 0.4 g |
 | Saturated fat | 0.09 g |
-| Carbohydrate | below 92.9 g |
+| Carbohydrate | 92.9 g (calculated) |
 | Sugars | 79.34 g |
 | Fibre | 0.6 g |
-| Salt | below 1.5325 g |
+| Salt | 1.5325 g (calculated) |
 | Calcium | 5 mg |
 | Iron | 0.08 mg |
 | Magnesium | 0 mg |
 | Potassium | 20 mg |
 | Zinc | 0.02 mg |
 | Selenium | 0.9 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0.013 mg |
 | Vitamin B3 (niacin) | 0.001 mg |

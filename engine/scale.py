@@ -2,8 +2,11 @@
 import re
 
 from .amounts import NUMBER, number, tidy
+from .dutch import NUMBERS
 
 NICE = ((0, ''), (.125, '⅛'), (.25, '¼'), (1/3, '⅓'), (.5, '½'), (2/3, '⅔'), (.75, '¾'), (1, ''))
+
+COUNTED = re.compile(rf'(?i)^(\s*)({"|".join(NUMBERS)})\b(?! (?:beetje|paar|halve|half|klein|snufje|scheut))')           # "twee eieren"
 
 
 def nice(x):
@@ -19,8 +22,8 @@ def scale(text, factor):
     """Only the amounts change, never the words. A range keeps both ends. "2 (400 g) cans" stays 400 g for each can."""
     if factor == 1:
         return text
-    text = tidy(text)
-    m = re.match(r'(\s*(?:about |ca\.? |approximately )?)' + r'(?P<first>' + NUMBER + r')(?:(?P<to>\s*(?:-|–|to|à|tot)\s*)(?P<last>' + NUMBER + r'))?', text, re.I)
+    text = COUNTED.sub(lambda m: m[1] + NUMBERS[m[2].lower()], tidy(text))
+    m = re.match(r'(\s*(?:about |ca\.? |approximately |circa |ongeveer |ruim |± ?)?)' + r'(?P<first>' + NUMBER + r')(?:(?P<to>\s*(?:-|–|to|or|à|á|a|tot|of)\s*)(?P<last>' + NUMBER + r'))?', text, re.I)
     if not m:
         return text
     grow = lambda part: nice(number(re.fullmatch(NUMBER, part)) * factor)

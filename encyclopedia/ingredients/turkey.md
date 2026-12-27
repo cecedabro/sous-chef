@@ -8,7 +8,8 @@ Species of bird. Latin: *Meleagris gallopavo domesticus*. [Wikipedia](https://en
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -18,7 +19,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 ## Goes with
 
 - **[chicken](../ingredients/chicken.md)**: 3 of our 10 recipes with turkey have it, 9.4 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 3 of our 10 recipes with turkey have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[celery](../ingredients/celery.md)**: 3 of our 10 recipes with turkey have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[turkey stock](../ingredients/turkey-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[stuffing mix](../ingredients/stuffing-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[cranberry sauce](../ingredients/cranberry-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes

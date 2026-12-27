@@ -35,10 +35,10 @@ Seasoning mix, dry, taco, original (dried; same food).
 | Protein | 4.5 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | below 44.7 g |
+| Carbohydrate | 44.7 g (calculated) |
 | Sugars | 10.83 g |
 | Fibre | 13.3 g |
-| Salt | below 18.0075 g |
+| Salt | 18.0075 g (calculated) |
 | Calcium | 0 mg |
 | Iron | 7.2 mg |
 | Potassium | 1000 mg |

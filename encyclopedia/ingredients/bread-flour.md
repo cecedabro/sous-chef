@@ -17,9 +17,9 @@ tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[dry yeast](../ingredients/dry-yeast.md)**: 7 of our 15 recipes with bread flour have it, 27.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[yeast](../ingredients/yeast.md)**: 3 of our 15 recipes with bread flour have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[dry yeast](../ingredients/dry-yeast.md)**: 8 of our 15 recipes with bread flour have it, 30.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
 - **[milk](../ingredients/milk.md)**: 4 of our 15 recipes with bread flour have it, 2.4 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
 - **[fresh yeast](../ingredients/fresh-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[semolina](../ingredients/semolina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
@@ -45,7 +45,7 @@ Flour, wheat, bread/strong, white (as-sold; same food).
 | Carbohydrate | 79.2 g |
 | Sugars | 0.5 g |
 | Fibre | 3.3 g |
-| Salt | below 0.005 g |
+| Salt | 0.005 g (calculated) |
 | Calcium | 134 mg |
 | Iron | 1.92 mg |
 | Magnesium | 26 mg |

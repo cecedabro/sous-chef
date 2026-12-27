@@ -8,7 +8,8 @@ decilitre sliced: about 36.3 g ([USDA FoodData Central, SR Legacy 2018](../../da
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Choosing and keeping
 
@@ -18,7 +19,7 @@ Nopales can also be found canned or candied (*acitrones*), which extends the ran
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Nopales), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Nopales are available year-round where they grow with a peak in the mid-spring and the best season from early spring through late fall.
 
@@ -34,17 +35,17 @@ Nopales, raw (raw; same food).
 | Protein | 1.32 g |
 | Fat | 0.09 g |
 | Saturated fat | 0.016 g |
-| Carbohydrate | below 1.13 g |
+| Carbohydrate | 1.13 g (calculated) |
 | Sugars | 1.15 g |
 | Fibre | 2.2 g |
-| Salt | below 0.0525 g |
+| Salt | 0.0525 g (calculated) |
 | Calcium | 164 mg |
 | Iron | 0.59 mg |
 | Magnesium | 52 mg |
 | Potassium | 257 mg |
 | Zinc | 0.25 mg |
 | Selenium | 0.7 µg |
-| Vitamin A | below 45.7 µg |
+| Vitamin A | 45.7 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.012 mg |
 | Vitamin B2 (riboflavin) | 0.041 mg |
 | Vitamin B3 (niacin) | 0.41 mg |

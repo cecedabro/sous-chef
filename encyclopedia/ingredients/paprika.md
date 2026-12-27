@@ -12,7 +12,8 @@ decilitre: about 46.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -99,12 +100,12 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 ## Recipes (229)
 
+- [Andijviesalade](../../catalogue/recipes/nl/andijviesalade.md)
 - [Romanian Grilled Sausages (Mititei)](../../catalogue/recipes/r/romanian-grilled-sausages-mititei.md)
 - [Avocado Relish](../../catalogue/recipes/a/avocado-relish.md)
 - [Chicken with Paprika and Cream](../../catalogue/recipes/c/chicken-with-paprika-and-cream.md)
 - [Chili Oil](../../catalogue/recipes/c/chili-oil.md)
 - [French Onioned Chicken](../../catalogue/recipes/f/french-onioned-chicken.md)
-- [Andijviesalade](../../catalogue/recipes/nl/andijviesalade.md)
 - [Jailhouse Chili](../../catalogue/recipes/j/jailhouse-chili.md)
 - [Meatballs (Vegetarian)](../../catalogue/recipes/m/meatballs-vegetarian.md)
 

@@ -8,7 +8,8 @@ Water from a mineral spring. [Wikipedia](https://en.wikipedia.org/wiki/Mineral_w
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -27,7 +28,7 @@ Spring water, bottled (as-sold; same food).
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 0.0054 g |
+| Salt | 0.0054 g (calculated) |
 | Calcium | 16.9 mg |
 | Iron | 0.023 mg |
 | Magnesium | 1.81 mg |

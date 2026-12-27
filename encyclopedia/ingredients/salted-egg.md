@@ -8,7 +8,7 @@ Traditional Asian dish common in several regions. [Wikipedia](https://en.wikiped
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -26,7 +26,7 @@ Eggs, duck, boiled and salted (cooked; same food).
 | Saturated fat | 3.8 g |
 | Carbohydrate | trace |
 | Sugars | trace |
-| Salt | below 4.225 g |
+| Salt | 4.225 g (calculated) |
 | Calcium | 99 mg |
 | Iron | 3.2 mg |
 | Magnesium | 13 mg |

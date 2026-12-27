@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Aframomum melegueta*. [Wikipedia](https://en.wikipedia.org/wiki/Grains_of_paradise) · [Nederlands](https://nl.wikipedia.org/wiki/Paradijskorrel) · [Wikidata Q1503476](https://www.wikidata.org/wiki/Q1503476)
+Latin: *Aframomum melegueta*. [Wikipedia](https://en.wikipedia.org/wiki/Grains_of_paradise) · [Nederlands](https://nl.wikipedia.org/wiki/Paradijskorrel) · [Wikidata Q1503476](https://www.wikidata.org/wiki/Q1503476)
 
 ## In spice mixes and flavour bases
 

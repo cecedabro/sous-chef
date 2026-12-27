@@ -8,6 +8,7 @@ import re
 from . import questions
 
 SENSES = ('sweet', 'sour', 'bitter', 'umami', 'salt', 'fat')
+# In this order on the page. A new nutrient in knowledge/nutrients.yaml is in the app at once; for the encyclopedia, add it here.
 SHOW = ('energy-kcal', 'protein', 'fat', 'fat-saturated', 'carbohydrate', 'sugars', 'fibre', 'salt', 'calcium', 'iron', 'magnesium', 'potassium', 'zinc', 'iodine', 'selenium',
         'vitamin-a', 'vitamin-b1', 'vitamin-b2', 'vitamin-b3', 'vitamin-b6', 'folate', 'vitamin-b12', 'vitamin-c', 'vitamin-d', 'vitamin-e', 'vitamin-k1')
 
@@ -23,7 +24,7 @@ def amount(value):
     _, number, unit, note = value
     if note == 'trace':
         return 'trace'
-    return f"{'below ' if note else ''}{number:g} {unit}"
+    return f"{'below ' if note == 'below' else ''}{number:g} {unit}{' (calculated)' if note == 'calculated' else ''}"
 
 
 def wiki(title):
@@ -78,8 +79,9 @@ def weights(book, i):
 
 
 def diet(book, i):
-    known = book.k.diet(i)
-    return known and ['## Diet', '', ', '.join(f'{name}: {answer}' for name, answer in sorted(known.items())) + '. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.']
+    known = book.k.diet_sources(i)
+    who = lambda source: 'our own allergen list and food groups, not checked by a person' if source == 'our own draft' else f'{card(book.k, source)}, made by volunteers'
+    return known and ['## Diet', '', *(f'- {name}: {answer} ({who(source)})' for name, answer, source in known)]
 
 
 def in_the_wild(book, i):
@@ -131,6 +133,12 @@ def guide(topic, title):
     return section
 
 
+def in_season(book, i):
+    some = book.k.seasons.get(i)
+    order = ('spring', 'summer', 'autumn', 'winter')
+    return some and ['## In season in the Netherlands', '', f"{', '.join(s for s in order if s in some)}. Source: {card(book.k, 'eu-season-calendar')}, for the climate with the Netherlands in it."]
+
+
 def swaps(book, i):
     some = book.k.swaps(i)
     return some and ['## Instead of it', '', *(f'- **{book.ing(other)}**: "{text}" ([Wikibooks]({url}))' for other, text, url in some)]
@@ -168,8 +176,8 @@ def recipes(book, i):
     return simple and [f'## Recipes ({len(used)})', '', *(f'- {book.recipe(r)}' for r in simple)]
 
 
-SECTIONS = (what_it_is, weights, diet, in_the_wild, safety, taste, goes_with, in_threes, in_mixes, guide('choose-and-keep', 'Choosing and keeping'), guide('season', 'Season'),
-            swaps, cuisines, nutrition, footprint, elsewhere, recipes)
+SECTIONS = (what_it_is, weights, diet, in_the_wild, safety, taste, goes_with, in_threes, in_mixes, guide('choose-and-keep', 'Choosing and keeping'), in_season,
+            guide('season', 'What the cookbook says about the season'), swaps, cuisines, nutrition, footprint, elsewhere, recipes)
 
 
 def page(book, i):

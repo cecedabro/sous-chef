@@ -12,7 +12,7 @@ piece: about 65 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -35,7 +35,7 @@ vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/sourc
 - **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 10 recipes with cornbread have it, 70.7 times as often as by chance
 - **[jam](../ingredients/jam.md)**: 4 of our 10 recipes with cornbread have it, 65.2 times as often as by chance
 - **[walnut](../ingredients/walnut.md)**: 4 of our 10 recipes with cornbread have it, 29.2 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 10 recipes with cornbread have it, 15.7 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 10 recipes with cornbread have it, 13.8 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 3 of our 10 recipes with cornbread have it, 8.9 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 3 of our 10 recipes with cornbread have it, 1.5 times as often as by chance
 - **[poultry seasoning](../ingredients/poultry-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -62,7 +62,7 @@ Bread, cornbread, prepared from recipe, made with low fat (2%) milk (as-sold; sa
 | Protein | 6.7 g |
 | Fat | 7.1 g |
 | Saturated fat | 1.555 g |
-| Salt | below 1.645 g |
+| Salt | 1.645 g (calculated) |
 | Calcium | 249 mg |
 | Iron | 2.5 mg |
 | Magnesium | 25 mg |

@@ -4,7 +4,7 @@
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -14,7 +14,7 @@ vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.y
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 3 of our 4 recipes with chocolate hazelnut spread have it, 3.8 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 3 of our 4 recipes with chocolate hazelnut spread have it, 3.9 times as often as by chance
 - **[hazelnut](../ingredients/hazelnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 
 ## Nutrition per 100 g

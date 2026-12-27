@@ -6,7 +6,7 @@ revision: 426694
 license: "CC BY-SA 4.0"
 category: "Potato recipes"
 servings: "3-5 (basisrecept)"
-time: "dag 1: ½ uur dag 2: ±10 minutes + tijd voor varianten"
+time: "dag 1: ½ hours dag 2: ±10 minutes + tijd voor varianten"
 quality: "A"
 ---
 

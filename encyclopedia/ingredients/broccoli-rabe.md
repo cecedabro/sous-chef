@@ -12,7 +12,8 @@ decilitre chopped: about 16.9 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -38,17 +39,17 @@ Broccoli raab, raw (raw; same food).
 | Protein | 3.17 g |
 | Fat | 0.49 g |
 | Saturated fat | 0.083 g |
-| Carbohydrate | below 0.15 g |
+| Carbohydrate | 0.15 g (calculated) |
 | Sugars | 0.38 g |
 | Fibre | 2.7 g |
-| Salt | below 0.0825 g |
+| Salt | 0.0825 g (calculated) |
 | Calcium | 108 mg |
 | Iron | 2.14 mg |
 | Magnesium | 22 mg |
 | Potassium | 196 mg |
 | Zinc | 0.77 mg |
 | Selenium | 1 µg |
-| Vitamin A | below 262.2 µg |
+| Vitamin A | 262.2 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.162 mg |
 | Vitamin B2 (riboflavin) | 0.129 mg |
 | Vitamin B3 (niacin) | 1.221 mg |

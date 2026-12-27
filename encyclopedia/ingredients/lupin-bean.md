@@ -12,7 +12,8 @@ decilitre: about 76.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -28,16 +29,16 @@ Lupins, mature seeds, raw (raw; same food).
 | Protein | 36.17 g |
 | Fat | 9.74 g |
 | Saturated fat | 1.156 g |
-| Carbohydrate | below 21.47 g |
+| Carbohydrate | 21.47 g (calculated) |
 | Fibre | 18.9 g |
-| Salt | below 0.0375 g |
+| Salt | 0.0375 g (calculated) |
 | Calcium | 176 mg |
 | Iron | 4.36 mg |
 | Magnesium | 198 mg |
 | Potassium | 1013 mg |
 | Zinc | 4.75 mg |
 | Selenium | 8.2 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.64 mg |
 | Vitamin B2 (riboflavin) | 0.22 mg |
 | Vitamin B3 (niacin) | 2.19 mg |

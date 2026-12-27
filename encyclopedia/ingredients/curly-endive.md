@@ -8,7 +8,8 @@ Leafy vegetable plant. [Wikipedia](https://en.wikipedia.org/wiki/Endive) · [Wik
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -72,8 +73,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## Recipes (6)
 
 - [Salade Frisee](../../catalogue/recipes/s/salade-frisee.md)
-- [Andijvierolletjes met rookspek](../../catalogue/recipes/nl/andijvierolletjes-met-rookspek.md)
 - [Andijviesalade](../../catalogue/recipes/nl/andijviesalade.md)
+- [Andijvierolletjes met rookspek](../../catalogue/recipes/nl/andijvierolletjes-met-rookspek.md)
 - [Stamppot rauwe andijvie](../../catalogue/recipes/nl/stamppot-rauwe-andijvie.md)
 - [Xató (Catalan Endives and Fish)](../../catalogue/recipes/x/xato-catalan-endives-and-fish.md)
 - [Tuscan Soup (Meatless)](../../catalogue/recipes/t/tuscan-soup-meatless.md)

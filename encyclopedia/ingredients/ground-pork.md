@@ -8,7 +8,8 @@ Food made from minced pork products. [Wikidata Q54962305](https://www.wikidata.o
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -19,7 +20,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 - **[ground veal](../ingredients/ground-veal.md)**: 3 of our 17 recipes with ground pork have it, 249.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 17 recipes with ground pork have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[ground beef](../ingredients/ground-beef.md)**: 4 of our 17 recipes with ground pork have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[ground beef](../ingredients/ground-beef.md)**: 4 of our 17 recipes with ground pork have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 17 recipes with ground pork have it, 5.8 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 17 recipes with ground pork have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[rice](../ingredients/rice.md)**: 3 of our 17 recipes with ground pork have it, 4.2 times as often as by chance
@@ -51,7 +52,7 @@ Pork, mince, raw (raw; same food).
 | Saturated fat | 3.57 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Salt | below 0.165 g |
+| Salt | 0.165 g (calculated) |
 | Calcium | 7 mg |
 | Iron | 0.9 mg |
 | Magnesium | 20 mg |

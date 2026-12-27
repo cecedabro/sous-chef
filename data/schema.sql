@@ -53,12 +53,16 @@ CREATE TABLE allergen (
     'celery','mustard','sesame','sulphite','lupin','mollusc')),
   level TEXT NOT NULL CHECK (level IN ('contains','may_contain')),
   source_id TEXT REFERENCES source(id),     -- NULL: only our own draft. Else: this source says so too
+  record TEXT,                              -- the name in the source where it stands. "soy sauce > light soy sauce": it is said of the first, and the second is a kind of that
   PRIMARY KEY (ingredient_id, allergen));
 
 CREATE TABLE recipe (
   id TEXT PRIMARY KEY, title TEXT NOT NULL, file TEXT NOT NULL, category TEXT, servings TEXT, time TEXT,
   quality TEXT, source_id TEXT NOT NULL REFERENCES source(id), source_url TEXT NOT NULL,
   language TEXT NOT NULL);                                 -- en or nl: the text is never translated
+CREATE TABLE recipe_word (                                 -- what the words of the title, the ingredients and the steps point to (engine/allergens.py)
+  recipe_id TEXT NOT NULL REFERENCES recipe(id), points_to TEXT NOT NULL,        -- an allergen, or 'meat'
+  PRIMARY KEY (recipe_id, points_to));
 CREATE TABLE recipe_cuisine (
   recipe_id TEXT NOT NULL REFERENCES recipe(id), cuisine TEXT NOT NULL, PRIMARY KEY (recipe_id, cuisine));
 
@@ -120,12 +124,14 @@ CREATE TABLE portion (
 -- What it is, outside our own list. The number links to Wikidata, which links to everything else.
 CREATE TABLE identity (
   ingredient_id TEXT PRIMARY KEY REFERENCES ingredient(id), wikidata TEXT NOT NULL, label TEXT, description TEXT, latin TEXT, article_en TEXT, article_nl TEXT,
-  dutch_name TEXT CHECK (dutch_name IN ('confirmed','differs')), source_id TEXT NOT NULL REFERENCES source(id));
+  dutch_name TEXT CHECK (dutch_name IN ('confirmed','differs')), how TEXT NOT NULL,      -- name, article or hand: how we found the number
+  source_id TEXT NOT NULL REFERENCES source(id));
 
 -- Vegan or vegetarian, by the source. No row = unknown.
 CREATE TABLE diet (
   ingredient_id TEXT NOT NULL REFERENCES ingredient(id), diet TEXT NOT NULL CHECK (diet IN ('vegan','vegetarian')), answer TEXT NOT NULL CHECK (answer IN ('yes','no','maybe')),
   source_id TEXT NOT NULL,     -- a source, or 'our own draft' when our allergen list is stricter than the source
+  record TEXT,                 -- as in the table allergen
   PRIMARY KEY (ingredient_id, diet));
 
 -- Spice mixtures, marinades and flavour bases. A share only when the source gives amounts we can compare; otherwise the source only names the ingredient.
@@ -163,15 +169,17 @@ CREATE VIEW number_claim AS
   FROM nutrition_link JOIN nutrition_food USING (code) JOIN nutrition_value USING (code) JOIN nutrient ON nutrient.id = nutrition_value.nutrient;
 
 CREATE VIEW claim AS
+  SELECT ingredient_id, what, says, source_id, record, coalesce(said.url, source.url) AS url, how FROM (          -- no page for this one thing: then the page of the source
   SELECT ingredient_id, 'nutrition, ' || state AS what, name_en AS says, source_id, code AS record, url, match || ', by ' || how AS how FROM nutrition_link JOIN nutrition_food USING (code)
   UNION ALL SELECT ingredient_id, 'weight of a ' || unit, grams || ' g', source_id, code, url, name_en FROM portion JOIN nutrition_food USING (code)
   UNION ALL SELECT ingredient_id, 'taste, ' || state, name_en, source_id, code, NULL, 'by hand' FROM taste_link JOIN taste_food USING (code)
-  UNION ALL SELECT ingredient_id, 'what it is', label || coalesce(': ' || description, ''), source_id, wikidata, 'https://www.wikidata.org/wiki/' || wikidata, 'by name' FROM identity
-  UNION ALL SELECT ingredient_id, 'allergen', allergen || ' (' || level || ')', coalesce(source_id, 'our own draft'), NULL, NULL, CASE WHEN source_id IS NULL THEN 'not checked by a person' ELSE 'also in our draft or added by them' END FROM allergen
-  UNION ALL SELECT ingredient_id, diet, answer, source_id, NULL, NULL, 'by name' FROM diet
+  UNION ALL SELECT ingredient_id, 'what it is', label || coalesce(': ' || description, ''), source_id, wikidata, 'https://www.wikidata.org/wiki/' || wikidata, CASE how WHEN 'hand' THEN 'by hand' WHEN 'article' THEN 'by the title of the article' ELSE 'by name' END FROM identity
+  UNION ALL SELECT ingredient_id, 'allergen', allergen || ' (' || level || ')', coalesce(source_id, 'our own draft'), record, NULL, CASE WHEN source_id IS NULL THEN 'not checked by a person' ELSE 'also in our draft or added by them' END FROM allergen
+  UNION ALL SELECT ingredient_id, diet, answer, source_id, record, NULL, CASE source_id WHEN 'our own draft' THEN 'from our allergen list and food groups' ELSE 'by name' END FROM diet
   UNION ALL SELECT ingredient_id, 'footprint', name_en || ': ' || co2 || ' kg CO2e per kg, up to the ' || stage, source_id, code, NULL, 'by ' || how FROM footprint_link JOIN footprint_food USING (code)
   UNION ALL SELECT ingredient_id, 'in season', group_concat(season, ', '), source_id, word, 'https://agriculture.ec.europa.eu/farming/crops/fruit-and-vegetables/calendar_en', 'by name' FROM season GROUP BY ingredient_id, source_id
   UNION ALL SELECT ingredient_id, 'substances of possible concern, ' || part, substances, source_id, latin, 'https://doi.org/10.5281/zenodo.1212387', 'by the Latin name' FROM botanical
   UNION ALL SELECT ingredient_id, topic, substr(text, 1, 120), source_id, file, url, 'the title of the page is our name' FROM guide
   UNION ALL SELECT from_id, 'can be replaced by ' || to_id, effect, source_id, NULL, url, 'named in the text about swaps' FROM substitute
-  UNION ALL SELECT ingredient_id, 'number in ' || name, value, source_id, value, url, 'by way of Wikidata' FROM external_id;
+  UNION ALL SELECT ingredient_id, 'number in ' || name, value, source_id, value, url, 'by way of Wikidata' FROM external_id
+  ) AS said LEFT JOIN source ON source.id = said.source_id;

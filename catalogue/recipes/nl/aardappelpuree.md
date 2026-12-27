@@ -31,3 +31,7 @@ Aardappelpuree bestaat uit fijngestampte, gekookte aardappelen met enkele toevoe
 1. Voeg melk of room toe en stamp verder.
 1. Voeg een klontje boter toe en stamp of klop de puree met een houten lepel tot een smeuïge, luchtige massa.
 1. Breng op smaak met zout en eventueel nootmuskaat.
+
+## Warnings
+
+- Voeg een ei(dooier) toe aan de puree. Let op: met rauwe eieren bestaat het risico van besmetting met salmonella. Daarom wordt zwangeren, jonge kinderen, ouderen en mensen met een verminderde weerstand afgeraden om gerechten te eten waarin ei rauw blijft.

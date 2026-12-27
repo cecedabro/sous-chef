@@ -8,7 +8,7 @@ Type of cheese. [Wikipedia](https://en.wikipedia.org/wiki/Processed_cheese) · [
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -46,7 +46,7 @@ Cheese, processed, plain (as-sold; same food).
 | Carbohydrate | 5 g |
 | Sugars | 5 g |
 | Fibre | 0 g |
-| Salt | below 2.5 g |
+| Salt | 2.5 g (calculated) |
 | Calcium | 610 mg |
 | Iron | 0.5 mg |
 | Magnesium | 27 mg |

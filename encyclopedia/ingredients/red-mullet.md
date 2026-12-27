@@ -8,7 +8,8 @@ Common name of different fishes. [Wikipedia](https://en.wikipedia.org/wiki/Red_m
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -28,7 +29,7 @@ Mullet, Red, flesh only, raw (raw; same food).
 | Fat | 3.8 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Salt | below 0.2275 g |
+| Salt | 0.2275 g (calculated) |
 | Calcium | 66 mg |
 | Iron | 0.3 mg |
 | Magnesium | 30 mg |

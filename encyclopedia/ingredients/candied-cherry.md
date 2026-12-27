@@ -35,7 +35,7 @@ Cherries, glace (as-sold; same food).
 | Fat | trace |
 | Saturated fat | trace |
 | Carbohydrate | 78.1 g |
-| Salt | below 0.0675 g |
+| Salt | 0.0675 g (calculated) |
 | Calcium | 56 mg |
 | Iron | 0.9 mg |
 | Magnesium | 5 mg |

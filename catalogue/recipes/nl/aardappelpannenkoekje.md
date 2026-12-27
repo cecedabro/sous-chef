@@ -39,9 +39,3 @@ Het aardappelpannenkoekje is een vegetarisch gerecht gemaakt van aardappelen. He
 1. Laat de olie (laagje van circa 0.5 cm) in een koekenpan heet worden.
 1. Met een opscheplepel 4 of 5 koekjes van 10 cm doorsnee in de pan leggen. Beiden kanten bruin bakken. Daarna op een bord met keukenpapier leggen om overtollig vet te verwijderen.
 1. Krokant serveren: bij de warme maaltijd, als hapje of op brood.
-1. Bestand:Pikatjes1.jpg De ingrediënten
-1. Bestand:Pikatje2.JPG Aardappels schillen
-1. Bestand:Pikat5.JPG Aardappels raspen
-1. Bestand:Pikat3.JPG Ei, bloem en peper en zout toevoegen
-1. Bestand:Pikat4.JPG Bakken in zonnebloemolie
-1. Bestand:Pikat6.JPG Opgediend

@@ -8,7 +8,8 @@ decilitre: about 87.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -39,17 +40,17 @@ Mung beans, mature seeds, raw (raw; same food).
 | Protein | 23.86 g |
 | Fat | 1.15 g |
 | Saturated fat | 0.348 g |
-| Carbohydrate | below 46.32 g |
+| Carbohydrate | 46.32 g (calculated) |
 | Sugars | 6.6 g |
 | Fibre | 16.3 g |
-| Salt | below 0.0375 g |
+| Salt | 0.0375 g (calculated) |
 | Calcium | 132 mg |
 | Iron | 6.74 mg |
 | Magnesium | 189 mg |
 | Potassium | 1246 mg |
 | Zinc | 2.68 mg |
 | Selenium | 8.2 µg |
-| Vitamin A | below 11.3 µg |
+| Vitamin A | 11.3 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.621 mg |
 | Vitamin B2 (riboflavin) | 0.233 mg |
 | Vitamin B3 (niacin) | 2.251 mg |

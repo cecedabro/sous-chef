@@ -39,4 +39,3 @@ Kandeel is, net als kraamanijs, een traditionele kraamdrank. Het is een romig, g
 1. Kandeel wordt geserveerd in een glas of beker met een lepeltje, net als advocaat, samen met een lange vinger, een kaneelbeschuitje of beschuit met muisjes.
 1. Kandeel wordt traditioneel lauw geserveerd, maar koud kan ook (in de koelkast bewaren).
 1. Kandeel is ook lekker over een bolletje vanille-ijs of met verse aardbeien of frambozen.
-1. {{Wikipedia

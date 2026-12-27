@@ -6,7 +6,7 @@ revision: 426697
 license: "CC BY-SA 4.0"
 cuisines: ["indonesian"]
 category: "Side dish recipes"
-time: "15 minutes potten uitkoken; 20 minutes bereiden + minimaal 2½ uur wachten"
+time: "15 minutes potten uitkoken; 20 minutes bereiden + minimaal 2½ hours wachten"
 quality: "B"
 ---
 

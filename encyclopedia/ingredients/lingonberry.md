@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Vaccinium vitis-idaea*. [Wikipedia](https://en.wikipedia.org/wiki/Vaccinium_vitis-idaea) · [Nederlands](https://nl.wikipedia.org/wiki/Rode_bosbes) · [Wikidata Q93235](https://www.wikidata.org/wiki/Q93235)
+Latin: *Vaccinium vitis-idaea*. [Wikipedia](https://en.wikipedia.org/wiki/Vaccinium_vitis-idaea) · [Nederlands](https://nl.wikipedia.org/wiki/Rode_bosbes) · [Wikidata Q93235](https://www.wikidata.org/wiki/Q93235)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Choosing and keeping
 
@@ -20,7 +21,7 @@ When selecting lingonberries, aim for those that seem ripe and firm to the touch
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Lingonberry), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Where they are grown natively—typically wild and uncultivated—lingonberries tend to ripen in September to late fall. They are said to be best when picked after the first frost.
 

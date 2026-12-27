@@ -5,7 +5,8 @@ source: "https://nl.wikibooks.org/wiki/Kookboek/Vogelnestjes"
 revision: 421547
 license: "CC BY-SA 4.0"
 category: "Egg recipes"
-quality: "B"
+servings: "4 personen"
+quality: "A"
 ---
 
 # Vogelnestjes
@@ -14,7 +15,8 @@ quality: "B"
 
 - 6 eieren
 - 200 g gegaard vlees, koud en in kleine stukjes
-- 1 eetlepel fijngehakte peterselie en 1 toef peterselie
+- 1 eetlepel fijngehakte peterselie
+- 1 toef peterselie
 - zout
 - peper
 - nootmuskaat

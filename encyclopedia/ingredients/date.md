@@ -12,7 +12,8 @@ piece small: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -33,7 +34,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[honey](../ingredients/honey.md)**: 3 of our 19 recipes with date have it, 4.7 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 19 recipes with date have it, 4.1 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 19 recipes with date have it, 3.2 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 19 recipes with date have it, 3.2 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 19 recipes with date have it, 3.1 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 3 of our 19 recipes with date have it, 2.9 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 5 of our 19 recipes with date have it, 2.3 times as often as by chance
 - **[dried fig](../ingredients/dried-fig.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes

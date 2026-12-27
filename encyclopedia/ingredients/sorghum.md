@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Sorghum bicolor*. [Wikipedia](https://en.wikipedia.org/wiki/Sorghum) · [Nederlands](https://nl.wikipedia.org/wiki/Sorghum_%28graansoort%29) · [Wikidata Q332062](https://www.wikidata.org/wiki/Q332062)
+Latin: *Sorghum bicolor*. [Wikipedia](https://en.wikipedia.org/wiki/Sorghum) · [Nederlands](https://nl.wikipedia.org/wiki/Sorghum_%28graansoort%29) · [Wikidata Q332062](https://www.wikidata.org/wiki/Q332062)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 75 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 

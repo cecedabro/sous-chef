@@ -12,7 +12,8 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -57,6 +58,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - 1.3 kg CO2 equivalents per kilo, up to the supermarket: [Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)](../../data/sources/rivm-footprint/source.yaml), "Milk, semi-skimmed"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## Recipes (1)
+
+- [Oliebollen](../../catalogue/recipes/nl/oliebollen.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

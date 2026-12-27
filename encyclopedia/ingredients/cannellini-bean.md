@@ -8,7 +8,8 @@ decilitre: about 85.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -27,7 +28,7 @@ Beans, cannellini, canned, re-heated, drained (tinned; same food).
 | Carbohydrate | 15.9 g |
 | Sugars | 0.7 g |
 | Fibre | 6.8 g |
-| Salt | below 0.0175 g |
+| Salt | 0.0175 g (calculated) |
 | Calcium | 93 mg |
 | Iron | 1.9 mg |
 | Magnesium | 33 mg |

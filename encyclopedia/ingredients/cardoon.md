@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Cynara cardunculus*. [Wikipedia](https://en.wikipedia.org/wiki/Cardoon) · [Nederlands](https://nl.wikipedia.org/wiki/Kardoen) · [Wikidata Q7186137](https://www.wikidata.org/wiki/Q7186137)
+Latin: *Cynara cardunculus*. [Wikipedia](https://en.wikipedia.org/wiki/Cardoon) · [Nederlands](https://nl.wikipedia.org/wiki/Kardoen) · [Wikidata Q7186137](https://www.wikidata.org/wiki/Q7186137)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre shredded: about 75.2 g ([USDA FoodData Central, SR Legacy 2018](../../
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 

@@ -23,9 +23,9 @@ Pie fillings, canned, cherry (tinned; same food).
 | Protein | 0.37 g |
 | Fat | 0.07 g |
 | Saturated fat | 0.018 g |
-| Carbohydrate | below 27.4 g |
+| Carbohydrate | 27.4 g (calculated) |
 | Fibre | 0.6 g |
-| Salt | below 0.045 g |
+| Salt | 0.045 g (calculated) |
 | Calcium | 11 mg |
 | Iron | 0.24 mg |
 | Magnesium | 7 mg |

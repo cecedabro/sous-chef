@@ -12,7 +12,8 @@ piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -24,10 +25,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[sparkling water](../ingredients/sparkling-water.md)**: 7 of our 167 recipes with lemon have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[star anise](../ingredients/star-anise.md)**: 3 of our 167 recipes with lemon have it, 6.3 times as often as by chance
 - **[anise](../ingredients/anise.md)**: 3 of our 167 recipes with lemon have it, 5.9 times as often as by chance
-- **[tomato purée](../ingredients/tomato-puree.md)**: 5 of our 167 recipes with lemon have it, 5.1 times as often as by chance
 - **[vodka](../ingredients/vodka.md)**: 3 of our 167 recipes with lemon have it, 5.1 times as often as by chance
-- **[salmon](../ingredients/salmon.md)**: 6 of our 167 recipes with lemon have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[tomato purée](../ingredients/tomato-puree.md)**: 5 of our 167 recipes with lemon have it, 4.9 times as often as by chance
 - **[lime](../ingredients/lime.md)**: 10 of our 167 recipes with lemon have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[mace](../ingredients/mace.md)**: 4 of our 167 recipes with lemon have it, 4.6 times as often as by chance
 - **[herbal tea](../ingredients/herbal-tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[tartar sauce](../ingredients/tartar-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

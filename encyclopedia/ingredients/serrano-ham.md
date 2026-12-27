@@ -8,7 +8,8 @@ Type of dry-cured Spanish ham. [Nederlands](https://nl.wikipedia.org/wiki/Serran
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 

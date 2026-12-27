@@ -26,17 +26,17 @@ Soup, onion, dry, mix (dried; same food).
 | Protein | 7.48 g |
 | Fat | 0.34 g |
 | Saturated fat | 0.089 g |
-| Carbohydrate | below 58.47 g |
+| Carbohydrate | 58.47 g (calculated) |
 | Sugars | 4.65 g |
 | Fibre | 6.6 g |
-| Salt | below 20.0775 g |
+| Salt | 20.0775 g (calculated) |
 | Calcium | 143 mg |
 | Iron | 1.25 mg |
 | Magnesium | 60 mg |
 | Potassium | 721 mg |
 | Zinc | 1.12 mg |
 | Selenium | 5 µg |
-| Vitamin A | below 1.5 µg |
+| Vitamin A | 1.5 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.279 mg |
 | Vitamin B2 (riboflavin) | 0.274 mg |
 | Vitamin B3 (niacin) | 1.472 mg |

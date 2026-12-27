@@ -6,7 +6,7 @@ revision: 426869
 license: "CC BY-SA 4.0"
 category: "Dessert recipes"
 servings: "Ongeveer 400 gram"
-time: "Ongeveer ¾ uur"
+time: "Ongeveer ¾ hours"
 quality: "A"
 ---
 

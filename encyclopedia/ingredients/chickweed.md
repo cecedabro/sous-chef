@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Stellaria media*. [Wikipedia](https://en.wikipedia.org/wiki/Stellaria_media) · [Nederlands](https://nl.wikipedia.org/wiki/Vogelmuur) · [Wikidata Q158711](https://www.wikidata.org/wiki/Q158711)
+Latin: *Stellaria media*. [Wikipedia](https://en.wikipedia.org/wiki/Stellaria_media) · [Nederlands](https://nl.wikipedia.org/wiki/Vogelmuur) · [Wikidata Q158711](https://www.wikidata.org/wiki/Q158711)
 
 ## In the wild
 

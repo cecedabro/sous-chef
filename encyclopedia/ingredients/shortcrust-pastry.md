@@ -8,7 +8,8 @@ Base used for a tart, quiche or pie. [Wikipedia](https://en.wikipedia.org/wiki/S
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -18,12 +19,12 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 ## Goes with
 
 - **[cider](../ingredients/cider.md)**: 3 of our 14 recipes with shortcrust pastry have it, 129.8 times as often as by chance
-- **[wine](../ingredients/wine.md)**: 3 of our 14 recipes with shortcrust pastry have it, 82.6 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 3 of our 14 recipes with shortcrust pastry have it, 37.8 times as often as by chance
+- **[wine](../ingredients/wine.md)**: 3 of our 14 recipes with shortcrust pastry have it, 100.9 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 3 of our 14 recipes with shortcrust pastry have it, 41.3 times as often as by chance
 - **[nutmeg](../ingredients/nutmeg.md)**: 7 of our 14 recipes with shortcrust pastry have it, 12.3 times as often as by chance
 - **[apple](../ingredients/apple.md)**: 3 of our 14 recipes with shortcrust pastry have it, 11.5 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 14 recipes with shortcrust pastry have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 14 recipes with shortcrust pastry have it, 4.4 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 14 recipes with shortcrust pastry have it, 4.2 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 14 recipes with shortcrust pastry have it, 3.5 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 6 of our 14 recipes with shortcrust pastry have it, 2.2 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 3 of our 14 recipes with shortcrust pastry have it, 1.9 times as often as by chance
@@ -47,7 +48,7 @@ Pastry, shortcrust, retail, uncooked (raw; same food).
 | Carbohydrate | 39.4 g |
 | Sugars | 0.9 g |
 | Fibre | 3.4 g |
-| Salt | below 0.56 g |
+| Salt | 0.56 g (calculated) |
 | Calcium | 80 mg |
 | Iron | 0.99 mg |
 | Magnesium | 10 mg |

@@ -8,7 +8,8 @@ Japanese seasoning. [Wikipedia](https://en.wikipedia.org/wiki/Furikake) · [Wiki
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+- vegetarian: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 

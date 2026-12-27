@@ -8,7 +8,8 @@ Alcoholic drink typically made from grapes through the fermentation process. [Wi
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -17,18 +18,14 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[cider](../ingredients/cider.md)**: 3 of our 11 recipes with wine have it, 165.2 times as often as by chance
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 11 recipes with wine have it, 82.6 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 3 of our 11 recipes with wine have it, 48.2 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 3 of our 11 recipes with wine have it, 13.6 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 11 recipes with wine have it, 11.8 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 11 recipes with wine have it, 11.3 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 11 recipes with wine have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 11 recipes with wine have it, 7.9 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 11 recipes with wine have it, 7.4 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 11 recipes with wine have it, 6.7 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 5 of our 11 recipes with wine have it, 2.3 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 11 recipes with wine have it, 1.5 times as often as by chance
+- **[cider](../ingredients/cider.md)**: 3 of our 9 recipes with wine have it, 201.9 times as often as by chance
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 9 recipes with wine have it, 100.9 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 3 of our 9 recipes with wine have it, 64.2 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 9 recipes with wine have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 9 recipes with wine have it, 9.7 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 9 recipes with wine have it, 8.2 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 9 recipes with wine have it, 1.9 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 3 of our 9 recipes with wine have it, 1.7 times as often as by chance
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[sambal](../ingredients/sambal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -46,7 +43,7 @@ Wine (average) (as-sold; same food).
 | Carbohydrate | 0.96 g |
 | Sugars | 0.83 g |
 | Fibre | below 0.61 g |
-| Salt | below 0.0056 g |
+| Salt | 0.0056 g (calculated) |
 | Calcium | 7.71 mg |
 | Iron | 0.47 mg |
 | Magnesium | 9.22 mg |
@@ -71,7 +68,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica topic/wine](https://www.britannica.com/topic/wine)
 
-## Recipes (11)
+## Recipes (9)
 
 - [Egg Noodles I](../../catalogue/recipes/e/egg-noodles-i.md)
 - [Soy Sauce Chicken](../../catalogue/recipes/s/soy-sauce-chicken.md)

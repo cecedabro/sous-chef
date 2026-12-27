@@ -8,7 +8,8 @@ Species of flowering plant. Latin: *Origanum vulgare*. [Wikipedia](https://en.wi
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -16,11 +17,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[tomato juice](../ingredients/tomato-juice.md)**: 3 of our 122 recipes with oregano have it, 13.0 times as often as by chance
 - **[marjoram](../ingredients/marjoram.md)**: 9 of our 122 recipes with oregano have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[feta](../ingredients/feta.md)**: 7 of our 122 recipes with oregano have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[olive](../ingredients/olive.md)**: 4 of our 122 recipes with oregano have it, 9.9 times as often as by chance
+- **[olive](../ingredients/olive.md)**: 4 of our 122 recipes with oregano have it, 10.7 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 32 of our 122 recipes with oregano have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
 - **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: 5 of our 122 recipes with oregano have it, 9.7 times as often as by chance
+- **[tomato purée](../ingredients/tomato-puree.md)**: 7 of our 122 recipes with oregano have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 4 of our 122 recipes with oregano have it, 8.7 times as often as by chance
-- **[tomato purée](../ingredients/tomato-puree.md)**: 6 of our 122 recipes with oregano have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[tabasco](../ingredients/tabasco.md)**: 4 of our 122 recipes with oregano have it, 8.2 times as often as by chance
 - **[savory](../ingredients/savory.md)**: 4 of our 122 recipes with oregano have it, 8.2 times as often as by chance
 - **[mozzarella](../ingredients/mozzarella.md)**: 12 of our 122 recipes with oregano have it, 7.3 times as often as by chance
@@ -64,7 +65,7 @@ Oregano, fresh (raw; same food).
 | Saturated fat | 0.23 g |
 | Sugars | 0.8 g |
 | Fibre | 8.6 g |
-| Salt | below 0.0125 g |
+| Salt | 0.0125 g (calculated) |
 | Calcium | 323 mg |
 | Iron | 7.43 mg |
 | Magnesium | 55 mg |
@@ -102,7 +103,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Greek Chicken Wrap](../../catalogue/recipes/g/greek-chicken-wrap.md)
 - [Spaghetti Sauce](../../catalogue/recipes/s/spaghetti-sauce.md)
 - [Bean-Semolina Burger](../../catalogue/recipes/b/bean-semolina-burger.md)
-- [Souvlaki](../../catalogue/recipes/nl/souvlaki.md)
+- [Sirene po Shopski (Bulgarian Cheese and Tomatoes)](../../catalogue/recipes/s/sirene-po-shopski-bulgarian-cheese-and-tomatoes.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

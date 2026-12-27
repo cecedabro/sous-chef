@@ -27,8 +27,6 @@ Aloo tikki is een kruidige snack uit India, met als basisingrediënten aardappel
 - 1 eetlepel (gehakte) peterselie
 - 2 eetlepels olie om de tikki's in te bakken
 - snijplank en koksmes
-- pan om in te bakken
-- pan om in te koken
 - (houten) spatel
 
 ## Procedure

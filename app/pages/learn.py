@@ -77,7 +77,8 @@ def add(app, c):
         words, group = key(q[:80]), group if group in FACE else ''
         if not (words or kind or group):
             today = random.Random(dt.date.today().toordinal())
-            return c.show(request, 'learn', q='', groups=FACE, group_size=collections.Counter(k.group.values()), kinds=KINDS, today=today.choice(famous) if famous else None,
+            told = [i for i in famous if (x := k.identity(i)) and x.description]                # the card needs something to say
+            return c.show(request, 'learn', q='', groups=FACE, group_size=collections.Counter(k.group.values()), kinds=KINDS, today=today.choice(told) if told else None,
                           sizes={'ingredients': len(k.names), 'mixes': len(c.mixes), 'cuisines': len(k.cuisines), 'methods': len(c.methods.all), 'wild': len(book.wild), 'articles': len(articles)})
         found = {x: find(x, words, group if x == 'ingredients' else '') for x in KINDS} if words else {}
         if kind not in KINDS:

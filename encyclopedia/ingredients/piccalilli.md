@@ -22,7 +22,7 @@ Piccalilli (as-sold; same food).
 | Saturated fat | 0.1 g |
 | Carbohydrate | 17.6 g |
 | Sugars | 14.8 g |
-| Salt | below 1.85 g |
+| Salt | 1.85 g (calculated) |
 | Calcium | 16 mg |
 | Iron | 0.6 mg |
 | Magnesium | 6 mg |

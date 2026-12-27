@@ -8,7 +8,8 @@ Herb from Trigonella foenum-graecum. [Wikidata Q104054829](https://www.wikidata.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -56,7 +57,7 @@ Fenugreek leaves, raw (raw; same food).
 | Protein | 4.6 g |
 | Fat | 0.2 g |
 | Carbohydrate | 4.8 g |
-| Salt | below 0.19 g |
+| Salt | 0.19 g (calculated) |
 | Calcium | 140 mg |
 | Iron | 8.8 mg |
 | Magnesium | 59 mg |

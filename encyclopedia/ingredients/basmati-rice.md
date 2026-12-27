@@ -12,7 +12,8 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -22,7 +23,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[chile powder](../ingredients/chile-powder.md)**: 5 of our 19 recipes with basmati rice have it, 13.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[ghee](../ingredients/ghee.md)**: 3 of our 19 recipes with basmati rice have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[cardamom](../ingredients/cardamom.md)**: 3 of our 19 recipes with basmati rice have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 19 recipes with basmati rice have it, 8.3 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 19 recipes with basmati rice have it, 8.4 times as often as by chance
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 19 recipes with basmati rice have it, 8.2 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 4 of our 19 recipes with basmati rice have it, 6.6 times as often as by chance
 - **[raisin](../ingredients/raisin.md)**: 3 of our 19 recipes with basmati rice have it, 6.3 times as often as by chance

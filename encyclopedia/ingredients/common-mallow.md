@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Malva sylvestris*. [Wikipedia](https://en.wikipedia.org/wiki/Malva_sylvestris) · [Nederlands](https://nl.wikipedia.org/wiki/Groot_kaasjeskruid) · [Wikidata Q156835](https://www.wikidata.org/wiki/Q156835)
+Latin: *Malva sylvestris*. [Wikipedia](https://en.wikipedia.org/wiki/Malva_sylvestris) · [Nederlands](https://nl.wikipedia.org/wiki/Groot_kaasjeskruid) · [Wikidata Q156835](https://www.wikidata.org/wiki/Q156835)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## In the wild
 

@@ -47,8 +47,5 @@ Koffie is een drank die gemaakt wordt van gemalen koffiebonen en heet water.
 
 ### Recepten met koffie
 
-1. category= KB-koffie
-1. mode=unordered
 1. order=ascending
 1. suppresserrors = true
-1. ordermethod = sortkey

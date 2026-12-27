@@ -21,7 +21,8 @@ Gado gado is oorspronkelijk een Indonesisch gerecht van rauwe groenten en pindas
 - 400 g spitskool
 - 200 g taugé
 - 4 eieren
-- 0,5 liter satésaus
+- 0
+- 5 liter satésaus
 - 350 g rijst
 - 1 zak kroepoek
 

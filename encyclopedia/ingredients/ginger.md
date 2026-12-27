@@ -12,22 +12,23 @@ tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[candlenut](../ingredients/candlenut.md)**: 3 of our 188 recipes with ginger have it, 16.9 times as often as by chance
-- **[galangal](../ingredients/galangal.md)**: 5 of our 188 recipes with ginger have it, 16.1 times as often as by chance
-- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: 3 of our 188 recipes with ginger have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[lemongrass](../ingredients/lemongrass.md)**: 10 of our 188 recipes with ginger have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[thai chili](../ingredients/thai-chili.md)**: 3 of our 188 recipes with ginger have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 5 of our 188 recipes with ginger have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[urad dal](../ingredients/urad-dal.md)**: 4 of our 188 recipes with ginger have it, 10.0 times as often as by chance
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 7 of our 188 recipes with ginger have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 4 of our 188 recipes with ginger have it, 9.0 times as often as by chance
-- **[chana dal](../ingredients/chana-dal.md)**: 3 of our 188 recipes with ginger have it, 8.5 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 12 of our 188 recipes with ginger have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[mirin](../ingredients/mirin.md)**: 4 of our 188 recipes with ginger have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[candlenut](../ingredients/candlenut.md)**: 3 of our 186 recipes with ginger have it, 17.1 times as often as by chance
+- **[galangal](../ingredients/galangal.md)**: 5 of our 186 recipes with ginger have it, 16.3 times as often as by chance
+- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: 3 of our 186 recipes with ginger have it, 13.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[lemongrass](../ingredients/lemongrass.md)**: 10 of our 186 recipes with ginger have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[thai chili](../ingredients/thai-chili.md)**: 3 of our 186 recipes with ginger have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 5 of our 186 recipes with ginger have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[urad dal](../ingredients/urad-dal.md)**: 4 of our 186 recipes with ginger have it, 10.1 times as often as by chance
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 7 of our 186 recipes with ginger have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 4 of our 186 recipes with ginger have it, 9.1 times as often as by chance
+- **[chana dal](../ingredients/chana-dal.md)**: 3 of our 186 recipes with ginger have it, 8.5 times as often as by chance
+- **[sesame oil](../ingredients/sesame-oil.md)**: 12 of our 186 recipes with ginger have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[mirin](../ingredients/mirin.md)**: 4 of our 186 recipes with ginger have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[fermented black bean](../ingredients/fermented-black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
@@ -47,7 +48,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [ginger](../ingredients/ginger.md): 19 recipes
 - [cilantro](../ingredients/cilantro.md) + [ginger](../ingredients/ginger.md) + [turmeric](../ingredients/turmeric.md): 18 recipes
 - [cilantro](../ingredients/cilantro.md) + [ginger](../ingredients/ginger.md) + [parsley](../ingredients/parsley.md): 15 recipes
-- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [ginger](../ingredients/ginger.md): 15 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [ginger](../ingredients/ginger.md): 14 recipes
 - [coriander seed](../ingredients/coriander-seed.md) + [ginger](../ingredients/ginger.md) + [turmeric](../ingredients/turmeric.md): 14 recipes
 
 ## In spice mixes and flavour bases
@@ -64,7 +65,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Ginger), CC
 
 - [chinese](../cuisines/chinese.md): in 14 of 35 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 15 of 39 recipes
-- [indonesian](../cuisines/indonesian.md): in 11 of 36 recipes
+- [indonesian](../cuisines/indonesian.md): in 9 of 36 recipes
 - [japanese](../cuisines/japanese.md): in 9 of 40 recipes
 - [indian](../cuisines/indian.md): in 32 of 186 recipes
 
@@ -112,7 +113,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/ginger](https://www.britannica.com/plant/ginger) · [GBIF 2757280](https://www.gbif.org/species/2757280) · [NCBI taxonomy 94328](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=94328) · [Plants For A Future Zingiber officinale](https://pfaf.org/user/Plant.aspx?LatinName=Zingiber%20officinale) · [World Flora Online wfo-0000617397](https://www.worldfloraonline.org/taxon/wfo-0000617397)
 
-## Recipes (188)
+## Recipes (186)
 
 - [Pig's Trotters and Ginger Vinegar Stew](../../catalogue/recipes/p/pig-s-trotters-and-ginger-vinegar-stew.md)
 - [Coconut Rice (Indonesian)](../../catalogue/recipes/c/coconut-rice-indonesian.md)

@@ -12,7 +12,8 @@ decilitre diced: about 36.3 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -34,16 +35,16 @@ Mushrooms, portabella, raw (raw; same food).
 | Protein | 2.11 g |
 | Fat | 0.35 g |
 | Saturated fat | 0.01 g |
-| Carbohydrate | below 2.57 g |
+| Carbohydrate | 2.57 g (calculated) |
 | Sugars | 2.5 g |
 | Fibre | 1.3 g |
-| Salt | below 0.0225 g |
+| Salt | 0.0225 g (calculated) |
 | Calcium | 3 mg |
 | Iron | 0.31 mg |
 | Potassium | 364 mg |
 | Zinc | 0.53 mg |
 | Selenium | 18.6 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.059 mg |
 | Vitamin B2 (riboflavin) | 0.13 mg |
 | Vitamin B3 (niacin) | 4.494 mg |

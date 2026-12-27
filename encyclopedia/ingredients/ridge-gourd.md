@@ -18,7 +18,7 @@ Gourd, ridge, raw (raw; same food).
 | Saturated fat | trace |
 | Carbohydrate | 3.3 g |
 | Sugars | 3.1 g |
-| Salt | below 0.005 g |
+| Salt | 0.005 g (calculated) |
 | Calcium | 12 mg |
 | Iron | 0.3 mg |
 | Magnesium | 16 mg |

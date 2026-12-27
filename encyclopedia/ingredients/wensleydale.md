@@ -12,7 +12,8 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -31,7 +32,7 @@ Cheese, Wensleydale (as-sold; same food).
 | Carbohydrate | 0.1 g |
 | Sugars | 0.1 g |
 | Fibre | 0 g |
-| Salt | below 1.1 g |
+| Salt | 1.1 g (calculated) |
 | Calcium | 560 mg |
 | Iron | 0.3 mg |
 | Magnesium | 19 mg |

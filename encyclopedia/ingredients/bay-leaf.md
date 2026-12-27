@@ -12,22 +12,23 @@ decilitre crumbled: about 12.2 g ([USDA FoodData Central, SR Legacy 2018](../../
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[smoked haddock](../ingredients/smoked-haddock.md)**: 3 of our 186 recipes with bay leaf have it, 22.8 times as often as by chance
-- **[chicken carcass](../ingredients/chicken-carcass.md)**: 3 of our 186 recipes with bay leaf have it, 22.8 times as often as by chance
-- **[pearl onion](../ingredients/pearl-onion.md)**: 3 of our 186 recipes with bay leaf have it, 17.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[celeriac](../ingredients/celeriac.md)**: 7 of our 186 recipes with bay leaf have it, 14.5 times as often as by chance
-- **[mexican oregano](../ingredients/mexican-oregano.md)**: 3 of our 186 recipes with bay leaf have it, 11.4 times as often as by chance
-- **[stewing beef](../ingredients/stewing-beef.md)**: 5 of our 186 recipes with bay leaf have it, 10.4 times as often as by chance
-- **[juniper berry](../ingredients/juniper-berry.md)**: 3 of our 186 recipes with bay leaf have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[white bean](../ingredients/white-bean.md)**: 7 of our 186 recipes with bay leaf have it, 8.9 times as often as by chance
-- **[fennel seed](../ingredients/fennel-seed.md)**: 4 of our 186 recipes with bay leaf have it, 8.3 times as often as by chance
-- **[savory](../ingredients/savory.md)**: 6 of our 186 recipes with bay leaf have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[scallop](../ingredients/scallop.md)**: 3 of our 186 recipes with bay leaf have it, 7.6 times as often as by chance
-- **[crab](../ingredients/crab.md)**: 4 of our 186 recipes with bay leaf have it, 7.0 times as often as by chance
+- **[smoked haddock](../ingredients/smoked-haddock.md)**: 3 of our 187 recipes with bay leaf have it, 22.7 times as often as by chance
+- **[chicken carcass](../ingredients/chicken-carcass.md)**: 3 of our 187 recipes with bay leaf have it, 22.7 times as often as by chance
+- **[pearl onion](../ingredients/pearl-onion.md)**: 3 of our 187 recipes with bay leaf have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[celeriac](../ingredients/celeriac.md)**: 7 of our 187 recipes with bay leaf have it, 14.4 times as often as by chance
+- **[stewing beef](../ingredients/stewing-beef.md)**: 7 of our 187 recipes with bay leaf have it, 12.2 times as often as by chance
+- **[mexican oregano](../ingredients/mexican-oregano.md)**: 3 of our 187 recipes with bay leaf have it, 11.3 times as often as by chance
+- **[juniper berry](../ingredients/juniper-berry.md)**: 3 of our 187 recipes with bay leaf have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[white bean](../ingredients/white-bean.md)**: 7 of our 187 recipes with bay leaf have it, 8.8 times as often as by chance
+- **[fennel seed](../ingredients/fennel-seed.md)**: 4 of our 187 recipes with bay leaf have it, 8.2 times as often as by chance
+- **[savory](../ingredients/savory.md)**: 6 of our 187 recipes with bay leaf have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[scallop](../ingredients/scallop.md)**: 3 of our 187 recipes with bay leaf have it, 7.6 times as often as by chance
+- **[tomato purée](../ingredients/tomato-puree.md)**: 8 of our 187 recipes with bay leaf have it, 7.0 times as often as by chance
 - **[grana padano](../ingredients/grana-padano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[split pea](../ingredients/split-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
@@ -63,7 +64,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bay_Leaf), 
 
 - [spanish](../cuisines/spanish.md): in 7 of 34 recipes
 - [dutch](../cuisines/dutch.md): in 10 of 50 recipes
-- [french](../cuisines/french.md): in 12 of 94 recipes
+- [french](../cuisines/french.md): in 13 of 94 recipes
 - [greek](../cuisines/greek.md): in 3 of 30 recipes
 - [italian](../cuisines/italian.md): in 12 of 163 recipes
 
@@ -77,9 +78,9 @@ Spices, bay leaf (as-sold; same food).
 | Protein | 7.61 g |
 | Fat | 8.36 g |
 | Saturated fat | 2.28 g |
-| Carbohydrate | below 48.67 g |
+| Carbohydrate | 48.67 g (calculated) |
 | Fibre | 26.3 g |
-| Salt | below 0.0575 g |
+| Salt | 0.0575 g (calculated) |
 | Calcium | 834 mg |
 | Iron | 43 mg |
 | Magnesium | 120 mg |
@@ -107,7 +108,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/bay-leaf](https://www.britannica.com/topic/bay-leaf)
 
-## Recipes (186)
+## Recipes (187)
 
 - [Beer-can Chicken](../../catalogue/recipes/b/beer-can-chicken.md)
 - [Adobo Chicken (Philippine)](../../catalogue/recipes/a/adobo-chicken-philippine.md)

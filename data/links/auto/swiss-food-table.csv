@@ -187,7 +187,6 @@ mixed-fruit,cooked,1124,"Fruits (average), cooked (without addition of sugar)"
 mixed-fruit,dried,1120,"Fruit (average), dried"
 mixed-fruit,raw,1123,"Fruits, raw (average)"
 mixed-meat,dried,709,"Dried meat (Hobel-, Bündner-, Walliser-, Tessiner- dried meat)"
-mixed-meat,raw,1111,"Meat (average excluding offal), raw"
 mixed-minced-meat,raw,1105,"Minced meat (average of beef, veal, pork, chicken), raw"
 mixed-vegetables,cooked,14193,"Vegetables (average), boiled (without addition of salt and fat)"
 molasses,as-sold,732,Molasses
@@ -261,6 +260,7 @@ raclette,as-sold,532,Raclette cheese
 radish,raw,361,"Radish, raw"
 rapeseed-oil,as-sold,600,Rapeseed oil
 raspberry,raw,390,"Raspberry, raw"
+raw-meat,raw,1111,"Meat (average excluding offal), raw"
 red-bell-pepper,cooked,1018,"Bell pepper, red, stewed (without addition of fat and salt)"
 red-bell-pepper,raw,360,"Bell pepper, red, raw"
 red-cabbage,cooked,1022,"Red cabbage, stewed (without addition of fat and salt)"

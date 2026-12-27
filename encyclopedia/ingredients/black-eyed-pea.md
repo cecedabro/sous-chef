@@ -12,7 +12,8 @@ decilitre: about 75 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -35,7 +36,7 @@ Cowpeas are available fresh, dried, or canned. Fresh cowpeas can be stored in th
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cowpea), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 The fresh cowpeas are harvested from summer to mid-fall, which is when they will be available to purchase. When dried or canned, they are typically available year-round.
 

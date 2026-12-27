@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Plantago maritima*. [Wikipedia](https://en.wikipedia.org/wiki/Plantago_maritima) · [Nederlands](https://nl.wikipedia.org/wiki/Zeeweegbree) · [Wikidata Q21126](https://www.wikidata.org/wiki/Q21126)
+Latin: *Plantago maritima*. [Wikipedia](https://en.wikipedia.org/wiki/Plantago_maritima) · [Nederlands](https://nl.wikipedia.org/wiki/Zeeweegbree) · [Wikidata Q21126](https://www.wikidata.org/wiki/Q21126)
 
 ## In the wild
 

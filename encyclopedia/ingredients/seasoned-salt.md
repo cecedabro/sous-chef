@@ -8,7 +8,8 @@ Blend of table salt, herbs, spices, etc.. [Wikipedia](https://en.wikipedia.org/w
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -19,7 +20,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - **[onion powder](../ingredients/onion-powder.md)**: 3 of our 25 recipes with seasoned salt have it, 19.6 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 4 of our 25 recipes with seasoned salt have it, 6.7 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 25 recipes with seasoned salt have it, 6.0 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 3 of our 25 recipes with seasoned salt have it, 3.0 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 3 of our 25 recipes with seasoned salt have it, 2.9 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 4 of our 25 recipes with seasoned salt have it, 1.8 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 7 of our 25 recipes with seasoned salt have it, 1.6 times as often as by chance
 - **[rice milk](../ingredients/rice-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

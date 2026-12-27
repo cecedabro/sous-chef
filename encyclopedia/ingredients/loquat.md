@@ -22,7 +22,7 @@ Loquats, flesh only, raw (raw; same food).
 | Saturated fat | trace |
 | Carbohydrate | 6.3 g |
 | Sugars | 6.3 g |
-| Salt | below 0.0025 g |
+| Salt | 0.0025 g (calculated) |
 | Calcium | 20 mg |
 | Iron | 0.4 mg |
 | Magnesium | 10 mg |

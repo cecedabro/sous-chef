@@ -8,7 +8,8 @@ Subspecies of plant. Latin: *Raphanus sativus subsp. acanthiformis*. [Wikipedia]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -47,7 +48,7 @@ Radish, white/mooli, raw (raw; same food).
 | Saturated fat | trace |
 | Carbohydrate | 2.9 g |
 | Sugars | 2.9 g |
-| Salt | below 0.0675 g |
+| Salt | 0.0675 g (calculated) |
 | Calcium | 30 mg |
 | Iron | 0.4 mg |
 | Magnesium | 15 mg |

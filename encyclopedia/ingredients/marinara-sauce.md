@@ -14,7 +14,7 @@ Tomato sauce with herbs. [Wikipedia](https://en.wikipedia.org/wiki/Marinara_sauc
 
 - **[spaghetti](../ingredients/spaghetti.md)**: 4 of our 13 recipes with marinara sauce have it, 46.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[mozzarella](../ingredients/mozzarella.md)**: 5 of our 13 recipes with marinara sauce have it, 28.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[parmesan](../ingredients/parmesan.md)**: 6 of our 13 recipes with marinara sauce have it, 18.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[parmesan](../ingredients/parmesan.md)**: 6 of our 13 recipes with marinara sauce have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 13 recipes with marinara sauce have it, 11.1 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 5 of our 13 recipes with marinara sauce have it, 2.1 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 4 of our 13 recipes with marinara sauce have it, 1.6 times as often as by chance
@@ -46,17 +46,17 @@ Sauce, pasta, spaghetti/marinara, ready-to-serve (as-sold; same food).
 | Protein | 1.39 g |
 | Fat | 1.61 g |
 | Saturated fat | 0.218 g |
-| Carbohydrate | below 5.63 g |
+| Carbohydrate | 5.63 g (calculated) |
 | Sugars | 4.91 g |
 | Fibre | 1.8 g |
-| Salt | below 1.0925 g |
+| Salt | 1.0925 g (calculated) |
 | Calcium | 26 mg |
 | Iron | 0.73 mg |
 | Magnesium | 18 mg |
 | Potassium | 320 mg |
 | Zinc | 0.2 mg |
 | Selenium | 1.4 µg |
-| Vitamin A | below 61.7 µg |
+| Vitamin A | 61.7 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.024 mg |
 | Vitamin B2 (riboflavin) | 0.061 mg |
 | Vitamin B3 (niacin) | 3.917 mg |

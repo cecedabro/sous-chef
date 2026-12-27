@@ -18,7 +18,7 @@ Counted in our own 30 open recipes, so this shows what those cooks do, not a who
 
 - [phyllo dough](../ingredients/phyllo-dough.md): in 3 recipes, 53 times as often as in all recipes
 - [feta](../ingredients/feta.md): in 6 recipes, 40 times as often as in all recipes
-- [olive](../ingredients/olive.md): in 3 recipes, 30 times as often as in all recipes
+- [olive](../ingredients/olive.md): in 3 recipes, 33 times as often as in all recipes
 - [walnut](../ingredients/walnut.md): in 3 recipes, 7 times as often as in all recipes
 - [cucumber](../ingredients/cucumber.md): in 3 recipes, 6 times as often as in all recipes
 - [olive oil](../ingredients/olive-oil.md): in 21 recipes, 5 times as often as in all recipes

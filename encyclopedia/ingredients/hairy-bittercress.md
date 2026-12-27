@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Cardamine hirsuta*. [Wikipedia](https://en.wikipedia.org/wiki/Cardamine_hirsuta) · [Nederlands](https://nl.wikipedia.org/wiki/Kleine_veldkers) · [Wikidata Q157926](https://www.wikidata.org/wiki/Q157926)
+Latin: *Cardamine hirsuta*. [Wikipedia](https://en.wikipedia.org/wiki/Cardamine_hirsuta) · [Nederlands](https://nl.wikipedia.org/wiki/Kleine_veldkers) · [Wikidata Q157926](https://www.wikidata.org/wiki/Q157926)
 
 ## In the wild
 

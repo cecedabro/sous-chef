@@ -21,7 +21,7 @@ Counted in our own 68 open recipes, so this shows what those cooks do, not a who
 - [tequila](../ingredients/tequila.md): in 5 recipes, 28 times as often as in all recipes
 - [brown bean](../ingredients/brown-bean.md): in 4 recipes, 25 times as often as in all recipes
 - [serrano chili](../ingredients/serrano-chili.md): in 3 recipes, 21 times as often as in all recipes
-- [avocado](../ingredients/avocado.md): in 7 recipes, 18 times as often as in all recipes
+- [avocado](../ingredients/avocado.md): in 6 recipes, 16 times as often as in all recipes
 - [cooking spray](../ingredients/cooking-spray.md): in 3 recipes, 12 times as often as in all recipes
 - [monterey jack](../ingredients/monterey-jack.md): in 4 recipes, 10 times as often as in all recipes
 - [black bean](../ingredients/black-bean.md): in 4 recipes, 10 times as often as in all recipes

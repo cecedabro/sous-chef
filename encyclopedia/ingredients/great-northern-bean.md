@@ -34,17 +34,17 @@ Beans, great northern, mature seeds, raw (Includes foods for USDA's Food Distrib
 | Protein | 21.86 g |
 | Fat | 1.14 g |
 | Saturated fat | 0.356 g |
-| Carbohydrate | below 42.17 g |
+| Carbohydrate | 42.17 g (calculated) |
 | Sugars | 2.26 g |
 | Fibre | 20.2 g |
-| Salt | below 0.035 g |
+| Salt | 0.035 g (calculated) |
 | Calcium | 175 mg |
 | Iron | 5.47 mg |
 | Magnesium | 189 mg |
 | Potassium | 1387 mg |
 | Zinc | 2.31 mg |
 | Selenium | 12.9 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.653 mg |
 | Vitamin B2 (riboflavin) | 0.237 mg |
 | Vitamin B3 (niacin) | 1.955 mg |

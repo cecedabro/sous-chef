@@ -12,22 +12,23 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 19 recipes with long grain rice have it, 11.2 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 19 recipes with long grain rice have it, 9.8 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 6 of our 19 recipes with long grain rice have it, 9.4 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 19 recipes with long grain rice have it, 8.0 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 19 recipes with long grain rice have it, 7.0 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 5 of our 19 recipes with long grain rice have it, 6.7 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 4 of our 19 recipes with long grain rice have it, 6.6 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 4 of our 19 recipes with long grain rice have it, 6.0 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 19 recipes with long grain rice have it, 5.7 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 7 of our 19 recipes with long grain rice have it, 4.5 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 4 of our 19 recipes with long grain rice have it, 3.9 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 3 of our 19 recipes with long grain rice have it, 3.9 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 21 recipes with long grain rice have it, 10.1 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 21 recipes with long grain rice have it, 9.0 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 21 recipes with long grain rice have it, 8.8 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 6 of our 21 recipes with long grain rice have it, 8.5 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 21 recipes with long grain rice have it, 6.1 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 5 of our 21 recipes with long grain rice have it, 6.1 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 4 of our 21 recipes with long grain rice have it, 5.9 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 4 of our 21 recipes with long grain rice have it, 5.5 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 21 recipes with long grain rice have it, 5.1 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 8 of our 21 recipes with long grain rice have it, 4.6 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 21 recipes with long grain rice have it, 4.3 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 4 of our 21 recipes with long grain rice have it, 3.5 times as often as by chance
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[grape leaf](../ingredients/grape-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -73,7 +74,7 @@ Rice, white, long-grain, uncooked (raw; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.212. A nutrient that is not listed is not known.
 
-## Recipes (19)
+## Recipes (21)
 
 - [Chicken Bog (Grand Strand)](../../catalogue/recipes/c/chicken-bog-grand-strand.md)
 - [Chicken Bog II](../../catalogue/recipes/c/chicken-bog-ii.md)

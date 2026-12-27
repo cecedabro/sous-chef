@@ -8,7 +8,8 @@ decilitre: about 16.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -20,17 +21,17 @@ Beet greens, raw (raw; same food).
 | Protein | 2.2 g |
 | Fat | 0.13 g |
 | Saturated fat | 0.02 g |
-| Carbohydrate | below 0.63 g |
+| Carbohydrate | 0.63 g (calculated) |
 | Sugars | 0.5 g |
 | Fibre | 3.7 g |
-| Salt | below 0.565 g |
+| Salt | 0.565 g (calculated) |
 | Calcium | 117 mg |
 | Iron | 2.57 mg |
 | Magnesium | 70 mg |
 | Potassium | 762 mg |
 | Zinc | 0.38 mg |
 | Selenium | 0.9 µg |
-| Vitamin A | below 632.6 µg |
+| Vitamin A | 632.6 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.1 mg |
 | Vitamin B2 (riboflavin) | 0.22 mg |
 | Vitamin B3 (niacin) | 0.4 mg |

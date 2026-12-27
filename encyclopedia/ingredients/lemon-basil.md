@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Ocimum africanum*. [Wikipedia](https://en.wikipedia.org/wiki/Lemon_basil) · [Nederlands](https://nl.wikipedia.org/wiki/Citroenbasilicum) · [Wikidata Q15347492](https://www.wikidata.org/wiki/Q15347492)
+Latin: *Ocimum africanum*. [Wikipedia](https://en.wikipedia.org/wiki/Lemon_basil) · [Nederlands](https://nl.wikipedia.org/wiki/Citroenbasilicum) · [Wikidata Q15347492](https://www.wikidata.org/wiki/Q15347492)
 
 ## What it weighs
 

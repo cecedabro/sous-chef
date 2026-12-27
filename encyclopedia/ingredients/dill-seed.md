@@ -12,7 +12,8 @@ decilitre: about 42.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -38,9 +39,9 @@ Spices, dill seed (as-sold; same food).
 | Protein | 15.98 g |
 | Fat | 14.54 g |
 | Saturated fat | 0.73 g |
-| Carbohydrate | below 34.07 g |
+| Carbohydrate | 34.07 g (calculated) |
 | Fibre | 21.1 g |
-| Salt | below 0.05 g |
+| Salt | 0.05 g (calculated) |
 | Calcium | 1516 mg |
 | Iron | 16.33 mg |
 | Magnesium | 256 mg |

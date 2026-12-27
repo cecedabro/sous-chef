@@ -12,7 +12,8 @@ decilitre: about 50.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -28,17 +29,17 @@ Cheese, mexican, queso cotija (as-sold; same food).
 | Protein | 20 g |
 | Fat | 30 g |
 | Saturated fat | 17.5 g |
-| Carbohydrate | below 3.97 g |
+| Carbohydrate | 3.97 g (calculated) |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 3.5 g |
+| Salt | 3.5 g (calculated) |
 | Calcium | 800 mg |
 | Iron | 0 mg |
 | Magnesium | 38 mg |
 | Potassium | 125 mg |
 | Zinc | 3.87 mg |
 | Selenium | 17.7 µg |
-| Vitamin A | below 235.2 µg |
+| Vitamin A | 235.2 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.029 mg |
 | Vitamin B2 (riboflavin) | 0.486 mg |
 | Vitamin B3 (niacin) | 0.114 mg |

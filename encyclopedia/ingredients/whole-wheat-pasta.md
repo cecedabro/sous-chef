@@ -25,10 +25,10 @@ Pasta, whole-wheat, dry (Includes foods for USDA's Food Distribution Program) (d
 | Protein | 13.87 g |
 | Fat | 2.93 g |
 | Saturated fat | 0.428 g |
-| Carbohydrate | below 64.17 g |
+| Carbohydrate | 64.17 g (calculated) |
 | Sugars | 2.74 g |
 | Fibre | 9.2 g |
-| Salt | below 0.015 g |
+| Salt | 0.015 g (calculated) |
 | Calcium | 29 mg |
 | Iron | 3.62 mg |
 | Magnesium | 128 mg |

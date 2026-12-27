@@ -19,7 +19,7 @@ Energy drink, carbonated (as-sold; same food).
 | Carbohydrate | 11.1 g |
 | Sugars | 11.1 g |
 | Fibre | 0 g |
-| Salt | below 0.15 g |
+| Salt | 0.15 g (calculated) |
 | Vitamin D | 0 µg |
 | Vitamin E | 0 mg |
 

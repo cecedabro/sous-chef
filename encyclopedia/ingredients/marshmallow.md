@@ -94,7 +94,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Marshmallow Rice Squares II](../../catalogue/recipes/m/marshmallow-rice-squares-ii.md)
 - [Rocky Road Confectionery II](../../catalogue/recipes/r/rocky-road-confectionery-ii.md)
 - [Hot Chocolate with Cayenne](../../catalogue/recipes/h/hot-chocolate-with-cayenne.md)
-- [Chocoladefondue](../../catalogue/recipes/nl/chocoladefondue.md)
+- [Barbecuespies](../../catalogue/recipes/nl/barbecuespies.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

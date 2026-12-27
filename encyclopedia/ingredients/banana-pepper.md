@@ -12,7 +12,8 @@ decilitre: about 52.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -28,17 +29,17 @@ Pepper, banana, raw (raw; same food).
 | Protein | 1.66 g |
 | Fat | 0.45 g |
 | Saturated fat | 0.048 g |
-| Carbohydrate | below 1.95 g |
+| Carbohydrate | 1.95 g (calculated) |
 | Sugars | 1.95 g |
 | Fibre | 3.4 g |
-| Salt | below 0.0325 g |
+| Salt | 0.0325 g (calculated) |
 | Calcium | 14 mg |
 | Iron | 0.46 mg |
 | Magnesium | 17 mg |
 | Potassium | 256 mg |
 | Zinc | 0.25 mg |
 | Selenium | 0.3 µg |
-| Vitamin A | below 33.9 µg |
+| Vitamin A | 33.9 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.081 mg |
 | Vitamin B2 (riboflavin) | 0.054 mg |
 | Vitamin B3 (niacin) | 1.242 mg |

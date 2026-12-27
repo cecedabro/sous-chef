@@ -7,7 +7,7 @@ license: "CC BY-SA 4.0"
 cuisines: ["italian"]
 category: "Potato recipes"
 servings: "4 personen"
-time: "01:30"
+time: "90 minutes"
 quality: "A"
 ---
 

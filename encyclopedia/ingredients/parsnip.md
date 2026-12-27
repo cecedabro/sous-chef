@@ -12,7 +12,8 @@ piece: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -86,8 +87,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## Recipes (10)
 
 - [Hutspot met pastinaak](../../catalogue/recipes/nl/hutspot-met-pastinaak.md)
-- [Pastinaak gestoofd in pompoen](../../catalogue/recipes/nl/pastinaak-gestoofd-in-pompoen.md)
 - [Apple Parsnip Soup](../../catalogue/recipes/a/apple-parsnip-soup.md)
+- [Pastinaak gestoofd in pompoen](../../catalogue/recipes/nl/pastinaak-gestoofd-in-pompoen.md)
 - [Common Sauce (Hartshorne)](../../catalogue/recipes/c/common-sauce-hartshorne.md)
 - [Green Bean Casserole (Vegan)](../../catalogue/recipes/g/green-bean-casserole-vegan.md)
 - [Chicken Stock](../../catalogue/recipes/c/chicken-stock.md)

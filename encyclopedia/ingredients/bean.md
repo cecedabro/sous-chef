@@ -12,7 +12,8 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -20,18 +21,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[pork](../ingredients/pork.md)**: 4 of our 30 recipes with bean have it, 13.5 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 6 of our 30 recipes with bean have it, 11.8 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 30 recipes with bean have it, 10.6 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 30 recipes with bean have it, 7.4 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 15 of our 30 recipes with bean have it, 5.7 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 4 of our 30 recipes with bean have it, 5.6 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 30 recipes with bean have it, 5.0 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 8 of our 30 recipes with bean have it, 4.7 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 30 recipes with bean have it, 4.3 times as often as by chance
-- **[bacon](../ingredients/bacon.md)**: 3 of our 30 recipes with bean have it, 4.2 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 5 of our 30 recipes with bean have it, 3.9 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 30 recipes with bean have it, 3.8 times as often as by chance
+- **[pork](../ingredients/pork.md)**: 4 of our 29 recipes with bean have it, 13.9 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 6 of our 29 recipes with bean have it, 12.2 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 29 recipes with bean have it, 11.0 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 29 recipes with bean have it, 7.6 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 15 of our 29 recipes with bean have it, 5.9 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 4 of our 29 recipes with bean have it, 5.8 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 29 recipes with bean have it, 4.9 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 29 recipes with bean have it, 4.5 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 3 of our 29 recipes with bean have it, 4.4 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 7 of our 29 recipes with bean have it, 4.3 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 5 of our 29 recipes with bean have it, 4.1 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 29 recipes with bean have it, 3.9 times as often as by chance
 - **[ham hock](../ingredients/ham-hock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[salt pork](../ingredients/salt-pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 
@@ -77,7 +78,7 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/pulse-seed](https://www.britannica.com/topic/pulse-seed)
 
-## Recipes (30)
+## Recipes (29)
 
 - [Soaking Beans](../../catalogue/recipes/s/soaking-beans.md)
 - [Rice an' Peas](../../catalogue/recipes/r/rice-an-peas.md)

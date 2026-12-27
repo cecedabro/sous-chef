@@ -8,7 +8,8 @@ Cut of lamb cut perpendicularly to the spine. [Wikipedia](https://en.wikipedia.o
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -35,7 +36,7 @@ Lamb, rack of, raw, lean and fat (raw; same food).
 | Saturated fat | 11.5 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Salt | below 0.1525 g |
+| Salt | 0.1525 g (calculated) |
 | Calcium | 12 mg |
 | Iron | 1 mg |
 | Magnesium | 18 mg |

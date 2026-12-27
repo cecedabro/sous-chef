@@ -26,4 +26,6 @@
 <div class="tonight">{% for p in picks %}{% call dish(p.id, p.title) %}<p class="kind">{{ p.kind }}</p><p class="first">{{ p.because }}.</p>
 <p class="soft">{% if p.hit.missing %}Missing: {{ p.hit.missing[:3]|join(', ') }}{{ ' and ' ~ (p.hit.missing|length - 3) ~ ' more' if p.hit.missing|length > 3 }}{% else %}You have what we recognise{% endif %}{% if p.kind != 'Quick' %} · about {{ (p.minutes / 5)|round|int * 5 or 5 }} min{{ ' (our estimate)' if p.guess }}{% endif %}</p>
 {% if p.lesson %}<p class="soft learnt">You learn: <b>{{ p.lesson[2].title }}</b></p>{% endif %}{% endcall %}{% endfor %}</div>
+<div class="row"><form method="post" action="/others"><input type="hidden" name="back" value="{{ here }}">{% for p in picks %}<input type="hidden" name="dish" value="{{ p.id }}">{% endfor %}<button>Three others</button></form>
+<details class="never"><summary class="soft">Never show me one of these</summary>{% for p in picks %}<form method="post" action="/others"><input type="hidden" name="back" value="{{ here }}"><button class="plain" name="never" value="{{ p.id }}">{{ p.title }}</button></form>{% endfor %}</details></div>
 {% endmacro %}

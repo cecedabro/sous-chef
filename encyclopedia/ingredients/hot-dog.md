@@ -4,7 +4,8 @@
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -47,17 +48,17 @@ Frankfurter, beef, heated (as-sold; same food).
 | Protein | 11.69 g |
 | Fat | 29.36 g |
 | Saturated fat | 11.593 g |
-| Carbohydrate | below 2.66 g |
+| Carbohydrate | 2.66 g (calculated) |
 | Sugars | 1.27 g |
 | Fibre | 0 g |
-| Salt | below 2.13 g |
+| Salt | 2.13 g (calculated) |
 | Calcium | 11 mg |
 | Iron | 1.22 mg |
 | Magnesium | 9 mg |
 | Potassium | 252 mg |
 | Zinc | 2.17 mg |
 | Selenium | 10.8 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.017 mg |
 | Vitamin B2 (riboflavin) | 0.05 mg |
 | Vitamin B3 (niacin) | 1.827 mg |

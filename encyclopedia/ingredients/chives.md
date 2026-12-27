@@ -12,17 +12,18 @@ tablespoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[leek](../ingredients/leek.md)**: 3 of our 30 recipes with chives have it, 6.3 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 3 of our 30 recipes with chives have it, 5.1 times as often as by chance
 - **[sour cream](../ingredients/sour-cream.md)**: 3 of our 30 recipes with chives have it, 5.0 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 3 of our 30 recipes with chives have it, 5.0 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 12 of our 30 recipes with chives have it, 4.9 times as often as by chance
 - **[bacon](../ingredients/bacon.md)**: 3 of our 30 recipes with chives have it, 4.2 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 5 of our 30 recipes with chives have it, 4.1 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 3 of our 30 recipes with chives have it, 2.8 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 30 recipes with chives have it, 2.9 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 30 recipes with chives have it, 2.5 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 5 of our 30 recipes with chives have it, 2.5 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 4 of our 30 recipes with chives have it, 2.2 times as often as by chance

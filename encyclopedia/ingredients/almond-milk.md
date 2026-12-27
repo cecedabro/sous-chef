@@ -39,17 +39,17 @@ Beverages, almond milk, unsweetened, shelf stable (as-sold; same food).
 | Protein | 0.4 g |
 | Fat | 0.96 g |
 | Saturated fat | 0.08 g |
-| Carbohydrate | below 1.11 g |
+| Carbohydrate | 1.11 g (calculated) |
 | Sugars | 0.81 g |
 | Fibre | 0.2 g |
-| Salt | below 0.18 g |
+| Salt | 0.18 g (calculated) |
 | Calcium | 184 mg |
 | Iron | 0.28 mg |
 | Magnesium | 6 mg |
 | Potassium | 67 mg |
 | Zinc | 0.06 mg |
 | Selenium | 0.1 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0.01 mg |
 | Vitamin B3 (niacin) | 0.07 mg |

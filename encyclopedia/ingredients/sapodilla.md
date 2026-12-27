@@ -8,7 +8,8 @@ Evergreen tree. Latin: *Manilkara zapota*. [Wikipedia](https://en.wikipedia.org/
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -20,9 +21,9 @@ Sapodilla, raw (raw; same food).
 | Protein | 0.44 g |
 | Fat | 1.1 g |
 | Saturated fat | 0.194 g |
-| Carbohydrate | below 14.66 g |
+| Carbohydrate | 14.66 g (calculated) |
 | Fibre | 5.3 g |
-| Salt | below 0.03 g |
+| Salt | 0.03 g (calculated) |
 | Calcium | 21 mg |
 | Iron | 0.8 mg |
 | Magnesium | 12 mg |

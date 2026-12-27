@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Trigonella foenum-graecum*. [Wikipedia](https://en.wikipedia.org/wiki/Fenugreek) · [Nederlands](https://nl.wikipedia.org/wiki/Fenegriek) · [Wikidata Q133205](https://www.wikidata.org/wiki/Q133205)
+Latin: *Trigonella foenum-graecum*. [Wikipedia](https://en.wikipedia.org/wiki/Fenugreek) · [Nederlands](https://nl.wikipedia.org/wiki/Fenegriek) · [Wikidata Q133205](https://www.wikidata.org/wiki/Q133205)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 75.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -25,7 +26,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[coriander seed](../ingredients/coriander-seed.md)**: 4 of our 15 recipes with fenugreek have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[cilantro](../ingredients/cilantro.md)**: 3 of our 15 recipes with fenugreek have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[cumin](../ingredients/cumin.md)**: 3 of our 15 recipes with fenugreek have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[tomato](../ingredients/tomato.md)**: 4 of our 15 recipes with fenugreek have it, 3.0 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 4 of our 15 recipes with fenugreek have it, 3.1 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 15 recipes with fenugreek have it, 2.2 times as often as by chance
 - **[nigella](../ingredients/nigella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
 - **[urad dal](../ingredients/urad-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
@@ -73,9 +74,9 @@ Spices, fenugreek seed (as-sold; same food).
 | Protein | 23 g |
 | Fat | 6.41 g |
 | Saturated fat | 1.46 g |
-| Carbohydrate | below 33.75 g |
+| Carbohydrate | 33.75 g (calculated) |
 | Fibre | 24.6 g |
-| Salt | below 0.1675 g |
+| Salt | 0.1675 g (calculated) |
 | Calcium | 176 mg |
 | Iron | 33.53 mg |
 | Magnesium | 191 mg |

@@ -15,7 +15,7 @@ Lamb, fat, average, raw (raw; same food).
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 0.09 g |
+| Salt | 0.09 g (calculated) |
 | Calcium | 9 mg |
 | Iron | 0.7 mg |
 | Magnesium | 9 mg |

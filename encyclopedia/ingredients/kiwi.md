@@ -12,7 +12,8 @@ slice: about 15 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -43,7 +44,7 @@ When selecting kiwis, look for firm fruits with no bruising or soft spots. Store
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Kiwifruit), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Kiwis are commercially cultivated largely in California and New Zealand, with opposite seasons.
 

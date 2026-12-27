@@ -4,7 +4,8 @@
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -17,7 +18,7 @@ Melon seeds (as-sold; same food).
 | Fat | 47.7 g |
 | Saturated fat | 12 g |
 | Carbohydrate | 9.9 g |
-| Salt | below 0.2475 g |
+| Salt | 0.2475 g (calculated) |
 | Calcium | 71 mg |
 | Iron | 7.6 mg |
 | Magnesium | 510 mg |

@@ -7,7 +7,7 @@ license: "CC BY-SA 4.0"
 cuisines: ["greek", "turkish"]
 category: "Rice recipes"
 servings: "4"
-time: "± 30 minutes bereiding + 1½ uur kooktijd"
+time: "± 30 minutes bereiding + 1½ hours kooktijd"
 quality: "A"
 ---
 

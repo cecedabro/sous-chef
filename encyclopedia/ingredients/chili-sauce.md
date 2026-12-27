@@ -8,8 +8,8 @@ Condiment prepared with chili peppers. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Goes with
 
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 13 recipes with chili sauce have it, 10.2 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 13 recipes with chili sauce have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 13 recipes with chili sauce have it, 10.0 times as often as by chance
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 13 recipes with chili sauce have it, 9.6 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 4 of our 13 recipes with chili sauce have it, 8.9 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 3 of our 13 recipes with chili sauce have it, 7.2 times as often as by chance
@@ -47,7 +47,7 @@ Chilli sauce (as-sold; same food).
 | Carbohydrate | 7.3 g |
 | Sugars | 6.9 g |
 | Fibre | 2.2 g |
-| Salt | below 3.125 g |
+| Salt | 3.125 g (calculated) |
 | Calcium | 17 mg |
 | Iron | 2.8 mg |
 | Magnesium | 15 mg |

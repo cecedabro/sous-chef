@@ -5,6 +5,7 @@ import json
 import math
 import re
 
+from engine import allergens
 from engine.matching import Matcher, ingredient_lines, key
 from engine.methods import Methods
 from . import dutchcookbook
@@ -48,11 +49,14 @@ def add_recipes(db, alias, names, log):
         db.execute('INSERT INTO recipe VALUES (?,?,?,?,?,?,?,?,?,?)', (name, r['title'], r['file'], r.get('category'), r.get('servings'), r.get('time'), r.get('quality'), 'dutch-cookbook' if r.get('language') == 'nl' else 'wikibooks', r['source'], r.get('language', 'en')))
         db.executemany('INSERT INTO recipe_cuisine VALUES (?,?)', [(name, c) for c in dict.fromkeys(better.get(name) or r.get('cuisines', []))])
         text = (ROOT/'catalogue'/r['file']).read_text(encoding='utf-8')
-        db.executemany('INSERT INTO recipe_method VALUES (?,?)', [(name, m) for m in methods.in_recipe(text, r.get('language'))])
+        db.executemany('INSERT INTO recipe_method VALUES (?,?)', [(name, m) for m in sorted(methods.in_recipe(text, r.get('language')))])
+        said = re.split(r'(?m)^## (?:Notes|Tips|Variations|Warnings|See|Uses|References|External|Related)', re.sub(r'(?s)^---.*?^---', '', text, count=1, flags=re.M))[0]
+        said = re.sub(r'\]\([^)]*\)', '] ', said)                                 # not the address of a link
+        db.executemany('INSERT INTO recipe_word VALUES (?,?)', [(name, a) for a in sorted(allergens.named(said, r.get('language', 'en')))])
         inside = set()
         lines = zip(r['ingredients'], r['links']) if r.get('language') == 'nl' else ((line, None) for line in ingredient_lines(r.get('ingredients', [])))
         for pos, (line, links) in enumerate(lines):
-            found, how = matcher.line(line) if links is None else dutch.line(line, links)
+            found, how = matcher.line(line) if links is None else dutch.line(line, links, r.get('category') in dutchcookbook.DRINKS)
             how_sure[how] += 1
             db.execute('INSERT INTO recipe_line VALUES (?,?,?,?)', (name, pos, line, how))
             db.executemany('INSERT INTO recipe_line_ingredient VALUES (?,?,?)', [(name, pos, i) for i in found])

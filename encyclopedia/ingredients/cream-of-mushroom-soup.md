@@ -8,7 +8,7 @@ Type of soup. [Wikipedia](https://en.wikipedia.org/wiki/Cream_of_mushroom_soup) 
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -47,7 +47,7 @@ Soup, mushroom, cream of, canned (tinned; same food).
 | Saturated fat | 0.5 g |
 | Carbohydrate | 3.9 g |
 | Sugars | 0.8 g |
-| Salt | below 0.575 g |
+| Salt | 0.575 g (calculated) |
 | Calcium | 30 mg |
 | Iron | 0.3 mg |
 | Magnesium | 4 mg |

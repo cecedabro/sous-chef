@@ -8,7 +8,8 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -29,13 +30,13 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - **[brown rice](../ingredients/brown-rice.md)**: 4 of our 28 recipes with sweet soy sauce have it, 33.6 times as often as by chance
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: 3 of our 28 recipes with sweet soy sauce have it, 28.4 times as often as by chance
 - **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 28 recipes with sweet soy sauce have it, 19.7 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 8 of our 28 recipes with sweet soy sauce have it, 15.0 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 6 of our 28 recipes with sweet soy sauce have it, 13.6 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 8 of our 28 recipes with sweet soy sauce have it, 15.1 times as often as by chance
 - **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 28 recipes with sweet soy sauce have it, 12.1 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 7 of our 28 recipes with sweet soy sauce have it, 10.9 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 5 of our 28 recipes with sweet soy sauce have it, 11.3 times as often as by chance
 - **[ham](../ingredients/ham.md)**: 3 of our 28 recipes with sweet soy sauce have it, 10.8 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 28 recipes with sweet soy sauce have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[shrimp](../ingredients/shrimp.md)**: 3 of our 28 recipes with sweet soy sauce have it, 8.7 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 5 of our 28 recipes with sweet soy sauce have it, 8.6 times as often as by chance
 - **[ground ginger](../ingredients/ground-ginger.md)**: 4 of our 28 recipes with sweet soy sauce have it, 8.5 times as often as by chance
 - **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -50,11 +51,11 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 ## In threes
 
 - [curry powder](../ingredients/curry-powder.md) + [sambal](../ingredients/sambal.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 5 recipes
-- [ginger](../ingredients/ginger.md) + [sambal](../ingredients/sambal.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 5 recipes
-- [bell pepper](../ingredients/bell-pepper.md) + [curry powder](../ingredients/curry-powder.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 4 recipes
-- [bell pepper](../ingredients/bell-pepper.md) + [mushroom](../ingredients/mushroom.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 4 recipes
 - [coriander seed](../ingredients/coriander-seed.md) + [sambal](../ingredients/sambal.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 4 recipes
 - [bell pepper](../ingredients/bell-pepper.md) + [carrot](../ingredients/carrot.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 3 recipes
+- [bell pepper](../ingredients/bell-pepper.md) + [mushroom](../ingredients/mushroom.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 3 recipes
+- [carrot](../ingredients/carrot.md) + [leek](../ingredients/leek.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 3 recipes
+- [carrot](../ingredients/carrot.md) + [mushroom](../ingredients/mushroom.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -105,10 +106,10 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 - [Bami](../../catalogue/recipes/nl/bami.md)
 - [Kippenvleugels met sesamzaad](../../catalogue/recipes/nl/kippenvleugels-met-sesamzaad.md)
 - [Pindasoep (eenvoudige)](../../catalogue/recipes/nl/pindasoep-eenvoudige.md)
-- [Rijst met kokos en mango chutney](../../catalogue/recipes/nl/rijst-met-kokos-en-mango-chutney.md)
-- [Rijst met paksoi](../../catalogue/recipes/nl/rijst-met-paksoi.md)
-- [Tofu voor Surinaamse roti](../../catalogue/recipes/nl/tofu-voor-surinaamse-roti.md)
 - [Rijst met kip en groenten](../../catalogue/recipes/nl/rijst-met-kip-en-groenten.md)
+- [Rijst met kokos en mango chutney](../../catalogue/recipes/nl/rijst-met-kokos-en-mango-chutney.md)
+- [Tofu voor Surinaamse roti](../../catalogue/recipes/nl/tofu-voor-surinaamse-roti.md)
+- [Rijst met paksoi](../../catalogue/recipes/nl/rijst-met-paksoi.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

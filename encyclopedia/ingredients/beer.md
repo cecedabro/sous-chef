@@ -8,7 +8,8 @@ Alcoholic beverage obtained by fermenting starchy materials and not distilled. [
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -25,8 +26,10 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 6 of our 17 recipes with beer have it, 1.8 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 5 of our 17 recipes with beer have it, 1.6 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 18 recipes with beer have it, 6.9 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 18 recipes with beer have it, 3.8 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 6 of our 18 recipes with beer have it, 1.7 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 5 of our 18 recipes with beer have it, 1.5 times as often as by chance
 - **[bratwurst](../ingredients/bratwurst.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[beef brisket](../ingredients/beef-brisket.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
@@ -85,7 +88,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/beer](https://www.britannica.com/topic/beer)
 
-## Recipes (17)
+## Recipes (18)
 
 - [Øllebrød](../../catalogue/recipes/nl/llebrd.md)
 - [Beer-can Chicken](../../catalogue/recipes/b/beer-can-chicken.md)

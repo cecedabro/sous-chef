@@ -12,7 +12,8 @@ decilitre: about 85.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -21,7 +22,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## Goes with
 
 - **[savory](../ingredients/savory.md)**: 3 of our 18 recipes with white bean have it, 41.6 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 18 recipes with white bean have it, 8.9 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 18 recipes with white bean have it, 8.8 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 4 of our 18 recipes with white bean have it, 3.7 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 5 of our 18 recipes with white bean have it, 3.4 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 4 of our 18 recipes with white bean have it, 2.5 times as often as by chance
@@ -39,17 +40,17 @@ Beans, white, mature seeds, raw (raw; same food).
 | Protein | 23.36 g |
 | Fat | 0.85 g |
 | Saturated fat | 0.219 g |
-| Carbohydrate | below 45.07 g |
+| Carbohydrate | 45.07 g (calculated) |
 | Sugars | 2.11 g |
 | Fibre | 15.2 g |
-| Salt | below 0.04 g |
+| Salt | 0.04 g (calculated) |
 | Calcium | 240 mg |
 | Iron | 10.44 mg |
 | Magnesium | 190 mg |
 | Potassium | 1795 mg |
 | Zinc | 3.67 mg |
 | Selenium | 12.8 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.437 mg |
 | Vitamin B2 (riboflavin) | 0.146 mg |
 | Vitamin B3 (niacin) | 0.479 mg |

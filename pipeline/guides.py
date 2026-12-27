@@ -61,36 +61,40 @@ TOO_VAGUE = {'sweetener', 'savory', 'seaweed', 'fish', 'meat', 'spice', 'herb', 
 NOT = re.compile(r"(?i)\b(?:not|never|(?:is|are|was|do|does|did|should|wo|would|could)n't|can't (?:be|simply|just|always)|no good|poor|cannot|avoid|unlike|different from|nothing|losing|lose)\b")
 
 
+def direction(ingredient, others, sentence, named):
+    """Who replaces whom in this sentence on the page of `ingredient`? -> [(this, can be replaced by that)]
+
+    "Use shallots instead": the ingredient of the page is replaced. "Leeks may be substituted for onions", on the page of the leek: the other way.
+    """
+    away = AWAY.search(sentence)
+    if not away:
+        return [(ingredient, o) for o in others]
+    before, after = named(sentence[:away.start()]), named(sentence[away.end():])
+    if ingredient in after:                                      # "shallots can be used instead of onions", on the page of the onion
+        return [(ingredient, o) for o in others if o in before]
+    if ingredient in before or not before:                       # "it can be used instead of onions"
+        return [(o, ingredient) for o in others if o in after]
+    return []                                                    # it is about two other things
+
+
 def swaps(guides, matcher):
     """Ingredients named in the text about swaps: (ingredient, can be replaced by, the sentence, guide). Only clear sentences."""
     names = sorted(matcher.names, key=len, reverse=True)
     pattern = re.compile(r'\b(' + '|'.join(re.escape(n) for n in names if len(n) > 2) + r')\b')
+    named = lambda text: list(dict.fromkeys(matcher.names[m] for m in pattern.findall(key(text))))
     never = {(r['ingredient'], r['instead']) for r in rows(LINKS/'never-swaps.csv')}
+    without_links = lambda text: re.sub(r'\[([^\]]*)\]\([^)]*\)|[*_]', lambda m: m[1] or '', text)
     out = {}
     for g in guides:
         if g.topic != 'swap':
             continue
-        for sentence in re.split(r'(?<=[.!?])\s+|\n+', re.sub(r'\[([^\]]*)\]\([^)]*\)|[*_]', lambda m: m[1] or '', g.text)):
+        for sentence in re.split(r'(?<=[.!?])\s+|\n+', without_links(g.text)):
             if NOT.search(sentence) or OTHER_POINT.search(sentence) or not SAYS_SWAP.search(sentence):
                 continue
-            found = [matcher.names[m] for m in pattern.findall(key(sentence))]
-            others = [i for i in dict.fromkeys(found) if i != g.ingredient and i not in TOO_VAGUE and not i.startswith('mixed-')]
-            if not others or len(others) > 6:
+            others = [i for i in named(sentence) if i != g.ingredient and i not in TOO_VAGUE and not i.startswith('mixed-')]
+            if not 0 < len(others) <= 6:
                 continue
-            away = AWAY.search(sentence)
-            if away:
-                before = {matcher.names[m] for m in pattern.findall(key(sentence[:away.start()]))}
-                after = {matcher.names[m] for m in pattern.findall(key(sentence[away.end():]))}
-                if g.ingredient in after or (not before and g.ingredient not in before and re.match(r'(?i)\s*(?:it|this|they|these)\b', sentence) is None and not after):
-                    pairs = [(g.ingredient, o) for o in others if o in before]
-                elif g.ingredient in before or not before:
-                    pairs = [(o, g.ingredient) for o in others if o in after]
-                else:
-                    pairs = []
-            else:
-                pairs = [(g.ingredient, o) for o in others]
-            for a, b in pairs:
-                if (a, b) in never:
-                    continue
-                out.setdefault((a, b), (sentence.strip(' -'), g))
+            for pair in direction(g.ingredient, others, sentence, named):
+                if pair not in never:
+                    out.setdefault(pair, (sentence.strip(' -'), g))
     return [(a, b, s, g) for (a, b), (s, g) in out.items()]

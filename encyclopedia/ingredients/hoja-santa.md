@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Piper auritum*. [Wikipedia](https://en.wikipedia.org/wiki/Piper_auritum) · [Wikidata Q585844](https://www.wikidata.org/wiki/Q585844)
+Latin: *Piper auritum*. [Wikipedia](https://en.wikipedia.org/wiki/Piper_auritum) · [Wikidata Q585844](https://www.wikidata.org/wiki/Q585844)
 
 ## Nutrition per 100 g
 

@@ -12,7 +12,8 @@ piece: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -29,7 +30,11 @@ When selecting asparagus, look for closed tips and crisp spears, with no dryness
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Asparagus), CC BY-SA 4.0.
 
-## Season
+## In season in the Netherlands
+
+spring, summer. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
+
+## What the cookbook says about the season
 
 Asparagus has a very specific growing season that starts in May and traditionally ends on the 24th of June. Out of season asparagus is grown in regions close to the equator or in greenhouses. If fresh asparagus isn't available, canned, jarred, or frozen asparagus usually is.
 

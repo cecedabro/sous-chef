@@ -20,7 +20,8 @@ Uiensoep is een soep met uien als belangrijkse ingrediënt, afkomstig uit Frankr
 - 500 g uien
 - 25 g boter
 - 1 theelepel bloem
-- 1,5 l bouillon
+- 1
+- 5 l bouillon
 - 1 Bouquet Garni met laurier, tijm en Provenciaalse kruiden (marjolein, rozemarijn en bonenkruid, aangevuld met een keuze uit lavendelbloemen, oregano, basilicum, peterselie, salie, venkelzaad, dragon, kervel of lavas)
 - 1/2 stokbrood
 - rode port

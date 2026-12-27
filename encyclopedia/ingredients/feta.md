@@ -12,7 +12,8 @@ decilitre crumbled: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../
 
 ## Diet
 
-vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -24,7 +25,7 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 - **[oregano](../ingredients/oregano.md)**: 7 of our 21 recipes with feta have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[cucumber](../ingredients/cucumber.md)**: 3 of our 21 recipes with feta have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[basil](../ingredients/basil.md)**: 4 of our 21 recipes with feta have it, 7.2 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 8 of our 21 recipes with feta have it, 4.7 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 8 of our 21 recipes with feta have it, 4.6 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 13 of our 21 recipes with feta have it, 4.1 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 5 of our 21 recipes with feta have it, 3.2 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 7 of our 21 recipes with feta have it, 1.7 times as often as by chance
@@ -66,7 +67,7 @@ Cheese, Feta (as-sold; same food).
 | Carbohydrate | 1.5 g |
 | Sugars | 1.5 g |
 | Fibre | 0 g |
-| Salt | below 2.5 g |
+| Salt | 2.5 g (calculated) |
 | Calcium | 360 mg |
 | Iron | 0.2 mg |
 | Magnesium | 20 mg |

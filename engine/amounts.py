@@ -31,7 +31,9 @@ def tidy(line):
     return re.sub(r'(?i)^\s*(\d+|a|one|half a)? ?dozen\b', lambda m: str({'a': 12, 'one': 12, 'half a': 6, '': 12}.get((m[1] or '').lower()) or int(m[1]) * 12), line)
 
 
-PACKS = r'(?=.*\b(?:cans?|tins?|packs?|packages?|packets?|bags?|jars?|boxe?s?|each)\b)'
+PACKS = r'(?=.*\b(?:cans?|tins?|packs?|packages?|packets?|bags?|jars?|boxe?s?|each|elk|per stuk)\b)'
+MOST = 50                                                     # "400 kipfilet" is 400 g that lost its g, not 400 pieces
+OWN_SIZE = {'pearl-onion', 'baby-potato'}                                    # weighs nothing like the onion it is a kind of
 CUT = r'chopped|sliced|diced|grated|shredded|crumbled|mashed|ground|cubes|halves|packed'
 PART = r'\b(cloves?|slices?|stalks?|fillets?|lea(?:f|ves)|wedges?|florets?|ribs?|halves|half|pieces?|segments?|strips?|cubes?|juiced|juice|zest|peel|rind)\b'
 NOT_ONE = re.compile(r'(?:can|tin|pack|package|packet|bag|box|jar|bottle|bunch|handful|head|stick|pinch|dash|sprig|piece|inch|cm|strip|cube|part|drop|glass|bowl|scoop|block|sheet|bulb|knob|spoon|ladle|envelope|container|carton|cup)')
@@ -52,7 +54,7 @@ def grams(k, ingredient, line):
     if unit in ('can', 'tin'): return times(n, word, known.get('can drained') or known.get('can'))
     part = re.search(PART, re.split(r'[,(]', line)[0].lower())
     if part: return by_part(n, part[1], known)
-    return None if NOT_ONE.match(unit) else by_piece(n, unit, known)
+    return None if NOT_ONE.match(unit) or n >= MOST or ingredient in OWN_SIZE else by_piece(n, unit, known)
 
 
 def times(n, word, one):
@@ -66,9 +68,9 @@ def said_weight(line):
         unit = m[9].lower() if m[9].lower() in GRAMS else m[9].lower().rstrip('s')
         if unit not in GRAMS: continue
         n = number(m)
-        packs = re.match(r'\s*' + NUMBER + PACKS, line) if m.start() else None
+        packs = (re.match(r'\s*' + NUMBER + PACKS, line) or re.match(r'\s*' + NUMBER + r'\s*(?:x|×|maal)\s', line)) if m.start() else None
         if packs and number(packs) != 1:
-            each = re.match(r'\s*\S+\s*(?:x|×|\()', line) or 'each' in line
+            each = re.match(r'\s*\S+\s*(?:x|×|\()', line) or re.match(r'\s*' + NUMBER + r'\s*maal\b', line) or re.search(r'\b(?:each|elk|per stuk)\b', line)
             return Weight(number(packs) * n * GRAMS[unit], f'{number(packs):g} times {n:g} {m[9]}, in the recipe') if each else UNSURE
         more = re.match(r'\s*' + NUMBER + r'\s*(?:oz|ounces?)\b', line[m.end():]) if unit in ('lb', 'pound') else None                 # 1 lb 4 oz
         extra = number(more) * GRAMS['oz'] if more else 0
@@ -106,7 +108,7 @@ def state_of(line):
     """"2 cans of chickpeas" are not dry chickpeas: that differs a factor three. None = as the recipe says nothing about it."""
     if re.search(r'(?i)\b(?:cans?|tins?|canned|tinned|drained|blik(?:jes?)?|potjes?|uitgelekte?)\b', line): return 'tinned'
     if re.search(r'(?i)(?<!pre-)\b(?:cooked|leftover|boiled|gekookte?)\b', line): return 'cooked'
-    return 'dried' if re.search(r'(?i)\b(?:dry|dried|gedroogde?)\b', line) else None
+    return 'dried' if re.search(r'(?i)\b(?:dry|dried|gedroogde?|droge)\b', line) else None
 
 
 def profile(k, ingredient, state=None):

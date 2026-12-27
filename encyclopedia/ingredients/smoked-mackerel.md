@@ -4,7 +4,8 @@
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -25,7 +26,7 @@ Mackerel, flesh only, smoked (as-sold; same food).
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 1.865 g |
+| Salt | 1.865 g (calculated) |
 | Calcium | 33 mg |
 | Iron | 1.13 mg |
 | Magnesium | 38 mg |

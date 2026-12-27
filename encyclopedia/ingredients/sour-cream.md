@@ -12,7 +12,8 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -29,11 +30,11 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 - **[cottage cheese](../ingredients/cottage-cheese.md)**: 3 of our 84 recipes with sour cream have it, 10.1 times as often as by chance
 - **[dill](../ingredients/dill.md)**: 9 of our 84 recipes with sour cream have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[black bean](../ingredients/black-bean.md)**: 4 of our 84 recipes with sour cream have it, 8.4 times as often as by chance
-- **[avocado](../ingredients/avocado.md)**: 4 of our 84 recipes with sour cream have it, 8.4 times as often as by chance
 - **[jalapeño](../ingredients/jalapeno.md)**: 5 of our 84 recipes with sour cream have it, 6.8 times as often as by chance
+- **[avocado](../ingredients/avocado.md)**: 3 of our 84 recipes with sour cream have it, 6.6 times as often as by chance
 - **[lettuce](../ingredients/lettuce.md)**: 5 of our 84 recipes with sour cream have it, 6.5 times as often as by chance
 - **[hash browns](../ingredients/hash-browns.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 
 ## Cuisines that use it most
 

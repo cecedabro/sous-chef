@@ -4,7 +4,8 @@
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -13,15 +14,15 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[beef](../ingredients/beef.md)**: 7 of our 20 recipes with lamb have it, 17.5 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 6 of our 20 recipes with lamb have it, 11.4 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 7 of our 20 recipes with lamb have it, 17.9 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 6 of our 20 recipes with lamb have it, 11.5 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 4 of our 20 recipes with lamb have it, 9.6 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 7 of our 20 recipes with lamb have it, 9.5 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 10 of our 20 recipes with lamb have it, 9.3 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 4 of our 20 recipes with lamb have it, 8.7 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 11 of our 20 recipes with lamb have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 20 recipes with lamb have it, 7.7 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 8 of our 20 recipes with lamb have it, 7.4 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 20 recipes with lamb have it, 6.6 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 20 recipes with lamb have it, 6.4 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 4 of our 20 recipes with lamb have it, 5.8 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 6 of our 20 recipes with lamb have it, 5.3 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 8 of our 20 recipes with lamb have it, 4.9 times as often as by chance
@@ -53,7 +54,7 @@ Lamb, lean only, raw, average (raw; same food).
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 0.175 g |
+| Salt | 0.175 g (calculated) |
 | Calcium | 12 mg |
 | Iron | 1.4 mg |
 | Magnesium | 22 mg |

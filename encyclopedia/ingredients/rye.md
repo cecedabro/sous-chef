@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Secale cereale*. [Wikipedia](https://en.wikipedia.org/wiki/Rye) · [Nederlands](https://nl.wikipedia.org/wiki/Rogge_%28graan%29) · [Wikidata Q12099](https://www.wikidata.org/wiki/Q12099)
+Latin: *Secale cereale*. [Wikipedia](https://en.wikipedia.org/wiki/Rye) · [Nederlands](https://nl.wikipedia.org/wiki/Rogge_%28graan%29) · [Wikidata Q12099](https://www.wikidata.org/wiki/Q12099)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 71.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -28,17 +29,17 @@ Rye grain (raw; same food).
 | Protein | 10.34 g |
 | Fat | 1.63 g |
 | Saturated fat | 0.197 g |
-| Carbohydrate | below 60.76 g |
+| Carbohydrate | 60.76 g (calculated) |
 | Sugars | 0.98 g |
 | Fibre | 15.1 g |
-| Salt | below 0.005 g |
+| Salt | 0.005 g (calculated) |
 | Calcium | 24 mg |
 | Iron | 2.63 mg |
 | Magnesium | 110 mg |
 | Potassium | 510 mg |
 | Zinc | 2.65 mg |
 | Selenium | 13.9 µg |
-| Vitamin A | below 1.2 µg |
+| Vitamin A | 1.2 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.316 mg |
 | Vitamin B2 (riboflavin) | 0.251 mg |
 | Vitamin B3 (niacin) | 4.27 mg |

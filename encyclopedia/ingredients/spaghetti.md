@@ -12,7 +12,8 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -22,15 +23,15 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 ## Goes with
 
 - **[marinara sauce](../ingredients/marinara-sauce.md)**: 4 of our 28 recipes with spaghetti have it, 46.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[capers](../ingredients/capers.md)**: 3 of our 28 recipes with spaghetti have it, 16.2 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 10 of our 28 recipes with spaghetti have it, 14.0 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 3 of our 28 recipes with spaghetti have it, 16.8 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 10 of our 28 recipes with spaghetti have it, 13.5 times as often as by chance
 - **[ham](../ingredients/ham.md)**: 3 of our 28 recipes with spaghetti have it, 10.8 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 6 of our 28 recipes with spaghetti have it, 8.1 times as often as by chance
 - **[chile flakes](../ingredients/chile-flakes.md)**: 3 of our 28 recipes with spaghetti have it, 7.7 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: 3 of our 28 recipes with spaghetti have it, 7.6 times as often as by chance
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 28 recipes with spaghetti have it, 5.2 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 28 recipes with spaghetti have it, 4.6 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 3 of our 28 recipes with spaghetti have it, 4.1 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 3 of our 28 recipes with spaghetti have it, 4.8 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 28 recipes with spaghetti have it, 4.7 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 3 of our 28 recipes with spaghetti have it, 4.1 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 9 of our 28 recipes with spaghetti have it, 3.9 times as often as by chance
 - **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -50,10 +51,10 @@ Pasta, dry, unenriched (dried; same food).
 | Protein | 13.04 g |
 | Fat | 1.51 g |
 | Saturated fat | 0.277 g |
-| Carbohydrate | below 71.47 g |
+| Carbohydrate | 71.47 g (calculated) |
 | Sugars | 2.67 g |
 | Fibre | 3.2 g |
-| Salt | below 0.015 g |
+| Salt | 0.015 g (calculated) |
 | Calcium | 21 mg |
 | Iron | 1.3 mg |
 | Magnesium | 53 mg |

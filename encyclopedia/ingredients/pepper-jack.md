@@ -12,7 +12,8 @@ decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Diet
 
-vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -21,7 +22,7 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 ## Goes with
 
 - **[hamburger bun](../ingredients/hamburger-bun.md)**: 4 of our 7 recipes with pepper jack have it, 127.5 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 7 recipes with pepper jack have it, 16.2 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 7 recipes with pepper jack have it, 16.4 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 3 of our 7 recipes with pepper jack have it, 2.9 times as often as by chance
 
 ## Cuisines that use it most
@@ -38,17 +39,17 @@ Cheese, monterey (as-sold; borrowed from monterey jack).
 | Protein | 24.48 g |
 | Fat | 30.28 g |
 | Saturated fat | 19.066 g |
-| Carbohydrate | below 0.68 g |
+| Carbohydrate | 0.68 g (calculated) |
 | Sugars | 0.5 g |
 | Fibre | 0 g |
-| Salt | below 1.5 g |
+| Salt | 1.5 g (calculated) |
 | Calcium | 746 mg |
 | Iron | 0.72 mg |
 | Magnesium | 27 mg |
 | Potassium | 81 mg |
 | Zinc | 3 mg |
 | Selenium | 14.5 µg |
-| Vitamin A | below 205 µg |
+| Vitamin A | 205 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.015 mg |
 | Vitamin B2 (riboflavin) | 0.39 mg |
 | Vitamin B3 (niacin) | 0.093 mg |

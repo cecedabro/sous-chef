@@ -9,7 +9,7 @@ from app.find import Finder, minutes, servings
 from app.kitchen import Kitchen
 from app.tonight import Tonight
 from app.web import create
-from engine import amounts, dutch
+from engine import allergens, amounts, dutch
 from engine.knowledge import Knowledge
 from pipeline import dutchcookbook as book
 
@@ -68,13 +68,14 @@ class Recipes(unittest.TestCase):
 class Allergy(unittest.TestCase):
     def test_inside_a_word(self):
         for word, a in (('roomboter', 'milk'), ('kaassaus', 'milk'), ('pindakaas', 'peanut'), ('garnalen', 'crustacean'), ('2 eieren', 'egg'), ('1 ei', 'egg'), ('amandelspijs', 'nut'), ('volkorenmeel', 'gluten'), ('tahin', 'sesame')):
-            self.assertIn(a, dutch.allergens(word), word)
+            self.assertIn(a, allergens.named(word, 'nl'), word)
 
     def test_no_dish_with_the_word_is_proposed(self):
         words = {'milk': ('melk', 'boter', 'kaas', 'room'), 'egg': ('eieren', ' ei ', 'eidooier'), 'nut': ('walno', 'hazelno', 'amandel'), 'fish': ('zalm', 'haring', 'tonijn'), 'gluten': ('bloem', 'brood')}
         for allergen, some in words.items():
             for r in DUTCH:
                 text = ' '.join([F.info[r]['title'], *(l.text for l in F.lines[r])]).lower()
+                text = allergens.NOT_DUTCH.sub(' ', text)                        # coconut milk is no milk
                 if any(w in f' {text} ' for w in some):
                     self.assertTrue(F.allergens(r, [allergen]), f'{r} {allergen}')
 

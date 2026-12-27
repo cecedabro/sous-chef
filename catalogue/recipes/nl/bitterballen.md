@@ -7,7 +7,7 @@ license: "CC BY-SA 4.0"
 cuisines: ["dutch"]
 category: "Snack recipes"
 servings: "24 ballen"
-time: "30 minutes voorbereiding.± 4 a 5 minutes in de frituurpan."
+time: "30 minutes voorbereiding.± 4 to 5 minutes in de frituurpan."
 quality: "A"
 ---
 

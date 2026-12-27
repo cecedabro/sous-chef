@@ -37,7 +37,7 @@ Cola (as-sold; same food).
 | Carbohydrate | 10.9 g |
 | Sugars | 10.9 g |
 | Fibre | 0 g |
-| Salt | below 0.0125 g |
+| Salt | 0.0125 g (calculated) |
 | Calcium | 6 mg |
 | Iron | trace |
 | Magnesium | 1 mg |

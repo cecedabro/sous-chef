@@ -12,7 +12,8 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -21,18 +22,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[pointed cabbage](../ingredients/pointed-cabbage.md)**: 3 of our 81 recipes with curry powder have it, 31.4 times as often as by chance
-- **[salami](../ingredients/salami.md)**: 3 of our 81 recipes with curry powder have it, 19.6 times as often as by chance
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 8 of our 81 recipes with curry powder have it, 15.0 times as often as by chance
-- **[celeriac](../ingredients/celeriac.md)**: 3 of our 81 recipes with curry powder have it, 14.3 times as often as by chance
-- **[caraway](../ingredients/caraway.md)**: 6 of our 81 recipes with curry powder have it, 13.7 times as often as by chance
-- **[sambal](../ingredients/sambal.md)**: 8 of our 81 recipes with curry powder have it, 13.5 times as often as by chance
-- **[savory](../ingredients/savory.md)**: 3 of our 81 recipes with curry powder have it, 9.2 times as often as by chance
-- **[baguette](../ingredients/baguette.md)**: 3 of our 81 recipes with curry powder have it, 8.7 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 81 recipes with curry powder have it, 8.7 times as often as by chance
-- **[pumpkin](../ingredients/pumpkin.md)**: 4 of our 81 recipes with curry powder have it, 8.7 times as often as by chance
-- **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 81 recipes with curry powder have it, 8.3 times as often as by chance
-- **[broccoli](../ingredients/broccoli.md)**: 3 of our 81 recipes with curry powder have it, 6.8 times as often as by chance
+- **[salami](../ingredients/salami.md)**: 3 of our 80 recipes with curry powder have it, 22.7 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 8 of our 80 recipes with curry powder have it, 15.1 times as often as by chance
+- **[celeriac](../ingredients/celeriac.md)**: 3 of our 80 recipes with curry powder have it, 14.5 times as often as by chance
+- **[caraway](../ingredients/caraway.md)**: 6 of our 80 recipes with curry powder have it, 13.8 times as often as by chance
+- **[sambal](../ingredients/sambal.md)**: 8 of our 80 recipes with curry powder have it, 13.7 times as often as by chance
+- **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: 6 of our 80 recipes with curry powder have it, 9.6 times as often as by chance
+- **[savory](../ingredients/savory.md)**: 3 of our 80 recipes with curry powder have it, 9.4 times as often as by chance
+- **[pumpkin](../ingredients/pumpkin.md)**: 4 of our 80 recipes with curry powder have it, 9.2 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 80 recipes with curry powder have it, 8.8 times as often as by chance
+- **[baguette](../ingredients/baguette.md)**: 3 of our 80 recipes with curry powder have it, 8.8 times as often as by chance
+- **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 80 recipes with curry powder have it, 8.4 times as often as by chance
+- **[broccoli](../ingredients/broccoli.md)**: 3 of our 80 recipes with curry powder have it, 6.9 times as often as by chance
 - **[mango chutney](../ingredients/mango-chutney.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[chutney](../ingredients/chutney.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[goat](../ingredients/goat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -101,7 +102,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (81)
+## Recipes (80)
 
 - [Curryworst op de barbecue](../../catalogue/recipes/nl/curryworst-op-de-barbecue.md)
 - [Bachelor Fish Stew](../../catalogue/recipes/b/bachelor-fish-stew.md)
@@ -110,7 +111,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Preisoep](../../catalogue/recipes/nl/preisoep.md)
 - [Stamppot boerenkool](../../catalogue/recipes/nl/stamppot-boerenkool.md)
 - [Curried Rice](../../catalogue/recipes/c/curried-rice.md)
-- [Peach Curry Chutney](../../catalogue/recipes/p/peach-curry-chutney.md)
+- [Rijst met kip en groenten](../../catalogue/recipes/nl/rijst-met-kip-en-groenten.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

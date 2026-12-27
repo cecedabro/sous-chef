@@ -17,7 +17,8 @@ quality: "A"
 - 1 eierdooier
 - 1 theelepel mosterd of mosterdpoeder
 - zout en peper
-- 1,5 tot 2 eetlepels gezeefd citroensap of azijn
+- 1
+- 5 tot 2 eetlepels gezeefd citroensap of azijn
 - 2,5 dl olie (slaolie of zonnebloemolie of maïskiemolie)
 - Eetlepel
 - Theelepel

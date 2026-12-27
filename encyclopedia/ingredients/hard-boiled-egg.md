@@ -8,7 +8,8 @@ Egg dish. [Wikipedia](https://en.wikipedia.org/wiki/Boiled_egg) · [Nederlands](
 
 ## Diet
 
-vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -25,7 +26,7 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 ## Goes with
 
 - **[black olive](../ingredients/black-olive.md)**: 8 of our 44 recipes with hard boiled egg have it, 27.5 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 3 of our 44 recipes with hard boiled egg have it, 12.0 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 3 of our 44 recipes with hard boiled egg have it, 13.1 times as often as by chance
 - **[lettuce](../ingredients/lettuce.md)**: 4 of our 44 recipes with hard boiled egg have it, 9.9 times as often as by chance
 - **[evaporated milk](../ingredients/evaporated-milk.md)**: 3 of our 44 recipes with hard boiled egg have it, 9.3 times as often as by chance
 - **[mustard](../ingredients/mustard.md)**: 5 of our 44 recipes with hard boiled egg have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)

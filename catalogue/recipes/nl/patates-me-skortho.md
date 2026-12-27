@@ -32,4 +32,3 @@ Patátes me skórtho is een ovenschotel met aardappelen uit de Griekse keuken.
 1. Schik ze naast elkaar in de ovenschotel.
 1. Mix de overige ingrediënten zeer goed en overgiet de aardappelen met deze saus.
 1. Bak de aardappelen boven in de oven tot ze mooi bruin zijn (reken ca. 1 uur: de 'patates me skórtho' moeten van buiten lekker knapperig en van binnen heerlijk zacht zijn).
-1. {{Navigatie recepten}

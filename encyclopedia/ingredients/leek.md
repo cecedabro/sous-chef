@@ -12,7 +12,8 @@ slice: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -25,21 +26,21 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[celeriac](../ingredients/celeriac.md)**: 7 of our 67 recipes with leek have it, 40.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[celeriac](../ingredients/celeriac.md)**: 8 of our 67 recipes with leek have it, 46.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[brown bean](../ingredients/brown-bean.md)**: 4 of our 67 recipes with leek have it, 25.3 times as often as by chance
-- **[pork belly](../ingredients/pork-belly.md)**: 3 of our 67 recipes with leek have it, 23.7 times as often as by chance
 - **[parsnip](../ingredients/parsnip.md)**: 3 of our 67 recipes with leek have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[turnip](../ingredients/turnip.md)**: 4 of our 67 recipes with leek have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[shrimp paste](../ingredients/shrimp-paste.md)**: 4 of our 67 recipes with leek have it, 15.8 times as often as by chance
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 6 of our 67 recipes with leek have it, 13.6 times as often as by chance
 - **[white cabbage](../ingredients/white-cabbage.md)**: 3 of our 67 recipes with leek have it, 11.9 times as often as by chance
+- **[shrimp paste](../ingredients/shrimp-paste.md)**: 3 of our 67 recipes with leek have it, 11.9 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 5 of our 67 recipes with leek have it, 11.3 times as often as by chance
 - **[cauliflower](../ingredients/cauliflower.md)**: 4 of our 67 recipes with leek have it, 11.0 times as often as by chance
 - **[ham](../ingredients/ham.md)**: 7 of our 67 recipes with leek have it, 10.5 times as often as by chance
-- **[sambal](../ingredients/sambal.md)**: 4 of our 67 recipes with leek have it, 8.2 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 18 of our 67 recipes with leek have it, 7.6 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 18 of our 67 recipes with leek have it, 7.7 times as often as by chance
+- **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: 4 of our 67 recipes with leek have it, 7.7 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 29 of our 67 recipes with leek have it, 7.1 times as often as by chance
 - **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[bouquet garni](../ingredients/bouquet-garni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[bouquet garni](../ingredients/bouquet-garni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
@@ -60,6 +61,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 When selecting leeks, look for those that are stiff and firm, with no dry leaves or wilting. You generally want to aim for leeks that have more of the white bottom, and tighter tops mean more light and edible leek underneath. It is said that smaller leeks are more tender. Leeks will keep well in the fridge for a couple weeks, wrapped in a towel or plastic to prevent wilting. Once cleaned and prepared, they can also be frozen.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Leek), CC BY-SA 4.0.
+
+## In season in the Netherlands
+
+spring, winter. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
 
 ## Cuisines that use it most
 
@@ -113,14 +118,14 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 ## Recipes (67)
 
-- [Schnitzel-roomsaus](../../catalogue/recipes/nl/schnitzel-roomsaus.md)
 - [Leek, Parsley, and Cheddar Mash](../../catalogue/recipes/l/leek-parsley-and-cheddar-mash.md)
+- [Pot-au-feu](../../catalogue/recipes/nl/pot-au-feu.md)
 - [Preisoep](../../catalogue/recipes/nl/preisoep.md)
+- [Schnitzel-roomsaus](../../catalogue/recipes/nl/schnitzel-roomsaus.md)
 - [Tandoorikip](../../catalogue/recipes/nl/tandoorikip.md)
 - [Potato and Leek Soup II](../../catalogue/recipes/p/potato-and-leek-soup-ii.md)
 - [Surinaamse nasi](../../catalogue/recipes/nl/surinaamse-nasi.md)
 - [Witlofsoep](../../catalogue/recipes/nl/witlofsoep.md)
-- [Zeeuwse mosselen](../../catalogue/recipes/nl/zeeuwse-mosselen.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

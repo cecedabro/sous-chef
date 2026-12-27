@@ -8,7 +8,8 @@ Salt cured pork belly, back, or side, sometimes smoked. [Wikipedia](https://en.w
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -34,10 +35,10 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[mixed herbs](../ingredients/mixed-herbs.md)**: 4 of our 100 recipes with bacon have it, 5.1 times as often as by chance
 - **[molasses](../ingredients/molasses.md)**: 5 of our 100 recipes with bacon have it, 4.7 times as often as by chance
 - **[leek](../ingredients/leek.md)**: 7 of our 100 recipes with bacon have it, 4.4 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 6 of our 100 recipes with bacon have it, 4.4 times as often as by chance
 - **[cheddar](../ingredients/cheddar.md)**: 6 of our 100 recipes with bacon have it, 4.4 times as often as by chance
+- **[bean](../ingredients/bean.md)**: 3 of our 100 recipes with bacon have it, 4.4 times as often as by chance
 - **[lettuce](../ingredients/lettuce.md)**: 4 of our 100 recipes with bacon have it, 4.3 times as often as by chance
-- **[chives](../ingredients/chives.md)**: 3 of our 100 recipes with bacon have it, 4.2 times as often as by chance
-- **[bean](../ingredients/bean.md)**: 3 of our 100 recipes with bacon have it, 4.2 times as often as by chance
 - **[chestnut mushroom](../ingredients/chestnut-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[chicken stock](../ingredients/chicken-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 3 of our own recipes
 - **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes

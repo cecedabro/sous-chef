@@ -31,6 +31,3 @@ quality: "B"
 1. Leg aan een zijde van het zeewierblad een strook rijst en leg hier de vulling bovenop. Rol dan het zeewierblad zo strak mogelijk op en snijdt de rol in kleine stukjes. Door het vocht van de rijst blijven de bladeren na eventjes gelegen te hebben vanzelf plakken.
 1. Doe dit met elk zeewierblad, totdat je ingrediënten op zijn.
 1. Bij voorkeur serveren met een klein beetje wasabi en sojasaus.
-1. Afbeelding:Sushi 11.JPG Beleg een zeewierblad met bijvoorbeeld zalm en rijst
-1. Afbeelding:Sushi 12.JPG Rol het op en snijd het rolletje in stukjes
-1. Afbeelding:Sushi 13.JPG Rolletjes op een bord met een schaaltje voor sojasaus

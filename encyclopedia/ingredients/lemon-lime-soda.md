@@ -27,17 +27,17 @@ Beverages, carbonated, lemon-lime soda, no caffeine (as-sold; same food).
 | Protein | 0.09 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | below 10.42 g |
+| Carbohydrate | 10.42 g (calculated) |
 | Sugars | 10.38 g |
 | Fibre | 0 g |
-| Salt | below 0.025 g |
+| Salt | 0.025 g (calculated) |
 | Calcium | 2 mg |
 | Iron | 0.02 mg |
 | Magnesium | 1 mg |
 | Potassium | 1 mg |
 | Zinc | 0.01 mg |
 | Selenium | 0 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |
 | Vitamin B3 (niacin) | 0.015 mg |

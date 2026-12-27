@@ -20,17 +20,17 @@ Spices, pumpkin pie spice (as-sold; same food).
 | Protein | 5.76 g |
 | Fat | 12.6 g |
 | Saturated fat | 6.53 g |
-| Carbohydrate | below 54.48 g |
+| Carbohydrate | 54.48 g (calculated) |
 | Sugars | 7.76 g |
 | Fibre | 14.8 g |
-| Salt | below 0.13 g |
+| Salt | 0.13 g (calculated) |
 | Calcium | 682 mg |
 | Iron | 19.71 mg |
 | Magnesium | 136 mg |
 | Potassium | 663 mg |
 | Zinc | 2.37 mg |
 | Selenium | 9.3 µg |
-| Vitamin A | below 26.1 µg |
+| Vitamin A | 26.1 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.131 mg |
 | Vitamin B2 (riboflavin) | 0.137 mg |
 | Vitamin B3 (niacin) | 2.243 mg |

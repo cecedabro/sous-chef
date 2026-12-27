@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Physalis philadelphica*. [Wikipedia](https://en.wikipedia.org/wiki/Tomatillo) · [Nederlands](https://nl.wikipedia.org/wiki/Tomatillo) · [Wikidata Q622525](https://www.wikidata.org/wiki/Q622525)
+Latin: *Physalis philadelphica*. [Wikipedia](https://en.wikipedia.org/wiki/Tomatillo) · [Nederlands](https://nl.wikipedia.org/wiki/Tomatillo) · [Wikidata Q622525](https://www.wikidata.org/wiki/Q622525)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ piece medium: about 34 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -47,17 +48,17 @@ Tomatillos, raw (raw; same food).
 | Protein | 0.96 g |
 | Fat | 1.02 g |
 | Saturated fat | 0.139 g |
-| Carbohydrate | below 3.94 g |
+| Carbohydrate | 3.94 g (calculated) |
 | Sugars | 3.93 g |
 | Fibre | 1.9 g |
-| Salt | below 0.0025 g |
+| Salt | 0.0025 g (calculated) |
 | Calcium | 7 mg |
 | Iron | 0.62 mg |
 | Magnesium | 20 mg |
 | Potassium | 268 mg |
 | Zinc | 0.22 mg |
 | Selenium | 0.5 µg |
-| Vitamin A | below 11.3 µg |
+| Vitamin A | 11.3 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.044 mg |
 | Vitamin B2 (riboflavin) | 0.035 mg |
 | Vitamin B3 (niacin) | 1.85 mg |

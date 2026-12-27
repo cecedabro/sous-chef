@@ -8,7 +8,8 @@ decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -27,7 +28,7 @@ Lentils, green and brown, whole, dried, raw (dried; same food).
 | Saturated fat | 0.2 g |
 | Carbohydrate | 48.8 g |
 | Sugars | 1.2 g |
-| Salt | below 0.03 g |
+| Salt | 0.03 g (calculated) |
 | Calcium | 71 mg |
 | Iron | 11.1 mg |
 | Magnesium | 110 mg |

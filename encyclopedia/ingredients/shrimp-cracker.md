@@ -8,7 +8,8 @@ Prawn-flavored cracker. [Wikipedia](https://en.wikipedia.org/wiki/Prawn_cracker)
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -25,7 +26,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 ## Goes with
 
 - **[pickle](../ingredients/pickle.md)**: 3 of our 4 recipes with shrimp cracker have it, 127.2 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 4 of our 4 recipes with shrimp cracker have it, 23.7 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 4 of our 4 recipes with shrimp cracker have it, 23.9 times as often as by chance
 
 ## Nutrition per 100 g
 

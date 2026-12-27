@@ -12,22 +12,23 @@ decilitre: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[venison](../ingredients/venison.md)**: 3 of our 2347 recipes with salt have it, 1.8 times as often as by chance
-- **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 2347 recipes with salt have it, 1.8 times as often as by chance
-- **[tripe](../ingredients/tripe.md)**: 3 of our 2347 recipes with salt have it, 1.8 times as often as by chance
-- **[tomatillo](../ingredients/tomatillo.md)**: 3 of our 2347 recipes with salt have it, 1.8 times as often as by chance
-- **[tilapia](../ingredients/tilapia.md)**: 5 of our 2347 recipes with salt have it, 1.8 times as often as by chance
-- **[tiger prawn](../ingredients/tiger-prawn.md)**: 3 of our 2347 recipes with salt have it, 1.8 times as often as by chance
-- **[spelt flour](../ingredients/spelt-flour.md)**: 4 of our 2347 recipes with salt have it, 1.8 times as often as by chance
-- **[sourdough starter](../ingredients/sourdough-starter.md)**: 5 of our 2347 recipes with salt have it, 1.8 times as often as by chance
-- **[snail](../ingredients/snail.md)**: 4 of our 2347 recipes with salt have it, 1.8 times as often as by chance
-- **[shellfish stock](../ingredients/shellfish-stock.md)**: 3 of our 2347 recipes with salt have it, 1.8 times as often as by chance
-- **[scent leaf](../ingredients/scent-leaf.md)**: 5 of our 2347 recipes with salt have it, 1.8 times as often as by chance
-- **[salt pork](../ingredients/salt-pork.md)**: 5 of our 2347 recipes with salt have it, 1.8 times as often as by chance
+- **[tilapia](../ingredients/tilapia.md)**: 5 of our 2348 recipes with salt have it, 1.8 times as often as by chance
+- **[sourdough starter](../ingredients/sourdough-starter.md)**: 5 of our 2348 recipes with salt have it, 1.8 times as often as by chance
+- **[scent leaf](../ingredients/scent-leaf.md)**: 5 of our 2348 recipes with salt have it, 1.8 times as often as by chance
+- **[salt pork](../ingredients/salt-pork.md)**: 5 of our 2348 recipes with salt have it, 1.8 times as often as by chance
+- **[mutton](../ingredients/mutton.md)**: 5 of our 2348 recipes with salt have it, 1.8 times as often as by chance
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 14 of our 2348 recipes with salt have it, 1.8 times as often as by chance
+- **[eel](../ingredients/eel.md)**: 5 of our 2348 recipes with salt have it, 1.8 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: 10 of our 2348 recipes with salt have it, 1.8 times as often as by chance
+- **[chipotle](../ingredients/chipotle.md)**: 5 of our 2348 recipes with salt have it, 1.8 times as often as by chance
+- **[bitterleaf](../ingredients/bitterleaf.md)**: 5 of our 2348 recipes with salt have it, 1.8 times as often as by chance
+- **[venison](../ingredients/venison.md)**: 3 of our 2348 recipes with salt have it, 1.8 times as often as by chance
+- **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 2348 recipes with salt have it, 1.8 times as often as by chance
 - **[oyster](../ingredients/oyster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 5 of our own recipes
 - **[agave syrup](../ingredients/agave-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[coconut flour](../ingredients/coconut-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
@@ -91,7 +92,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica science/salt](https://www.britannica.com/science/salt)
 
-## Recipes (2347)
+## Recipes (2348)
 
 - [Eastern North Carolina Barbecued Pig](../../catalogue/recipes/e/eastern-north-carolina-barbecued-pig.md)
 - [Homemade Tomato Paste](../../catalogue/recipes/h/homemade-tomato-paste.md)

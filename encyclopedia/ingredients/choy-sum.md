@@ -12,7 +12,7 @@ Like other leafy greens, look for bright green yu choy that has no wilting, brow
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Yu_Choy), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Technically, yu choy is a cooler weather vegetable, but it does tend to be available year-round.
 

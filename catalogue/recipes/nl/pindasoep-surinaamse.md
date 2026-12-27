@@ -22,7 +22,8 @@ Pindasoep met tom-tom (Surinaams) voor 4 personen
 - Gemalen zwarte peper (naar smaak)
 - Zout (naar smaak)
 - Margarine voor het braden van de kip. Geen olie gebruiken.
-- 1,5 liter water.
+- 1
+- 5 liter water.
 - 1 dikke prei (alleen witte gedeelte gebruiken)
 - 2 Bosuitjes
 - 1 kleine tomaat

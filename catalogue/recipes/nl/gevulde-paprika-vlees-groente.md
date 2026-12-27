@@ -34,7 +34,6 @@ Gevulde paprika is een gerecht met paprika's die gevuld worden met een groentevl
 
 ## Procedure
 
-1. [[Afbeelding:Gevulde Paprika 1.jpg 400px thumb Groenten-kruiden-vleesmengsel in de wok]
 1. Snij de ui, champignons (in plakjes) en de verschillende groentes klein. Maak de knoflook schoon.
 1. Reinig de paprika's en snij het kapje eraf.
 1. Zet de paprika's in de steamer, na ongeveer 20 minuten zijn ze gaar (het kapje is versiering en wordt niet gekookt, want dat wordt anders een gesmeer met dat steeltje). Niet te gaar het moet stevig blijven. Indien geen steamer wordt gebruikt, dan de paprika's koken in een pan.

@@ -12,22 +12,23 @@ teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[rosemary](../ingredients/rosemary.md)**: 50 of our 172 recipes with thyme have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[cognac](../ingredients/cognac.md)**: 4 of our 172 recipes with thyme have it, 9.9 times as often as by chance
-- **[marjoram](../ingredients/marjoram.md)**: 9 of our 172 recipes with thyme have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[sirloin](../ingredients/sirloin.md)**: 5 of our 172 recipes with thyme have it, 7.2 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 52 of our 172 recipes with thyme have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[celery seed](../ingredients/celery-seed.md)**: 3 of our 172 recipes with thyme have it, 6.7 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 6 of our 172 recipes with thyme have it, 6.2 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 12 of our 172 recipes with thyme have it, 6.0 times as often as by chance
-- **[savory](../ingredients/savory.md)**: 4 of our 172 recipes with thyme have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 4 of our 172 recipes with thyme have it, 5.8 times as often as by chance
-- **[red wine](../ingredients/red-wine.md)**: 13 of our 172 recipes with thyme have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[onion powder](../ingredients/onion-powder.md)**: 6 of our 172 recipes with thyme have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[rosemary](../ingredients/rosemary.md)**: 51 of our 173 recipes with thyme have it, 11.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[cognac](../ingredients/cognac.md)**: 4 of our 173 recipes with thyme have it, 9.8 times as often as by chance
+- **[marjoram](../ingredients/marjoram.md)**: 9 of our 173 recipes with thyme have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[stewing beef](../ingredients/stewing-beef.md)**: 4 of our 173 recipes with thyme have it, 7.5 times as often as by chance
+- **[sirloin](../ingredients/sirloin.md)**: 5 of our 173 recipes with thyme have it, 7.2 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 53 of our 173 recipes with thyme have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[celery seed](../ingredients/celery-seed.md)**: 3 of our 173 recipes with thyme have it, 6.7 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 6 of our 173 recipes with thyme have it, 6.1 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 12 of our 173 recipes with thyme have it, 6.0 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 14 of our 173 recipes with thyme have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[savory](../ingredients/savory.md)**: 4 of our 173 recipes with thyme have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 4 of our 173 recipes with thyme have it, 5.8 times as often as by chance
 - **[duck leg](../ingredients/duck-leg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[borlotti bean](../ingredients/borlotti-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -56,10 +57,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 12 of 94 recipes
+- [french](../cuisines/french.md): in 13 of 94 recipes
 - [greek](../cuisines/greek.md): in 3 of 30 recipes
 - [italian](../cuisines/italian.md): in 11 of 163 recipes
-- [british](../cuisines/british.md): in 5 of 82 recipes
 
 ## Nutrition per 100 g
 
@@ -97,7 +97,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (172)
+## Recipes (173)
 
 - [Cream of Duck and Mushroom Soup](../../catalogue/recipes/c/cream-of-duck-and-mushroom-soup.md)
 - [Quiche Lorraine](../../catalogue/recipes/q/quiche-lorraine.md)

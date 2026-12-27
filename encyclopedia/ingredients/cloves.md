@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Syzygium aromaticum*. [Wikipedia](https://en.wikipedia.org/wiki/Clove) · [Nederlands](https://nl.wikipedia.org/wiki/Kruidnagel) · [Wikidata Q26736](https://www.wikidata.org/wiki/Q26736)
+Latin: *Syzygium aromaticum*. [Wikipedia](https://en.wikipedia.org/wiki/Clove) · [Nederlands](https://nl.wikipedia.org/wiki/Kruidnagel) · [Wikidata Q26736](https://www.wikidata.org/wiki/Q26736)
 
 ## What it weighs
 
@@ -12,14 +12,15 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[star anise](../ingredients/star-anise.md)**: 7 of our 130 recipes with cloves have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[juniper berry](../ingredients/juniper-berry.md)**: 4 of our 130 recipes with cloves have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 8 of our 130 recipes with cloves have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[mace](../ingredients/mace.md)**: 12 of our 130 recipes with cloves have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[mace](../ingredients/mace.md)**: 12 of our 130 recipes with cloves have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[allspice](../ingredients/allspice.md)**: 23 of our 130 recipes with cloves have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
 - **[fennel seed](../ingredients/fennel-seed.md)**: 5 of our 130 recipes with cloves have it, 14.8 times as often as by chance
 - **[tea](../ingredients/tea.md)**: 3 of our 130 recipes with cloves have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)

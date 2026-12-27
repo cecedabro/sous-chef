@@ -18,7 +18,8 @@ Rijstebrij is een ouderwets Nederlands gerecht, ook wel bekend als rijstepudding
 ## Ingredients
 
 - 1 vanillestokje
-- 0,5 l melk
+- 0
+- 5 l melk
 - 100 g rijst: risottorijst of paellarijst (blijft heel) of paprijst (kookt tot pap, wat minder lekker is)
 - 60 g suiker
 
@@ -31,3 +32,7 @@ Rijstebrij is een ouderwets Nederlands gerecht, ook wel bekend als rijstepudding
 1. Haal het vanillestokje er uit en schraap die leeg. Roer het schraapsel door de rijstebrij.
 1. Roer de suiker er doorheen.
 1. Rijstebrij kan warm of koud worden geserveerd.
+
+## Warnings
+
+- Voeg er rauwe eidooiers aan toe, als de rijstebrij gaar is en van het vuur af is. Pas op met rauwe eieren voor zwangere vrouwen en mensen met een kwetsbare gezondheid.

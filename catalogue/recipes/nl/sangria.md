@@ -17,7 +17,8 @@ Sangria is een koude, zoete alcoholische drank, op basis van rode wijn, sinaasap
 
 ## Ingredients
 
-- 0,75 liter rode wijn, zoals Rioja of Priorat
+- 0
+- 75 liter rode wijn, zoals Rioja of Priorat
 - 2 onbespoten sinaasappels
 - 1 onbespoten citroen of limoen
 - enkele zoete vruchten, bijvoorbeeld perzik, ananas, meloen en/of mango

@@ -12,7 +12,8 @@ decilitre: about 93.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -22,7 +23,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 - **[sweet potato](../ingredients/sweet-potato.md)**: 7 of our 60 recipes with vegetable stock have it, 14.5 times as often as by chance
 - **[berbere](../ingredients/berbere.md)**: 4 of our 60 recipes with vegetable stock have it, 12.8 times as often as by chance
-- **[long grain rice](../ingredients/long-grain-rice.md)**: 3 of our 60 recipes with vegetable stock have it, 11.2 times as often as by chance
+- **[long grain rice](../ingredients/long-grain-rice.md)**: 3 of our 60 recipes with vegetable stock have it, 10.1 times as often as by chance
 - **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 60 recipes with vegetable stock have it, 9.2 times as often as by chance
 - **[broccoli](../ingredients/broccoli.md)**: 3 of our 60 recipes with vegetable stock have it, 9.2 times as often as by chance
 - **[zucchini](../ingredients/zucchini.md)**: 4 of our 60 recipes with vegetable stock have it, 8.8 times as often as by chance
@@ -31,7 +32,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[habanero](../ingredients/habanero.md)**: 3 of our 60 recipes with vegetable stock have it, 6.8 times as often as by chance
 - **[peanut](../ingredients/peanut.md)**: 3 of our 60 recipes with vegetable stock have it, 6.6 times as often as by chance
 - **[green bean](../ingredients/green-bean.md)**: 3 of our 60 recipes with vegetable stock have it, 6.4 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 13 of our 60 recipes with vegetable stock have it, 6.3 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 9 of our 60 recipes with vegetable stock have it, 6.4 times as often as by chance
 - **[risotto rice](../ingredients/risotto-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[red lentil](../ingredients/red-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[seitan](../ingredients/seitan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes

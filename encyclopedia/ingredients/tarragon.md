@@ -12,7 +12,8 @@ decilitre ground: about 32.5 g ([USDA FoodData Central, SR Legacy 2018](../../da
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -48,7 +49,7 @@ Tarragon, fresh (raw; same food).
 | Protein | 3.4 g |
 | Fat | 1.1 g |
 | Carbohydrate | 6.3 g |
-| Salt | below 0.0225 g |
+| Salt | 0.0225 g (calculated) |
 | Calcium | 170 mg |
 | Magnesium | 51 mg |
 | Potassium | 450 mg |

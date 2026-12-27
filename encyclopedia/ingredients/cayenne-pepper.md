@@ -12,22 +12,23 @@ decilitre: about 36.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[old bay seasoning](../ingredients/old-bay-seasoning.md)**: 3 of our 229 recipes with cayenne pepper have it, 13.9 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 12 of our 229 recipes with cayenne pepper have it, 13.1 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 33 of our 229 recipes with cayenne pepper have it, 12.5 times as often as by chance
-- **[madeira](../ingredients/madeira.md)**: 3 of our 229 recipes with cayenne pepper have it, 11.1 times as often as by chance
-- **[pork chop](../ingredients/pork-chop.md)**: 4 of our 229 recipes with cayenne pepper have it, 9.3 times as often as by chance
-- **[berbere](../ingredients/berbere.md)**: 11 of our 229 recipes with cayenne pepper have it, 9.3 times as often as by chance
-- **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: 3 of our 229 recipes with cayenne pepper have it, 9.3 times as often as by chance
-- **[chipotle powder](../ingredients/chipotle-powder.md)**: 5 of our 229 recipes with cayenne pepper have it, 7.7 times as often as by chance
-- **[oyster](../ingredients/oyster.md)**: 4 of our 229 recipes with cayenne pepper have it, 7.4 times as often as by chance
-- **[lamb](../ingredients/lamb.md)**: 8 of our 229 recipes with cayenne pepper have it, 7.4 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 80 of our 229 recipes with cayenne pepper have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[garlic powder](../ingredients/garlic-powder.md)**: 38 of our 229 recipes with cayenne pepper have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[old bay seasoning](../ingredients/old-bay-seasoning.md)**: 3 of our 228 recipes with cayenne pepper have it, 13.9 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 12 of our 228 recipes with cayenne pepper have it, 13.1 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 33 of our 228 recipes with cayenne pepper have it, 12.5 times as often as by chance
+- **[madeira](../ingredients/madeira.md)**: 3 of our 228 recipes with cayenne pepper have it, 11.2 times as often as by chance
+- **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: 3 of our 228 recipes with cayenne pepper have it, 9.3 times as often as by chance
+- **[pork chop](../ingredients/pork-chop.md)**: 4 of our 228 recipes with cayenne pepper have it, 9.3 times as often as by chance
+- **[berbere](../ingredients/berbere.md)**: 11 of our 228 recipes with cayenne pepper have it, 9.3 times as often as by chance
+- **[chipotle powder](../ingredients/chipotle-powder.md)**: 5 of our 228 recipes with cayenne pepper have it, 7.7 times as often as by chance
+- **[oyster](../ingredients/oyster.md)**: 4 of our 228 recipes with cayenne pepper have it, 7.4 times as often as by chance
+- **[lamb](../ingredients/lamb.md)**: 8 of our 228 recipes with cayenne pepper have it, 7.4 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 80 of our 228 recipes with cayenne pepper have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[garlic powder](../ingredients/garlic-powder.md)**: 38 of our 228 recipes with cayenne pepper have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[mayonnaise](../ingredients/mayonnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 7 of our own recipes
 - **[crayfish](../ingredients/crayfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
@@ -97,16 +98,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/cayenne-pepper](https://www.britannica.com/topic/cayenne-pepper) · [GBIF 3799280](https://www.gbif.org/species/3799280) · [World Flora Online wfo-0001019989](https://www.worldfloraonline.org/taxon/wfo-0001019989)
 
-## Recipes (229)
+## Recipes (228)
 
 - [Cayenne Hot Sauce](../../catalogue/recipes/c/cayenne-hot-sauce.md)
-- [Brodo](../../catalogue/recipes/nl/brodo.md)
 - [Sauce Mornay](../../catalogue/recipes/s/sauce-mornay.md)
 - [Hot Chocolate with Cayenne](../../catalogue/recipes/h/hot-chocolate-with-cayenne.md)
 - [Popcorn](../../catalogue/recipes/p/popcorn.md)
 - [Roasted Oysters with Madeira](../../catalogue/recipes/r/roasted-oysters-with-madeira.md)
 - [Balsamic Marinade](../../catalogue/recipes/b/balsamic-marinade.md)
 - [Breaded Fried Oysters](../../catalogue/recipes/b/breaded-fried-oysters.md)
+- [Corom Chatni (Mango Chutney with Hot Chillies)](../../catalogue/recipes/c/corom-chatni-mango-chutney-with-hot-chillies.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

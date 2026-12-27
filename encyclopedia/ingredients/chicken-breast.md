@@ -12,7 +12,8 @@ piece: about 272 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/u
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -32,7 +33,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[croutons](../ingredients/croutons.md)**: 3 of our 93 recipes with chicken breast have it, 10.5 times as often as by chance
 - **[lemon pepper](../ingredients/lemon-pepper.md)**: 3 of our 93 recipes with chicken breast have it, 8.0 times as often as by chance
 - **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 93 recipes with chicken breast have it, 7.6 times as often as by chance
-- **[crème fraîche](../ingredients/creme-fraiche.md)**: 4 of our 93 recipes with chicken breast have it, 6.5 times as often as by chance
+- **[crème fraîche](../ingredients/creme-fraiche.md)**: 4 of our 93 recipes with chicken breast have it, 6.8 times as often as by chance
 - **[rapeseed oil](../ingredients/rapeseed-oil.md)**: 6 of our 93 recipes with chicken breast have it, 5.8 times as often as by chance
 - **[fish sauce](../ingredients/fish-sauce.md)**: 4 of our 93 recipes with chicken breast have it, 5.5 times as often as by chance
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 93 recipes with chicken breast have it, 5.3 times as often as by chance

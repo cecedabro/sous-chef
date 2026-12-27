@@ -37,17 +37,17 @@ Hominy, canned, white (tinned; same food).
 | Protein | 1.48 g |
 | Fat | 0.88 g |
 | Saturated fat | 0.123 g |
-| Carbohydrate | below 11.76 g |
+| Carbohydrate | 11.76 g (calculated) |
 | Sugars | 1.51 g |
 | Fibre | 2.5 g |
-| Salt | below 0.6675 g |
+| Salt | 0.6675 g (calculated) |
 | Calcium | 10 mg |
 | Iron | 0.62 mg |
 | Magnesium | 16 mg |
 | Potassium | 9 mg |
 | Zinc | 1.05 mg |
 | Selenium | 3 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.003 mg |
 | Vitamin B2 (riboflavin) | 0.006 mg |
 | Vitamin B3 (niacin) | 0.033 mg |

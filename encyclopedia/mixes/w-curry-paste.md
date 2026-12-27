@@ -7,7 +7,7 @@ Source: [Curry paste](../../catalogue/mixes/curry-paste.md). A script picked the
 ## Looks like
 
 - [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md): shares vegetable oil, turmeric, chili pepper, ginger, cardamom, tamarind, lemongrass, galangal, nutmeg
-- [Niter kibbeh](../mixes/nl-niter-kibbeh.md): shares turmeric, garlic, ginger, onion, cardamom, cinnamon, cloves, nutmeg
+- [Niter kibbeh](../mixes/nl-niter-kibbeh.md): shares turmeric, garlic, ginger, cardamom, cinnamon, cloves, nutmeg
 - [Seeni sambol](../mixes/w-seeni-sambol.md): shares onion, cardamom, tamarind, lemongrass, cinnamon, cloves
 - [Hawaij](../mixes/w-hawaij.md): shares turmeric, ginger, onion, cardamom, cinnamon, cloves, nutmeg
 - [Ras el hanout](../mixes/w-ras-el-hanout.md): shares turmeric, chili pepper, garlic, ginger, cardamom, galangal, cinnamon, cloves, nutmeg

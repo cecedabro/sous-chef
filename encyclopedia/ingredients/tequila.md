@@ -8,7 +8,8 @@ Alcoholic beverage originating from Mexico. [Wikipedia](https://en.wikipedia.org
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -19,7 +20,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[habanero](../ingredients/habanero.md)**: 4 of our 11 recipes with tequila have it, 49.7 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: 5 of our 11 recipes with tequila have it, 25.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 2 of our own recipes
-- **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[lime](../ingredients/lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[mezcal](../ingredients/mezcal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
@@ -49,17 +50,17 @@ Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof (as-sold;
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | below 0 g |
+| Carbohydrate | 0 g (calculated) |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 0.0025 g |
+| Salt | 0.0025 g (calculated) |
 | Calcium | 0 mg |
 | Iron | 0.04 mg |
 | Magnesium | 0 mg |
 | Potassium | 2 mg |
 | Zinc | 0.04 mg |
 | Selenium | 0 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.006 mg |
 | Vitamin B2 (riboflavin) | 0.004 mg |
 | Vitamin B3 (niacin) | 0.013 mg |

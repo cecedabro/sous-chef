@@ -41,7 +41,7 @@ Biscuits, digestive, plain (as-sold; same food).
 | Carbohydrate | 65.6 g |
 | Sugars | 17.5 g |
 | Fibre | 3.8 g |
-| Salt | below 1.4025 g |
+| Salt | 1.4025 g (calculated) |
 | Calcium | 95 mg |
 | Iron | 1.8 mg |
 | Magnesium | 31 mg |

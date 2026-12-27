@@ -8,7 +8,8 @@ Common name for a group of crustaceans. [Wikipedia](https://en.wikipedia.org/wik
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -42,7 +43,7 @@ Crab is typically purchased live or preserved by canning or freezing, since the 
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Crab), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Some crabs, like the Dungeness and Jonah crab are available fresh year-round. Blue crabs are available spring through fall, king crabs fall through winter, and stone crabs fall through spring.
 

@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Lens culinaris*. [Wikipedia](https://en.wikipedia.org/wiki/Lentil) · [Nederlands](https://nl.wikipedia.org/wiki/Linze) · [Wikidata Q131226](https://www.wikidata.org/wiki/Q131226)
+Latin: *Lens culinaris*. [Wikipedia](https://en.wikipedia.org/wiki/Lentil) · [Nederlands](https://nl.wikipedia.org/wiki/Linze) · [Wikidata Q131226](https://www.wikidata.org/wiki/Q131226)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -47,17 +48,17 @@ Lentils, raw (raw; same food).
 | Protein | 24.63 g |
 | Fat | 1.06 g |
 | Saturated fat | 0.154 g |
-| Carbohydrate | below 52.65 g |
+| Carbohydrate | 52.65 g (calculated) |
 | Sugars | 2.03 g |
 | Fibre | 10.7 g |
-| Salt | below 0.015 g |
+| Salt | 0.015 g (calculated) |
 | Calcium | 35 mg |
 | Iron | 6.51 mg |
 | Magnesium | 47 mg |
 | Potassium | 677 mg |
 | Zinc | 3.27 mg |
 | Selenium | 0.1 µg |
-| Vitamin A | below 3.8 µg |
+| Vitamin A | 3.8 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.873 mg |
 | Vitamin B2 (riboflavin) | 0.211 mg |
 | Vitamin B3 (niacin) | 2.605 mg |

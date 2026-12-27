@@ -31,3 +31,7 @@ quality: "B"
 1. Doe het dan op een groot bord en maak er een krans van.
 1. Strooi er poedersuiker overheen.
 1. In de koelkast, en laten staan tot hij hard en koud is en je de cake goed kunt snijden.
+
+## Warnings
+
+- Aangezien er een rauw ei in het beslag zit, dat niet, zoals in andere taarten wordt verhit in de oven, is de bewaartermijn zeer kort.

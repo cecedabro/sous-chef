@@ -8,7 +8,8 @@ Variety of orange liqueur. [Wikipedia](https://en.wikipedia.org/wiki/Triple_sec)
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -22,7 +23,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[cranberry juice](../ingredients/cranberry-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[gin](../ingredients/gin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
-- **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[rum](../ingredients/rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes

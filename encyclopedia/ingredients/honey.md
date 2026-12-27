@@ -12,7 +12,8 @@ tablespoon: about 22 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -35,7 +36,7 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 - **[pork loin](../ingredients/pork-loin.md)**: 8 of our 143 recipes with honey have it, 13.2 times as often as by chance
 - **[pork chop](../ingredients/pork-chop.md)**: 3 of our 143 recipes with honey have it, 11.1 times as often as by chance
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 27 of our 143 recipes with honey have it, 9.9 times as often as by chance
-- **[ice](../ingredients/ice.md)**: 16 of our 143 recipes with honey have it, 9.5 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 16 of our 143 recipes with honey have it, 8.9 times as often as by chance
 - **[dried apple](../ingredients/dried-apple.md)**: 3 of our 143 recipes with honey have it, 8.9 times as often as by chance
 - **[cornbread](../ingredients/cornbread.md)**: 3 of our 143 recipes with honey have it, 8.9 times as often as by chance
 - **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 143 recipes with honey have it, 8.9 times as often as by chance

@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Prunus cerasus*. [Wikipedia](https://en.wikipedia.org/wiki/Prunus_cerasus) · [Nederlands](https://nl.wikipedia.org/wiki/Zure_kers) · [Wikidata Q131517](https://www.wikidata.org/wiki/Q131517)
+Latin: *Prunus cerasus*. [Wikipedia](https://en.wikipedia.org/wiki/Prunus_cerasus) · [Nederlands](https://nl.wikipedia.org/wiki/Zure_kers) · [Wikidata Q131517](https://www.wikidata.org/wiki/Q131517)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 

@@ -12,19 +12,20 @@ decilitre chopped: about 67.6 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[mango](../ingredients/mango.md)**: 4 of our 63 recipes with red onion have it, 15.8 times as often as by chance
-- **[avocado](../ingredients/avocado.md)**: 4 of our 63 recipes with red onion have it, 11.2 times as often as by chance
+- **[avocado](../ingredients/avocado.md)**: 4 of our 63 recipes with red onion have it, 11.7 times as often as by chance
 - **[broccoli](../ingredients/broccoli.md)**: 3 of our 63 recipes with red onion have it, 8.8 times as often as by chance
 - **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 63 recipes with red onion have it, 8.7 times as often as by chance
-- **[capers](../ingredients/capers.md)**: 3 of our 63 recipes with red onion have it, 7.2 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 7 of our 63 recipes with red onion have it, 5.6 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 3 of our 63 recipes with red onion have it, 7.5 times as often as by chance
 - **[mint](../ingredients/mint.md)**: 6 of our 63 recipes with red onion have it, 5.5 times as often as by chance
 - **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 63 recipes with red onion have it, 5.5 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: 6 of our 63 recipes with red onion have it, 5.3 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 7 of our 63 recipes with red onion have it, 5.2 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 5 of our 63 recipes with red onion have it, 5.0 times as often as by chance
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 63 recipes with red onion have it, 4.6 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 63 recipes with red onion have it, 4.5 times as often as by chance

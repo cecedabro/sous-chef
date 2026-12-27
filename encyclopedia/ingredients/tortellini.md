@@ -12,7 +12,7 @@ decilitre: about 45.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -35,17 +35,17 @@ Tortellini, pasta with cheese filling, fresh-refrigerated, as purchased (as-sold
 | Protein | 13.5 g |
 | Fat | 7.23 g |
 | Saturated fat | 3.6 g |
-| Carbohydrate | below 45.1 g |
+| Carbohydrate | 45.1 g (calculated) |
 | Sugars | 0.95 g |
 | Fibre | 1.9 g |
-| Salt | below 1.015 g |
+| Salt | 1.015 g (calculated) |
 | Calcium | 152 mg |
 | Iron | 1.5 mg |
 | Magnesium | 21 mg |
 | Potassium | 89 mg |
 | Zinc | 1.02 mg |
 | Selenium | 23.9 µg |
-| Vitamin A | below 38.9 µg |
+| Vitamin A | 38.9 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.313 mg |
 | Vitamin B2 (riboflavin) | 0.31 mg |
 | Vitamin B3 (niacin) | 2.696 mg |

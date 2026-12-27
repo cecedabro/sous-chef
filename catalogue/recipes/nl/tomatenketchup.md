@@ -41,8 +41,5 @@ Tomatenketchup is een saus met als hoofdingrediënt tomaten. Ketchup wordt verko
 
 ### Recepten met tomatenketchup
 
-1. category=KB-tomatenketchup
-1. mode=unordered
 1. order=ascending
 1. suppresserrors = true
-1. ordermethod = sortkey

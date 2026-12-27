@@ -4,7 +4,7 @@
 
 ## What it is
 
-Spice. [Wikidata Q744814](https://www.wikidata.org/wiki/Q744814)
+[Wikidata Q744814](https://www.wikidata.org/wiki/Q744814)
 
 ## What it weighs
 
@@ -12,22 +12,23 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[shallot](../ingredients/shallot.md)**: 5 of our 42 recipes with white pepper have it, 6.2 times as often as by chance
-- **[dill](../ingredients/dill.md)**: 3 of our 42 recipes with white pepper have it, 5.7 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 5 of our 42 recipes with white pepper have it, 5.3 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 3 of our 42 recipes with white pepper have it, 4.5 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 6 of our 42 recipes with white pepper have it, 4.2 times as often as by chance
-- **[white wine](../ingredients/white-wine.md)**: 3 of our 42 recipes with white pepper have it, 3.8 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 42 recipes with white pepper have it, 3.7 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 42 recipes with white pepper have it, 3.5 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 6 of our 42 recipes with white pepper have it, 3.2 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 5 of our 42 recipes with white pepper have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 6 of our 42 recipes with white pepper have it, 2.6 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 3 of our 42 recipes with white pepper have it, 2.5 times as often as by chance
+- **[shallot](../ingredients/shallot.md)**: 5 of our 44 recipes with white pepper have it, 5.9 times as often as by chance
+- **[dill](../ingredients/dill.md)**: 3 of our 44 recipes with white pepper have it, 5.5 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 5 of our 44 recipes with white pepper have it, 5.1 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 3 of our 44 recipes with white pepper have it, 4.3 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 6 of our 44 recipes with white pepper have it, 4.0 times as often as by chance
+- **[white wine](../ingredients/white-wine.md)**: 3 of our 44 recipes with white pepper have it, 3.7 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 44 recipes with white pepper have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 44 recipes with white pepper have it, 3.3 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 44 recipes with white pepper have it, 3.1 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 6 of our 44 recipes with white pepper have it, 3.1 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 44 recipes with white pepper have it, 2.8 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 6 of our 44 recipes with white pepper have it, 2.5 times as often as by chance
 - **[green peppercorn](../ingredients/green-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[pink peppercorn](../ingredients/pink-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -37,7 +38,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[fennel seed](../ingredients/fennel-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[truffle](../ingredients/truffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[turmeric](../ingredients/turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 
@@ -48,7 +49,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In spice mixes and flavour bases
 
-[Baharat](../mixes/w-baharat.md), [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md), [Quatre épices](../mixes/w-quatre-epices.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md)
+[Baharat](../mixes/w-baharat.md), [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md), [Quatre épices](../mixes/w-quatre-epices.md), [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md), [Speculaaskruiden](../mixes/nl-speculaaskruiden.md)
 
 ## Cuisines that use it most
 
@@ -97,7 +98,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/white-pepper](https://www.britannica.com/topic/white-pepper)
 
-## Recipes (42)
+## Recipes (44)
 
 - [Romanian Grilled Sausages (Mititei)](../../catalogue/recipes/r/romanian-grilled-sausages-mititei.md)
 - [Basic Lasagna](../../catalogue/recipes/b/basic-lasagna.md)

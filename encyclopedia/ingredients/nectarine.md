@@ -12,7 +12,8 @@ piece: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -31,7 +32,7 @@ Nectarines do not become sweeter after harvest, though they will soften, so they
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Nectarine), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Along with peaches, nectarines reach peak season in late summer, which means July and August in the United States.
 

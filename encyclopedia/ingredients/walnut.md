@@ -12,7 +12,8 @@ decilitre: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -105,8 +106,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Charoset (Ashkenazi)](../../catalogue/recipes/c/charoset-ashkenazi.md)
 - [Charoset (Iraqi)](../../catalogue/recipes/c/charoset-iraqi.md)
 - [Nutty Brownie Bars](../../catalogue/recipes/n/nutty-brownie-bars.md)
-- [Pesto II](../../catalogue/recipes/p/pesto-ii.md)
 - [Peersalade met blauwschimmelkaas](../../catalogue/recipes/nl/peersalade-met-blauwschimmelkaas.md)
+- [Pesto II](../../catalogue/recipes/p/pesto-ii.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

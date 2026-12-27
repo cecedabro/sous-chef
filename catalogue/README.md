@@ -66,6 +66,12 @@ wiki markup turned into Markdown, footnotes, pictures and link lists removed, un
 ```bash
 python3 tools/fetch_sources.py /path/to/cache
 python3 tools/build_catalogue.py /path/to/cache
+python3 -m pipeline report
+python3 tools/build_encyclopedia.py
+python3 -m unittest discover -s tests -t .
 ```
+
+`build_catalogue.py` makes the folders new, also the one of the Dutch recipes; `pipeline report` puts those back. So run all five, and only then commit.
+Then write the new date at `retrieved:` in `data/sources/wikibooks/source.yaml` and `data/sources/wikipedia-food/source.yaml`.
 
 The first step downloads about 220 MB and is slow on purpose, because the sites limit how fast you may ask.

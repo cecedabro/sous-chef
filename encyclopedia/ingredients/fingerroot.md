@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Boesenbergia rotunda*. [Wikipedia](https://en.wikipedia.org/wiki/Boesenbergia_rotunda) · [Nederlands](https://nl.wikipedia.org/wiki/Temu_kunci) · [Wikidata Q1074199](https://www.wikidata.org/wiki/Q1074199)
+Latin: *Boesenbergia rotunda*. [Wikipedia](https://en.wikipedia.org/wiki/Boesenbergia_rotunda) · [Nederlands](https://nl.wikipedia.org/wiki/Temu_kunci) · [Wikidata Q1074199](https://www.wikidata.org/wiki/Q1074199)
 
 ## In spice mixes and flavour bases
 

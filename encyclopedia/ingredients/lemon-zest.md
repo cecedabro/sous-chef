@@ -12,7 +12,8 @@ decilitre: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -22,11 +23,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[poppy seed](../ingredients/poppy-seed.md)**: 3 of our 89 recipes with lemon zest have it, 15.9 times as often as by chance
 - **[currant](../ingredients/currant.md)**: 7 of our 89 recipes with lemon zest have it, 14.5 times as often as by chance
 - **[brandy](../ingredients/brandy.md)**: 6 of our 89 recipes with lemon zest have it, 12.4 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 17 of our 89 recipes with lemon zest have it, 7.5 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 17 of our 89 recipes with lemon zest have it, 7.4 times as often as by chance
 - **[rum](../ingredients/rum.md)**: 3 of our 89 recipes with lemon zest have it, 6.5 times as often as by chance
 - **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 5 of our 89 recipes with lemon zest have it, 6.4 times as often as by chance
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 6 of our 89 recipes with lemon zest have it, 5.8 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 10 of our 89 recipes with lemon zest have it, 4.4 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 10 of our 89 recipes with lemon zest have it, 3.9 times as often as by chance
 - **[allspice](../ingredients/allspice.md)**: 4 of our 89 recipes with lemon zest have it, 3.8 times as often as by chance
 - **[orange zest](../ingredients/orange-zest.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
 - **[cooking spray](../ingredients/cooking-spray.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -59,17 +60,17 @@ Lemon peel, raw (raw; same food).
 | Protein | 1.5 g |
 | Fat | 0.3 g |
 | Saturated fat | 0.039 g |
-| Carbohydrate | below 5.4 g |
+| Carbohydrate | 5.4 g (calculated) |
 | Sugars | 4.17 g |
 | Fibre | 10.6 g |
-| Salt | below 0.015 g |
+| Salt | 0.015 g (calculated) |
 | Calcium | 134 mg |
 | Iron | 0.8 mg |
 | Magnesium | 15 mg |
 | Potassium | 160 mg |
 | Zinc | 0.25 mg |
 | Selenium | 0.7 µg |
-| Vitamin A | below 5 µg |
+| Vitamin A | 5 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.06 mg |
 | Vitamin B2 (riboflavin) | 0.08 mg |
 | Vitamin B3 (niacin) | 0.4 mg |

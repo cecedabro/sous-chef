@@ -9,8 +9,8 @@ Source: [Bumbu (seasoning)](../../catalogue/mixes/bumbu-seasoning.md). A script 
 - [Curry paste](../mixes/w-curry-paste.md): shares ginger, turmeric, galangal, nutmeg, lemongrass, cardamom, chili pepper, tamarind, vegetable oil
 - [Advieh](../mixes/w-advieh.md): shares ginger, turmeric, nutmeg, black pepper, cardamom
 - [Curry powder](../mixes/w-curry-powder.md): shares ginger, turmeric, black pepper, cardamom, chili pepper
+- [Niter kibbeh](../mixes/nl-niter-kibbeh.md): shares ginger, turmeric, nutmeg, cardamom
 - [Meat Masala](../mixes/m-meat-masala.md): shares turmeric, black pepper, cardamom, chili pepper
-- [Mitmita](../mixes/w-mitmita.md): shares ginger, black pepper, cardamom, chili pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

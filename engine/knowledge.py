@@ -141,6 +141,13 @@ class Knowledge:
         got = collections.defaultdict(list)
         for r, p, i in self.db.execute('SELECT recipe_id, pos, ingredient_id FROM recipe_line_ingredient ORDER BY rowid'): got[r, p].append(i)
         return [(r, p, text, match == 'sure', tuple(got[r, p])) for r, p, text, match in self.db.execute('SELECT recipe_id, pos, text, match FROM recipe_line ORDER BY recipe_id, pos')]
+    @cached_property
+    def recipe_words(self):
+        """recipe -> the allergens (and 'meat') that its words point to, steps too"""
+        out = collections.defaultdict(set)
+        for recipe, what in self.db.execute('SELECT recipe_id, points_to FROM recipe_word'): out[recipe].add(what)
+        return out
+
     def recipe_info(self):
         head = ('id', 'title', 'file', 'category', 'servings', 'time', 'quality', 'url', 'language')
         return {r[0]: dict(zip(head, r)) for r in self.db.execute('SELECT id, title, file, category, servings, time, quality, source_url, language FROM recipe')}
@@ -273,6 +280,7 @@ class Knowledge:
         r = self.db.execute('SELECT wikidata, label, description, latin, article_en, article_nl, dutch_name FROM identity WHERE ingredient_id = ?', (ingredient,)).fetchone()
         return Identity(*r) if r else None
     def diet(self, ingredient): return dict(self.db.execute('SELECT diet, answer FROM diet WHERE ingredient_id = ?', (ingredient,)))
+    def diet_sources(self, ingredient): return self.db.execute('SELECT diet, answer, source_id FROM diet WHERE ingredient_id = ? ORDER BY diet', (ingredient,)).fetchall()
     def confirmed(self, ingredient):
         """Allergens that a source says too, not only our draft."""
         return {a for i in self.family(ingredient) for a, in self.db.execute('SELECT allergen FROM allergen WHERE ingredient_id = ? AND source_id IS NOT NULL', (i,))}

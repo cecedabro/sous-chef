@@ -12,7 +12,8 @@ decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -27,7 +28,7 @@ Ripe cranberries will bounce if they are in good condition. Shriveled berries or
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cranberry), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Cranberries are, for the most part, only grown in the northern hemisphere. The primary harvesting season is October through December, and they are available in various preserved forms throughout the rest of the year.
 

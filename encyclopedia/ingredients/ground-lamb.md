@@ -4,7 +4,8 @@
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -39,7 +40,7 @@ Lamb, mince, raw (raw; same food).
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 0.1725 g |
+| Salt | 0.1725 g (calculated) |
 | Calcium | 17 mg |
 | Iron | 1.6 mg |
 | Magnesium | 21 mg |

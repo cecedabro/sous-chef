@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant, fennel (for the herb use Q104005460). Latin: *Foeniculum vulgare*. [Wikipedia](https://en.wikipedia.org/wiki/Fennel) · [Nederlands](https://nl.wikipedia.org/wiki/Venkel) · [Wikidata Q43511](https://www.wikidata.org/wiki/Q43511)
+Species of plant, fennel. Latin: *Foeniculum vulgare*. [Wikipedia](https://en.wikipedia.org/wiki/Fennel) · [Nederlands](https://nl.wikipedia.org/wiki/Venkel) · [Wikidata Q43511](https://www.wikidata.org/wiki/Q43511)
 
 ## What it weighs
 
@@ -12,11 +12,12 @@ decilitre: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[celery](../ingredients/celery.md)**: 4 of our 11 recipes with fennel have it, 10.3 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 4 of our 11 recipes with fennel have it, 10.4 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 11 recipes with fennel have it, 6.2 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 4 of our 11 recipes with fennel have it, 6.0 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 3 of our 11 recipes with fennel have it, 4.0 times as often as by chance
@@ -52,7 +53,7 @@ Store fresh fennel in a perforated plastic bag in the fridge. It will last for s
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fennel), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Peak fennel season is fall through late winter and early spring.
 

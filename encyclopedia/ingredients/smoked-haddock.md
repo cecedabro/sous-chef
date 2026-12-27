@@ -4,7 +4,8 @@
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -13,7 +14,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 3 recipes with smoked haddock have it, 22.8 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 3 recipes with smoked haddock have it, 22.7 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
@@ -32,7 +33,7 @@ Haddock, flesh only, smoked, raw (as-sold; same food).
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 1.05 g |
+| Salt | 1.05 g (calculated) |
 | Calcium | 22 mg |
 | Iron | 0.15 mg |
 | Magnesium | 23 mg |

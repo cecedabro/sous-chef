@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Kaempferia galanga*. [Wikipedia](https://en.wikipedia.org/wiki/Kaempferia_galanga) · [Nederlands](https://nl.wikipedia.org/wiki/Kentjoer) · [Wikidata Q1113398](https://www.wikidata.org/wiki/Q1113398)
+Latin: *Kaempferia galanga*. [Wikipedia](https://en.wikipedia.org/wiki/Kaempferia_galanga) · [Nederlands](https://nl.wikipedia.org/wiki/Kentjoer) · [Wikidata Q1113398](https://www.wikidata.org/wiki/Q1113398)
 
 ## In spice mixes and flavour bases
 

@@ -8,7 +8,8 @@ Fruit brandy made of morello cherries. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -20,8 +21,8 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 7 recipes with kirsch have it, 17.8 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 7 recipes with kirsch have it, 13.9 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 7 recipes with kirsch have it, 12.5 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 3 of our 7 recipes with kirsch have it, 2.2 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 3 of our 7 recipes with kirsch have it, 2.2 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 3 of our 7 recipes with kirsch have it, 2.2 times as often as by chance
 - **[sour cherry](../ingredients/sour-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[dried cherry](../ingredients/dried-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

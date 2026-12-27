@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Origanum majorana*. [Wikipedia](https://en.wikipedia.org/wiki/Marjoram) · [Nederlands](https://nl.wikipedia.org/wiki/Echte_marjolein) · [Wikidata Q22694](https://www.wikidata.org/wiki/Q22694)
+Latin: *Origanum majorana*. [Wikipedia](https://en.wikipedia.org/wiki/Marjoram) · [Nederlands](https://nl.wikipedia.org/wiki/Echte_marjolein) · [Wikidata Q22694](https://www.wikidata.org/wiki/Q22694)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 12.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -21,12 +22,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[thyme](../ingredients/thyme.md)**: 9 of our 26 recipes with marjoram have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
 - **[beef stock](../ingredients/beef-stock.md)**: 3 of our 26 recipes with marjoram have it, 8.4 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 4 of our 26 recipes with marjoram have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[beef](../ingredients/beef.md)**: 3 of our 26 recipes with marjoram have it, 5.9 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 26 recipes with marjoram have it, 5.8 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 3 of our 26 recipes with marjoram have it, 5.8 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 11 of our 26 recipes with marjoram have it, 5.2 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 9 of our 26 recipes with marjoram have it, 5.1 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 26 recipes with marjoram have it, 4.4 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 3 of our 26 recipes with marjoram have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 26 recipes with marjoram have it, 4.4 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 26 recipes with marjoram have it, 3.1 times as often as by chance
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[fennel seed](../ingredients/fennel-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

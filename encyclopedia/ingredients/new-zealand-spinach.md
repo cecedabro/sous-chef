@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Tetragonia tetragonioides*. [Wikidata Q28936712](https://www.wikidata.org/wiki/Q28936712)
+Latin: *Tetragonia tetragonioides*. [Wikidata Q28936712](https://www.wikidata.org/wiki/Q28936712)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre chopped: about 23.7 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 

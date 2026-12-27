@@ -12,7 +12,8 @@ piece large: about 205 g ([Norwegian Food Composition Table (Matvaretabellen) 20
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -26,12 +27,16 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - **[apple](../ingredients/apple.md)**: 3 of our 10 recipes with pear have it, 16.1 times as often as by chance
 - **[margarine](../ingredients/margarine.md)**: 3 of our 10 recipes with pear have it, 8.4 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 10 recipes with pear have it, 6.1 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 10 recipes with pear have it, 5.9 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 10 recipes with pear have it, 3.7 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 6 of our 10 recipes with pear have it, 3.1 times as often as by chance
 - **[apricot](../ingredients/apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## In season in the Netherlands
+
+spring, autumn. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
 
 ## Nutrition per 100 g
 
@@ -80,9 +85,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 ## Recipes (10)
 
+- [Peersalade met blauwschimmelkaas](../../catalogue/recipes/nl/peersalade-met-blauwschimmelkaas.md)
 - [Fruit Ice Pops](../../catalogue/recipes/f/fruit-ice-pops.md)
 - [Nigerian Fruit Skewer](../../catalogue/recipes/n/nigerian-fruit-skewer.md)
-- [Peersalade met blauwschimmelkaas](../../catalogue/recipes/nl/peersalade-met-blauwschimmelkaas.md)
 - [Chocolate Pear Bake](../../catalogue/recipes/c/chocolate-pear-bake.md)
 - [Pear-Cranberry Crisp](../../catalogue/recipes/p/pear-cranberry-crisp.md)
 - [Apple-Pear Crumble](../../catalogue/recipes/a/apple-pear-crumble.md)

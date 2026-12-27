@@ -12,7 +12,8 @@ piece: about 990 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -29,10 +30,10 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 136 recipes with chicken have it, 8.5 times as often as by chance
 - **[garlic paste](../ingredients/garlic-paste.md)**: 4 of our 136 recipes with chicken have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[ginger paste](../ingredients/ginger-paste.md)**: 4 of our 136 recipes with chicken have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[bean sprout](../ingredients/bean-sprout.md)**: 7 of our 136 recipes with chicken have it, 7.5 times as often as by chance
 - **[pickle](../ingredients/pickle.md)**: 6 of our 136 recipes with chicken have it, 7.5 times as often as by chance
 - **[coconut oil](../ingredients/coconut-oil.md)**: 3 of our 136 recipes with chicken have it, 7.2 times as often as by chance
 - **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 136 recipes with chicken have it, 7.2 times as often as by chance
+- **[basmati rice](../ingredients/basmati-rice.md)**: 4 of our 136 recipes with chicken have it, 6.6 times as often as by chance
 - **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
@@ -46,7 +47,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chicken), C
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 6 of 35 recipes
+- [chinese](../cuisines/chinese.md): in 5 of 35 recipes
 - [indonesian](../cuisines/indonesian.md): in 5 of 36 recipes
 - [thai](../cuisines/thai.md): in 5 of 40 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 3 of 39 recipes
@@ -100,10 +101,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 ## Recipes (136)
 
+- [Brodo](../../catalogue/recipes/nl/brodo.md)
 - [Slow-Cooked Chicken in Cream Sauce](../../catalogue/recipes/s/slow-cooked-chicken-in-cream-sauce.md)
 - [Beer-can Chicken](../../catalogue/recipes/b/beer-can-chicken.md)
 - [Chicken Broth II](../../catalogue/recipes/c/chicken-broth-ii.md)
-- [Brodo](../../catalogue/recipes/nl/brodo.md)
 - [Pasta met kip](../../catalogue/recipes/nl/pasta-met-kip.md)
 - [Monte Cristo Sandwich](../../catalogue/recipes/m/monte-cristo-sandwich.md)
 - [Adobo Chicken (Philippine)](../../catalogue/recipes/a/adobo-chicken-philippine.md)

@@ -12,7 +12,8 @@ decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -25,7 +26,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## Goes with
 
 - **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 4 of our 18 recipes with brown rice have it, 33.6 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 18 recipes with brown rice have it, 6.2 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 18 recipes with brown rice have it, 6.1 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 4 of our 18 recipes with brown rice have it, 3.7 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 3 of our 18 recipes with brown rice have it, 2.0 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 5 of our 18 recipes with brown rice have it, 1.9 times as often as by chance

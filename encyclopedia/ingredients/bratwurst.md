@@ -8,7 +8,8 @@ Type of sausage. [Wikipedia](https://en.wikipedia.org/wiki/Bratwurst) · [Nederl
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -44,7 +45,7 @@ Sausages, pork, raw (raw; borrowed from sausage).
 | Carbohydrate | 9.6 g |
 | Sugars | 2.8 g |
 | Fibre | 2.8 g |
-| Salt | below 1.175 g |
+| Salt | 1.175 g (calculated) |
 | Calcium | 103 mg |
 | Iron | 0.9 mg |
 | Magnesium | 13 mg |

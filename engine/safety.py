@@ -9,6 +9,11 @@ from .recipe import Finding
 
 FOLDER = Path(__file__).resolve().parent.parent/'safety'
 
+GROUND = re.compile(r'(?i)\b(?:ground|minced?|gehakte?|gemalen|tartaar|tartare?)\b')         # its outside is everywhere: never rosé
+DRIED = re.compile(r'(?i)\b(?:dry|dried|gedroogde?|droge)\b')
+COOKED = re.compile(r'(?i)\b(?:tins?|cans?|canned|tinned|jars?|cooked|blik(?:jes?)?|potjes?|gekookte?)\b')
+
+
 class Safety:
     def __init__(self, k):
         self.k = k
@@ -26,32 +31,51 @@ class Safety:
         if not hit: return (f'{name} is {self.k.group[ingredient]}',)
         return (f'{name} is a kind of {self.k.names[hit[0]]}',) if hit[0] != ingredient else ()
 
-    def core_temperature(self, ingredient, vulnerable=False):
-        """-> (degrees, rule) or None"""
+    def core_temperature(self, ingredient, vulnerable=False, line=''):
+        """-> (degrees, rule) or None. line: the words of the recipe; steak that is ground is no steak any more"""
         if ingredient in self.rules['follow_the_label']: return None
         found = self.find('core_temperature', ingredient)
-        special = [r for r in found if r.get('exception')]
+        special = [r for r in found if r.get('exception')] if not GROUND.search(line) else []
+        found = [r for r in found if not r.get('exception')] or found
         need = lambda r: r.get('vulnerable_min_c', r['min_c']) if vulnerable else r['min_c']
         best = max(special or found, key=need, default=None)
         return (need(best), best) if best else None
 
     def advice(self, ingredient, vulnerable=False, line='', heat=True, raw=True):
-        """Every rule about this ingredient as [(what to do, sources)], for a page. line: the words of the recipe, "2 tins of beans". raw: may it be eaten raw here?"""
-        out, name, tinned = [], self.k.names[ingredient], bool(re.search(r'(?i)\b(?:tins?|cans?|canned|tinned|jars?|cooked|blik(?:jes?)?|potjes?|gekookte?)\b', line)) or 'canned' in ingredient
-        if ingredient in self.rules['no_rule_yet']: out.append((f'{name}: there is a risk, but we found no official rule yet. Look it up before you use it', ()))
-        core = self.core_temperature(ingredient, vulnerable) if heat else None
-        if core: out.append((f'{name}: {core[0]} °C in the middle', self.cite(core[1])))
-        for r in self.find('cook_through', ingredient): out.append((f"{name}: {r['sign']}", self.cite(r)))
-        for r in self.find('needs_heat', ingredient): out.append((f"{name}: {r['text'][0].lower()}{r['text'][1:]}", self.cite(r)))
-        for r in self.find('warn', ingredient) if not line else [r for r in self.find('warn', ingredient) if not r.get('not_in_dishes')]: out.append((f"{name}: {r['text'][0].lower()}{r['text'][1:]}", self.cite(r)))
-        if not tinned:
-            for r in self.find('raw_fish', ingredient) if raw else ():
-                if ingredient not in self.rules['follow_the_label']: out.append((f"{name}, if you eat it raw or half raw: freeze it first, {r['freeze']}", self.cite(r)))
-            for r in self.find('boil_dried', ingredient): out.append((f"{'' if re.search(r'(?i)dr(?:y|ied)|gedroogd', line) else 'if they are '}dried {name}: soak {r['soak_hours']} hours, new water, boil {r['boil_minutes']} minutes", self.cite(r)))
-        for r in self.find('look_alike', ingredient): out.append((f"{name}, picked yourself: it is mistaken for {r['danger']}. {r.get('tell', '')}".strip(), self.cite(r)))
+        """Every rule about this ingredient as [(what to do, sources)], for a page.
+
+        line: the words of the recipe, "2 tins of beans". heat: is it still to be heated? raw: may it be eaten raw here?
+        """
+        name, said = self.k.names[ingredient], []
+        small = lambda text: text[0].lower() + text[1:]
+        cooked_before = 'canned' in ingredient or bool(COOKED.search(line)) and not DRIED.search(line)       # "dried, or from a tin": the rule for dried counts
+
+        def add(text, rule=None):
+            said.append((text.strip(), self.cite(rule) if rule else ()))
+
+        if ingredient in self.rules['no_rule_yet']:
+            add(f'{name}: there is a risk, but we found no official rule yet. Look it up before you use it')
+        if heat and (core := self.core_temperature(ingredient, vulnerable, line)):
+            add(f'{name}: {core[0]} °C in the middle', core[1])
+        for r in self.find('cook_through', ingredient):
+            add(f"{name}: {r['sign']}", r)
+        for r in self.find('needs_heat', ingredient):
+            add(f"{name}: {small(r['text'])}", r)
+        for r in self.find('warn', ingredient):
+            if not (line and r.get('not_in_dishes')):
+                add(f"{name}: {small(r['text'])}", r)
+        if raw and not cooked_before and ingredient not in self.rules['follow_the_label']:
+            for r in self.find('raw_fish', ingredient):
+                add(f"{name}, if you eat it raw or half raw: freeze it first, {r['freeze']}", r)
+        if not cooked_before:
+            for r in self.find('boil_dried', ingredient):
+                add(f"{'' if DRIED.search(line) else 'if they are '}dried {name}: soak {r['soak_hours']} hours, new water, boil {r['boil_minutes']} minutes", r)
+        for r in self.find('look_alike', ingredient):
+            add(f"{name}, picked yourself: it is mistaken for {r['danger']}. {r.get('tell', '')}", r)
         if vulnerable:
-            for r in self.find('vulnerable', ingredient): out.append((f"{name}: {r['text']}" if 'text' in r else f"{name}: not {r['avoid']}", self.cite(r)))
-        return out
+            for r in self.find('vulnerable', ingredient):
+                add(f"{name}: {r['text']}" if 'text' in r else f"{name}: not {r['avoid']}", r)
+        return said
 
     def leave_out(self, ingredient):
         """Never propose this to somebody who is pregnant or otherwise vulnerable"""

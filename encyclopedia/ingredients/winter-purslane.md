@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Claytonia perfoliata*. [Wikipedia](https://en.wikipedia.org/wiki/Claytonia_perfoliata) · [Nederlands](https://nl.wikipedia.org/wiki/Winterpostelein) · [Wikidata Q1376670](https://www.wikidata.org/wiki/Q1376670)
+Latin: *Claytonia perfoliata*. [Wikipedia](https://en.wikipedia.org/wiki/Claytonia_perfoliata) · [Nederlands](https://nl.wikipedia.org/wiki/Winterpostelein) · [Wikidata Q1376670](https://www.wikidata.org/wiki/Q1376670)
 
 ## In the wild
 

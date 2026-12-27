@@ -23,7 +23,7 @@ Turkish delight, without nuts (as-sold; same food).
 | Carbohydrate | 77.9 g |
 | Sugars | 68.6 g |
 | Fibre | 0 g |
-| Salt | below 0.0775 g |
+| Salt | 0.0775 g (calculated) |
 | Calcium | 10 mg |
 | Iron | 0.2 mg |
 | Magnesium | 2 mg |

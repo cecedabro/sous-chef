@@ -10,7 +10,7 @@ Source: [Ras el hanout](../../catalogue/mixes/ras-el-hanout.md). A script picked
 - [Baharat](../mixes/w-baharat.md): shares cardamom, cumin, cloves, cinnamon, nutmeg, allspice, ginger, chili pepper, coriander seed, black pepper, paprika, turmeric, anise, saffron
 - [Advieh](../mixes/w-advieh.md): shares cardamom, cumin, cloves, cinnamon, nutmeg, mace, ginger, coriander seed, black pepper, turmeric, saffron
 - [Curry powder](../mixes/w-curry-powder.md): shares cardamom, cumin, cinnamon, ginger, chili pepper, coriander seed, black pepper, fenugreek, turmeric, saffron
-- [Speculaaskruiden](../mixes/nl-speculaaskruiden.md): shares cardamom, cloves, cinnamon, nutmeg, mace, allspice, coriander seed, black pepper, anise
+- [Homemade Baharat](../mixes/h-homemade-baharat.md): shares cardamom, cumin, cloves, cinnamon, nutmeg, allspice, coriander seed, black pepper
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

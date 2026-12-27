@@ -12,7 +12,8 @@ tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -21,18 +22,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[rice milk](../ingredients/rice-milk.md)**: 3 of our 828 recipes with flour have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 7 of our 828 recipes with flour have it, 4.5 times as often as by chance
-- **[fresh yeast](../ingredients/fresh-yeast.md)**: 6 of our 828 recipes with flour have it, 4.4 times as often as by chance
-- **[baking soda](../ingredients/baking-soda.md)**: 110 of our 828 recipes with flour have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[shortening](../ingredients/shortening.md)**: 51 of our 828 recipes with flour have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[blueberry](../ingredients/blueberry.md)**: 5 of our 828 recipes with flour have it, 4.3 times as often as by chance
-- **[eel](../ingredients/eel.md)**: 4 of our 828 recipes with flour have it, 4.1 times as often as by chance
-- **[dry yeast](../ingredients/dry-yeast.md)**: 58 of our 828 recipes with flour have it, 4.1 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 180 of our 828 recipes with flour have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[pearl onion](../ingredients/pearl-onion.md)**: 3 of our 828 recipes with flour have it, 3.8 times as often as by chance
-- **[black cumin](../ingredients/black-cumin.md)**: 3 of our 828 recipes with flour have it, 3.8 times as often as by chance
-- **[buttermilk](../ingredients/buttermilk.md)**: 32 of our 828 recipes with flour have it, 3.6 times as often as by chance
+- **[rice milk](../ingredients/rice-milk.md)**: 3 of our 826 recipes with flour have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 7 of our 826 recipes with flour have it, 4.5 times as often as by chance
+- **[fresh yeast](../ingredients/fresh-yeast.md)**: 6 of our 826 recipes with flour have it, 4.4 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 110 of our 826 recipes with flour have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[shortening](../ingredients/shortening.md)**: 51 of our 826 recipes with flour have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[blueberry](../ingredients/blueberry.md)**: 5 of our 826 recipes with flour have it, 4.3 times as often as by chance
+- **[eel](../ingredients/eel.md)**: 4 of our 826 recipes with flour have it, 4.1 times as often as by chance
+- **[dry yeast](../ingredients/dry-yeast.md)**: 60 of our 826 recipes with flour have it, 4.1 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 180 of our 826 recipes with flour have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[pearl onion](../ingredients/pearl-onion.md)**: 3 of our 826 recipes with flour have it, 3.8 times as often as by chance
+- **[old gouda](../ingredients/old-gouda.md)**: 3 of our 826 recipes with flour have it, 3.8 times as often as by chance
+- **[black cumin](../ingredients/black-cumin.md)**: 3 of our 826 recipes with flour have it, 3.8 times as often as by chance
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 16 of our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
@@ -103,7 +104,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/all-purpose-flour](https://www.britannica.com/topic/all-purpose-flour)
 
-## Recipes (828)
+## Recipes (826)
 
 - [Beurre Manié](../../catalogue/recipes/b/beurre-manie.md)
 - [Cake Pan Goop](../../catalogue/recipes/c/cake-pan-goop.md)
@@ -112,7 +113,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Nigerian Wheat Swallow](../../catalogue/recipes/n/nigerian-wheat-swallow.md)
 - [Noodles for Soup](../../catalogue/recipes/n/noodles-for-soup.md)
 - [Roux](../../catalogue/recipes/nl/roux.md)
-- [Soufflé](../../catalogue/recipes/nl/souffle.md)
+- [Sourdough Starter (recipe)](../../catalogue/recipes/s/sourdough-starter-recipe.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

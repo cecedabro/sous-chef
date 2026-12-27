@@ -8,7 +8,8 @@ piece large: about 5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sourc
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -39,10 +40,10 @@ Mushrooms, enoki, raw (raw; same food).
 | Protein | 2.66 g |
 | Fat | 0.29 g |
 | Saturated fat | 0.027 g |
-| Carbohydrate | below 5.11 g |
+| Carbohydrate | 5.11 g (calculated) |
 | Sugars | 0.22 g |
 | Fibre | 2.7 g |
-| Salt | below 0.0075 g |
+| Salt | 0.0075 g (calculated) |
 | Calcium | 0 mg |
 | Iron | 1.15 mg |
 | Magnesium | 16 mg |

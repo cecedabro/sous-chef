@@ -8,7 +8,8 @@ Sugar extracted from the sap of palm trees. [Wikipedia](https://en.wikipedia.org
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -17,7 +18,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 14 recipes with palm sugar have it, 27.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[coconut milk](../ingredients/coconut-milk.md)**: 5 of our 14 recipes with palm sugar have it, 25.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[shallot](../ingredients/shallot.md)**: 3 of our 14 recipes with palm sugar have it, 11.2 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 3 of our 14 recipes with palm sugar have it, 4.8 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 3 of our 14 recipes with palm sugar have it, 4.9 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 14 recipes with palm sugar have it, 1.6 times as often as by chance
 - **[tamarind](../ingredients/tamarind.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 2 of our own recipes
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes

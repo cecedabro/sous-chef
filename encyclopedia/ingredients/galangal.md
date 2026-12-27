@@ -8,7 +8,8 @@ Rhizome of several plants from the ginger family (Zingiberaceae). [Wikipedia](ht
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -17,7 +18,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[shallot](../ingredients/shallot.md)**: 6 of our 7 recipes with galangal have it, 44.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 7 recipes with galangal have it, 35.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[turmeric](../ingredients/turmeric.md)**: 5 of our 7 recipes with galangal have it, 20.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[ginger](../ingredients/ginger.md)**: 5 of our 7 recipes with galangal have it, 16.1 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 5 of our 7 recipes with galangal have it, 16.3 times as often as by chance
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.72); in 2 of our own recipes
 - **[candlenut](../ingredients/candlenut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.67); in 2 of our own recipes
 - **[fresh turmeric](../ingredients/fresh-turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); not in our own recipes

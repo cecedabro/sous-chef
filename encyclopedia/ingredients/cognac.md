@@ -8,7 +8,8 @@ Alcoholic beverage; variety of brandy. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -16,9 +17,9 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[rosemary](../ingredients/rosemary.md)**: 4 of our 10 recipes with cognac have it, 15.7 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 4 of our 10 recipes with cognac have it, 15.6 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 10 recipes with cognac have it, 11.7 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 4 of our 10 recipes with cognac have it, 9.9 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 4 of our 10 recipes with cognac have it, 9.8 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 10 recipes with cognac have it, 4.0 times as often as by chance
 - **[chicken liver](../ingredients/chicken-liver.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[benedictine](../ingredients/benedictine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

@@ -8,7 +8,8 @@ Family of fishes. Latin: *Engraulidae*. [Wikipedia](https://en.wikipedia.org/wik
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -17,8 +18,8 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[capers](../ingredients/capers.md)**: 5 of our 13 recipes with anchovy have it, 58.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[parsley](../ingredients/parsley.md)**: 4 of our 13 recipes with anchovy have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[capers](../ingredients/capers.md)**: 5 of our 13 recipes with anchovy have it, 60.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[parsley](../ingredients/parsley.md)**: 4 of our 13 recipes with anchovy have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with anchovy have it, 3.1 times as often as by chance
 - **[sardine](../ingredients/sardine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

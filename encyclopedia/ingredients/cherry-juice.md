@@ -12,7 +12,8 @@ decilitre: about 113.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -28,7 +29,7 @@ Cherry juice, tart (as-sold; same food).
 | Protein | 0.31 g |
 | Fat | 0.54 g |
 | Sugars | 12.21 g |
-| Salt | below 0.01 g |
+| Salt | 0.01 g (calculated) |
 | Calcium | 13 mg |
 | Iron | 0.42 mg |
 | Magnesium | 11 mg |

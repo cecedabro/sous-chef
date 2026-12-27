@@ -8,7 +8,8 @@ Beef steak cut from the loin. [Wikipedia](https://en.wikipedia.org/wiki/Sirloin_
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -17,8 +18,8 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[rosemary](../ingredients/rosemary.md)**: 7 of our 17 recipes with sirloin have it, 16.2 times as often as by chance
-- **[red wine](../ingredients/red-wine.md)**: 3 of our 17 recipes with sirloin have it, 13.4 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 7 of our 17 recipes with sirloin have it, 16.0 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 3 of our 17 recipes with sirloin have it, 12.9 times as often as by chance
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 17 recipes with sirloin have it, 9.0 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 5 of our 17 recipes with sirloin have it, 7.2 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 3 of our 17 recipes with sirloin have it, 6.7 times as often as by chance

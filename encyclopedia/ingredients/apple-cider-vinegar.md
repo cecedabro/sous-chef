@@ -12,7 +12,8 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -24,8 +25,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 23 of our 81 recipes with apple cider vinegar have it, 14.5 times as often as by chance
 - **[molasses](../ingredients/molasses.md)**: 12 of our 81 recipes with apple cider vinegar have it, 14.0 times as often as by chance
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 11 of our 81 recipes with apple cider vinegar have it, 11.7 times as often as by chance
-- **[ice](../ingredients/ice.md)**: 10 of our 81 recipes with apple cider vinegar have it, 10.5 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 27 of our 81 recipes with apple cider vinegar have it, 9.9 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 10 of our 81 recipes with apple cider vinegar have it, 9.9 times as often as by chance
 - **[maple syrup](../ingredients/maple-syrup.md)**: 5 of our 81 recipes with apple cider vinegar have it, 9.3 times as often as by chance
 - **[hot sauce](../ingredients/hot-sauce.md)**: 4 of our 81 recipes with apple cider vinegar have it, 6.2 times as often as by chance
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes

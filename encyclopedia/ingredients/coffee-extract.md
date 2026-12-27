@@ -4,7 +4,7 @@
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 3 of our 4 recipes with coffee extract have it, 3.8 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 3 of our 4 recipes with coffee extract have it, 3.9 times as often as by chance
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[coffee liqueur](../ingredients/coffee-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes

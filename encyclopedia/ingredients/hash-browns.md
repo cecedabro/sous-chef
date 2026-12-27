@@ -28,17 +28,17 @@ Potatoes, hash brown, home-prepared (cooked; same food).
 | Protein | 3 g |
 | Fat | 12.52 g |
 | Saturated fat | 1.883 g |
-| Carbohydrate | below 31.91 g |
+| Carbohydrate | 31.91 g (calculated) |
 | Sugars | 1.49 g |
 | Fibre | 3.2 g |
-| Salt | below 0.855 g |
+| Salt | 0.855 g (calculated) |
 | Calcium | 14 mg |
 | Iron | 0.55 mg |
 | Magnesium | 35 mg |
 | Potassium | 576 mg |
 | Zinc | 0.47 mg |
 | Selenium | 0.5 µg |
-| Vitamin A | below 0.5 µg |
+| Vitamin A | 0.5 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.172 mg |
 | Vitamin B2 (riboflavin) | 0.033 mg |
 | Vitamin B3 (niacin) | 2.302 mg |

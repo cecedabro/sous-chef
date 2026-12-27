@@ -8,7 +8,8 @@ Snack food consisting of any mixture of mechanically or manually combined nuts. 
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -17,18 +18,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[cocoa mass](../ingredients/cocoa-mass.md)**: 3 of our 35 recipes with mixed nuts have it, 45.4 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 35 recipes with mixed nuts have it, 12.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 18 of our 35 recipes with mixed nuts have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[raisin](../ingredients/raisin.md)**: 6 of our 35 recipes with mixed nuts have it, 6.9 times as often as by chance
-- **[yeast](../ingredients/yeast.md)**: 3 of our 35 recipes with mixed nuts have it, 6.7 times as often as by chance
-- **[baking soda](../ingredients/baking-soda.md)**: 7 of our 35 recipes with mixed nuts have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[baking powder](../ingredients/baking-powder.md)**: 12 of our 35 recipes with mixed nuts have it, 6.4 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 4 of our 35 recipes with mixed nuts have it, 6.1 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 3 of our 35 recipes with mixed nuts have it, 5.6 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 35 recipes with mixed nuts have it, 5.5 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 14 of our 35 recipes with mixed nuts have it, 4.9 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 4 of our 35 recipes with mixed nuts have it, 3.7 times as often as by chance
+- **[cocoa mass](../ingredients/cocoa-mass.md)**: 3 of our 33 recipes with mixed nuts have it, 48.2 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 33 recipes with mixed nuts have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 18 of our 33 recipes with mixed nuts have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[yeast](../ingredients/yeast.md)**: 3 of our 33 recipes with mixed nuts have it, 7.4 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 6 of our 33 recipes with mixed nuts have it, 7.3 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 7 of our 33 recipes with mixed nuts have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[baking powder](../ingredients/baking-powder.md)**: 12 of our 33 recipes with mixed nuts have it, 6.8 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 3 of our 33 recipes with mixed nuts have it, 5.9 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 33 recipes with mixed nuts have it, 5.9 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 3 of our 33 recipes with mixed nuts have it, 4.9 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 13 of our 33 recipes with mixed nuts have it, 4.8 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 4 of our 33 recipes with mixed nuts have it, 3.4 times as often as by chance
 - **[pretzel](../ingredients/pretzel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[mixed fruit](../ingredients/mixed-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -42,8 +43,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - [cinnamon](../ingredients/cinnamon.md) + [mixed nuts](../ingredients/mixed-nuts.md) + [vanilla extract](../ingredients/vanilla-extract.md): 6 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [mixed nuts](../ingredients/mixed-nuts.md) + [raisin](../ingredients/raisin.md): 5 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [mixed nuts](../ingredients/mixed-nuts.md): 4 recipes
-- [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [mixed nuts](../ingredients/mixed-nuts.md): 3 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [mixed nuts](../ingredients/mixed-nuts.md): 3 recipes
 
 ## Cuisines that use it most
 
@@ -61,7 +61,7 @@ Nuts, mixed (as-sold; same food).
 | Saturated fat | 7.72 g |
 | Carbohydrate | 11.6 g |
 | Sugars | 5.6 g |
-| Salt | below 0.0125 g |
+| Salt | 0.0125 g (calculated) |
 | Calcium | 94 mg |
 | Iron | 2.93 mg |
 | Magnesium | 222 mg |
@@ -88,16 +88,16 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (35)
+## Recipes (33)
 
 - [Choco-koekjescake](../../catalogue/recipes/nl/choco-koekjescake.md)
 - [Cherry Cobbler in a Crock Pot](../../catalogue/recipes/c/cherry-cobbler-in-a-crock-pot.md)
 - [Chew Bread](../../catalogue/recipes/c/chew-bread.md)
 - [Chocolate and Banana Bread](../../catalogue/recipes/c/chocolate-and-banana-bread.md)
-- [Bietensalade met kaas en noten](../../catalogue/recipes/nl/bietensalade-met-kaas-en-noten.md)
 - [Asida bil Zibda (Libyan Semolina Pudding)](../../catalogue/recipes/a/asida-bil-zibda-libyan-semolina-pudding.md)
 - [Choco-Nutty Pie](../../catalogue/recipes/c/choco-nutty-pie.md)
 - [Chocolate Balls](../../catalogue/recipes/c/chocolate-balls.md)
+- [Chocolate Chip Coffee Cake](../../catalogue/recipes/c/chocolate-chip-coffee-cake.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

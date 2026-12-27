@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Spinacia oleracea*. [Wikipedia](https://en.wikipedia.org/wiki/Spinach) · [Nederlands](https://nl.wikipedia.org/wiki/Spinazie) · [Wikidata Q81464](https://www.wikidata.org/wiki/Q81464)
+Latin: *Spinacia oleracea*. [Wikipedia](https://en.wikipedia.org/wiki/Spinach) · [Nederlands](https://nl.wikipedia.org/wiki/Spinazie) · [Wikidata Q81464](https://www.wikidata.org/wiki/Q81464)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -32,7 +33,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 62 recipes with spinach have it, 7.1 times as often as by chance
 - **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 62 recipes with spinach have it, 6.8 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 7 of our 62 recipes with spinach have it, 6.6 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 9 of our 62 recipes with spinach have it, 5.7 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 9 of our 62 recipes with spinach have it, 5.5 times as often as by chance
 - **[eggplant](../ingredients/eggplant.md)**: 3 of our 62 recipes with spinach have it, 4.9 times as often as by chance
 - **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 62 recipes with spinach have it, 4.8 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 7 of our 62 recipes with spinach have it, 4.7 times as often as by chance
@@ -62,7 +63,11 @@ Spinach can be bought loosely or in prepackaged bags.  You can get better qualit
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Spinach), CC BY-SA 4.0.
 
-## Season
+## In season in the Netherlands
+
+spring. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
+
+## What the cookbook says about the season
 
 Spinach is a 'cool season' crop, which means it's best planted in cold ground, at the end of the winter, making it available from early spring. Many spinach cultivars can also be planted in the late summer months for a fall crop. In cooler climates, the season may last throughout the summer.
 In the beginning and end of the year spinach grown in greenhouses (which has smaller leaves) is available. Frozen spinach is also a popular alternative out of season.

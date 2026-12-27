@@ -12,7 +12,8 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -21,13 +22,13 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[palm oil](../ingredients/palm-oil.md)**: 7 of our 27 recipes with okra have it, 15.3 times as often as by chance
 - **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 27 recipes with okra have it, 13.9 times as often as by chance
 - **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 27 recipes with okra have it, 12.6 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 5 of our 27 recipes with okra have it, 9.2 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 5 of our 27 recipes with okra have it, 9.5 times as often as by chance
 - **[ground ginger](../ingredients/ground-ginger.md)**: 4 of our 27 recipes with okra have it, 8.8 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 5 of our 27 recipes with okra have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[canned tomato](../ingredients/canned-tomato.md)**: 5 of our 27 recipes with okra have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[tomato paste](../ingredients/tomato-paste.md)**: 7 of our 27 recipes with okra have it, 7.0 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 27 recipes with okra have it, 6.9 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 27 recipes with okra have it, 5.6 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 27 recipes with okra have it, 6.8 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 5 of our 27 recipes with okra have it, 5.5 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 27 recipes with okra have it, 5.4 times as often as by chance
 - **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes

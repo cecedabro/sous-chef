@@ -12,7 +12,8 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -30,8 +31,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[spring onion](../ingredients/spring-onion.md)**: 14 of our 33 recipes with sesame oil have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[cornstarch](../ingredients/cornstarch.md)**: 7 of our 33 recipes with sesame oil have it, 8.8 times as often as by chance
 - **[chile flakes](../ingredients/chile-flakes.md)**: 4 of our 33 recipes with sesame oil have it, 8.7 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 12 of our 33 recipes with sesame oil have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 33 recipes with sesame oil have it, 7.6 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 12 of our 33 recipes with sesame oil have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[shrimp](../ingredients/shrimp.md)**: 3 of our 33 recipes with sesame oil have it, 7.4 times as often as by chance
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[gochujang](../ingredients/gochujang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes

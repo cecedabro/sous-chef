@@ -125,7 +125,7 @@ Salt and black pepper are in most of them and are left out here. Pairs that sit 
 | [Mulling Spice with Anise](m-mulling-spice-with-anise.md) | names | orange zest, allspice, cloves |
 | [Mulling spices](w-mulling-spices.md) | names | cinnamon, cloves, allspice, nutmeg, star anise, black pepper, cardamom, raisin, orange zest |
 | [Nam phrik](w-nam-phrik.md) | names | chili pepper, garlic, shallot, lime juice, shrimp paste, salt, fish sauce |
-| [Niter kibbeh](nl-niter-kibbeh.md) | names | butter, onion, garlic, ginger, turmeric, cardamom, cinnamon, cloves, nutmeg |
+| [Niter kibbeh](nl-niter-kibbeh.md) | names | butter, garlic, ginger, turmeric, cardamom, cinnamon, cloves, nutmeg |
 | [Niter kibbeh](w-niter-kibbeh.md) | names | basil, fenugreek, cumin, coriander seed, turmeric, cardamom, cinnamon, nutmeg, vegetable oil |
 | [Old Bay Seasoning](w-old-bay-seasoning.md) | names | celery salt, salt, celery seed, red bell pepper, black pepper, paprika, bay leaf, mustard, cardamom ... |
 | [Panch phoron](w-panch-phoron.md) | names | fenugreek, cumin, nigella, mustard seed, fennel seed, celery seed |
@@ -157,7 +157,7 @@ Salt and black pepper are in most of them and are left out here. Pairs that sit 
 | [Shichimi](w-shichimi.md) | names | chili pepper, black pepper |
 | [Smoky Chipotle Marinade](s-smoky-chipotle-marinade.md) | with amounts | hot sauce, adobo sauce, honey, tequila, chicken stock, malt vinegar, mixed meat |
 | [Sofrito](w-sofrito.md) | names | vegetable oil, onion, garlic, black pepper, olive oil, tomato, carrot, bay leaf, celery ... |
-| [Speculaaskruiden](nl-speculaaskruiden.md) | names | cinnamon, nutmeg, ground ginger, cloves, anise, black pepper, coriander seed, mace, cardamom ... |
+| [Speculaaskruiden](nl-speculaaskruiden.md) | names | cinnamon, nutmeg, ground ginger, cloves, anise, white pepper, coriander seed, mace, cardamom ... |
 | [Spice Rub](s-spice-rub.md) | with amounts | paprika, salt, black pepper, chipotle powder, brown sugar, lemon zest, rosemary, cayenne pepper |
 | [Spice Rub for Chicken](s-spice-rub-for-chicken.md) | with amounts | black pepper, cayenne pepper, celery seed, garlic powder, paprika, salt, thyme |
 | [Steak Rub](s-steak-rub.md) | with amounts | chili powder, black pepper, coriander seed, garlic powder, smoked paprika, cayenne pepper |

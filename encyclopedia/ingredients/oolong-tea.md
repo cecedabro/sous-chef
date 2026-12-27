@@ -20,17 +20,17 @@ Beverages, tea, Oolong, brewed (as-sold; same food).
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | below 0.15 g |
+| Carbohydrate | 0.15 g (calculated) |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 0.0075 g |
+| Salt | 0.0075 g (calculated) |
 | Calcium | 1 mg |
 | Iron | 0 mg |
 | Magnesium | 1 mg |
 | Potassium | 12 mg |
 | Zinc | 0.01 mg |
 | Selenium | 0 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |
 | Vitamin B3 (niacin) | 0.06 mg |

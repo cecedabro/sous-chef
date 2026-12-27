@@ -8,7 +8,7 @@ Soup with tomato pulp as a main ingredient. [Wikipedia](https://en.wikipedia.org
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -35,7 +35,7 @@ Soup, tomato, carton, chilled (as-sold; same food).
 | Carbohydrate | 4.3 g |
 | Sugars | 3.3 g |
 | Fibre | 1.4 g |
-| Salt | below 0.495 g |
+| Salt | 0.495 g (calculated) |
 | Calcium | 17 mg |
 | Iron | 0.31 mg |
 | Magnesium | 9 mg |

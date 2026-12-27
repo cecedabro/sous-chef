@@ -6,7 +6,7 @@ revision: 426872
 license: "CC BY-SA 4.0"
 category: "Main course recipes"
 servings: "4 tot 6 pers."
-time: "3 hours - van tevoren 1 nacht weken"
+time: "3 hours - van tevoren 8 hours weken"
 quality: "A"
 ---
 
@@ -31,7 +31,6 @@ Kruudmoes is een stevige en voedzame pap (gekruide gort) die zowel warm, lauw al
 - zuring
 - Eventueel ook: brandneteltoppen en zwartebessenblad
 - schaal om in te weken
-- pan om in te koken
 
 ## Procedure
 

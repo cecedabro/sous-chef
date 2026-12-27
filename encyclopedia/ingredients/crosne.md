@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Stachys affinis*. [Wikipedia](https://en.wikipedia.org/wiki/Stachys_affinis) · [Nederlands](https://nl.wikipedia.org/wiki/Stachys_affinis) · [Wikidata Q1758702](https://www.wikidata.org/wiki/Q1758702)
+Latin: *Stachys affinis*. [Wikipedia](https://en.wikipedia.org/wiki/Stachys_affinis) · [Nederlands](https://nl.wikipedia.org/wiki/Stachys_affinis) · [Wikidata Q1758702](https://www.wikidata.org/wiki/Q1758702)
 
 ## Nutrition per 100 g
 

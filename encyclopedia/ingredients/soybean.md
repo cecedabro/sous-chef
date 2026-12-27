@@ -12,7 +12,8 @@ decilitre: about 78.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -33,17 +34,17 @@ Soybeans, mature seeds, raw (raw; same food).
 | Protein | 36.49 g |
 | Fat | 19.94 g |
 | Saturated fat | 2.884 g |
-| Carbohydrate | below 20.86 g |
+| Carbohydrate | 20.86 g (calculated) |
 | Sugars | 7.33 g |
 | Fibre | 9.3 g |
-| Salt | below 0.005 g |
+| Salt | 0.005 g (calculated) |
 | Calcium | 277 mg |
 | Iron | 15.7 mg |
 | Magnesium | 280 mg |
 | Potassium | 1797 mg |
 | Zinc | 4.89 mg |
 | Selenium | 17.8 µg |
-| Vitamin A | below 2.2 µg |
+| Vitamin A | 2.2 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.874 mg |
 | Vitamin B2 (riboflavin) | 0.87 mg |
 | Vitamin B3 (niacin) | 1.623 mg |

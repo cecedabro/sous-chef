@@ -12,7 +12,8 @@ piece: about 270 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -55,7 +56,7 @@ When choosing coconuts, you'll want to give them a shake to make sure they still
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Coconut), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 As the tree fruits regularly, coconuts are in season year-round.
 

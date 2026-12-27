@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Urtica dioica*. [Wikipedia](https://en.wikipedia.org/wiki/Urtica_dioica) · [Nederlands](https://nl.wikipedia.org/wiki/Grote_brandnetel) · [Wikidata Q155909](https://www.wikidata.org/wiki/Q155909)
+Latin: *Urtica dioica*. [Wikipedia](https://en.wikipedia.org/wiki/Urtica_dioica) · [Nederlands](https://nl.wikipedia.org/wiki/Grote_brandnetel) · [Wikidata Q155909](https://www.wikidata.org/wiki/Q155909)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## In the wild
 
@@ -24,7 +25,7 @@ Like other leafy greens, nettles can be used fresh or kept for a brief period of
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Nettle), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Peak season for nettles in the wild is in spring. Once the plants flower, the greens get tougher and less desirable.
 

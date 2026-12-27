@@ -8,7 +8,8 @@ Species of fish. Latin: *Limanda limanda*. [Wikipedia](https://en.wikipedia.org/
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -28,7 +29,7 @@ Dab, raw (raw; same food).
 | Fat | 1.2 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Salt | below 0.1925 g |
+| Salt | 0.1925 g (calculated) |
 | Calcium | 24 mg |
 | Iron | 0.3 mg |
 | Magnesium | 24 mg |

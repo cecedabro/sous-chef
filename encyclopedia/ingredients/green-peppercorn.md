@@ -4,7 +4,7 @@
 
 ## What it is
 
-Spice. [Wikidata Q103795986](https://www.wikidata.org/wiki/Q103795986)
+[Wikidata Q103795986](https://www.wikidata.org/wiki/Q103795986)
 
 ## Goes with
 

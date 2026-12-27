@@ -8,11 +8,12 @@ Species of annual flowering plant in the family Ranunculaceae. Latin: *Nigella s
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[yeast](../ingredients/yeast.md)**: 3 of our 4 recipes with black cumin have it, 58.9 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 3 of our 4 recipes with black cumin have it, 61.1 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 3 of our 4 recipes with black cumin have it, 3.8 times as often as by chance
 
 ## In spice mixes and flavour bases

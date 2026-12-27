@@ -14,7 +14,8 @@ quality: "A"
 
 ## Ingredients
 
-- 1,5 kg aardappelen
+- 1
+- 5 kg aardappelen
 - 500 gr zure appelen
 - 250 gr zoete appelen
 - 125 gr magere spekblokjes

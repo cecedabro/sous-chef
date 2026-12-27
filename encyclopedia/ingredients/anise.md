@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Pimpinella anisum*. [Wikipedia](https://en.wikipedia.org/wiki/Anise) · [Nederlands](https://nl.wikipedia.org/wiki/Anijs) · [Wikidata Q28692](https://www.wikidata.org/wiki/Q28692)
+Latin: *Pimpinella anisum*. [Wikipedia](https://en.wikipedia.org/wiki/Anise) · [Nederlands](https://nl.wikipedia.org/wiki/Anijs) · [Wikidata Q28692](https://www.wikidata.org/wiki/Q28692)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -23,8 +24,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 13 recipes with anise have it, 6.6 times as often as by chance
 - **[lemon](../ingredients/lemon.md)**: 3 of our 13 recipes with anise have it, 5.9 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 4 of our 13 recipes with anise have it, 5.7 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 5 of our 13 recipes with anise have it, 2.0 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 5 of our 13 recipes with anise have it, 2.0 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 5 of our 13 recipes with anise have it, 2.0 times as often as by chance
 - **[sambuca](../ingredients/sambuca.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[mace](../ingredients/mace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

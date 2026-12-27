@@ -12,7 +12,8 @@ decilitre: about 10.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -28,9 +29,9 @@ Spearmint, dried (dried; same food).
 | Protein | 19.93 g |
 | Fat | 6.03 g |
 | Saturated fat | 1.577 g |
-| Carbohydrate | below 22.24 g |
+| Carbohydrate | 22.24 g (calculated) |
 | Fibre | 29.8 g |
-| Salt | below 0.86 g |
+| Salt | 0.86 g (calculated) |
 | Calcium | 1488 mg |
 | Iron | 87.47 mg |
 | Magnesium | 602 mg |

@@ -8,7 +8,8 @@ piece: about 325 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -31,7 +32,7 @@ Gherkins, raw (raw; same food).
 | Saturated fat | trace |
 | Carbohydrate | 1.8 g |
 | Sugars | 1.6 g |
-| Salt | below 0.0275 g |
+| Salt | 0.0275 g (calculated) |
 | Calcium | 25 mg |
 | Iron | 0.3 mg |
 | Magnesium | 15 mg |

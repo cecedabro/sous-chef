@@ -8,7 +8,8 @@ Lightly salted and cold smoked herring. [Wikipedia](https://en.wikipedia.org/wik
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -28,7 +29,7 @@ Kippers, flesh only, grilled (cooked; same food).
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 2.3675 g |
+| Salt | 2.3675 g (calculated) |
 | Calcium | 39 mg |
 | Iron | 1.51 mg |
 | Magnesium | 47 mg |

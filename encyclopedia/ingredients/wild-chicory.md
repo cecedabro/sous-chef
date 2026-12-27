@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Cichorium intybus*. [Wikipedia](https://en.wikipedia.org/wiki/Chicory) · [Nederlands](https://nl.wikipedia.org/wiki/Wilde_cichorei) · [Wikidata Q2544599](https://www.wikidata.org/wiki/Q2544599)
+Latin: *Cichorium intybus*. [Wikipedia](https://en.wikipedia.org/wiki/Chicory) · [Nederlands](https://nl.wikipedia.org/wiki/Wilde_cichorei) · [Wikidata Q2544599](https://www.wikidata.org/wiki/Q2544599)
 
 ## In the wild
 

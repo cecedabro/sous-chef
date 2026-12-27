@@ -8,9 +8,9 @@ Genus of plants. Latin: *Cucurbita*. [Wikipedia](https://en.wikipedia.org/wiki/C
 
 ## Goes with
 
-- **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 7 recipes with squash have it, 75.7 times as often as by chance
+- **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 7 recipes with squash have it, 79.0 times as often as by chance
 - **[eggplant](../ingredients/eggplant.md)**: 3 of our 7 recipes with squash have it, 43.3 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 4 of our 7 recipes with squash have it, 21.4 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 4 of our 7 recipes with squash have it, 21.6 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 7 recipes with squash have it, 11.6 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 3 of our 7 recipes with squash have it, 4.9 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 7 recipes with squash have it, 2.4 times as often as by chance

@@ -1,6 +1,6 @@
 # Data
 
-Everything the app knows comes from here, and can be traced back to here. **You can update all of it without AI**: see below.
+Everything the app knows comes from here, and can be traced back to here. **You can update all of it without AI**: 15 of the 18 sources with one command, the other three by hand. See below.
 
 | Folder or file | What | Who changes it |
 |---|---|---|
@@ -63,7 +63,34 @@ kohlrabi = koolrabi ; kohl rabi, nl:koolraap boven de grond ; <cabbage !mustard
 English name `=` Dutch name `;` other names for the same thing (`nl:` in front of Dutch ones) `;` `<` is a kind of, `~` is made from, `!` contains and `?` often contains an allergen.
 Then `python3 -m pipeline report && python3 tools/build_encyclopedia.py`. Nutrition and weights are found by name when a table has it. For what it is and its Latin name: `python3 -m pipeline suggest kohlrabi`. For a picture: [art/](../art/).
 
-Two sources say "by hand" in `status`: there the makers have no fixed address to download from. Their card says where to look.
+### Adding a nutrient
+
+1. Add it to [knowledge/nutrients.yaml](../knowledge/nutrients.yaml): our name, English, Dutch, the unit, and under `called` what each table calls it. A name that gives not one number stops the build.
+2. A daily amount? Then also in [daily-intake.yaml](../knowledge/daily-intake.yaml) (the EU label) or [reference-intakes.yaml](../knowledge/reference-intakes.yaml) (EFSA), with the source.
+3. On the encyclopedia pages too? Add it to `SHOW` in [engine/ingredient_page.py](../engine/ingredient_page.py). The app shows it without that.
+4. `python3 -m pipeline report && python3 tools/build_encyclopedia.py`
+
+### Adding a safety rule
+
+1. The source first: who, title, address and the date you read it, in [safety/sources.yaml](../safety/sources.yaml). Dutch or European if there is one.
+2. The rule in [safety/rules.yaml](../safety/rules.yaml), under the right kind. `applies_to` takes an ingredient, a family (`fish`) or `group:meat`. The build stops at a name or source that does not exist.
+3. A test in `tests/` with one food that must get the rule and one that must not. Then build as above.
+
+### Adding a recipe
+
+- **For yourself**: not possible in the app yet. A recipe you bought or copied may never go into this public repo.
+- **From an open cookbook**: they come in with their source (`dutch-cookbook` by script, the English one as below). A mistake in the text? Correct it at the source, then update.
+- **As exact steps**: a file in `knowledge/recipes/`, with a recipe from the catalogue as its `source`. Copy an existing one; `python3 -m engine check <name>` says what is wrong.
+
+### The three sources by hand
+
+`status` says "by hand" at three. The taste database has no fixed address: its card says where to look. The English cookbook and the Wikipedia articles are 220 MB of texts: [how to renew them](../catalogue/README.md#rebuilding-it).
+
+### After an update
+
+- **A test fails with "has a new edition"?** The number in that test was read by a person in the old edition. Look it up in the new file; is it right, then write it in the test.
+- **Was a source taken over?** Look at `version:` on its card and at the attribution at the end of this page.
+- **"Another form than before"?** The maker changed the file or the page. We keep the old data, so there is no hurry. The reader is in `pipeline/tables.py`, or the file that has the name of the source.
 
 ## How it goes from a file to a claim
 
@@ -106,7 +133,7 @@ sqlite3 data/knowledge.db "SELECT amount, unit, food, record, folder FROM number
 | [wikidata](sources/wikidata/source.yaml) | Written | What it is, Latin name, a check of our Dutch name, and its number in eight other databases |
 | [eu-season-calendar](sources/eu-season-calendar/source.yaml) | Written | Which fruit and vegetables are in season here, per season |
 | [efsa-botanicals](sources/efsa-botanicals/source.yaml) | Written | Plants with substances EFSA wants looked at, with the part of the plant. **No judgement** about safe or unsafe |
-| [dutch-cookbook](sources/dutch-cookbook/source.yaml) | Written | 570 Dutch recipes. Read by [dutchcookbook.py](../pipeline/dutchcookbook.py) with the words of [dutch-kitchen.yaml](../knowledge/dutch-kitchen.yaml) |
+| [dutch-cookbook](sources/dutch-cookbook/source.yaml) | Written | 568 Dutch recipes. Read by [dutchcookbook.py](../pipeline/dutchcookbook.py) with the words of [dutch-kitchen.yaml](../knowledge/dutch-kitchen.yaml) |
 | [open-food-facts](sources/open-food-facts/source.yaml) | Written | A second opinion on allergens, vegan and vegetarian |
 
 How many ingredients have what: [data report](../docs/data-report.md). The links by hand and by name are not checked by a person yet.
@@ -133,7 +160,7 @@ One nutrition profile always comes from one table; we never mix tables. No clear
 1. Check that the licence allows it in a public repo. If not, it goes in `private/`, which git ignores.
 2. Make `sources/<name>/` with the original files and a `source.yaml`. Copy an existing card; **`limits` is required**, a real sentence: what can this data not tell us?
 3. Put the checksum of each file on the card: `shasum -a 256 <file>`.
-4. Make `links/<name>.csv` if it has foods. Leave out what is not a clear match.
+4. Make `links/<name>.csv` if it has foods, if need be with only its first line; the build says which one. Leave out what is not a clear match.
 5. A food table: write a reader in `pipeline/tables.py`, add it to `_ALL` and give it letters in `PREFIX`; say in `knowledge/nutrients.yaml`, under `called`, how this table names each nutrient; add its name to `TABLES` in `engine/knowledge.py` (the order there is the order of preference); the names are then linked by themselves. Something else: one `add_...` function in `pipeline/build.py` and a table in `schema.sql`.
 6. Can a script get the next version? Then add a `fetch:` line to the card, like the others.
 7. Build, and add a test with a value you read by hand in the original.

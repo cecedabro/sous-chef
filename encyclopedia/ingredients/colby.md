@@ -12,7 +12,8 @@ decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Diet
 
-vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -32,17 +33,17 @@ Cheese, colby (as-sold; same food).
 | Protein | 23.76 g |
 | Fat | 32.11 g |
 | Saturated fat | 20.218 g |
-| Carbohydrate | below 2.57 g |
+| Carbohydrate | 2.57 g (calculated) |
 | Sugars | 0.52 g |
 | Fibre | 0 g |
-| Salt | below 1.51 g |
+| Salt | 1.51 g (calculated) |
 | Calcium | 685 mg |
 | Iron | 0.76 mg |
 | Magnesium | 26 mg |
 | Potassium | 127 mg |
 | Zinc | 3.07 mg |
 | Selenium | 14.5 µg |
-| Vitamin A | below 270.7 µg |
+| Vitamin A | 270.7 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.015 mg |
 | Vitamin B2 (riboflavin) | 0.375 mg |
 | Vitamin B3 (niacin) | 0.093 mg |

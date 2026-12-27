@@ -4,7 +4,7 @@
 
 ## What it is
 
-Part of an egg which feeds the developing embryo (for egg yolks from chickens specifically use Q14523825). [Wikipedia](https://en.wikipedia.org/wiki/Yolk) · [Nederlands](https://nl.wikipedia.org/wiki/Dooier) · [Wikidata Q181409](https://www.wikidata.org/wiki/Q181409)
+Part of an egg which feeds the developing embryo. [Wikipedia](https://en.wikipedia.org/wiki/Yolk) · [Nederlands](https://nl.wikipedia.org/wiki/Dooier) · [Wikidata Q181409](https://www.wikidata.org/wiki/Q181409)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -21,18 +22,18 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[vanilla powder](../ingredients/vanilla-powder.md)**: 3 of our 108 recipes with egg yolk have it, 23.6 times as often as by chance
-- **[cornbread](../ingredients/cornbread.md)**: 4 of our 108 recipes with egg yolk have it, 15.7 times as often as by chance
-- **[mascarpone](../ingredients/mascarpone.md)**: 7 of our 108 recipes with egg yolk have it, 12.5 times as often as by chance
-- **[dried apple](../ingredients/dried-apple.md)**: 3 of our 108 recipes with egg yolk have it, 11.8 times as often as by chance
-- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 7 of our 108 recipes with egg yolk have it, 7.4 times as often as by chance
-- **[vanilla bean](../ingredients/vanilla-bean.md)**: 3 of our 108 recipes with egg yolk have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[heavy cream](../ingredients/heavy-cream.md)**: 24 of our 108 recipes with egg yolk have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[chocolate](../ingredients/chocolate.md)**: 5 of our 108 recipes with egg yolk have it, 5.9 times as often as by chance
-- **[rum](../ingredients/rum.md)**: 3 of our 108 recipes with egg yolk have it, 5.4 times as often as by chance
-- **[condensed milk](../ingredients/condensed-milk.md)**: 4 of our 108 recipes with egg yolk have it, 5.2 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 9 of our 108 recipes with egg yolk have it, 4.8 times as often as by chance
-- **[puff pastry](../ingredients/puff-pastry.md)**: 3 of our 108 recipes with egg yolk have it, 4.7 times as often as by chance
+- **[vanilla powder](../ingredients/vanilla-powder.md)**: 3 of our 123 recipes with egg yolk have it, 20.7 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: 4 of our 123 recipes with egg yolk have it, 13.8 times as often as by chance
+- **[mascarpone](../ingredients/mascarpone.md)**: 8 of our 123 recipes with egg yolk have it, 12.5 times as often as by chance
+- **[vanilla bean](../ingredients/vanilla-bean.md)**: 6 of our 123 recipes with egg yolk have it, 12.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[dried apple](../ingredients/dried-apple.md)**: 3 of our 123 recipes with egg yolk have it, 10.3 times as often as by chance
+- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 9 of our 123 recipes with egg yolk have it, 8.4 times as often as by chance
+- **[gelatin](../ingredients/gelatin.md)**: 4 of our 123 recipes with egg yolk have it, 7.7 times as often as by chance
+- **[chocolate](../ingredients/chocolate.md)**: 6 of our 123 recipes with egg yolk have it, 7.1 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 27 of our 123 recipes with egg yolk have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[condensed milk](../ingredients/condensed-milk.md)**: 5 of our 123 recipes with egg yolk have it, 5.4 times as often as by chance
+- **[puff pastry](../ingredients/puff-pastry.md)**: 4 of our 123 recipes with egg yolk have it, 5.3 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 12 of our 123 recipes with egg yolk have it, 4.9 times as often as by chance
 - **[whole milk](../ingredients/whole-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[cake flour](../ingredients/cake-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
@@ -87,7 +88,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica science/yolk](https://www.britannica.com/science/yolk) · [FoodOn 03542967](http://purl.obolibrary.org/obo/FOODON_03542967)
 
-## Recipes (108)
+## Recipes (123)
 
 - [Crème Anglaise](../../catalogue/recipes/c/creme-anglaise.md)
 - [Crème Brûlée III](../../catalogue/recipes/c/creme-brulee-iii.md)

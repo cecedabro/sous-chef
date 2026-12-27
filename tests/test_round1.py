@@ -167,7 +167,7 @@ class Update(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             new = Path(d)/'flavorgraph'
             shutil.copytree(fetch.SOURCES/'flavorgraph', new)
-            f = next(x for x in new.iterdir() if x.suffix not in ('.yaml', '.md'))
+            f = new/'edges_191120.csv'
             f.write_bytes(fetch.packed(b'<!DOCTYPE html><p>moved') if f.suffix == '.gz' else b'<!DOCTYPE html><p>moved')
             self.assertTrue(fetch.sound('flavorgraph', new))
 

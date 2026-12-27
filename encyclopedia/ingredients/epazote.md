@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Dysphania ambrosioides*. [Wikipedia](https://en.wikipedia.org/wiki/Dysphania_ambrosioides) · [Nederlands](https://nl.wikipedia.org/wiki/Welriekende_ganzenvoet) · [Wikidata Q640032](https://www.wikidata.org/wiki/Q640032)
+Latin: *Dysphania ambrosioides*. [Wikipedia](https://en.wikipedia.org/wiki/Dysphania_ambrosioides) · [Nederlands](https://nl.wikipedia.org/wiki/Welriekende_ganzenvoet) · [Wikidata Q640032](https://www.wikidata.org/wiki/Q640032)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 

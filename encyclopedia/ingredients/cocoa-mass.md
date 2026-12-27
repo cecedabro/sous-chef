@@ -8,15 +8,16 @@ Pure cocoa mass in liquid, semi-liquid, solid or semi-solid form. [Wikipedia](ht
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 8 recipes with cocoa mass have it, 45.4 times as often as by chance
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 8 recipes with cocoa mass have it, 48.2 times as often as by chance
 - **[margarine](../ingredients/margarine.md)**: 4 of our 8 recipes with cocoa mass have it, 14.0 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 8 recipes with cocoa mass have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[baking powder](../ingredients/baking-powder.md)**: 3 of our 8 recipes with cocoa mass have it, 7.0 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 7 of our 8 recipes with cocoa mass have it, 4.4 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 7 of our 8 recipes with cocoa mass have it, 4.5 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 4 of our 8 recipes with cocoa mass have it, 2.6 times as often as by chance
 - **[chocolate](../ingredients/chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[coffee extract](../ingredients/coffee-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

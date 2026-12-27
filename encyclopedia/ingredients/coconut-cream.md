@@ -12,7 +12,8 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -29,9 +30,9 @@ Nuts, coconut cream, raw (liquid expressed from grated meat) (as-sold; same food
 | Protein | 3.63 g |
 | Fat | 34.68 g |
 | Saturated fat | 30.753 g |
-| Carbohydrate | below 4.45 g |
+| Carbohydrate | 4.45 g (calculated) |
 | Fibre | 2.2 g |
-| Salt | below 0.01 g |
+| Salt | 0.01 g (calculated) |
 | Calcium | 11 mg |
 | Iron | 2.28 mg |
 | Magnesium | 28 mg |

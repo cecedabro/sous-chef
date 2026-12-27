@@ -8,7 +8,8 @@ Raw, hard fat of cows or sheep, found around the loins and kidneys. [Wikipedia](
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -23,8 +24,8 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 8 recipes with suet have it, 18.1 times as often as by chance
 - **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 8 recipes with suet have it, 17.9 times as often as by chance
 - **[nutmeg](../ingredients/nutmeg.md)**: 4 of our 8 recipes with suet have it, 12.3 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 4 of our 8 recipes with suet have it, 4.4 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 6 of our 8 recipes with suet have it, 3.8 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 4 of our 8 recipes with suet have it, 4.5 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 6 of our 8 recipes with suet have it, 3.9 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 4 of our 8 recipes with suet have it, 2.6 times as often as by chance
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
@@ -55,7 +56,7 @@ Suet, shredded (as-sold; same food).
 | Saturated fat | 49.9 g |
 | Carbohydrate | 12.1 g |
 | Sugars | 0.2 g |
-| Salt | below 0 g |
+| Salt | 0 g (calculated) |
 | Calcium | trace |
 | Iron | trace |
 | Magnesium | trace |

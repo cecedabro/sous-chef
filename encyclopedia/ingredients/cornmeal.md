@@ -12,7 +12,8 @@ decilitre: about 65 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -24,7 +25,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 4 of our 52 recipes with cornmeal have it, 6.7 times as often as by chance
 - **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 52 recipes with cornmeal have it, 6.6 times as often as by chance
 - **[corn](../ingredients/corn.md)**: 3 of our 52 recipes with cornmeal have it, 4.6 times as often as by chance
-- **[dry yeast](../ingredients/dry-yeast.md)**: 4 of our 52 recipes with cornmeal have it, 4.5 times as often as by chance
+- **[dry yeast](../ingredients/dry-yeast.md)**: 4 of our 52 recipes with cornmeal have it, 4.3 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 12 of our 52 recipes with cornmeal have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 52 recipes with cornmeal have it, 2.9 times as often as by chance
 - **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 52 recipes with cornmeal have it, 2.6 times as often as by chance

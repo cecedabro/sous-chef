@@ -8,7 +8,8 @@ decilitre: about 51.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -24,7 +25,7 @@ Okara (as-sold; same food).
 | Protein | 3.52 g |
 | Fat | 1.73 g |
 | Saturated fat | 0.193 g |
-| Salt | below 0.0225 g |
+| Salt | 0.0225 g (calculated) |
 | Calcium | 80 mg |
 | Iron | 1.3 mg |
 | Magnesium | 26 mg |

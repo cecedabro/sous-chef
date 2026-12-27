@@ -8,7 +8,8 @@ Species of plant, vegetable. Latin: *Vicia faba*. [Wikipedia](https://en.wikiped
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -31,7 +32,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 [Doubanjiang](../mixes/w-doubanjiang.md)
 
-## Season
+## What the cookbook says about the season
 
 Broad bean plants started under glass or over-wintered in a protected location are ready for harvest in mid-spring. For normal crops the season starts at the end of spring and lasts through the summer. As the season progresses the beans grow larger and tougher and become encased in a thick outer skin, which is usually removed before cooking.
 
@@ -51,7 +52,7 @@ Beans, broad, whole, raw (raw; same food).
 | Saturated fat | 0.1 g |
 | Carbohydrate | 7.2 g |
 | Sugars | 1.3 g |
-| Salt | below 0.0025 g |
+| Salt | 0.0025 g (calculated) |
 | Calcium | 23 mg |
 | Iron | 0.9 mg |
 | Magnesium | 24 mg |

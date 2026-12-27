@@ -12,7 +12,8 @@ decilitre: about 82.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -36,17 +37,17 @@ Peas, green, split, mature seeds, raw (raw; the closest food in the table).
 | Protein | 23.12 g |
 | Fat | 3.89 g |
 | Saturated fat | 0.408 g |
-| Carbohydrate | below 39.43 g |
+| Carbohydrate | 39.43 g (calculated) |
 | Sugars | 3.14 g |
 | Fibre | 22.2 g |
-| Salt | below 0.0125 g |
+| Salt | 0.0125 g (calculated) |
 | Calcium | 46 mg |
 | Iron | 4.73 mg |
 | Magnesium | 63 mg |
 | Potassium | 852 mg |
 | Zinc | 3.49 mg |
 | Selenium | 10.7 µg |
-| Vitamin A | below 14.8 µg |
+| Vitamin A | 14.8 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.719 mg |
 | Vitamin B2 (riboflavin) | 0.244 mg |
 | Vitamin B3 (niacin) | 3.608 mg |

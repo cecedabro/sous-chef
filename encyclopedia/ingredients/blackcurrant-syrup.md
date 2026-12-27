@@ -15,7 +15,7 @@ Blackcurrant juice drink/squash, undiluted (as-sold; same food).
 | Carbohydrate | 54.2 g |
 | Sugars | 54.2 g |
 | Fibre | 0 g |
-| Salt | below 0.04 g |
+| Salt | 0.04 g (calculated) |
 | Calcium | 8 mg |
 | Iron | 0.2 mg |
 | Magnesium | 2 mg |

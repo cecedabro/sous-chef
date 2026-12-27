@@ -12,7 +12,8 @@ decilitre: about 138.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -22,7 +23,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 20 recipes with corn syrup have it, 7.1 times as often as by chance
 - **[margarine](../ingredients/margarine.md)**: 5 of our 20 recipes with corn syrup have it, 7.0 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 20 recipes with corn syrup have it, 6.5 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 20 recipes with corn syrup have it, 6.1 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 20 recipes with corn syrup have it, 5.9 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 11 of our 20 recipes with corn syrup have it, 2.8 times as often as by chance
 - **[popcorn](../ingredients/popcorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[horseradish](../ingredients/horseradish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
@@ -56,7 +57,7 @@ Syrup, corn, dark (as-sold; same food).
 | Saturated fat | 0 g |
 | Carbohydrate | 76.6 g |
 | Sugars | 28.1 g |
-| Salt | below 0.4 g |
+| Salt | 0.4 g (calculated) |
 | Calcium | 18 mg |
 | Iron | 0.4 mg |
 | Magnesium | 8 mg |

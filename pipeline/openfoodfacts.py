@@ -34,14 +34,15 @@ class Taxonomy:
                     self.by_name.setdefault(name.lower(), e)
 
     def value(self, entry, what, seen=()):
-        """The value of this ingredient, or else of its nearest parent"""
+        """(the value of this ingredient, or else of its nearest parent; where it stands: "soy sauce > light soy sauce")"""
+        name = entry['names'][0]
         if entry.get(what):
-            return entry[what]
+            return entry[what], name
         for p in entry['parents']:
             parent = self.by_name.get(p.lower())
-            if parent and p not in seen and (v := self.value(parent, what, (*seen, p))):
-                return v
-        return None
+            if parent and p not in seen and (found := self.value(parent, what, (*seen, p)))[0]:
+                return found[0], f'{found[1]} > {name}'
+        return None, None
 
 
 def linked(tree, alias):
@@ -66,17 +67,18 @@ def add(db, alias, log):
 
     links, new = linked(tree, alias), []
     for i, e in links.items():
-        for a in filter(None, map(OURS.get, re.findall(r'en:([a-z-]+)', tree.value(e, 'allergens:en') or ''))):
+        said, where = tree.value(e, 'allergens:en')
+        for a in filter(None, map(OURS.get, re.findall(r'en:([a-z-]+)', said or ''))):
             if (i, a) in draft:
-                db.execute('UPDATE allergen SET source_id = ? WHERE ingredient_id = ? AND allergen = ?', (SOURCE, i, a))
+                db.execute('UPDATE allergen SET source_id = ?, record = ? WHERE ingredient_id = ? AND allergen = ?', (SOURCE, where, i, a))
                 continue
             if not known(i, a):                                  # only they say so: read the label
                 new.append(f'{i}: {a}')
-            db.execute('INSERT INTO allergen VALUES (?,?,?,?)', (i, a, 'contains' if known(i, a) else 'may_contain', SOURCE))
+            db.execute('INSERT INTO allergen VALUES (?,?,?,?,?)', (i, a, 'contains' if known(i, a) else 'may_contain', SOURCE, where))
         for diet in ('vegan', 'vegetarian'):
-            answer = tree.value(e, diet + ':en')
+            answer, where = tree.value(e, diet + ':en')
             if answer in LEVEL:
-                db.execute('INSERT INTO diet VALUES (?,?,?,?)', (i, diet, answer, SOURCE))
+                db.execute('INSERT INTO diet VALUES (?,?,?,?,?)', (i, diet, answer, SOURCE, where))
     strict_diet(db)
     log['open food facts'] = f'Open Food Facts knows {len(links)} of our ingredients; allergens that only they name (now "read the label"): {", ".join(new) or "none"}'
 
@@ -92,4 +94,4 @@ def strict_diet(db):
     said = {(i, diet): answer for i, diet, answer in db.execute('SELECT ingredient_id, diet, answer FROM diet')}
     for (i, diet), answer in most.items():
         if LEVEL[answer] < LEVEL.get(said.get((i, diet)), 3):
-            db.execute("INSERT OR REPLACE INTO diet VALUES (?,?,?,'our own draft')", (i, diet, answer))
+            db.execute("INSERT OR REPLACE INTO diet VALUES (?,?,?,'our own draft',NULL)", (i, diet, answer))

@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Ribes nigrum*. [Wikipedia](https://en.wikipedia.org/wiki/Blackcurrant) · [Nederlands](https://nl.wikipedia.org/wiki/Zwarte_bes) · [Wikidata Q146604](https://www.wikidata.org/wiki/Q146604)
+Latin: *Ribes nigrum*. [Wikipedia](https://en.wikipedia.org/wiki/Blackcurrant) · [Nederlands](https://nl.wikipedia.org/wiki/Zwarte_bes) · [Wikidata Q146604](https://www.wikidata.org/wiki/Q146604)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Choosing and keeping
 

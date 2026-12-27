@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Oenothera biennis*. [Wikipedia](https://en.wikipedia.org/wiki/Oenothera_biennis) · [Nederlands](https://nl.wikipedia.org/wiki/Middelste_teunisbloem) · [Wikidata Q157353](https://www.wikidata.org/wiki/Q157353)
+Latin: *Oenothera biennis*. [Wikipedia](https://en.wikipedia.org/wiki/Oenothera_biennis) · [Nederlands](https://nl.wikipedia.org/wiki/Middelste_teunisbloem) · [Wikidata Q157353](https://www.wikidata.org/wiki/Q157353)
 
 ## In the wild
 

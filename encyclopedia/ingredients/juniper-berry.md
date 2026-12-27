@@ -8,13 +8,14 @@ Seed cone produced by various species of juniper (genus Juniperus), used as a sp
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[stock](../ingredients/stock.md)**: 4 of our 7 recipes with juniper berry have it, 21.4 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 4 of our 7 recipes with juniper berry have it, 21.6 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 4 of our 7 recipes with juniper berry have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 7 recipes with juniper berry have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 7 recipes with juniper berry have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[sauerkraut](../ingredients/sauerkraut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 2 of our own recipes
 - **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[duck leg](../ingredients/duck-leg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
@@ -34,7 +35,7 @@ Though sometimes available fresh, juniper berries are most commonly found dried 
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Juniper_Berry), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Each berry takes 1–3 years total to ripen, and harvesting usually takes place in late summer through early fall. From there, the berries are usually dried.
 

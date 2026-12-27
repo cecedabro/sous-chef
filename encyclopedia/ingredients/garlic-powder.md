@@ -12,7 +12,8 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -26,8 +27,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[italian seasoning](../ingredients/italian-seasoning.md)**: 4 of our 113 recipes with garlic powder have it, 7.5 times as often as by chance
 - **[chile flakes](../ingredients/chile-flakes.md)**: 11 of our 113 recipes with garlic powder have it, 7.0 times as often as by chance
 - **[savory](../ingredients/savory.md)**: 3 of our 113 recipes with garlic powder have it, 6.6 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 18 of our 113 recipes with garlic powder have it, 6.3 times as often as by chance
 - **[sage](../ingredients/sage.md)**: 3 of our 113 recipes with garlic powder have it, 6.3 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 38 of our 113 recipes with garlic powder have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[chile powder](../ingredients/chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[pork shoulder](../ingredients/pork-shoulder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes

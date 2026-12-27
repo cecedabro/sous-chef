@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Anethum graveolens*. [Wikipedia](https://en.wikipedia.org/wiki/Dill) · [Nederlands](https://nl.wikipedia.org/wiki/Dille) · [Wikidata Q26686](https://www.wikidata.org/wiki/Q26686)
+Latin: *Anethum graveolens*. [Wikipedia](https://en.wikipedia.org/wiki/Dill) · [Nederlands](https://nl.wikipedia.org/wiki/Dille) · [Wikidata Q26686](https://www.wikidata.org/wiki/Q26686)
 
 ## What it weighs
 
@@ -12,34 +12,35 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[pickle](../ingredients/pickle.md)**: 4 of our 53 recipes with dill have it, 12.8 times as often as by chance
 - **[sour cream](../ingredients/sour-cream.md)**: 9 of our 53 recipes with dill have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[salmon](../ingredients/salmon.md)**: 3 of our 53 recipes with dill have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[yogurt](../ingredients/yogurt.md)**: 9 of our 53 recipes with dill have it, 7.6 times as often as by chance
-- **[mint](../ingredients/mint.md)**: 7 of our 53 recipes with dill have it, 7.6 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 7 of our 53 recipes with dill have it, 7.7 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 9 of our 53 recipes with dill have it, 7.7 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 6 of our 53 recipes with dill have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[white pepper](../ingredients/white-pepper.md)**: 3 of our 53 recipes with dill have it, 5.7 times as often as by chance
+- **[white pepper](../ingredients/white-pepper.md)**: 3 of our 53 recipes with dill have it, 5.5 times as often as by chance
 - **[cabbage](../ingredients/cabbage.md)**: 3 of our 53 recipes with dill have it, 5.2 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 18 of our 53 recipes with dill have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 53 recipes with dill have it, 4.0 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 6 of our 53 recipes with dill have it, 3.9 times as often as by chance
 - **[spinach](../ingredients/spinach.md)**: 3 of our 53 recipes with dill have it, 3.9 times as often as by chance
-- **[smoked salmon](../ingredients/smoked-salmon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 53 recipes with dill have it, 3.6 times as often as by chance
+- **[smoked salmon](../ingredients/smoked-salmon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[grape leaf](../ingredients/grape-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[salmon](../ingredients/salmon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[crème fraîche](../ingredients/creme-fraiche.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[parsley root](../ingredients/parsley-root.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[buttermilk](../ingredients/buttermilk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[canned salmon](../ingredients/canned-salmon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[smoked trout](../ingredients/smoked-trout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pickling spice](../ingredients/pickling-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
@@ -112,12 +113,12 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 - [Dillesaus](../../catalogue/recipes/nl/dillesaus.md)
 - [Koolrabi](../../catalogue/recipes/nl/koolrabi.md)
+- [Bietensalade met kaas en noten](../../catalogue/recipes/nl/bietensalade-met-kaas-en-noten.md)
 - [Polish Cauliflower with Breadcrumbs](../../catalogue/recipes/p/polish-cauliflower-with-breadcrumbs.md)
 - [Cheese Filling for Peynirli Börek](../../catalogue/recipes/c/cheese-filling-for-peynirli-borek.md)
 - [Chicken Soup I](../../catalogue/recipes/c/chicken-soup-i.md)
 - [Gravlax](../../catalogue/recipes/g/gravlax.md)
 - [Asperges met zalm](../../catalogue/recipes/nl/asperges-met-zalm.md)
-- [Bietensalade met kaas en noten](../../catalogue/recipes/nl/bietensalade-met-kaas-en-noten.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

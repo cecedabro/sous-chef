@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Alliaria petiolata*. [Wikipedia](https://en.wikipedia.org/wiki/Alliaria_petiolata) · [Nederlands](https://nl.wikipedia.org/wiki/Look-zonder-look) · [Wikidata Q160097](https://www.wikidata.org/wiki/Q160097)
+Latin: *Alliaria petiolata*. [Wikipedia](https://en.wikipedia.org/wiki/Alliaria_petiolata) · [Nederlands](https://nl.wikipedia.org/wiki/Look-zonder-look) · [Wikidata Q160097](https://www.wikidata.org/wiki/Q160097)
 
 ## In the wild
 

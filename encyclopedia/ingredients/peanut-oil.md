@@ -12,7 +12,8 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -26,10 +27,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[cornmeal](../ingredients/cornmeal.md)**: 4 of our 36 recipes with peanut oil have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[palm oil](../ingredients/palm-oil.md)**: 5 of our 36 recipes with peanut oil have it, 8.2 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 9 of our 36 recipes with peanut oil have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[beef](../ingredients/beef.md)**: 4 of our 36 recipes with peanut oil have it, 5.5 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 8 of our 36 recipes with peanut oil have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[beef](../ingredients/beef.md)**: 4 of our 36 recipes with peanut oil have it, 5.7 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 8 of our 36 recipes with peanut oil have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[stock cube](../ingredients/stock-cube.md)**: 4 of our 36 recipes with peanut oil have it, 4.7 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 36 recipes with peanut oil have it, 3.6 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 36 recipes with peanut oil have it, 4.0 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 4 of our 36 recipes with peanut oil have it, 3.2 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 3 of our 36 recipes with peanut oil have it, 2.5 times as often as by chance
 - **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

@@ -8,7 +8,8 @@ Sauce made primarily from tomatoes. [Wikipedia](https://en.wikipedia.org/wiki/To
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -17,17 +18,17 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 ## Goes with
 
 - **[mozzarella](../ingredients/mozzarella.md)**: 7 of our 43 recipes with tomato sauce have it, 12.1 times as often as by chance
+- **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: 3 of our 43 recipes with tomato sauce have it, 9.0 times as often as by chance
 - **[cabbage](../ingredients/cabbage.md)**: 4 of our 43 recipes with tomato sauce have it, 8.6 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 9 of our 43 recipes with tomato sauce have it, 8.2 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 9 of our 43 recipes with tomato sauce have it, 7.9 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 8 of our 43 recipes with tomato sauce have it, 7.0 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 43 recipes with tomato sauce have it, 5.9 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 43 recipes with tomato sauce have it, 5.5 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 5 of our 43 recipes with tomato sauce have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[dry yeast](../ingredients/dry-yeast.md)**: 3 of our 43 recipes with tomato sauce have it, 4.1 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 5 of our 43 recipes with tomato sauce have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[celery](../ingredients/celery.md)**: 6 of our 43 recipes with tomato sauce have it, 4.0 times as often as by chance
+- **[dry yeast](../ingredients/dry-yeast.md)**: 3 of our 43 recipes with tomato sauce have it, 3.9 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 4 of our 43 recipes with tomato sauce have it, 3.5 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 4 of our 43 recipes with tomato sauce have it, 3.5 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 43 recipes with tomato sauce have it, 3.4 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 4 of our 43 recipes with tomato sauce have it, 3.4 times as often as by chance
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[ground turkey](../ingredients/ground-turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes

@@ -12,7 +12,7 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -46,17 +46,17 @@ Salad dressing, ranch dressing, regular (as-sold; same food).
 | Protein | 1.32 g |
 | Fat | 44.54 g |
 | Saturated fat | 6.964 g |
-| Carbohydrate | below 5.9 g |
+| Carbohydrate | 5.9 g (calculated) |
 | Sugars | 4.69 g |
 | Fibre | 0 g |
-| Salt | below 2.2525 g |
+| Salt | 2.2525 g (calculated) |
 | Calcium | 28 mg |
 | Iron | 0.3 mg |
 | Magnesium | 5 mg |
 | Potassium | 64 mg |
 | Zinc | 0.17 mg |
 | Selenium | 3.5 µg |
-| Vitamin A | below 15.4 µg |
+| Vitamin A | 15.4 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.015 mg |
 | Vitamin B2 (riboflavin) | 0.087 mg |
 | Vitamin B3 (niacin) | 0.054 mg |

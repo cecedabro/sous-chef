@@ -12,7 +12,8 @@ teaspoon: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -22,10 +23,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[shortening](../ingredients/shortening.md)**: 26 of our 227 recipes with baking powder have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 3 of our 227 recipes with baking powder have it, 7.0 times as often as by chance
 - **[cocoa mass](../ingredients/cocoa-mass.md)**: 3 of our 227 recipes with baking powder have it, 7.0 times as often as by chance
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 12 of our 227 recipes with baking powder have it, 6.8 times as often as by chance
 - **[buttermilk](../ingredients/buttermilk.md)**: 16 of our 227 recipes with baking powder have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 9 of our 227 recipes with baking powder have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[baking soda](../ingredients/baking-soda.md)**: 45 of our 227 recipes with baking powder have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 12 of our 227 recipes with baking powder have it, 6.4 times as often as by chance
 - **[applesauce](../ingredients/applesauce.md)**: 3 of our 227 recipes with baking powder have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[mixed spice](../ingredients/mixed-spice.md)**: 4 of our 227 recipes with baking powder have it, 5.7 times as often as by chance
 

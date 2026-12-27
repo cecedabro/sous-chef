@@ -12,7 +12,8 @@ decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -23,8 +24,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[stock cube](../ingredients/stock-cube.md)**: 12 of our 31 recipes with habanero have it, 16.2 times as often as by chance
 - **[shrimp](../ingredients/shrimp.md)**: 4 of our 31 recipes with habanero have it, 10.5 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 31 recipes with habanero have it, 6.8 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 31 recipes with habanero have it, 4.2 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 5 of our 31 recipes with habanero have it, 3.8 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 31 recipes with habanero have it, 4.7 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 5 of our 31 recipes with habanero have it, 3.9 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 31 recipes with habanero have it, 3.7 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 31 recipes with habanero have it, 3.6 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 4 of our 31 recipes with habanero have it, 3.2 times as often as by chance
@@ -61,17 +62,17 @@ Peppers, hot chili, red, raw (raw; the closest food in the table).
 | Protein | 1.87 g |
 | Fat | 0.44 g |
 | Saturated fat | 0.042 g |
-| Carbohydrate | below 7.31 g |
+| Carbohydrate | 7.31 g (calculated) |
 | Sugars | 5.3 g |
 | Fibre | 1.5 g |
-| Salt | below 0.0225 g |
+| Salt | 0.0225 g (calculated) |
 | Calcium | 14 mg |
 | Iron | 1.03 mg |
 | Magnesium | 23 mg |
 | Potassium | 322 mg |
 | Zinc | 0.26 mg |
 | Selenium | 0.5 µg |
-| Vitamin A | below 95.3 µg |
+| Vitamin A | 95.3 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.072 mg |
 | Vitamin B2 (riboflavin) | 0.086 mg |
 | Vitamin B3 (niacin) | 1.244 mg |

@@ -12,7 +12,8 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -24,8 +25,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[cider](../ingredients/cider.md)**: 3 of our 172 recipes with nutmeg have it, 10.6 times as often as by chance
 - **[beef bone](../ingredients/beef-bone.md)**: 3 of our 172 recipes with nutmeg have it, 9.2 times as often as by chance
 - **[allspice](../ingredients/allspice.md)**: 17 of our 172 recipes with nutmeg have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[wine](../ingredients/wine.md)**: 3 of our 172 recipes with nutmeg have it, 8.2 times as often as by chance
 - **[veal](../ingredients/veal.md)**: 3 of our 172 recipes with nutmeg have it, 8.2 times as often as by chance
-- **[bouquet garni](../ingredients/bouquet-garni.md)**: 3 of our 172 recipes with nutmeg have it, 8.2 times as often as by chance
 - **[applesauce](../ingredients/applesauce.md)**: 3 of our 172 recipes with nutmeg have it, 8.2 times as often as by chance
 - **[orange zest](../ingredients/orange-zest.md)**: 8 of our 172 recipes with nutmeg have it, 7.9 times as often as by chance
 - **[pumpkin](../ingredients/pumpkin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes

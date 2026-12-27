@@ -21,9 +21,9 @@ Counted in our own 35 open recipes, so this shows what those cooks do, not a who
 - [raisin](../ingredients/raisin.md): in 4 recipes, 5 times as often as in all recipes
 - [beef](../ingredients/beef.md): in 3 recipes, 4 times as often as in all recipes
 - [milk](../ingredients/milk.md): in 14 recipes, 4 times as often as in all recipes
-- [egg yolk](../ingredients/egg-yolk.md): in 3 recipes, 3 times as often as in all recipes
 - [flour](../ingredients/flour.md): in 23 recipes, 3 times as often as in all recipes
 - [egg](../ingredients/egg.md): in 22 recipes, 3 times as often as in all recipes
+- [egg yolk](../ingredients/egg-yolk.md): in 3 recipes, 3.0 times as often as in all recipes
 
 ## Methods
 

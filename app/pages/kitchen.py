@@ -1,5 +1,6 @@
 """The kitchen: what is at home, where, and until when."""
 import collections
+import datetime as dt
 import re
 
 from fastapi import Form, HTTPException, Request
@@ -23,15 +24,41 @@ SHELVES = {
 }
 SHELF = {group: shelf for shelf, groups in SHELVES.items() for group in groups}
 START = ('salt', 'black-pepper', 'olive-oil', 'butter', 'egg', 'milk', 'onion', 'garlic', 'potato', 'rice', 'pasta', 'flour', 'sugar', 'cheese', 'bread', 'canned-tomato')
+LEFT_DAYS = 2                                                              # Voedingscentrum: eat leftovers within 2 days
 MOST = 60                                                                  # names in one go
 
 
 def place_of(k, ingredient):
     """Where a new thing goes until you say something else"""
     storage = k.storage[ingredient]
+    if ingredient.startswith('canned-'):
+        return 'cupboard'
     if storage == 'fresh':
         return 'cupboard' if NOT_COLD & set(k.family(ingredient)) else 'fridge'
     return storage if storage in ('fridge', 'freezer') else 'cupboard'
+
+
+MONTHS = {m: n for n, some in enumerate(('jan januari january', 'feb februari february', 'mar mrt maart march', 'apr april', 'mei may', 'jun juni june', 'jul juli july', 'aug augustus august',
+                                         'sep sept september', 'okt oct oktober october', 'nov november', 'dec december'), 1) for m in some.split()}
+UNTIL = r'(?:(?P<till>tot(?: en met)?|t/m|until|till|use by|best before|tht|tgt)\s+)?'
+DATE = re.compile(rf'(?i)\s+{UNTIL}(?:(?P<word>vandaag|today|morgen|tomorrow|overmorgen)|(?P<day>\d{{1,2}})(?:\s*(?P<sign>[-/.])\s*(?P<nr>\d{{1,2}})(?:[-/.](?P<year>\d{{4}}))?|\s+(?P<month>{"|".join(MONTHS)})\.?))$')
+
+
+def with_date(text, today):
+    """'zalm tot 29-12' -> ('zalm', 2026-12-29). No date, or no real one: (text, None). "lemon 1/2" is half a lemon."""
+    m = DATE.search(text)
+    if not m or (m['sign'] in ('/', '.') and not m['till'] and not m['year']):
+        return text, None
+    if m['word']:
+        return text[:m.start()], today + dt.timedelta(days={'vandaag': 0, 'today': 0, 'overmorgen': 2}.get(m['word'].lower(), 1))
+    month = int(m['nr']) if m['nr'] else MONTHS[m['month'].lower()]
+    found = []
+    for year in [int(m['year'])] if m['year'] else [today.year - 1, today.year, today.year + 1]:
+        try:
+            found.append(dt.date(year, month, int(m['day'])))
+        except ValueError:
+            pass
+    return (text[:m.start()], min(found, key=lambda d: abs((d - today).days))) if found else (text, None)         # the nearest one
 
 
 def add(app, c):
@@ -47,45 +74,86 @@ def add(app, c):
         first = lambda x: (x[1] is None, x[1] or 0, k.names[x[0].ingredient])
         return {p: [(shelf, sorted(items, key=first)) for shelf, items in sorted(by.items(), key=lambda x: order.index(x[0]))] for p, by in out.items()}
 
+    def left_over():
+        """[(what is left, days old)] of the last days. When its meal is taken back, it is gone too."""
+        logged, today = {m['id'] for m in kitchen.meals(LEFT_DAYS + 5)}, kitchen.today()
+        return [(x, (today - dt.date.fromisoformat(x['day'])).days) for x in kitchen.get('leftovers', []) if x['meal'] in logged]
+
+    @app.post('/leftover')
+    def leftover(meal: int = Form(...), eaten: float = Form(0)):
+        """You ate (a part of) it, or it is gone"""
+        some = kitchen.get('leftovers', [])
+        x = next((x for x in some if x['meal'] == meal), None)
+        if not x or not 0 <= eaten <= x['portions']:
+            raise HTTPException(400)
+        rest, batch = x['portions'] - eaten if eaten else 0, None
+        if eaten:
+            batch, _ = kitchen.cooked(x['recipe'], x['title'], kitchen.eaten(meal), [], eaten, x['serves'])
+        kitchen.set('leftovers', [dict(y, portions=rest) if y is x else y for y in some if y is not x or rest > 0])
+        return c.go('/', f"Logged: {x['title']}" if eaten else 'Gone', batch)
+
+    @app.post('/others')
+    def others(dish: list[str] = Form([]), never: str = Form(''), back: str = Form('/')):
+        """Three other dinners for today. never: this one dish, for always"""
+        if never in c.finder.info:
+            kitchen.set('never_dish', sorted({*kitchen.get('never_dish', []), never}))
+            return c.go(back, f'You will not see {c.finder.info[never]["title"]} here again')
+        day, old = kitchen.today().isoformat(), kitchen.get('shown', {})
+        seen = {*(old['dishes'] if old.get('day') == day else ()), *(d for d in dish if d in c.finder.info)}
+        kitchen.set('shown', dict(day=day, dishes=sorted(seen)))
+        if not c.tonight.picks(kitchen, c.mine, c.soon()):
+            kitchen.set('shown', {})
+            return c.go(back, 'That was everything for what you have at home. Here are the first ones again')
+        return c.go(back)
+
     @app.get('/')
     def home(request: Request):
         stock, today = kitchen.stock(), kitchen.today()
-        nudge = None if kitchen.get('nudge_off') == today.isoformat() else nudges.of_the_day(k, c.finder, kitchen, c.cuisines_of)
+        nudge = None if not stock or kitchen.get('nudge_off') == today.isoformat() else nudges.of_the_day(k, c.finder, kitchen, c.cuisines_of)
+        tonight = c.tonight.picks(kitchen, c.mine, c.soon()) if len(stock) >= 5 else []
+        if tonight and nudge and nudge['kind'] in ('use_soon', 'new_cuisine'):                       # the three dinners say that already
+            nudge = None
+        again = [w.strip() for w in request.query_params.get('again', '')[:200].split(',') if w.strip()]
+        meant = {w: g for w in again if (g := c.words.guess(w))}
         if nudge and 'picture' not in nudge and nudge['link'].startswith('/recipe/'):
             nudge['picture'] = next(iter(c.faces(nudge['link'].removeprefix('/recipe/'), 1)), None)
         first = sorted((x.days(today), i) for i, x in stock.items() if x.days(today) is not None and x.days(today) <= 3 and not (x.date_kind == 'use_by' and x.days(today) < 0))
         passed = [i for i, x in stock.items() if x.date_kind == 'use_by' and x.days(today) is not None and x.days(today) < 0]
         listed = {x['ingredient'] for x in kitchen.shopping()}
-        return c.show(request, 'kitchen', tonight=c.tonight.picks(kitchen, c.mine, c.soon()) if len(stock) >= 5 else [], shelves=shelves(), stock=stock, nudge=nudge, first=first, passed=passed, start=START,
+        return c.show(request, 'kitchen', tonight=tonight, meant=meant, left=left_over(), cooked_today=any(m['day'] == today.isoformat() for m in kitchen.meals(1)), shelves=shelves(), stock=stock, nudge=nudge, first=first, passed=passed, start=START,
                       low=[i for i, x in stock.items() if x.level == 'low' and i not in listed])
 
     @app.post('/stock')
-    def put(ingredient: str = Form(''), name: str = Form(''), level: str = Form('have'), place: str = Form(''),
-            date: str = Form(''), date_kind: str = Form(''), back: str = Form('/')):
-        """One ingredient by its id, or several by name: "zalm, lemon, eggs" """
+    def put(ingredient: str = Form(''), name: list[str] = Form([]), level: str = Form('have'), place: str = Form(''),
+            date: str = Form(''), date_kind: str = Form(''), back: str = Form('/'), rest: str = Form('')):
+        """One ingredient by its id, or several by name: "zalm tot 29-12, lemon, eggs". rest: words from last time that are still not understood"""
         if level not in LEVELS or (place and place not in PLACES) or date_kind not in ('', 'use_by', 'best_before'):
             raise HTTPException(400)
-        written = [ingredient] if ingredient else [n.strip() for n in re.split(r'[,\n]', name) if n.strip()][:MOST]
-        found = [(n, c.by_name(n)) for n in written]
+        written = [ingredient] if ingredient else [n.strip() for n in re.split(r'[,\n]', ','.join(name)) if n.strip()][:MOST]
+        dated = [(n, *(with_date(n, kitchen.today()) if not ingredient else (n, None))) for n in written]
+        found = [(n, c.by_name(bare), on) for n, bare, on in dated]
         batch, stock = None, kitchen.stock()
-        for _, i in found:
+        for _, i, on in found:
             if not i:
                 continue
             old = stock.get(i)
             where = place or (old.place if old else place_of(k, i))
-            keep = old and not date and level != 'have'                                    # a new pack has a new date; the old one keeps its own
-            until, kind = (old.date, old.date_kind) if keep else (date or None, date_kind or 'best_before')
+            keep = old and not date and not on and level != 'have'                                    # a new pack has a new date; the old one keeps its own
+            until, kind = (old.date, old.date_kind) if keep else (on.isoformat() if on else date or None, date_kind or ('use_by' if on and k.group[i] in ('meat', 'fish') else 'best_before'))
             try:
                 batch = kitchen.put(i, level, where, until, kind, batch)
             except ValueError:
                 raise HTTPException(400, 'That is not a date')
-        done, unknown = list(dict.fromkeys(k.names[i] for _, i in found if i)), [n for n, i in found if not i]
+        until = {i: on for _, i, on in found if i and on} or ({ingredient: dt.date.fromisoformat(date)} if ingredient and date else {})
+        done = list(dict.fromkeys(k.names[i] + (f' (until {until[i].day} {until[i]:%B})' if i in until else '') for _, i, _ in found if i))
+        unknown = [n for n, i, _ in found if not i]
         word = {'have': 'in your kitchen', 'low': 'running low', 'gone': 'gone'}[level]
         said = f"{', '.join(done[:6])}{' and more' if len(done) > 6 else ''}: {word}. " if done else ''
-        if done and not kitchen.get('told_amounts', False) and re.search(r'\d', name):
+        if done and not kitchen.get('told_amounts', False) and any(re.search(r'\d', bare) for _, bare, _ in dated):
             said += 'The app keeps what you have, not how much. '
             kitchen.set('told_amounts', True)
-        return c.go(back, (said + c.unknown(unknown)).strip(), batch, ', '.join(unknown)[:200])
+        still = [w.strip() for w in rest.split(',') if w.strip()][:MOST]
+        return c.go(back, (said + c.unknown(unknown)).strip(), batch, ', '.join([*unknown, *still])[:200])
 
     @app.post('/undo')
     def undo(batch: int = Form(...), back: str = Form('/')):

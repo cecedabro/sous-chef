@@ -22,7 +22,7 @@ def add(app, c):
                 if dish:
                     break
         plate = goals.plate(k, kitchen)
-        return c.show(request, 'week', judged=goals.judged(w), few=goals.few(plate, w), wants=wants, dish=dish, learned=len(kitchen.learned()), w=w, plate=plate, meals=kitchen.meals(28), enough=nudges.ENOUGH, recipes=c.finder.info,
+        return c.show(request, 'week', judged=goals.judged(w), share=goals.part_of_a_day(w), few=goals.few(plate, w), wants=wants, dish=dish, learned=len(kitchen.learned()), w=w, plate=plate, meals=kitchen.meals(28), enough=nudges.ENOUGH, recipes=c.finder.info,
                       low=[(r, goals.rich_in(k, r['id'], 5, kitchen.stock(), c.finder.avoid(kitchen))) for r in low], reference=goals.reference(kitchen), guidelines=goals.GUIDELINES)
 
     @app.post('/meal')

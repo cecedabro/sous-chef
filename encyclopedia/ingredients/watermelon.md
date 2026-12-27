@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Citrullus lanatus*. [Wikipedia](https://en.wikipedia.org/wiki/Watermelon) · [Nederlands](https://nl.wikipedia.org/wiki/Watermeloen) · [Wikidata Q17507129](https://www.wikidata.org/wiki/Q17507129)
+Latin: *Citrullus lanatus*. [Wikipedia](https://en.wikipedia.org/wiki/Watermelon) · [Nederlands](https://nl.wikipedia.org/wiki/Watermeloen) · [Wikidata Q17507129](https://www.wikidata.org/wiki/Q17507129)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre diced: about 64.2 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 

@@ -12,7 +12,8 @@ decilitre: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -22,12 +23,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[nutmeg](../ingredients/nutmeg.md)**: 8 of our 25 recipes with orange zest have it, 7.9 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 6 of our 25 recipes with orange zest have it, 7.8 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: 3 of our 25 recipes with orange zest have it, 6.8 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 25 recipes with orange zest have it, 5.7 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 25 recipes with orange zest have it, 5.5 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 7 of our 25 recipes with orange zest have it, 5.2 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 10 of our 25 recipes with orange zest have it, 4.9 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 3 of our 25 recipes with orange zest have it, 3.6 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 25 recipes with orange zest have it, 3.1 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 11 of our 25 recipes with orange zest have it, 2.2 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 11 of our 25 recipes with orange zest have it, 2.3 times as often as by chance
 - **[lemon zest](../ingredients/lemon-zest.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
 - **[orange extract](../ingredients/orange-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[cranberry](../ingredients/cranberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

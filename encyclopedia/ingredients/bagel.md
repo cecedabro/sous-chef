@@ -22,7 +22,7 @@ Bagels, plain (as-sold; same food).
 | Carbohydrate | 57.8 g |
 | Sugars | 4.8 g |
 | Fibre | 3 g |
-| Salt | below 1 g |
+| Salt | 1 g (calculated) |
 | Vitamin A | 0 µg |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |

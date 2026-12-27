@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Cardamine pratensis*. [Wikipedia](https://en.wikipedia.org/wiki/Cardamine_pratensis) · [Nederlands](https://nl.wikipedia.org/wiki/Pinksterbloem) · [Wikidata Q27490](https://www.wikidata.org/wiki/Q27490)
+Latin: *Cardamine pratensis*. [Wikipedia](https://en.wikipedia.org/wiki/Cardamine_pratensis) · [Nederlands](https://nl.wikipedia.org/wiki/Pinksterbloem) · [Wikidata Q27490](https://www.wikidata.org/wiki/Q27490)
 
 ## In the wild
 

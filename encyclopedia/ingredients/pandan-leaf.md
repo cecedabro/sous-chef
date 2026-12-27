@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Pandanus amaryllifolius*. [Wikipedia](https://en.wikipedia.org/wiki/Pandanus_amaryllifolius) · [Nederlands](https://nl.wikipedia.org/wiki/Pandanus_amaryllifolius) · [Wikidata Q311090](https://www.wikidata.org/wiki/Q311090)
+Latin: *Pandanus amaryllifolius*. [Wikipedia](https://en.wikipedia.org/wiki/Pandanus_amaryllifolius) · [Nederlands](https://nl.wikipedia.org/wiki/Pandanus_amaryllifolius) · [Wikidata Q311090](https://www.wikidata.org/wiki/Q311090)
 
 ## Goes with
 

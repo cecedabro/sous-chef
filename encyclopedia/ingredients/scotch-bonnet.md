@@ -12,7 +12,8 @@ decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -23,8 +24,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[stock cube](../ingredients/stock-cube.md)**: 9 of our 24 recipes with scotch bonnet have it, 15.7 times as often as by chance
 - **[fish](../ingredients/fish.md)**: 3 of our 24 recipes with scotch bonnet have it, 12.3 times as often as by chance
 - **[spinach](../ingredients/spinach.md)**: 4 of our 24 recipes with scotch bonnet have it, 11.4 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 4 of our 24 recipes with scotch bonnet have it, 8.7 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 24 recipes with scotch bonnet have it, 8.4 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 4 of our 24 recipes with scotch bonnet have it, 8.8 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 24 recipes with scotch bonnet have it, 7.8 times as often as by chance
 - **[ground ginger](../ingredients/ground-ginger.md)**: 3 of our 24 recipes with scotch bonnet have it, 7.5 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 4 of our 24 recipes with scotch bonnet have it, 6.3 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 5 of our 24 recipes with scotch bonnet have it, 6.2 times as often as by chance
@@ -67,17 +68,17 @@ Peppers, hot chili, red, raw (raw; the closest food in the table).
 | Protein | 1.87 g |
 | Fat | 0.44 g |
 | Saturated fat | 0.042 g |
-| Carbohydrate | below 7.31 g |
+| Carbohydrate | 7.31 g (calculated) |
 | Sugars | 5.3 g |
 | Fibre | 1.5 g |
-| Salt | below 0.0225 g |
+| Salt | 0.0225 g (calculated) |
 | Calcium | 14 mg |
 | Iron | 1.03 mg |
 | Magnesium | 23 mg |
 | Potassium | 322 mg |
 | Zinc | 0.26 mg |
 | Selenium | 0.5 µg |
-| Vitamin A | below 95.3 µg |
+| Vitamin A | 95.3 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.072 mg |
 | Vitamin B2 (riboflavin) | 0.086 mg |
 | Vitamin B3 (niacin) | 1.244 mg |

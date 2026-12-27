@@ -8,22 +8,23 @@ Spice obtained from the nutmeg's aril. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[oyster](../ingredients/oyster.md)**: 5 of our 24 recipes with mace have it, 88.3 times as often as by chance
-- **[cider](../ingredients/cider.md)**: 3 of our 24 recipes with mace have it, 75.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[wine](../ingredients/wine.md)**: 3 of our 24 recipes with mace have it, 48.2 times as often as by chance
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 24 recipes with mace have it, 37.8 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 12 of our 24 recipes with mace have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[allspice](../ingredients/allspice.md)**: 4 of our 24 recipes with mace have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 24 recipes with mace have it, 12.0 times as often as by chance
-- **[shallot](../ingredients/shallot.md)**: 3 of our 24 recipes with mace have it, 6.5 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 24 recipes with mace have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[lemon](../ingredients/lemon.md)**: 4 of our 24 recipes with mace have it, 4.2 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 24 recipes with mace have it, 3.8 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 24 recipes with mace have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[oyster](../ingredients/oyster.md)**: 5 of our 22 recipes with mace have it, 96.3 times as often as by chance
+- **[cider](../ingredients/cider.md)**: 3 of our 22 recipes with mace have it, 82.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[wine](../ingredients/wine.md)**: 3 of our 22 recipes with mace have it, 64.2 times as often as by chance
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 22 recipes with mace have it, 41.3 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 12 of our 22 recipes with mace have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[allspice](../ingredients/allspice.md)**: 4 of our 22 recipes with mace have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 22 recipes with mace have it, 13.1 times as often as by chance
+- **[shallot](../ingredients/shallot.md)**: 3 of our 22 recipes with mace have it, 7.1 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 22 recipes with mace have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[lemon](../ingredients/lemon.md)**: 4 of our 22 recipes with mace have it, 4.6 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 22 recipes with mace have it, 4.1 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 22 recipes with mace have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[savory](../ingredients/savory.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
@@ -59,7 +60,7 @@ Mace, ground (dried; same food).
 | Protein | 6.7 g |
 | Fat | 32.4 g |
 | Saturated fat | 9.5 g |
-| Salt | below 0.2 g |
+| Salt | 0.2 g (calculated) |
 | Calcium | 250 mg |
 | Iron | 13.9 mg |
 | Magnesium | 160 mg |
@@ -80,16 +81,16 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 [Britannica topic/mace-spice](https://www.britannica.com/topic/mace-spice)
 
-## Recipes (24)
+## Recipes (22)
 
 - [Hartshorne Catsup for Sea-stores](../../catalogue/recipes/h/hartshorne-catsup-for-sea-stores.md)
 - [Pickled Oysters](../../catalogue/recipes/p/pickled-oysters.md)
 - [Stewed Oysters I](../../catalogue/recipes/s/stewed-oysters-i.md)
-- [Waldorfsalade](../../catalogue/recipes/nl/waldorfsalade.md)
 - [Scalloped Oysters](../../catalogue/recipes/s/scalloped-oysters.md)
 - [Sweetened Mulling Spice Mix](../../catalogue/recipes/s/sweetened-mulling-spice-mix.md)
 - [Colcannon](../../catalogue/recipes/c/colcannon.md)
 - [Slemp](../../catalogue/recipes/nl/slemp.md)
+- [Tex Mex kruidenmix](../../catalogue/recipes/nl/tex-mex-kruidenmix.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

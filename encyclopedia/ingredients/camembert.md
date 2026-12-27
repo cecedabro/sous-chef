@@ -12,7 +12,8 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -31,7 +32,7 @@ Cheese, Camembert (as-sold; same food).
 | Carbohydrate | trace |
 | Sugars | trace |
 | Fibre | 0 g |
-| Salt | below 1.5125 g |
+| Salt | 1.5125 g (calculated) |
 | Calcium | 235 mg |
 | Iron | trace |
 | Magnesium | 14 mg |

@@ -12,7 +12,8 @@ slice: about 29 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -24,7 +25,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[mustard](../ingredients/mustard.md)**: 5 of our 47 recipes with bread have it, 8.2 times as often as by chance
 - **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 47 recipes with bread have it, 7.2 times as often as by chance
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 47 recipes with bread have it, 6.1 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 4 of our 47 recipes with bread have it, 3.3 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 4 of our 47 recipes with bread have it, 3.8 times as often as by chance
 - **[vinegar](../ingredients/vinegar.md)**: 3 of our 47 recipes with bread have it, 2.6 times as often as by chance
 - **[raisin](../ingredients/raisin.md)**: 3 of our 47 recipes with bread have it, 2.6 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 4 of our 47 recipes with bread have it, 2.1 times as often as by chance

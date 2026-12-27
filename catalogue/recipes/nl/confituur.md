@@ -29,3 +29,9 @@ Confituur, ook wel vruchten confituur genoemd, heerlijk om bijvoorbeeld op de bo
 1. Alles 4 minuten stevig door laten koken, opletten dat het niet overkookt: de substantie schuimt erg!
 1. Direct daarna de jampotten tot de rand vullen (zo vol mogelijk, hoe minder lucht (zuurstof) er in kan hoe beter), potten direct afsluiten met het deksel, ondersteboven op een theedoek zetten en laten afkoelen.
 1. Op de etiketten soort en datum noteren en te zijner tijd erop plakken.
+
+## Warnings
+
+- De kookpot die gebruikt wordt, dient slechts voor één derde gevuld zijn!
+- Was de aardbeien voor u de kroon eraf haalt, anders vult het aardbeienvruchtvlees zich met water.
+- Ongeopend lang houdbaar, na opening beperkt houdbaar!

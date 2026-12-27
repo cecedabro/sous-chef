@@ -12,7 +12,8 @@ decilitre: about 81.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -48,17 +49,17 @@ Beans, pinto, mature seeds, raw (Includes foods for USDA's Food Distribution Pro
 | Protein | 21.42 g |
 | Fat | 1.23 g |
 | Saturated fat | 0.235 g |
-| Carbohydrate | below 47.05 g |
+| Carbohydrate | 47.05 g (calculated) |
 | Sugars | 2.11 g |
 | Fibre | 15.5 g |
-| Salt | below 0.03 g |
+| Salt | 0.03 g (calculated) |
 | Calcium | 113 mg |
 | Iron | 5.07 mg |
 | Magnesium | 176 mg |
 | Potassium | 1393 mg |
 | Zinc | 2.28 mg |
 | Selenium | 27.9 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.713 mg |
 | Vitamin B2 (riboflavin) | 0.212 mg |
 | Vitamin B3 (niacin) | 1.174 mg |

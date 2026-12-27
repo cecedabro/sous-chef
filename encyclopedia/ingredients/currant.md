@@ -12,7 +12,8 @@ decilitre: about 60.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -27,7 +28,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[almond](../ingredients/almond.md)**: 5 of our 23 recipes with currant have it, 16.2 times as often as by chance
 - **[lemon zest](../ingredients/lemon-zest.md)**: 7 of our 23 recipes with currant have it, 14.5 times as often as by chance
 - **[apple](../ingredients/apple.md)**: 5 of our 23 recipes with currant have it, 11.7 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 23 recipes with currant have it, 10.2 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 23 recipes with currant have it, 9.9 times as often as by chance
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 23 recipes with currant have it, 8.4 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: 3 of our 23 recipes with currant have it, 7.4 times as often as by chance
 - **[nutmeg](../ingredients/nutmeg.md)**: 4 of our 23 recipes with currant have it, 4.3 times as often as by chance

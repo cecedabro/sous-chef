@@ -12,13 +12,14 @@ teaspoon: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[anise](../ingredients/anise.md)**: 4 of our 71 recipes with ground ginger have it, 18.4 times as often as by chance
 - **[golden syrup](../ingredients/golden-syrup.md)**: 3 of our 71 recipes with ground ginger have it, 16.3 times as often as by chance
-- **[pumpkin](../ingredients/pumpkin.md)**: 5 of our 71 recipes with ground ginger have it, 12.4 times as often as by chance
+- **[pumpkin](../ingredients/pumpkin.md)**: 5 of our 71 recipes with ground ginger have it, 13.0 times as often as by chance
 - **[sambal](../ingredients/sambal.md)**: 6 of our 71 recipes with ground ginger have it, 11.6 times as often as by chance
 - **[molasses](../ingredients/molasses.md)**: 7 of our 71 recipes with ground ginger have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[okra](../ingredients/okra.md)**: 4 of our 71 recipes with ground ginger have it, 8.8 times as often as by chance
@@ -63,17 +64,17 @@ Spices, ginger, ground (as-sold; same food).
 | Protein | 8.98 g |
 | Fat | 4.24 g |
 | Saturated fat | 2.599 g |
-| Carbohydrate | below 57.52 g |
+| Carbohydrate | 57.52 g (calculated) |
 | Sugars | 3.39 g |
 | Fibre | 14.1 g |
-| Salt | below 0.0675 g |
+| Salt | 0.0675 g (calculated) |
 | Calcium | 114 mg |
 | Iron | 19.8 mg |
 | Magnesium | 214 mg |
 | Potassium | 1320 mg |
 | Zinc | 3.64 mg |
 | Selenium | 55.8 µg |
-| Vitamin A | below 3 µg |
+| Vitamin A | 3 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.046 mg |
 | Vitamin B2 (riboflavin) | 0.17 mg |
 | Vitamin B3 (niacin) | 9.62 mg |

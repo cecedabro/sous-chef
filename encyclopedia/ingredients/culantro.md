@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Eryngium foetidum*. [Wikipedia](https://en.wikipedia.org/wiki/Eryngium_foetidum) · [Nederlands](https://nl.wikipedia.org/wiki/Stinkdistel) · [Wikidata Q1146782](https://www.wikidata.org/wiki/Q1146782)
+Latin: *Eryngium foetidum*. [Wikipedia](https://en.wikipedia.org/wiki/Eryngium_foetidum) · [Nederlands](https://nl.wikipedia.org/wiki/Stinkdistel) · [Wikidata Q1146782](https://www.wikidata.org/wiki/Q1146782)
 
 ## Goes with
 

@@ -12,7 +12,8 @@ decilitre: about 77.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -23,12 +24,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[black bean](../ingredients/black-bean.md)**: 5 of our 20 recipes with kidney bean have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[chili powder](../ingredients/chili-powder.md)**: 5 of our 20 recipes with kidney bean have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[corn](../ingredients/corn.md)**: 5 of our 20 recipes with kidney bean have it, 20.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 20 recipes with kidney bean have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 20 recipes with kidney bean have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 20 recipes with kidney bean have it, 5.4 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 3 of our 20 recipes with kidney bean have it, 4.7 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 5 of our 20 recipes with kidney bean have it, 4.1 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 20 recipes with kidney bean have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[tomato](../ingredients/tomato.md)**: 5 of our 20 recipes with kidney bean have it, 2.8 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 5 of our 20 recipes with kidney bean have it, 2.9 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 3 of our 20 recipes with kidney bean have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 7 of our 20 recipes with kidney bean have it, 1.9 times as often as by chance
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 2 of our own recipes
@@ -59,17 +60,17 @@ Beans, kidney, red, mature seeds, raw (raw; same food).
 | Protein | 22.53 g |
 | Fat | 1.06 g |
 | Saturated fat | 0.154 g |
-| Carbohydrate | below 46.09 g |
+| Carbohydrate | 46.09 g (calculated) |
 | Sugars | 2.1 g |
 | Fibre | 15.2 g |
-| Salt | below 0.03 g |
+| Salt | 0.03 g (calculated) |
 | Calcium | 83 mg |
 | Iron | 6.69 mg |
 | Magnesium | 138 mg |
 | Potassium | 1359 mg |
 | Zinc | 2.79 mg |
 | Selenium | 3.2 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.608 mg |
 | Vitamin B2 (riboflavin) | 0.215 mg |
 | Vitamin B3 (niacin) | 2.11 mg |

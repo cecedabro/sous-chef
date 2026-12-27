@@ -1,7 +1,7 @@
 {% extends 'base.html' %}{% from 'parts.html' import pic with context %}{% block title %}Learn{% endblock %}
 {% block main %}
 <h1>Learn</h1>
-<form class="row" action="/learn"><div class="grow"><input name="q" data-suggest autocomplete="off" aria-label="Search" placeholder="Search anything: prei, curry, frying"></div><button class="main">Search</button></form>
+<form class="row" action="/learn"><div class="grow"><input name="q" data-suggest autocomplete="off" aria-label="Search" placeholder="prei, curry, frying"></div><button class="main">Search</button></form>
 {% if today %}<a class="card hero" href="/learn/ingredients/{{ today }}"><div><p class="soft">Today</p><p class="display first">{{ names[today] }}</p><p class="soft">{{ (k.identity(today).description or '')|capitalize }}</p></div>{{ pic(today, lazy=False) }}</a>{% endif %}
 <h2>Ingredients</h2>
 <div class="tiles">{% for g, face in groups.items() %}<a class="tile" href="/learn?kind=ingredients&group={{ g|urlencode }}">{{ pic(face) }}<b class="first">{{ g }}</b><small>{{ group_size[g] }}</small></a>{% endfor %}</div>

@@ -12,7 +12,8 @@ decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -35,9 +36,9 @@ Rice, white, glutinous, unenriched, uncooked (raw; same food).
 | Protein | 6.81 g |
 | Fat | 0.55 g |
 | Saturated fat | 0.111 g |
-| Carbohydrate | below 78.88 g |
+| Carbohydrate | 78.88 g (calculated) |
 | Fibre | 2.8 g |
-| Salt | below 0.0175 g |
+| Salt | 0.0175 g (calculated) |
 | Calcium | 11 mg |
 | Iron | 1.6 mg |
 | Magnesium | 23 mg |

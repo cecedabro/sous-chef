@@ -12,7 +12,8 @@ decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -25,7 +26,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## Goes with
 
 - **[collard greens](../ingredients/collard-greens.md)**: 3 of our 12 recipes with kale have it, 81.5 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 12 recipes with kale have it, 14.7 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 12 recipes with kale have it, 14.3 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 12 recipes with kale have it, 4.6 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 3 of our 12 recipes with kale have it, 3.7 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 12 recipes with kale have it, 3.3 times as often as by chance
@@ -38,6 +39,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 When selecting kale, look for leaves that are solidly green, with no yellowing, wilting, sliminess, dried leaves, or other significant blemishes. Store in a loose or perforated plastic bag in the fridge for up to several days. Note that kale will get bitter with age. Wash only right before using to delay spoiling.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Kale), CC BY-SA 4.0.
+
+## In season in the Netherlands
+
+autumn, winter. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
 
 ## Nutrition per 100 g
 

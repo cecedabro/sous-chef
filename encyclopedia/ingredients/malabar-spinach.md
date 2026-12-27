@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Basella alba*. [Wikipedia](https://en.wikipedia.org/wiki/Basella_alba) · [Wikidata Q1130368](https://www.wikidata.org/wiki/Q1130368)
+Latin: *Basella alba*. [Wikipedia](https://en.wikipedia.org/wiki/Basella_alba) · [Wikidata Q1130368](https://www.wikidata.org/wiki/Q1130368)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Choosing and keeping
 
@@ -25,9 +26,9 @@ Malabar spinach, cooked (cooked; same food).
 | Energy | 23 kcal |
 | Protein | 2.98 g |
 | Fat | 0.78 g |
-| Carbohydrate | below 0.61 g |
+| Carbohydrate | 0.61 g (calculated) |
 | Fibre | 2.1 g |
-| Salt | below 0.1375 g |
+| Salt | 0.1375 g (calculated) |
 | Calcium | 124 mg |
 | Iron | 1.48 mg |
 | Magnesium | 48 mg |

@@ -6,7 +6,7 @@ revision: 428720
 license: "CC BY-SA 4.0"
 category: "Bean recipes"
 servings: "2"
-time: "30-45 minutes + 1 nacht"
+time: "30-45 minutes + 8 hours"
 quality: "A"
 ---
 

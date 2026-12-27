@@ -8,7 +8,8 @@ Species of plant, winter melon. Latin: *Benincasa hispida*. [Wikipedia](https://
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -21,7 +22,7 @@ Gourd, ash, raw (raw; same food).
 | Fat | 0.1 g |
 | Saturated fat | trace |
 | Carbohydrate | 2.3 g |
-| Salt | below 0.0125 g |
+| Salt | 0.0125 g (calculated) |
 | Calcium | 23 mg |
 | Iron | 0.6 mg |
 | Potassium | 110 mg |

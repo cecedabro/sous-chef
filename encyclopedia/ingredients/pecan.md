@@ -12,7 +12,8 @@ decilitre: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -24,7 +25,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[corn syrup](../ingredients/corn-syrup.md)**: 5 of our 27 recipes with pecan have it, 39.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 27 recipes with pecan have it, 19.6 times as often as by chance
 - **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 27 recipes with pecan have it, 12.1 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 10 of our 27 recipes with pecan have it, 7.6 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 10 of our 27 recipes with pecan have it, 7.2 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 11 of our 27 recipes with pecan have it, 6.4 times as often as by chance
 - **[margarine](../ingredients/margarine.md)**: 5 of our 27 recipes with pecan have it, 5.2 times as often as by chance
 - **[raisin](../ingredients/raisin.md)**: 3 of our 27 recipes with pecan have it, 4.4 times as often as by chance

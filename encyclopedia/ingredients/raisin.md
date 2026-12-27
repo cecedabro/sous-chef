@@ -12,7 +12,8 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -33,9 +34,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[jaggery](../ingredients/jaggery.md)**: 3 of our 106 recipes with raisin have it, 12.0 times as often as by chance
 - **[sliced almond](../ingredients/sliced-almond.md)**: 3 of our 106 recipes with raisin have it, 8.0 times as often as by chance
 - **[apple](../ingredients/apple.md)**: 15 of our 106 recipes with raisin have it, 7.6 times as often as by chance
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 6 of our 106 recipes with raisin have it, 7.3 times as often as by chance
 - **[almond](../ingredients/almond.md)**: 10 of our 106 recipes with raisin have it, 7.0 times as often as by chance
 - **[brandy](../ingredients/brandy.md)**: 4 of our 106 recipes with raisin have it, 7.0 times as often as by chance
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 6 of our 106 recipes with raisin have it, 6.9 times as often as by chance
 - **[pine nut](../ingredients/pine-nut.md)**: 3 of our 106 recipes with raisin have it, 6.7 times as often as by chance
 - **[pistachio](../ingredients/pistachio.md)**: 3 of our 106 recipes with raisin have it, 6.3 times as often as by chance
 - **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 106 recipes with raisin have it, 6.3 times as often as by chance

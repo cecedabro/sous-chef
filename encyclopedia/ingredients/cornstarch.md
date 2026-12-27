@@ -12,7 +12,8 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -20,7 +21,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 3 of our 102 recipes with cornstarch have it, 20.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[kirsch](../ingredients/kirsch.md)**: 3 of our 102 recipes with cornstarch have it, 17.8 times as often as by chance
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 102 recipes with cornstarch have it, 12.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[wine](../ingredients/wine.md)**: 3 of our 102 recipes with cornstarch have it, 11.3 times as often as by chance
 - **[orange blossom water](../ingredients/orange-blossom-water.md)**: 3 of our 102 recipes with cornstarch have it, 11.3 times as often as by chance
 - **[mirin](../ingredients/mirin.md)**: 3 of our 102 recipes with cornstarch have it, 11.3 times as often as by chance
 - **[light soy sauce](../ingredients/light-soy-sauce.md)**: 4 of our 102 recipes with cornstarch have it, 9.8 times as often as by chance
@@ -28,6 +28,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 102 recipes with cornstarch have it, 9.6 times as often as by chance
 - **[rosewater](../ingredients/rosewater.md)**: 3 of our 102 recipes with cornstarch have it, 8.9 times as often as by chance
 - **[sesame oil](../ingredients/sesame-oil.md)**: 7 of our 102 recipes with cornstarch have it, 8.8 times as often as by chance
+- **[sherry](../ingredients/sherry.md)**: 4 of our 102 recipes with cornstarch have it, 8.3 times as often as by chance
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[soy flour](../ingredients/soy-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[custard powder](../ingredients/custard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
@@ -35,11 +36,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[peanut sauce](../ingredients/peanut-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[rump steak](../ingredients/rump-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 4 of our own recipes
 - **[chicken thigh](../ingredients/chicken-thigh.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[beef steak](../ingredients/beef-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[lamb](../ingredients/lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## Choosing and keeping
 

@@ -12,7 +12,8 @@ decilitre: about 110 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -34,7 +35,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - **[tabasco](../ingredients/tabasco.md)**: 3 of our 60 recipes with ketchup have it, 12.5 times as often as by chance
 - **[mustard](../ingredients/mustard.md)**: 9 of our 60 recipes with ketchup have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[sherry](../ingredients/sherry.md)**: 3 of our 60 recipes with ketchup have it, 10.6 times as often as by chance
-- **[white vinegar](../ingredients/white-vinegar.md)**: 4 of our 60 recipes with ketchup have it, 8.8 times as often as by chance
+- **[white vinegar](../ingredients/white-vinegar.md)**: 4 of our 60 recipes with ketchup have it, 8.6 times as often as by chance
 - **[hot sauce](../ingredients/hot-sauce.md)**: 4 of our 60 recipes with ketchup have it, 8.3 times as often as by chance
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 60 recipes with ketchup have it, 8.2 times as often as by chance
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 10 of our 60 recipes with ketchup have it, 7.9 times as often as by chance

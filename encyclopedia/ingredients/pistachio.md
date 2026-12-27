@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Pistacia vera*. [Wikipedia](https://en.wikipedia.org/wiki/Pistachio) · [Nederlands](https://nl.wikipedia.org/wiki/Pistache) · [Wikidata Q36071](https://www.wikidata.org/wiki/Q36071)
+Latin: *Pistacia vera*. [Wikipedia](https://en.wikipedia.org/wiki/Pistachio) · [Nederlands](https://nl.wikipedia.org/wiki/Pistache) · [Wikidata Q36071](https://www.wikidata.org/wiki/Q36071)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -56,17 +57,17 @@ Nuts, pistachio nuts, raw (raw; same food).
 | Protein | 20.16 g |
 | Fat | 45.32 g |
 | Saturated fat | 5.907 g |
-| Carbohydrate | below 16.57 g |
+| Carbohydrate | 16.57 g (calculated) |
 | Sugars | 7.66 g |
 | Fibre | 10.6 g |
-| Salt | below 0.0025 g |
+| Salt | 0.0025 g (calculated) |
 | Calcium | 105 mg |
 | Iron | 3.92 mg |
 | Magnesium | 121 mg |
 | Potassium | 1025 mg |
 | Zinc | 2.2 mg |
 | Selenium | 7 µg |
-| Vitamin A | below 51.7 µg |
+| Vitamin A | 51.7 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.87 mg |
 | Vitamin B2 (riboflavin) | 0.16 mg |
 | Vitamin B3 (niacin) | 1.3 mg |

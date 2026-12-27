@@ -8,7 +8,8 @@
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -46,17 +47,17 @@ Alcoholic beverage, liqueur, coffee, 53 proof (as-sold; same food).
 | Protein | 0.1 g |
 | Fat | 0.3 g |
 | Saturated fat | 0.106 g |
-| Carbohydrate | below 46.8 g |
+| Carbohydrate | 46.8 g (calculated) |
 | Sugars | 38.3 g |
 | Fibre | 0 g |
-| Salt | below 0.02 g |
+| Salt | 0.02 g (calculated) |
 | Calcium | 1 mg |
 | Iron | 0.06 mg |
 | Magnesium | 3 mg |
 | Potassium | 30 mg |
 | Zinc | 0.03 mg |
 | Selenium | 0.4 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.004 mg |
 | Vitamin B2 (riboflavin) | 0.012 mg |
 | Vitamin B3 (niacin) | 0.144 mg |

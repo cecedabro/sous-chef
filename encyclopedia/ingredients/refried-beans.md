@@ -10,7 +10,7 @@ Mexican dish. [Wikipedia](https://en.wikipedia.org/wiki/Refried_beans) · [Wikid
 
 - **[lettuce](../ingredients/lettuce.md)**: 3 of our 5 recipes with refried beans have it, 65.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[sour cream](../ingredients/sour-cream.md)**: 3 of our 5 recipes with refried beans have it, 30.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[tomato](../ingredients/tomato.md)**: 3 of our 5 recipes with refried beans have it, 6.8 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 3 of our 5 recipes with refried beans have it, 6.9 times as often as by chance
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[guacamole](../ingredients/guacamole.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[salsa](../ingredients/salsa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
@@ -39,17 +39,17 @@ Refried beans, canned, traditional style (tinned; same food).
 | Protein | 4.98 g |
 | Fat | 2.01 g |
 | Saturated fat | 0.631 g |
-| Carbohydrate | below 9.85 g |
+| Carbohydrate | 9.85 g (calculated) |
 | Sugars | 0.54 g |
 | Fibre | 3.7 g |
-| Salt | below 0.925 g |
+| Salt | 0.925 g (calculated) |
 | Calcium | 29 mg |
 | Iron | 1.44 mg |
 | Magnesium | 35 mg |
 | Potassium | 319 mg |
 | Zinc | 0.58 mg |
 | Selenium | 5.8 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.076 mg |
 | Vitamin B2 (riboflavin) | 0.079 mg |
 | Vitamin B3 (niacin) | 0.367 mg |

@@ -30,3 +30,8 @@ quality: "A"
 1. Tijdens het koken van de pompoen schil je de appels en snij je deze in stukjes en rasp of schaaf je de kaas. De kaas wordt apart geserveerd en wordt naar smaak aan tafel toegevoegd.
 1. Als de pompoen voldoende gekookt is, deze goed fijn mixen. U krijgt nu een dikke oranje "drab".
 1. Voeg de appels toe en zet de soep nog even op een zacht vuurtje om verder koken.
+
+## Warnings
+
+- Soep kan spetteren en is erg heet.
+- De soep is in de koelkast enige dagen houdbaar.

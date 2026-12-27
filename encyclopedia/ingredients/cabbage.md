@@ -12,7 +12,8 @@ piece: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -50,6 +51,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 When choosing cabbage heads, go for those that feel dense and firm, with as few wilted outer leaves as possible. They should have no rotted or slimy portions or browning. Ideally, the cores shouldn't seem dried out. Cabbages keep well in the fridge, wrapped in plastic. If they begin to discolor or get slimy, they should be discarded.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cabbage), CC BY-SA 4.0.
+
+## In season in the Netherlands
+
+winter. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
 
 ## Cuisines that use it most
 

@@ -33,3 +33,7 @@ Een tartaartje (Nederland) of filet americain (België) is een rond, plat stukje
 1. Haal het tartaartje uit de pan, maar zet het vuur niet uit; leg het tartaartje op een (bij voorkeur warm) bord.
 1. Giet een beetje water bij het vet en zet het vuur hoog om er jus van te maken. Maximaal 1 minuut, dan is de jus goed.
 1. Giet twee eetlepels jus over het tartaartje.
+
+## Warnings
+
+- Als je in het buitenland een gerecht bestelt met "tartare" in de naam, dan krijg je rauwe tartaar, vaak met een rauw ei.

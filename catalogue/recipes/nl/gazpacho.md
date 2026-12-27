@@ -20,7 +20,8 @@ Gazpacho is een Spaans (voor)gerecht. Het is een koude soep van groenten en krui
 - 1 komkommer
 - 1 grote paprika
 - 10 tomaten
-- 1,5 dl. koude bouillon
+- 1
+- 5 dl. koude bouillon
 - 2 eetlepels olijfolie
 - 2 eetlepels wijnazijn
 - 1 dl. slagroom

@@ -7,11 +7,12 @@ A new file first goes to a folder on its own (.staging/, not in git). It replace
 Otherwise nothing changes and you read why. The card gets the new checksum and date, so git shows exactly what came in.
 """
 import collections
+import contextlib
 import csv
 import datetime as dt
 import gzip, html, http.client, io, json, zipfile, re, shutil, sys, time, urllib.error, urllib.parse, urllib.request
 import yaml
-from . import cards, footprint, link, season, tables
+from . import botanicals, cards, footprint, link, openfoodfacts, season, tables
 from .cards import ROOT, SOURCES
 
 STAGING = ROOT/'.staging'
@@ -131,18 +132,77 @@ FOOTPRINTS = {'rivm-footprint': footprint.rivm, 'agribalyse': footprint.agribaly
 STEPS = {'sweden': sweden, 'germany': germany, 'season': season_calendar, 'wikidata': wikidata, 'dutch-cookbook': dutch_cookbook}
 
 
-def measure(source, folder):
-    """How much is in the files of a source: {what: how many}. Fails when our reader cannot read them."""
-    real = tables.SOURCES, footprint.SOURCES
-    tables.SOURCES = footprint.SOURCES = folder.parent
+@contextlib.contextmanager
+def reading_from(parent):
+    """For a moment our readers look in this folder, and not in data/sources"""
+    readers = tables, footprint, openfoodfacts, botanicals, season
+    real = [r.SOURCES for r in readers]
     try:
+        for r in readers:
+            r.SOURCES = parent
+        yield
+    finally:
+        for r, folder in zip(readers, real):
+            r.SOURCES = folder
+
+
+def in_food_table(source):
+    foods = list(tables.READERS[source]())
+    weights = {'weights of a piece or a spoon': n for n in [sum(len(f.weighs) for f in foods)] if n}
+    return {'foods': len(foods), **weights, **{f'values of {n}': c for n, c in collections.Counter(n for f in foods for n in f.values).items()}}
+
+
+def in_open_food_facts():
+    tree = openfoodfacts.Taxonomy()
+    return {'ingredients': len(tree.entries), **{f'ingredients with {what}': sum(bool(e.get(f'{what}:en')) for e in tree.entries.values()) for what in ('allergens', 'vegan', 'vegetarian')}}
+
+
+def in_botanicals():
+    plants = botanicals.read()
+    return {'plants': len(plants), 'plants with their part known': sum(any(part != 'not said which part' for part in parts) for parts in plants.values())}
+
+
+def in_season_calendar():
+    calendar = json.loads((season.SOURCES/season.FILE).read_text(encoding='utf-8'))
+    ours = next(c for c in calendar.values() if 'Netherlands' in c['countries'])
+    return {'words in our climate': sum(len(words) for kind in season.KINDS for words in ours[kind].values())}
+
+
+def in_flavorgraph(folder):
+    names = {r['node_id'] for r in csv.DictReader((folder/'nodes_191120.csv').open(encoding='utf-8')) if r['node_type'] == 'ingredient' and r['name']}
+    rows = csv.DictReader((folder/'edges_191120.csv').open(encoding='utf-8'))
+    return {'pairs with a score': sum(r['edge_type'] == 'ingr-ingr' and float(r['score'] or 0) > 0 and {r['id_1'], r['id_2']} <= names for r in rows)}
+
+
+def in_wikidata(folder):
+    items = json.loads((folder/'items.json').read_text(encoding='utf-8')).values()
+    return {'items': len(items), **{f'items with {what}': sum(bool(x[what]) for x in items) for what in ('en', 'nl', 'description', 'latin', 'ids')}}
+
+
+def in_dutch_cookbook(folder):
+    from . import dutchcookbook
+    pages = json.loads(content(folder/dutchcookbook.FILE.name))
+    return {'recipes': sum(bool(dutchcookbook.parse(title, text)) for title, (_, text) in pages.items())}
+
+
+READ = {'open-food-facts': in_open_food_facts, 'efsa-botanicals': in_botanicals, 'eu-season-calendar': in_season_calendar}      # with our own reader
+LOOK = {'flavorgraph': in_flavorgraph, 'wikidata': in_wikidata, 'dutch-cookbook': in_dutch_cookbook}
+
+
+def measure(source, folder):
+    """How much do WE get out of the files of a source: {what: how many}. Fails when our reader cannot read them.
+
+    Counting lines is not enough: a file with other column names has as many lines, and gives us nothing.
+    """
+    with reading_from(folder.parent):
         if source in tables.READERS:
-            foods = list(tables.READERS[source]())
-            return {'foods': len(foods), **{f'values of {n}': c for n, c in collections.Counter(n for f in foods for n in f.values).items()}}
+            return in_food_table(source)
         if source in FOOTPRINTS:
             return {'foods': len(list(FOOTPRINTS[source]()))}
-    finally:
-        tables.SOURCES, footprint.SOURCES = real
+        if source in READ:
+            return READ[source]()
+        if source in LOOK:
+            return LOOK[source](folder)
     out = {}
     for f in folder.iterdir():
         if f.name in ('source.yaml', 'README.md'):
@@ -150,10 +210,7 @@ def measure(source, folder):
         data = content(f)
         if data.lstrip()[:15].lower().startswith((b'<!doctype', b'<html')):
             raise ValueError(f'{f.name} is a web page')
-        if '.json' in f.suffixes:
-            out[f'items in {f.name}'] = len(json.loads(data))
-        else:
-            out[f'lines in {f.name}'] = data.count(b'\n')
+        out[f'lines in {f.name}'] = data.count(b'\n')
     return out
 
 
@@ -166,9 +223,8 @@ def sound(source, folder):
         return [f'our reader cannot read it: {type(e).__name__}: {e}']
     out = [f'{after.get(what, 0):,} {what}, the old one has {n:,}' for what, n in before.items() if after.get(what, 0) < .95 * n]
     if source in tables.READERS:
-        real, tables.SOURCES = tables.SOURCES, folder.parent
-        codes = {f.code for f in tables.READERS[source]()}
-        tables.SOURCES = real
+        with reading_from(folder.parent):
+            codes = {f.code for f in tables.READERS[source]()}
         lost = sorted({f'{c} ({i})' for i, _, c, _ in link.by_hand(source) if c not in codes})
         if lost:
             out.append(f'{len(lost)} foods that we linked by hand are gone: {", ".join(lost[:10])}')
@@ -214,7 +270,7 @@ def update(source, card, take=True):
             text = text.rstrip() + '\n' + line + '\n'
     path.write_text(re.sub(r'(?m)^retrieved: .*$', f'retrieved: {dt.date.today()}', text), encoding='utf-8')
     shutil.rmtree(new)
-    return f'took over a new version of {", ".join(changed)}'
+    return f'took over a new version of {", ".join(changed)}. Look at `version:` on its card (now: {card.get("version", "none")}) and at the attribution in data/README.md'
 
 
 def main(names=(), take=True):
@@ -227,10 +283,15 @@ def main(names=(), take=True):
             said = update(source, all_cards[source], take)
         except Trouble as e:
             said = f'FAILED: {e}'
+        except Exception as e:                                   # a web page where data should be, a column that is gone
+            said = f'FAILED: the answer has another form than before ({type(e).__name__}: {e}). Has the source changed?'
         if said.startswith(('FAILED', 'NEW VERSION NOT')):
             failed.append(source)
         fixed = all_cards[source].get('fixed')
         print(f'{source}: {said}{f". This address is always the same version; look for a newer one at {all_cards[source]["url"]}" if fixed else ""}', flush=True)
-    if failed:
-        print(f'\nNot renewed: {", ".join(failed)}. We keep what we had, so everything still works.')
+    print(result(failed))
     return failed
+
+
+def result(failed):
+    return f'\nNot renewed: {", ".join(failed)}. We keep what we had, so everything still works.' if failed else '\nEvery source was read.'

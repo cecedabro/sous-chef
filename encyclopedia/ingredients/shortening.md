@@ -12,7 +12,8 @@ decilitre: about 86.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -25,7 +26,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - **[flour](../ingredients/flour.md)**: 51 of our 61 recipes with shortening have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[rolled oats](../ingredients/rolled-oats.md)**: 3 of our 61 recipes with shortening have it, 4.0 times as often as by chance
 - **[corn](../ingredients/corn.md)**: 3 of our 61 recipes with shortening have it, 3.9 times as often as by chance
-- **[dry yeast](../ingredients/dry-yeast.md)**: 4 of our 61 recipes with shortening have it, 3.8 times as often as by chance
+- **[dry yeast](../ingredients/dry-yeast.md)**: 4 of our 61 recipes with shortening have it, 3.7 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 14 of our 61 recipes with shortening have it, 3.6 times as often as by chance
 - **[apple](../ingredients/apple.md)**: 4 of our 61 recipes with shortening have it, 3.5 times as often as by chance
 - **[duck confit](../ingredients/duck-confit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -53,17 +54,17 @@ Shortening, household, soybean (partially hydrogenated)-cottonseed (partially hy
 | Protein | 0 g |
 | Fat | 100 g |
 | Saturated fat | 25 g |
-| Carbohydrate | below 0 g |
+| Carbohydrate | 0 g (calculated) |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 0 g |
+| Salt | 0 g (calculated) |
 | Calcium | 0 mg |
 | Iron | 0 mg |
 | Magnesium | 0 mg |
 | Potassium | 0 mg |
 | Zinc | 0 mg |
 | Selenium | 0 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |
 | Vitamin B3 (niacin) | 0 mg |

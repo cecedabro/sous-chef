@@ -6,7 +6,7 @@ revision: 428702
 license: "CC BY-SA 4.0"
 category: "Sauce recipes"
 servings: "± 250 ml"
-time: "± 15 minutes bereiden + 2 x 30 minutes + 1 nacht - 3 dagen rusten"
+time: "± 15 minutes bereiden + 2 x 30 minutes + 8 hours - 3 dagen rusten"
 quality: "A"
 ---
 

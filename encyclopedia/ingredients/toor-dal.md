@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Cajanus cajan*. [Wikipedia](https://en.wikipedia.org/wiki/Pigeon_pea) · [Nederlands](https://nl.wikipedia.org/wiki/Wandoe) · [Wikidata Q632559](https://www.wikidata.org/wiki/Q632559)
+Latin: *Cajanus cajan*. [Wikipedia](https://en.wikipedia.org/wiki/Pigeon_pea) · [Nederlands](https://nl.wikipedia.org/wiki/Wandoe) · [Wikidata Q632559](https://www.wikidata.org/wiki/Q632559)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 86.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -50,9 +51,9 @@ Pigeon peas (red gram), mature seeds, raw (raw; same food).
 | Protein | 21.7 g |
 | Fat | 1.49 g |
 | Saturated fat | 0.33 g |
-| Carbohydrate | below 47.78 g |
+| Carbohydrate | 47.78 g (calculated) |
 | Fibre | 15 g |
-| Salt | below 0.0425 g |
+| Salt | 0.0425 g (calculated) |
 | Calcium | 130 mg |
 | Iron | 5.23 mg |
 | Magnesium | 183 mg |

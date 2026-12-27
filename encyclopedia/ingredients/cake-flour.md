@@ -17,7 +17,7 @@ tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 10 recipes with cake flour have it, 23.2 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 10 recipes with cake flour have it, 22.9 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 7 of our 10 recipes with cake flour have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 4 of our 10 recipes with cake flour have it, 6.3 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 10 recipes with cake flour have it, 4.9 times as often as by chance

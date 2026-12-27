@@ -8,7 +8,7 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -27,7 +27,7 @@ Cheese, Mozzarella, fresh (raw; borrowed from mozzarella).
 | Carbohydrate | trace |
 | Sugars | trace |
 | Fibre | 0 g |
-| Salt | below 0.9875 g |
+| Salt | 0.9875 g (calculated) |
 | Calcium | 362 mg |
 | Iron | trace |
 | Magnesium | 15 mg |

@@ -12,7 +12,8 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -58,6 +59,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [carrot](../ingredients/carrot.md) + [pea](../ingredients/pea.md) + [tomato](../ingredients/tomato.md): 5 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [pea](../ingredients/pea.md): 4 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [celery](../ingredients/celery.md) + [pea](../ingredients/pea.md): 4 recipes
+
+## In season in the Netherlands
+
+summer. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
 
 ## Cuisines that use it most
 

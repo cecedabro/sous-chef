@@ -8,7 +8,8 @@ Cultivar of winter squash. [Wikipedia](https://en.wikipedia.org/wiki/Butternut_s
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -24,7 +25,7 @@ The size of a butternut squash is deceptive—since the wide base is full of see
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Butternut_Squash), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 As a winter squash, the butternut squash is available from early fall through winter.
 

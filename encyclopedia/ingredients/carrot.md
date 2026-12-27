@@ -12,7 +12,8 @@ piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -31,13 +32,13 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[celeriac](../ingredients/celeriac.md)**: 8 of our 257 recipes with carrot have it, 12.0 times as often as by chance
 - **[turnip](../ingredients/turnip.md)**: 9 of our 257 recipes with carrot have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[parsnip](../ingredients/parsnip.md)**: 6 of our 257 recipes with carrot have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[celery](../ingredients/celery.md)**: 78 of our 257 recipes with carrot have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[celery](../ingredients/celery.md)**: 78 of our 257 recipes with carrot have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[cauliflower](../ingredients/cauliflower.md)**: 12 of our 257 recipes with carrot have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[mussel](../ingredients/mussel.md)**: 3 of our 257 recipes with carrot have it, 8.2 times as often as by chance
 - **[tomato juice](../ingredients/tomato-juice.md)**: 4 of our 257 recipes with carrot have it, 8.2 times as often as by chance
-- **[pork belly](../ingredients/pork-belly.md)**: 4 of our 257 recipes with carrot have it, 8.2 times as often as by chance
 - **[beef bone](../ingredients/beef-bone.md)**: 4 of our 257 recipes with carrot have it, 8.2 times as often as by chance
 - **[pea](../ingredients/pea.md)**: 26 of our 257 recipes with carrot have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[cabbage](../ingredients/cabbage.md)**: 21 of our 257 recipes with carrot have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[pattypan squash](../ingredients/pattypan-squash.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -47,6 +48,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[blue cheese](../ingredients/blue-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[veal shank](../ingredients/veal-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[sugar snap pea](../ingredients/sugar-snap-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[baby potato](../ingredients/baby-potato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[chicken wing](../ingredients/chicken-wing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## In threes
@@ -67,6 +69,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 When choosing carrots, go for those that have a nice color and firm, crisp flesh. If you can see their tops, you want them to look fresh. Keep carrots in a cool place such as a root cellar or refrigerated—they will keep for about one month in the fridge.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Carrot), CC BY-SA 4.0.
+
+## In season in the Netherlands
+
+spring, autumn, winter. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
 
 ## Instead of it
 

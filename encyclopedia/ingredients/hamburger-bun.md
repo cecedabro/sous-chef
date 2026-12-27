@@ -12,7 +12,7 @@ piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -27,9 +27,9 @@ vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/sourc
 - **[lettuce](../ingredients/lettuce.md)**: 3 of our 19 recipes with hamburger bun have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 19 recipes with hamburger bun have it, 15.9 times as often as by chance
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 6 of our 19 recipes with hamburger bun have it, 15.0 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 7 of our 19 recipes with hamburger bun have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[ground beef](../ingredients/ground-beef.md)**: 7 of our 19 recipes with hamburger bun have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[dijon mustard](../ingredients/dijon-mustard.md)**: 3 of our 19 recipes with hamburger bun have it, 13.7 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 3 of our 19 recipes with hamburger bun have it, 6.0 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 3 of our 19 recipes with hamburger bun have it, 7.0 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 19 recipes with hamburger bun have it, 3.9 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 8 of our 19 recipes with hamburger bun have it, 2.8 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 3 of our 19 recipes with hamburger bun have it, 1.8 times as often as by chance

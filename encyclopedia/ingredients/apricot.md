@@ -12,7 +12,8 @@ piece: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -32,7 +33,7 @@ Ripe apricots keep for up to a week in the fridge.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Apricot), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 The peak season for apricots falls in in the early summer (May through July on the northern hemisphere).
 

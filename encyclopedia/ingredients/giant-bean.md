@@ -20,17 +20,17 @@ Beans, white, mature seeds, raw (raw; borrowed from white bean).
 | Protein | 23.36 g |
 | Fat | 0.85 g |
 | Saturated fat | 0.219 g |
-| Carbohydrate | below 45.07 g |
+| Carbohydrate | 45.07 g (calculated) |
 | Sugars | 2.11 g |
 | Fibre | 15.2 g |
-| Salt | below 0.04 g |
+| Salt | 0.04 g (calculated) |
 | Calcium | 240 mg |
 | Iron | 10.44 mg |
 | Magnesium | 190 mg |
 | Potassium | 1795 mg |
 | Zinc | 3.67 mg |
 | Selenium | 12.8 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.437 mg |
 | Vitamin B2 (riboflavin) | 0.146 mg |
 | Vitamin B3 (niacin) | 0.479 mg |

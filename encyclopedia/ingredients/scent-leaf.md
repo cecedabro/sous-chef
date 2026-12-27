@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Ocimum gratissimum*. [Wikipedia](https://en.wikipedia.org/wiki/Ocimum_gratissimum) · [Nederlands](https://nl.wikipedia.org/wiki/Ocimum_gratissimum) · [Wikidata Q2355390](https://www.wikidata.org/wiki/Q2355390)
+Latin: *Ocimum gratissimum*. [Wikipedia](https://en.wikipedia.org/wiki/Ocimum_gratissimum) · [Nederlands](https://nl.wikipedia.org/wiki/Ocimum_gratissimum) · [Wikidata Q2355390](https://www.wikidata.org/wiki/Q2355390)
 
 ## Goes with
 

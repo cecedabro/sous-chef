@@ -8,7 +8,8 @@ Type of sauce. [Wikidata Q2550606](https://www.wikidata.org/wiki/Q2550606)
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -31,7 +32,7 @@ Sweet and sour sauce, prepacked (as-sold; same food).
 | Carbohydrate | 37 g |
 | Sugars | 15.9 g |
 | Fibre | 0.97 g |
-| Salt | below 1.015 g |
+| Salt | 1.015 g (calculated) |
 | Iodine | 1.2 µg |
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11163. A nutrient that is not listed is not known.

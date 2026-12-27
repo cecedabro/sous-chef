@@ -8,7 +8,8 @@ Members of several families of clams or bivalve mollusks. [Wikipedia](https://en
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -51,7 +52,7 @@ Mussels, raw (raw; same food).
 | Carbohydrate | 2.5 g |
 | Sugars | trace |
 | Fibre | 0 g |
-| Salt | below 0.725 g |
+| Salt | 0.725 g (calculated) |
 | Calcium | 38 mg |
 | Iron | 2.53 mg |
 | Magnesium | 23 mg |
@@ -84,8 +85,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 ## Recipes (6)
 
-- [Mussels with Potatoes](../../catalogue/recipes/m/mussels-with-potatoes.md)
 - [Gebakken mosselen](../../catalogue/recipes/nl/gebakken-mosselen.md)
+- [Mussels with Potatoes](../../catalogue/recipes/m/mussels-with-potatoes.md)
 - [Zeeuwse mosselen](../../catalogue/recipes/nl/zeeuwse-mosselen.md)
 - [Mosselen au gratin](../../catalogue/recipes/nl/mosselen-au-gratin.md)
 - [Fish Pie](../../catalogue/recipes/f/fish-pie.md)

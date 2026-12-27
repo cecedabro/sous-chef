@@ -15,6 +15,8 @@ from ..tonight import LESSONS, lesson_for, named
 from ..helper import Helper, Off
 
 SHOWN = 24
+MOST_KCAL = 2500                        # in one portion: then we read an amount wrongly
+PORTION = 150                           # grams of raw meat or fish for one person: our own round number, only used when the recipe does not say for how many it is
 KINDS = {'dinner': 'dinner', 'breakfast': 'breakfast', 'small': 'small dishes', 'bread': 'bread', 'sweet': 'sweet', 'drink': 'drinks', 'extra': 'sauces and extras'}
 
 
@@ -87,6 +89,16 @@ def add(app, c):
         maybe = finder.maybe(line.options, stock)
         return ('maybe', None, maybe) if maybe else ('missing', None, None)
 
+    def recipe_lines(lines, stock, x):
+        """The ingredients as the page shows them: x times as much, and what is at home"""
+        home, out = finder.home(stock), []
+        for line, weight in lines:
+            state, mine, maybe = line_state(line, stock, home)
+            says_weight = re.search(r'\d\s*(?:g|kg|grams?|kilos?)\b', line.text)
+            out.append(dict(text=scale(line.text, x), state=state, options=line.options if line.sure else (), home=mine, maybe=maybe, weight=weight,
+                            grams=weight and weight.grams * x, estimate=weight and state != 'free' and not says_weight))
+        return out
+
     def heated(ingredient, steps, language):
         """Does one step name it and heat it? In gravlax only the sauce is warm."""
         return any(named(k, ingredient, text) and any(c.methods.heat(m) != 'none' for m in c.methods.in_recipe('1. ' + text, language)) for _, text in steps)
@@ -99,6 +111,11 @@ def add(app, c):
                 out.update(safety.advice(i, weak, line.text, raw=not heated(i, steps, language)))
         return out
 
+    def people_for(lines):
+        """For how many it is, when the recipe is silent: by its meat and fish. None when we cannot tell."""
+        grams = [w.grams if w else None for l, w in lines if l.sure and l.options and k.group[l.options[0]] in ('meat', 'fish') and not k.basics & set(k.family(l.options[0]))]
+        return min(20, max(1, round(sum(grams) / PORTION))) if grams and None not in grams and sum(grams) >= PORTION else None
+
     @app.get('/recipe/{r:path}')
     def recipe(request: Request, r: str, x: float = 0):
         """x: how many times the recipe. Not said: for as many people as you cook for"""
@@ -106,22 +123,22 @@ def add(app, c):
             raise HTTPException(404)
         page, stock = finder.page(r), kitchen.stock()
         serves, people = servings(page['servings']), kitchen.get('people', 0)
+        guess = None if serves else people_for(page['lines'])
+        serves = serves or guess
         x = x if 0 < x <= 20 else min(20, people / serves) if serves and people else 1
         ingredients = [l.options[0] for l, _ in page['lines'] if l.sure and l.options]
         lesson = lesson_for(k, page['steps'], ingredients, kitchen.learned())
         things = {n[f] for i in ingredients for f in k.family(i) for n in (k.names, k.dutch)}
         steps = [(h, scale_step(t, x, things)) for h, t in page['steps']]
-        home = finder.home(stock)
-        lines = []
-        for line, weight in page['lines']:
-            state, mine, maybe = line_state(line, stock, home)
-            lines.append(dict(text=scale(line.text, x), state=state, options=line.options if line.sure else (), home=mine, maybe=maybe, weight=weight,
-                              grams=weight and weight.grams * x, estimate=weight and state != 'free' and not re.search(r'\d\s*(?:g|kg|grams?|kilos?)\b', line.text)))
         food, counted, total, heavy = goals.of_recipe(k, page['lines'])
+        absurd = bool(serves and 'energy-kcal' in food and food['energy-kcal'][1] / serves > MOST_KCAL)
         shown = [(x, food[x]) for x in ('energy-kcal', 'protein', 'carbohydrate', 'fat', 'fat-saturated', 'fibre', 'salt') if x in food]
-        return c.show(request, 'recipe', p=page, steps=steps, lesson=lesson, lines=lines, care=safety_of([l for l, _ in page['lines']], kitchen.get('vulnerable', False), page['steps'], page['language']),
-                      bad=finder.allergens(r, c.mine), mine=c.mine, food=shown, heavy=heavy, counted=counted, total=total, sv=serves, x=x, planned=r in {p['recipe'] for p in kitchen.plan()}, today=kitchen.today().isoformat(), minutes=minutes,
-                      cuisines=c.cuisines_of.get(r, []), exact=next((n for n, e in c.exact.items() if e.source == r), None), fits=[d for d in ('vegan', 'vegetarian') if finder.fits(r, d)][:1])
+        care = safety_of([l for l, _ in page['lines']], kitchen.get('vulnerable', False), page['steps'], page['language'])
+        return c.show(request, 'recipe', p=page, steps=steps, lesson=lesson, lines=recipe_lines(page['lines'], stock, x), minutes=minutes,
+                      care=care, bad=finder.allergens(r, c.mine), mine=c.mine, fits=[d for d in ('vegan', 'vegetarian') if finder.fits(r, d)][:1],
+                      food=shown, heavy=heavy, absurd=absurd, counted=counted, total=total, sv=serves, guess=guess, x=x,
+                      planned=r in {p['recipe'] for p in kitchen.plan()}, today=kitchen.today().isoformat(), cuisines=c.cuisines_of.get(r, []),
+                      exact=next((n for n, e in c.exact.items() if e.source == r), None))
 
     @app.post('/cooked')
     async def cooked(request: Request):
@@ -131,6 +148,7 @@ def add(app, c):
             raise HTTPException(404)
         try:
             eaten, serves = float(form.get('eaten') or 1), float(form.get('servings') or 0)
+            left = float(form.get('left') or 0)
         except ValueError:
             raise HTTPException(400)
         if not (0 < eaten < 50 and 0 <= serves < 500):
@@ -147,8 +165,10 @@ def add(app, c):
         page = finder.page(r)
         items = [(l.options[0], w.grams * x if w else None, state_of(l.text)) for l, w in page['lines'] if l.sure and l.options]
         used = [i for i in form.getlist('used') if i in k.names]
-        batch, _ = kitchen.cooked(r, page['title'], items, used, eaten, serves or None, day)
+        batch, meal = kitchen.cooked(r, page['title'], items, used, eaten, serves or None, day)
         kitchen.drop_plan(r)
+        if serves and 0 < left <= serves:
+            kitchen.set('leftovers', [*kitchen.get('leftovers', []), dict(meal=meal, recipe=r, title=page['title'], portions=left, serves=serves, day=day or kitchen.today().isoformat())][-10:])
         if form.get('lesson') in LESSONS:
             kitchen.learn(form['lesson'], r, page['title'])
         return c.go('/week', f"Logged: {page['title']}", batch)

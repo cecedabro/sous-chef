@@ -8,7 +8,8 @@ Type of winter squash. [Wikipedia](https://en.wikipedia.org/wiki/Red_kuri_squash
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -47,6 +48,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Red kuri squash, pulp, raw"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## Recipes (1)
+
+- [Pompoensoep met appel](../../catalogue/recipes/nl/pompoensoep-met-appel.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

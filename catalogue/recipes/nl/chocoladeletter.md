@@ -48,3 +48,12 @@ Er zijn veel mensen die denken dat de chocoladeletter I uit veel minder chocolad
 ### Eet smakelijk
 
 1. Als de chocoladeletter hard en afgekoeld is, is hij klaar en kun je hem opeten. Eet smakelijk!
+
+## Warnings
+
+- Pas op dat je je vingers niet brandt aan het kokende water onder de chocolade!
+- Eet de letter niet op voor hij helemaal afgekoeld en hard is!
+- {{Wikipedia
+- Pagina=Chocoladeletter
+- Naam=Chocoladeletter
+- }}

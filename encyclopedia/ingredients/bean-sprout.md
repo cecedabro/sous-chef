@@ -8,7 +8,8 @@ Sprout of the mung bean. [Wikipedia](https://en.wikipedia.org/wiki/Mung_bean_spr
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -35,7 +36,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[lime](../ingredients/lime.md)**: 4 of our 29 recipes with bean sprout have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[cucumber](../ingredients/cucumber.md)**: 5 of our 29 recipes with bean sprout have it, 10.9 times as often as by chance
 - **[pork](../ingredients/pork.md)**: 3 of our 29 recipes with bean sprout have it, 10.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[mushroom](../ingredients/mushroom.md)**: 6 of our 29 recipes with bean sprout have it, 8.9 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 6 of our 29 recipes with bean sprout have it, 9.1 times as often as by chance
 - **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 2 of our own recipes
 - **[rice vermicelli](../ingredients/rice-vermicelli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
@@ -120,8 +121,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Pindasoep (eenvoudige)](../../catalogue/recipes/nl/pindasoep-eenvoudige.md)
 - [Crab Fried Rice](../../catalogue/recipes/c/crab-fried-rice.md)
 - [Simple Ayurvedic Sprout Salad](../../catalogue/recipes/s/simple-ayurvedic-sprout-salad.md)
+- [Foe Yong Hai](../../catalogue/recipes/nl/foe-yong-hai.md)
 - [Salted Fish Fried Rice](../../catalogue/recipes/s/salted-fish-fried-rice.md)
-- [Betty's Salad](../../catalogue/recipes/b/betty-s-salad.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -39,8 +39,3 @@ Paella is een Spaans rijstgerecht dat als eenpansgerecht dienst doet als hoofdsc
 ### Paella de marisco
 
 1. Identiek aan Paella Valenciana, alleen met vis en zeevruchten in plaats van het vlees en dito bouillon.
-1. Image:Paellav1.jpg Tomato frito, kip en konijn voor paella Valenciana.
-1. Image:Paellav2.jpg Snijbonen, bouillon en rijst. Puristen zweren bij hard water voor de bouillon, zacht water zou funest zijn voor de rijst.
-1. Image:Paellav3.jpg Saffraan en witte bonen, rustig doorkoken op een 'difusor' (gasverdeler met twee ringen, zodat de gehele pan gelijkmatig wordt verhit), totdat alle vocht weg is en een mooi laagje soccarat ontstaat. Evt. slakken toevoegen.
-1. Image:Paellav4.jpg Nog even onder een krant.
-1. Image:Paella Valenciana.jpg Klaar! Serveren met citroen.

@@ -8,7 +8,8 @@ decilitre: about 5.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sourc
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -36,17 +37,17 @@ Grape leaves, raw (raw; same food).
 | Protein | 5.6 g |
 | Fat | 2.12 g |
 | Saturated fat | 0.336 g |
-| Carbohydrate | below 6.31 g |
+| Carbohydrate | 6.31 g (calculated) |
 | Sugars | 6.3 g |
 | Fibre | 11 g |
-| Salt | below 0.0225 g |
+| Salt | 0.0225 g (calculated) |
 | Calcium | 363 mg |
 | Iron | 2.63 mg |
 | Magnesium | 95 mg |
 | Potassium | 272 mg |
 | Zinc | 0.67 mg |
 | Selenium | 0.9 µg |
-| Vitamin A | below 2752.2 µg |
+| Vitamin A | 2752.2 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.04 mg |
 | Vitamin B2 (riboflavin) | 0.354 mg |
 | Vitamin B3 (niacin) | 2.362 mg |

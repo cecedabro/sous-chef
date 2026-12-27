@@ -8,7 +8,7 @@ decilitre: about 31.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -41,17 +41,17 @@ Dessert topping, semi solid, frozen (as-sold; same food).
 | Protein | 1.25 g |
 | Fat | 25.31 g |
 | Saturated fat | 21.783 g |
-| Carbohydrate | below 23.05 g |
+| Carbohydrate | 23.05 g (calculated) |
 | Sugars | 23.05 g |
 | Fibre | 0 g |
-| Salt | below 0.0625 g |
+| Salt | 0.0625 g (calculated) |
 | Calcium | 6 mg |
 | Iron | 0.12 mg |
 | Magnesium | 2 mg |
 | Potassium | 18 mg |
 | Zinc | 0.03 mg |
 | Selenium | 2.1 µg |
-| Vitamin A | below 14.3 µg |
+| Vitamin A | 14.3 µg (calculated) |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |
 | Vitamin B3 (niacin) | 0 mg |

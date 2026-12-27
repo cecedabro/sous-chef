@@ -8,13 +8,14 @@ Subspecies of plant. Latin: *Brassica rapa subsp. chinensis*. [Wikipedia](https:
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 6 recipes with bok choy have it, 73.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 6 recipes with bok choy have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[rice](../ingredients/rice.md)**: 3 of our 6 recipes with bok choy have it, 11.8 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 3 of our 6 recipes with bok choy have it, 12.0 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 6 recipes with bok choy have it, 2.8 times as often as by chance
 - **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[shiitake](../ingredients/shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
@@ -41,7 +42,7 @@ Store the bok choy in the refrigerator in plastic to prevent wilting. Excess moi
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bok_Choy), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Though bok choy is generally available year-round, it peaks in the winter.
 

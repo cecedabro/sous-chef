@@ -15,7 +15,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 | Recipe | The original text, with Celsius and centimetres behind Fahrenheit and inches. What you have and miss, safety, nutrition with how much of it was counted, timers, "I cooked this" |
 | Shop | What you plan to cook, and the shopping list, in the order of a shop, with the amount for each dish. What is missing for a dish goes on it with one button; what you bought goes into the kitchen |
 | Exact steps | Five recipes as exact steps. For bread: the dough in baker's percentages, and a time plan back from "ready at" |
-| Learn | 1,732 ingredients with what goes with them, how to choose and keep them, what can replace them, nutrition, taste, weights and footprint. Also spice mixes, cuisines, methods, wild plants and articles |
+| Learn | All ingredients with what goes with them, how to choose and keep them, what can replace them, nutrition, taste, weights and footprint. Also spice mixes, cuisines, methods, wild plants and articles |
 | Sources | Where everything comes from. Each ingredient page ends with every claim on it, with the record it came from |
 | Week | What you ate next to the [Dutch food advice](../knowledge/guidelines.yaml), and nutrients next to the [EU label amounts](../knowledge/daily-intake.yaml) or [EFSA's numbers](../knowledge/reference-intakes.yaml) for men or women |
 | Me | The look of the pictures (three styles), what you must not have, and stricter safety when somebody is pregnant, very young, old or ill |
@@ -31,7 +31,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 | `app/static/app.css` | One stylesheet; the first part has the colours of each look |
 | `app/looks.py`, `app/static/art/` | The pictures, see [art/](../art/README.md). No picture yet: `static/drawings.js` draws one |
 | `app/kitchen.py` | Personal data in `private/kitchen.db` (never in git). The stock is a list of events; the newest one counts |
-| `app/words.py` | Reads what somebody types: "3 uien", "500 g gehakt", a typo |
+| `engine/words.py` | Reads what somebody types: "3 uien", "500 g gehakt", a typo |
 | `engine/scale.py` | A line of a recipe for more or fewer people |
 | `app/find.py` | Searches the catalogue with the stock. Cheddar counts as cheese, cheese does not count as cheddar |
 | `app/helper.py` | The AI on a short lead, see below |

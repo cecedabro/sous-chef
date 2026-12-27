@@ -12,7 +12,8 @@ decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../da
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -43,16 +44,16 @@ Mushrooms, straw, canned, drained solids (tinned; same food).
 | Protein | 3.83 g |
 | Fat | 0.68 g |
 | Saturated fat | 0.089 g |
-| Carbohydrate | below 2.14 g |
+| Carbohydrate | 2.14 g (calculated) |
 | Fibre | 2.5 g |
-| Salt | below 0.96 g |
+| Salt | 0.96 g (calculated) |
 | Calcium | 10 mg |
 | Iron | 1.43 mg |
 | Magnesium | 7 mg |
 | Potassium | 78 mg |
 | Zinc | 0.67 mg |
 | Selenium | 15.2 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.013 mg |
 | Vitamin B2 (riboflavin) | 0.07 mg |
 | Vitamin B3 (niacin) | 0.224 mg |

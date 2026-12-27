@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Humulus lupulus*. [Wikipedia](https://en.wikipedia.org/wiki/Humulus_lupulus) · [Nederlands](https://nl.wikipedia.org/wiki/Hop_%28plant%29) · [Wikidata Q104212](https://www.wikidata.org/wiki/Q104212)
+Latin: *Humulus lupulus*. [Wikipedia](https://en.wikipedia.org/wiki/Humulus_lupulus) · [Nederlands](https://nl.wikipedia.org/wiki/Hop_%28plant%29) · [Wikidata Q104212](https://www.wikidata.org/wiki/Q104212)
 
 ## In the wild
 

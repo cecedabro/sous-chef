@@ -24,7 +24,7 @@ Lager, standard (as-sold; same food).
 | Carbohydrate | trace |
 | Sugars | trace |
 | Fibre | trace |
-| Salt | below 0.0175 g |
+| Salt | 0.0175 g (calculated) |
 | Calcium | 5 mg |
 | Iron | trace |
 | Magnesium | 7 mg |

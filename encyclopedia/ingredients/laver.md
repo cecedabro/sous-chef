@@ -8,7 +8,8 @@ Coldwater seaweed. Latin: *Porphyra umbilicalis*. [Wikipedia](https://en.wikiped
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -20,17 +21,17 @@ Seaweed, laver, raw (raw; same food).
 | Protein | 5.81 g |
 | Fat | 0.28 g |
 | Saturated fat | 0.061 g |
-| Carbohydrate | below 4.81 g |
+| Carbohydrate | 4.81 g (calculated) |
 | Sugars | 0.49 g |
 | Fibre | 0.3 g |
-| Salt | below 0.12 g |
+| Salt | 0.12 g (calculated) |
 | Calcium | 70 mg |
 | Iron | 1.8 mg |
 | Magnesium | 2 mg |
 | Potassium | 356 mg |
 | Zinc | 1.05 mg |
 | Selenium | 0.7 µg |
-| Vitamin A | below 520.2 µg |
+| Vitamin A | 520.2 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.098 mg |
 | Vitamin B2 (riboflavin) | 0.446 mg |
 | Vitamin B3 (niacin) | 1.47 mg |

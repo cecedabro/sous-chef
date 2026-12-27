@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Garcinia mangostana*. [Wikipedia](https://en.wikipedia.org/wiki/Mangosteen) · [Nederlands](https://nl.wikipedia.org/wiki/Mangistan) · [Wikidata Q170662](https://www.wikidata.org/wiki/Q170662)
+Latin: *Garcinia mangostana*. [Wikipedia](https://en.wikipedia.org/wiki/Mangosteen) · [Nederlands](https://nl.wikipedia.org/wiki/Mangistan) · [Wikidata Q170662](https://www.wikidata.org/wiki/Q170662)
 
 ## Nutrition per 100 g
 

@@ -8,7 +8,8 @@ French Provençal dish consisting of puréed or finely chopped olives, capers, a
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+- vegetarian: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 

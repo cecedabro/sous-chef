@@ -34,7 +34,7 @@ Lemonade (as-sold; same food).
 | Carbohydrate | 5.8 g |
 | Sugars | 5.8 g |
 | Fibre | 0 g |
-| Salt | below 0.0175 g |
+| Salt | 0.0175 g (calculated) |
 | Calcium | 5 mg |
 | Iron | trace |
 | Magnesium | 1 mg |

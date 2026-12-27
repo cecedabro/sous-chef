@@ -13,8 +13,8 @@ Purée made from cooked pumpkins. [Wikidata Q125130558](https://www.wikidata.org
 - **[cloves](../ingredients/cloves.md)**: 3 of our 8 recipes with pumpkin puree have it, 12.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 8 recipes with pumpkin puree have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[baking powder](../ingredients/baking-powder.md)**: 3 of our 8 recipes with pumpkin puree have it, 7.0 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 7 of our 8 recipes with pumpkin puree have it, 4.5 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 7 of our 8 recipes with pumpkin puree have it, 4.5 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 7 of our 8 recipes with pumpkin puree have it, 4.4 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 8 recipes with pumpkin puree have it, 2.8 times as often as by chance
 - **[pumpkin pie spice](../ingredients/pumpkin-pie-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); not in our own recipes
 - **[ground ginger](../ingredients/ground-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
@@ -42,17 +42,17 @@ Pumpkin, canned, without salt (tinned; same food).
 | Protein | 1.1 g |
 | Fat | 0.28 g |
 | Saturated fat | 0.146 g |
-| Carbohydrate | below 5.19 g |
+| Carbohydrate | 5.19 g (calculated) |
 | Sugars | 3.3 g |
 | Fibre | 2.9 g |
-| Salt | below 0.0125 g |
+| Salt | 0.0125 g (calculated) |
 | Calcium | 26 mg |
 | Iron | 1.39 mg |
 | Magnesium | 23 mg |
 | Potassium | 206 mg |
 | Zinc | 0.17 mg |
 | Selenium | 0.4 µg |
-| Vitamin A | below 1556.2 µg |
+| Vitamin A | 1556.2 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.024 mg |
 | Vitamin B2 (riboflavin) | 0.054 mg |
 | Vitamin B3 (niacin) | 0.367 mg |

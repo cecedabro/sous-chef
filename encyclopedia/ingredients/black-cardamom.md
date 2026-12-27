@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Amomum subulatum*. [Wikipedia](https://en.wikipedia.org/wiki/Black_cardamom) · [Nederlands](https://nl.wikipedia.org/wiki/Zwarte_kardemom) · [Wikidata Q1369048](https://www.wikidata.org/wiki/Q1369048)
+Latin: *Amomum subulatum*. [Wikipedia](https://en.wikipedia.org/wiki/Black_cardamom) · [Nederlands](https://nl.wikipedia.org/wiki/Zwarte_kardemom) · [Wikidata Q1369048](https://www.wikidata.org/wiki/Q1369048)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 

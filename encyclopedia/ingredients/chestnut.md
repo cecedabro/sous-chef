@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Castanea sativa*. [Wikipedia](https://en.wikipedia.org/wiki/Sweet_chestnut) · [Nederlands](https://nl.wikipedia.org/wiki/Tamme_kastanje) · [Wikidata Q22699](https://www.wikidata.org/wiki/Q22699)
+Latin: *Castanea sativa*. [Wikipedia](https://en.wikipedia.org/wiki/Sweet_chestnut) · [Nederlands](https://nl.wikipedia.org/wiki/Tamme_kastanje) · [Wikidata Q22699](https://www.wikidata.org/wiki/Q22699)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## In the wild
 
@@ -36,7 +37,7 @@ If choosing whole, fresh, in-shell chestnuts, select firm, glossy nuts with no b
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chestnut), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Fresh chestnuts are highly seasonal and only available during autumn and early winter of the northern hemisphere. During the remainder of the year, they must be purchased in one of their preserved forms.
 

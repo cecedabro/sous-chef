@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Lamium album*. [Wikipedia](https://en.wikipedia.org/wiki/Lamium_album) · [Nederlands](https://nl.wikipedia.org/wiki/Witte_dovenetel) · [Wikidata Q157626](https://www.wikidata.org/wiki/Q157626)
+Latin: *Lamium album*. [Wikipedia](https://en.wikipedia.org/wiki/Lamium_album) · [Nederlands](https://nl.wikipedia.org/wiki/Witte_dovenetel) · [Wikidata Q157626](https://www.wikidata.org/wiki/Q157626)
 
 ## In the wild
 

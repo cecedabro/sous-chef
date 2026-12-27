@@ -23,7 +23,8 @@ Gegratineerde Sint Jacobsschelp,
 - Sjalotje
 - peterselie
 - 65 gram champignons
-- 0,5 dl witte wijn
+- 0
+- 5 dl witte wijn
 - 1 Ei
 - paneermeel
 - tomaat

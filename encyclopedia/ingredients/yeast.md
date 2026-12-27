@@ -8,22 +8,24 @@ Unicellular fungus. [Wikipedia](https://en.wikipedia.org/wiki/Yeast) · [Nederla
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[black cumin](../ingredients/black-cumin.md)**: 3 of our 54 recipes with yeast have it, 58.9 times as often as by chance
-- **[bread flour](../ingredients/bread-flour.md)**: 3 of our 54 recipes with yeast have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 3 of our 54 recipes with yeast have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[semolina](../ingredients/semolina.md)**: 3 of our 54 recipes with yeast have it, 9.1 times as often as by chance
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 54 recipes with yeast have it, 6.7 times as often as by chance
-- **[sesame seed](../ingredients/sesame-seed.md)**: 3 of our 54 recipes with yeast have it, 5.7 times as often as by chance
-- **[molasses](../ingredients/molasses.md)**: 3 of our 54 recipes with yeast have it, 5.2 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 6 of our 54 recipes with yeast have it, 4.4 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 25 of our 54 recipes with yeast have it, 4.1 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 7 of our 54 recipes with yeast have it, 3.6 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 37 of our 54 recipes with yeast have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[egg white](../ingredients/egg-white.md)**: 3 of our 54 recipes with yeast have it, 3.1 times as often as by chance
+- **[black cumin](../ingredients/black-cumin.md)**: 3 of our 52 recipes with yeast have it, 61.1 times as often as by chance
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 3 of our 52 recipes with yeast have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[semolina](../ingredients/semolina.md)**: 3 of our 52 recipes with yeast have it, 9.4 times as often as by chance
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 52 recipes with yeast have it, 7.4 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 6 of our 52 recipes with yeast have it, 4.6 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 7 of our 52 recipes with yeast have it, 3.8 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 22 of our 52 recipes with yeast have it, 3.8 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 35 of our 52 recipes with yeast have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[egg white](../ingredients/egg-white.md)**: 3 of our 52 recipes with yeast have it, 3.3 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 52 recipes with yeast have it, 2.7 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 3 of our 52 recipes with yeast have it, 2.4 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 3 of our 52 recipes with yeast have it, 2.0 times as often as by chance
+- **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[irish moss](../ingredients/irish-moss.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
@@ -75,7 +77,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica science/yeast-fungus](https://www.britannica.com/science/yeast-fungus)
 
-## Recipes (54)
+## Recipes (52)
 
 - [Preparing Yeast](../../catalogue/recipes/p/preparing-yeast.md)
 - [Duonos Gira (Lithuanian Rye Drink)](../../catalogue/recipes/d/duonos-gira-lithuanian-rye-drink.md)

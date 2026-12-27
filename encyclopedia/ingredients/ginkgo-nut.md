@@ -8,7 +8,8 @@ Seed from the ginkgo tree. [Wikipedia](https://en.wikipedia.org/wiki/Ginkgo_nut)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -24,7 +25,7 @@ Nuts, ginkgo nuts, raw (raw; same food).
 | Protein | 4.32 g |
 | Fat | 1.68 g |
 | Saturated fat | 0.319 g |
-| Salt | below 0.0175 g |
+| Salt | 0.0175 g (calculated) |
 | Calcium | 2 mg |
 | Iron | 1 mg |
 | Magnesium | 27 mg |

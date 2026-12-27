@@ -12,7 +12,8 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -24,18 +25,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[arugula](../ingredients/arugula.md)**: 4 of our 315 recipes with lemon juice have it, 7.7 times as often as by chance
-- **[tapioca starch](../ingredients/tapioca-starch.md)**: 3 of our 315 recipes with lemon juice have it, 6.7 times as often as by chance
-- **[bulgur](../ingredients/bulgur.md)**: 4 of our 315 recipes with lemon juice have it, 6.7 times as often as by chance
-- **[tahini](../ingredients/tahini.md)**: 5 of our 315 recipes with lemon juice have it, 5.2 times as often as by chance
-- **[pita bread](../ingredients/pita-bread.md)**: 3 of our 315 recipes with lemon juice have it, 5.0 times as often as by chance
-- **[phyllo dough](../ingredients/phyllo-dough.md)**: 3 of our 315 recipes with lemon juice have it, 5.0 times as often as by chance
-- **[raspberry](../ingredients/raspberry.md)**: 4 of our 315 recipes with lemon juice have it, 4.1 times as often as by chance
-- **[horseradish](../ingredients/horseradish.md)**: 3 of our 315 recipes with lemon juice have it, 4.0 times as often as by chance
-- **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 315 recipes with lemon juice have it, 4.0 times as often as by chance
-- **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 315 recipes with lemon juice have it, 3.7 times as often as by chance
-- **[fennel](../ingredients/fennel.md)**: 3 of our 315 recipes with lemon juice have it, 3.7 times as often as by chance
-- **[garam masala](../ingredients/garam-masala.md)**: 9 of our 315 recipes with lemon juice have it, 3.6 times as often as by chance
+- **[arugula](../ingredients/arugula.md)**: 4 of our 316 recipes with lemon juice have it, 8.9 times as often as by chance
+- **[tapioca starch](../ingredients/tapioca-starch.md)**: 3 of our 316 recipes with lemon juice have it, 6.7 times as often as by chance
+- **[bulgur](../ingredients/bulgur.md)**: 4 of our 316 recipes with lemon juice have it, 6.7 times as often as by chance
+- **[tahini](../ingredients/tahini.md)**: 5 of our 316 recipes with lemon juice have it, 5.2 times as often as by chance
+- **[pita bread](../ingredients/pita-bread.md)**: 3 of our 316 recipes with lemon juice have it, 5.0 times as often as by chance
+- **[phyllo dough](../ingredients/phyllo-dough.md)**: 3 of our 316 recipes with lemon juice have it, 5.0 times as often as by chance
+- **[raspberry](../ingredients/raspberry.md)**: 4 of our 316 recipes with lemon juice have it, 4.1 times as often as by chance
+- **[horseradish](../ingredients/horseradish.md)**: 3 of our 316 recipes with lemon juice have it, 4.0 times as often as by chance
+- **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 316 recipes with lemon juice have it, 4.0 times as often as by chance
+- **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 316 recipes with lemon juice have it, 3.7 times as often as by chance
+- **[fennel](../ingredients/fennel.md)**: 3 of our 316 recipes with lemon juice have it, 3.7 times as often as by chance
+- **[garam masala](../ingredients/garam-masala.md)**: 9 of our 316 recipes with lemon juice have it, 3.6 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 5 of our own recipes
 
 ## In threes
@@ -99,13 +100,13 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (315)
+## Recipes (316)
 
+- [Vruchtenbowl](../../catalogue/recipes/nl/vruchtenbowl.md)
+- [Vruchtensalade](../../catalogue/recipes/nl/vruchtensalade.md)
 - [Lemon Popsicle](../../catalogue/recipes/l/lemon-popsicle.md)
 - [Lemonade](../../catalogue/recipes/l/lemonade.md)
 - [Mazagran (Algerian Iced Coffee)](../../catalogue/recipes/m/mazagran-algerian-iced-coffee.md)
-- [Vruchtenbowl](../../catalogue/recipes/nl/vruchtenbowl.md)
-- [Vruchtensalade](../../catalogue/recipes/nl/vruchtensalade.md)
 - [Pimento Cheese Spread II](../../catalogue/recipes/p/pimento-cheese-spread-ii.md)
 - [Apple Stuffed Pork Chops](../../catalogue/recipes/a/apple-stuffed-pork-chops.md)
 - [Beer and Rye Bread Porridge (Øllebrød)](../../catalogue/recipes/b/beer-and-rye-bread-porridge-llebrd.md)

@@ -8,7 +8,8 @@ Immature fry of fish. [Wikipedia](https://en.wikipedia.org/wiki/Whitebait) · [W
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -28,7 +29,7 @@ Whitebait, in flour, fried (cooked; same food).
 | Fat | 47.5 g |
 | Carbohydrate | 5.3 g |
 | Sugars | 0.1 g |
-| Salt | below 0.575 g |
+| Salt | 0.575 g (calculated) |
 | Calcium | 860 mg |
 | Iron | 5.1 mg |
 | Magnesium | 50 mg |

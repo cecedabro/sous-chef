@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Malus sylvestris*. [Wikipedia](https://en.wikipedia.org/wiki/Malus_sylvestris) · [Nederlands](https://nl.wikipedia.org/wiki/Wilde_appel) · [Wikidata Q47161](https://www.wikidata.org/wiki/Q47161)
+Latin: *Malus sylvestris*. [Wikipedia](https://en.wikipedia.org/wiki/Malus_sylvestris) · [Nederlands](https://nl.wikipedia.org/wiki/Wilde_appel) · [Wikidata Q47161](https://www.wikidata.org/wiki/Q47161)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ piece: about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## In the wild
 

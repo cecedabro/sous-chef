@@ -8,7 +8,8 @@
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -21,7 +22,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 16 recipes with dark rum have it, 6.1 times as often as by chance
 - **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 16 recipes with dark rum have it, 4.6 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 4 of our 16 recipes with dark rum have it, 3.9 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 16 recipes with dark rum have it, 3.8 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 16 recipes with dark rum have it, 3.7 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 16 recipes with dark rum have it, 3.1 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 5 of our 16 recipes with dark rum have it, 1.6 times as often as by chance
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -41,17 +42,17 @@ Alcoholic beverage, distilled, rum, 80 proof (as-sold; same food).
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | below 0 g |
+| Carbohydrate | 0 g (calculated) |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 0.0025 g |
+| Salt | 0.0025 g (calculated) |
 | Calcium | 0 mg |
 | Iron | 0.12 mg |
 | Magnesium | 0 mg |
 | Potassium | 2 mg |
 | Zinc | 0.07 mg |
 | Selenium | 0 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.008 mg |
 | Vitamin B2 (riboflavin) | 0 mg |
 | Vitamin B3 (niacin) | 0 mg |

@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Agastache foeniculum*. [Wikipedia](https://en.wikipedia.org/wiki/Agastache_foeniculum) · [Nederlands](https://nl.wikipedia.org/wiki/Dropnetel) · [Wikidata Q1264088](https://www.wikidata.org/wiki/Q1264088)
+Latin: *Agastache foeniculum*. [Wikipedia](https://en.wikipedia.org/wiki/Agastache_foeniculum) · [Nederlands](https://nl.wikipedia.org/wiki/Dropnetel) · [Wikidata Q1264088](https://www.wikidata.org/wiki/Q1264088)
 
 ## Nutrition per 100 g
 

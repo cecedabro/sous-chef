@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Sonchus oleraceus*. [Wikipedia](https://en.wikipedia.org/wiki/Sonchus_oleraceus) · [Nederlands](https://nl.wikipedia.org/wiki/Gewone_melkdistel) · [Wikidata Q331676](https://www.wikidata.org/wiki/Q331676)
+Latin: *Sonchus oleraceus*. [Wikipedia](https://en.wikipedia.org/wiki/Sonchus_oleraceus) · [Nederlands](https://nl.wikipedia.org/wiki/Gewone_melkdistel) · [Wikidata Q331676](https://www.wikidata.org/wiki/Q331676)
 
 ## In the wild
 

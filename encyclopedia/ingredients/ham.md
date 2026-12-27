@@ -8,7 +8,8 @@ Processed pork leg foodstuff. [Wikipedia](https://en.wikipedia.org/wiki/Ham) · 
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -29,14 +30,14 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 42 recipes with ham have it, 10.8 times as often as by chance
 - **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 42 recipes with ham have it, 10.8 times as often as by chance
 - **[leek](../ingredients/leek.md)**: 7 of our 42 recipes with ham have it, 10.5 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 9 of our 42 recipes with ham have it, 9.6 times as often as by chance
 - **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 42 recipes with ham have it, 9.2 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 9 of our 42 recipes with ham have it, 8.2 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 8 of our 42 recipes with ham have it, 7.1 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 8 of our 42 recipes with ham have it, 7.2 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: 4 of our 42 recipes with ham have it, 6.7 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 6 of our 42 recipes with ham have it, 6.2 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 6 of our 42 recipes with ham have it, 6.3 times as often as by chance
 - **[mustard](../ingredients/mustard.md)**: 3 of our 42 recipes with ham have it, 5.5 times as often as by chance
 - **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 42 recipes with ham have it, 5.3 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 7 of our 42 recipes with ham have it, 4.7 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 7 of our 42 recipes with ham have it, 4.8 times as often as by chance
 - **[emmental](../ingredients/emmental.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[tomato soup](../ingredients/tomato-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes

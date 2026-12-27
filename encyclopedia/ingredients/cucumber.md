@@ -12,7 +12,8 @@ piece: about 325 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -28,11 +29,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 67 recipes with cucumber have it, 19.0 times as often as by chance
 - **[pickle](../ingredients/pickle.md)**: 7 of our 67 recipes with cucumber have it, 17.7 times as often as by chance
 - **[lettuce](../ingredients/lettuce.md)**: 8 of our 67 recipes with cucumber have it, 13.0 times as often as by chance
-- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 3 of our 67 recipes with cucumber have it, 11.2 times as often as by chance
+- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 3 of our 67 recipes with cucumber have it, 11.9 times as often as by chance
 - **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 67 recipes with cucumber have it, 10.9 times as often as by chance
-- **[white vinegar](../ingredients/white-vinegar.md)**: 5 of our 67 recipes with cucumber have it, 9.9 times as often as by chance
+- **[white vinegar](../ingredients/white-vinegar.md)**: 5 of our 67 recipes with cucumber have it, 9.6 times as often as by chance
 - **[feta](../ingredients/feta.md)**: 3 of our 67 recipes with cucumber have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[mint](../ingredients/mint.md)**: 10 of our 67 recipes with cucumber have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[mint](../ingredients/mint.md)**: 10 of our 67 recipes with cucumber have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[white onion](../ingredients/white-onion.md)**: 3 of our 67 recipes with cucumber have it, 7.6 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 6 of our 67 recipes with cucumber have it, 7.4 times as often as by chance
 - **[dill](../ingredients/dill.md)**: 6 of our 67 recipes with cucumber have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
@@ -67,6 +68,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 It’s important to look for firm cucumbers with rich green color and no soft spots or limpness. Unless you're working with lemon cucumbers, yellow color indicates a cucumber that is over-mature. Cucumbers that bulge in the middle tend to be filled with large watery seeds and tasteless flesh. The flesh should be opaque, not clear, and crisp. Cucumbers intended for pickling should not be waxed, since this interferes with the pickling process, and they should have sturdy, firm flesh to hold up to the process.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cucumber), CC BY-SA 4.0.
+
+## In season in the Netherlands
+
+summer. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
 
 ## Cuisines that use it most
 

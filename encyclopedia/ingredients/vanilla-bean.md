@@ -8,16 +8,17 @@ Seed pod of Vanilla planifolia. [Wikidata Q12008959](https://www.wikidata.org/wi
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
+- **[egg yolk](../ingredients/egg-yolk.md)**: 6 of our 17 recipes with vanilla bean have it, 12.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[heavy cream](../ingredients/heavy-cream.md)**: 7 of our 17 recipes with vanilla bean have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[egg yolk](../ingredients/egg-yolk.md)**: 3 of our 17 recipes with vanilla bean have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 17 recipes with vanilla bean have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 17 recipes with vanilla bean have it, 3.6 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 17 recipes with vanilla bean have it, 3.4 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 6 of our 17 recipes with vanilla bean have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[egg](../ingredients/egg.md)**: 7 of our 17 recipes with vanilla bean have it, 2.1 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 5 of our 17 recipes with vanilla bean have it, 1.5 times as often as by chance
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[demerara sugar](../ingredients/demerara-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

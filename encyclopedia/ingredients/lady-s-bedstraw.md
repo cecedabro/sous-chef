@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Galium verum*. [Wikipedia](https://en.wikipedia.org/wiki/Galium_verum) · [Nederlands](https://nl.wikipedia.org/wiki/Geel_walstro) · [Wikidata Q156854](https://www.wikidata.org/wiki/Q156854)
+Latin: *Galium verum*. [Wikipedia](https://en.wikipedia.org/wiki/Galium_verum) · [Nederlands](https://nl.wikipedia.org/wiki/Geel_walstro) · [Wikidata Q156854](https://www.wikidata.org/wiki/Q156854)
 
 ## In the wild
 

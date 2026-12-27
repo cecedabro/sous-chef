@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Calendula officinalis*. [Wikipedia](https://en.wikipedia.org/wiki/Calendula_officinalis) · [Nederlands](https://nl.wikipedia.org/wiki/Goudsbloem_%28soort%29) · [Wikidata Q145930](https://www.wikidata.org/wiki/Q145930)
+Latin: *Calendula officinalis*. [Wikipedia](https://en.wikipedia.org/wiki/Calendula_officinalis) · [Nederlands](https://nl.wikipedia.org/wiki/Goudsbloem_%28soort%29) · [Wikidata Q145930](https://www.wikidata.org/wiki/Q145930)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## In spice mixes and flavour bases
 

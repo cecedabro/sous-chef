@@ -4,7 +4,8 @@
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -19,7 +20,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 16 recipes with ginger paste have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 16 recipes with ginger paste have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
 - **[cumin](../ingredients/cumin.md)**: 9 of our 16 recipes with ginger paste have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[yogurt](../ingredients/yogurt.md)**: 3 of our 16 recipes with ginger paste have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[yogurt](../ingredients/yogurt.md)**: 3 of our 16 recipes with ginger paste have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[mustard oil](../ingredients/mustard-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes

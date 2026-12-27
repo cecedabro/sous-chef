@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Halimione portulacoides*. [Wikipedia](https://en.wikipedia.org/wiki/Halimione_portulacoides) · [Wikidata Q888227](https://www.wikidata.org/wiki/Q888227)
+Latin: *Halimione portulacoides*. [Wikipedia](https://en.wikipedia.org/wiki/Halimione_portulacoides) · [Wikidata Q888227](https://www.wikidata.org/wiki/Q888227)
 
 ## In the wild
 

@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Sorbus aucuparia*. [Wikipedia](https://en.wikipedia.org/wiki/Sorbus_aucuparia) · [Nederlands](https://nl.wikipedia.org/wiki/Wilde_lijsterbes) · [Wikidata Q146198](https://www.wikidata.org/wiki/Q146198)
+Latin: *Sorbus aucuparia*. [Wikipedia](https://en.wikipedia.org/wiki/Sorbus_aucuparia) · [Nederlands](https://nl.wikipedia.org/wiki/Wilde_lijsterbes) · [Wikidata Q146198](https://www.wikidata.org/wiki/Q146198)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## In the wild
 

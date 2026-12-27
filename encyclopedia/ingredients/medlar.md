@@ -8,7 +8,8 @@ Species of plant medlar. Latin: *Mespilus germanica*. [Wikipedia](https://en.wik
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Choosing and keeping
 
@@ -16,7 +17,7 @@ If you live in an area where medlars grow, try looking for them in farmer's mark
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Medlar), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Medlars are late fall to early winter fruit.
 

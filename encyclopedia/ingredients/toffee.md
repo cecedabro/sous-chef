@@ -8,7 +8,7 @@ Caramel confections. [Wikipedia](https://en.wikipedia.org/wiki/Toffee) · [Neder
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -27,7 +27,7 @@ Toffees, mixed (as-sold; same food).
 | Carbohydrate | 62.9 g |
 | Sugars | 39.1 g |
 | Fibre | trace |
-| Salt | below 0.78 g |
+| Salt | 0.78 g (calculated) |
 | Calcium | 85 mg |
 | Iron | 0.3 mg |
 | Magnesium | 11 mg |

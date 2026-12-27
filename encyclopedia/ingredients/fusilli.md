@@ -28,7 +28,7 @@ Pasta, white, twists, fusilli, dried, boiled in unsalted water (cooked; same foo
 | Carbohydrate | 32.9 g |
 | Sugars | 0.6 g |
 | Fibre | 2.6 g |
-| Salt | below 0.0125 g |
+| Salt | 0.0125 g (calculated) |
 | Calcium | 25 mg |
 | Iron | 0.71 mg |
 | Magnesium | 22 mg |

@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Eragrostis tef*. [Wikipedia](https://en.wikipedia.org/wiki/Teff) · [Nederlands](https://nl.wikipedia.org/wiki/Teff) · [Wikidata Q843942](https://www.wikidata.org/wiki/Q843942)
+Latin: *Eragrostis tef*. [Wikipedia](https://en.wikipedia.org/wiki/Teff) · [Nederlands](https://nl.wikipedia.org/wiki/Teff) · [Wikidata Q843942](https://www.wikidata.org/wiki/Q843942)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 81.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -28,10 +29,10 @@ Teff, uncooked (raw; same food).
 | Protein | 13.3 g |
 | Fat | 2.38 g |
 | Saturated fat | 0.449 g |
-| Carbohydrate | below 65.13 g |
+| Carbohydrate | 65.13 g (calculated) |
 | Sugars | 1.84 g |
 | Fibre | 8 g |
-| Salt | below 0.03 g |
+| Salt | 0.03 g (calculated) |
 | Calcium | 180 mg |
 | Iron | 7.63 mg |
 | Magnesium | 184 mg |

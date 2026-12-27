@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Capsella bursa-pastoris*. [Wikipedia](https://en.wikipedia.org/wiki/Capsella_bursa-pastoris) · [Nederlands](https://nl.wikipedia.org/wiki/Herderstasje_%28soort%29) · [Wikidata Q27264](https://www.wikidata.org/wiki/Q27264)
+Latin: *Capsella bursa-pastoris*. [Wikipedia](https://en.wikipedia.org/wiki/Capsella_bursa-pastoris) · [Nederlands](https://nl.wikipedia.org/wiki/Herderstasje_%28soort%29) · [Wikidata Q27264](https://www.wikidata.org/wiki/Q27264)
 
 ## In the wild
 

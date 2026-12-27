@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Raphanus sativus*. [Wikipedia](https://en.wikipedia.org/wiki/Radish) · [Nederlands](https://nl.wikipedia.org/wiki/Tuinradijs) · [Wikidata Q7224565](https://www.wikidata.org/wiki/Q7224565)
+Latin: *Raphanus sativus*. [Wikipedia](https://en.wikipedia.org/wiki/Radish) · [Nederlands](https://nl.wikipedia.org/wiki/Tuinradijs) · [Wikidata Q7224565](https://www.wikidata.org/wiki/Q7224565)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ piece: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -28,6 +29,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[hominy](../ingredients/hominy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[sugar snap pea](../ingredients/sugar-snap-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
+## In season in the Netherlands
+
+spring, summer. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
 
 ## Nutrition per 100 g
 

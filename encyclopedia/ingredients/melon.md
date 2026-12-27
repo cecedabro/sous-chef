@@ -8,7 +8,8 @@ Type of fruit. [Wikipedia](https://en.wikipedia.org/wiki/Melon) · [Nederlands](
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Choosing and keeping
 
@@ -29,7 +30,7 @@ Melon, flesh only, average (as-sold; same food).
 | Carbohydrate | 5.5 g |
 | Sugars | 5.5 g |
 | Fibre | 1.3 g |
-| Salt | below 0.0425 g |
+| Salt | 0.0425 g (calculated) |
 | Calcium | 13 mg |
 | Iron | 0.23 mg |
 | Magnesium | 10 mg |

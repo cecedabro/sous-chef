@@ -8,7 +8,8 @@ Species of edible alga. Latin: *Chondrus crispus*. [Wikipedia](https://en.wikipe
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -22,7 +23,7 @@ Seaweed, Irish moss, raw (raw; same food).
 | Saturated fat | trace |
 | Carbohydrate | trace |
 | Sugars | trace |
-| Salt | below 0.1675 g |
+| Salt | 0.1675 g (calculated) |
 | Calcium | 72 mg |
 | Iron | 8.9 mg |
 | Potassium | 63 mg |

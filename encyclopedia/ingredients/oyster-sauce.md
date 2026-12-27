@@ -8,7 +8,8 @@ Condiment. [Wikipedia](https://en.wikipedia.org/wiki/Oyster_sauce) · [Nederland
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -27,7 +28,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 10 recipes with oyster sauce have it, 12.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 10 recipes with oyster sauce have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[chicken](../ingredients/chicken.md)**: 3 of our 10 recipes with oyster sauce have it, 9.4 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 10 recipes with oyster sauce have it, 7.1 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 3 of our 10 recipes with oyster sauce have it, 7.2 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 3 of our 10 recipes with oyster sauce have it, 3.4 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 5 of our 10 recipes with oyster sauce have it, 2.8 times as often as by chance
 - **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes

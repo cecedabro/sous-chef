@@ -12,7 +12,8 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -29,18 +30,18 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[sirloin](../ingredients/sirloin.md)**: 3 of our 56 recipes with red wine have it, 13.4 times as often as by chance
-- **[beef stock](../ingredients/beef-stock.md)**: 7 of our 56 recipes with red wine have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[orange](../ingredients/orange.md)**: 5 of our 56 recipes with red wine have it, 8.8 times as often as by chance
-- **[balsamic vinegar](../ingredients/balsamic-vinegar.md)**: 3 of our 56 recipes with red wine have it, 8.1 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 11 of our 56 recipes with red wine have it, 7.7 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 13 of our 56 recipes with red wine have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 15 of our 56 recipes with red wine have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[thyme](../ingredients/thyme.md)**: 13 of our 56 recipes with red wine have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[oregano](../ingredients/oregano.md)**: 8 of our 56 recipes with red wine have it, 5.0 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 7 of our 56 recipes with red wine have it, 4.7 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 5 of our 56 recipes with red wine have it, 4.6 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 5 of our 56 recipes with red wine have it, 4.5 times as often as by chance
+- **[sirloin](../ingredients/sirloin.md)**: 3 of our 58 recipes with red wine have it, 12.9 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 8 of our 58 recipes with red wine have it, 10.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[orange](../ingredients/orange.md)**: 5 of our 58 recipes with red wine have it, 8.5 times as often as by chance
+- **[tomato purée](../ingredients/tomato-puree.md)**: 3 of our 58 recipes with red wine have it, 8.4 times as often as by chance
+- **[balsamic vinegar](../ingredients/balsamic-vinegar.md)**: 3 of our 58 recipes with red wine have it, 7.8 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 11 of our 58 recipes with red wine have it, 7.4 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 15 of our 58 recipes with red wine have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 17 of our 58 recipes with red wine have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[thyme](../ingredients/thyme.md)**: 14 of our 58 recipes with red wine have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[beef](../ingredients/beef.md)**: 6 of our 58 recipes with red wine have it, 5.3 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 8 of our 58 recipes with red wine have it, 4.8 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 7 of our 58 recipes with red wine have it, 4.6 times as often as by chance
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[demi-glace](../ingredients/demi-glace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[lamb shank](../ingredients/lamb-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -50,7 +51,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[dried porcini](../ingredients/dried-porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[caciocavallo](../ingredients/caciocavallo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[duck](../ingredients/duck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[beef tenderloin](../ingredients/beef-tenderloin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
@@ -61,8 +62,8 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 ## Cuisines that use it most
 
 - [spanish](../cuisines/spanish.md): in 3 of 34 recipes
-- [french](../cuisines/french.md): in 5 of 94 recipes
-- [italian](../cuisines/italian.md): in 5 of 163 recipes
+- [french](../cuisines/french.md): in 6 of 94 recipes
+- [italian](../cuisines/italian.md): in 6 of 163 recipes
 
 ## Nutrition per 100 g
 
@@ -105,13 +106,13 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (56)
+## Recipes (58)
 
 - [Stoofperen](../../catalogue/recipes/nl/stoofperen.md)
+- [Sangria](../../catalogue/recipes/nl/sangria.md)
 - [Wine Glazed Pork Chops](../../catalogue/recipes/w/wine-glazed-pork-chops.md)
 - [Hartshorne Sweet Sauce](../../catalogue/recipes/h/hartshorne-sweet-sauce.md)
 - [Bisschopswijn](../../catalogue/recipes/nl/bisschopswijn.md)
-- [Sangria](../../catalogue/recipes/nl/sangria.md)
 - [Wine-Roasted Pork Roast](../../catalogue/recipes/w/wine-roasted-pork-roast.md)
 - [Pan-Seared Duck Breast with Cabernet Reduction](../../catalogue/recipes/p/pan-seared-duck-breast-with-cabernet-reduction.md)
 - [Pork Marinade](../../catalogue/recipes/p/pork-marinade.md)

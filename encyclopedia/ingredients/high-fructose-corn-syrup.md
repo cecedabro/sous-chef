@@ -12,7 +12,8 @@ decilitre: about 131 g ([USDA FoodData Central, SR Legacy 2018](../../data/sourc
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -24,17 +25,17 @@ Syrups, corn, high-fructose (as-sold; same food).
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | below 76 g |
+| Carbohydrate | 76 g (calculated) |
 | Sugars | 75.65 g |
 | Fibre | 0 g |
-| Salt | below 0.005 g |
+| Salt | 0.005 g (calculated) |
 | Calcium | 0 mg |
 | Iron | 0.03 mg |
 | Magnesium | 0 mg |
 | Potassium | 0 mg |
 | Zinc | 0.02 mg |
 | Selenium | 0.7 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0.019 mg |
 | Vitamin B3 (niacin) | 0 mg |

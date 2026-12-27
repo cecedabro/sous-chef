@@ -12,7 +12,8 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -20,12 +21,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[red wine](../ingredients/red-wine.md)**: 3 of our 28 recipes with balsamic vinegar have it, 8.1 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 3 of our 28 recipes with balsamic vinegar have it, 7.8 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 4 of our 28 recipes with balsamic vinegar have it, 5.4 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 4 of our 28 recipes with balsamic vinegar have it, 5.0 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 3 of our 28 recipes with balsamic vinegar have it, 4.2 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 17 of our 28 recipes with balsamic vinegar have it, 4.1 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 28 recipes with balsamic vinegar have it, 2.6 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 28 recipes with balsamic vinegar have it, 2.7 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 4 of our 28 recipes with balsamic vinegar have it, 1.6 times as often as by chance
 - **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[radicchio](../ingredients/radicchio.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -84,9 +85,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Balsamic Vinaigrette Salad Dressing](../../catalogue/recipes/b/balsamic-vinaigrette-salad-dressing.md)
 - [Balsamico-vinaigrette](../../catalogue/recipes/nl/balsamico-vinaigrette.md)
 - [Meloen met ham](../../catalogue/recipes/nl/meloen-met-ham.md)
+- [Peersalade met blauwschimmelkaas](../../catalogue/recipes/nl/peersalade-met-blauwschimmelkaas.md)
 - [Balsamic Marinade](../../catalogue/recipes/b/balsamic-marinade.md)
 - [Caramelized Sweet and Sour Onion Marmalade](../../catalogue/recipes/c/caramelized-sweet-and-sour-onion-marmalade.md)
-- [Peersalade met blauwschimmelkaas](../../catalogue/recipes/nl/peersalade-met-blauwschimmelkaas.md)
 - [Balsamic Steak and Brie Paninis](../../catalogue/recipes/b/balsamic-steak-and-brie-paninis.md)
 
 ---

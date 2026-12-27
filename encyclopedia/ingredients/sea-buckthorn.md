@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Hippophae rhamnoides*. [Wikipedia](https://en.wikipedia.org/wiki/Sea_buckthorn) · [Nederlands](https://nl.wikipedia.org/wiki/Duindoorn) · [Wikidata Q165378](https://www.wikidata.org/wiki/Q165378)
+Latin: *Hippophae rhamnoides*. [Wikipedia](https://en.wikipedia.org/wiki/Sea_buckthorn) · [Nederlands](https://nl.wikipedia.org/wiki/Duindoorn) · [Wikidata Q165378](https://www.wikidata.org/wiki/Q165378)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## In the wild
 

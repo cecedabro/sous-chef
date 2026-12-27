@@ -25,7 +25,7 @@ Wine (average) (as-sold; borrowed from wine).
 | Carbohydrate | 0.96 g |
 | Sugars | 0.83 g |
 | Fibre | below 0.61 g |
-| Salt | below 0.0056 g |
+| Salt | 0.0056 g (calculated) |
 | Calcium | 7.71 mg |
 | Iron | 0.47 mg |
 | Magnesium | 9.22 mg |

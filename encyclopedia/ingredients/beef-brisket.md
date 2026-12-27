@@ -8,7 +8,8 @@ Cut of beef. [Wikipedia](https://en.wikipedia.org/wiki/Brisket) · [Nederlands](
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -38,7 +39,7 @@ Beef, brisket, raw, lean (raw; same food).
 | Saturated fat | 2.5 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Salt | below 0.1475 g |
+| Salt | 0.1475 g (calculated) |
 | Calcium | 4 mg |
 | Iron | 1.7 mg |
 | Magnesium | 21 mg |

@@ -7,7 +7,7 @@ license: "CC BY-SA 4.0"
 cuisines: ["dutch"]
 category: "Meat recipes"
 servings: "4"
-time: "± 1½ uur + enkele uren in de koelkast"
+time: "± 1½ hours + enkele uren in de koelkast"
 quality: "A"
 ---
 
@@ -53,8 +53,5 @@ Geen enkel vleesrecept is bekender dan de Hollandse gehaktbal. Hij wordt gemaakt
 
 ### Recepten met gehaktbal
 
-1. category= KB-gehaktbal
-1. mode=unordered
 1. order=ascending
 1. suppresserrors = true
-1. ordermethod = sortkey

@@ -8,7 +8,8 @@ Banana cultivars commonly used in cooking. [Wikipedia](https://en.wikipedia.org/
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -16,7 +17,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[fish](../ingredients/fish.md)**: 3 of our 24 recipes with plantain have it, 12.3 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 5 of our 24 recipes with plantain have it, 12.3 times as often as by chance
 - **[rapeseed oil](../ingredients/rapeseed-oil.md)**: 3 of our 24 recipes with plantain have it, 11.3 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 24 recipes with plantain have it, 6.3 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 24 recipes with plantain have it, 5.9 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 3 of our 24 recipes with plantain have it, 4.6 times as often as by chance
 - **[rice](../ingredients/rice.md)**: 3 of our 24 recipes with plantain have it, 3.0 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 24 recipes with plantain have it, 2.8 times as often as by chance

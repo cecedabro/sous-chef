@@ -16,9 +16,9 @@ Crushed mixture of raw ginger and garlic cloves, used in curries. [Wikipedia](ht
 - **[turmeric](../ingredients/turmeric.md)**: 10 of our 14 recipes with ginger garlic paste have it, 20.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
 - **[cardamom](../ingredients/cardamom.md)**: 5 of our 14 recipes with ginger garlic paste have it, 20.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[cloves](../ingredients/cloves.md)**: 8 of our 14 recipes with ginger garlic paste have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[mint](../ingredients/mint.md)**: 4 of our 14 recipes with ginger garlic paste have it, 16.4 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 4 of our 14 recipes with ginger garlic paste have it, 16.6 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 8 of our 14 recipes with ginger garlic paste have it, 14.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
-- **[yogurt](../ingredients/yogurt.md)**: 3 of our 14 recipes with ginger garlic paste have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[yogurt](../ingredients/yogurt.md)**: 3 of our 14 recipes with ginger garlic paste have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[chicken](../ingredients/chicken.md)**: 4 of our 14 recipes with ginger garlic paste have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes

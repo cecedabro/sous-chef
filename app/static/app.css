@@ -57,6 +57,7 @@ label.row { min-height: 44px; } .row.one { flex-wrap: nowrap; } .plain { flex: n
 .grow { flex: 1; min-width: 200px; position: relative; } .grow input, .grow textarea { width: 100%; }
 .chips { display: flex; gap: 7px; flex-wrap: wrap; margin: 10px 0; }
 .chip { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 99px; padding: 6px 14px; min-height: 40px; font-size: 14px; font-weight: 500; text-decoration: none; display: inline-flex; align-items: center; gap: 7px; }
+.pickme:has(input:not(:checked)) { opacity: .45; text-decoration: line-through; } .never form { display: block; } #cooked[open] ~ .float { display: none; }
 .chip.on { background: var(--ink); color: var(--on-ink); } .chip small { opacity: .7; }
 .chip img { width: 26px; height: 26px; border-radius: 50%; margin-left: -8px; object-fit: cover; }
 .tag { font-size: 12px; font-weight: 700; border-radius: 7px; padding: 3px 8px; background: var(--fill); display: inline-block; } .tag.ai { background: var(--ai); color: var(--bg); } .tag.hot { background: var(--hot); color: var(--bg); }
@@ -155,6 +156,7 @@ table.facts { width: 100%; border-collapse: collapse; font-size: 14px; } .facts 
   .kitchen, .two, .even { grid-template-columns: minmax(0, 1fr); } .two { gap: 8px; }
   h1 { font-size: 29px; } h2 { font-size: 21px; margin-top: 28px; }
   .top { grid-template-columns: 1fr; gap: 14px; } .top .pic { max-width: 240px; } .hero { grid-template-columns: 1fr 92px; } .hero .display { font-size: 19px; }
+  .tonight { gap: 10px; } .tonight .dish { display: grid; grid-template-columns: 96px 1fr; } .tonight .faces { grid-template-columns: 1fr; } .tonight .faces .pic { aspect-ratio: auto; } .tonight .faces .pic + .pic { display: none; } .look-flat .tonight .pic > img, .look-print .tonight .pic > img { object-fit: contain; } .tonight .dish > div:last-child { padding: 11px 14px 12px; }
   .timers { bottom: calc(78px + env(safe-area-inset-bottom)); }
   .tiles { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 12px; } .jump { top: 51px; } .best { display: none; }
 }

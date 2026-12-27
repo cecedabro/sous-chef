@@ -12,7 +12,8 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Diet
 
-vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -37,17 +38,17 @@ Cream, fluid, half and half (as-sold; same food).
 | Protein | 3.13 g |
 | Fat | 11.5 g |
 | Saturated fat | 7.032 g |
-| Carbohydrate | below 4.3 g |
+| Carbohydrate | 4.3 g (calculated) |
 | Sugars | 4.13 g |
 | Fibre | 0 g |
-| Salt | below 0.1525 g |
+| Salt | 0.1525 g (calculated) |
 | Calcium | 107 mg |
 | Iron | 0.05 mg |
 | Magnesium | 10 mg |
 | Potassium | 132 mg |
 | Zinc | 0.39 mg |
 | Selenium | 3.2 µg |
-| Vitamin A | below 98.7 µg |
+| Vitamin A | 98.7 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.03 mg |
 | Vitamin B2 (riboflavin) | 0.194 mg |
 | Vitamin B3 (niacin) | 0.109 mg |

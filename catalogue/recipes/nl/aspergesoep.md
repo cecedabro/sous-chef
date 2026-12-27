@@ -25,6 +25,5 @@ quality: "B"
 1. Smelt boter en bloem in een pan, laat dat even garen en voeg daarna beetje bij beetje het kookvocht toe.
 1. Op smaak brengen met peper, zout en eventueel slagroom. Naar keus kunnen andere ingrediënten zoals bieslook of peterselie worden toegevoegd.
 1. De gekookte asperges kunnen apart worden gegeten, maar ook in stukjes gesneden aan de verkregen soep worden toegevoegd.
-1. {{Bron bronvermelding=
 1. C.J. Wannée, Wannée Kookboek van de Amsterdamse Huishoudschool, 26e druk, 2001, p. 88, , J.H. Gottmer.
 1. ASPERGESOEP!]

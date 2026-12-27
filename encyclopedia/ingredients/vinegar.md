@@ -12,7 +12,8 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -20,6 +21,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[mustard](../ingredients/mustard.md)**: 11 of our 104 recipes with vinegar have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[cucumber](../ingredients/cucumber.md)**: 8 of our 104 recipes with vinegar have it, 4.9 times as often as by chance
 - **[sambal](../ingredients/sambal.md)**: 3 of our 104 recipes with vinegar have it, 3.9 times as often as by chance
+- **[mustard powder](../ingredients/mustard-powder.md)**: 3 of our 104 recipes with vinegar have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[pork](../ingredients/pork.md)**: 4 of our 104 recipes with vinegar have it, 3.9 times as often as by chance
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 4 of our 104 recipes with vinegar have it, 3.7 times as often as by chance
 - **[allspice](../ingredients/allspice.md)**: 4 of our 104 recipes with vinegar have it, 3.3 times as often as by chance
@@ -27,13 +29,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 104 recipes with vinegar have it, 2.7 times as often as by chance
 - **[cabbage](../ingredients/cabbage.md)**: 3 of our 104 recipes with vinegar have it, 2.7 times as often as by chance
 - **[bread](../ingredients/bread.md)**: 3 of our 104 recipes with vinegar have it, 2.6 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 19 of our 104 recipes with vinegar have it, 2.5 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 24 of our own recipes
 - **[pickling spice](../ingredients/pickling-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[ham](../ingredients/ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
-- **[mustard powder](../ingredients/mustard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## In threes
 
@@ -41,8 +41,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [bay leaf](../ingredients/bay-leaf.md) + [cloves](../ingredients/cloves.md) + [vinegar](../ingredients/vinegar.md): 5 recipes
 - [cucumber](../ingredients/cucumber.md) + [lemon juice](../ingredients/lemon-juice.md) + [vinegar](../ingredients/vinegar.md): 5 recipes
 - [cucumber](../ingredients/cucumber.md) + [tomato](../ingredients/tomato.md) + [vinegar](../ingredients/vinegar.md): 4 recipes
+- [lemon juice](../ingredients/lemon-juice.md) + [mustard](../ingredients/mustard.md) + [vinegar](../ingredients/vinegar.md): 4 recipes
 - [allspice](../ingredients/allspice.md) + [cloves](../ingredients/cloves.md) + [vinegar](../ingredients/vinegar.md): 3 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [thyme](../ingredients/thyme.md) + [vinegar](../ingredients/vinegar.md): 3 recipes
 
 ## In spice mixes and flavour bases
 

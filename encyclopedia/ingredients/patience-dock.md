@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Rumex patientia*. [Wikipedia](https://en.wikipedia.org/wiki/Rumex_patientia) · [Nederlands](https://nl.wikipedia.org/wiki/Spinaziezuring) · [Wikidata Q164728](https://www.wikidata.org/wiki/Q164728)
+Latin: *Rumex patientia*. [Wikipedia](https://en.wikipedia.org/wiki/Rumex_patientia) · [Nederlands](https://nl.wikipedia.org/wiki/Spinaziezuring) · [Wikidata Q164728](https://www.wikidata.org/wiki/Q164728)
 
 ## In the wild
 

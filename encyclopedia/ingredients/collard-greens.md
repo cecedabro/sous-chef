@@ -12,7 +12,8 @@ decilitre chopped: about 15.2 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -32,7 +33,7 @@ When buying collards, make sure to choose crisp, dark green leaves with no wilti
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Collard_Greens), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 The vegetable is unique because it flourishes in cool weather, often tolerating temperatures as low as 5°F (-10°C) if it is gradually acclimated, though a sudden cool snap will kill it. Collards are available year-round, but the best-growing and traditional, seasons are autumn or winter. Many people prefer their taste after the first frost, and believe them richer and more nutritious. Collards do become sweeter after the first frost, when photosynthesis is slowed.
 
@@ -58,17 +59,17 @@ Collards, raw (raw; same food).
 | Protein | 3.02 g |
 | Fat | 0.61 g |
 | Saturated fat | 0.055 g |
-| Carbohydrate | below 1.42 g |
+| Carbohydrate | 1.42 g (calculated) |
 | Sugars | 0.46 g |
 | Fibre | 4 g |
-| Salt | below 0.0425 g |
+| Salt | 0.0425 g (calculated) |
 | Calcium | 232 mg |
 | Iron | 0.47 mg |
 | Magnesium | 27 mg |
 | Potassium | 213 mg |
 | Zinc | 0.21 mg |
 | Selenium | 1.3 µg |
-| Vitamin A | below 502 µg |
+| Vitamin A | 502 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.054 mg |
 | Vitamin B2 (riboflavin) | 0.13 mg |
 | Vitamin B3 (niacin) | 0.742 mg |

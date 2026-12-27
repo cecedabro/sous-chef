@@ -28,10 +28,7 @@ quality: "A"
 
 ## Procedure
 
-1. <!--
 1. Todo
-1. {{Afbeelding
-1. }}-->
 1. Laat indien gewenst de krenten en rozijnen wellen in lauwwarm water (deze stap kan al een dag van tevoren).
 1. Verwarm de melk tot het lauwwarm is. Niet te heet, anders dood je de gist.
 1. Smelt de margarine.
@@ -47,14 +44,3 @@ quality: "A"
 1. Neem een ijstang, dompel deze even in de hete olie en schep hiermee beslag, dat men in de hete olie laat glijden.
 1. De oliebollen moeten lichtbruin worden gebakken. Controleer er zo nu en dan een door hem doormidden te breken en te kijken of hij door en door gaar is. (Zeker bij de eerste paar oliebollen aan te raden)
 1. Tabel voor ingrediënten bij verschillende hoeveelheden.
-1. !Product
-1. !Colspan="8" Gewicht
-1. !style="text-align:left;" Bloem
-1. !style="text-align:left;" Gist
-1. !style="text-align:left;" Melk
-1. !style="text-align:left;" Eidooiers
-1. !style="text-align:left;" Zout
-1. !style="text-align:left;" Suiker
-1. !style="text-align:left;" Margarine
-1. !style="text-align:left;" Vulling totaal
-1. !style="text-align:left;" Hoeveelheid

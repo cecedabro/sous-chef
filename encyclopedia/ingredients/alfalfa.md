@@ -8,7 +8,8 @@ Species of plant, alfalfa. Latin: *Medicago sativa*. [Wikipedia](https://en.wiki
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -31,7 +32,7 @@ Alfalfa sprouts can be used without any further treatment, but they can be agita
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Alfalfa_Sprouts), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Since seeds can easily be sprouted regardless of season, alfalfa sprouts are available year-round.
 
@@ -48,7 +49,7 @@ Alfalfa sprouts, raw (raw; same food).
 | Fat | 0.7 g |
 | Carbohydrate | 0.4 g |
 | Sugars | 0.3 g |
-| Salt | below 0.015 g |
+| Salt | 0.015 g (calculated) |
 | Calcium | 32 mg |
 | Iron | 1 mg |
 | Magnesium | 27 mg |

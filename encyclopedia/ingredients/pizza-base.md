@@ -4,7 +4,8 @@
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -30,7 +31,7 @@ Pizza base, raw (raw; same food).
 | Carbohydrate | 57.5 g |
 | Sugars | 3.4 g |
 | Fibre | 2.5 g |
-| Salt | below 1 g |
+| Salt | 1 g (calculated) |
 | Calcium | 86 mg |
 | Iron | 1.55 mg |
 | Magnesium | 18 mg |

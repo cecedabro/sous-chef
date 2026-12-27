@@ -8,7 +8,8 @@ Paste made from tomatoes. [Wikipedia](https://en.wikipedia.org/wiki/Tomato_paste
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -17,13 +18,13 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - **[italian sausage](../ingredients/italian-sausage.md)**: 4 of our 157 recipes with tomato paste have it, 13.5 times as often as by chance
 - **[squash](../ingredients/squash.md)**: 3 of our 157 recipes with tomato paste have it, 11.6 times as often as by chance
 - **[lamb](../ingredients/lamb.md)**: 7 of our 157 recipes with tomato paste have it, 9.5 times as often as by chance
+- **[stewing beef](../ingredients/stewing-beef.md)**: 4 of our 157 recipes with tomato paste have it, 8.3 times as often as by chance
 - **[malt vinegar](../ingredients/malt-vinegar.md)**: 3 of our 157 recipes with tomato paste have it, 8.1 times as often as by chance
-- **[wine](../ingredients/wine.md)**: 3 of our 157 recipes with tomato paste have it, 7.4 times as often as by chance
-- **[stewing beef](../ingredients/stewing-beef.md)**: 3 of our 157 recipes with tomato paste have it, 7.4 times as often as by chance
 - **[okra](../ingredients/okra.md)**: 7 of our 157 recipes with tomato paste have it, 7.0 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 15 of our 157 recipes with tomato paste have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[beef stock](../ingredients/beef-stock.md)**: 15 of our 157 recipes with tomato paste have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[red wine](../ingredients/red-wine.md)**: 13 of our 157 recipes with tomato paste have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[macaroni](../ingredients/macaroni.md)**: 3 of our 157 recipes with tomato paste have it, 6.2 times as often as by chance
+- **[ricotta](../ingredients/ricotta.md)**: 6 of our 157 recipes with tomato paste have it, 5.6 times as often as by chance
 - **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes

@@ -12,7 +12,8 @@ decilitre chopped: about 23.2 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -24,17 +25,17 @@ Turnip greens, raw (raw; same food).
 | Protein | 1.5 g |
 | Fat | 0.3 g |
 | Saturated fat | 0.07 g |
-| Carbohydrate | below 3.93 g |
+| Carbohydrate | 3.93 g (calculated) |
 | Sugars | 0.81 g |
 | Fibre | 3.2 g |
-| Salt | below 0.1 g |
+| Salt | 0.1 g (calculated) |
 | Calcium | 190 mg |
 | Iron | 1.1 mg |
 | Magnesium | 31 mg |
 | Potassium | 296 mg |
 | Zinc | 0.19 mg |
 | Selenium | 1.2 µg |
-| Vitamin A | below 1158.7 µg |
+| Vitamin A | 1158.7 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.07 mg |
 | Vitamin B2 (riboflavin) | 0.1 mg |
 | Vitamin B3 (niacin) | 0.6 mg |

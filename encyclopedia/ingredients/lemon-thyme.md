@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Thymus ×citriodorus*. [Wikipedia](https://en.wikipedia.org/wiki/Thymus_citriodorus) · [Wikidata Q206425](https://www.wikidata.org/wiki/Q206425)
+Latin: *Thymus ×citriodorus*. [Wikipedia](https://en.wikipedia.org/wiki/Thymus_citriodorus) · [Wikidata Q206425](https://www.wikidata.org/wiki/Q206425)
 
 ## What it weighs
 

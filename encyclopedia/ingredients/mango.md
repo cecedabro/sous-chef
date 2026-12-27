@@ -12,7 +12,8 @@ piece: about 335 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -20,7 +21,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[red onion](../ingredients/red-onion.md)**: 4 of our 17 recipes with mango have it, 15.8 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 17 recipes with mango have it, 14.7 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: 4 of our 17 recipes with mango have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[mint](../ingredients/mint.md)**: 3 of our 17 recipes with mango have it, 10.1 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 3 of our 17 recipes with mango have it, 10.2 times as often as by chance
 - **[chile powder](../ingredients/chile-powder.md)**: 3 of our 17 recipes with mango have it, 9.1 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 3 of our 17 recipes with mango have it, 5.1 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 4 of our 17 recipes with mango have it, 4.2 times as often as by chance

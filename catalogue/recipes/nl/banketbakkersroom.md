@@ -17,14 +17,16 @@ Banketbakkersroom is een speciale gele vla-achtige room die vaak in gebak wordt 
 - 2 eierdooiers
 - ± 40 gram suiker
 - 25 gram bloem
-- 2,5 deciliter melk
+- 2
+- 5 deciliter melk
 - een half vanillestokje
 - (± 25 gram boter)
 - 1 eierdooier
 - 40 gram suiker
 - 12 gram custardpoeder
 - 15 gram bloem
-- 2,5 deciliter melk
+- 2
+- 5 deciliter melk
 - een half zakje vanillesuiker
 - (± 25 gram boter)
 

@@ -8,7 +8,8 @@ decilitre: about 84.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -18,7 +19,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[turmeric](../ingredients/turmeric.md)**: 3 of our 8 recipes with chana dal have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[ginger](../ingredients/ginger.md)**: 3 of our 8 recipes with chana dal have it, 8.5 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 3 of our 8 recipes with chana dal have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 8 recipes with chana dal have it, 5.5 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 8 recipes with chana dal have it, 5.6 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 3 of our 8 recipes with chana dal have it, 5.5 times as often as by chance
 - **[urad dal](../ingredients/urad-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.74); in 1 of our own recipes
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); not in our own recipes
@@ -47,17 +48,17 @@ Chickpeas (garbanzo beans, bengal gram), mature seeds, raw (raw; same food).
 | Protein | 20.47 g |
 | Fat | 6.04 g |
 | Saturated fat | 0.603 g |
-| Carbohydrate | below 50.75 g |
+| Carbohydrate | 50.75 g (calculated) |
 | Sugars | 10.7 g |
 | Fibre | 12.2 g |
-| Salt | below 0.06 g |
+| Salt | 0.06 g (calculated) |
 | Calcium | 57 mg |
 | Iron | 4.31 mg |
 | Magnesium | 79 mg |
 | Potassium | 718 mg |
 | Zinc | 2.76 mg |
 | Selenium | 0 µg |
-| Vitamin A | below 6.7 µg |
+| Vitamin A | 6.7 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.477 mg |
 | Vitamin B2 (riboflavin) | 0.212 mg |
 | Vitamin B3 (niacin) | 1.541 mg |

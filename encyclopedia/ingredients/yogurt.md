@@ -12,7 +12,8 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -28,18 +29,18 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 3 of our 95 recipes with yogurt have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 95 recipes with yogurt have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 3 of our 95 recipes with yogurt have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[mint](../ingredients/mint.md)**: 13 of our 95 recipes with yogurt have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[dill](../ingredients/dill.md)**: 9 of our 95 recipes with yogurt have it, 7.6 times as often as by chance
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 13 of our 95 recipes with yogurt have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[strawberry](../ingredients/strawberry.md)**: 5 of our 95 recipes with yogurt have it, 6.8 times as often as by chance
-- **[sunflower oil](../ingredients/sunflower-oil.md)**: 3 of our 95 recipes with yogurt have it, 6.1 times as often as by chance
-- **[tomato purée](../ingredients/tomato-puree.md)**: 3 of our 95 recipes with yogurt have it, 5.4 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 8 of our 95 recipes with yogurt have it, 5.3 times as often as by chance
-- **[white pepper](../ingredients/white-pepper.md)**: 5 of our 95 recipes with yogurt have it, 5.3 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 5 of our 95 recipes with yogurt have it, 4.9 times as often as by chance
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 3 of our 94 recipes with yogurt have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 94 recipes with yogurt have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 3 of our 94 recipes with yogurt have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[mint](../ingredients/mint.md)**: 13 of our 94 recipes with yogurt have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[dill](../ingredients/dill.md)**: 9 of our 94 recipes with yogurt have it, 7.7 times as often as by chance
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 13 of our 94 recipes with yogurt have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[strawberry](../ingredients/strawberry.md)**: 5 of our 94 recipes with yogurt have it, 6.8 times as often as by chance
+- **[sunflower oil](../ingredients/sunflower-oil.md)**: 3 of our 94 recipes with yogurt have it, 6.1 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 8 of our 94 recipes with yogurt have it, 5.4 times as often as by chance
+- **[tomato purée](../ingredients/tomato-puree.md)**: 3 of our 94 recipes with yogurt have it, 5.2 times as often as by chance
+- **[white pepper](../ingredients/white-pepper.md)**: 5 of our 94 recipes with yogurt have it, 5.1 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 5 of our 94 recipes with yogurt have it, 4.9 times as often as by chance
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[tikka masala paste](../ingredients/tikka-masala-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[thousand island dressing](../ingredients/thousand-island-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
@@ -105,7 +106,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/yogurt](https://www.britannica.com/topic/yogurt)
 
-## Recipes (95)
+## Recipes (94)
 
 - [Cucumber Bits in Yogurt](../../catalogue/recipes/c/cucumber-bits-in-yogurt.md)
 - [Plain Lassi](../../catalogue/recipes/p/plain-lassi.md)
@@ -114,7 +115,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Ayran (Turkish Yogurt Drink)](../../catalogue/recipes/a/ayran-turkish-yogurt-drink.md)
 - [Mishti Doi (Bengali Sweetened Yogurt)](../../catalogue/recipes/m/mishti-doi-bengali-sweetened-yogurt.md)
 - [Ayran](../../catalogue/recipes/nl/ayran.md)
-- [Peach, Strawberry and Ice Cream Smoothie](../../catalogue/recipes/p/peach-strawberry-and-ice-cream-smoothie.md)
+- [Yogonaise](../../catalogue/recipes/nl/yogonaise.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

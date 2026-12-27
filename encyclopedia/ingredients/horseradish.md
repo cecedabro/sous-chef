@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Armoracia rusticana*. [Wikipedia](https://en.wikipedia.org/wiki/Horseradish) · [Nederlands](https://nl.wikipedia.org/wiki/Mierik) · [Wikidata Q26545](https://www.wikidata.org/wiki/Q26545)
+Latin: *Armoracia rusticana*. [Wikipedia](https://en.wikipedia.org/wiki/Horseradish) · [Nederlands](https://nl.wikipedia.org/wiki/Mierik) · [Wikidata Q26545](https://www.wikidata.org/wiki/Q26545)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -36,7 +37,7 @@ When buying fresh horseradish roots, look for those that are firm, with no wrink
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Horseradish), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Harvest of the roots takes place in autumn, and they are generally available from late autumn to early spring.
 

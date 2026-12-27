@@ -24,7 +24,3 @@ quality: "B"
 1. Peulvruchten (erwten, linzen, enz.)
 1. Alle groenten, de koolfamilie (boerenkool, kool, spruitjes, bloemkool, rode kool), voor klassiekers zoals de stoofpot, zuurkool ... maar ook alle andere groenten (prei, artisjok, aubergine, etc.)
 1. Gestoomde of gebakken aardappelen, frietjes, puree ...
-1. {{Wikipedia
-1. en:Morteau sausage
-1. es:Salchicha de Morteau
-1. fr:Saucisse de Morteau

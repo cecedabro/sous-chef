@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Hordeum vulgare*. [Wikipedia](https://en.wikipedia.org/wiki/Barley) · [Nederlands](https://nl.wikipedia.org/wiki/Gerst) · [Wikidata Q11577](https://www.wikidata.org/wiki/Q11577)
+Latin: *Hordeum vulgare*. [Wikipedia](https://en.wikipedia.org/wiki/Barley) · [Nederlands](https://nl.wikipedia.org/wiki/Gerst) · [Wikidata Q11577](https://www.wikidata.org/wiki/Q11577)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 

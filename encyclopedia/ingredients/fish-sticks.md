@@ -8,7 +8,8 @@ Food product consisting of breaded and fried fish. [Wikipedia](https://en.wikipe
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -26,17 +27,17 @@ Fish, fish sticks, frozen, prepared (cooked; same food).
 | Protein | 11.01 g |
 | Fat | 16.23 g |
 | Saturated fat | 3.733 g |
-| Carbohydrate | below 20.16 g |
+| Carbohydrate | 20.16 g (calculated) |
 | Sugars | 1.65 g |
 | Fibre | 1.5 g |
-| Salt | below 1.005 g |
+| Salt | 1.005 g (calculated) |
 | Calcium | 16 mg |
 | Iron | 0.84 mg |
 | Magnesium | 25 mg |
 | Potassium | 185 mg |
 | Zinc | 0.42 mg |
 | Selenium | 15.7 µg |
-| Vitamin A | below 3.7 µg |
+| Vitamin A | 3.7 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.122 mg |
 | Vitamin B2 (riboflavin) | 0.116 mg |
 | Vitamin B3 (niacin) | 1.536 mg |

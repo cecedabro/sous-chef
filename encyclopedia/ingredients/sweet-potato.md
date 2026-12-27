@@ -12,7 +12,8 @@ piece: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -23,11 +24,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[orange juice](../ingredients/orange-juice.md)**: 3 of our 34 recipes with sweet potato have it, 12.9 times as often as by chance
 - **[eggplant](../ingredients/eggplant.md)**: 3 of our 34 recipes with sweet potato have it, 8.9 times as often as by chance
 - **[peanut butter](../ingredients/peanut-butter.md)**: 3 of our 34 recipes with sweet potato have it, 7.5 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 34 recipes with sweet potato have it, 4.6 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 34 recipes with sweet potato have it, 3.9 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 34 recipes with sweet potato have it, 4.7 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 34 recipes with sweet potato have it, 3.8 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 7 of our 34 recipes with sweet potato have it, 3.7 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 10 of our 34 recipes with sweet potato have it, 3.6 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 34 recipes with sweet potato have it, 3.6 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 34 recipes with sweet potato have it, 3.5 times as often as by chance
 - **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
 ## In threes
@@ -39,7 +40,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [sweet potato](../ingredients/sweet-potato.md): 3 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md) + [sweet potato](../ingredients/sweet-potato.md): 3 recipes
 
-## Season
+## What the cookbook says about the season
 
 Sweet potatoes are harvested at the end of summer or the start of autumn. Roots that aren't sold directly are cured by keeping them in a humid place at 30°C (85°F) for five to six days. Uncured sweet potatoes have a starchier texture and less sweet flavor than cured specimens. Uncured sweet potatoes are sold in the first few months after harvest. Cured ones are sold throughout the year, up until the next harvest
 

@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Sanguisorba minor*. [Wikipedia](https://en.wikipedia.org/wiki/Sanguisorba_minor) · [Nederlands](https://nl.wikipedia.org/wiki/Kleine_pimpernel) · [Wikidata Q163799](https://www.wikidata.org/wiki/Q163799)
+Latin: *Sanguisorba minor*. [Wikipedia](https://en.wikipedia.org/wiki/Sanguisorba_minor) · [Nederlands](https://nl.wikipedia.org/wiki/Kleine_pimpernel) · [Wikidata Q163799](https://www.wikidata.org/wiki/Q163799)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## In the wild
 

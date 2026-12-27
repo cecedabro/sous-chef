@@ -8,7 +8,7 @@ decilitre crumbled: about 51.6 g ([USDA FoodData Central, SR Legacy 2018](../../
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -39,17 +39,17 @@ Cheese, fresh, queso fresco (as-sold; same food).
 | Protein | 18.09 g |
 | Fat | 23.82 g |
 | Saturated fat | 12.94 g |
-| Carbohydrate | below 2.98 g |
+| Carbohydrate | 2.98 g (calculated) |
 | Sugars | 2.32 g |
 | Fibre | 0 g |
-| Salt | below 1.8775 g |
+| Salt | 1.8775 g (calculated) |
 | Calcium | 566 mg |
 | Iron | 0.2 mg |
 | Magnesium | 24 mg |
 | Potassium | 129 mg |
 | Zinc | 2.58 mg |
 | Selenium | 19.3 µg |
-| Vitamin A | below 228 µg |
+| Vitamin A | 228 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.042 mg |
 | Vitamin B2 (riboflavin) | 0.173 mg |
 | Vitamin B3 (niacin) | 0.027 mg |

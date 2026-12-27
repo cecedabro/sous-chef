@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Chenopodium quinoa*. [Wikipedia](https://en.wikipedia.org/wiki/Quinoa) · [Nederlands](https://nl.wikipedia.org/wiki/Quinoa_%28plant%29) · [Wikidata Q139925](https://www.wikidata.org/wiki/Q139925)
+Latin: *Chenopodium quinoa*. [Wikipedia](https://en.wikipedia.org/wiki/Quinoa) · [Nederlands](https://nl.wikipedia.org/wiki/Quinoa_%28plant%29) · [Wikidata Q139925](https://www.wikidata.org/wiki/Q139925)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 

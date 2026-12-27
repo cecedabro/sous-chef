@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Rumex acetosella*. [Wikipedia](https://en.wikipedia.org/wiki/Rumex_acetosella) · [Nederlands](https://nl.wikipedia.org/wiki/Schapenzuring) · [Wikidata Q29951](https://www.wikidata.org/wiki/Q29951)
+Latin: *Rumex acetosella*. [Wikipedia](https://en.wikipedia.org/wiki/Rumex_acetosella) · [Nederlands](https://nl.wikipedia.org/wiki/Schapenzuring) · [Wikidata Q29951](https://www.wikidata.org/wiki/Q29951)
 
 ## In the wild
 

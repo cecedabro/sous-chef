@@ -12,7 +12,8 @@ decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -24,18 +25,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 4 of our 179 recipes with rice have it, 23.7 times as often as by chance
-- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 179 recipes with rice have it, 23.7 times as often as by chance
-- **[pointed cabbage](../ingredients/pointed-cabbage.md)**: 3 of our 179 recipes with rice have it, 14.2 times as often as by chance
-- **[bok choy](../ingredients/bok-choy.md)**: 3 of our 179 recipes with rice have it, 11.8 times as often as by chance
-- **[urad dal](../ingredients/urad-dal.md)**: 4 of our 179 recipes with rice have it, 10.5 times as often as by chance
-- **[chorizo](../ingredients/chorizo.md)**: 4 of our 179 recipes with rice have it, 10.5 times as often as by chance
-- **[brown bean](../ingredients/brown-bean.md)**: 4 of our 179 recipes with rice have it, 9.5 times as often as by chance
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 9 of our 179 recipes with rice have it, 7.6 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 8 of our 179 recipes with rice have it, 7.6 times as often as by chance
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 179 recipes with rice have it, 7.1 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 14 of our 179 recipes with rice have it, 6.5 times as often as by chance
-- **[peanut](../ingredients/peanut.md)**: 8 of our 179 recipes with rice have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 4 of our 177 recipes with rice have it, 23.9 times as often as by chance
+- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 177 recipes with rice have it, 23.9 times as often as by chance
+- **[bok choy](../ingredients/bok-choy.md)**: 3 of our 177 recipes with rice have it, 12.0 times as often as by chance
+- **[urad dal](../ingredients/urad-dal.md)**: 4 of our 177 recipes with rice have it, 10.6 times as often as by chance
+- **[chorizo](../ingredients/chorizo.md)**: 4 of our 177 recipes with rice have it, 10.6 times as often as by chance
+- **[brown bean](../ingredients/brown-bean.md)**: 4 of our 177 recipes with rice have it, 9.6 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 8 of our 177 recipes with rice have it, 7.7 times as often as by chance
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 177 recipes with rice have it, 7.2 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 8 of our 177 recipes with rice have it, 6.8 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 14 of our 177 recipes with rice have it, 6.6 times as often as by chance
+- **[peanut](../ingredients/peanut.md)**: 8 of our 177 recipes with rice have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[saffron](../ingredients/saffron.md)**: 7 of our 177 recipes with rice have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[nori](../ingredients/nori.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
@@ -102,7 +103,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_6599](http://aims.fao.org/aos/agrovoc/c_6599) · [Britannica plant/rice](https://www.britannica.com/plant/rice)
 
-## Recipes (179)
+## Recipes (177)
 
 - [Rice and Peas (Risi e Bisi)](../../catalogue/recipes/r/rice-and-peas-risi-e-bisi.md)
 - [Kleefrijst met klapper en gula djawa](../../catalogue/recipes/nl/kleefrijst-met-klapper-en-gula-djawa.md)

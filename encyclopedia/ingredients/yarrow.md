@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Achillea millefolium*. [Wikipedia](https://en.wikipedia.org/wiki/Achillea_millefolium) · [Nederlands](https://nl.wikipedia.org/wiki/Duizendblad_%28soort%29) · [Wikidata Q25408](https://www.wikidata.org/wiki/Q25408)
+Latin: *Achillea millefolium*. [Wikipedia](https://en.wikipedia.org/wiki/Achillea_millefolium) · [Nederlands](https://nl.wikipedia.org/wiki/Duizendblad_%28soort%29) · [Wikidata Q25408](https://www.wikidata.org/wiki/Q25408)
 
 ## In the wild
 

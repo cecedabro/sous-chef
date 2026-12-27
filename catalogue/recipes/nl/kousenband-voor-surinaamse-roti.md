@@ -31,4 +31,3 @@ quality: "A"
 1. Voeg kousenband met het komijnpoeder toe en bak dit 30 seconden mee. Doe dan de bouillon erbij.
 1. Kook het geheel in totaal 15-25 minuten. Check onderwijl of je vindt dat de kousenband zacht genoeg is.
 1. Serveer met masala-aardappelen en roti en tahoe/tempé/tofu of ei.
-1. {{Wikipedia

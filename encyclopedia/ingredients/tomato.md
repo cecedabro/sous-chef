@@ -12,7 +12,8 @@ piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -24,18 +25,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 372 recipes with tomato have it, 11.4 times as often as by chance
-- **[chorizo](../ingredients/chorizo.md)**: 6 of our 372 recipes with tomato have it, 7.6 times as often as by chance
-- **[refried beans](../ingredients/refried-beans.md)**: 3 of our 372 recipes with tomato have it, 6.8 times as often as by chance
-- **[broad bean](../ingredients/broad-bean.md)**: 4 of our 372 recipes with tomato have it, 6.5 times as often as by chance
-- **[bean](../ingredients/bean.md)**: 15 of our 372 recipes with tomato have it, 5.7 times as often as by chance
-- **[romaine lettuce](../ingredients/romaine-lettuce.md)**: 3 of our 372 recipes with tomato have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[injera](../ingredients/injera.md)**: 3 of our 372 recipes with tomato have it, 5.7 times as often as by chance
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 372 recipes with tomato have it, 5.7 times as often as by chance
-- **[couscous](../ingredients/couscous.md)**: 3 of our 372 recipes with tomato have it, 5.7 times as often as by chance
-- **[bulgur](../ingredients/bulgur.md)**: 4 of our 372 recipes with tomato have it, 5.7 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 33 of our 372 recipes with tomato have it, 5.6 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 11 of our 372 recipes with tomato have it, 5.2 times as often as by chance
+- **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 370 recipes with tomato have it, 11.5 times as often as by chance
+- **[chorizo](../ingredients/chorizo.md)**: 6 of our 370 recipes with tomato have it, 7.6 times as often as by chance
+- **[refried beans](../ingredients/refried-beans.md)**: 3 of our 370 recipes with tomato have it, 6.9 times as often as by chance
+- **[broad bean](../ingredients/broad-bean.md)**: 4 of our 370 recipes with tomato have it, 6.5 times as often as by chance
+- **[bean](../ingredients/bean.md)**: 15 of our 370 recipes with tomato have it, 5.9 times as often as by chance
+- **[bulgur](../ingredients/bulgur.md)**: 4 of our 370 recipes with tomato have it, 5.7 times as often as by chance
+- **[romaine lettuce](../ingredients/romaine-lettuce.md)**: 3 of our 370 recipes with tomato have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[injera](../ingredients/injera.md)**: 3 of our 370 recipes with tomato have it, 5.7 times as often as by chance
+- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 370 recipes with tomato have it, 5.7 times as often as by chance
+- **[couscous](../ingredients/couscous.md)**: 3 of our 370 recipes with tomato have it, 5.7 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 33 of our 370 recipes with tomato have it, 5.6 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 11 of our 370 recipes with tomato have it, 5.3 times as often as by chance
 
 ## In threes
 
@@ -49,6 +50,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## In spice mixes and flavour bases
 
 [Chana masala](../mixes/w-chana-masala.md), [Holy trinity (cooking)](../mixes/w-holy-trinity-cooking.md), [Mirepoix](../mixes/w-mirepoix.md), [Mrs. Dash](../mixes/w-mrs-dash.md), [Sofrito](../mixes/w-sofrito.md)
+
+## In season in the Netherlands
+
+summer. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
 
 ## Cuisines that use it most
 
@@ -99,7 +104,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 2930137](https://www.gbif.org/species/2930137) · [NCBI taxonomy 4081](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4081) · [World Flora Online wfo-0001029216](https://www.worldfloraonline.org/taxon/wfo-0001029216)
 
-## Recipes (372)
+## Recipes (370)
 
 - [Gevulde tomaten](../../catalogue/recipes/nl/gevulde-tomaten.md)
 - [Tomato Concassé](../../catalogue/recipes/t/tomato-concasse.md)
@@ -107,8 +112,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Tomatensoep](../../catalogue/recipes/nl/tomatensoep.md)
 - [Choripán (Argentine Chorizo Sandwich)](../../catalogue/recipes/c/choripan-argentine-chorizo-sandwich.md)
 - [Italian Tricolor Soup](../../catalogue/recipes/i/italian-tricolor-soup.md)
+- [Tomatensalade](../../catalogue/recipes/nl/tomatensalade.md)
 - [Vliegenzwammen](../../catalogue/recipes/nl/vliegenzwammen.md)
-- [Quick Tomato Noodle Soup](../../catalogue/recipes/q/quick-tomato-noodle-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

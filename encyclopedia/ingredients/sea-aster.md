@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Tripolium pannonicum*. [Wikipedia](https://en.wikipedia.org/wiki/Tripolium_pannonicum) · [Nederlands](https://nl.wikipedia.org/wiki/Zulte_%28plant%29) · [Wikidata Q635916](https://www.wikidata.org/wiki/Q635916)
+Latin: *Tripolium pannonicum*. [Wikipedia](https://en.wikipedia.org/wiki/Tripolium_pannonicum) · [Nederlands](https://nl.wikipedia.org/wiki/Zulte_%28plant%29) · [Wikidata Q635916](https://www.wikidata.org/wiki/Q635916)
 
 ## In the wild
 

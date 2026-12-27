@@ -12,7 +12,8 @@ decilitre: about 13.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -24,7 +25,7 @@ Seeds, lotus seeds, raw (raw; same food).
 | Protein | 4.13 g |
 | Fat | 0.53 g |
 | Saturated fat | 0.088 g |
-| Salt | below 0.0025 g |
+| Salt | 0.0025 g (calculated) |
 | Calcium | 44 mg |
 | Iron | 0.95 mg |
 | Magnesium | 56 mg |

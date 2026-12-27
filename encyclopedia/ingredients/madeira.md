@@ -8,7 +8,8 @@ Portuguese wine. [Wikipedia](https://en.wikipedia.org/wiki/Madeira_wine) · [Ned
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -18,7 +19,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 5 recipes with madeira have it, 11.1 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 5 recipes with madeira have it, 11.2 times as often as by chance
 - **[foie gras](../ingredients/foie-gras.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[truffle](../ingredients/truffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes

@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant, for the culinary or medicinal herb use Q68315046. Latin: *Salvia rosmarinus*. [Wikipedia](https://en.wikipedia.org/wiki/Rosemary) · [Nederlands](https://nl.wikipedia.org/wiki/Rozemarijn_%28plant%29) · [Wikidata Q102240169](https://www.wikidata.org/wiki/Q102240169)
+Latin: *Salvia rosmarinus*. [Wikipedia](https://en.wikipedia.org/wiki/Rosemary) · [Nederlands](https://nl.wikipedia.org/wiki/Rozemarijn_%28plant%29) · [Wikidata Q102240169](https://www.wikidata.org/wiki/Q102240169)
 
 ## What it weighs
 
@@ -12,22 +12,23 @@ teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[chipotle powder](../ingredients/chipotle-powder.md)**: 7 of our 108 recipes with rosemary have it, 22.9 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 8 of our 108 recipes with rosemary have it, 18.5 times as often as by chance
-- **[sirloin](../ingredients/sirloin.md)**: 7 of our 108 recipes with rosemary have it, 16.2 times as often as by chance
-- **[cognac](../ingredients/cognac.md)**: 4 of our 108 recipes with rosemary have it, 15.7 times as often as by chance
-- **[sage](../ingredients/sage.md)**: 7 of our 108 recipes with rosemary have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 18 of our 108 recipes with rosemary have it, 14.4 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 50 of our 108 recipes with rosemary have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[savory](../ingredients/savory.md)**: 4 of our 108 recipes with rosemary have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[bacon fat](../ingredients/bacon-fat.md)**: 3 of our 108 recipes with rosemary have it, 9.1 times as often as by chance
-- **[red wine](../ingredients/red-wine.md)**: 11 of our 108 recipes with rosemary have it, 7.7 times as often as by chance
-- **[lemon zest](../ingredients/lemon-zest.md)**: 17 of our 108 recipes with rosemary have it, 7.5 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 18 of our 108 recipes with rosemary have it, 6.3 times as often as by chance
+- **[chipotle powder](../ingredients/chipotle-powder.md)**: 7 of our 109 recipes with rosemary have it, 22.7 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 8 of our 109 recipes with rosemary have it, 18.3 times as often as by chance
+- **[sirloin](../ingredients/sirloin.md)**: 7 of our 109 recipes with rosemary have it, 16.0 times as often as by chance
+- **[cognac](../ingredients/cognac.md)**: 4 of our 109 recipes with rosemary have it, 15.6 times as often as by chance
+- **[sage](../ingredients/sage.md)**: 7 of our 109 recipes with rosemary have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 18 of our 109 recipes with rosemary have it, 14.3 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 51 of our 109 recipes with rosemary have it, 11.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[savory](../ingredients/savory.md)**: 4 of our 109 recipes with rosemary have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[bacon fat](../ingredients/bacon-fat.md)**: 3 of our 109 recipes with rosemary have it, 9.0 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 17 of our 109 recipes with rosemary have it, 7.4 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 11 of our 109 recipes with rosemary have it, 7.4 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 18 of our 109 recipes with rosemary have it, 6.2 times as often as by chance
 - **[leg of lamb](../ingredients/leg-of-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[lamb shank](../ingredients/lamb-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[rabbit](../ingredients/rabbit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
@@ -93,7 +94,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/rosemary](https://www.britannica.com/plant/rosemary) · [GBIF 10902460](https://www.gbif.org/species/10902460) · [NCBI taxonomy 39367](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39367) · [World Flora Online wfo-0000302167](https://www.worldfloraonline.org/taxon/wfo-0000302167)
 
-## Recipes (108)
+## Recipes (109)
 
 - [Rosemary Garlic Oil](../../catalogue/recipes/r/rosemary-garlic-oil.md)
 - [Hawthorn Tea](../../catalogue/recipes/h/hawthorn-tea.md)

@@ -6,7 +6,7 @@ revision: 428640
 license: "CC BY-SA 4.0"
 category: "Rice recipes"
 servings: "4"
-time: "dag 1: ½ uur"
+time: "dag 1: ½ hours"
 quality: "A"
 ---
 

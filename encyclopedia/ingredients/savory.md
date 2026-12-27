@@ -8,22 +8,23 @@ Genus of plants. Latin: *Satureja*. [Wikipedia](https://en.wikipedia.org/wiki/Sa
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[white bean](../ingredients/white-bean.md)**: 3 of our 17 recipes with savory have it, 41.6 times as often as by chance
 - **[marjoram](../ingredients/marjoram.md)**: 3 of our 17 recipes with savory have it, 28.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 17 recipes with savory have it, 9.2 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 17 recipes with savory have it, 9.4 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 4 of our 17 recipes with savory have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[oregano](../ingredients/oregano.md)**: 4 of our 17 recipes with savory have it, 8.2 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 6 of our 17 recipes with savory have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 17 recipes with savory have it, 7.7 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 3 of our 17 recipes with savory have it, 6.7 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 3 of our 17 recipes with savory have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[stock](../ingredients/stock.md)**: 3 of our 17 recipes with savory have it, 6.6 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 3 of our 17 recipes with savory have it, 6.6 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 4 of our 17 recipes with savory have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[paprika](../ingredients/paprika.md)**: 5 of our 17 recipes with savory have it, 5.4 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 4 of our 17 recipes with savory have it, 3.6 times as often as by chance
 - **[fennel seed](../ingredients/fennel-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
 - **[mace](../ingredients/mace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
@@ -34,7 +35,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## In threes
 
 - [basil](../ingredients/basil.md) + [savory](../ingredients/savory.md) + [thyme](../ingredients/thyme.md): 3 recipes
-- [bell pepper](../ingredients/bell-pepper.md) + [savory](../ingredients/savory.md) + [tomato](../ingredients/tomato.md): 3 recipes
 - [cumin](../ingredients/cumin.md) + [oregano](../ingredients/oregano.md) + [savory](../ingredients/savory.md): 3 recipes
 - [paprika](../ingredients/paprika.md) + [savory](../ingredients/savory.md) + [tomato](../ingredients/tomato.md): 3 recipes
 

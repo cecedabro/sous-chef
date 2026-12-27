@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Solanum macrocarpon*. [Wikipedia](https://en.wikipedia.org/wiki/Solanum_macrocarpon) · [Nederlands](https://nl.wikipedia.org/wiki/Antruwa) · [Wikidata Q7479565](https://www.wikidata.org/wiki/Q7479565)
+Latin: *Solanum macrocarpon*. [Wikipedia](https://en.wikipedia.org/wiki/Solanum_macrocarpon) · [Nederlands](https://nl.wikipedia.org/wiki/Antruwa) · [Wikidata Q7479565](https://www.wikidata.org/wiki/Q7479565)
 
 ## Choosing and keeping
 

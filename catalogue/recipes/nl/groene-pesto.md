@@ -38,8 +38,5 @@ quality: "A"
 
 ### Recepten met pesto
 
-1. category= KB-pesto
-1. mode=unordered
 1. order=ascending
 1. suppresserrors = true
-1. ordermethod = sortkey

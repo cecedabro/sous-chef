@@ -24,17 +24,17 @@ Bread, raisin, enriched (as-sold; same food).
 | Protein | 7.9 g |
 | Fat | 4.4 g |
 | Saturated fat | 1.081 g |
-| Carbohydrate | below 48 g |
+| Carbohydrate | 48 g (calculated) |
 | Sugars | 5.68 g |
 | Fibre | 4.3 g |
-| Salt | below 0.8675 g |
+| Salt | 0.8675 g (calculated) |
 | Calcium | 66 mg |
 | Iron | 2.9 mg |
 | Magnesium | 26 mg |
 | Potassium | 227 mg |
 | Zinc | 0.72 mg |
 | Selenium | 20 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.339 mg |
 | Vitamin B2 (riboflavin) | 0.398 mg |
 | Vitamin B3 (niacin) | 3.466 mg |

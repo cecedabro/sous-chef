@@ -12,7 +12,8 @@ decilitre: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+- vegetarian: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -35,17 +36,17 @@ Cabbage, kimchi (as-sold; same food).
 | Protein | 1.1 g |
 | Fat | 0.5 g |
 | Saturated fat | 0.067 g |
-| Carbohydrate | below 0.8 g |
+| Carbohydrate | 0.8 g (calculated) |
 | Sugars | 1.06 g |
 | Fibre | 1.6 g |
-| Salt | below 1.245 g |
+| Salt | 1.245 g (calculated) |
 | Calcium | 33 mg |
 | Iron | 2.5 mg |
 | Magnesium | 14 mg |
 | Potassium | 151 mg |
 | Zinc | 0.22 mg |
 | Selenium | 0.5 µg |
-| Vitamin A | below 9.2 µg |
+| Vitamin A | 9.2 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.01 mg |
 | Vitamin B2 (riboflavin) | 0.21 mg |
 | Vitamin B3 (niacin) | 1.1 mg |

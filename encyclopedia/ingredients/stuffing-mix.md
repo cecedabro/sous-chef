@@ -8,7 +8,8 @@ Edible substance or mixture, often a starch, used to fill a cavity in another fo
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -34,7 +35,7 @@ Stuffing mix, dried (dried; same food).
 | Saturated fat | 2.4 g |
 | Carbohydrate | 67.2 g |
 | Sugars | 4.4 g |
-| Salt | below 3.65 g |
+| Salt | 3.65 g (calculated) |
 | Calcium | 960 mg |
 | Iron | 5.1 mg |
 | Magnesium | 41 mg |

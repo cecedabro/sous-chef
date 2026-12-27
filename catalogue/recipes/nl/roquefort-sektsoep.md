@@ -15,12 +15,14 @@ quality: "A"
 ## Ingredients
 
 - 80 gram Roquefort
-- 0,2 liter Sekt
+- 0
+- 2 liter Sekt
 - 4 sjalotjes
 - 100 gram bleekselderij
 - 20 gram roomboter. Géén margarine!
 - 10 gram bloem
-- 0,5 l kippenbouillon
+- 0
+- 5 l kippenbouillon
 - crème fraîche
 - Peper uit de
 - Waterkers om te garneren

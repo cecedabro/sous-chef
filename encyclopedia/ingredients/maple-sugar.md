@@ -12,7 +12,8 @@ decilitre: about 60.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -24,17 +25,17 @@ Sugars, maple (as-sold; same food).
 | Protein | 0.1 g |
 | Fat | 0.2 g |
 | Saturated fat | 0.036 g |
-| Carbohydrate | below 90.9 g |
+| Carbohydrate | 90.9 g (calculated) |
 | Sugars | 84.87 g |
 | Fibre | 0 g |
-| Salt | below 0.0275 g |
+| Salt | 0.0275 g (calculated) |
 | Calcium | 90 mg |
 | Iron | 1.61 mg |
 | Magnesium | 19 mg |
 | Potassium | 274 mg |
 | Zinc | 6.06 mg |
 | Selenium | 0.8 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.009 mg |
 | Vitamin B2 (riboflavin) | 0.013 mg |
 | Vitamin B3 (niacin) | 0.04 mg |

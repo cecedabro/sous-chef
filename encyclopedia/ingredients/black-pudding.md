@@ -8,7 +8,8 @@ British and Irish blood sausage. [Wikipedia](https://en.wikipedia.org/wiki/Black
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -29,7 +30,7 @@ Black pudding, raw (raw; same food).
 | Saturated fat | 7.7 g |
 | Carbohydrate | 14.8 g |
 | Sugars | 0.2 g |
-| Salt | below 2.075 g |
+| Salt | 2.075 g (calculated) |
 | Calcium | 110 mg |
 | Iron | 10.9 mg |
 | Magnesium | 14 mg |

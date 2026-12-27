@@ -12,7 +12,8 @@ decilitre: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -23,7 +24,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 10 recipes with dark soy sauce have it, 84.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[spring onion](../ingredients/spring-onion.md)**: 4 of our 10 recipes with dark soy sauce have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[ginger](../ingredients/ginger.md)**: 5 of our 10 recipes with dark soy sauce have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[ginger](../ingredients/ginger.md)**: 5 of our 10 recipes with dark soy sauce have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[egg](../ingredients/egg.md)**: 3 of our 10 recipes with dark soy sauce have it, 1.5 times as often as by chance
 - **[doubanjiang](../ingredients/doubanjiang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
@@ -59,7 +60,7 @@ Soy sauce, light and dark varieties (as-sold; same food).
 | Carbohydrate | 17.9 g |
 | Sugars | 16.4 g |
 | Fibre | trace |
-| Salt | below 13.75 g |
+| Salt | 13.75 g (calculated) |
 | Calcium | 17 mg |
 | Iron | 2.4 mg |
 | Magnesium | 37 mg |

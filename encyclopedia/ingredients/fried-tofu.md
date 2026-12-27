@@ -8,7 +8,8 @@ piece: about 13 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -31,7 +32,7 @@ Tofu, soya bean, steamed, fried (as-sold; same food).
 | Fat | 17.7 g |
 | Carbohydrate | 2 g |
 | Sugars | 0.9 g |
-| Salt | below 0.03 g |
+| Salt | 0.03 g (calculated) |
 | Iron | 3.5 mg |
 | Magnesium | 67 mg |
 | Potassium | 180 mg |

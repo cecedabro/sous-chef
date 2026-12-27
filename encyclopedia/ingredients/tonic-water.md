@@ -19,7 +19,7 @@ Tonic water (as-sold; same food).
 | Carbohydrate | 5.9 g |
 | Sugars | 5.9 g |
 | Fibre | 0 g |
-| Salt | below 0.01 g |
+| Salt | 0.01 g (calculated) |
 | Calcium | 1 mg |
 | Iron | trace |
 | Magnesium | 0 mg |

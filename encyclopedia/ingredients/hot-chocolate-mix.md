@@ -4,7 +4,7 @@
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -22,7 +22,7 @@ Drinking chocolate, powder (dried; same food).
 | Saturated fat | 3.41 g |
 | Carbohydrate | 79.7 g |
 | Sugars | 77.7 g |
-| Salt | below 0.57 g |
+| Salt | 0.57 g (calculated) |
 | Calcium | 39 mg |
 | Iron | 3.5 mg |
 | Magnesium | 132 mg |

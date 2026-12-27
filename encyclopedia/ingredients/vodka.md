@@ -8,7 +8,8 @@ Distilled alcoholic beverage. [Wikipedia](https://en.wikipedia.org/wiki/Vodka) Â
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -16,7 +17,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[ice](../ingredients/ice.md)**: 3 of our 15 recipes with vodka have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[ice](../ingredients/ice.md)**: 5 of our 15 recipes with vodka have it, 26.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[lime juice](../ingredients/lime-juice.md)**: 4 of our 15 recipes with vodka have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[lemon](../ingredients/lemon.md)**: 3 of our 15 recipes with vodka have it, 5.1 times as often as by chance
 - **[crÃ¨me de menthe](../ingredients/creme-de-menthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
@@ -85,7 +86,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Screwdriver](../../catalogue/recipes/nl/screwdriver.md)
 - [Homemade Coffee Liqueur](../../catalogue/recipes/h/homemade-coffee-liqueur.md)
 - [Cosmopolitan](../../catalogue/recipes/nl/cosmopolitan.md)
-- [Sea Breeze](../../catalogue/recipes/nl/sea-breeze.md)
+- [White Russian Cocktail](../../catalogue/recipes/w/white-russian-cocktail.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

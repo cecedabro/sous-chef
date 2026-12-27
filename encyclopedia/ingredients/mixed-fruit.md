@@ -8,14 +8,15 @@ Dish consisting of various kinds of fruit, sometimes served in a liquid, either 
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 13 recipes with mixed fruit have it, 75.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 13 recipes with mixed fruit have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 13 recipes with mixed fruit have it, 3.6 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 5 of our 13 recipes with mixed fruit have it, 2.0 times as often as by chance
+- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 11 recipes with mixed fruit have it, 88.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 11 recipes with mixed fruit have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 11 recipes with mixed fruit have it, 4.3 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 5 of our 11 recipes with mixed fruit have it, 2.3 times as often as by chance
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[pectin](../ingredients/pectin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -35,7 +36,7 @@ When selecting fruit, it's important to first determine what you will be using t
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fruit), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Fruits vary in their seasonality. Some varieties—especially temperate fruits—have a narrow growing season. Others, like coconuts, have a year-round growing season and are always available.
 
@@ -84,16 +85,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (13)
+## Recipes (11)
 
-- [Vruchtensalade](../../catalogue/recipes/nl/vruchtensalade.md)
 - [Sorbetijs](../../catalogue/recipes/nl/sorbetijs.md)
 - [Fruit Crumble](../../catalogue/recipes/f/fruit-crumble.md)
-- [Sangria](../../catalogue/recipes/nl/sangria.md)
 - [Traditional Pound Cake](../../catalogue/recipes/t/traditional-pound-cake.md)
 - [Welsh Fruit Bread (Bara Brith) II](../../catalogue/recipes/w/welsh-fruit-bread-bara-brith-ii.md)
 - [Basic Cobbler](../../catalogue/recipes/b/basic-cobbler.md)
 - [Welsh Fruit Bread (Bara Brith) III](../../catalogue/recipes/w/welsh-fruit-bread-bara-brith-iii.md)
+- [Caramelized Raspberry Sauce](../../catalogue/recipes/c/caramelized-raspberry-sauce.md)
+- [British Christmas Pudding](../../catalogue/recipes/b/british-christmas-pudding.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

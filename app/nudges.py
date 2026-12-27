@@ -26,7 +26,7 @@ def of_the_day(k, finder, kitchen, recipe_cuisine):
 def _new_cuisine(k, finder, kitchen, stock, mine, rnd, recipe_cuisine):
     done = {c for m in kitchen.meals() for c in recipe_cuisine.get(m['recipe'], ())}; new = sorted(set(k.cuisines) - done - {'american'})
     if not new: return None
-    c = rnd.choice(new); hits = [h for h in finder.find(stock, mine=mine, limit=2000) if h.id in k.cuisines[c]][:5]
+    c = rnd.choice(new); hits = [h for h in finder.find(stock, mine=mine, limit=2000, meal='dinner') if h.id in k.cuisines[c]][:5]
     if not hits: return None
     h = rnd.choice(hits); miss = ', '.join(h.missing[:4]) + (' and more' if len(h.missing) > 4 else '')
     return dict(text=f'Try something {c.title()}: {h.title}.', because=[f'you have not logged a {c.title()} dish yet', f'you miss: {miss}' if miss else 'you have everything we recognise in it'], link=f'/recipe/{h.id}', link_text='See the recipe')

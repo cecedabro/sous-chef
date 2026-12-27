@@ -8,18 +8,19 @@ Blend of sweet spices. [Wikipedia](https://en.wikipedia.org/wiki/Mixed_spice) ·
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[mixed fruit](../ingredients/mixed-fruit.md)**: 3 of our 13 recipes with mixed spice have it, 75.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 13 recipes with mixed spice have it, 18.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 13 recipes with mixed spice have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 13 recipes with mixed spice have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[mixed fruit](../ingredients/mixed-fruit.md)**: 3 of our 13 recipes with mixed spice have it, 88.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 13 recipes with mixed spice have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 13 recipes with mixed spice have it, 13.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 13 recipes with mixed spice have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[margarine](../ingredients/margarine.md)**: 4 of our 13 recipes with mixed spice have it, 8.6 times as often as by chance
 - **[baking soda](../ingredients/baking-soda.md)**: 3 of our 13 recipes with mixed spice have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[baking powder](../ingredients/baking-powder.md)**: 4 of our 13 recipes with mixed spice have it, 5.7 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 10 of our 13 recipes with mixed spice have it, 3.9 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 10 of our 13 recipes with mixed spice have it, 4.0 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 13 recipes with mixed spice have it, 2.8 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 6 of our 13 recipes with mixed spice have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 1 of our own recipes

@@ -12,7 +12,8 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -30,10 +31,10 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 15 recipes with hoisin sauce have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[spring onion](../ingredients/spring-onion.md)**: 5 of our 15 recipes with hoisin sauce have it, 9.7 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 4 of our 15 recipes with hoisin sauce have it, 7.9 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 5 of our 15 recipes with hoisin sauce have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[ginger](../ingredients/ginger.md)**: 5 of our 15 recipes with hoisin sauce have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[cloves](../ingredients/cloves.md)**: 3 of our 15 recipes with hoisin sauce have it, 6.5 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 3 of our 15 recipes with hoisin sauce have it, 6.2 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 15 recipes with hoisin sauce have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[rice](../ingredients/rice.md)**: 3 of our 15 recipes with hoisin sauce have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[plum sauce](../ingredients/plum-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes

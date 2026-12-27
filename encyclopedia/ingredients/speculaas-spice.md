@@ -2,6 +2,10 @@
 
 *speculaaskruiden*, spice. 
 
+## Goes with
+
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 3 recipes with speculaas spice have it, 75.7 times as often as by chance
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.

@@ -12,22 +12,23 @@ slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 53 recipes with lime have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[avocado](../ingredients/avocado.md)**: 4 of our 53 recipes with lime have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[avocado](../ingredients/avocado.md)**: 4 of our 53 recipes with lime have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[bean sprout](../ingredients/bean-sprout.md)**: 4 of our 53 recipes with lime have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[fish sauce](../ingredients/fish-sauce.md)**: 4 of our 53 recipes with lime have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[sparkling water](../ingredients/sparkling-water.md)**: 3 of our 53 recipes with lime have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[jalapeño](../ingredients/jalapeno.md)**: 4 of our 53 recipes with lime have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[orange](../ingredients/orange.md)**: 4 of our 53 recipes with lime have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[cilantro](../ingredients/cilantro.md)**: 20 of our 53 recipes with lime have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[mint](../ingredients/mint.md)**: 6 of our 53 recipes with lime have it, 6.5 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 6 of our 53 recipes with lime have it, 6.6 times as often as by chance
 - **[chile flakes](../ingredients/chile-flakes.md)**: 4 of our 53 recipes with lime have it, 5.4 times as often as by chance
 - **[lemon](../ingredients/lemon.md)**: 10 of our 53 recipes with lime have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[coconut milk](../ingredients/coconut-milk.md)**: 3 of our 53 recipes with lime have it, 4.1 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 3 of our 53 recipes with lime have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[tequila](../ingredients/tequila.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[tonic water](../ingredients/tonic-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
@@ -36,10 +37,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[lemon lime soda](../ingredients/lemon-lime-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[cotija](../ingredients/cotija.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[hominy](../ingredients/hominy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
 ## In threes
 
@@ -117,8 +118,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Cosmopolitan](../../catalogue/recipes/nl/cosmopolitan.md)
 - [Cuba libre](../../catalogue/recipes/nl/cuba-libre.md)
 - [Mojito](../../catalogue/recipes/nl/mojito.md)
-- [Sea Breeze](../../catalogue/recipes/nl/sea-breeze.md)
 - [Quick Guacamole II](../../catalogue/recipes/q/quick-guacamole-ii.md)
+- [Citrus Energy Drink](../../catalogue/recipes/c/citrus-energy-drink.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

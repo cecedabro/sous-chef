@@ -12,7 +12,8 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -37,10 +38,10 @@ Pasta, dry, unenriched (dried; same food).
 | Protein | 13.04 g |
 | Fat | 1.51 g |
 | Saturated fat | 0.277 g |
-| Carbohydrate | below 71.47 g |
+| Carbohydrate | 71.47 g (calculated) |
 | Sugars | 2.67 g |
 | Fibre | 3.2 g |
-| Salt | below 0.015 g |
+| Salt | 0.015 g (calculated) |
 | Calcium | 21 mg |
 | Iron | 1.3 mg |
 | Magnesium | 53 mg |

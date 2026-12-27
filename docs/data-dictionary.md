@@ -14,19 +14,19 @@ sqlite3 data/knowledge.db "SELECT what, says, source_id, url FROM claim WHERE in
 
 ## ingredient
 
-1,732 rows. Columns: `id`, `name_en`, `name_nl`, `grp`, `storage`, `status`.
+1,734 rows. Columns: `id`, `name_en`, `name_nl`, `grp`, `storage`, `status`.
 
 ## alias
 
 SAME THING, other name. One name, one language, one ingredient.
 
-5,786 rows. Columns: `name`, `lang`, `ingredient_id`.
+5,813 rows. Columns: `name`, `lang`, `ingredient_id`.
 
 ## relation
 
 How two ingredients relate. The direction matters. kind_of    : cheddar -> cheese. Cheddar satisfies "cheese"; "cheese" does not satisfy "cheddar". made_from  : lemon juice -> lemon. A hint to show ("you have lemons"), never an automatic match.
 
-785 rows. Columns: `from_id`, `to_id`, `type`.
+786 rows. Columns: `from_id`, `to_id`, `type`.
 
 ## substitute
 
@@ -44,37 +44,41 @@ What the open cookbook says about choosing, keeping, season and use. Their words
 
 No row here means UNKNOWN, not safe. Only ingredient.status = 'checked' makes "no row" mean "no".
 
-792 rows. Columns: `ingredient_id`, `allergen`, `level`, `source_id`.
+792 rows. Columns: `ingredient_id`, `allergen`, `level`, `source_id`, `record`.
 
 ## recipe
 
-4,269 rows. Columns: `id`, `title`, `file`, `category`, `servings`, `time`, `quality`, `source_id`, `source_url`, `language`.
+4,267 rows. Columns: `id`, `title`, `file`, `category`, `servings`, `time`, `quality`, `source_id`, `source_url`, `language`.
+
+## recipe_word
+
+10,264 rows. Columns: `recipe_id`, `points_to`.
 
 ## recipe_cuisine
 
-2,278 rows. Columns: `recipe_id`, `cuisine`.
+2,277 rows. Columns: `recipe_id`, `cuisine`.
 
 ## recipe_line
 
-36,891 rows. Columns: `recipe_id`, `pos`, `text`, `match`.
+36,922 rows. Columns: `recipe_id`, `pos`, `text`, `match`.
 
 ## recipe_line_ingredient
 
 More than one row for a line means "or": butter OR margarine.
 
-37,775 rows. Columns: `recipe_id`, `pos`, `ingredient_id`.
+38,009 rows. Columns: `recipe_id`, `pos`, `ingredient_id`.
 
 ## pairing
 
 What goes together, with the evidence kept apart per source.
 
-37,940 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`.
+37,998 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`.
 
 ## recipe_method
 
 Which cooking methods a recipe names. Found by word, see knowledge/methods.yaml.
 
-19,257 rows. Columns: `recipe_id`, `method`.
+19,256 rows. Columns: `recipe_id`, `method`.
 
 ## taste_food
 
@@ -104,11 +108,11 @@ Nutrition per 100 g. A missing row means NOT KNOWN, never zero. "trace" and "bel
 
 ## nutrition_value
 
-1,124,533 rows. Columns: `code`, `nutrient`, `amount`, `note`.
+1,127,139 rows. Columns: `code`, `nutrient`, `amount`, `note`.
 
 ## nutrition_link
 
-4,088 rows. Columns: `ingredient_id`, `state`, `code`, `match`, `how`.
+4,089 rows. Columns: `ingredient_id`, `state`, `code`, `match`, `how`.
 
 ## portion
 
@@ -120,13 +124,13 @@ What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
 
 What it is, outside our own list. The number links to Wikidata, which links to everything else.
 
-1,436 rows. Columns: `ingredient_id`, `wikidata`, `label`, `description`, `latin`, `article_en`, `article_nl`, `dutch_name`, `source_id`.
+1,436 rows. Columns: `ingredient_id`, `wikidata`, `label`, `description`, `latin`, `article_en`, `article_nl`, `dutch_name`, `how`, `source_id`.
 
 ## diet
 
 Vegan or vegetarian, by the source. No row = unknown.
 
-2,467 rows. Columns: `ingredient_id`, `diet`, `answer`, `source_id`.
+2,469 rows. Columns: `ingredient_id`, `diet`, `answer`, `source_id`, `record`.
 
 ## mix
 
@@ -136,7 +140,7 @@ Spice mixtures, marinades and flavour bases. A share only when the source gives 
 
 ## mix_ingredient
 
-1,097 rows. Columns: `mix_id`, `ingredient_id`, `share`.
+1,096 rows. Columns: `mix_id`, `ingredient_id`, `share`.
 
 ## footprint_food
 
@@ -170,9 +174,9 @@ The same thing in other databases, by way of Wikidata: species, plant registers,
 
 LINEAGE. Every single thing we claim about an ingredient, with who says it and where to look it up. Where one number comes from: SELECT * FROM number_claim WHERE ingredient_id = 'leek' AND nutrient = 'vitamin-c'. In the file of the source, look for `record` without the letters in front.
 
-168,185 rows. Columns: `ingredient_id`, `state`, `nutrient`, `amount`, `unit`, `note`, `source_id`, `record`, `food`, `url`, `folder`, `match`, `how`.
+168,568 rows. Columns: `ingredient_id`, `state`, `nutrient`, `amount`, `unit`, `note`, `source_id`, `record`, `food`, `url`, `folder`, `match`, `how`.
 
 ## claim
 
-13,964 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
+13,967 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
 

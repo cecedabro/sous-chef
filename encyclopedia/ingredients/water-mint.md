@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Mentha aquatica*. [Wikipedia](https://en.wikipedia.org/wiki/Mentha_aquatica) · [Nederlands](https://nl.wikipedia.org/wiki/Watermunt) · [Wikidata Q161232](https://www.wikidata.org/wiki/Q161232)
+Latin: *Mentha aquatica*. [Wikipedia](https://en.wikipedia.org/wiki/Mentha_aquatica) · [Nederlands](https://nl.wikipedia.org/wiki/Watermunt) · [Wikidata Q161232](https://www.wikidata.org/wiki/Q161232)
 
 ## What it weighs
 

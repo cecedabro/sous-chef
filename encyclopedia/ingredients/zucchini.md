@@ -8,7 +8,8 @@ Edible summer squash, typically green in colour, vegetable. Latin: *Cucurbita pe
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -23,16 +24,16 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - **[cherry tomato](../ingredients/cherry-tomato.md)**: 3 of our 32 recipes with zucchini have it, 39.7 times as often as by chance
 - **[eggplant](../ingredients/eggplant.md)**: 7 of our 32 recipes with zucchini have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[bell pepper](../ingredients/bell-pepper.md)**: 9 of our 32 recipes with zucchini have it, 12.3 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 8 of our 32 recipes with zucchini have it, 12.0 times as often as by chance
 - **[chickpea](../ingredients/chickpea.md)**: 3 of our 32 recipes with zucchini have it, 11.7 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 32 recipes with zucchini have it, 8.8 times as often as by chance
 - **[leek](../ingredients/leek.md)**: 3 of our 32 recipes with zucchini have it, 5.9 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 32 recipes with zucchini have it, 5.9 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 32 recipes with zucchini have it, 5.8 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 6 of our 32 recipes with zucchini have it, 5.4 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 6 of our 32 recipes with zucchini have it, 5.1 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 32 recipes with zucchini have it, 4.9 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 32 recipes with zucchini have it, 5.0 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 32 recipes with zucchini have it, 4.8 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 32 recipes with zucchini have it, 4.7 times as often as by chance
 - **[yellow squash](../ingredients/yellow-squash.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 
 ## In threes
@@ -40,11 +41,15 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [zucchini](../ingredients/zucchini.md): 6 recipes
 - [coriander seed](../ingredients/coriander-seed.md) + [turmeric](../ingredients/turmeric.md) + [zucchini](../ingredients/zucchini.md): 6 recipes
 - [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md) + [zucchini](../ingredients/zucchini.md): 6 recipes
-- [bell pepper](../ingredients/bell-pepper.md) + [eggplant](../ingredients/eggplant.md) + [zucchini](../ingredients/zucchini.md): 5 recipes
-- [bell pepper](../ingredients/bell-pepper.md) + [tomato](../ingredients/tomato.md) + [zucchini](../ingredients/zucchini.md): 5 recipes
 - [cilantro](../ingredients/cilantro.md) + [coriander seed](../ingredients/coriander-seed.md) + [zucchini](../ingredients/zucchini.md): 5 recipes
+- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [zucchini](../ingredients/zucchini.md): 5 recipes
+- [cilantro](../ingredients/cilantro.md) + [turmeric](../ingredients/turmeric.md) + [zucchini](../ingredients/zucchini.md): 5 recipes
 
-## Season
+## In season in the Netherlands
+
+summer. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
+
+## What the cookbook says about the season
 
 The zucchini season starts in early summer and end at the start of autumn. Out of season, courgettes are grown in greenhouses.
 
@@ -108,7 +113,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Pasta Soup for Kids](../../catalogue/recipes/p/pasta-soup-for-kids.md)
 - [Zucchini Pasta Bake](../../catalogue/recipes/z/zucchini-pasta-bake.md)
 - [Cornbread Stuffed Zucchini](../../catalogue/recipes/c/cornbread-stuffed-zucchini.md)
-- [Ratatouille](../../catalogue/recipes/nl/ratatouille.md)
+- [Basic Omelet](../../catalogue/recipes/b/basic-omelet.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

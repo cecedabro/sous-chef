@@ -12,7 +12,8 @@ piece: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -21,12 +22,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 | boiled | 3 | 3 | 6 | 1 | 1 | 6 |
 
 0 to 100, by a trained Dutch panel ([Dutch taste database](../../data/sources/dutch-taste-database/source.yaml)). Empty = not tested.
-
-## Goes with
-
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 5 recipes with pointed cabbage have it, 31.4 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 5 recipes with pointed cabbage have it, 14.2 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 5 recipes with pointed cabbage have it, 3.3 times as often as by chance
 
 ## Nutrition per 100 g
 
@@ -62,12 +57,10 @@ Pointed cabbage raw (raw; same food).
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food G344100. A nutrient that is not listed is not known.
 
-## Recipes (5)
+## Recipes (3)
 
 - [Gado gado](../../catalogue/recipes/nl/gado-gado.md)
 - [Koolsla](../../catalogue/recipes/nl/koolsla.md)
-- [Rijst met kip en groenten](../../catalogue/recipes/nl/rijst-met-kip-en-groenten.md)
-- [Rijst met gehakt en groenten](../../catalogue/recipes/nl/rijst-met-gehakt-en-groenten.md)
 - [Spitskoolstoofpot](../../catalogue/recipes/nl/spitskoolstoofpot.md)
 
 ---

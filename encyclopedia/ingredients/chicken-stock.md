@@ -12,7 +12,8 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -23,8 +24,8 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 4 of our 142 recipes with chicken stock have it, 19.9 times as often as by chance
 - **[risotto rice](../ingredients/risotto-rice.md)**: 5 of our 142 recipes with chicken stock have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[bacon fat](../ingredients/bacon-fat.md)**: 5 of our 142 recipes with chicken stock have it, 11.5 times as often as by chance
-- **[long grain rice](../ingredients/long-grain-rice.md)**: 6 of our 142 recipes with chicken stock have it, 9.4 times as often as by chance
 - **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 142 recipes with chicken stock have it, 9.0 times as often as by chance
+- **[long grain rice](../ingredients/long-grain-rice.md)**: 6 of our 142 recipes with chicken stock have it, 8.5 times as often as by chance
 - **[lemon pepper](../ingredients/lemon-pepper.md)**: 4 of our 142 recipes with chicken stock have it, 7.0 times as often as by chance
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 5 of our 142 recipes with chicken stock have it, 6.2 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 28 of our 142 recipes with chicken stock have it, 6.1 times as often as by chance

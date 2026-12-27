@@ -12,7 +12,8 @@ decilitre: about 11.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -30,7 +31,7 @@ Taro leaves, raw (raw; same food).
 | Saturated fat | 0.2 g |
 | Carbohydrate | 2.6 g |
 | Sugars | 2.2 g |
-| Salt | below 0.0075 g |
+| Salt | 0.0075 g (calculated) |
 | Calcium | 110 mg |
 | Iron | 2.3 mg |
 | Magnesium | 45 mg |

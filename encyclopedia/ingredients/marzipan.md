@@ -38,7 +38,7 @@ Marzipan, homemade (as-sold; same food).
 | Saturated fat | 2.17 g |
 | Carbohydrate | 50.1 g |
 | Sugars | 48.7 g |
-| Salt | below 0.055 g |
+| Salt | 0.055 g (calculated) |
 | Calcium | 114 mg |
 | Iron | 1.63 mg |
 | Magnesium | 123 mg |

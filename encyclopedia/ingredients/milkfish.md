@@ -8,7 +8,8 @@ Species of fish. Latin: *Chanos chanos*. [Wikipedia](https://en.wikipedia.org/wi
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -27,9 +28,9 @@ Fish, milkfish, raw (raw; same food).
 | Protein | 20.53 g |
 | Fat | 6.73 g |
 | Saturated fat | 1.66 g |
-| Carbohydrate | below 0 g |
+| Carbohydrate | 0 g (calculated) |
 | Fibre | 0 g |
-| Salt | below 0.18 g |
+| Salt | 0.18 g (calculated) |
 | Calcium | 51 mg |
 | Iron | 0.32 mg |
 | Magnesium | 30 mg |

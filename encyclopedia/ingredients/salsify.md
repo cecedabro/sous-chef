@@ -8,7 +8,8 @@ Genus of plants. Latin: *Scorzonera*. [Wikipedia](https://en.wikipedia.org/wiki/
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -21,7 +22,7 @@ Salsify, flesh only, raw (raw; same food).
 | Fat | 0.3 g |
 | Carbohydrate | 10.2 g |
 | Sugars | 1.5 g |
-| Salt | below 0.0125 g |
+| Salt | 0.0125 g (calculated) |
 | Calcium | 42 mg |
 | Iron | 0.9 mg |
 | Magnesium | 20 mg |

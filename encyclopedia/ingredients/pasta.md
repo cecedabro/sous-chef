@@ -12,7 +12,8 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -30,17 +31,17 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 ## Goes with
 
 - **[mascarpone](../ingredients/mascarpone.md)**: 3 of our 38 recipes with pasta have it, 15.2 times as often as by chance
+- **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: 3 of our 38 recipes with pasta have it, 10.1 times as often as by chance
 - **[pea](../ingredients/pea.md)**: 4 of our 38 recipes with pasta have it, 8.0 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 7 of our 38 recipes with pasta have it, 7.0 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 6 of our 38 recipes with pasta have it, 6.0 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 6 of our 38 recipes with pasta have it, 6.8 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 6 of our 38 recipes with pasta have it, 6.0 times as often as by chance
 - **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 38 recipes with pasta have it, 5.9 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 5 of our 38 recipes with pasta have it, 5.8 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 5 of our 38 recipes with pasta have it, 5.2 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 5 of our 38 recipes with pasta have it, 5.9 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 5 of our 38 recipes with pasta have it, 5.0 times as often as by chance
 - **[white wine](../ingredients/white-wine.md)**: 3 of our 38 recipes with pasta have it, 4.2 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 38 recipes with pasta have it, 3.8 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 38 recipes with pasta have it, 3.4 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 15 of our 38 recipes with pasta have it, 2.6 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 38 recipes with pasta have it, 3.7 times as often as by chance
 
 ## Cuisines that use it most
 
@@ -93,13 +94,13 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## Recipes (38)
 
 - [Pasta met kip](../../catalogue/recipes/nl/pasta-met-kip.md)
-- [Pesto pasta](../../catalogue/recipes/nl/pesto-pasta.md)
 - [Pastasalade](../../catalogue/recipes/nl/pastasalade.md)
+- [Pesto pasta](../../catalogue/recipes/nl/pesto-pasta.md)
 - [Pasta alla Gricia (Pasta with Guanciale)](../../catalogue/recipes/p/pasta-alla-gricia-pasta-with-guanciale.md)
 - [Carbonara Pasta](../../catalogue/recipes/c/carbonara-pasta.md)
 - [Fried Pasta](../../catalogue/recipes/f/fried-pasta.md)
-- [Pasta met simpele groentensaus](../../catalogue/recipes/nl/pasta-met-simpele-groentensaus.md)
 - [Pasta Romanov](../../catalogue/recipes/p/pasta-romanov.md)
+- [Quick Baked Beef-Pasta Dish](../../catalogue/recipes/q/quick-baked-beef-pasta-dish.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

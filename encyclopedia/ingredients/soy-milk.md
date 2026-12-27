@@ -22,7 +22,7 @@ decilitre: about 102.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 13 recipes with soy milk have it, 3.6 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 6 of our 13 recipes with soy milk have it, 2.4 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 5 of our 13 recipes with soy milk have it, 2.1 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 3 of our 13 recipes with soy milk have it, 2.0 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 3 of our 13 recipes with soy milk have it, 2.1 times as often as by chance
 - **[sweetener](../ingredients/sweetener.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[okara](../ingredients/okara.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[nutritional yeast](../ingredients/nutritional-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
@@ -46,17 +46,17 @@ Soymilk, original and vanilla, unfortified (as-sold; same food).
 | Protein | 3.27 g |
 | Fat | 1.75 g |
 | Saturated fat | 0.205 g |
-| Carbohydrate | below 5.68 g |
+| Carbohydrate | 5.68 g (calculated) |
 | Sugars | 3.99 g |
 | Fibre | 0.6 g |
-| Salt | below 0.1275 g |
+| Salt | 0.1275 g (calculated) |
 | Calcium | 25 mg |
 | Iron | 0.64 mg |
 | Magnesium | 25 mg |
 | Potassium | 118 mg |
 | Zinc | 0.12 mg |
 | Selenium | 4.8 µg |
-| Vitamin A | below 0.3 µg |
+| Vitamin A | 0.3 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.06 mg |
 | Vitamin B2 (riboflavin) | 0.069 mg |
 | Vitamin B3 (niacin) | 0.513 mg |

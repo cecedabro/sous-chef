@@ -12,7 +12,8 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -27,7 +28,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[cabbage](../ingredients/cabbage.md)**: 3 of our 22 recipes with sunflower oil have it, 12.6 times as often as by chance
 - **[yogurt](../ingredients/yogurt.md)**: 3 of our 22 recipes with sunflower oil have it, 6.1 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 6 of our 22 recipes with sunflower oil have it, 4.0 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 22 recipes with sunflower oil have it, 3.2 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 3 of our 22 recipes with sunflower oil have it, 3.3 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 5 of our 22 recipes with sunflower oil have it, 2.8 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 5 of our 22 recipes with sunflower oil have it, 2.6 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 3 of our 22 recipes with sunflower oil have it, 2.5 times as often as by chance

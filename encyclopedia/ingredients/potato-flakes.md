@@ -8,7 +8,8 @@ Dehydrated mashed potatoes. [Wikipedia](https://en.wikipedia.org/wiki/Instant_ma
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -36,7 +37,7 @@ Potato powder, instant, raw (raw; same food).
 | Carbohydrate | 74.9 g |
 | Sugars | 4.1 g |
 | Fibre | 7.7 g |
-| Salt | below 1.125 g |
+| Salt | 1.125 g (calculated) |
 | Calcium | 73 mg |
 | Iron | 2.2 mg |
 | Magnesium | 66 mg |

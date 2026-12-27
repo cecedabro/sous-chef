@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Galinsoga parviflora*. [Wikipedia](https://en.wikipedia.org/wiki/Galinsoga_parviflora) · [Nederlands](https://nl.wikipedia.org/wiki/Kaal_knopkruid) · [Wikidata Q1160937](https://www.wikidata.org/wiki/Q1160937)
+Latin: *Galinsoga parviflora*. [Wikipedia](https://en.wikipedia.org/wiki/Galinsoga_parviflora) · [Nederlands](https://nl.wikipedia.org/wiki/Kaal_knopkruid) · [Wikidata Q1160937](https://www.wikidata.org/wiki/Q1160937)
 
 ## In the wild
 

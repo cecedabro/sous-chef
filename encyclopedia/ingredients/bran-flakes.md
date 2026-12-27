@@ -23,7 +23,7 @@ Breakfast cereal, bran flakes, fortified (as-sold; same food).
 | Carbohydrate | 73.3 g |
 | Sugars | 21 g |
 | Fibre | 13.4 g |
-| Salt | below 0.9 g |
+| Salt | 0.9 g (calculated) |
 | Calcium | 44 mg |
 | Iron | 13.5 mg |
 | Magnesium | 121 mg |

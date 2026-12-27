@@ -12,7 +12,8 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -55,8 +56,9 @@ Grape white juice (as-sold; same food).
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F312600. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
+- [16e-eeuwse gelatinepudding](../../catalogue/recipes/nl/16e-eeuwse-gelatinepudding.md)
 - [Wassel](../../catalogue/recipes/w/wassel.md)
 
 ---

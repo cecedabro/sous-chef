@@ -6,7 +6,7 @@ revision: 428761
 license: "CC BY-SA 4.0"
 category: "Condiment recipes"
 servings: "3 potten"
-time: "40 minutes + 1 nacht + potten steriliseren"
+time: "40 minutes + 8 hours + potten steriliseren"
 quality: "A"
 ---
 

@@ -8,7 +8,8 @@ Type of squash. [Wikipedia](https://en.wikipedia.org/wiki/Acorn_squash) · [Wiki
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Choosing and keeping
 
@@ -16,7 +17,7 @@ Choose firm squashes without any soft or discolored spots. They should feel soli
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Acorn_Squash), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Acorn squash is a winter squash; it is grown in the summer like summer squash, but harvested in the late summer and fall. It can be grown in winter as well, making it available all year.
 
@@ -34,7 +35,7 @@ Squash, acorn, raw (raw; same food).
 | Saturated fat | trace |
 | Carbohydrate | 9 g |
 | Sugars | 1 g |
-| Salt | below 0.0075 g |
+| Salt | 0.0075 g (calculated) |
 | Calcium | 33 mg |
 | Iron | 0.7 mg |
 | Magnesium | 32 mg |

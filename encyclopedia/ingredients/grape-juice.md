@@ -12,7 +12,8 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -64,9 +65,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_25533](http://aims.fao.org/aos/agrovoc/c_25533)
 
-## Recipes (3)
+## Recipes (2)
 
-- [16e-eeuwse gelatinepudding](../../catalogue/recipes/nl/16e-eeuwse-gelatinepudding.md)
 - [Peertjes met aardappelkoekjes en biefstuk](../../catalogue/recipes/nl/peertjes-met-aardappelkoekjes-en-biefstuk.md)
 - [Lane Cake](../../catalogue/recipes/l/lane-cake.md)
 

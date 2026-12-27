@@ -12,4 +12,4 @@ limits: >
 fetch:
   - {file: foods.json.gz, step: sweden}
 files:
-  foods.json.gz: 86952224b3234017c252245d68197b1510aabac6ce903b461cceeb8956856b93
+  foods.json.gz: 2069d2fdd62e899c2bb693036c422cd4f549dcb8a63ad7d99bbd696e8d0f5461

@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Citrus unshiu*. [Wikipedia](https://en.wikipedia.org/wiki/Citrus_unshiu) · [Nederlands](https://nl.wikipedia.org/wiki/Satsuma_%28vrucht%29) · [Wikidata Q875262](https://www.wikidata.org/wiki/Q875262)
+Latin: *Citrus unshiu*. [Wikipedia](https://en.wikipedia.org/wiki/Citrus_unshiu) · [Nederlands](https://nl.wikipedia.org/wiki/Satsuma_%28vrucht%29) · [Wikidata Q875262](https://www.wikidata.org/wiki/Q875262)
 
 ## Nutrition per 100 g
 

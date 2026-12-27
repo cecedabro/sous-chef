@@ -8,7 +8,7 @@ Confection made of chocolate and hazelnut. [Wikipedia](https://en.wikipedia.org/
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 

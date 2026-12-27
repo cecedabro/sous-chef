@@ -28,17 +28,17 @@ Bread, french or vienna (includes sourdough) (as-sold; same food).
 | Protein | 10.75 g |
 | Fat | 2.42 g |
 | Saturated fat | 0.529 g |
-| Carbohydrate | below 49.68 g |
+| Carbohydrate | 49.68 g (calculated) |
 | Sugars | 4.62 g |
 | Fibre | 2.2 g |
-| Salt | below 1.505 g |
+| Salt | 1.505 g (calculated) |
 | Calcium | 52 mg |
 | Iron | 3.91 mg |
 | Magnesium | 32 mg |
 | Potassium | 117 mg |
 | Zinc | 1.04 mg |
 | Selenium | 28.6 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.71 mg |
 | Vitamin B2 (riboflavin) | 0.427 mg |
 | Vitamin B3 (niacin) | 4.817 mg |

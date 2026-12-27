@@ -8,7 +8,8 @@ Genus of bovines. Latin: *Bison*. [Wikipedia](https://en.wikipedia.org/wiki/Biso
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -31,9 +32,9 @@ Game meat, bison, separable lean only, raw (raw; same food).
 | Protein | 21.62 g |
 | Fat | 1.84 g |
 | Saturated fat | 0.69 g |
-| Carbohydrate | below 0 g |
+| Carbohydrate | 0 g (calculated) |
 | Fibre | 0 g |
-| Salt | below 0.135 g |
+| Salt | 0.135 g (calculated) |
 | Calcium | 6 mg |
 | Iron | 2.6 mg |
 | Magnesium | 25 mg |

@@ -12,7 +12,8 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -29,18 +30,18 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[pearl sugar](../ingredients/pearl-sugar.md)**: 3 of our 1006 recipes with butter have it, 4.2 times as often as by chance
-- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 1006 recipes with butter have it, 4.2 times as often as by chance
-- **[grits](../ingredients/grits.md)**: 4 of our 1006 recipes with butter have it, 4.2 times as often as by chance
-- **[candied ginger](../ingredients/candied-ginger.md)**: 4 of our 1006 recipes with butter have it, 4.2 times as often as by chance
-- **[cake flour](../ingredients/cake-flour.md)**: 9 of our 1006 recipes with butter have it, 3.8 times as often as by chance
-- **[white chocolate](../ingredients/white-chocolate.md)**: 7 of our 1006 recipes with butter have it, 3.7 times as often as by chance
-- **[apricot jam](../ingredients/apricot-jam.md)**: 5 of our 1006 recipes with butter have it, 3.5 times as often as by chance
-- **[madeira](../ingredients/madeira.md)**: 4 of our 1006 recipes with butter have it, 3.4 times as often as by chance
-- **[eel](../ingredients/eel.md)**: 4 of our 1006 recipes with butter have it, 3.4 times as often as by chance
-- **[quark](../ingredients/quark.md)**: 7 of our 1006 recipes with butter have it, 3.3 times as often as by chance
-- **[rye flour](../ingredients/rye-flour.md)**: 3 of our 1006 recipes with butter have it, 3.2 times as often as by chance
-- **[phyllo dough](../ingredients/phyllo-dough.md)**: 6 of our 1006 recipes with butter have it, 3.2 times as often as by chance
+- **[old gouda](../ingredients/old-gouda.md)**: 4 of our 1007 recipes with butter have it, 4.2 times as often as by chance
+- **[grits](../ingredients/grits.md)**: 4 of our 1007 recipes with butter have it, 4.2 times as often as by chance
+- **[candied ginger](../ingredients/candied-ginger.md)**: 4 of our 1007 recipes with butter have it, 4.2 times as often as by chance
+- **[pearl sugar](../ingredients/pearl-sugar.md)**: 3 of our 1007 recipes with butter have it, 4.2 times as often as by chance
+- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 1007 recipes with butter have it, 4.2 times as often as by chance
+- **[cake flour](../ingredients/cake-flour.md)**: 9 of our 1007 recipes with butter have it, 3.8 times as often as by chance
+- **[white chocolate](../ingredients/white-chocolate.md)**: 7 of our 1007 recipes with butter have it, 3.7 times as often as by chance
+- **[apricot jam](../ingredients/apricot-jam.md)**: 5 of our 1007 recipes with butter have it, 3.5 times as often as by chance
+- **[madeira](../ingredients/madeira.md)**: 4 of our 1007 recipes with butter have it, 3.4 times as often as by chance
+- **[eel](../ingredients/eel.md)**: 4 of our 1007 recipes with butter have it, 3.4 times as often as by chance
+- **[quark](../ingredients/quark.md)**: 7 of our 1007 recipes with butter have it, 3.3 times as often as by chance
+- **[rye flour](../ingredients/rye-flour.md)**: 3 of our 1007 recipes with butter have it, 3.2 times as often as by chance
 - **[skim milk](../ingredients/skim-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## In spice mixes and flavour bases
@@ -110,16 +111,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_1162](http://aims.fao.org/aos/agrovoc/c_1162) · [Britannica topic/butter](https://www.britannica.com/topic/butter) · [FoodOn 00001023](http://purl.obolibrary.org/obo/FOODON_00001023)
 
-## Recipes (1006)
+## Recipes (1007)
 
 - [Ghee I](../../catalogue/recipes/g/ghee-i.md)
-- [Categorieën](../../catalogue/recipes/nl/categorieen.md)
 - [Beurre Manié](../../catalogue/recipes/b/beurre-manie.md)
 - [Brandy Butter](../../catalogue/recipes/b/brandy-butter.md)
 - [Chip Butty](../../catalogue/recipes/c/chip-butty.md)
 - [Ghee II](../../catalogue/recipes/g/ghee-ii.md)
 - [Grilled Cheese Sandwich](../../catalogue/recipes/g/grilled-cheese-sandwich.md)
 - [Grilled Cheese Sandwich II](../../catalogue/recipes/g/grilled-cheese-sandwich-ii.md)
+- [Makki di Roti (Indian Cornmeal Flatbread)](../../catalogue/recipes/m/makki-di-roti-indian-cornmeal-flatbread.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

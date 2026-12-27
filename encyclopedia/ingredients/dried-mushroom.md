@@ -26,7 +26,7 @@ Mushroom, dried (as-sold; same food).
 | Saturated fat | 1.2 g |
 | Carbohydrate | 4.8 g |
 | Sugars | 3.6 g |
-| Salt | below 0.15 g |
+| Salt | 0.15 g (calculated) |
 | Calcium | 73 mg |
 | Iron | 7.3 mg |
 | Magnesium | 110 mg |

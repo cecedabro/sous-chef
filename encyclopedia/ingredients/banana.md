@@ -12,7 +12,8 @@ piece: about 120 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -24,16 +25,16 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[ice cream](../ingredients/ice-cream.md)**: 5 of our 65 recipes with banana have it, 18.1 times as often as by chance
+- **[ice cream](../ingredients/ice-cream.md)**: 4 of our 65 recipes with banana have it, 17.4 times as often as by chance
 - **[vanilla ice cream](../ingredients/vanilla-ice-cream.md)**: 3 of our 65 recipes with banana have it, 16.3 times as often as by chance
 - **[whipped cream](../ingredients/whipped-cream.md)**: 4 of our 65 recipes with banana have it, 11.9 times as often as by chance
 - **[strawberry](../ingredients/strawberry.md)**: 6 of our 65 recipes with banana have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[pineapple](../ingredients/pineapple.md)**: 4 of our 65 recipes with banana have it, 11.3 times as often as by chance
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 65 recipes with banana have it, 8.2 times as often as by chance
 - **[maple syrup](../ingredients/maple-syrup.md)**: 3 of our 65 recipes with banana have it, 7.0 times as often as by chance
-- **[ice](../ingredients/ice.md)**: 5 of our 65 recipes with banana have it, 6.5 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 5 of our 65 recipes with banana have it, 6.2 times as often as by chance
 - **[orange](../ingredients/orange.md)**: 4 of our 65 recipes with banana have it, 6.1 times as often as by chance
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 65 recipes with banana have it, 5.6 times as often as by chance
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 65 recipes with banana have it, 5.9 times as often as by chance
 - **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 65 recipes with banana have it, 5.2 times as often as by chance
 - **[rolled oats](../ingredients/rolled-oats.md)**: 4 of our 65 recipes with banana have it, 5.0 times as often as by chance
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -59,7 +60,7 @@ When stored at room temperature, bananas will progress through the ripening proc
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Banana), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Bananas are a typical non-seasonal fruit, which means they are available fresh all year. They are usually grown in tropical countries.
 

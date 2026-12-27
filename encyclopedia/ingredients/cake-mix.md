@@ -8,7 +8,7 @@ Dry foodstuff used in baking. [Wikipedia](https://en.wikipedia.org/wiki/Baking_m
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -18,7 +18,7 @@ vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/sourc
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 4 of our 8 recipes with cake mix have it, 2.5 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 4 of our 8 recipes with cake mix have it, 2.6 times as often as by chance
 - **[pudding mix](../ingredients/pudding-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[frosting](../ingredients/frosting.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[liquorice root](../ingredients/liquorice-root.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -42,17 +42,17 @@ Cake, yellow, enriched, dry mix (dried; same food).
 | Protein | 3.7 g |
 | Fat | 3.5 g |
 | Saturated fat | 1.62 g |
-| Carbohydrate | below 80.72 g |
+| Carbohydrate | 80.72 g (calculated) |
 | Sugars | 43.29 g |
 | Fibre | 1.2 g |
-| Salt | below 1.82 g |
+| Salt | 1.82 g (calculated) |
 | Calcium | 211 mg |
 | Iron | 2.08 mg |
 | Magnesium | 10 mg |
 | Potassium | 47 mg |
 | Zinc | 0.27 mg |
 | Selenium | 3 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.231 mg |
 | Vitamin B2 (riboflavin) | 0.231 mg |
 | Vitamin B3 (niacin) | 2.315 mg |

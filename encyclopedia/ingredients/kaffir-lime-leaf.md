@@ -8,7 +8,8 @@ Leaves of the kaffir lime. [Wikidata Q67202802](https://www.wikidata.org/wiki/Q6
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -20,7 +21,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[shallot](../ingredients/shallot.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[chicken](../ingredients/chicken.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 9.4 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 4 of our 10 recipes with kaffir lime leaf have it, 9.0 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 4 of our 10 recipes with kaffir lime leaf have it, 9.1 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 8.7 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 5 of our 10 recipes with kaffir lime leaf have it, 2.8 times as often as by chance
 - **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes

@@ -12,7 +12,8 @@ slice: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -21,7 +22,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[rice](../ingredients/rice.md)**: 4 of our 9 recipes with chorizo have it, 10.5 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 4 of our 9 recipes with chorizo have it, 10.6 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 6 of our 9 recipes with chorizo have it, 7.6 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 4 of our 9 recipes with chorizo have it, 3.0 times as often as by chance
 - **[manchego](../ingredients/manchego.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes

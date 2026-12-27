@@ -12,7 +12,7 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -37,8 +37,8 @@ vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/sourc
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: 8 of our 151 recipes with margarine have it, 5.6 times as often as by chance
 - **[rolled oats](../ingredients/rolled-oats.md)**: 10 of our 151 recipes with margarine have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[lard](../ingredients/lard.md)**: 4 of our 151 recipes with margarine have it, 5.3 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 10 of our 151 recipes with margarine have it, 5.2 times as often as by chance
 - **[pecan](../ingredients/pecan.md)**: 5 of our 151 recipes with margarine have it, 5.2 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 10 of our 151 recipes with margarine have it, 5.0 times as often as by chance
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: 11 of our 151 recipes with margarine have it, 5.0 times as often as by chance
 - **[waffle](../ingredients/waffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes

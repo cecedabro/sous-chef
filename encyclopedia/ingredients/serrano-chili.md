@@ -12,7 +12,8 @@ decilitre chopped: about 44.4 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -48,17 +49,17 @@ Peppers, serrano, raw (raw; same food).
 | Protein | 1.74 g |
 | Fat | 0.44 g |
 | Saturated fat | 0.059 g |
-| Carbohydrate | below 3 g |
+| Carbohydrate | 3 g (calculated) |
 | Sugars | 3.83 g |
 | Fibre | 3.7 g |
-| Salt | below 0.025 g |
+| Salt | 0.025 g (calculated) |
 | Calcium | 11 mg |
 | Iron | 0.86 mg |
 | Magnesium | 22 mg |
 | Potassium | 305 mg |
 | Zinc | 0.26 mg |
 | Selenium | 0.4 µg |
-| Vitamin A | below 93.8 µg |
+| Vitamin A | 93.8 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.054 mg |
 | Vitamin B2 (riboflavin) | 0.081 mg |
 | Vitamin B3 (niacin) | 1.537 mg |

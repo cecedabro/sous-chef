@@ -12,7 +12,8 @@ fillet: about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -32,20 +33,20 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[dill](../ingredients/dill.md)**: 3 of our 30 recipes with salmon have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[lemon](../ingredients/lemon.md)**: 6 of our 30 recipes with salmon have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[thyme](../ingredients/thyme.md)**: 4 of our 30 recipes with salmon have it, 3.3 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 3 of our 30 recipes with salmon have it, 3.0 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 6 of our 30 recipes with salmon have it, 2.7 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 12 of our 30 recipes with salmon have it, 2.7 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 3 of our 30 recipes with salmon have it, 2.3 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 30 recipes with salmon have it, 2.0 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 30 recipes with salmon have it, 1.9 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 5 of our 29 recipes with salmon have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[thyme](../ingredients/thyme.md)**: 4 of our 29 recipes with salmon have it, 3.4 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 3 of our 29 recipes with salmon have it, 3.1 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 6 of our 29 recipes with salmon have it, 2.8 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 12 of our 29 recipes with salmon have it, 2.8 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 3 of our 29 recipes with salmon have it, 2.4 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 29 recipes with salmon have it, 2.0 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 29 recipes with salmon have it, 1.9 times as often as by chance
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[shiso](../ingredients/shiso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[dill](../ingredients/dill.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[nori](../ingredients/nori.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[miso](../ingredients/miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -100,7 +101,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/salmon](https://www.britannica.com/animal/salmon)
 
-## Recipes (30)
+## Recipes (29)
 
 - [Acorn Crusted Salmon](../../catalogue/recipes/a/acorn-crusted-salmon.md)
 - [Honey Mustard Salmon](../../catalogue/recipes/h/honey-mustard-salmon.md)

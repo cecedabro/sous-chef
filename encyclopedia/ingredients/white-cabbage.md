@@ -12,7 +12,8 @@ piece: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -20,7 +21,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[leek](../ingredients/leek.md)**: 3 of our 16 recipes with white cabbage have it, 11.9 times as often as by chance
 - **[bacon](../ingredients/bacon.md)**: 3 of our 16 recipes with white cabbage have it, 7.9 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 7 of our 16 recipes with white cabbage have it, 7.2 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 3 of our 16 recipes with white cabbage have it, 4.2 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 5 of our 16 recipes with white cabbage have it, 3.8 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 4 of our 16 recipes with white cabbage have it, 1.7 times as often as by chance
 - **[mayonnaise](../ingredients/mayonnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes

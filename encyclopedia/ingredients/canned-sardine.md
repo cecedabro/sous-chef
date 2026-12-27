@@ -8,7 +8,8 @@
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -28,7 +29,7 @@ Sardines, canned in brine, drained (tinned; same food).
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 0.92 g |
+| Salt | 0.92 g (calculated) |
 | Calcium | 679 mg |
 | Iron | 2.73 mg |
 | Magnesium | 42 mg |

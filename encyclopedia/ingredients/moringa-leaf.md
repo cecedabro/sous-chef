@@ -21,9 +21,9 @@ Drumstick leaves, raw (raw; same food).
 | Energy | 64 kcal |
 | Protein | 9.4 g |
 | Fat | 1.4 g |
-| Carbohydrate | below 6.28 g |
+| Carbohydrate | 6.28 g (calculated) |
 | Fibre | 2 g |
-| Salt | below 0.0225 g |
+| Salt | 0.0225 g (calculated) |
 | Calcium | 185 mg |
 | Iron | 4 mg |
 | Magnesium | 42 mg |

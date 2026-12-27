@@ -12,7 +12,8 @@ piece: about 120 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -44,7 +45,11 @@ Wash and scrub the beets before cooking. Beets peel best after cooking, and they
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Beet), CC BY-SA 4.0.
 
-## Season
+## In season in the Netherlands
+
+spring, autumn. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
+
+## What the cookbook says about the season
 
 Beetroot has a long season that starts in the summer and lasts through the winter.
 
@@ -96,9 +101,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 ## Recipes (15)
 
+- [Bietensalade met kaas en noten](../../catalogue/recipes/nl/bietensalade-met-kaas-en-noten.md)
 - [Red Beet Food Coloring](../../catalogue/recipes/r/red-beet-food-coloring.md)
 - [Beet-Pickled Eggs](../../catalogue/recipes/b/beet-pickled-eggs.md)
-- [Bietensalade met kaas en noten](../../catalogue/recipes/nl/bietensalade-met-kaas-en-noten.md)
 - [Borsjtsj](../../catalogue/recipes/nl/borsjtsj.md)
 - [Rode biet-paprikasalade](../../catalogue/recipes/nl/rode-biet-paprikasalade.md)
 - [Rodebietjessalade](../../catalogue/recipes/nl/rodebietjessalade.md)

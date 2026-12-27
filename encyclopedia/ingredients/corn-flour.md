@@ -8,7 +8,8 @@ Flour made from dried maize (corn). [Wikipedia](https://en.wikipedia.org/wiki/Ma
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -36,7 +37,7 @@ Flour, corn (as-sold; same food).
 | Saturated fat | 0.1 g |
 | Carbohydrate | 92 g |
 | Sugars | trace |
-| Salt | below 0.0275 g |
+| Salt | 0.0275 g (calculated) |
 | Calcium | 2 mg |
 | Iron | 0.1 mg |
 | Magnesium | 2 mg |

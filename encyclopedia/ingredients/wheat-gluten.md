@@ -4,7 +4,8 @@
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -36,17 +37,17 @@ Vital wheat gluten (as-sold; same food).
 | Protein | 75.16 g |
 | Fat | 1.85 g |
 | Saturated fat | 0.272 g |
-| Carbohydrate | below 13.19 g |
+| Carbohydrate | 13.19 g (calculated) |
 | Sugars | 0 g |
 | Fibre | 0.6 g |
-| Salt | below 0.0725 g |
+| Salt | 0.0725 g (calculated) |
 | Calcium | 142 mg |
 | Iron | 5.2 mg |
 | Magnesium | 25 mg |
 | Potassium | 100 mg |
 | Zinc | 0.85 mg |
 | Selenium | 39.7 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |
 | Vitamin B3 (niacin) | 0 mg |

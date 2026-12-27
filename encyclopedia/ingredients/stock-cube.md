@@ -8,7 +8,7 @@ Dehydrated broth or stock formed into a small cube. [Wikipedia](https://en.wikip
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -55,17 +55,17 @@ Soup, chicken broth cubes, dry (as-sold; the closest food in the table).
 | Protein | 14.6 g |
 | Fat | 4.7 g |
 | Saturated fat | 1.2 g |
-| Carbohydrate | below 23.5 g |
+| Carbohydrate | 23.5 g (calculated) |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 60 g |
+| Salt | 60 g (calculated) |
 | Calcium | 190 mg |
 | Iron | 1.87 mg |
 | Magnesium | 56 mg |
 | Potassium | 374 mg |
 | Zinc | 0.2 mg |
 | Selenium | 27.9 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.19 mg |
 | Vitamin B2 (riboflavin) | 0.38 mg |
 | Vitamin B3 (niacin) | 3.9 mg |

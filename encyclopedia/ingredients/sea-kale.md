@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Crambe maritima*. [Wikipedia](https://en.wikipedia.org/wiki/Crambe_maritima) · [Nederlands](https://nl.wikipedia.org/wiki/Zeekool) · [Wikidata Q165299](https://www.wikidata.org/wiki/Q165299)
+Latin: *Crambe maritima*. [Wikipedia](https://en.wikipedia.org/wiki/Crambe_maritima) · [Nederlands](https://nl.wikipedia.org/wiki/Zeekool) · [Wikidata Q165299](https://www.wikidata.org/wiki/Q165299)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## In the wild
 

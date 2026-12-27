@@ -12,7 +12,7 @@ decilitre: about 105.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -35,17 +35,17 @@ Milk, chocolate, fluid, commercial, whole, with added vitamin A and vitamin D (a
 | Protein | 3.17 g |
 | Fat | 3.39 g |
 | Saturated fat | 2.104 g |
-| Carbohydrate | below 9.54 g |
+| Carbohydrate | 9.54 g (calculated) |
 | Sugars | 9.54 g |
 | Fibre | 0.8 g |
-| Salt | below 0.15 g |
+| Salt | 0.15 g (calculated) |
 | Calcium | 112 mg |
 | Iron | 0.24 mg |
 | Magnesium | 13 mg |
 | Potassium | 167 mg |
 | Zinc | 0.41 mg |
 | Selenium | 1.9 µg |
-| Vitamin A | below 27.2 µg |
+| Vitamin A | 27.2 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.037 mg |
 | Vitamin B2 (riboflavin) | 0.162 mg |
 | Vitamin B3 (niacin) | 0.125 mg |

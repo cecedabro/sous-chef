@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Lapsana communis*. [Wikipedia](https://en.wikipedia.org/wiki/Lapsana_communis) · [Nederlands](https://nl.wikipedia.org/wiki/Akkerkool) · [Wikidata Q754672](https://www.wikidata.org/wiki/Q754672)
+Latin: *Lapsana communis*. [Wikipedia](https://en.wikipedia.org/wiki/Lapsana_communis) · [Nederlands](https://nl.wikipedia.org/wiki/Akkerkool) · [Wikidata Q754672](https://www.wikidata.org/wiki/Q754672)
 
 ## In the wild
 

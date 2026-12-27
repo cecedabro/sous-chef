@@ -6,7 +6,7 @@ revision: 428154
 license: "CC BY-SA 4.0"
 category: "Seafood recipes"
 servings: "4"
-time: "2½ uur"
+time: "2½ hours"
 quality: "A"
 ---
 
@@ -36,5 +36,4 @@ Zeevruchtensalade met inktvis en garnalen is een salade met garnalen en rauwe in
 1. Was de peterselie, sla de peterselie droog en hak deze daarna fijn.
 1. Doe het citroensap in een kom samen met het zout, de peper en de olie. Meng/Klop het tot een romig geheel. Meng vervolgens de inktvis, garnalen, groente en peterselie erdoor en zet het geheel 2 uur in de koelkast.
 1. Schep de salade nog eens door alvorens op te dienen. Serveer eventueel met verse plakjes citroen.
-1. {{Bron bronvermelding=
 1. Dit recept is grotendeels gebaseerd op een recept uit BASIC ITALIAN, Authentieke Italiaanse gerechten snel en smakelijk op tafel, Schinharl, Cornelia & Dickhaut, Sebastian, 2001,

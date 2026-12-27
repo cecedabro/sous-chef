@@ -50,46 +50,63 @@ def odd(food, others):
 ALIKE = {'raw': 'fresh', 'as-sold': 'fresh', 'cooked': 'cooked', 'tinned': 'tinned', 'dried': 'dried', 'smoked': 'smoked'}
 
 
+class ByName:
+    """Finds links by comparing names, one table after the other, in order of preference"""
+
+    def __init__(self, tables, alias, group):
+        self.tables, self.group = tables, group
+        self.known = names.index(alias)
+        self.never = {(r['table'], r['food_code'], r['ingredient']): r['why'] for r in read(LINKS/'never.csv')}
+        self.food = {t: {f.code: f for f in foods} for t, foods in tables.items()}
+        self.hand = {t: by_hand(t) for t in tables}
+        self.dropped = []                                                        # (table, food, ingredient, why)
+        self.trusted = collections.defaultdict(list)                             # (ingredient, kind of state) -> foods we already believe
+        for t, links in self.hand.items():
+            for i, state, code, _ in links:
+                if code not in self.food[t]:
+                    raise SystemExit(f'data/links/{t}.csv: food {code} for {i} does not exist (any more)')
+                self.trusted[i, ALIKE[state]].append(self.food[t][code])
+
+    def refused(self, table, food, ingredient, state):
+        """Why this name may not be a link, or None"""
+        if why := self.never.get((table, food.code.removeprefix(PREFIX[table]), ingredient)):
+            return why
+        if self.group[ingredient] == 'spice' and state == 'raw':
+            return 'a raw spice is a fresh plant, not what is in the jar'
+        return None
+
+    def candidates(self, table):
+        """{(ingredient, state): the plainest food with that name}, for what has no link by hand"""
+        done = {(i, state) for i, state, _, _ in self.hand[table]}
+        used = {code for _, _, code, _ in self.hand[table]}
+        plainest = lambda f: ('with salt' in f.name.lower(), len(f.name), f.code)       # without salt first; then the shortest name
+        best = {}
+        for f in self.tables[table]:
+            if f.code in used or not f.values or not (hit := names.find(f.name, self.known)):
+                continue
+            if why := self.refused(table, f, *hit):
+                self.dropped.append((table, f.name, hit[0], why))
+            elif hit not in done and (hit not in best or plainest(f) < plainest(best[hit])):
+                best[hit] = f
+        return best
+
+    def links(self, table):
+        """The candidates whose numbers agree with the tables before this one"""
+        out = []
+        for (i, state), f in sorted(self.candidates(table).items(), key=lambda c: c[0]):
+            if why := odd(f, self.trusted[i, ALIKE[state]]):
+                self.dropped.append((table, f.name, i, why))
+            else:
+                out.append((i, state, f.code, f.name))
+        for i, state, code, _ in out:                                            # only now: a table does not judge itself
+            self.trusted[i, ALIKE[state]].append(self.food[table][code])
+        return out
+
+
 def by_name(tables, alias, group):
     """-> {table: [(ingredient, state, code, food name)]} and the links we threw away with the reason."""
-    known = names.index(alias)
-    never = {(r['table'], r['food_code'], r['ingredient']): r['why'] for r in read(LINKS/'never.csv')}
-    accepted = collections.defaultdict(list)                                     # (ingredient, kind of state) -> foods we already trust
-    code = {t: {f.code: f for f in foods} for t, foods in tables.items()}
-    hand = {t: by_hand(t) for t in tables}
-    for t, links in hand.items():
-        for i, state, c, _ in links:
-            if c not in code[t]:
-                raise SystemExit(f'data/links/{t}.csv: food {c} for {i} does not exist (any more)')
-            accepted[i, ALIKE[state]].append(code[t][c])
-    out, dropped = {}, []
-    for t, foods in tables.items():                                              # in order of preference
-        done = {(i, state) for i, state, _, _ in hand[t]}
-        used = {c for _, _, c, _ in hand[t]}
-        best = {}
-        for f in foods:
-            short = f.code.removeprefix(PREFIX[t])
-            if f.code in used or not f.values or not (hit := names.find(f.name, known)):
-                continue
-            i, state = hit
-            if (t, short, i) in never:
-                dropped.append((t, f.name, i, never[t, short, i]))
-            elif group[i] == 'spice' and state == 'raw':
-                dropped.append((t, f.name, i, 'a raw spice is a fresh plant, not what is in the jar'))
-            elif (i, state) not in done:
-                rank = ('with salt' in f.name.lower(), len(f.name), f.code)      # without salt first; then the shortest name, that is the plainest food
-                if (i, state) not in best or rank < best[i, state][0]:
-                    best[i, state] = rank, f
-        out[t] = []
-        for (i, state), (_, f) in sorted(best.items()):
-            why = odd(f, accepted[i, ALIKE[state]])
-            if why:
-                dropped.append((t, f.name, i, why))
-                continue
-            out[t].append((i, state, f.code, f.name))
-        for i, state, c, _ in out[t]:                                            # only now: a table does not judge itself
-            accepted[i, ALIKE[state]].append(code[t][c])
-    return out, dropped
+    finder = ByName(tables, alias, group)
+    return {t: finder.links(t) for t in tables}, finder.dropped
 
 
 def write(auto):

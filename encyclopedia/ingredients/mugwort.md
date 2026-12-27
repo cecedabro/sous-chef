@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Artemisia vulgaris*. [Wikipedia](https://en.wikipedia.org/wiki/Artemisia_vulgaris) · [Nederlands](https://nl.wikipedia.org/wiki/Bijvoet) · [Wikidata Q26663](https://www.wikidata.org/wiki/Q26663)
+Latin: *Artemisia vulgaris*. [Wikipedia](https://en.wikipedia.org/wiki/Artemisia_vulgaris) · [Nederlands](https://nl.wikipedia.org/wiki/Bijvoet) · [Wikidata Q26663](https://www.wikidata.org/wiki/Q26663)
 
 ## In the wild
 

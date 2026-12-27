@@ -8,7 +8,8 @@ Salt-water bivalve mollusc. [Wikipedia](https://en.wikipedia.org/wiki/Oyster) ·
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -18,7 +19,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[mace](../ingredients/mace.md)**: 5 of our 10 recipes with oyster have it, 88.3 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 5 of our 10 recipes with oyster have it, 96.3 times as often as by chance
 - **[cream](../ingredients/cream.md)**: 3 of our 10 recipes with oyster have it, 15.0 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 3 of our 10 recipes with oyster have it, 9.8 times as often as by chance
 - **[lemon](../ingredients/lemon.md)**: 3 of our 10 recipes with oyster have it, 7.6 times as often as by chance

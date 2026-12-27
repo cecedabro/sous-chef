@@ -86,7 +86,8 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 79 | 2026-12-27 | Tonight only proposes dishes whose main thing (meat, fish, beans, else a vegetable) is at home, with at most four things to buy and two hours of work | "You have the salt and the pepper" is no reason to propose a steak | Proposed |
 | 80 | 2026-12-27 | No total for a dish when we do not know the weight of something heavy in it | 17 kcal for a curry is worse than no number | Proposed |
 | 81 | 2026-12-27 | A profile with calories goes before one without; a cup or spoon may be weighed with the closest food, a piece may not | Half an answer hid a whole one | Proposed |
-| 82 | 2026-12-27 | The Dutch cookbook of Wikibooks is in: 570 recipes, kept in Dutch, never translated. For allergies the app also looks inside Dutch words ("roomboter" has milk), too strict on purpose | Hardly any Dutch dish was in the app; a translation would be a text that nobody wrote | Proposed |
+| 82 | 2026-12-27 | The Dutch cookbook of Wikibooks is in: 568 recipes, kept in Dutch, never translated. For allergies the app also looks inside Dutch words ("roomboter" has milk), too strict on purpose | Hardly any Dutch dish was in the app; a translation would be a text that nobody wrote | Proposed |
+| 83 | 2026-12-27 | No made-up pictures of wild plants, sorrel and bilberry; they keep the small drawing. All other pictures are looked at one by one | The model painted a wrong plant as wild garlic, and somebody could pick by the picture | Proposed |
 
 ## Still open
 
@@ -96,12 +97,19 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 - Which cookbooks, and in what form (for step 6).
 - Accepting RIVM's conditions for the nutrition table NEVO: he must do that himself (for step 5).
 - An app or website whose look he loves.
+| 84 | 2026-12-27 | No number of people in a recipe? Then we guess: 150 g of meat or fish each, and the page says it is our guess | Most recipes do not say it, and a dish without portions has no nutrition per person. 150 g is a normal raw portion, not a health advice | Proposed |
+| 85 | 2026-12-27 | "Three others" and "never show me this one" under the dinners; no star ratings | He said scores on recipes can wait. This is enough to never see the same three twice | Proposed |
+| 86 | 2026-12-27 | Leftovers stay on the first page for two days, and eating them logs the same food | Voedingscentrum: two days in the fridge. Throwing away less is one of his goals | Proposed |
+| 87 | 2026-12-27 | Words count as a second net for allergies and diets: title, ingredients and steps. Too many hits on purpose | In 12 Dutch recipes the egg, mustard or butter was only named in a step | Proposed |
+| 88 | 2026-12-27 | Minced meat never gets the temperature of a pink steak, whatever it is minced from | Mincing brings the outside in. The exception of the Voedingscentrum is for one whole piece | Proposed |
+| 89 | 2026-12-27 | An update counts what our own reader gets out of a new file, not how many lines it has | A file with other column names looked fine and took away 237 confirmed allergens | Proposed |
+| 90 | 2026-12-27 | Every claim names its record, also when it comes from a parent: "mollusc > cockles" | Otherwise you cannot look it up | Proposed |
 
 ## Where we are
 
 | Step | State |
 |---|---|
 | 0. Mock-up | Version 3 in [mockup/](../mockup/README.md): the drawn kitchen in five art styles. After five wilder styles with real examples his shortlist is old master, woodblock print or realistic |
-| 1. Foundation | Ingredient list: 1,726 linked to real sources, 88% of lines matched with confidence, goal 95% |
+| 1. Foundation | Ingredient list: linked to real sources ([the counts](data-report.md)), 88% of lines matched with confidence, goal 95% |
 | Engine | Built: data layout, taste, nutrition, safety rules, the salmon evening (step B), ideas, [encyclopedia](../encyclopedia/README.md). Bread as the second test (step C): two breads, same percentages as the source |
 | 2 to 7 | First version of [the app](08-app.md): kitchen, find, recipe, learn, week, daily push. The AI helper is built and tested with a pretend AI, not yet with a real one |

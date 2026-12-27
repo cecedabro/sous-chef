@@ -4,7 +4,8 @@
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -21,14 +22,25 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[cumin](../ingredients/cumin.md)**: 3 of our 12 recipes with mixed minced meat have it, 3.9 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 7 of our 12 recipes with mixed minced meat have it, 3.2 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 3 of our 12 recipes with mixed minced meat have it, 3.1 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 6 of our 12 recipes with mixed minced meat have it, 2.5 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 4 of our 12 recipes with mixed minced meat have it, 1.7 times as often as by chance
+- **[brown bean](../ingredients/brown-bean.md)**: 3 of our 33 recipes with mixed minced meat have it, 38.5 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 20 of our 33 recipes with mixed minced meat have it, 23.1 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 3 of our 33 recipes with mixed minced meat have it, 10.1 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 6 of our 33 recipes with mixed minced meat have it, 9.6 times as often as by chance
+- **[tomato sauce](../ingredients/tomato-sauce.md)**: 3 of our 33 recipes with mixed minced meat have it, 9.0 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 4 of our 33 recipes with mixed minced meat have it, 7.7 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 4 of our 33 recipes with mixed minced meat have it, 4.6 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 33 recipes with mixed minced meat have it, 4.4 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 5 of our 33 recipes with mixed minced meat have it, 4.1 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 3 of our 33 recipes with mixed minced meat have it, 4.1 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 33 recipes with mixed minced meat have it, 3.8 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 5 of our 33 recipes with mixed minced meat have it, 3.6 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+
+## Cuisines that use it most
+
+- [mexican](../cuisines/mexican.md): in 3 of 68 recipes
 
 ## Nutrition per 100 g
 
@@ -64,16 +76,16 @@ Minced meat (average of beef, veal, pork, chicken), raw (raw; same food).
 
 Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 1105. A nutrient that is not listed is not known.
 
-## Recipes (12)
+## Recipes (33)
 
 - [Stuffed Peppers](../../catalogue/recipes/s/stuffed-peppers.md)
 - [Bulgarian Fresh Sausage (Kebapcheta)](../../catalogue/recipes/b/bulgarian-fresh-sausage-kebapcheta.md)
+- [Gehakttaart](../../catalogue/recipes/nl/gehakttaart.md)
+- [Vleesbrood](../../catalogue/recipes/nl/vleesbrood.md)
+- [Bruine bonen met rijst](../../catalogue/recipes/nl/bruine-bonen-met-rijst.md)
+- [Pasta met simpele groentensaus](../../catalogue/recipes/nl/pasta-met-simpele-groentensaus.md)
 - [Baked Leeks](../../catalogue/recipes/b/baked-leeks.md)
-- [Dum ka Qimah (Spiced Minced Meat)](../../catalogue/recipes/d/dum-ka-qimah-spiced-minced-meat.md)
-- [Kibbeh](../../catalogue/recipes/k/kibbeh.md)
-- [Moussaka (Bulgarian)](../../catalogue/recipes/m/moussaka-bulgarian.md)
-- [Pork Stomach Filled with Meat and Vegetables (Saumagen)](../../catalogue/recipes/p/pork-stomach-filled-with-meat-and-vegetables-saumagen.md)
-- [Albanian Fried Meatballs](../../catalogue/recipes/a/albanian-fried-meatballs.md)
+- [Pastinaak gestoofd in pompoen](../../catalogue/recipes/nl/pastinaak-gestoofd-in-pompoen.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

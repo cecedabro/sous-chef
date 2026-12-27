@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Lagenaria siceraria*. [Wikipedia](https://en.wikipedia.org/wiki/Calabash) · [Nederlands](https://nl.wikipedia.org/wiki/Fleskalebas) · [Wikidata Q1277255](https://www.wikidata.org/wiki/Q1277255)
+Latin: *Lagenaria siceraria*. [Wikipedia](https://en.wikipedia.org/wiki/Calabash) · [Nederlands](https://nl.wikipedia.org/wiki/Fleskalebas) · [Wikidata Q1277255](https://www.wikidata.org/wiki/Q1277255)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -21,7 +22,7 @@ Gourd, bottle, raw (raw; same food).
 | Fat | 0.1 g |
 | Saturated fat | trace |
 | Carbohydrate | 2.7 g |
-| Salt | below 0.005 g |
+| Salt | 0.005 g (calculated) |
 | Calcium | 17 mg |
 | Iron | 0.5 mg |
 | Magnesium | 9 mg |

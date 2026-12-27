@@ -8,7 +8,7 @@ Source: [Quatre épices](../../catalogue/mixes/quatre-epices.md). A script picke
 
 - [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md): shares allspice, cloves, nutmeg, cinnamon, ginger
 - [Mixed spice](../mixes/w-mixed-spice.md): shares allspice, cloves, nutmeg, cinnamon, ginger
-- [Speculaaskruiden](../mixes/nl-speculaaskruiden.md): shares allspice, black pepper, cloves, nutmeg, ground ginger, cinnamon
+- [Speculaaskruiden](../mixes/nl-speculaaskruiden.md): shares allspice, cloves, nutmeg, ground ginger, cinnamon, white pepper
 - [Homemade Baharat](../mixes/h-homemade-baharat.md): shares allspice, black pepper, cloves, nutmeg, cinnamon
 - [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md): shares allspice, cloves, nutmeg, cinnamon
 

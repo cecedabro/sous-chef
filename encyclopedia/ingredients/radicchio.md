@@ -12,7 +12,8 @@ decilitre shredded: about 16.9 g ([USDA FoodData Central, SR Legacy 2018](../../
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -39,17 +40,17 @@ Radicchio, raw (raw; same food).
 | Protein | 1.43 g |
 | Fat | 0.25 g |
 | Saturated fat | 0.06 g |
-| Carbohydrate | below 3.58 g |
+| Carbohydrate | 3.58 g (calculated) |
 | Sugars | 0.6 g |
 | Fibre | 0.9 g |
-| Salt | below 0.055 g |
+| Salt | 0.055 g (calculated) |
 | Calcium | 19 mg |
 | Iron | 0.57 mg |
 | Magnesium | 13 mg |
 | Potassium | 302 mg |
 | Zinc | 0.62 mg |
 | Selenium | 0.9 µg |
-| Vitamin A | below 2.7 µg |
+| Vitamin A | 2.7 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.016 mg |
 | Vitamin B2 (riboflavin) | 0.028 mg |
 | Vitamin B3 (niacin) | 0.255 mg |

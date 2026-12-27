@@ -12,7 +12,8 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -32,7 +33,11 @@ When selecting fresh cherries, look for plump, unblemished fruit. They should be
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cherry), CC BY-SA 4.0.
 
-## Season
+## In season in the Netherlands
+
+summer. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
+
+## What the cookbook says about the season
 
 In temperate climates, cherries are a summer fruit, typically hitting their peak in June or July in the northern hemisphere.
 
@@ -86,8 +91,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 - [Cherry Soda](../../catalogue/recipes/c/cherry-soda.md)
 - [Alhambra](../../catalogue/recipes/nl/alhambra.md)
-- [Yoghurttaart met kersen](../../catalogue/recipes/nl/yoghurttaart-met-kersen.md)
 - [Fruit Salad with Orange Soda (Ensalada de Fruta)](../../catalogue/recipes/f/fruit-salad-with-orange-soda-ensalada-de-fruta.md)
+- [Yoghurttaart met kersen](../../catalogue/recipes/nl/yoghurttaart-met-kersen.md)
 - [Schwarzwälder Kirschtorte (Black Forest Cake) II](../../catalogue/recipes/s/schwarzwalder-kirschtorte-black-forest-cake-ii.md)
 - [Kip in de hoed (kerrie)](../../catalogue/recipes/nl/kip-in-de-hoed-kerrie.md)
 - [Pepper Soda](../../catalogue/recipes/p/pepper-soda.md)

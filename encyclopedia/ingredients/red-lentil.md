@@ -12,7 +12,8 @@ decilitre: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -21,7 +22,6 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 9 recipes with red lentil have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[olive oil](../ingredients/olive-oil.md)**: 7 of our 9 recipes with red lentil have it, 5.2 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 3 of our 9 recipes with red lentil have it, 4.1 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 9 recipes with red lentil have it, 3.8 times as often as by chance
 - **[berbere](../ingredients/berbere.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

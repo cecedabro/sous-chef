@@ -8,7 +8,7 @@ American salad dressing and condiment. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -44,7 +44,7 @@ Dressing, thousand island (as-sold; same food).
 | Carbohydrate | 15.9 g |
 | Sugars | 13.4 g |
 | Fibre | 0.4 g |
-| Salt | below 1.175 g |
+| Salt | 1.175 g (calculated) |
 | Calcium | 24 mg |
 | Iron | 0.3 mg |
 | Magnesium | 9 mg |

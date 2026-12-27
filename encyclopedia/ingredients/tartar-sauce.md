@@ -8,7 +8,7 @@ Sauce. [Wikipedia](https://en.wikipedia.org/wiki/Tartar_sauce) · [Nederlands](h
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 

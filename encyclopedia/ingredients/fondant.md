@@ -19,7 +19,7 @@ Icing, fondant, homemade (as-sold; same food).
 | Carbohydrate | 90.1 g |
 | Sugars | 88.9 g |
 | Fibre | trace |
-| Salt | below 0.075 g |
+| Salt | 0.075 g (calculated) |
 | Calcium | 9 mg |
 | Iron | 0.18 mg |
 | Magnesium | 3 mg |

@@ -8,12 +8,13 @@ The dried and split seed of Pisum sativum. [Wikipedia](https://en.wikipedia.org/
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[turmeric](../ingredients/turmeric.md)**: 4 of our 7 recipes with split pea have it, 16.6 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 3 of our 7 recipes with split pea have it, 12.2 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 7 recipes with split pea have it, 12.3 times as often as by chance
 - **[ham hock](../ingredients/ham-hock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[lentil](../ingredients/lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[black eyed pea](../ingredients/black-eyed-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes

@@ -12,7 +12,8 @@ decilitre: about 15.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -25,7 +26,7 @@ When selecting chard, look for good coloration and shiny leaves, with no wilting
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chard), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Although you can often purchase chard year-round, it reaches peak season in the summer.
 
@@ -50,7 +51,7 @@ Chard, Swiss, raw (raw; same food).
 | Saturated fat | trace |
 | Carbohydrate | 2.9 g |
 | Sugars | 0.6 g |
-| Salt | below 0.525 g |
+| Salt | 0.525 g (calculated) |
 | Calcium | 51 mg |
 | Iron | 1.8 mg |
 | Magnesium | 81 mg |

@@ -38,8 +38,5 @@ Vla is een dikvloeibaar Nederlands zuivelproduct, gemaakt van verse koemelk met 
 
 ### Recepten met vla
 
-1. category= KB-vla
-1. mode=unordered
 1. order=ascending
 1. suppresserrors = true
-1. ordermethod = sortkey

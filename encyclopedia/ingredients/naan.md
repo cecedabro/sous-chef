@@ -8,7 +8,7 @@ Asian flatbread. [Wikipedia](https://en.wikipedia.org/wiki/Naan) · [Nederlands]
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -28,7 +28,7 @@ Bread, naan, retail (as-sold; same food).
 | Carbohydrate | 50.2 g |
 | Sugars | 3.1 g |
 | Fibre | 2.9 g |
-| Salt | below 0.9 g |
+| Salt | 0.9 g (calculated) |
 | Calcium | 187 mg |
 | Iron | 1.6 mg |
 | Magnesium | 21 mg |

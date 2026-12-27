@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Pachyrhizus erosus*. [Wikipedia](https://en.wikipedia.org/wiki/Pachyrhizus_erosus) · [Nederlands](https://nl.wikipedia.org/wiki/Yamboon) · [Wikidata Q517283](https://www.wikidata.org/wiki/Q517283)
+Latin: *Pachyrhizus erosus*. [Wikipedia](https://en.wikipedia.org/wiki/Pachyrhizus_erosus) · [Nederlands](https://nl.wikipedia.org/wiki/Yamboon) · [Wikidata Q517283](https://www.wikidata.org/wiki/Q517283)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 54.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -43,17 +44,17 @@ Yambean (jicama), raw (raw; same food).
 | Protein | 0.72 g |
 | Fat | 0.09 g |
 | Saturated fat | 0.021 g |
-| Carbohydrate | below 3.92 g |
+| Carbohydrate | 3.92 g (calculated) |
 | Sugars | 1.8 g |
 | Fibre | 4.9 g |
-| Salt | below 0.01 g |
+| Salt | 0.01 g (calculated) |
 | Calcium | 12 mg |
 | Iron | 0.6 mg |
 | Magnesium | 12 mg |
 | Potassium | 150 mg |
 | Zinc | 0.16 mg |
 | Selenium | 0.7 µg |
-| Vitamin A | below 2.2 µg |
+| Vitamin A | 2.2 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.02 mg |
 | Vitamin B2 (riboflavin) | 0.029 mg |
 | Vitamin B3 (niacin) | 0.2 mg |

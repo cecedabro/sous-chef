@@ -2,7 +2,7 @@
 
 No heat.
 
-Words we look for: mix, stir, combine, toss, incorporate, fold. Named in 3454 of 4239 recipes.
+Words we look for: mix, stir, combine, toss, incorporate, fold. Named in 3455 of 4239 recipes.
 
 ## Ingredients that get this most
 

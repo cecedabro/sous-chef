@@ -29,17 +29,17 @@ Crackers, matzo, plain (as-sold; the closest food in the table).
 | Protein | 10 g |
 | Fat | 1.4 g |
 | Saturated fat | 0.226 g |
-| Carbohydrate | below 80.7 g |
+| Carbohydrate | 80.7 g (calculated) |
 | Sugars | 0.29 g |
 | Fibre | 3 g |
-| Salt | below 0 g |
+| Salt | 0 g (calculated) |
 | Calcium | 13 mg |
 | Iron | 3.16 mg |
 | Magnesium | 25 mg |
 | Potassium | 112 mg |
 | Zinc | 0.68 mg |
 | Selenium | 36.9 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.387 mg |
 | Vitamin B2 (riboflavin) | 0.291 mg |
 | Vitamin B3 (niacin) | 3.892 mg |

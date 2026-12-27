@@ -12,7 +12,8 @@ decilitre: about 45.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -28,10 +29,10 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - **[crab](../ingredients/crab.md)**: 3 of our 88 recipes with breadcrumbs have it, 11.1 times as often as by chance
 - **[ricotta](../ingredients/ricotta.md)**: 6 of our 88 recipes with breadcrumbs have it, 10.0 times as often as by chance
 - **[currant](../ingredients/currant.md)**: 4 of our 88 recipes with breadcrumbs have it, 8.4 times as often as by chance
-- **[puff pastry](../ingredients/puff-pastry.md)**: 4 of our 88 recipes with breadcrumbs have it, 7.7 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 16 of our 88 recipes with breadcrumbs have it, 7.1 times as often as by chance
+- **[puff pastry](../ingredients/puff-pastry.md)**: 4 of our 88 recipes with breadcrumbs have it, 7.4 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 16 of our 88 recipes with breadcrumbs have it, 6.9 times as often as by chance
 - **[mixed herbs](../ingredients/mixed-herbs.md)**: 4 of our 88 recipes with breadcrumbs have it, 5.8 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 12 of our 88 recipes with breadcrumbs have it, 5.2 times as often as by chance
+- **[crème fraîche](../ingredients/creme-fraiche.md)**: 3 of our 88 recipes with breadcrumbs have it, 5.4 times as often as by chance
 - **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[caciocavallo](../ingredients/caciocavallo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes

@@ -14,7 +14,7 @@ Chanterelles grow across the northern hemisphere, mainly in forests. They grow i
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chanterelle), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Depending on the local climate, chanterelles are typically available from late summer through fall. In milder temperate climates, they can sometimes extend into the spring.
 

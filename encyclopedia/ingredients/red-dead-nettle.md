@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Lamium purpureum*. [Wikipedia](https://en.wikipedia.org/wiki/Lamium_purpureum) · [Nederlands](https://nl.wikipedia.org/wiki/Paarse_dovenetel) · [Wikidata Q157619](https://www.wikidata.org/wiki/Q157619)
+Latin: *Lamium purpureum*. [Wikipedia](https://en.wikipedia.org/wiki/Lamium_purpureum) · [Nederlands](https://nl.wikipedia.org/wiki/Paarse_dovenetel) · [Wikidata Q157619](https://www.wikidata.org/wiki/Q157619)
 
 ## In the wild
 

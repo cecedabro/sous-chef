@@ -34,17 +34,17 @@ Corn flour, masa, enriched, white (as-sold; same food).
 | Protein | 8.46 g |
 | Fat | 3.69 g |
 | Saturated fat | 0.532 g |
-| Carbohydrate | below 70.19 g |
+| Carbohydrate | 70.19 g (calculated) |
 | Sugars | 1.61 g |
 | Fibre | 6.4 g |
-| Salt | below 0.0125 g |
+| Salt | 0.0125 g (calculated) |
 | Calcium | 138 mg |
 | Iron | 8.5 mg |
 | Magnesium | 93 mg |
 | Potassium | 262 mg |
 | Zinc | 1.8 mg |
 | Selenium | 10.5 µg |
-| Vitamin A | below 0.5 µg |
+| Vitamin A | 0.5 µg (calculated) |
 | Vitamin B1 (thiamin) | 1.475 mg |
 | Vitamin B2 (riboflavin) | 0.805 mg |
 | Vitamin B3 (niacin) | 9.932 mg |

@@ -18,7 +18,8 @@ Bananenvla is een zuiveltoetje dat in Nederland commercieel verkrijgbaar is. Doo
 - 225 gram (magere) kwark
 - 3 bananen
 - het sap van een halve citroen
-- 2,5 dl vanillevla
+- 2
+- 5 dl vanillevla
 - basterdsuiker
 
 ## Procedure

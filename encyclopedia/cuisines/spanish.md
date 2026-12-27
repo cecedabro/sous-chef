@@ -11,7 +11,7 @@ Counted in our own 34 open recipes, so this shows what those cooks do, not a who
 
 ## Other ingredients that stand out
 
-- [red wine](../ingredients/red-wine.md): in 3 recipes, 7 times as often as in all recipes
+- [red wine](../ingredients/red-wine.md): in 3 recipes, 6 times as often as in all recipes
 - [cucumber](../ingredients/cucumber.md): in 3 recipes, 6 times as often as in all recipes
 - [olive oil](../ingredients/olive-oil.md): in 24 recipes, 5 times as often as in all recipes
 - [green bell pepper](../ingredients/green-bell-pepper.md): in 4 recipes, 4 times as often as in all recipes

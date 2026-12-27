@@ -12,7 +12,8 @@ piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -25,7 +26,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## Goes with
 
 - **[bacon](../ingredients/bacon.md)**: 3 of our 4 recipes with pearl onion have it, 31.8 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 4 recipes with pearl onion have it, 17.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 4 recipes with pearl onion have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[flour](../ingredients/flour.md)**: 3 of our 4 recipes with pearl onion have it, 3.8 times as often as by chance
 - **[mortadella](../ingredients/mortadella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
@@ -80,8 +81,8 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 ## Recipes (4)
 
-- [Raclette (gerecht)](../../catalogue/recipes/nl/raclette-gerecht.md)
 - [Coq au Vin II](../../catalogue/recipes/c/coq-au-vin-ii.md)
+- [Raclette (gerecht)](../../catalogue/recipes/nl/raclette-gerecht.md)
 - [Boeuf Bourguignon](../../catalogue/recipes/nl/boeuf-bourguignon.md)
 - [Jachtschotel](../../catalogue/recipes/nl/jachtschotel.md)
 

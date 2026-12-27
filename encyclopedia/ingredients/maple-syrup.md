@@ -12,7 +12,8 @@ decilitre: about 132 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -20,7 +21,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[almond](../ingredients/almond.md)**: 3 of our 28 recipes with maple syrup have it, 8.0 times as often as by chance
 - **[banana](../ingredients/banana.md)**: 3 of our 28 recipes with maple syrup have it, 7.0 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 6 of our 28 recipes with maple syrup have it, 6.4 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 28 recipes with maple syrup have it, 4.4 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 28 recipes with maple syrup have it, 4.2 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 28 recipes with maple syrup have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[baking powder](../ingredients/baking-powder.md)**: 5 of our 28 recipes with maple syrup have it, 3.3 times as often as by chance
 - **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 28 recipes with maple syrup have it, 2.6 times as often as by chance

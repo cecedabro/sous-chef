@@ -12,7 +12,8 @@ decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -52,6 +53,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 When selecting fresh corn, look for green husks with no browning, sliminess, or mold. The silk will have some browning at the top, but it should not be excessive or decaying. The kernels should be plump and juicy. Avoid husked corn if you can. The corn can be stored for a few days in the fridge, but its sweetness will decrease as you let it sit, and it's best fresh. Frozen and canned sweetcorn is also available.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Corn), CC BY-SA 4.0.
+
+## In season in the Netherlands
+
+summer. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
 
 ## Cuisines that use it most
 

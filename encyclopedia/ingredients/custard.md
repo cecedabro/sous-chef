@@ -8,7 +8,7 @@ Variety of culinary preparations based on a cooked mixture of milk or cream and 
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -38,7 +38,7 @@ Custard, egg (as-sold; same food).
 | Carbohydrate | 10.9 g |
 | Sugars | 10.9 g |
 | Fibre | 0 g |
-| Salt | below 0.1825 g |
+| Salt | 0.1825 g (calculated) |
 | Calcium | 130 mg |
 | Iron | 0.37 mg |
 | Magnesium | 13 mg |

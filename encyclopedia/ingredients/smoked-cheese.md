@@ -12,7 +12,7 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -30,7 +30,7 @@ Cheese, processed, smoked (as-sold; the closest food in the table).
 | Saturated fat | 15.1 g |
 | Carbohydrate | 0.2 g |
 | Sugars | 0.2 g |
-| Salt | below 3.175 g |
+| Salt | 3.175 g (calculated) |
 | Calcium | 680 mg |
 | Iron | 0.3 mg |
 | Magnesium | 27 mg |

@@ -8,7 +8,8 @@ Species of Phaeophyceae. Latin: *Himanthalia elongata*. [Wikipedia](https://en.w
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -20,17 +21,17 @@ Seaweed, wakame, raw (raw; borrowed from seaweed).
 | Protein | 3.03 g |
 | Fat | 0.64 g |
 | Saturated fat | 0.13 g |
-| Carbohydrate | below 8.64 g |
+| Carbohydrate | 8.64 g (calculated) |
 | Sugars | 0.65 g |
 | Fibre | 0.5 g |
-| Salt | below 2.18 g |
+| Salt | 2.18 g (calculated) |
 | Calcium | 150 mg |
 | Iron | 2.18 mg |
 | Magnesium | 107 mg |
 | Potassium | 50 mg |
 | Zinc | 0.38 mg |
 | Selenium | 0.7 µg |
-| Vitamin A | below 36 µg |
+| Vitamin A | 36 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.06 mg |
 | Vitamin B2 (riboflavin) | 0.23 mg |
 | Vitamin B3 (niacin) | 1.6 mg |

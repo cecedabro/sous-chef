@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Allium fistulosum*. [Wikipedia](https://en.wikipedia.org/wiki/Allium_fistulosum) · [Nederlands](https://nl.wikipedia.org/wiki/Grof_bieslook) · [Wikidata Q27938](https://www.wikidata.org/wiki/Q27938)
+Latin: *Allium fistulosum*. [Wikipedia](https://en.wikipedia.org/wiki/Allium_fistulosum) · [Nederlands](https://nl.wikipedia.org/wiki/Grof_bieslook) · [Wikidata Q27938](https://www.wikidata.org/wiki/Q27938)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -24,10 +25,10 @@ Onions, welsh, raw (raw; same food).
 | Protein | 1.9 g |
 | Fat | 0.4 g |
 | Saturated fat | 0.067 g |
-| Carbohydrate | below 4.1 g |
+| Carbohydrate | 4.1 g (calculated) |
 | Sugars | 2.18 g |
 | Fibre | 2.4 g |
-| Salt | below 0.0425 g |
+| Salt | 0.0425 g (calculated) |
 | Calcium | 18 mg |
 | Iron | 1.22 mg |
 | Magnesium | 23 mg |

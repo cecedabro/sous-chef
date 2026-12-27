@@ -8,7 +8,8 @@ Fermented condiment. [Wikipedia](https://en.wikipedia.org/wiki/Shrimp_paste) · 
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -18,12 +19,12 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 - **[lemongrass](../ingredients/lemongrass.md)**: 6 of our 16 recipes with shrimp paste have it, 93.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
 - **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 16 recipes with shrimp paste have it, 28.4 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 4 of our 16 recipes with shrimp paste have it, 15.8 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 16 recipes with shrimp paste have it, 15.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[shallot](../ingredients/shallot.md)**: 4 of our 16 recipes with shrimp paste have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[ginger](../ingredients/ginger.md)**: 5 of our 16 recipes with shrimp paste have it, 7.0 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 3 of our 16 recipes with shrimp paste have it, 11.9 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 4 of our 16 recipes with shrimp paste have it, 5.7 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 16 recipes with shrimp paste have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[rice](../ingredients/rice.md)**: 3 of our 16 recipes with shrimp paste have it, 4.4 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 3 of our 16 recipes with shrimp paste have it, 4.5 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 4 of our 16 recipes with shrimp paste have it, 4.4 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 16 recipes with shrimp paste have it, 2.8 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 3 of our 16 recipes with shrimp paste have it, 2.3 times as often as by chance
@@ -43,8 +44,6 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 ## In threes
 
 - [ginger](../ingredients/ginger.md) + [lemongrass](../ingredients/lemongrass.md) + [shrimp paste](../ingredients/shrimp-paste.md): 4 recipes
-- [coriander seed](../ingredients/coriander-seed.md) + [ginger](../ingredients/ginger.md) + [shrimp paste](../ingredients/shrimp-paste.md): 3 recipes
-- [leek](../ingredients/leek.md) + [shrimp paste](../ingredients/shrimp-paste.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 3 recipes
 - [red chili pepper](../ingredients/red-chili-pepper.md) + [shallot](../ingredients/shallot.md) + [shrimp paste](../ingredients/shrimp-paste.md): 3 recipes
 
 ## In spice mixes and flavour bases

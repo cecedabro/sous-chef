@@ -8,7 +8,8 @@ Species of edible alga. Latin: *Palmaria palmata*. [Wikipedia](https://en.wikipe
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Choosing and keeping
 
@@ -16,7 +17,7 @@ The majority of dulse harvest is dried for sale, where it is available as whole-
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Dulse), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 As a seasonal and local product, fresh dulse is only available in regions where it grows and is harvested—the harvesting is done from summer through fall.
 

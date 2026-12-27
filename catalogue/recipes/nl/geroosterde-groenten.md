@@ -19,7 +19,8 @@ Geroosterde groenten is een gerecht uit een combi-magnetron met aardappelen en d
 - 3 eetlepels olijfolie of andere plantaardige olie
 - 2 uien, grof gesneden
 - 2-3 tenen knoflook, in plakjes
-- 3-4 aardappelen, 10 minuten voorgekookt met wat zout
+- 3-4 aardappelen
+- 10 minuten voorgekookt met wat zout
 - peper
 - zout
 - verse oregano, tijm en/of rozemarijn

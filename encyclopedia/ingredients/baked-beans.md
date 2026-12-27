@@ -32,7 +32,7 @@ Baked beans, canned in tomato sauce (tinned; same food).
 | Carbohydrate | 15 g |
 | Sugars | 4.8 g |
 | Fibre | 4.9 g |
-| Salt | below 0.6525 g |
+| Salt | 0.6525 g (calculated) |
 | Calcium | 42 mg |
 | Iron | 1.42 mg |
 | Magnesium | 30 mg |

@@ -6,7 +6,7 @@ revision: 428746
 license: "CC BY-SA 4.0"
 category: "Fruit dessert recipes"
 servings: "3-4"
-time: "40 minutes + 1 nacht weken"
+time: "40 minutes + 8 hours weken"
 quality: "A"
 ---
 

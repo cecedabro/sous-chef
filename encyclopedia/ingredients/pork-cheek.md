@@ -4,7 +4,8 @@
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -24,7 +25,7 @@ Pork, lean, average, raw (raw; borrowed from pork).
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 0.1425 g |
+| Salt | 0.1425 g (calculated) |
 | Calcium | 6 mg |
 | Iron | 0.75 mg |
 | Magnesium | 25 mg |

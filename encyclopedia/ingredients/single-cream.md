@@ -12,7 +12,8 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -43,7 +44,7 @@ Cream, fresh, single (raw; same food).
 | Carbohydrate | 2.2 g |
 | Sugars | 2.2 g |
 | Fibre | 0 g |
-| Salt | below 0.0725 g |
+| Salt | 0.0725 g (calculated) |
 | Calcium | 89 mg |
 | Iron | trace |
 | Magnesium | 8 mg |

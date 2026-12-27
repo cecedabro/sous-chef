@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Piper cubeba*. [Wikipedia](https://en.wikipedia.org/wiki/Piper_cubeba) · [Nederlands](https://nl.wikipedia.org/wiki/Piper_cubeba) · [Wikidata Q161927](https://www.wikidata.org/wiki/Q161927)
+Latin: *Piper cubeba*. [Wikipedia](https://en.wikipedia.org/wiki/Piper_cubeba) · [Nederlands](https://nl.wikipedia.org/wiki/Piper_cubeba) · [Wikidata Q161927](https://www.wikidata.org/wiki/Q161927)
 
 ## In spice mixes and flavour bases
 

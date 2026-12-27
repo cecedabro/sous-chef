@@ -9,7 +9,6 @@ Food powder. [Wikipedia](https://en.wikipedia.org/wiki/Custard_powder) · [Wikid
 ## Goes with
 
 - **[milk](../ingredients/milk.md)**: 3 of our 4 recipes with custard powder have it, 6.7 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 4 of our 4 recipes with custard powder have it, 5.1 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[sponge cake](../ingredients/sponge-cake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
@@ -37,7 +36,7 @@ Custard powder (as-sold; same food).
 | Saturated fat | 0.1 g |
 | Carbohydrate | 92 g |
 | Sugars | trace |
-| Salt | below 0.945 g |
+| Salt | 0.945 g (calculated) |
 | Calcium | 2 mg |
 | Iron | 0.1 mg |
 | Magnesium | 2 mg |

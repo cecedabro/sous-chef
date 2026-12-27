@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Prunus insititia*. [Wikipedia](https://en.wikipedia.org/wiki/Damson) · [Wikidata Q10878191](https://www.wikidata.org/wiki/Q10878191)
+Latin: *Prunus insititia*. [Wikipedia](https://en.wikipedia.org/wiki/Damson) · [Wikidata Q10878191](https://www.wikidata.org/wiki/Q10878191)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ piece: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -26,7 +27,7 @@ Damsons, flesh and skin, raw (raw; same food).
 | Saturated fat | trace |
 | Carbohydrate | 9.6 g |
 | Sugars | 9.6 g |
-| Salt | below 0.005 g |
+| Salt | 0.005 g (calculated) |
 | Calcium | 24 mg |
 | Iron | 0.4 mg |
 | Magnesium | 11 mg |

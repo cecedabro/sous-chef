@@ -30,3 +30,7 @@ Arretjes cake (of Arretjenofcake) is een machtige chocoladetaart gemaakt van voo
 1. Voeg om en om de margarine en de biscuitkruimels bij het mengsel in de kom, meng met de mixer.
 1. Doe het ontstane mengsel in met boter besmeerde springvormen, hetzij twee van 20 cm doorsnede, hetzij één van 30 cm doorsnede. Druk aan met een lepel.
 1. Zet de springvorm(en) in de diepvries voor minstens twee uur. Voor het serveren eerst weer wat laten opwarmen.
+
+## Warnings
+
+- Let op: dit gerecht bevat rauwe eieren en kan dus mogelijk een bron zijn van salmonella. Dit is vooral een risico voor kwetsbare groepen zoals kinderen tot vijf jaar, ouderen, zieken en zwangere vrouwen.

@@ -8,7 +8,8 @@ Salt-cured pork, usually prepared from pork belly, or, more rarely, fatback.. [W
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -18,7 +19,7 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 ## Goes with
 
 - **[clam](../ingredients/clam.md)**: 3 of our 5 recipes with salt pork have it, 363.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[potato](../ingredients/potato.md)**: 3 of our 5 recipes with salt pork have it, 8.8 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 3 of our 5 recipes with salt pork have it, 8.9 times as often as by chance
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[turnip greens](../ingredients/turnip-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[white bean](../ingredients/white-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -46,17 +47,17 @@ Pork, cured, salt pork, raw (raw; same food).
 | Protein | 5.05 g |
 | Fat | 80.5 g |
 | Saturated fat | 29.38 g |
-| Carbohydrate | below 0 g |
+| Carbohydrate | 0 g (calculated) |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 6.71 g |
+| Salt | 6.71 g (calculated) |
 | Calcium | 6 mg |
 | Iron | 0.44 mg |
 | Magnesium | 7 mg |
 | Potassium | 66 mg |
 | Zinc | 0.9 mg |
 | Selenium | 5.8 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.215 mg |
 | Vitamin B2 (riboflavin) | 0.061 mg |
 | Vitamin B3 (niacin) | 1.62 mg |

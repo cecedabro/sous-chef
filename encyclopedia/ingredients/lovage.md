@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Levisticum officinale*. [Wikipedia](https://en.wikipedia.org/wiki/Lovage) · [Nederlands](https://nl.wikipedia.org/wiki/Lavas) · [Wikidata Q27615](https://www.wikidata.org/wiki/Q27615)
+Latin: *Levisticum officinale*. [Wikipedia](https://en.wikipedia.org/wiki/Lovage) · [Nederlands](https://nl.wikipedia.org/wiki/Lavas) · [Wikidata Q27615](https://www.wikidata.org/wiki/Q27615)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 

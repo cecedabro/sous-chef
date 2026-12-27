@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Chamaenerion angustifolium*. [Wikipedia](https://en.wikipedia.org/wiki/Chamaenerion_angustifolium) · [Nederlands](https://nl.wikipedia.org/wiki/Wilgenroosje) · [Wikidata Q160104](https://www.wikidata.org/wiki/Q160104)
+Latin: *Chamaenerion angustifolium*. [Wikipedia](https://en.wikipedia.org/wiki/Chamaenerion_angustifolium) · [Nederlands](https://nl.wikipedia.org/wiki/Wilgenroosje) · [Wikidata Q160104](https://www.wikidata.org/wiki/Q160104)
 
 ## What it weighs
 
@@ -22,7 +22,7 @@ When foraging for fireweed stems, look for red and tender shoots, and snap or cu
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fireweed), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Fireweed is a seasonal plant and foraged from spring to summer.
 
@@ -37,9 +37,9 @@ Fireweed, leaves, raw (raw; same food).
 | Energy | 103 kcal |
 | Protein | 4.71 g |
 | Fat | 2.75 g |
-| Carbohydrate | below 8.62 g |
+| Carbohydrate | 8.62 g (calculated) |
 | Fibre | 10.6 g |
-| Salt | below 0.085 g |
+| Salt | 0.085 g (calculated) |
 | Calcium | 429 mg |
 | Iron | 2.4 mg |
 | Magnesium | 156 mg |

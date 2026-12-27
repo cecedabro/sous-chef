@@ -8,7 +8,8 @@ Spice made from ground mustard seeds. [Wikipedia](https://en.wikipedia.org/wiki/
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -24,14 +25,13 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[oregano](../ingredients/oregano.md)**: 5 of our 31 recipes with mustard powder have it, 5.6 times as often as by chance
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 3 of our 31 recipes with mustard powder have it, 5.1 times as often as by chance
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 31 recipes with mustard powder have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 31 recipes with mustard powder have it, 4.6 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 5 of our 31 recipes with mustard powder have it, 4.6 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 31 recipes with mustard powder have it, 4.4 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 7 of our 31 recipes with mustard powder have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[thyme](../ingredients/thyme.md)**: 5 of our 31 recipes with mustard powder have it, 4.0 times as often as by chance
 - **[ham](../ingredients/ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[vinegar](../ingredients/vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 - **[salt pork](../ingredients/salt-pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
@@ -62,7 +62,7 @@ Mustard powder (as-sold; same food).
 | Fat | 28.7 g |
 | Saturated fat | 1.5 g |
 | Carbohydrate | 20.7 g |
-| Salt | below 0.0125 g |
+| Salt | 0.0125 g (calculated) |
 | Calcium | 330 mg |
 | Iron | 9.5 mg |
 | Magnesium | 260 mg |
@@ -78,12 +78,12 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 ## Recipes (31)
 
 - [German Style Sweet Mustard (Senf)](../../catalogue/recipes/g/german-style-sweet-mustard-senf.md)
-- [Mayonaise](../../catalogue/recipes/nl/mayonaise.md)
 - [Pickled Green Mango (Aavakaaya)](../../catalogue/recipes/p/pickled-green-mango-aavakaaya.md)
 - [Barbecue Chicken Rub](../../catalogue/recipes/b/barbecue-chicken-rub.md)
 - [Fresh Tomato Galette](../../catalogue/recipes/f/fresh-tomato-galette.md)
 - [Boston Baked Beans](../../catalogue/recipes/b/boston-baked-beans.md)
 - [Dry Rub](../../catalogue/recipes/d/dry-rub.md)
+- [Mayonaise](../../catalogue/recipes/nl/mayonaise.md)
 - [Homemade Ketchup](../../catalogue/recipes/h/homemade-ketchup.md)
 
 ---

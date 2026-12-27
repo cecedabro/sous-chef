@@ -12,7 +12,8 @@ decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -24,7 +25,7 @@ Like blueberries, bilberries should be stored in the fridge for the short-term (
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bilberry), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Bilberries have a fairly short season limited to the summer months in the northern hemisphere.
 

@@ -4,7 +4,7 @@
 
 ## What it is
 
-Fruit. [Wikipedia](https://en.wikipedia.org/wiki/Gooseberry) · [Wikidata Q17638951](https://www.wikidata.org/wiki/Q17638951)
+[Wikipedia](https://en.wikipedia.org/wiki/Gooseberry) · [Wikidata Q17638951](https://www.wikidata.org/wiki/Q17638951)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Choosing and keeping
 
@@ -22,7 +23,11 @@ Gooseberries store well and will stay fresh in the refrigerator for about 1–2 
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Gooseberry), CC BY-SA 4.0.
 
-## Season
+## In season in the Netherlands
+
+summer. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
+
+## What the cookbook says about the season
 
 Like many Northern Hemisphere berries, gooseberries are summer fruit, with the season starting in May and running through July.
 

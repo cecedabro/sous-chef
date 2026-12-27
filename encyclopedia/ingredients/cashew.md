@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Anacardium occidentale*. [Wikipedia](https://en.wikipedia.org/wiki/Cashew) · [Nederlands](https://nl.wikipedia.org/wiki/Kasjoeboom) · [Wikidata Q34007](https://www.wikidata.org/wiki/Q34007)
+Latin: *Anacardium occidentale*. [Wikipedia](https://en.wikipedia.org/wiki/Cashew) · [Nederlands](https://nl.wikipedia.org/wiki/Kasjoeboom) · [Wikidata Q34007](https://www.wikidata.org/wiki/Q34007)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -81,17 +82,17 @@ Nuts, cashew nuts, raw (raw; same food).
 | Protein | 18.22 g |
 | Fat | 43.85 g |
 | Saturated fat | 7.783 g |
-| Carbohydrate | below 26.89 g |
+| Carbohydrate | 26.89 g (calculated) |
 | Sugars | 5.91 g |
 | Fibre | 3.3 g |
-| Salt | below 0.03 g |
+| Salt | 0.03 g (calculated) |
 | Calcium | 37 mg |
 | Iron | 6.68 mg |
 | Magnesium | 292 mg |
 | Potassium | 660 mg |
 | Zinc | 5.78 mg |
 | Selenium | 19.9 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.423 mg |
 | Vitamin B2 (riboflavin) | 0.058 mg |
 | Vitamin B3 (niacin) | 1.062 mg |

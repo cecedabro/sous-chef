@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Crataegus monogyna*. [Wikipedia](https://en.wikipedia.org/wiki/Crataegus_monogyna) · [Nederlands](https://nl.wikipedia.org/wiki/Eenstijlige_meidoorn) · [Wikidata Q161511](https://www.wikidata.org/wiki/Q161511)
+Latin: *Crataegus monogyna*. [Wikipedia](https://en.wikipedia.org/wiki/Crataegus_monogyna) · [Nederlands](https://nl.wikipedia.org/wiki/Eenstijlige_meidoorn) · [Wikidata Q161511](https://www.wikidata.org/wiki/Q161511)
 
 ## In the wild
 

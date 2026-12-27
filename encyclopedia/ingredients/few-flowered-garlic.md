@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Allium paradoxum*. [Wikipedia](https://en.wikipedia.org/wiki/Allium_paradoxum) · [Nederlands](https://nl.wikipedia.org/wiki/Armbloemig_look) · [Wikidata Q163312](https://www.wikidata.org/wiki/Q163312)
+Latin: *Allium paradoxum*. [Wikipedia](https://en.wikipedia.org/wiki/Allium_paradoxum) · [Nederlands](https://nl.wikipedia.org/wiki/Armbloemig_look) · [Wikidata Q163312](https://www.wikidata.org/wiki/Q163312)
 
 ## In the wild
 

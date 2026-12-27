@@ -8,7 +8,8 @@ Food. [Wikipedia](https://en.wikipedia.org/wiki/Yeast_extract) · [Nederlands](h
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -44,7 +45,7 @@ Yeast extract (as-sold; same food).
 | Carbohydrate | 3.5 g |
 | Sugars | 1.6 g |
 | Fibre | 0 g |
-| Salt | below 10.75 g |
+| Salt | 10.75 g (calculated) |
 | Calcium | 70 mg |
 | Iron | 2.9 mg |
 | Magnesium | 160 mg |

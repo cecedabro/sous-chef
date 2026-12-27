@@ -24,17 +24,17 @@ Mushrooms, maitake, raw (raw; same food).
 | Protein | 1.94 g |
 | Fat | 0.19 g |
 | Saturated fat | 0.03 g |
-| Carbohydrate | below 4.27 g |
+| Carbohydrate | 4.27 g (calculated) |
 | Sugars | 2.07 g |
 | Fibre | 2.7 g |
-| Salt | below 0.0025 g |
+| Salt | 0.0025 g (calculated) |
 | Calcium | 1 mg |
 | Iron | 0.3 mg |
 | Magnesium | 10 mg |
 | Potassium | 204 mg |
 | Zinc | 0.75 mg |
 | Selenium | 2.2 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.146 mg |
 | Vitamin B2 (riboflavin) | 0.242 mg |
 | Vitamin B3 (niacin) | 6.585 mg |

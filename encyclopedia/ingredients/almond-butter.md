@@ -12,7 +12,8 @@ decilitre: about 108.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -43,17 +44,17 @@ Nuts, almond butter, plain, without salt added (as-sold; same food).
 | Protein | 20.96 g |
 | Fat | 55.5 g |
 | Saturated fat | 4.152 g |
-| Carbohydrate | below 8.52 g |
+| Carbohydrate | 8.52 g (calculated) |
 | Sugars | 4.43 g |
 | Fibre | 10.3 g |
-| Salt | below 0.0175 g |
+| Salt | 0.0175 g (calculated) |
 | Calcium | 347 mg |
 | Iron | 3.49 mg |
 | Magnesium | 279 mg |
 | Potassium | 748 mg |
 | Zinc | 3.29 mg |
 | Selenium | 2.4 µg |
-| Vitamin A | below 0.2 µg |
+| Vitamin A | 0.2 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.041 mg |
 | Vitamin B2 (riboflavin) | 0.939 mg |
 | Vitamin B3 (niacin) | 3.155 mg |

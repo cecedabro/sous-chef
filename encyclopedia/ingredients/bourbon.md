@@ -33,10 +33,10 @@ Alcoholic beverage, distilled, whiskey, 86 proof (as-sold; same food).
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | below 0.1 g |
+| Carbohydrate | 0.1 g (calculated) |
 | Sugars | 0.1 g |
 | Fibre | 0 g |
-| Salt | below 0 g |
+| Salt | 0 g (calculated) |
 | Calcium | 0 mg |
 | Iron | 0.02 mg |
 | Magnesium | 0 mg |

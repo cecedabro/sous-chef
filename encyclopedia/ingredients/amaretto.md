@@ -8,7 +8,8 @@ Italian almond liqueur. [Wikipedia](https://en.wikipedia.org/wiki/Amaretto) · [
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -63,8 +64,9 @@ Almond liqueur (as-sold; same food).
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food P540100. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
+- [Yoghurttaart met kersen](../../catalogue/recipes/nl/yoghurttaart-met-kersen.md)
 - [Schwarzwälder Kirschtorte (Black Forest Cake) II](../../catalogue/recipes/s/schwarzwalder-kirschtorte-black-forest-cake-ii.md)
 
 ---

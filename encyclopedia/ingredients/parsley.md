@@ -12,22 +12,23 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 347 recipes with parsley have it, 12.2 times as often as by chance
-- **[berbere](../ingredients/berbere.md)**: 17 of our 347 recipes with parsley have it, 9.4 times as often as by chance
-- **[bulgur](../ingredients/bulgur.md)**: 6 of our 347 recipes with parsley have it, 9.2 times as often as by chance
-- **[injera](../ingredients/injera.md)**: 4 of our 347 recipes with parsley have it, 8.1 times as often as by chance
-- **[kalamata olive](../ingredients/kalamata-olive.md)**: 3 of our 347 recipes with parsley have it, 7.3 times as often as by chance
-- **[celery seed](../ingredients/celery-seed.md)**: 5 of our 347 recipes with parsley have it, 5.6 times as often as by chance
-- **[scallop](../ingredients/scallop.md)**: 4 of our 347 recipes with parsley have it, 5.4 times as often as by chance
-- **[marjoram](../ingredients/marjoram.md)**: 11 of our 347 recipes with parsley have it, 5.2 times as often as by chance
-- **[lamb](../ingredients/lamb.md)**: 8 of our 347 recipes with parsley have it, 4.9 times as often as by chance
-- **[chives](../ingredients/chives.md)**: 12 of our 347 recipes with parsley have it, 4.9 times as often as by chance
-- **[feta](../ingredients/feta.md)**: 8 of our 347 recipes with parsley have it, 4.7 times as often as by chance
-- **[chervil](../ingredients/chervil.md)**: 3 of our 347 recipes with parsley have it, 4.6 times as often as by chance
+- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 348 recipes with parsley have it, 12.2 times as often as by chance
+- **[berbere](../ingredients/berbere.md)**: 17 of our 348 recipes with parsley have it, 9.4 times as often as by chance
+- **[bulgur](../ingredients/bulgur.md)**: 6 of our 348 recipes with parsley have it, 9.1 times as often as by chance
+- **[injera](../ingredients/injera.md)**: 4 of our 348 recipes with parsley have it, 8.1 times as often as by chance
+- **[kalamata olive](../ingredients/kalamata-olive.md)**: 3 of our 348 recipes with parsley have it, 7.3 times as often as by chance
+- **[celery seed](../ingredients/celery-seed.md)**: 5 of our 348 recipes with parsley have it, 5.5 times as often as by chance
+- **[scallop](../ingredients/scallop.md)**: 4 of our 348 recipes with parsley have it, 5.4 times as often as by chance
+- **[marjoram](../ingredients/marjoram.md)**: 11 of our 348 recipes with parsley have it, 5.2 times as often as by chance
+- **[lamb](../ingredients/lamb.md)**: 8 of our 348 recipes with parsley have it, 4.9 times as often as by chance
+- **[chives](../ingredients/chives.md)**: 12 of our 348 recipes with parsley have it, 4.9 times as often as by chance
+- **[long grain rice](../ingredients/long-grain-rice.md)**: 8 of our 348 recipes with parsley have it, 4.6 times as often as by chance
+- **[feta](../ingredients/feta.md)**: 8 of our 348 recipes with parsley have it, 4.6 times as often as by chance
 - **[caciocavallo](../ingredients/caciocavallo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[cuttlefish](../ingredients/cuttlefish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -75,7 +76,7 @@ Parsley, fresh (raw; same food).
 | Carbohydrate | 4.1 g |
 | Sugars | 0.85 g |
 | Fibre | 4.3 g |
-| Salt | below 0.1288 g |
+| Salt | 0.1288 g (calculated) |
 | Calcium | 138 mg |
 | Iron | 6.2 mg |
 | Magnesium | 50 mg |
@@ -106,7 +107,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/parsley](https://www.britannica.com/plant/parsley) · [GBIF 7828157](https://www.gbif.org/species/7828157) · [NCBI taxonomy 4043](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4043) · [World Flora Online wfo-0000745326](https://www.worldfloraonline.org/taxon/wfo-0000745326)
 
-## Recipes (347)
+## Recipes (348)
 
 - [Chicken Broth II](../../catalogue/recipes/c/chicken-broth-ii.md)
 - [Fried Potato Wedges](../../catalogue/recipes/f/fried-potato-wedges.md)

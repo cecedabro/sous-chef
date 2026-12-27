@@ -8,7 +8,8 @@ Italian dry-cured ham. [Wikipedia](https://en.wikipedia.org/wiki/Prosciutto) · 
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 

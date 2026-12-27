@@ -12,12 +12,12 @@ Preserved, sweetened cherry. [Wikipedia](https://en.wikipedia.org/wiki/Maraschin
 
 ## Goes with
 
-- **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 13 recipes with maraschino cherry have it, 7.9 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 13 recipes with maraschino cherry have it, 7.5 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 13 recipes with maraschino cherry have it, 7.5 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 3 of our 13 recipes with maraschino cherry have it, 4.3 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 3 of our 13 recipes with maraschino cherry have it, 2.0 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 5 of our 13 recipes with maraschino cherry have it, 2.0 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 3 of our 13 recipes with maraschino cherry have it, 2.1 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 5 of our 13 recipes with maraschino cherry have it, 2.0 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 5 of our 13 recipes with maraschino cherry have it, 2.0 times as often as by chance
 - **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[orange](../ingredients/orange.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
@@ -51,17 +51,17 @@ Maraschino cherries, canned, drained (tinned; same food).
 | Protein | 0.22 g |
 | Fat | 0.21 g |
 | Saturated fat | 0.039 g |
-| Carbohydrate | below 38.77 g |
+| Carbohydrate | 38.77 g (calculated) |
 | Sugars | 38.77 g |
 | Fibre | 3.2 g |
-| Salt | below 0.01 g |
+| Salt | 0.01 g (calculated) |
 | Calcium | 54 mg |
 | Iron | 0.43 mg |
 | Magnesium | 4 mg |
 | Potassium | 21 mg |
 | Zinc | 0.26 mg |
 | Selenium | 0.2 µg |
-| Vitamin A | below 4.5 µg |
+| Vitamin A | 4.5 µg (calculated) |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |
 | Vitamin B3 (niacin) | 0.004 mg |

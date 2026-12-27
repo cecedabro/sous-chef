@@ -8,7 +8,8 @@ Starchy tropical root vegetable. [Wikipedia](https://en.wikipedia.org/wiki/Cocoy
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -29,7 +30,7 @@ Tannia, raw (raw; same food).
 | Fat | 0.4 g |
 | Carbohydrate | 24.5 g |
 | Sugars | 0.2 g |
-| Salt | below 0.01 g |
+| Salt | 0.01 g (calculated) |
 | Calcium | 14 mg |
 | Iron | 0.6 mg |
 | Magnesium | 22 mg |

@@ -12,13 +12,14 @@ decilitre: about 67.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[milk](../ingredients/milk.md)**: 3 of our 10 recipes with potato flour have it, 2.7 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 5 of our 10 recipes with potato flour have it, 2.5 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 4 of our 10 recipes with potato flour have it, 2.0 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 5 of our 10 recipes with potato flour have it, 2.6 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 4 of our 10 recipes with potato flour have it, 2.1 times as often as by chance
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[tapioca starch](../ingredients/tapioca-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[rice flour](../ingredients/rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes

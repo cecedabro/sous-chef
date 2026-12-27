@@ -10,7 +10,7 @@ Source: [Mixed spice](../../catalogue/mixes/mixed-spice.md). A script picked the
 - [Homemade Baharat](../mixes/h-homemade-baharat.md): shares cinnamon, allspice, cardamom, cloves, nutmeg, coriander seed
 - [Speculaaskruiden](../mixes/nl-speculaaskruiden.md): shares cinnamon, allspice, cardamom, cloves, nutmeg, coriander seed
 - [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md): shares cinnamon, allspice, cloves, nutmeg
-- [Quatre épices](../mixes/w-quatre-epices.md): shares cinnamon, ginger, allspice, cloves, nutmeg
+- [Niter kibbeh](../mixes/nl-niter-kibbeh.md): shares cinnamon, ginger, cardamom, cloves, nutmeg
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

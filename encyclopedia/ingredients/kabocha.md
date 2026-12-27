@@ -23,17 +23,17 @@ Squash, winter, all varieties, raw (raw; the closest food in the table).
 | Protein | 0.95 g |
 | Fat | 0.13 g |
 | Saturated fat | 0.027 g |
-| Carbohydrate | below 7.09 g |
+| Carbohydrate | 7.09 g (calculated) |
 | Sugars | 2.2 g |
 | Fibre | 1.5 g |
-| Salt | below 0.01 g |
+| Salt | 0.01 g (calculated) |
 | Calcium | 28 mg |
 | Iron | 0.58 mg |
 | Magnesium | 14 mg |
 | Potassium | 350 mg |
 | Zinc | 0.21 mg |
 | Selenium | 0.4 µg |
-| Vitamin A | below 136.7 µg |
+| Vitamin A | 136.7 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.03 mg |
 | Vitamin B2 (riboflavin) | 0.062 mg |
 | Vitamin B3 (niacin) | 0.5 mg |

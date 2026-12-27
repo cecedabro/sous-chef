@@ -4,7 +4,7 @@
 
 ## What it is
 
-Fruit. Latin: *Vaccinium sect. Cyanococcus*. [Wikipedia](https://en.wikipedia.org/wiki/Blueberry) · [Wikidata Q13178](https://www.wikidata.org/wiki/Q13178)
+Latin: *Vaccinium sect. Cyanococcus*. [Wikipedia](https://en.wikipedia.org/wiki/Blueberry) · [Wikidata Q13178](https://www.wikidata.org/wiki/Q13178)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 62.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -38,7 +39,7 @@ Blueberries must be ripe when purchased, as they do not continue to ripen after 
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Blueberry), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Blueberries become available halfway through spring, with a peak in the summer. The North American blueberry harvest (responsible for most of the world's supply) runs from mid-April through early October, with peak harvest from mid-May to August. Fresh blueberries are available for nearly eight months of the year from producers across the United States and Canada, and they are typically available frozen throughout the year.
 

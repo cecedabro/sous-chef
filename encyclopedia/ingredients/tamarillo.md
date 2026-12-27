@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Solanum betaceum*. [Wikipedia](https://en.wikipedia.org/wiki/Tamarillo) · [Nederlands](https://nl.wikipedia.org/wiki/Tamarillo) · [Wikidata Q379747](https://www.wikidata.org/wiki/Q379747)
+Latin: *Solanum betaceum*. [Wikipedia](https://en.wikipedia.org/wiki/Tamarillo) · [Nederlands](https://nl.wikipedia.org/wiki/Tamarillo) · [Wikidata Q379747](https://www.wikidata.org/wiki/Q379747)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Choosing and keeping
 
@@ -28,7 +29,7 @@ Tamarillos, flesh and seeds (as-sold; same food).
 | Saturated fat | 0.1 g |
 | Carbohydrate | 4.7 g |
 | Sugars | 4.7 g |
-| Salt | below 0.0025 g |
+| Salt | 0.0025 g (calculated) |
 | Calcium | 10 mg |
 | Iron | 0.8 mg |
 | Magnesium | 19 mg |

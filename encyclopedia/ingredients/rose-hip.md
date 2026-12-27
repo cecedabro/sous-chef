@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Rosa canina*. [Wikipedia](https://en.wikipedia.org/wiki/Rosa_canina) · [Nederlands](https://nl.wikipedia.org/wiki/Hondsroos) · [Wikidata Q146066](https://www.wikidata.org/wiki/Q146066)
+Latin: *Rosa canina*. [Wikipedia](https://en.wikipedia.org/wiki/Rosa_canina) · [Nederlands](https://nl.wikipedia.org/wiki/Hondsroos) · [Wikidata Q146066](https://www.wikidata.org/wiki/Q146066)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## In the wild
 

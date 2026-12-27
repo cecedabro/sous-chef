@@ -12,7 +12,7 @@ decilitre: about 16.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -45,7 +45,7 @@ Noodles, egg, dried, raw (dried; same food).
 | Saturated fat | 0.31 g |
 | Carbohydrate | 72.6 g |
 | Sugars | 1.7 g |
-| Salt | below 1.25 g |
+| Salt | 1.25 g (calculated) |
 | Calcium | 73 mg |
 | Iron | 2.65 mg |
 | Magnesium | 49 mg |

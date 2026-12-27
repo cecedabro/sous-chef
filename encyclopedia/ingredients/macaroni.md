@@ -12,7 +12,8 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -21,7 +22,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 ## Goes with
 
-- **[cheese](../ingredients/cheese.md)**: 5 of our 13 recipes with macaroni have it, 14.7 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 5 of our 13 recipes with macaroni have it, 17.2 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 13 recipes with macaroni have it, 6.2 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 6 of our 13 recipes with macaroni have it, 4.1 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 3 of our 13 recipes with macaroni have it, 2.6 times as often as by chance
@@ -46,10 +47,10 @@ Pasta, dry, unenriched (dried; same food).
 | Protein | 13.04 g |
 | Fat | 1.51 g |
 | Saturated fat | 0.277 g |
-| Carbohydrate | below 71.47 g |
+| Carbohydrate | 71.47 g (calculated) |
 | Sugars | 2.67 g |
 | Fibre | 3.2 g |
-| Salt | below 0.015 g |
+| Salt | 0.015 g (calculated) |
 | Calcium | 21 mg |
 | Iron | 1.3 mg |
 | Magnesium | 53 mg |
@@ -78,9 +79,9 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 - [Stovetop Mac n' Cheese](../../catalogue/recipes/s/stovetop-mac-n-cheese.md)
 - [Traditional Tuna Casserole](../../catalogue/recipes/t/traditional-tuna-casserole.md)
 - [Macaroni and Cheese II](../../catalogue/recipes/m/macaroni-and-cheese-ii.md)
-- [Macaronisoep](../../catalogue/recipes/nl/macaronisoep.md)
 - [Adult Macaroni and Cheese](../../catalogue/recipes/a/adult-macaroni-and-cheese.md)
 - [Älplermagronen](../../catalogue/recipes/nl/alplermagronen.md)
+- [Macaronisoep](../../catalogue/recipes/nl/macaronisoep.md)
 - [Minestronesoep](../../catalogue/recipes/nl/minestronesoep.md)
 - [Chicken Sopas](../../catalogue/recipes/c/chicken-sopas.md)
 

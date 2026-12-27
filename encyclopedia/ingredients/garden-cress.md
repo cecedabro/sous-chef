@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Lepidium sativum*. [Wikipedia](https://en.wikipedia.org/wiki/Garden_cress) · [Nederlands](https://nl.wikipedia.org/wiki/Tuinkers) · [Wikidata Q27033](https://www.wikidata.org/wiki/Q27033)
+Latin: *Lepidium sativum*. [Wikipedia](https://en.wikipedia.org/wiki/Garden_cress) · [Nederlands](https://nl.wikipedia.org/wiki/Tuinkers) · [Wikidata Q27033](https://www.wikidata.org/wiki/Q27033)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 21.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 

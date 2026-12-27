@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Monodora myristica*. [Wikipedia](https://en.wikipedia.org/wiki/Monodora_myristica) · [Wikidata Q6901558](https://www.wikidata.org/wiki/Q6901558)
+Latin: *Monodora myristica*. [Wikipedia](https://en.wikipedia.org/wiki/Monodora_myristica) · [Wikidata Q6901558](https://www.wikidata.org/wiki/Q6901558)
 
 ## Nutrition per 100 g
 

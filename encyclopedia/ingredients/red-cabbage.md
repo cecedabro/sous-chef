@@ -12,7 +12,8 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -73,8 +74,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Food Coloring from Cabbage](../../catalogue/recipes/f/food-coloring-from-cabbage.md)
 - [Rodekool-gehakttaart](../../catalogue/recipes/nl/rodekool-gehakttaart.md)
 - [Gestoofde rode kool](../../catalogue/recipes/nl/gestoofde-rode-kool.md)
-- [Śląsko Modro Kapusta (Red Cabbage with Onion and Bacon)](../../catalogue/recipes/s/slasko-modro-kapusta-red-cabbage-with-onion-and-bacon.md)
 - [Vegetarische rodekoolstamppot](../../catalogue/recipes/nl/vegetarische-rodekoolstamppot.md)
+- [Śląsko Modro Kapusta (Red Cabbage with Onion and Bacon)](../../catalogue/recipes/s/slasko-modro-kapusta-red-cabbage-with-onion-and-bacon.md)
 - [Coleslaw II](../../catalogue/recipes/c/coleslaw-ii.md)
 - [Rodekoolsalade](../../catalogue/recipes/nl/rodekoolsalade.md)
 

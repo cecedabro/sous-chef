@@ -12,7 +12,8 @@ decilitre: about 50.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -24,10 +25,10 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[hazelnut](../ingredients/hazelnut.md)**: 4 of our 131 recipes with powdered sugar have it, 10.8 times as often as by chance
 - **[jam](../ingredients/jam.md)**: 7 of our 131 recipes with powdered sugar have it, 8.7 times as often as by chance
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: 15 of our 131 recipes with powdered sugar have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 13 of our 131 recipes with powdered sugar have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 13 of our 131 recipes with powdered sugar have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[maraschino cherry](../ingredients/maraschino-cherry.md)**: 3 of our 131 recipes with powdered sugar have it, 7.5 times as often as by chance
 - **[rum](../ingredients/rum.md)**: 5 of our 131 recipes with powdered sugar have it, 7.4 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 16 of our 131 recipes with powdered sugar have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[caster sugar](../ingredients/caster-sugar.md)**: 16 of our 131 recipes with powdered sugar have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[custard powder](../ingredients/custard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
@@ -59,17 +60,17 @@ Sugars, powdered (as-sold; same food).
 | Protein | 0 g |
 | Fat | 0 g |
 | Saturated fat | 0 g |
-| Carbohydrate | below 99.77 g |
+| Carbohydrate | 99.77 g (calculated) |
 | Sugars | 97.81 g |
 | Fibre | 0 g |
-| Salt | below 0.005 g |
+| Salt | 0.005 g (calculated) |
 | Calcium | 1 mg |
 | Iron | 0.06 mg |
 | Magnesium | 0 mg |
 | Potassium | 2 mg |
 | Zinc | 0.01 mg |
 | Selenium | 0.6 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0.019 mg |
 | Vitamin B3 (niacin) | 0 mg |

@@ -21,7 +21,7 @@ Pears, dried (as-sold; same food).
 | Fat | 0.5 g |
 | Carbohydrate | 52.4 g |
 | Sugars | 52.4 g |
-| Salt | below 0.0375 g |
+| Salt | 0.0375 g (calculated) |
 | Calcium | 55 mg |
 | Iron | 1 mg |
 | Magnesium | 35 mg |

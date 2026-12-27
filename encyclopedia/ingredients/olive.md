@@ -8,7 +8,8 @@ Fruit of the olive tree. [Wikipedia](https://en.wikipedia.org/wiki/Olive) · [Wi
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -20,12 +21,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[capers](../ingredients/capers.md)**: 4 of our 14 recipes with olive have it, 43.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[basil](../ingredients/basil.md)**: 4 of our 14 recipes with olive have it, 10.8 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 4 of our 14 recipes with olive have it, 9.9 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 5 of our 14 recipes with olive have it, 4.1 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 14 recipes with olive have it, 3.3 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 3 of our 14 recipes with olive have it, 3.2 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 4 of our 13 recipes with olive have it, 48.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[oregano](../ingredients/oregano.md)**: 4 of our 13 recipes with olive have it, 10.7 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 3 of our 13 recipes with olive have it, 8.7 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 5 of our 13 recipes with olive have it, 4.4 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 3 of our 13 recipes with olive have it, 3.4 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with olive have it, 3.1 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[cumin](../ingredients/cumin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[caper berry](../ingredients/caper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -87,16 +88,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_12926](http://aims.fao.org/aos/agrovoc/c_12926) · [Britannica plant/olive-fruit](https://www.britannica.com/plant/olive-fruit)
 
-## Recipes (14)
+## Recipes (13)
 
 - [Turkey and Bacon Salad](../../catalogue/recipes/t/turkey-and-bacon-salad.md)
 - [Couscous met bloemkool](../../catalogue/recipes/nl/couscous-met-bloemkool.md)
 - [Arjoli (Maltese Herbed Bread Dip)](../../catalogue/recipes/a/arjoli-maltese-herbed-bread-dip.md)
 - [Gemarineerde olijven](../../catalogue/recipes/nl/gemarineerde-olijven.md)
-- [Rolitos (Gibraltarian Beef Rolls)](../../catalogue/recipes/r/rolitos-gibraltarian-beef-rolls.md)
-- [Eolische salade](../../catalogue/recipes/nl/eolische-salade.md)
 - [Griekse salade](../../catalogue/recipes/nl/griekse-salade.md)
-- [Pasta met parmaham](../../catalogue/recipes/nl/pasta-met-parmaham.md)
+- [Rolitos (Gibraltarian Beef Rolls)](../../catalogue/recipes/r/rolitos-gibraltarian-beef-rolls.md)
+- [Burrito](../../catalogue/recipes/nl/burrito.md)
+- [Eolische salade](../../catalogue/recipes/nl/eolische-salade.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

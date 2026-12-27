@@ -6,7 +6,7 @@ revision: 428655
 license: "CC BY-SA 4.0"
 category: "Soup recipes"
 servings: "4"
-time: "1 nacht peulvruchten weken + 40 minutes soep bereiden"
+time: "8 hours peulvruchten weken + 40 minutes soep bereiden"
 quality: "A"
 ---
 

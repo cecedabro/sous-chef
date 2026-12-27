@@ -8,7 +8,8 @@ Wine produced by fermentation of uncoloured grape juice without skin contact. [W
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -29,10 +30,10 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[linguine](../ingredients/linguine.md)**: 3 of our 79 recipes with white wine have it, 20.1 times as often as by chance
 - **[scallop](../ingredients/scallop.md)**: 3 of our 79 recipes with white wine have it, 17.9 times as often as by chance
 - **[shallot](../ingredients/shallot.md)**: 14 of our 79 recipes with white wine have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[crème fraîche](../ingredients/creme-fraiche.md)**: 4 of our 79 recipes with white wine have it, 7.7 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 10 of our 79 recipes with white wine have it, 5.5 times as often as by chance
+- **[crème fraîche](../ingredients/creme-fraiche.md)**: 4 of our 79 recipes with white wine have it, 7.9 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 9 of our 79 recipes with white wine have it, 5.0 times as often as by chance
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 7 of our 79 recipes with white wine have it, 4.6 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 9 of our 79 recipes with white wine have it, 4.5 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 9 of our 79 recipes with white wine have it, 4.4 times as often as by chance
 - **[cream](../ingredients/cream.md)**: 7 of our 79 recipes with white wine have it, 4.4 times as often as by chance
 - **[pasta](../ingredients/pasta.md)**: 3 of our 79 recipes with white wine have it, 4.2 times as often as by chance
 - **[lemon](../ingredients/lemon.md)**: 13 of our 79 recipes with white wine have it, 4.2 times as often as by chance

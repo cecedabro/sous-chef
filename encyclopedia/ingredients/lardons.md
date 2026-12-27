@@ -8,7 +8,8 @@ Small cube of pork fat. [Wikipedia](https://en.wikipedia.org/wiki/Lardon) · [Wi
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -57,8 +58,8 @@ Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-tabl
 ## Recipes (7)
 
 - [Stamppot rauwe andijvie](../../catalogue/recipes/nl/stamppot-rauwe-andijvie.md)
-- [Bruine bonen met rijst](../../catalogue/recipes/nl/bruine-bonen-met-rijst.md)
 - [Hete bliksem](../../catalogue/recipes/nl/hete-bliksem.md)
+- [Bruine bonen met rijst](../../catalogue/recipes/nl/bruine-bonen-met-rijst.md)
 - [Witlofsoep](../../catalogue/recipes/nl/witlofsoep.md)
 - [Doperwtjessalade met kapucijners](../../catalogue/recipes/nl/doperwtjessalade-met-kapucijners.md)
 - [Italiaanse boerenschotel](../../catalogue/recipes/nl/italiaanse-boerenschotel.md)

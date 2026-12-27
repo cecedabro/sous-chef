@@ -1,0 +1,25 @@
+# Words that point to an allergen, for the text of a recipe. Used by engine/allergens.py when the database is built.
+# Too many on purpose: such a dish is not proposed to somebody with that allergy. Finding none is never proof of "free from".
+# English: whole words, also with s. The Dutch ones are in dutch-kitchen.yaml, because they count inside a word too ("roomboter").
+english:
+  gluten: [flour, bread, breadcrumb, crumb, pasta, spaghetti, macaroni, noodle, lasagna, lasagne, couscous, bulgur, semolina, wheat, rye, barley, oat, oatmeal, malt, spelt, seitan, dough, pastry, tortilla, bun, baguette, toast, crouton, cracker, biscuit, cookie, gingersnap, cake, roux, beer, panko, phyllo, filo, pita, naan]
+  milk: [milk, buttermilk, butter, cream, crème, creme, cheese, yogurt, yoghurt, ghee, whey, parmesan, mozzarella, cheddar, feta, ricotta, mascarpone, custard, chantilly, chocolate]
+  egg: [egg, yolk, mayonnaise, meringue, omelet, omelette, custard]
+  fish: [fish, salmon, tuna, cod, anchovy, anchovie, sardine, mackerel, herring, trout, haddock, halibut, worcestershire, hondashi, dashi, bonito]
+  crustacean: [shrimp, prawn, crab, lobster, crayfish, langoustine, scampi]
+  mollusc: [mussel, oyster, clam, scallop, squid, octopus, calamari, snail]
+  peanut: [peanut, groundnut, satay]
+  nut: [nut, almond, walnut, hazelnut, cashew, pistachio, pecan, macadamia, marzipan, praline, nutella, pesto]
+  soy: [soy, soya, soybean, tofu, tempeh, miso, edamame, tamari, teriyaki, hoisin, natto]
+  celery: [celery, celeriac]
+  mustard: [mustard]
+  sesame: [sesame, tahini, tahina, hummus]
+  sulphite: [wine, sherry, raisin, sultana, vinegar]
+  lupin: [lupin]
+# These are taken out first, because they have such a word in them and not the food.
+not in english: [coconut milk, coconut cream, coconut butter, cream of coconut, almond butter, peanut butter, cocoa butter, almond milk, soy milk, oat milk, rice milk, nut milk, butter bean, butter lettuce, cream of tartar, rice flour, corn flour, almond flour, chickpea flour, gram flour, coconut flour, potato flour, tapioca flour,
+  cassava flour, corn tortilla, rice noodle, nut-sized, walnut-sized, egg-sized, size of an egg, size of a walnut, size of an almond, cake pan, cake tin, bread machine, bread knife, pastry brush, pastry bag, pastry cutter, pastry blender, biscuit cutter, cookie sheet, cookie cutter, fish slice, egg timer, dough hook]
+# ... but these say something themselves.
+still: {peanut butter: peanut, almond butter: nut, almond milk: nut, almond flour: nut, soy milk: soy, nut milk: nut, oat milk: gluten}
+not in dutch: [kokosmelk, kokosroom, kokosboter, cacaoboter, boterboon, boterbonen, botersla, nootmuskaat, muskaatnoot, kokosnoot, kokosnoten, maïsmeel, maismeel, rijstmeel, rijstebloem, rijstbloem, maïzena, aardappelmeel, bloemkool, zonnebloem, saffloerbloem, goudsbloem, vlierbloem, oranjebloesem, tomatenpasta, currypasta, kerriepasta,
+  koekenpan, koekepan, taartvorm, cakevorm, broodmes, broodvorm, broodbakmachine, broodrooster, thee-ei, eierwekker, eierklopper, deegroller, deeghaak, deegkwast, deegkrabber, botervloot, notenkraker, vlaams, sperziebonen, bakkerij]

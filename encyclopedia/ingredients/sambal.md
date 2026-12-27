@@ -8,7 +8,8 @@ Condiment. [Wikipedia](https://en.wikipedia.org/wiki/Sambal) · [Nederlands](htt
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+- vegetarian: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -18,16 +19,16 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 - **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 17 of our 31 recipes with sambal have it, 83.0 times as often as by chance
 - **[peanut butter](../ingredients/peanut-butter.md)**: 5 of our 31 recipes with sambal have it, 13.7 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 8 of our 31 recipes with sambal have it, 13.5 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 8 of our 31 recipes with sambal have it, 13.7 times as often as by chance
 - **[ground ginger](../ingredients/ground-ginger.md)**: 6 of our 31 recipes with sambal have it, 11.6 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 4 of our 31 recipes with sambal have it, 8.2 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: 3 of our 31 recipes with sambal have it, 6.8 times as often as by chance
 - **[shallot](../ingredients/shallot.md)**: 4 of our 31 recipes with sambal have it, 6.8 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 4 of our 31 recipes with sambal have it, 4.9 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 3 of our 31 recipes with sambal have it, 6.1 times as often as by chance
 - **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 31 recipes with sambal have it, 4.4 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 6 of our 31 recipes with sambal have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 31 recipes with sambal have it, 4.2 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 3 of our 31 recipes with sambal have it, 4.3 times as often as by chance
 - **[vinegar](../ingredients/vinegar.md)**: 3 of our 31 recipes with sambal have it, 3.9 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 4 of our 31 recipes with sambal have it, 3.7 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 4 of our 31 recipes with sambal have it, 3.3 times as often as by chance
 - **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
@@ -44,11 +45,11 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 ## In threes
 
 - [curry powder](../ingredients/curry-powder.md) + [sambal](../ingredients/sambal.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 5 recipes
-- [ginger](../ingredients/ginger.md) + [sambal](../ingredients/sambal.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 5 recipes
 - [coriander seed](../ingredients/coriander-seed.md) + [sambal](../ingredients/sambal.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 4 recipes
-- [bell pepper](../ingredients/bell-pepper.md) + [sambal](../ingredients/sambal.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 3 recipes
-- [coriander seed](../ingredients/coriander-seed.md) + [ginger](../ingredients/ginger.md) + [sambal](../ingredients/sambal.md): 3 recipes
 - [cumin](../ingredients/cumin.md) + [sambal](../ingredients/sambal.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 3 recipes
+- [ginger](../ingredients/ginger.md) + [sambal](../ingredients/sambal.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 3 recipes
+- [ground ginger](../ingredients/ground-ginger.md) + [sambal](../ingredients/sambal.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 3 recipes
+- [peanut butter](../ingredients/peanut-butter.md) + [sambal](../ingredients/sambal.md) + [sweet soy sauce](../ingredients/sweet-soy-sauce.md): 3 recipes
 
 ## Cuisines that use it most
 

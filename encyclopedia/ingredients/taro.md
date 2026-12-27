@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Colocasia esculenta*. [Wikipedia](https://en.wikipedia.org/wiki/Taro) · [Nederlands](https://nl.wikipedia.org/wiki/Taro) · [Wikidata Q227997](https://www.wikidata.org/wiki/Q227997)
+Latin: *Colocasia esculenta*. [Wikipedia](https://en.wikipedia.org/wiki/Taro) · [Nederlands](https://nl.wikipedia.org/wiki/Taro) · [Wikidata Q227997](https://www.wikidata.org/wiki/Q227997)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre sliced: about 44 g ([USDA FoodData Central, SR Legacy 2018](../../data
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 

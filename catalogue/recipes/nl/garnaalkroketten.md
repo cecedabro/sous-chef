@@ -6,7 +6,7 @@ revision: 426801
 license: "CC BY-SA 4.0"
 category: "Snack recipes"
 servings: "24 kroketten"
-time: "± 30 minutes voorbereiding.nacht in koelkast,± 30 minutes kroketten rollen"
+time: "± 30 minutes voorbereiding.8 hours in koelkast,± 30 minutes kroketten rollen"
 quality: "A"
 ---
 

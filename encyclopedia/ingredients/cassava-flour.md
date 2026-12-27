@@ -8,7 +8,8 @@ Food ingredient from cassava root. [Wikidata Q10261845](https://www.wikidata.org
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Cuisines that use it most
 
@@ -27,7 +28,7 @@ Flour, gari (cassava flour) (as-sold; the closest food in the table).
 | Carbohydrate | 95.1 g |
 | Sugars | trace |
 | Fibre | 4.6 g |
-| Salt | below 0.01 g |
+| Salt | 0.01 g (calculated) |
 | Calcium | 41 mg |
 | Iron | 2.02 mg |
 | Magnesium | 42 mg |

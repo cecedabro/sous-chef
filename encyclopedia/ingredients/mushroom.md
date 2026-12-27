@@ -12,7 +12,8 @@ decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../da
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -28,18 +29,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[shiitake](../ingredients/shiitake.md)**: 3 of our 98 recipes with mushroom have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[wine](../ingredients/wine.md)**: 3 of our 98 recipes with mushroom have it, 11.8 times as often as by chance
-- **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 98 recipes with mushroom have it, 10.0 times as often as by chance
-- **[broccoli](../ingredients/broccoli.md)**: 5 of our 98 recipes with mushroom have it, 9.4 times as often as by chance
-- **[bean sprout](../ingredients/bean-sprout.md)**: 6 of our 98 recipes with mushroom have it, 8.9 times as often as by chance
-- **[cooking spray](../ingredients/cooking-spray.md)**: 3 of our 98 recipes with mushroom have it, 8.1 times as often as by chance
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 4 of our 98 recipes with mushroom have it, 6.2 times as often as by chance
-- **[ham](../ingredients/ham.md)**: 6 of our 98 recipes with mushroom have it, 6.2 times as often as by chance
-- **[white wine](../ingredients/white-wine.md)**: 10 of our 98 recipes with mushroom have it, 5.5 times as often as by chance
-- **[white onion](../ingredients/white-onion.md)**: 3 of our 98 recipes with mushroom have it, 5.2 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 8 of our 98 recipes with mushroom have it, 5.2 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 12 of our 98 recipes with mushroom have it, 4.7 times as often as by chance
+- **[shiitake](../ingredients/shiitake.md)**: 3 of our 96 recipes with mushroom have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[raw meat](../ingredients/raw-meat.md)**: 3 of our 96 recipes with mushroom have it, 16.6 times as often as by chance
+- **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 96 recipes with mushroom have it, 10.2 times as often as by chance
+- **[broccoli](../ingredients/broccoli.md)**: 5 of our 96 recipes with mushroom have it, 9.6 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 6 of our 96 recipes with mushroom have it, 9.1 times as often as by chance
+- **[cooking spray](../ingredients/cooking-spray.md)**: 3 of our 96 recipes with mushroom have it, 8.3 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 4 of our 96 recipes with mushroom have it, 6.3 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 6 of our 96 recipes with mushroom have it, 6.3 times as often as by chance
+- **[white onion](../ingredients/white-onion.md)**: 3 of our 96 recipes with mushroom have it, 5.3 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 8 of our 96 recipes with mushroom have it, 5.3 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 11 of our 96 recipes with mushroom have it, 5.1 times as often as by chance
+- **[white wine](../ingredients/white-wine.md)**: 9 of our 96 recipes with mushroom have it, 5.0 times as often as by chance
 - **[mushroom stock](../ingredients/mushroom-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[dried porcini](../ingredients/dried-porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -55,9 +56,9 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In threes
 
-- [mushroom](../ingredients/mushroom.md) + [parsley](../ingredients/parsley.md) + [thyme](../ingredients/thyme.md): 7 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [mushroom](../ingredients/mushroom.md) + [thyme](../ingredients/thyme.md): 6 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [mushroom](../ingredients/mushroom.md) + [parsley](../ingredients/parsley.md): 5 recipes
+- [mushroom](../ingredients/mushroom.md) + [parsley](../ingredients/parsley.md) + [thyme](../ingredients/thyme.md): 5 recipes
 - [basil](../ingredients/basil.md) + [mushroom](../ingredients/mushroom.md) + [oregano](../ingredients/oregano.md): 4 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [mushroom](../ingredients/mushroom.md): 4 recipes
 - [bean sprout](../ingredients/bean-sprout.md) + [carrot](../ingredients/carrot.md) + [mushroom](../ingredients/mushroom.md): 4 recipes
@@ -68,7 +69,7 @@ When purchasing wild mushrooms, you should be very confident in the expertise an
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mushroom), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Cultivated mushrooms are generally available all year. Fresh wild mushrooms, however, tend to be very seasonal and not available outside of designated seasons.
 
@@ -124,7 +125,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica science/mushroom](https://www.britannica.com/science/mushroom)
 
-## Recipes (98)
+## Recipes (96)
 
 - [Cream of Duck and Mushroom Soup](../../catalogue/recipes/c/cream-of-duck-and-mushroom-soup.md)
 - [Brown Rice Casserole](../../catalogue/recipes/b/brown-rice-casserole.md)

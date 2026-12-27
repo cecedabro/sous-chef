@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Vigna mungo*. [Wikipedia](https://en.wikipedia.org/wiki/Vigna_mungo) · [Wikidata Q369447](https://www.wikidata.org/wiki/Q369447)
+Latin: *Vigna mungo*. [Wikipedia](https://en.wikipedia.org/wiki/Vigna_mungo) · [Wikidata Q369447](https://www.wikidata.org/wiki/Q369447)
 
 ## What it weighs
 
@@ -12,15 +12,16 @@ decilitre: about 87.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[asafoetida](../ingredients/asafoetida.md)**: 3 of our 9 recipes with urad dal have it, 52.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
 - **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 9 recipes with urad dal have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 9 recipes with urad dal have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[rice](../ingredients/rice.md)**: 4 of our 9 recipes with urad dal have it, 10.5 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 4 of our 9 recipes with urad dal have it, 10.0 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 4 of our 9 recipes with urad dal have it, 10.6 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 4 of our 9 recipes with urad dal have it, 10.1 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 4 of our 9 recipes with urad dal have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[cumin](../ingredients/cumin.md)**: 3 of our 9 recipes with urad dal have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 9 recipes with urad dal have it, 3.7 times as often as by chance
@@ -51,9 +52,9 @@ Mungo beans, mature seeds, raw (raw; same food).
 | Protein | 25.21 g |
 | Fat | 1.64 g |
 | Saturated fat | 0.114 g |
-| Carbohydrate | below 40.69 g |
+| Carbohydrate | 40.69 g (calculated) |
 | Fibre | 18.3 g |
-| Salt | below 0.095 g |
+| Salt | 0.095 g (calculated) |
 | Calcium | 138 mg |
 | Iron | 7.57 mg |
 | Magnesium | 267 mg |

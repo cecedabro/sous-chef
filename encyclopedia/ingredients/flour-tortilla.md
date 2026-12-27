@@ -8,7 +8,8 @@ Type of soft, thin flatbread made from finely ground wheat flour. [Wikipedia](ht
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -30,7 +31,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 14 recipes with flour tortilla have it, 9.3 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 6 of our 14 recipes with flour tortilla have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 14 recipes with flour tortilla have it, 6.2 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 14 recipes with flour tortilla have it, 2.4 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 3 of our 14 recipes with flour tortilla have it, 2.5 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 4 of our 14 recipes with flour tortilla have it, 1.9 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 14 recipes with flour tortilla have it, 1.6 times as often as by chance
 - **[guacamole](../ingredients/guacamole.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes

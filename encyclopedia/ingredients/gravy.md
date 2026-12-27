@@ -8,7 +8,7 @@ Food sauce often made from the juices of meats. [Wikipedia](https://en.wikipedia
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -36,7 +36,7 @@ Gravy, unspecified type, dry (dried; same food).
 | Protein | 13 g |
 | Fat | 8 g |
 | Saturated fat | 2.86 g |
-| Salt | below 14.325 g |
+| Salt | 14.325 g (calculated) |
 | Calcium | 150 mg |
 | Iron | 1 mg |
 | Magnesium | 45 mg |

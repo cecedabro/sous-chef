@@ -8,7 +8,8 @@ Type of sauce. [Wikidata Q115618436](https://www.wikidata.org/wiki/Q115618436)
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -18,7 +19,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 
 - **[pepperoni](../ingredients/pepperoni.md)**: 3 of our 5 recipes with pizza sauce have it, 363.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
 - **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 5 recipes with pizza sauce have it, 59.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[parmesan](../ingredients/parmesan.md)**: 3 of our 5 recipes with pizza sauce have it, 23.6 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 3 of our 5 recipes with pizza sauce have it, 22.7 times as often as by chance
 - **[pizza base](../ingredients/pizza-base.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[pizza dough](../ingredients/pizza-dough.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[italian sausage](../ingredients/italian-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes

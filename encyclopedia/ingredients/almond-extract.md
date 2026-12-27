@@ -13,9 +13,9 @@ Culinary liquid made from almonds. [Wikidata Q104858254](https://www.wikidata.or
 ## Goes with
 
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 6 of our 12 recipes with almond extract have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[milk](../ingredients/milk.md)**: 7 of our 12 recipes with almond extract have it, 5.2 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 3 of our 12 recipes with almond extract have it, 4.7 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 9 of our 12 recipes with almond extract have it, 3.8 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 6 of our 12 recipes with almond extract have it, 4.5 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 8 of our 12 recipes with almond extract have it, 3.4 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 7 of our 12 recipes with almond extract have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
 - **[almond paste](../ingredients/almond-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

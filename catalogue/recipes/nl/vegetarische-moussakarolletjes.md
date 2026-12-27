@@ -35,12 +35,3 @@ quality: "A"
 1. Laat afkoelen. Schep een laagje tomatensaus in een ovenschaal.
 1. Leg op elke plak aubergine een flinke eetl. saus en een stuk mozzarella. Rol op en leg naast elkaar op de saus in de schaal.
 1. Rasp er evt. nog wat kaas over en bak 20 min. op 175*C.
-1. File:Rode plantuien (Allium cepa).jpg}Rode plantuien
-1. File:Garlic.JPG Knoflook
-1. File:Oregano_1.jpg Oregano
-1. File:Cinnamon_Variaties_-_Robin.jpg Kaneel
-1. File:2014_Dried_chilli_flakes.jpg Chilivlokken
-1. File:Laurier-spice.jpg Laurier
-1. File:Tomata en pot (Harker & Badia, Museu Valencià d'Etnologia).jpg Tomaten in blik
-1. File:Solanum_melongena_24_08_2012_(1).JPG Aubergine
-1. File:Mozzarella_di_bufala3.jpg Mozzarella

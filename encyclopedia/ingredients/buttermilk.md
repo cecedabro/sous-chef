@@ -12,7 +12,8 @@ decilitre: about 102 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Diet
 
-vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -31,7 +32,7 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 - **[baking soda](../ingredients/baking-soda.md)**: 24 of our 45 recipes with buttermilk have it, 17.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 3 of our 45 recipes with buttermilk have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[baking powder](../ingredients/baking-powder.md)**: 16 of our 45 recipes with buttermilk have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 45 recipes with buttermilk have it, 5.2 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 45 recipes with buttermilk have it, 5.0 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 13 of our 45 recipes with buttermilk have it, 4.5 times as often as by chance
 - **[ground ginger](../ingredients/ground-ginger.md)**: 3 of our 45 recipes with buttermilk have it, 4.0 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 32 of our 45 recipes with buttermilk have it, 3.6 times as often as by chance

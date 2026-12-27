@@ -12,7 +12,8 @@ decilitre: about 98 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 
 ## Diet
 
-vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -30,8 +31,8 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 - **[mascarpone](../ingredients/mascarpone.md)**: 5 of our 65 recipes with cream cheese have it, 14.8 times as often as by chance
 - **[pecan](../ingredients/pecan.md)**: 5 of our 65 recipes with cream cheese have it, 12.1 times as often as by chance
+- **[chocolate](../ingredients/chocolate.md)**: 5 of our 65 recipes with cream cheese have it, 11.2 times as often as by chance
 - **[sage](../ingredients/sage.md)**: 3 of our 65 recipes with cream cheese have it, 10.9 times as often as by chance
-- **[chocolate](../ingredients/chocolate.md)**: 5 of our 65 recipes with cream cheese have it, 9.9 times as often as by chance
 - **[ricotta](../ingredients/ricotta.md)**: 4 of our 65 recipes with cream cheese have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 65 recipes with cream cheese have it, 8.2 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 11 of our 65 recipes with cream cheese have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)

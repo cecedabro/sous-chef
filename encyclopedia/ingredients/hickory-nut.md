@@ -20,9 +20,9 @@ Nuts, hickorynuts, dried (raw; same food).
 | Protein | 12.72 g |
 | Fat | 64.37 g |
 | Saturated fat | 7.038 g |
-| Carbohydrate | below 11.85 g |
+| Carbohydrate | 11.85 g (calculated) |
 | Fibre | 6.4 g |
-| Salt | below 0.0025 g |
+| Salt | 0.0025 g (calculated) |
 | Calcium | 61 mg |
 | Iron | 2.12 mg |
 | Magnesium | 173 mg |

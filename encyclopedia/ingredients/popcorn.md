@@ -8,7 +8,8 @@ Variety of corn kernel which expands and puffs up on heating. [Wikipedia](https:
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -38,7 +39,7 @@ Popcorn, salted, retail (as-sold; same food).
 | Carbohydrate | 59.3 g |
 | Sugars | 0.6 g |
 | Fibre | 9.3 g |
-| Salt | below 1.825 g |
+| Salt | 1.825 g (calculated) |
 | Vitamin B12 | 0 µg |
 | Vitamin C | 0 mg |
 | Vitamin D | 0 µg |

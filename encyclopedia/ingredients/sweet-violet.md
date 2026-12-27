@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Viola odorata*. [Wikipedia](https://en.wikipedia.org/wiki/Viola_odorata) · [Nederlands](https://nl.wikipedia.org/wiki/Maarts_viooltje) · [Wikidata Q108684](https://www.wikidata.org/wiki/Q108684)
+Latin: *Viola odorata*. [Wikipedia](https://en.wikipedia.org/wiki/Viola_odorata) · [Nederlands](https://nl.wikipedia.org/wiki/Maarts_viooltje) · [Wikidata Q108684](https://www.wikidata.org/wiki/Q108684)
 
 ## In the wild
 

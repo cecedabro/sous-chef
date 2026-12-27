@@ -8,7 +8,8 @@ Basic food ingredient, derived by grinding or mashing the whole grain of wheat. 
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -17,16 +18,16 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 ## Goes with
 
 - **[buttermilk](../ingredients/buttermilk.md)**: 3 of our 26 recipes with whole wheat flour have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[yeast](../ingredients/yeast.md)**: 3 of our 26 recipes with whole wheat flour have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[rolled oats](../ingredients/rolled-oats.md)**: 3 of our 26 recipes with whole wheat flour have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[yeast](../ingredients/yeast.md)**: 3 of our 26 recipes with whole wheat flour have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[baking powder](../ingredients/baking-powder.md)**: 9 of our 26 recipes with whole wheat flour have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[baking soda](../ingredients/baking-soda.md)**: 5 of our 26 recipes with whole wheat flour have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[milk](../ingredients/milk.md)**: 10 of our 26 recipes with whole wheat flour have it, 3.4 times as often as by chance
 - **[margarine](../ingredients/margarine.md)**: 3 of our 26 recipes with whole wheat flour have it, 3.2 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 26 recipes with whole wheat flour have it, 3.2 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 26 recipes with whole wheat flour have it, 2.3 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 8 of our 26 recipes with whole wheat flour have it, 1.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 26 recipes with whole wheat flour have it, 3.0 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 26 recipes with whole wheat flour have it, 2.4 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 8 of our 26 recipes with whole wheat flour have it, 1.6 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 8 of our 26 recipes with whole wheat flour have it, 1.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[wheat bran](../ingredients/wheat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes

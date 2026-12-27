@@ -4,7 +4,7 @@
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -36,9 +36,9 @@ Wonton wrappers (includes egg roll wrappers) (as-sold; same food).
 | Protein | 9.8 g |
 | Fat | 1.5 g |
 | Saturated fat | 0.263 g |
-| Carbohydrate | below 56.1 g |
+| Carbohydrate | 56.1 g (calculated) |
 | Fibre | 1.8 g |
-| Salt | below 1.43 g |
+| Salt | 1.43 g (calculated) |
 | Calcium | 47 mg |
 | Iron | 3.36 mg |
 | Magnesium | 20 mg |

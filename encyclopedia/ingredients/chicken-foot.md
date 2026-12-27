@@ -4,7 +4,8 @@
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -21,17 +22,17 @@ Chicken, feet, boiled (cooked; same food).
 | Protein | 19.4 g |
 | Fat | 14.6 g |
 | Saturated fat | 3.92 g |
-| Carbohydrate | below 0.2 g |
+| Carbohydrate | 0.2 g (calculated) |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 0.1675 g |
+| Salt | 0.1675 g (calculated) |
 | Calcium | 88 mg |
 | Iron | 0.91 mg |
 | Magnesium | 5 mg |
 | Potassium | 31 mg |
 | Zinc | 0.69 mg |
 | Selenium | 3.6 µg |
-| Vitamin A | below 30 µg |
+| Vitamin A | 30 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.06 mg |
 | Vitamin B2 (riboflavin) | 0.2 mg |
 | Vitamin B3 (niacin) | 0.4 mg |

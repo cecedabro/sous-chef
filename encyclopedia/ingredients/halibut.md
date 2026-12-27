@@ -8,7 +8,8 @@ Common name, for edible fishes. [Wikipedia](https://en.wikipedia.org/wiki/Halibu
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -40,7 +41,7 @@ Halibut, flesh only, raw (raw; same food).
 | Saturated fat | 0.3 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Salt | below 0.15 g |
+| Salt | 0.15 g (calculated) |
 | Calcium | 29 mg |
 | Iron | 0.5 mg |
 | Magnesium | 25 mg |

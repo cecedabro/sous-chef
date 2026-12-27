@@ -20,10 +20,10 @@ decilitre: about 14.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[almond](../ingredients/almond.md)**: 3 of our 29 recipes with saffron have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 4 of our 29 recipes with saffron have it, 7.1 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 6 of our 29 recipes with saffron have it, 6.4 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 7 of our 29 recipes with saffron have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[rice](../ingredients/rice.md)**: 7 of our 29 recipes with saffron have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[raisin](../ingredients/raisin.md)**: 4 of our 29 recipes with saffron have it, 5.5 times as often as by chance
 - **[chile powder](../ingredients/chile-powder.md)**: 3 of our 29 recipes with saffron have it, 5.3 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 29 recipes with saffron have it, 5.2 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 5 of our 29 recipes with saffron have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[khoya](../ingredients/khoya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

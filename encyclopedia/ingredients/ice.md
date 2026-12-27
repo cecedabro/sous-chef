@@ -8,32 +8,33 @@ Water frozen into the solid state. [Wikipedia](https://en.wikipedia.org/wiki/Ice
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[pork loin](../ingredients/pork-loin.md)**: 6 of our 50 recipes with ice have it, 28.3 times as often as by chance
-- **[instant coffee](../ingredients/instant-coffee.md)**: 3 of our 50 recipes with ice have it, 23.1 times as often as by chance
-- **[vodka](../ingredients/vodka.md)**: 3 of our 50 recipes with ice have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[rum](../ingredients/rum.md)**: 4 of our 50 recipes with ice have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 10 of our 50 recipes with ice have it, 10.5 times as often as by chance
-- **[strawberry](../ingredients/strawberry.md)**: 4 of our 50 recipes with ice have it, 10.3 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 16 of our 50 recipes with ice have it, 9.5 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 5 of our 50 recipes with ice have it, 6.5 times as often as by chance
-- **[lime juice](../ingredients/lime-juice.md)**: 5 of our 50 recipes with ice have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 50 recipes with ice have it, 5.2 times as often as by chance
-- **[dijon mustard](../ingredients/dijon-mustard.md)**: 3 of our 50 recipes with ice have it, 5.2 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 5 of our 50 recipes with ice have it, 4.5 times as often as by chance
-- **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
+- **[vodka](../ingredients/vodka.md)**: 5 of our 53 recipes with ice have it, 26.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[pork loin](../ingredients/pork-loin.md)**: 6 of our 53 recipes with ice have it, 26.7 times as often as by chance
+- **[instant coffee](../ingredients/instant-coffee.md)**: 3 of our 53 recipes with ice have it, 21.8 times as often as by chance
+- **[rum](../ingredients/rum.md)**: 4 of our 53 recipes with ice have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 10 of our 53 recipes with ice have it, 9.9 times as often as by chance
+- **[strawberry](../ingredients/strawberry.md)**: 4 of our 53 recipes with ice have it, 9.7 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 16 of our 53 recipes with ice have it, 8.9 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 7 of our 53 recipes with ice have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[banana](../ingredients/banana.md)**: 5 of our 53 recipes with ice have it, 6.2 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 53 recipes with ice have it, 4.9 times as often as by chance
+- **[dijon mustard](../ingredients/dijon-mustard.md)**: 3 of our 53 recipes with ice have it, 4.9 times as often as by chance
+- **[lime](../ingredients/lime.md)**: 3 of our 53 recipes with ice have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
 - **[bitters](../ingredients/bitters.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[sparkling water](../ingredients/sparkling-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[elderflower liqueur](../ingredients/elderflower-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[pisco](../ingredients/pisco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[gin](../ingredients/gin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[tequila](../ingredients/tequila.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[tequila](../ingredients/tequila.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[cachaça](../ingredients/cachaca.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[mezcal](../ingredients/mezcal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[absinthe](../ingredients/absinthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[scotch](../ingredients/scotch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 
@@ -54,7 +55,7 @@ Water, distilled (as-sold; same food).
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 0 g |
+| Salt | 0 g (calculated) |
 | Calcium | 0 mg |
 | Iron | 0 mg |
 | Magnesium | 0 mg |
@@ -79,7 +80,7 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 [Britannica science/ice](https://www.britannica.com/science/ice)
 
-## Recipes (50)
+## Recipes (53)
 
 - [Orgasme](../../catalogue/recipes/nl/orgasme.md)
 - [Mazagran (Algerian Iced Coffee)](../../catalogue/recipes/m/mazagran-algerian-iced-coffee.md)

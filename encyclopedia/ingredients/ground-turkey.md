@@ -8,7 +8,8 @@ Dark and light turkey meat along with fat processed together. [Wikipedia](https:
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -33,17 +34,17 @@ Turkey, Ground, raw (raw; same food).
 | Protein | 19.66 g |
 | Fat | 7.66 g |
 | Saturated fat | 2.024 g |
-| Carbohydrate | below 0 g |
+| Carbohydrate | 0 g (calculated) |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 0.145 g |
+| Salt | 0.145 g (calculated) |
 | Calcium | 19 mg |
 | Iron | 1.09 mg |
 | Magnesium | 23 mg |
 | Potassium | 237 mg |
 | Zinc | 2.35 mg |
 | Selenium | 21.9 µg |
-| Vitamin A | below 20 µg |
+| Vitamin A | 20 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.066 mg |
 | Vitamin B2 (riboflavin) | 0.156 mg |
 | Vitamin B3 (niacin) | 6.733 mg |

@@ -12,14 +12,15 @@ piece: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[white cabbage](../ingredients/white-cabbage.md)**: 3 of our 15 recipes with turnip have it, 53.0 times as often as by chance
 - **[leek](../ingredients/leek.md)**: 4 of our 15 recipes with turnip have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[carrot](../ingredients/carrot.md)**: 9 of our 15 recipes with turnip have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 15 recipes with turnip have it, 8.8 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 15 recipes with turnip have it, 8.6 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 6 of our 15 recipes with turnip have it, 5.9 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 3 of our 15 recipes with turnip have it, 2.4 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 5 of our 15 recipes with turnip have it, 2.2 times as often as by chance

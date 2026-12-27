@@ -8,7 +8,8 @@ Smoked food. [Wikipedia](https://en.wikipedia.org/wiki/Smoked_salmon) · [Wikida
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -25,10 +26,10 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 3 of our 7 recipes with smoked salmon have it, 2.2 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 3 of our 8 recipes with smoked salmon have it, 1.9 times as often as by chance
 - **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
-- **[dill](../ingredients/dill.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
+- **[dill](../ingredients/dill.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[bagel](../ingredients/bagel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[crème fraîche](../ingredients/creme-fraiche.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[capers](../ingredients/capers.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -83,10 +84,11 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (7)
+## Recipes (8)
 
 - [Portable Eggs Benedict](../../catalogue/recipes/p/portable-eggs-benedict.md)
 - [Manx Smoked Salmon](../../catalogue/recipes/m/manx-smoked-salmon.md)
+- [Asperges met zalm](../../catalogue/recipes/nl/asperges-met-zalm.md)
 - [Smoked Salmon Dip](../../catalogue/recipes/s/smoked-salmon-dip.md)
 - [Basic Omelet](../../catalogue/recipes/b/basic-omelet.md)
 - [Smoked Salmon Ravioli Filling](../../catalogue/recipes/s/smoked-salmon-ravioli-filling.md)

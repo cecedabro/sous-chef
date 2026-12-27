@@ -8,7 +8,7 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -17,7 +17,7 @@ vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/sourc
 
 ## Goes with
 
-- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 5 recipes with lasagna sheet have it, 22.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 5 recipes with lasagna sheet have it, 22.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 5 recipes with lasagna sheet have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[ricotta](../ingredients/ricotta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 1 of our own recipes
 - **[mozzarella](../ingredients/mozzarella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
@@ -46,10 +46,10 @@ Pasta, dry, unenriched (dried; same food).
 | Protein | 13.04 g |
 | Fat | 1.51 g |
 | Saturated fat | 0.277 g |
-| Carbohydrate | below 71.47 g |
+| Carbohydrate | 71.47 g (calculated) |
 | Sugars | 2.67 g |
 | Fibre | 3.2 g |
-| Salt | below 0.015 g |
+| Salt | 0.015 g (calculated) |
 | Calcium | 21 mg |
 | Iron | 1.3 mg |
 | Magnesium | 53 mg |

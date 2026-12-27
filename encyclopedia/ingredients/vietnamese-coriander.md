@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Persicaria odorata*. [Wikipedia](https://en.wikipedia.org/wiki/Persicaria_odorata) · [Wikidata Q2593236](https://www.wikidata.org/wiki/Q2593236)
+Latin: *Persicaria odorata*. [Wikipedia](https://en.wikipedia.org/wiki/Persicaria_odorata) · [Wikidata Q2593236](https://www.wikidata.org/wiki/Q2593236)
 
 ## Nutrition per 100 g
 

@@ -12,7 +12,8 @@ decilitre: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -26,7 +27,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[paprika](../ingredients/paprika.md)**: 6 of our 11 recipes with celery seed have it, 10.1 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 11 recipes with celery seed have it, 7.0 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 3 of our 11 recipes with celery seed have it, 6.7 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 5 of our 11 recipes with celery seed have it, 5.6 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 5 of our 11 recipes with celery seed have it, 5.5 times as often as by chance
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
 - **[dill seed](../ingredients/dill-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[green tomato](../ingredients/green-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -73,17 +74,17 @@ Spices, celery seed (as-sold; same food).
 | Protein | 18.07 g |
 | Fat | 25.27 g |
 | Saturated fat | 2.19 g |
-| Carbohydrate | below 29.55 g |
+| Carbohydrate | 29.55 g (calculated) |
 | Sugars | 0.67 g |
 | Fibre | 11.8 g |
-| Salt | below 0.4 g |
+| Salt | 0.4 g (calculated) |
 | Calcium | 1767 mg |
 | Iron | 44.9 mg |
 | Magnesium | 440 mg |
 | Potassium | 1400 mg |
 | Zinc | 6.93 mg |
 | Selenium | 12.1 µg |
-| Vitamin A | below 5.2 µg |
+| Vitamin A | 5.2 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.34 mg |
 | Vitamin B2 (riboflavin) | 0.29 mg |
 | Vitamin B3 (niacin) | 3.06 mg |

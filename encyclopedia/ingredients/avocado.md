@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant, use Q961769 for the fruit. Latin: *Persea americana*. [Wikipedia](https://en.wikipedia.org/wiki/Avocado) · [Nederlands](https://nl.wikipedia.org/wiki/Avocado) · [Wikidata Q37153](https://www.wikidata.org/wiki/Q37153)
+Latin: *Persea americana*. [Wikipedia](https://en.wikipedia.org/wiki/Avocado) · [Nederlands](https://nl.wikipedia.org/wiki/Avocado) · [Wikidata Q37153](https://www.wikidata.org/wiki/Q37153)
 
 ## What it weighs
 
@@ -12,20 +12,20 @@ piece large: about 220 g ([Norwegian Food Composition Table (Matvaretabellen) 20
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[salsa](../ingredients/salsa.md)**: 3 of our 24 recipes with avocado have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[lime juice](../ingredients/lime-juice.md)**: 7 of our 24 recipes with avocado have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[lime](../ingredients/lime.md)**: 4 of our 24 recipes with avocado have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[red onion](../ingredients/red-onion.md)**: 4 of our 24 recipes with avocado have it, 11.2 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 4 of our 24 recipes with avocado have it, 8.4 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 4 of our 24 recipes with avocado have it, 7.2 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 7 of our 24 recipes with avocado have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[rice](../ingredients/rice.md)**: 3 of our 24 recipes with avocado have it, 3.0 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 6 of our 24 recipes with avocado have it, 2.8 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 24 recipes with avocado have it, 1.7 times as often as by chance
+- **[salsa](../ingredients/salsa.md)**: 3 of our 23 recipes with avocado have it, 46.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[lime juice](../ingredients/lime-juice.md)**: 7 of our 23 recipes with avocado have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[lime](../ingredients/lime.md)**: 4 of our 23 recipes with avocado have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[red onion](../ingredients/red-onion.md)**: 4 of our 23 recipes with avocado have it, 11.7 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 23 recipes with avocado have it, 6.6 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 23 recipes with avocado have it, 5.6 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 7 of our 23 recipes with avocado have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[tomato](../ingredients/tomato.md)**: 6 of our 23 recipes with avocado have it, 3.0 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 23 recipes with avocado have it, 1.7 times as often as by chance
 - **[alfalfa](../ingredients/alfalfa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -52,7 +52,7 @@ Avocados only begin to ripen after picking. Depending on when you want to use it
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Avocado), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 The precise season for avocados depends highly on the cultivar, but nearly all varieties reach their peak season around spring. The Hass avocado is the only variety that is available all year.
 
@@ -60,7 +60,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Avocado), C
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 7 of 68 recipes
+- [mexican](../cuisines/mexican.md): in 6 of 68 recipes
 
 ## Nutrition per 100 g
 
@@ -107,7 +107,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 3034046](https://www.gbif.org/species/3034046) · [NCBI taxonomy 3435](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3435) · [World Flora Online wfo-0000465160](https://www.worldfloraonline.org/taxon/wfo-0000465160)
 
-## Recipes (24)
+## Recipes (23)
 
 - [Chunky Guacamole](../../catalogue/recipes/c/chunky-guacamole.md)
 - [Chocolate Mousse (Vegan)](../../catalogue/recipes/c/chocolate-mousse-vegan.md)

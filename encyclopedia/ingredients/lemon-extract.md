@@ -4,11 +4,12 @@
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 4 of our 4 recipes with lemon extract have it, 5.1 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 4 of our 4 recipes with lemon extract have it, 5.2 times as often as by chance
 - **[orange extract](../ingredients/orange-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 
 ## Nutrition per 100 g

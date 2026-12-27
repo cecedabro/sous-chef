@@ -1,5 +1,6 @@
 """Your week next to official advice: nutrients and food groups. It counts only what you logged, and says so."""
 import collections
+import re
 from pathlib import Path
 
 import yaml
@@ -21,6 +22,8 @@ NOT_AS_SUCH = {'spice', 'herb', 'baking and sweet', 'drink and liquid', 'oil and
 EATEN_COOKED = {'plant protein and pulse', 'grain, pasta and bread'}
 HEAVY = {'meat', 'fish', 'plant protein and pulse', 'grain, pasta and bread', 'potato', 'sweet-potato', 'coconut-milk', 'cream', 'cheese'}      # without these a total says nothing
 NO_GOAL = {'energy-kcal', 'energy-kj', 'energy', 'carbohydrate', 'fat', 'water'}      # a range or a means, not something to get more of
+SALT = {'iodine'}                                       # comes mostly from salt, and "salt to taste" has no amount: we would always say too little
+WHOLE_DAY = 60                                          # percent of a day's energy. With less, breakfast and lunch are not logged
 ENOUGH = 5                                              # meals logged in a week before we say anything about nutrients
 
 
@@ -40,6 +43,7 @@ def of_recipe(k, lines):
     """lines: [(Line, Weight or None)] -> (nutrients of the whole dish, how many lines counted, how many lines, names of the heavy things that are not in it)"""
     known = [(l.options[0], w.grams, amounts.state_of(l.text)) for l, w in lines if l.sure and w and k.nutrition(l.options[0])]
     heavy = [k.names[l.options[0]] for l, w in lines if l.options and not (l.sure and w and k.nutrition(l.options[0])) and (k.group[l.options[0]] in HEAVY or set(k.family(l.options[0])) & HEAVY)]
+    heavy += [re.sub(r'^[\d\W]+|\(.*', '', l.text)[:40].strip() for l, w in lines if not l.options and (said := amounts.said_weight(l.text)) and (said is amounts.UNSURE or said.grams >= 100)]
     return amounts.nutrition(k, known), len(known), len(lines), list(dict.fromkeys(heavy))
 
 
@@ -98,11 +102,18 @@ def few(plate, result):
 
 
 def on_the_low_side(result, n=3):
-    """The nutrients you got least of: under two thirds of the advice, and only when we knew the number for most of the foods. No opinion otherwise."""
+    """The nutrients you got least of: under two thirds of the advice (or of its part for the meals you logged), and only when we knew the number for most of the foods. No opinion otherwise."""
     if not judged(result):
         return []
-    rows = [r for r in result['rows'] if not r['limit'] and r['id'] not in NO_GOAL and r['percent'] < 67 and r['known'] >= .7 * result['counted']]
+    share = 100 / part_of_a_day(result)
+    rows = [dict(r, percent=r['percent'] * share) for r in result['rows'] if not r['limit'] and r['id'] not in NO_GOAL | SALT and r['percent'] * share < 67 and r['known'] >= .7 * result['counted']]
     return sorted(rows, key=lambda r: r['percent'])[:n]
+
+
+def part_of_a_day(result):
+    """How much of what you eat did you log? 27 = 27% of the energy. Dinners are compared with a part of the advice, not with a whole day. 100 when it is a whole day."""
+    energy = next((r['percent'] for r in result['rows'] if r['id'] == 'energy-kcal'), 100)
+    return 100 if energy >= WHOLE_DAY else max(energy, 5)
 
 
 def food_group(k, ingredient):

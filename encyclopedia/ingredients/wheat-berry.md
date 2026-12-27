@@ -12,7 +12,8 @@ decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -39,17 +40,17 @@ Wheat, hard red winter (raw; same food).
 | Protein | 12.61 g |
 | Fat | 1.54 g |
 | Saturated fat | 0.269 g |
-| Carbohydrate | below 58.98 g |
+| Carbohydrate | 58.98 g (calculated) |
 | Sugars | 0.41 g |
 | Fibre | 12.2 g |
-| Salt | below 0.005 g |
+| Salt | 0.005 g (calculated) |
 | Calcium | 29 mg |
 | Iron | 3.19 mg |
 | Magnesium | 126 mg |
 | Potassium | 363 mg |
 | Zinc | 2.65 mg |
 | Selenium | 70.7 µg |
-| Vitamin A | below 0.8 µg |
+| Vitamin A | 0.8 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.383 mg |
 | Vitamin B2 (riboflavin) | 0.115 mg |
 | Vitamin B3 (niacin) | 5.464 mg |

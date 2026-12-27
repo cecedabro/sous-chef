@@ -6,7 +6,8 @@ revision: 401892
 license: "CC BY-SA 4.0"
 cuisines: ["dutch"]
 category: "Meat recipes"
-quality: "B"
+servings: "4 personen"
+quality: "A"
 ---
 
 # Filosoof

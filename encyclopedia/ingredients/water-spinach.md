@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Ipomoea aquatica*. [Wikipedia](https://en.wikipedia.org/wiki/Ipomoea_aquatica) · [Nederlands](https://nl.wikipedia.org/wiki/Waterspinazie) · [Wikidata Q272754](https://www.wikidata.org/wiki/Q272754)
+Latin: *Ipomoea aquatica*. [Wikipedia](https://en.wikipedia.org/wiki/Ipomoea_aquatica) · [Nederlands](https://nl.wikipedia.org/wiki/Waterspinazie) · [Wikidata Q272754](https://www.wikidata.org/wiki/Q272754)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 

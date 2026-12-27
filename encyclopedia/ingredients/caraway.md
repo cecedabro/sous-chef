@@ -12,13 +12,14 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[curry powder](../ingredients/curry-powder.md)**: 6 of our 23 recipes with caraway have it, 13.7 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 6 of our 23 recipes with caraway have it, 9.8 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 5 of our 23 recipes with caraway have it, 8.3 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 6 of our 23 recipes with caraway have it, 13.8 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 6 of our 23 recipes with caraway have it, 9.9 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 5 of our 23 recipes with caraway have it, 9.7 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 10 of our 23 recipes with caraway have it, 6.4 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 3 of our 23 recipes with caraway have it, 4.3 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 5 of our 23 recipes with caraway have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)

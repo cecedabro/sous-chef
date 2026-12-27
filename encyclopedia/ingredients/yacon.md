@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Smallanthus sonchifolius*. [Wikipedia](https://en.wikipedia.org/wiki/Yacón) · [Nederlands](https://nl.wikipedia.org/wiki/Yacon) · [Wikidata Q1075177](https://www.wikidata.org/wiki/Q1075177)
+Latin: *Smallanthus sonchifolius*. [Wikipedia](https://en.wikipedia.org/wiki/Yacón) · [Nederlands](https://nl.wikipedia.org/wiki/Yacon) · [Wikidata Q1075177](https://www.wikidata.org/wiki/Q1075177)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 

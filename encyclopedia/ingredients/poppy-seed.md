@@ -12,7 +12,8 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -21,8 +22,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 9 recipes with poppy seed have it, 4.1 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 9 recipes with poppy seed have it, 3.7 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 3 of our 9 recipes with poppy seed have it, 3.0 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 4 of our 9 recipes with poppy seed have it, 2.3 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 4 of our 9 recipes with poppy seed have it, 2.3 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 4 of our 9 recipes with poppy seed have it, 2.3 times as often as by chance
 - **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## Cuisines that use it most

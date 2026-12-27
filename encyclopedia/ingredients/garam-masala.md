@@ -8,7 +8,8 @@ Indian blend of ground spices. [Wikipedia](https://en.wikipedia.org/wiki/Garam_m
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -72,7 +73,7 @@ Garam masala (as-sold; same food).
 | Protein | 15.6 g |
 | Fat | 15.1 g |
 | Carbohydrate | 45.2 g |
-| Salt | below 0.2425 g |
+| Salt | 0.2425 g (calculated) |
 | Calcium | 760 mg |
 | Iron | 32.6 mg |
 | Magnesium | 330 mg |

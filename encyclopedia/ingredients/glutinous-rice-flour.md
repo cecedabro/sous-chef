@@ -36,17 +36,17 @@ Rice flour, white, unenriched (as-sold; the closest food in the table).
 | Protein | 5.95 g |
 | Fat | 1.42 g |
 | Saturated fat | 0.386 g |
-| Carbohydrate | below 77.73 g |
+| Carbohydrate | 77.73 g (calculated) |
 | Sugars | 0.12 g |
 | Fibre | 2.4 g |
-| Salt | below 0 g |
+| Salt | 0 g (calculated) |
 | Calcium | 10 mg |
 | Iron | 0.35 mg |
 | Magnesium | 35 mg |
 | Potassium | 76 mg |
 | Zinc | 0.8 mg |
 | Selenium | 15.1 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.138 mg |
 | Vitamin B2 (riboflavin) | 0.021 mg |
 | Vitamin B3 (niacin) | 2.59 mg |

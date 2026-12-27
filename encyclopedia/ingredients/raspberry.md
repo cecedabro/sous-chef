@@ -12,12 +12,13 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 13 recipes with raspberry have it, 18.1 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 13 recipes with raspberry have it, 13.4 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 13 recipes with raspberry have it, 17.5 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 13 recipes with raspberry have it, 13.2 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 13 recipes with raspberry have it, 6.7 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 13 recipes with raspberry have it, 6.0 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 13 recipes with raspberry have it, 4.1 times as often as by chance

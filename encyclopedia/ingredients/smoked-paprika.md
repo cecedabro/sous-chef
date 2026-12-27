@@ -8,15 +8,16 @@ decilitre: about 46.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 49 recipes with smoked paprika have it, 26.0 times as often as by chance
 - **[lemon pepper](../ingredients/lemon-pepper.md)**: 5 of our 49 recipes with smoked paprika have it, 25.4 times as often as by chance
 - **[bacon fat](../ingredients/bacon-fat.md)**: 3 of our 49 recipes with smoked paprika have it, 20.0 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 18 of our 49 recipes with smoked paprika have it, 14.4 times as often as by chance
 - **[pork loin](../ingredients/pork-loin.md)**: 3 of our 49 recipes with smoked paprika have it, 14.4 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 18 of our 49 recipes with smoked paprika have it, 14.3 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 18 of our 49 recipes with smoked paprika have it, 13.8 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 33 of our 49 recipes with smoked paprika have it, 12.5 times as often as by chance
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 11 of our 49 recipes with smoked paprika have it, 11.7 times as often as by chance

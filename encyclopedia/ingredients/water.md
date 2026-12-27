@@ -8,7 +8,8 @@ Chemical compound whose molecules are formed by two hydrogen atoms and one oxyge
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -26,8 +27,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[brown lentil](../ingredients/brown-lentil.md)**: 4 of our 1022 recipes with water have it, 4.1 times as often as by chance
 - **[black cumin](../ingredients/black-cumin.md)**: 4 of our 1022 recipes with water have it, 4.1 times as often as by chance
 - **[barley](../ingredients/barley.md)**: 5 of our 1022 recipes with water have it, 4.1 times as often as by chance
-- **[dry yeast](../ingredients/dry-yeast.md)**: 63 of our 1022 recipes with water have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
 - **[squash](../ingredients/squash.md)**: 6 of our 1022 recipes with water have it, 3.6 times as often as by chance
+- **[dry yeast](../ingredients/dry-yeast.md)**: 64 of our 1022 recipes with water have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
 - **[soybean](../ingredients/soybean.md)**: 4 of our 1022 recipes with water have it, 3.3 times as often as by chance
 - **[sourdough starter](../ingredients/sourdough-starter.md)**: 4 of our 1022 recipes with water have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[mung bean](../ingredients/mung-bean.md)**: 4 of our 1022 recipes with water have it, 3.3 times as often as by chance

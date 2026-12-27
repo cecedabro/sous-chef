@@ -19,7 +19,8 @@ Pindasoep (eenvoudige) is een soep die gebaseerd is op pindakaas, bouillon en gr
 - 1 ui
 - 2 eetlepels plantaardige olie (om te bakken)
 - 2-4 tenen knoflook
-- 0,5 rode peper of 3 theelepels sambal
+- 0
+- 5 rode peper of 3 theelepels sambal
 - 6 eetlepels 100% pindakaas (dus pure pindakaas, zonder toevoegingen, ook geen zout)
 - 500 ml kippen- of groentenbouillon
 - 2 eetlepels ketjap manis

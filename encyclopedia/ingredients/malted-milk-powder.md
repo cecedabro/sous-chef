@@ -4,7 +4,7 @@
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -24,7 +24,7 @@ Horlicks, powder (dried; same food).
 | Carbohydrate | 83.7 g |
 | Sugars | 38.9 g |
 | Fibre | 3.4 g |
-| Salt | below 1.25 g |
+| Salt | 1.25 g (calculated) |
 | Calcium | 1910 mg |
 | Iron | 10.5 mg |
 | Magnesium | 39 mg |

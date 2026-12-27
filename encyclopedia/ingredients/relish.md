@@ -44,7 +44,7 @@ Relish, corn/cucumber/onion (as-sold; same food).
 | Carbohydrate | 36.6 g |
 | Sugars | 28.9 g |
 | Fibre | 1.5 g |
-| Salt | below 1.05 g |
+| Salt | 1.05 g (calculated) |
 | Calcium | 13 mg |
 | Iron | 0.3 mg |
 | Magnesium | 9 mg |

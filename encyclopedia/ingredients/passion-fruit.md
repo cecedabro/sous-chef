@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Passiflora edulis*. [Wikipedia](https://en.wikipedia.org/wiki/Passiflora_edulis) · [Nederlands](https://nl.wikipedia.org/wiki/Passiflora_edulis) · [Wikidata Q156790](https://www.wikidata.org/wiki/Q156790)
+Latin: *Passiflora edulis*. [Wikipedia](https://en.wikipedia.org/wiki/Passiflora_edulis) · [Nederlands](https://nl.wikipedia.org/wiki/Passiflora_edulis) · [Wikidata Q156790](https://www.wikidata.org/wiki/Q156790)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ piece: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 

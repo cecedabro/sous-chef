@@ -11,8 +11,8 @@ Counted in our own 26 open recipes, so this shows what those cooks do, not a who
 ## Other ingredients that stand out
 
 - [powdered sugar](../ingredients/powdered-sugar.md): in 5 recipes, 6 times as often as in all recipes
-- [egg yolk](../ingredients/egg-yolk.md): in 3 recipes, 5 times as often as in all recipes
 - [baking powder](../ingredients/baking-powder.md): in 6 recipes, 4 times as often as in all recipes
+- [egg yolk](../ingredients/egg-yolk.md): in 3 recipes, 4 times as often as in all recipes
 - [potato](../ingredients/potato.md): in 6 recipes, 3 times as often as in all recipes
 - [heavy cream](../ingredients/heavy-cream.md): in 3 recipes, 3 times as often as in all recipes
 - [egg](../ingredients/egg.md): in 17 recipes, 3 times as often as in all recipes

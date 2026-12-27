@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Phaseolus lunatus*. [Wikipedia](https://en.wikipedia.org/wiki/Lima_bean) · [Nederlands](https://nl.wikipedia.org/wiki/Limaboon) · [Wikidata Q1166136](https://www.wikidata.org/wiki/Q1166136)
+Latin: *Phaseolus lunatus*. [Wikipedia](https://en.wikipedia.org/wiki/Lima_bean) · [Nederlands](https://nl.wikipedia.org/wiki/Limaboon) · [Wikidata Q1166136](https://www.wikidata.org/wiki/Q1166136)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 65 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -20,7 +21,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[celery](../ingredients/celery.md)**: 3 of our 5 recipes with lima bean have it, 17.1 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 5 recipes with lima bean have it, 17.2 times as often as by chance
 - **[wax bean](../ingredients/wax-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[baked beans](../ingredients/baked-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes

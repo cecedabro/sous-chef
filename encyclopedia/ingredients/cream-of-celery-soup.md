@@ -4,7 +4,7 @@
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -30,17 +30,17 @@ Soup, cream of celery, canned, condensed (tinned; same food).
 | Protein | 1.32 g |
 | Fat | 4.46 g |
 | Saturated fat | 1.12 g |
-| Carbohydrate | below 6.43 g |
+| Carbohydrate | 6.43 g (calculated) |
 | Sugars | 1.35 g |
 | Fibre | 0.6 g |
-| Salt | below 1.29 g |
+| Salt | 1.29 g (calculated) |
 | Calcium | 32 mg |
 | Iron | 0.5 mg |
 | Magnesium | 5 mg |
 | Potassium | 98 mg |
 | Zinc | 0.12 mg |
 | Selenium | 1.8 µg |
-| Vitamin A | below 34.2 µg |
+| Vitamin A | 34.2 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.023 mg |
 | Vitamin B2 (riboflavin) | 0.039 mg |
 | Vitamin B3 (niacin) | 0.265 mg |

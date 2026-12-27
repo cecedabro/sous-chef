@@ -12,7 +12,7 @@ piece small: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 202
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 

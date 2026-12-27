@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Corylus avellana*. [Wikipedia](https://en.wikipedia.org/wiki/Corylus_avellana) · [Nederlands](https://nl.wikipedia.org/wiki/Hazelaar_%28plant%29) · [Wikidata Q124969](https://www.wikidata.org/wiki/Q124969)
+Latin: *Corylus avellana*. [Wikipedia](https://en.wikipedia.org/wiki/Corylus_avellana) · [Nederlands](https://nl.wikipedia.org/wiki/Hazelaar_%28plant%29) · [Wikidata Q124969](https://www.wikidata.org/wiki/Q124969)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## In the wild
 
@@ -31,10 +32,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 12 recipes with hazelnut have it, 10.8 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 12 recipes with hazelnut have it, 3.1 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 3 of our 12 recipes with hazelnut have it, 2.2 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 5 of our 12 recipes with hazelnut have it, 2.1 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 5 of our 12 recipes with hazelnut have it, 2.1 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 5 of our 12 recipes with hazelnut have it, 2.1 times as often as by chance
 - **[chocolate hazelnut spread](../ingredients/chocolate-hazelnut-spread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
-- **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[brazil nut](../ingredients/brazil-nut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[dried pear](../ingredients/dried-pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[coffee extract](../ingredients/coffee-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes

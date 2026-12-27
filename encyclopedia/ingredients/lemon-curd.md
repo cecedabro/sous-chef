@@ -4,7 +4,7 @@
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -23,7 +23,7 @@ Lemon curd (as-sold; same food).
 | Saturated fat | 1.52 g |
 | Carbohydrate | 58.4 g |
 | Sugars | 52.5 g |
-| Salt | below 0.1625 g |
+| Salt | 0.1625 g (calculated) |
 | Calcium | 9 mg |
 | Iron | 0.5 mg |
 | Magnesium | 2 mg |

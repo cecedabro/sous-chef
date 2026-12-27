@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Rubus fruticosus*. [Wikipedia](https://en.wikipedia.org/wiki/Rubus_fruticosus) · [Wikidata Q13541716](https://www.wikidata.org/wiki/Q13541716)
+Latin: *Rubus fruticosus*. [Wikipedia](https://en.wikipedia.org/wiki/Rubus_fruticosus) · [Wikidata Q13541716](https://www.wikidata.org/wiki/Q13541716)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ piece: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## In the wild
 
@@ -37,7 +38,7 @@ It’s best to buy fresh berries when they are in-season, as they are cheaper, r
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Blackberry), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Blackberries reach their peak in the summer, specifically July to August. In warmer climates, the season may start earlier and end later. For instance, the Californian blackberry season starts in May and ends in October.
 

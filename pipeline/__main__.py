@@ -57,10 +57,11 @@ def main():
     elif what == 'suggest': wikidata.suggest(names)
     elif what == 'report': make_report()
     elif what == 'update':
-        fetch.main(names)
+        failed = fetch.main(names)
         make_report()
         run('tools/build_encyclopedia.py')
         run('-m', 'unittest', 'discover', '-s', 'tests', '-t', '.')
+        print(fetch.result(failed))                                # again, because the lines above pushed it off the screen
     else: print(__doc__)
 
 

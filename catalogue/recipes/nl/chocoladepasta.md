@@ -29,8 +29,5 @@ Chocoladepasta, in de spreektaal vaak chocopasta, pasta of kortweg choco genoemd
 
 ### Recepten met chocoladepasta
 
-1. category= KB-chocoladepasta
-1. mode=unordered
 1. order=ascending
 1. suppresserrors = true
-1. ordermethod = sortkey

@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Illicium verum*. [Wikipedia](https://en.wikipedia.org/wiki/Illicium_verum) · [Nederlands](https://nl.wikipedia.org/wiki/Steranijs) · [Wikidata Q2878644](https://www.wikidata.org/wiki/Q2878644)
+Latin: *Illicium verum*. [Wikipedia](https://en.wikipedia.org/wiki/Illicium_verum) · [Nederlands](https://nl.wikipedia.org/wiki/Steranijs) · [Wikidata Q2878644](https://www.wikidata.org/wiki/Q2878644)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -16,7 +17,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[cloves](../ingredients/cloves.md)**: 7 of our 12 recipes with star anise have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[cardamom](../ingredients/cardamom.md)**: 3 of our 12 recipes with star anise have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[cinnamon](../ingredients/cinnamon.md)**: 9 of our 12 recipes with star anise have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[ginger](../ingredients/ginger.md)**: 4 of our 12 recipes with star anise have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ginger](../ingredients/ginger.md)**: 4 of our 12 recipes with star anise have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 12 recipes with star anise have it, 7.3 times as often as by chance
 - **[lemon](../ingredients/lemon.md)**: 3 of our 12 recipes with star anise have it, 6.3 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 3 of our 12 recipes with star anise have it, 4.4 times as often as by chance

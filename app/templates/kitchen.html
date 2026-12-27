@@ -2,16 +2,21 @@
 {% macro due(days) %}{{ 'date passed' if days < 0 else 'today' if days == 0 else 'tomorrow' if days == 1 else days ~ ' days' }}{% endmacro %}
 {% block main %}
 <h1>Your kitchen</h1>
-<form class="row" method="post" action="/stock"><div class="grow"><input name="name" data-suggest autocomplete="off" aria-label="Add food" value="{{ again }}" placeholder="Add food: zalm, lemon, eggs"></div><button class="main">Add</button></form>
+{% if not stock %}<p>Tell me what you have at home. Then you get three dinners every day, with the reason, and one thing to learn.</p>{% endif %}
+<form class="row" method="post" action="/stock"><div class="grow"><input name="name" data-suggest autocomplete="off" aria-label="Add food" value="{{ again }}" placeholder="zalm tot 29-12, eggs"></div><button class="main">Add</button></form>
+{% if meant %}<div class="chips" role="group" aria-label="Did you mean">{% for w, g in meant.items() %}<form method="post" action="/stock"><input type="hidden" name="name" value="{{ g }}"><input type="hidden" name="rest" value="{{ meant|reject('equalto', w)|join(', ') }}"><button class="chip" title="{{ w }}">+ {{ g }}</button></form>{% endfor %}</div>{% endif %}
 
 {% if not stock %}
-<section class="card"><h2 style="margin-top:0">Start with what you always have</h2><p class="soft">Take off what you do not have, then save. After that the app can tell what you can cook.</p>
-<form method="post" action="/stock"><div class="row"><div class="grow"><textarea name="name" rows="3" aria-label="What you have">{% for i in start %}{{ names[i] }}{{ ', ' if not loop.last }}{% endfor %}</textarea></div></div><p><button class="main">Put these in my kitchen</button></p></form></section>
+<section class="card"><h2 style="margin-top:0">Start with what you always have</h2><p class="soft">Tap what you do not have, so it goes off. Is there something you must not eat, or do you cook for more people? <a href="/me">Say it in Me first</a>.</p>
+<form method="post" action="/stock"><div class="chips">{% for i in start %}<label class="chip pickme"><input type="checkbox" name="name" value="{{ names[i] }}" checked> {{ names[i] }}</label>{% endfor %}</div><p><button class="main">Put these in my kitchen</button></p></form></section>
 {% endif %}
 
 {% if passed %}<p class="card warn">The use-by date has passed: {% for i in passed %}{{ names[i] }}{{ ', ' if not loop.last }}{% endfor %}. Do not eat it.</p>{% endif %}
 
-{% if tonight %}<h2>Tonight, and one thing you'll learn</h2>
+{% for x, old in left %}<section class="card"><p class="first"><b>Left over: {{ x.portions|number }} portion{{ 's' if x.portions != 1 }} of {{ x.title }}</b></p><p class="soft">{% if old > 2 %}Made {{ old }} days ago. That is too long for the fridge, the advice is 2 days. Only eat it if you froze it.{% else %}Made {{ ['today', 'yesterday', '2 days ago'][old] }}. Eat it within 2 days, steaming hot.{% endif %}</p>
+<form class="row" method="post" action="/leftover"><input type="hidden" name="meal" value="{{ x.meal }}"><button name="eaten" value="{{ [x.portions, 1]|min }}">I ate {{ [x.portions, 1]|min|number }}</button><button class="plain" name="eaten" value="0">It is gone</button></form></section>{% endfor %}
+
+{% if tonight %}<h2>{{ 'For tomorrow' if cooked_today else "Tonight, and one thing you'll learn" }}</h2>
 {{ three(tonight) }}
 {% endif %}
 

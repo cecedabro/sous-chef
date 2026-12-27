@@ -8,7 +8,8 @@ Food ingredient. [Wikipedia](https://en.wikipedia.org/wiki/Grated_coconut) · [W
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -20,7 +21,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[ghee](../ingredients/ghee.md)**: 4 of our 33 recipes with desiccated coconut have it, 7.9 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 33 recipes with desiccated coconut have it, 7.6 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: 4 of our 33 recipes with desiccated coconut have it, 6.9 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 33 recipes with desiccated coconut have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 33 recipes with desiccated coconut have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[egg white](../ingredients/egg-white.md)**: 3 of our 33 recipes with desiccated coconut have it, 5.1 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 8 of our 33 recipes with desiccated coconut have it, 4.5 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 4 of our 33 recipes with desiccated coconut have it, 3.5 times as often as by chance
@@ -58,7 +59,7 @@ Coconut, desiccated (as-sold; same food).
 | Saturated fat | 53.4 g |
 | Carbohydrate | 6.4 g |
 | Sugars | 6.4 g |
-| Salt | below 0.07 g |
+| Salt | 0.07 g (calculated) |
 | Calcium | 23 mg |
 | Iron | 3.6 mg |
 | Magnesium | 90 mg |

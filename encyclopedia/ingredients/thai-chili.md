@@ -12,13 +12,14 @@ decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 6 recipes with thai chili have it, 81.5 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 6 recipes with thai chili have it, 21.7 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 3 of our 6 recipes with thai chili have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[ginger](../ingredients/ginger.md)**: 3 of our 6 recipes with thai chili have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
@@ -48,17 +49,17 @@ Peppers, hot chili, red, raw (raw; the closest food in the table).
 | Protein | 1.87 g |
 | Fat | 0.44 g |
 | Saturated fat | 0.042 g |
-| Carbohydrate | below 7.31 g |
+| Carbohydrate | 7.31 g (calculated) |
 | Sugars | 5.3 g |
 | Fibre | 1.5 g |
-| Salt | below 0.0225 g |
+| Salt | 0.0225 g (calculated) |
 | Calcium | 14 mg |
 | Iron | 1.03 mg |
 | Magnesium | 23 mg |
 | Potassium | 322 mg |
 | Zinc | 0.26 mg |
 | Selenium | 0.5 µg |
-| Vitamin A | below 95.3 µg |
+| Vitamin A | 95.3 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.072 mg |
 | Vitamin B2 (riboflavin) | 0.086 mg |
 | Vitamin B3 (niacin) | 1.244 mg |

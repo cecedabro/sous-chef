@@ -8,7 +8,8 @@ Type of plant in the Brassica family, source of a leaf vegetable. Latin: *Brassi
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -20,17 +21,17 @@ Broccoli, chinese, raw (raw; same food).
 | Protein | 1.2 g |
 | Fat | 0.76 g |
 | Saturated fat | 0.116 g |
-| Carbohydrate | below 2.07 g |
+| Carbohydrate | 2.07 g (calculated) |
 | Sugars | 0.88 g |
 | Fibre | 2.6 g |
-| Salt | below 0.0175 g |
+| Salt | 0.0175 g (calculated) |
 | Calcium | 105 mg |
 | Iron | 0.59 mg |
 | Magnesium | 19 mg |
 | Potassium | 274 mg |
 | Zinc | 0.41 mg |
 | Selenium | 1.4 µg |
-| Vitamin A | below 172 µg |
+| Vitamin A | 172 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.1 mg |
 | Vitamin B2 (riboflavin) | 0.153 mg |
 | Vitamin B3 (niacin) | 0.459 mg |

@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Annona muricata*. [Wikipedia](https://en.wikipedia.org/wiki/Soursop) · [Nederlands](https://nl.wikipedia.org/wiki/Zuurzak) · [Wikidata Q1709343](https://www.wikidata.org/wiki/Q1709343)
+Latin: *Annona muricata*. [Wikipedia](https://en.wikipedia.org/wiki/Soursop) · [Nederlands](https://nl.wikipedia.org/wiki/Zuurzak) · [Wikidata Q1709343](https://www.wikidata.org/wiki/Q1709343)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -20,17 +21,17 @@ Soursop, raw (raw; same food).
 | Protein | 1 g |
 | Fat | 0.3 g |
 | Saturated fat | 0.051 g |
-| Carbohydrate | below 13.54 g |
+| Carbohydrate | 13.54 g (calculated) |
 | Sugars | 13.54 g |
 | Fibre | 3.3 g |
-| Salt | below 0.035 g |
+| Salt | 0.035 g (calculated) |
 | Calcium | 14 mg |
 | Iron | 0.6 mg |
 | Magnesium | 21 mg |
 | Potassium | 278 mg |
 | Zinc | 0.1 mg |
 | Selenium | 0.6 µg |
-| Vitamin A | below 0.2 µg |
+| Vitamin A | 0.2 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.07 mg |
 | Vitamin B2 (riboflavin) | 0.05 mg |
 | Vitamin B3 (niacin) | 0.9 mg |

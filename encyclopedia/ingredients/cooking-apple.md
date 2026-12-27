@@ -12,14 +12,15 @@ piece medium: about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 9 recipes with cooking apple have it, 26.2 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 9 recipes with cooking apple have it, 25.2 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 9 recipes with cooking apple have it, 4.1 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 6 of our 9 recipes with cooking apple have it, 3.4 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 9 recipes with cooking apple have it, 1.8 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 9 recipes with cooking apple have it, 1.9 times as often as by chance
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[demerara sugar](../ingredients/demerara-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -40,7 +41,7 @@ Apples, cooking, raw, flesh only, peeled (raw; same food).
 | Carbohydrate | 8.9 g |
 | Sugars | 8.9 g |
 | Fibre | 1.7 g |
-| Salt | below 0.005 g |
+| Salt | 0.005 g (calculated) |
 | Calcium | 4 mg |
 | Iron | 0.1 mg |
 | Magnesium | 3 mg |

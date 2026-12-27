@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Piper nigrum*. [Wikipedia](https://en.wikipedia.org/wiki/Black_pepper) · [Nederlands](https://nl.wikipedia.org/wiki/Peper) · [Wikidata Q43084](https://www.wikidata.org/wiki/Q43084)
+Latin: *Piper nigrum*. [Wikipedia](https://en.wikipedia.org/wiki/Black_pepper) · [Nederlands](https://nl.wikipedia.org/wiki/Peper) · [Wikidata Q43084](https://www.wikidata.org/wiki/Q43084)
 
 ## What it weighs
 
@@ -12,26 +12,27 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[salt pork](../ingredients/salt-pork.md)**: 5 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
-- **[cornbread](../ingredients/cornbread.md)**: 10 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
-- **[tiger prawn](../ingredients/tiger-prawn.md)**: 3 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
-- **[shellfish stock](../ingredients/shellfish-stock.md)**: 3 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
-- **[safflower oil](../ingredients/safflower-oil.md)**: 3 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
-- **[pearl onion](../ingredients/pearl-onion.md)**: 4 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
-- **[panko](../ingredients/panko.md)**: 6 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
-- **[noodle](../ingredients/noodle.md)**: 3 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
-- **[marsala](../ingredients/marsala.md)**: 3 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
-- **[halibut](../ingredients/halibut.md)**: 3 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
-- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
-- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 1329 recipes with black pepper have it, 3.2 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 78 of our own recipes
-- **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 23 of our own recipes
-- **[cloves](../ingredients/cloves.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 61 of our own recipes
-- **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 22 of our own recipes
+- **[tiger prawn](../ingredients/tiger-prawn.md)**: 3 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
+- **[shellfish stock](../ingredients/shellfish-stock.md)**: 3 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
+- **[salt pork](../ingredients/salt-pork.md)**: 5 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
+- **[safflower oil](../ingredients/safflower-oil.md)**: 3 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
+- **[pearl onion](../ingredients/pearl-onion.md)**: 4 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
+- **[panko](../ingredients/panko.md)**: 6 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
+- **[old gouda](../ingredients/old-gouda.md)**: 4 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
+- **[noodle](../ingredients/noodle.md)**: 3 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
+- **[marsala](../ingredients/marsala.md)**: 3 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
+- **[halibut](../ingredients/halibut.md)**: 3 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
+- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
+- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 1326 recipes with black pepper have it, 3.2 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 77 of our own recipes
+- **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 22 of our own recipes
+- **[cloves](../ingredients/cloves.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 60 of our own recipes
+- **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 21 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 10 of our own recipes
 - **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 9 of our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
@@ -94,7 +95,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/black-pepper-plant](https://www.britannica.com/plant/black-pepper-plant) · [GBIF 3086357](https://www.gbif.org/species/3086357) · [NCBI taxonomy 13216](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=13216) · [World Flora Online wfo-0000486494](https://www.worldfloraonline.org/taxon/wfo-0000486494)
 
-## Recipes (1329)
+## Recipes (1326)
 
 - [Char Sui (Asian Barbecued Pork)](../../catalogue/recipes/c/char-sui-asian-barbecued-pork.md)
 - [Long Island Roast Duckling](../../catalogue/recipes/l/long-island-roast-duckling.md)

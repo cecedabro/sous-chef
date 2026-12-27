@@ -21,7 +21,8 @@ Poffertjes zijn een soort kleine pannenkoekjes, maar zoeter en dikker omdat ze r
 - 400 ml lauwwarme melk of water
 - 1 ei
 - 1 theelepels (10 gram) gedroogde gist of 20 gram verse gist
-- 0,5 theelepel zout
+- 0
+- 5 theelepel zout
 - 50 gram gesmolten boter
 - 1 eetlepel stroop
 - poedersuiker

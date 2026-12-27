@@ -2,7 +2,7 @@
 {% block main %}
 <h1>What shall we cook?</h1>
 <form action="/cook">
-<div class="row"><div class="grow"><input name="q" value="{{ q }}" data-suggest autocomplete="off" aria-label="What do you feel like" placeholder="An ingredient or a dish: zalm, risotto"></div><button class="main">Find</button></div>
+<div class="row"><div class="grow"><input name="q" value="{{ q }}" data-suggest autocomplete="off" aria-label="What do you feel like" placeholder="zalm, risotto"></div><button class="main">Find</button></div>
 <div class="row filters">
 <select name="meal" aria-label="What kind"><option value="">every kind</option>{% for v, t in kinds.items() %}<option value="{{ v }}"{{ ' selected' if v == meal }}>{{ t }}</option>{% endfor %}</select>
 <details class="more-filters"{{ ' open' if most or minutes or cuisine or diet }}><summary>More choices</summary><div class="row"><select name="most" aria-label="How much may be missing">{% for v, t in (('', 'any number missing'), ('0', 'nothing missing'), ('2', 'at most 2 missing'), ('4', 'at most 4 missing')) %}<option value="{{ v }}"{{ ' selected' if v == most }}>{{ t }}</option>{% endfor %}</select>

@@ -8,7 +8,8 @@ Common name for a type of bird. [Wikipedia](https://en.wikipedia.org/wiki/Partri
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -27,7 +28,7 @@ Partridge, meat only, roasted (cooked; same food).
 | Saturated fat | 1.9 g |
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
-| Salt | below 0.25 g |
+| Salt | 0.25 g (calculated) |
 | Calcium | 46 mg |
 | Iron | 7.7 mg |
 | Magnesium | 36 mg |

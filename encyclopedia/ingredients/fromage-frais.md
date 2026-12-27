@@ -12,7 +12,8 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -37,7 +38,7 @@ Fromage frais, virtually fat free, natural (as-sold; the closest food in the tab
 | Carbohydrate | 4.6 g |
 | Sugars | 4.4 g |
 | Fibre | 0 g |
-| Salt | below 0.0925 g |
+| Salt | 0.0925 g (calculated) |
 | Calcium | 127 mg |
 | Iron | 0.06 mg |
 | Magnesium | 12 mg |

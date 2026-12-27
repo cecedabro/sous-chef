@@ -12,7 +12,8 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -29,7 +30,7 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 ## Goes with
 
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 9 recipes with quark have it, 14.4 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 5 of our 9 recipes with quark have it, 2.8 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 5 of our 9 recipes with quark have it, 2.9 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 4 of our 9 recipes with quark have it, 2.3 times as often as by chance
 - **[vanilla sugar](../ingredients/vanilla-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 

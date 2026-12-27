@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of fruit tree (for the fruit use Q13202263). Latin: *Prunus persica*. [Wikipedia](https://en.wikipedia.org/wiki/Peach) · [Nederlands](https://nl.wikipedia.org/wiki/Perzik) · [Wikidata Q13189](https://www.wikidata.org/wiki/Q13189)
+Latin: *Prunus persica*. [Wikipedia](https://en.wikipedia.org/wiki/Peach) · [Nederlands](https://nl.wikipedia.org/wiki/Perzik) · [Wikidata Q13189](https://www.wikidata.org/wiki/Q13189)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ piece: about 150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -28,7 +29,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[orange](../ingredients/orange.md)**: 3 of our 21 recipes with peach have it, 14.1 times as often as by chance
 - **[apple](../ingredients/apple.md)**: 3 of our 21 recipes with peach have it, 7.7 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 21 recipes with peach have it, 3.5 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 3 of our 21 recipes with peach have it, 3.2 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 3 of our 21 recipes with peach have it, 3.3 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 3 of our 21 recipes with peach have it, 2.7 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 5 of our 21 recipes with peach have it, 2.1 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 21 recipes with peach have it, 1.9 times as often as by chance

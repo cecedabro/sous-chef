@@ -8,7 +8,8 @@ Section of a chicken. [Wikidata Q7196602](https://www.wikidata.org/wiki/Q7196602
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -23,8 +24,8 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[lime juice](../ingredients/lime-juice.md)**: 3 of our 19 recipes with chicken wing have it, 8.8 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 19 recipes with chicken wing have it, 6.9 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 19 recipes with chicken wing have it, 4.3 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 4 of our 19 recipes with chicken wing have it, 3.9 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 19 recipes with chicken wing have it, 3.9 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 4 of our 19 recipes with chicken wing have it, 3.9 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 19 recipes with chicken wing have it, 3.2 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 

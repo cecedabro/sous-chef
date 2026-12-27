@@ -12,7 +12,8 @@ decilitre: about 129 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Diet
 
-vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -28,14 +29,14 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 3 of our 30 recipes with condensed milk have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 30 recipes with condensed milk have it, 7.7 times as often as by chance
-- **[egg white](../ingredients/egg-white.md)**: 4 of our 30 recipes with condensed milk have it, 7.5 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 30 recipes with condensed milk have it, 5.2 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 30 recipes with condensed milk have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[raisin](../ingredients/raisin.md)**: 3 of our 30 recipes with condensed milk have it, 4.0 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 3 of our 30 recipes with condensed milk have it, 3.3 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 30 recipes with condensed milk have it, 2.9 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 3 of our 32 recipes with condensed milk have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[caster sugar](../ingredients/caster-sugar.md)**: 5 of our 32 recipes with condensed milk have it, 9.0 times as often as by chance
+- **[egg white](../ingredients/egg-white.md)**: 4 of our 32 recipes with condensed milk have it, 7.1 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 5 of our 32 recipes with condensed milk have it, 5.4 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 32 recipes with condensed milk have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[raisin](../ingredients/raisin.md)**: 3 of our 32 recipes with condensed milk have it, 3.7 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 32 recipes with condensed milk have it, 3.1 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 32 recipes with condensed milk have it, 2.7 times as often as by chance
 - **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[graham cracker](../ingredients/graham-cracker.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
@@ -104,8 +105,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_10054](http://aims.fao.org/aos/agrovoc/c_10054) · [Britannica topic/condensed-milk](https://www.britannica.com/topic/condensed-milk)
 
-## Recipes (30)
+## Recipes (32)
 
+- [Fudge](../../catalogue/recipes/nl/fudge.md)
 - [Simple Chocolate Fudge](../../catalogue/recipes/s/simple-chocolate-fudge.md)
 - [Brigadeiro (Brazilian Chocolate Fudge)](../../catalogue/recipes/b/brigadeiro-brazilian-chocolate-fudge.md)
 - [Coconut Pudding I](../../catalogue/recipes/c/coconut-pudding-i.md)
@@ -113,7 +115,6 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Key Lime Meringue Pie](../../catalogue/recipes/k/key-lime-meringue-pie.md)
 - [Lolly Cake](../../catalogue/recipes/l/lolly-cake.md)
 - [No-Bake Cheesecake](../../catalogue/recipes/n/no-bake-cheesecake.md)
-- [Nutty Brownie Bars](../../catalogue/recipes/n/nutty-brownie-bars.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

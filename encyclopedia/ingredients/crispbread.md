@@ -8,7 +8,8 @@ Flat and dry type of bread or cracker. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -27,7 +28,7 @@ Crispbread, rye (as-sold; same food).
 | Carbohydrate | 63.4 g |
 | Sugars | 3.4 g |
 | Fibre | 20 g |
-| Salt | below 0.66 g |
+| Salt | 0.66 g (calculated) |
 | Calcium | 38 mg |
 | Iron | 2.5 mg |
 | Magnesium | 89 mg |

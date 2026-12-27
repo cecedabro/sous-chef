@@ -13,6 +13,7 @@ import urllib.parse
 
 from engine import dutch
 from engine.dutch import WORDS
+from engine.matching import key
 from engine.words import Words
 from .cards import ROOT, SOURCES
 
@@ -51,7 +52,12 @@ TOOLS = r'gereedschap|overige benodigdheden|materiaal|keukengerei'
 STEP = r'bereid|werkwijze|^recept|^bakken|^koken|voorbereiding|^serveren|^oven|maken$|^afwerking'
 
 
-NO_FOOD = re.compile(r'(?i)^(?:\W|\d|een|grote|kleine|diepe?|scherpe?|en|of)*\s*(?:spatel|koekenpan|oven|kom|maatbeker|bakpapier|koksmes|vergiet|garde|(?:staaf|hand)?mixer|aluminiumfolie|(?:kook|braad|steel|hapjes|wok)?pan|mes(?:je)?|keukenmachine|weegschaal|bord|knoflookpers|(?:spring|taart|cake|bak)vorm|rietjes|snijplank|bakplaat|ovenschaal|rasp|zeef|lepel|vork|keukenpapier|aardappelstamper|wafelijzer|blender|satéprikkers|schaal|deegroller|theedoek)\b(?! )')
+NO_FOOD = re.compile(r'(?i)^(?:\W|\d|een|grote|kleine|diepe?|scherpe?|en|of)*\s*(?:spatel|koekenpan|oven|kom|maatbeker|bakpapier|koksmes|vergiet|garde|(?:staaf|hand)?mixer|aluminiumfolie|(?:kook|braad|steel|hapjes|wok)?pan|mes(?:je)?|keukenmachine|weegschaal|bord|knoflookpers|(?:spring|taart|cake|bak)vorm|rietjes|snijplank|bakplaat|ovenschaal|rasp|zeef|lepel|vork|keukenpapier|aardappelstamper|wafelijzer|blender|satéprikkers|schaal|deegroller|theedoek)\b(?! )|^\W*(?:een )?pan om\b')
+NO_RECIPE = {'Categorieën', 'Griekse keuken', 'Inmaken'}                          # articles with lists in them
+JUNK = re.compile(r'(?i)^\W*(?:ordermethod|category|mode|namespace|count)\s*=|^\s*(?:\{\||\||!|\{\{|\}\})|^\W*[a-z]{2}:[A-Z]|^\W*\[?\[?(?:bestand|image|file|afbeelding):')
+RAW_EGG = re.compile(r'(?i)\brauwe? (?:ei|eieren|eiwit|eigeel)\b')
+DRINKS = {'Beverage recipes', 'Cocktail recipes'}
+AND = re.compile(r'(?:,\s*(?:en\s+)?|\s+en\s+)(?=\d+\s*[a-z\[{])')               # "50 g bloem, 50 g boter en 4 dl melk" is three lines
 
 
 def link(m):
@@ -93,27 +99,83 @@ def sections(text):
     return out
 
 
+def apart(line):
+    """One line with several amounts -> one line for each"""
+    m = re.match(r'^\s*[*#:]+\s*', line)
+    return [m[0] + part for part in AND.split(line[m.end():])] if m and '(' not in line and re.match(r'\d', line[m.end():]) else [line]
+
+
+def marked(line):
+    """'* [[Ui]]' -> ('*', '[[Ui]]'): the mark of a list, and the rest"""
+    m = re.match(r'^\s*[*#:]+', line)
+    return (m[0], line[m.end():]) if m else ('', line)
+
+
+def read_foods(lines):
+    """[(the words, the links in them)]. Only lines of a list, and no spoons and pans."""
+    out = []
+    for line in (part for whole in lines for part in apart(whole)):
+        mark, rest = marked(line)
+        words = plain(rest)
+        if mark and words and not NO_FOOD.match(words):
+            out.append((words, [found for m in LINK.finditer(line) if (found := link(m))]))
+    return out
+
+
+def read_steps(lines):
+    steps = [plain(marked(line)[1]) for line in lines if plain(line) and not JUNK.match(line)]
+    return [s for s in steps if len(s) > 3]
+
+
+def read_warnings(heading, lines):
+    """What the writer warns for: all of a part with that name, and every line about raw egg"""
+    whole = re.match(r'(?i)waarschuwing', heading)
+    return [plain(marked(line)[1]) for line in lines if plain(line) and (whole or RAW_EGG.search(line))]
+
+
+def read_intro(lines):
+    """The first real sentence with the name in bold"""
+    return next((plain(line) for line in lines if not marked(line)[0] and "'''" in line and len(plain(line)) > 30), '')
+
+
+def read_box(text):
+    """The info box at the top: {'Tijd': '30 minuten', 'Porties': '4 personen'}"""
+    box = re.search(r'(?s)\{\{Infobox recept(.*?)\n\}\}', text)
+    return dict(re.findall(r'(?m)^\s*\|\s*(\w+)\s*=[ \t]*(.*?)[ \t]*$', box[0] if box else ''))
+
+
+def read_category(box, text):
+    """Their category as the English cookbook calls it. The box first, then the categories at the end of the page."""
+    said = [box.get('Categorie', ''), *re.findall(r'\[\[Categorie:([^|\]]+)', text)]
+    return next((WORDS['categories'][c.lower()] for c in said if c.lower() in WORDS['categories']), 'Main course recipes')
+
+
+def read_cuisines(name, text):
+    named = [c.lower() for c in re.findall(r'(?:Categorie:|Kookboek/)(\w+) keuken', text)]
+    return list(dict.fromkeys(WORDS['cuisines'][c] for c in named if c in WORDS['cuisines'])) or (['dutch'] if 'tamppot' in name else [])
+
+
+def read_servings(box, text):
+    in_text = re.search(r'(?i)\bvoor (\d+(?: (?:à|a|tot) \d+)? personen)', text)
+    return plain(box.get('Porties', '')) or (in_text[1] if in_text else '')
+
+
 def parse(title, text):
     """-> a recipe, or None when it is an article about something else"""
-    box = dict(re.findall(r'(?m)^\s*\|\s*(\w+)\s*=[ \t]*(.*?)[ \t]*$', (re.search(r'(?s)\{\{Infobox recept(.*?)\n\}\}', text) or [''])[0]))
-    foods, steps, intro = [], [], ''
+    name, box = title.removeprefix('Kookboek/'), read_box(text)
+    foods, steps, intro, warnings = [], [], '', []
     for kind, heading, lines in sections(text):
-        marked = [(re.match(r'^\s*[*#:]+', x), x) for x in lines]
         if kind == 'food':
-            foods += [(plain(x[m.end():]), [l for one in LINK.finditer(x) if (l := link(one))]) for m, x in marked if m and plain(x[m.end():]) and not NO_FOOD.match(plain(x[m.end():]))]
+            foods += read_foods(lines)
         elif kind == 'step':
-            some = [plain(x[m.end():] if m else x) for m, x in marked if plain(x) and not re.match(r'^\s*(?:\{\||\|)', x)]
-            steps += [(heading, s) for s in some if len(s) > 3]
-        elif not intro:
-            intro = next((plain(x) for m, x in marked if not m and "'''" in x and len(plain(x)) > 30), '')
-    name = title.removeprefix('Kookboek/')
-    if len(foods) < 2 or not steps or '/' in name:
+            steps += [(heading, s) for s in read_steps(lines)]
+        else:
+            warnings += read_warnings(heading, lines)
+            intro = intro or read_intro(lines)
+    if len(foods) < 2 or not steps or '/' in name or name in NO_RECIPE:
         return None
-    category = next((c for c in [box.get('Categorie', '').lower(), *(c.lower() for c in re.findall(r'\[\[Categorie:([^|\]]+)', text))] if c in WORDS['categories']), None)
-    named = re.findall(r'(?:Categorie:|Kookboek/)(\w+) keuken', text)
-    cuisines = list(dict.fromkeys(WORDS['cuisines'][c.lower()] for c in named if c.lower() in WORDS['cuisines']))
-    return dict(title=re.sub(r' \(recept\)$', '', name), foods=foods, steps=steps, intro=intro, servings=plain(box.get('Porties', '')), time=dutch.time(plain(box.get('Tijd', ''))),
-                category=WORDS['categories'].get(category, 'Main course recipes'), cuisines=cuisines or (['dutch'] if 'tamppot' in name else []))
+    return dict(title=re.sub(r' \(recept\)$', '', name), foods=foods, steps=steps, intro=intro, warnings=list(dict.fromkeys(warnings)), servings=read_servings(box, text),
+                time=dutch.time(plain(box.get('Tijd', ''))), category=read_category(box, text), cuisines=read_cuisines(name, text))
 
 
 def convert(log=None):
@@ -140,6 +202,7 @@ def convert(log=None):
                 body += ['', f'### {heading}', '']
             seen = heading
             body.append(f'1. {step}')
+        body += ['', '## Warnings', '', *(f'- {w}' for w in r['warnings'])] if r['warnings'] else []
         (OUT/f'{name}.md').write_text('\n'.join(body) + '\n', encoding='utf-8')
         index.append({**{k: head[k] for k in ('title', 'source', 'language', 'cuisines', 'category', 'servings', 'time', 'quality')}, 'file': f'recipes/nl/{name}.md', 'ingredients': [f for f, _ in r['foods']], 'links': [l for _, l in r['foods']]})
     (OUT/'index.jsonl').write_text(''.join(json.dumps(x, ensure_ascii=False) + '\n' for x in index), encoding='utf-8')
@@ -152,6 +215,9 @@ def slug(text):
 
 
 # ---- which ingredient is it?
+OR = re.compile(r'\ben/of\b|\bof\b|/| en ')
+
+
 class Reader:
     """One line of a Dutch recipe -> ([ingredients], sure / unsure / unknown). A link of the writer counts most."""
 
@@ -159,18 +225,48 @@ class Reader:
         self.words = Words(types.SimpleNamespace(aliases=alias, names=names))
         self.known = lambda name: self.words.find(name.lower().split(' (')[0]) if name else None
 
-    def line(self, text, links=()):
+    def line(self, text, links=(), drink=False):
+        """drink: then "ijs" is ice and not ice cream"""
+        found, how = self._line(text, links)
+        if drink and 'ice-cream' in found and not re.search(r'(?i)roomijs|vanille', text):
+            found = ['ice' if i == 'ice-cream' else i for i in found]
+        if found == ['ground-beef'] and not re.search(r'(?i)rund|biefstuk', text):          # plain "gehakt" is often half pork
+            found = ['ground-beef', 'mixed-minced-meat']
+        return found, how
+
+    def _line(self, text, links):
         found = []
         for page, shown in links:
             if hit := self.known(shown) or self.known(page):                     # "wittewijnazijn" on the page Azijn: the word itself says more
                 found.append(hit)
         found = list(dict.fromkeys(found))
-        said = re.sub(r'\([^)]*\)', ' ', dutch.amount(text)).split(',')[0]
+        whole = re.sub(r'\([^)]*\)', ' ', dutch.amount(text))
+        said, *more = whole.split(',')
+        if len(found) == 1:
+            better, phrase = self.phrase(whole.replace(',', ' '))
+            if better and better != found[0] and ' ' in phrase and any(shown.lower() in phrase for _, shown in links if len(shown) > 3):
+                found = [better]                                                 # the link says salmon, the words say smoked salmon
+            others = [i for part in more for piece in OR.split(part) for i, sure in [self.one(piece)] if i and sure and i != found[0]]
+            if others:
+                return list(dict.fromkeys(found + others)), 'unsure'             # "scampi, garnalen, mosselen"
         if found:
             return found, 'sure' if len(found) == 1 or re.search(r'\b(?:of|en)\b|/', said) else 'unsure'
-        parts = [self.one(p) for p in re.split(r'\bof\b|/| en ', said) if re.search(r'[a-z]{2}', p)]
+        parts = [self.one(p) for p in OR.split(said) if re.search(r'[a-z]{2}', p)]
         hits = list(dict.fromkeys(i for i, _ in parts if i))
+        if not hits:                                                             # "alcohol van 94%, of brandewijn"
+            parts = [(i, False) for part in more for i, sure in map(self.one, OR.split(part)) if i and sure]
+            hits = list(dict.fromkeys(i for i, _ in parts))
         return hits, 'unknown' if not hits else 'sure' if all(sure for _, sure in parts) else 'unsure'
+
+    def phrase(self, text):
+        """-> (ingredient, its words) for the longest known name of two words or more"""
+        w = re.findall(r"[a-zà-ÿ'-]+", text.lower())
+        for size in range(min(4, len(w)), 1, -1):
+            for at in range(len(w) - size, -1, -1):
+                name = ' '.join(w[at:at + size])
+                if w[at] not in dutch.SMALL and w[at] not in dutch.UNITS and w[at + size - 1] not in dutch.SMALL and (hit := self.words._known(key(name))):
+                    return hit, name
+        return None, ''
 
     def one(self, text):
         """The longest known name in it. Sure when only small words are left: "2 verse tomaten, in blokjes"."""

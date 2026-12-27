@@ -4,19 +4,20 @@
 
 ## What it is
 
-Spice; for the species, use Q158468. [Wikipedia](https://en.wikipedia.org/wiki/Allspice) · [Wikidata Q1963621](https://www.wikidata.org/wiki/Q1963621)
+[Wikipedia](https://en.wikipedia.org/wiki/Allspice) · [Wikidata Q1963621](https://www.wikidata.org/wiki/Q1963621)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[anise](../ingredients/anise.md)**: 3 of our 50 recipes with allspice have it, 19.6 times as often as by chance
 - **[orange zest](../ingredients/orange-zest.md)**: 5 of our 50 recipes with allspice have it, 17.0 times as often as by chance
 - **[dark rum](../ingredients/dark-rum.md)**: 3 of our 50 recipes with allspice have it, 15.9 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 4 of our 50 recipes with allspice have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[cloves](../ingredients/cloves.md)**: 23 of our 50 recipes with allspice have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
-- **[mace](../ingredients/mace.md)**: 4 of our 50 recipes with allspice have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[onion powder](../ingredients/onion-powder.md)**: 3 of our 50 recipes with allspice have it, 9.8 times as often as by chance
 - **[nutmeg](../ingredients/nutmeg.md)**: 17 of our 50 recipes with allspice have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[ground ginger](../ingredients/ground-ginger.md)**: 5 of our 50 recipes with allspice have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
@@ -30,7 +31,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[dill seed](../ingredients/dill-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[candied ginger](../ingredients/candied-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[orange](../ingredients/orange.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
@@ -59,7 +60,7 @@ Allspice, ground (dried; same food).
 | Protein | 6.1 g |
 | Fat | 8.7 g |
 | Saturated fat | 2.5 g |
-| Salt | below 0.1925 g |
+| Salt | 0.1925 g (calculated) |
 | Calcium | 660 mg |
 | Iron | 7.1 mg |
 | Magnesium | 130 mg |

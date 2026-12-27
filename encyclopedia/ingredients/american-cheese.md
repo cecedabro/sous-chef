@@ -12,7 +12,8 @@ decilitre shredded: about 47.8 g ([USDA FoodData Central, SR Legacy 2018](../../
 
 ## Diet
 
-vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -36,17 +37,17 @@ Cheese, pasteurized process, American, fortified with vitamin D (as-sold; same f
 | Protein | 18.13 g |
 | Fat | 30.71 g |
 | Saturated fat | 18.057 g |
-| Carbohydrate | below 4.78 g |
+| Carbohydrate | 4.78 g (calculated) |
 | Sugars | 2.26 g |
 | Fibre | 0 g |
-| Salt | below 4.1775 g |
+| Salt | 4.1775 g (calculated) |
 | Calcium | 1045 mg |
 | Iron | 0.63 mg |
 | Magnesium | 26 mg |
 | Potassium | 132 mg |
 | Zinc | 2.49 mg |
 | Selenium | 20.2 µg |
-| Vitamin A | below 321.8 µg |
+| Vitamin A | 321.8 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.015 mg |
 | Vitamin B2 (riboflavin) | 0.234 mg |
 | Vitamin B3 (niacin) | 0.076 mg |

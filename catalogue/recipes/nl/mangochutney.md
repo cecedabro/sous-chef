@@ -20,7 +20,8 @@ quality: "A"
 - 30 gram verse gember
 - 1 rode peper
 - 2 tot 3 rijpe mango's
-- 0,5 liter wijnazijn
+- 0
+- 5 liter wijnazijn
 - 250 gram suiker
 - 1 theelepel mosterdzaad
 - 1 teentje knoflook

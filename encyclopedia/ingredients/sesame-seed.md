@@ -8,7 +8,8 @@ Seed of Sesamum indicum. [Wikidata Q12000036](https://www.wikidata.org/wiki/Q120
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -23,11 +24,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 41 recipes with sesame seed have it, 9.7 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 9 of our 41 recipes with sesame seed have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 41 recipes with sesame seed have it, 6.1 times as often as by chance
-- **[yeast](../ingredients/yeast.md)**: 3 of our 41 recipes with sesame seed have it, 5.7 times as often as by chance
+- **[dry yeast](../ingredients/dry-yeast.md)**: 4 of our 41 recipes with sesame seed have it, 5.5 times as often as by chance
 - **[almond](../ingredients/almond.md)**: 3 of our 41 recipes with sesame seed have it, 5.4 times as often as by chance
 - **[walnut](../ingredients/walnut.md)**: 3 of our 41 recipes with sesame seed have it, 5.3 times as often as by chance
 - **[chile powder](../ingredients/chile-powder.md)**: 4 of our 41 recipes with sesame seed have it, 5.0 times as often as by chance
-- **[dry yeast](../ingredients/dry-yeast.md)**: 3 of our 41 recipes with sesame seed have it, 4.2 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 5 of our 41 recipes with sesame seed have it, 3.6 times as often as by chance
 - **[gochujang](../ingredients/gochujang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
 - **[nori](../ingredients/nori.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes

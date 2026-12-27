@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Coix lacryma-jobi*. [Wikipedia](https://en.wikipedia.org/wiki/Job's_tears) · [Wikidata Q827098](https://www.wikidata.org/wiki/Q827098)
+Latin: *Coix lacryma-jobi*. [Wikipedia](https://en.wikipedia.org/wiki/Job's_tears) · [Wikidata Q827098](https://www.wikidata.org/wiki/Q827098)
 
 ## Nutrition per 100 g
 

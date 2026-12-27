@@ -12,7 +12,7 @@ decilitre crushed: about 35.5 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -48,17 +48,17 @@ Cookies, graham crackers, plain or honey (includes cinnamon) (as-sold; same food
 | Protein | 6.69 g |
 | Fat | 10.6 g |
 | Saturated fat | 1.633 g |
-| Carbohydrate | below 74.26 g |
+| Carbohydrate | 74.26 g (calculated) |
 | Sugars | 24.85 g |
 | Fibre | 3.4 g |
-| Salt | below 1.29 g |
+| Salt | 1.29 g (calculated) |
 | Calcium | 77 mg |
 | Iron | 3.78 mg |
 | Magnesium | 40 mg |
 | Potassium | 170 mg |
 | Zinc | 0.96 mg |
 | Selenium | 6.3 µg |
-| Vitamin A | below 0.2 µg |
+| Vitamin A | 0.2 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.265 mg |
 | Vitamin B2 (riboflavin) | 0.317 mg |
 | Vitamin B3 (niacin) | 4.439 mg |

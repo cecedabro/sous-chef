@@ -12,7 +12,8 @@ decilitre: about 114.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
+- vegetarian: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -35,17 +36,17 @@ Sauce, steak, tomato based (as-sold; same food).
 | Protein | 1.25 g |
 | Fat | 0.23 g |
 | Saturated fat | 0 g |
-| Carbohydrate | below 20.54 g |
+| Carbohydrate | 20.54 g (calculated) |
 | Sugars | 9.82 g |
 | Fibre | 1.5 g |
-| Salt | below 4.1175 g |
+| Salt | 4.1175 g (calculated) |
 | Calcium | 19 mg |
 | Iron | 1.37 mg |
 | Magnesium | 17 mg |
 | Potassium | 312 mg |
 | Zinc | 0.34 mg |
 | Selenium | 0.8 µg |
-| Vitamin A | below 29.5 µg |
+| Vitamin A | 29.5 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.034 mg |
 | Vitamin B2 (riboflavin) | 0.054 mg |
 | Vitamin B3 (niacin) | 0.913 mg |

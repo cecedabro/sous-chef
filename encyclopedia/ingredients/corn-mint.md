@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Mentha arvensis*. [Wikipedia](https://en.wikipedia.org/wiki/Mentha_arvensis) · [Nederlands](https://nl.wikipedia.org/wiki/Akkermunt) · [Wikidata Q160585](https://www.wikidata.org/wiki/Q160585)
+Latin: *Mentha arvensis*. [Wikipedia](https://en.wikipedia.org/wiki/Mentha_arvensis) · [Nederlands](https://nl.wikipedia.org/wiki/Akkermunt) · [Wikidata Q160585](https://www.wikidata.org/wiki/Q160585)
 
 ## In the wild
 

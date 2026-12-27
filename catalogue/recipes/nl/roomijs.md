@@ -5,7 +5,8 @@ source: "https://nl.wikibooks.org/wiki/Kookboek/Roomijs"
 revision: 426139
 license: "CC BY-SA 4.0"
 category: "Dessert recipes"
-quality: "B"
+servings: "4 personen"
+quality: "A"
 ---
 
 # Roomijs

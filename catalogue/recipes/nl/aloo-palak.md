@@ -33,8 +33,6 @@ Aloo palak is een Noord-Indiaas bijgerecht van spinazie met gekookte aardappelen
 - ½ tl. gedroogde fenegriekblad (Kasoori methi)
 - Zout naar smaak
 - snijplank en koksmes
-- pan om in te bakken
-- pan om in te koken
 - (houten) spatel
 
 ## Procedure

@@ -8,7 +8,8 @@ decilitre: about 51.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -35,10 +36,10 @@ Sorghum flour, whole-grain (as-sold; same food).
 | Protein | 8.43 g |
 | Fat | 3.34 g |
 | Saturated fat | 0.528 g |
-| Carbohydrate | below 70.04 g |
+| Carbohydrate | 70.04 g (calculated) |
 | Sugars | 1.94 g |
 | Fibre | 6.6 g |
-| Salt | below 0.0075 g |
+| Salt | 0.0075 g (calculated) |
 | Calcium | 12 mg |
 | Iron | 3.14 mg |
 | Magnesium | 123 mg |

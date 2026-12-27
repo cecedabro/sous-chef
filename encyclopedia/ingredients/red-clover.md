@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Trifolium pratense*. [Wikipedia](https://en.wikipedia.org/wiki/Trifolium_pratense) · [Nederlands](https://nl.wikipedia.org/wiki/Rode_klaver) · [Wikidata Q156635](https://www.wikidata.org/wiki/Q156635)
+Latin: *Trifolium pratense*. [Wikipedia](https://en.wikipedia.org/wiki/Trifolium_pratense) · [Nederlands](https://nl.wikipedia.org/wiki/Rode_klaver) · [Wikidata Q156635](https://www.wikidata.org/wiki/Q156635)
 
 ## In the wild
 

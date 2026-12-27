@@ -26,9 +26,9 @@ Counted in our own 163 open recipes, so this shows what those cooks do, not a wh
 - [mozzarella](../ingredients/mozzarella.md): in 23 recipes, 10 times as often as in all recipes
 - [ricotta](../ingredients/ricotta.md): in 10 recipes, 9 times as often as in all recipes
 - [pasta](../ingredients/pasta.md): in 13 recipes, 9 times as often as in all recipes
+- [parmesan](../ingredients/parmesan.md): in 38 recipes, 9 times as often as in all recipes
 - [plum tomato](../ingredients/plum-tomato.md): in 7 recipes, 9 times as often as in all recipes
 - [pine nut](../ingredients/pine-nut.md): in 6 recipes, 9 times as often as in all recipes
-- [parmesan](../ingredients/parmesan.md): in 35 recipes, 8 times as often as in all recipes
 
 ## Flavours that return in threes
 
@@ -36,12 +36,12 @@ Counted in our own 163 open recipes, so this shows what those cooks do, not a wh
 - [basil](../ingredients/basil.md) + [oregano](../ingredients/oregano.md) + [parsley](../ingredients/parsley.md): 4 recipes
 - [basil](../ingredients/basil.md) + [oregano](../ingredients/oregano.md) + [tomato paste](../ingredients/tomato-paste.md): 4 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md): 4 recipes
+- [canned tomato](../ingredients/canned-tomato.md) + [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md): 4 recipes
 - [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [tomato paste](../ingredients/tomato-paste.md): 4 recipes
 - [basil](../ingredients/basil.md) + [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md): 3 recipes
 - [basil](../ingredients/basil.md) + [oregano](../ingredients/oregano.md) + [thyme](../ingredients/thyme.md): 3 recipes
 - [basil](../ingredients/basil.md) + [oregano](../ingredients/oregano.md) + [tomato](../ingredients/tomato.md): 3 recipes
 - [basil](../ingredients/basil.md) + [oregano](../ingredients/oregano.md) + [tomato purée](../ingredients/tomato-puree.md): 3 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [tomato paste](../ingredients/tomato-paste.md): 3 recipes
 
 ## Methods
 

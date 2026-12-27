@@ -6,7 +6,7 @@ revision: 428754
 license: "CC BY-SA 4.0"
 category: "Beverage recipes"
 servings: "8-10"
-time: "30 minutes + 1 nacht"
+time: "30 minutes + 8 hours"
 quality: "A"
 ---
 

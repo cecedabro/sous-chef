@@ -12,7 +12,8 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -28,18 +29,18 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[rye flour](../ingredients/rye-flour.md)**: 3 of our 478 recipes with milk have it, 6.7 times as often as by chance
-- **[custard powder](../ingredients/custard-powder.md)**: 3 of our 478 recipes with milk have it, 6.7 times as often as by chance
-- **[whipped topping](../ingredients/whipped-topping.md)**: 4 of our 478 recipes with milk have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[quick oats](../ingredients/quick-oats.md)**: 3 of our 478 recipes with milk have it, 5.3 times as often as by chance
-- **[almond extract](../ingredients/almond-extract.md)**: 7 of our 478 recipes with milk have it, 5.2 times as often as by chance
-- **[instant coffee](../ingredients/instant-coffee.md)**: 6 of our 478 recipes with milk have it, 4.8 times as often as by chance
-- **[suet](../ingredients/suet.md)**: 4 of our 478 recipes with milk have it, 4.4 times as often as by chance
-- **[pistachio](../ingredients/pistachio.md)**: 9 of our 478 recipes with milk have it, 4.2 times as often as by chance
-- **[yeast](../ingredients/yeast.md)**: 25 of our 478 recipes with milk have it, 4.1 times as often as by chance
-- **[macaroni](../ingredients/macaroni.md)**: 6 of our 478 recipes with milk have it, 4.1 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 92 of our 478 recipes with milk have it, 3.6 times as often as by chance
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 10 of our 478 recipes with milk have it, 3.4 times as often as by chance
+- **[rye flour](../ingredients/rye-flour.md)**: 3 of our 476 recipes with milk have it, 6.7 times as often as by chance
+- **[custard powder](../ingredients/custard-powder.md)**: 3 of our 476 recipes with milk have it, 6.7 times as often as by chance
+- **[whipped topping](../ingredients/whipped-topping.md)**: 4 of our 476 recipes with milk have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[quick oats](../ingredients/quick-oats.md)**: 3 of our 476 recipes with milk have it, 5.3 times as often as by chance
+- **[instant coffee](../ingredients/instant-coffee.md)**: 6 of our 476 recipes with milk have it, 4.9 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 4 of our 476 recipes with milk have it, 4.5 times as often as by chance
+- **[almond extract](../ingredients/almond-extract.md)**: 6 of our 476 recipes with milk have it, 4.5 times as often as by chance
+- **[pistachio](../ingredients/pistachio.md)**: 9 of our 476 recipes with milk have it, 4.2 times as often as by chance
+- **[macaroni](../ingredients/macaroni.md)**: 6 of our 476 recipes with milk have it, 4.1 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 22 of our 476 recipes with milk have it, 3.8 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 92 of our 476 recipes with milk have it, 3.6 times as often as by chance
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 10 of our 476 recipes with milk have it, 3.4 times as often as by chance
 - **[waffle](../ingredients/waffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[wafer](../ingredients/wafer.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[shortbread](../ingredients/shortbread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -102,7 +103,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica topic/milk](https://www.britannica.com/topic/milk)
 
-## Recipes (478)
+## Recipes (476)
 
 - [Café au Lait](../../catalogue/recipes/c/cafe-au-lait.md)
 - [Cookies and Milk](../../catalogue/recipes/c/cookies-and-milk.md)

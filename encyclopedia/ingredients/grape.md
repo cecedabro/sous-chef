@@ -12,7 +12,8 @@ decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -43,7 +44,7 @@ When choosing grapes, look for those that are plump and well-attached to their s
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Grape), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Depending on the variety, grapes ripen from summer to fall, though some varieties can extend into the spring and winter.
 

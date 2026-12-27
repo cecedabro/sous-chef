@@ -16,17 +16,17 @@ Squash, summer, all varieties, raw (raw; same food).
 | Protein | 1.21 g |
 | Fat | 0.18 g |
 | Saturated fat | 0.044 g |
-| Carbohydrate | below 2.25 g |
+| Carbohydrate | 2.25 g (calculated) |
 | Sugars | 2.2 g |
 | Fibre | 1.1 g |
-| Salt | below 0.005 g |
+| Salt | 0.005 g (calculated) |
 | Calcium | 15 mg |
 | Iron | 0.35 mg |
 | Magnesium | 17 mg |
 | Potassium | 262 mg |
 | Zinc | 0.29 mg |
 | Selenium | 0.2 µg |
-| Vitamin A | below 20 µg |
+| Vitamin A | 20 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.048 mg |
 | Vitamin B2 (riboflavin) | 0.142 mg |
 | Vitamin B3 (niacin) | 0.487 mg |

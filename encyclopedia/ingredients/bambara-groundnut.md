@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Vigna subterranea*. [Wikipedia](https://en.wikipedia.org/wiki/Vigna_subterranea) · [Wikidata Q338219](https://www.wikidata.org/wiki/Q338219)
+Latin: *Vigna subterranea*. [Wikipedia](https://en.wikipedia.org/wiki/Vigna_subterranea) · [Wikidata Q338219](https://www.wikidata.org/wiki/Q338219)
 
 ## Nutrition per 100 g
 

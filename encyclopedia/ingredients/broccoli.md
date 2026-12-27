@@ -12,7 +12,8 @@ floret: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -28,12 +29,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[cauliflower](../ingredients/cauliflower.md)**: 4 of our 23 recipes with broccoli have it, 32.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[green bean](../ingredients/green-bean.md)**: 4 of our 23 recipes with broccoli have it, 22.3 times as often as by chance
 - **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 23 recipes with broccoli have it, 19.1 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 5 of our 23 recipes with broccoli have it, 9.4 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 5 of our 23 recipes with broccoli have it, 9.6 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 23 recipes with broccoli have it, 9.2 times as often as by chance
 - **[red onion](../ingredients/red-onion.md)**: 3 of our 23 recipes with broccoli have it, 8.8 times as often as by chance
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 23 recipes with broccoli have it, 8.3 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 23 recipes with broccoli have it, 6.8 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 23 recipes with broccoli have it, 5.7 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 23 recipes with broccoli have it, 6.9 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 3 of our 23 recipes with broccoli have it, 6.3 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 4 of our 23 recipes with broccoli have it, 5.0 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 7 of our 23 recipes with broccoli have it, 5.0 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 3 of our 23 recipes with broccoli have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
@@ -55,7 +56,11 @@ When buying broccoli, look for clean stems that are not dry or split. When buyin
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Broccoli), CC BY-SA 4.0.
 
-## Season
+## In season in the Netherlands
+
+autumn. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
+
+## What the cookbook says about the season
 
 The calabrese broccoli season starts slowly in the summer, and peaks in the autumn.
 

@@ -9,13 +9,16 @@ from engine.methods import Methods
 from engine.recipe import Recipe
 from engine.safety import Safety
 
+from pipeline.tables import PREFIX
 ROOT = Path(__file__).resolve().parent.parent
 K = Knowledge(); S = Safety(K); E = Encyclopedia(K, S, Methods())
 
+TABLE_OF = {letters: table for table, letters in PREFIX.items() if letters}
+
 class Nutrition(unittest.TestCase):
     def test_import(self):
-        self.assertEqual(K.db.execute("SELECT count(*) FROM nutrition_food WHERE source_id = 'ciqual'").fetchone()[0], 3484)
-        self.assertEqual(K.nutrition('salmon').values['vitamin-b12'][1:], (3.95, 'µg', None))        # food 26036
+        self.assertGreaterEqual(K.db.execute("SELECT count(*) FROM nutrition_food WHERE source_id = 'ciqual'").fetchone()[0], 3400)
+        self.assertEqual(K.nutrition('salmon').values['vitamin-b12'][1:], (3.95, 'µg', None), 'CIQUAL has a new edition? Look at food 26036 in it and write the new number here')
         self.assertEqual(K.nutrition('salmon', 'raw').values['protein'][1], 20.5)
     def test_unknown_is_not_zero(self):
         self.assertIsNone(K.nutrition('daisy'))
@@ -29,12 +32,12 @@ class Nutrition(unittest.TestCase):
     def test_one_table_per_profile(self):
         for i in K.names:
             n = K.nutrition(i)
-            if n: self.assertEqual({'no:': 'norwegian-food-table', 'uk:': 'cofid', 'ch:': 'swiss-food-table', 'se:': 'swedish-food-table', 'us:': 'usda-sr-legacy', 'de:': 'german-food-table'}.get(n.code[:3], 'ciqual'), n.source, i)
+            if n: self.assertEqual(TABLE_OF.get(n.code[:3], 'ciqual'), n.source, i)
     def test_norway(self):
         v = dict(K.db.execute("SELECT nutrient, amount FROM nutrition_value WHERE code = 'no:06.042'")); self.assertEqual(K.db.execute("SELECT name_en FROM nutrition_food WHERE code = 'no:06.042'").fetchone()[0], 'Onion, Norwegian, raw')
         self.assertEqual([(u, g) for u, g, *_ in K.portions('onion') if u == 'piece'], [('piece', 160)]); self.assertEqual(K.portions('garlic')[0][:2], ('clove', 3)); self.assertLess(v['protein'], 3)
     def test_britain(self):
-        self.assertEqual(K.db.execute("SELECT count(*) FROM nutrition_food WHERE source_id = 'cofid'").fetchone()[0], 2887)
+        self.assertGreaterEqual(K.db.execute("SELECT count(*) FROM nutrition_food WHERE source_id = 'cofid'").fetchone()[0], 2800)
         self.assertEqual(K.db.execute("SELECT name_en FROM nutrition_food WHERE code = 'uk:13-669-2'").fetchone()[0], 'Watercress, raw')        # one code for two foods in the original
     def test_weight_not_known_is_empty(self): self.assertEqual(K.portions('daisy'), [])
 

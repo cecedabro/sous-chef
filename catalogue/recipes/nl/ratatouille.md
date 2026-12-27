@@ -24,7 +24,9 @@ Ratatouille is een groentengerecht afkomstig uit de Franse regio Provence.
 - 4 paprika's (2 gele en 2 groene), zaadjes verwijderd en in kleine stukjes gesneden
 - 4 tomaten, in kleine stukjes gesneden
 - 6 eetlepels olijfolie
-- 1 takje rozemarijn, 1 laurierblad, 1 takje tijm
+- 1 takje rozemarijn
+- 1 laurierblad
+- 1 takje tijm
 - zout, peper
 
 ## Procedure

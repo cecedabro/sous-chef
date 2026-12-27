@@ -12,7 +12,8 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -24,12 +25,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[salsa](../ingredients/salsa.md)**: 3 of our 24 recipes with black bean have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[kidney bean](../ingredients/kidney-bean.md)**: 5 of our 24 recipes with black bean have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[chili powder](../ingredients/chili-powder.md)**: 5 of our 24 recipes with black bean have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[canned tomato](../ingredients/canned-tomato.md)**: 8 of our 24 recipes with black bean have it, 14.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[canned tomato](../ingredients/canned-tomato.md)**: 8 of our 24 recipes with black bean have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[corn](../ingredients/corn.md)**: 3 of our 24 recipes with black bean have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[sour cream](../ingredients/sour-cream.md)**: 4 of our 24 recipes with black bean have it, 8.4 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 24 recipes with black bean have it, 7.7 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 11 of our 24 recipes with black bean have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 24 recipes with black bean have it, 6.3 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 24 recipes with black bean have it, 5.9 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 4 of our 24 recipes with black bean have it, 5.8 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 24 recipes with black bean have it, 4.5 times as often as by chance
 - **[great northern bean](../ingredients/great-northern-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes

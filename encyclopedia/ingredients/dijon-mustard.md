@@ -12,7 +12,8 @@ tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -28,7 +29,7 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 6 of our 49 recipes with dijon mustard have it, 6.3 times as often as by chance
 - **[cheddar](../ingredients/cheddar.md)**: 4 of our 49 recipes with dijon mustard have it, 6.0 times as often as by chance
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 5 of our 49 recipes with dijon mustard have it, 5.3 times as often as by chance
-- **[ice](../ingredients/ice.md)**: 3 of our 49 recipes with dijon mustard have it, 5.2 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 3 of our 49 recipes with dijon mustard have it, 4.9 times as often as by chance
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 5 of our 49 recipes with dijon mustard have it, 4.9 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 7 of our 49 recipes with dijon mustard have it, 4.2 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 9 of our 49 recipes with dijon mustard have it, 3.4 times as often as by chance
@@ -81,8 +82,8 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - [Apple Stuffed Pork Loin](../../catalogue/recipes/a/apple-stuffed-pork-loin.md)
 - [Grilled Filet Mignon with a Cognac Reduction](../../catalogue/recipes/g/grilled-filet-mignon-with-a-cognac-reduction.md)
 - [Grilled Pork Loin](../../catalogue/recipes/g/grilled-pork-loin.md)
+- [Yogonaise](../../catalogue/recipes/nl/yogonaise.md)
 - [Basic Vinaigrette](../../catalogue/recipes/b/basic-vinaigrette.md)
-- [Grilled Chicken and Arugula Salad](../../catalogue/recipes/g/grilled-chicken-and-arugula-salad.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

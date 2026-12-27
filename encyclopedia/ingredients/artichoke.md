@@ -8,7 +8,8 @@ Vegetable, a variety of a species of thistle cultivated as food. [Wikipedia](htt
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -28,7 +29,7 @@ Artichokes remain fairly constant in appearance for weeks, but flavor is adverse
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Artichoke), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Most species of artichoke have their peak season in spring, but some species produce all year round (with some having their peak in autumn), especially in locations closer to the equator. Artichokes harvested in the winter and spring will be globe-shaped, whereas artichokes harvested in the summer and fall will be more conical.
 

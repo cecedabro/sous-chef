@@ -8,7 +8,8 @@ Green peas that have dried out naturally. Latin: *Pisum sativum var. medullare*.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -23,7 +24,7 @@ Peas, marrowfat, canned, re-heated, drained (tinned; same food).
 | Carbohydrate | 13.8 g |
 | Sugars | 0.9 g |
 | Fibre | 5 g |
-| Salt | below 0.4 g |
+| Salt | 0.4 g (calculated) |
 | Calcium | 26 mg |
 | Iron | 1.5 mg |
 | Magnesium | 22 mg |

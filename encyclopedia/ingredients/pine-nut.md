@@ -12,7 +12,8 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -24,10 +25,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[mint](../ingredients/mint.md)**: 3 of our 18 recipes with pine nut have it, 9.5 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 3 of our 18 recipes with pine nut have it, 9.7 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 4 of our 18 recipes with pine nut have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[raisin](../ingredients/raisin.md)**: 3 of our 18 recipes with pine nut have it, 6.7 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 3 of our 18 recipes with pine nut have it, 6.3 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 3 of our 18 recipes with pine nut have it, 6.3 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 9 of our 18 recipes with pine nut have it, 3.3 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 18 recipes with pine nut have it, 2.2 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 3 of our 18 recipes with pine nut have it, 2.0 times as often as by chance

@@ -11,7 +11,7 @@ Counted in our own 39 open recipes, so this shows what those cooks do, not a who
 - [cumin](../ingredients/cumin.md): in 22 recipes, 9 times as often as in all recipes
 - [cardamom](../ingredients/cardamom.md): in 6 recipes, 9 times as often as in all recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md): in 16 recipes, 8 times as often as in all recipes
-- [parsley](../ingredients/parsley.md): in 24 recipes, 8 times as often as in all recipes
+- [parsley](../ingredients/parsley.md): in 24 recipes, 7 times as often as in all recipes
 - [coriander seed](../ingredients/coriander-seed.md): in 10 recipes, 7 times as often as in all recipes
 - [cinnamon](../ingredients/cinnamon.md): in 6 recipes, 1.9 times as often as in all recipes
 - [salt](../ingredients/salt.md): in 37 recipes, 1.7 times as often as in all recipes
@@ -28,7 +28,7 @@ Counted in our own 39 open recipes, so this shows what those cooks do, not a who
 - [vegetable stock](../ingredients/vegetable-stock.md): in 6 recipes, 11 times as often as in all recipes
 - [ginger](../ingredients/ginger.md): in 15 recipes, 9 times as often as in all recipes
 - [cabbage](../ingredients/cabbage.md): in 3 recipes, 7 times as often as in all recipes
-- [beef](../ingredients/beef.md): in 5 recipes, 6 times as often as in all recipes
+- [beef](../ingredients/beef.md): in 5 recipes, 7 times as often as in all recipes
 - [beef stock](../ingredients/beef-stock.md): in 3 recipes, 6 times as often as in all recipes
 
 ## Flavours that return in threes

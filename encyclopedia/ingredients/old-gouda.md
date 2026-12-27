@@ -8,11 +8,16 @@ slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
 - allergen: contains milk
+
+## Goes with
+
+- **[egg](../ingredients/egg.md)**: 3 of our 4 recipes with old gouda have it, 3.9 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 3 of our 4 recipes with old gouda have it, 3.8 times as often as by chance
 
 ## Nutrition per 100 g
 
@@ -49,8 +54,11 @@ Gouda cheese, from cow's milk (as-sold; borrowed from gouda).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 12736. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (4)
 
+- [Eierfondue](../../catalogue/recipes/nl/eierfondue.md)
+- [Hartige rijstkoekjes](../../catalogue/recipes/nl/hartige-rijstkoekjes.md)
+- [Kaaskroketten](../../catalogue/recipes/nl/kaaskroketten.md)
 - [Bloemkool met kaas en prei](../../catalogue/recipes/nl/bloemkool-met-kaas-en-prei.md)
 
 ---

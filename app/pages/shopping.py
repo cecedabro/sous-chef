@@ -53,11 +53,12 @@ def add(app, c):
         return c.go(back, listed(new) if new else 'Already on the list' if wanted else '')
 
     def add_missing(recipe, factor):
-        """Everything of this dish that is not at home goes on the list, with the amount"""
-        home, new = finder.home(kitchen.stock()), []
+        """What the page of the recipe calls missing goes on the list, with the amount"""
+        stock, new = kitchen.stock(), []
+        home = finder.home(stock)
         for line in finder.lines[recipe]:
-            if not line.sure or not line.options or {'water', 'ice'} & set(line.options) or finder.at_home(line.options, home):
-                continue
+            if not line.sure or not line.options or {'water', 'ice'} & set(line.options) or finder.at_home(line.options, home) or finder.maybe(line.options, stock):
+                continue                                                   # "maybe" is on the page of the recipe: you have lemon, no lemon juice
             i = line.options[0]
             if kitchen.want(i, k.names[i], recipe, scale(line.text, factor)[:120]):
                 new.append(k.names[i])

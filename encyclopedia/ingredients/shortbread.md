@@ -8,7 +8,7 @@ Scottish biscuit. [Wikipedia](https://en.wikipedia.org/wiki/Shortbread) · [Nede
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -28,7 +28,7 @@ Shortbread (as-sold; same food).
 | Carbohydrate | 62.2 g |
 | Sugars | 15.6 g |
 | Fibre | 2.2 g |
-| Salt | below 0.8025 g |
+| Salt | 0.8025 g (calculated) |
 | Calcium | 138 mg |
 | Iron | 1.5 mg |
 | Magnesium | 15 mg |

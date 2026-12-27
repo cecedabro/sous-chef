@@ -7,7 +7,7 @@ license: "CC BY-SA 4.0"
 cuisines: ["belgian"]
 category: "Cookie recipes"
 servings: "30 stuks"
-time: "2 keer ± 30 minutes + een nacht opstijven"
+time: "2 keer ± 30 minutes + 8 hours opstijven"
 quality: "B"
 ---
 

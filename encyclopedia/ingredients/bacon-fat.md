@@ -8,13 +8,14 @@ decilitre: about 87.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 13 recipes with bacon fat have it, 20.0 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 5 of our 13 recipes with bacon fat have it, 11.5 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 3 of our 13 recipes with bacon fat have it, 9.1 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 3 of our 13 recipes with bacon fat have it, 9.0 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 3 of our 13 recipes with bacon fat have it, 3.4 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 6 of our 13 recipes with bacon fat have it, 2.4 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 5 of our 13 recipes with bacon fat have it, 2.0 times as often as by chance
@@ -34,17 +35,17 @@ Animal fat, bacon grease (as-sold; same food).
 | Protein | 0 g |
 | Fat | 99.5 g |
 | Saturated fat | 39.004 g |
-| Carbohydrate | below 0 g |
+| Carbohydrate | 0 g (calculated) |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 0.375 g |
+| Salt | 0.375 g (calculated) |
 | Calcium | 0 mg |
 | Iron | 0 mg |
 | Magnesium | 0 mg |
 | Potassium | 0 mg |
 | Zinc | 0.11 mg |
 | Selenium | 0 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0 mg |
 | Vitamin B2 (riboflavin) | 0 mg |
 | Vitamin B3 (niacin) | 0 mg |

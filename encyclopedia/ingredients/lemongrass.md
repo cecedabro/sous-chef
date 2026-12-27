@@ -12,7 +12,8 @@ decilitre: about 28.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -75,14 +76,14 @@ Lemon grass (citronella), raw (raw; same food).
 | Protein | 1.82 g |
 | Fat | 0.49 g |
 | Saturated fat | 0.119 g |
-| Salt | below 0.015 g |
+| Salt | 0.015 g (calculated) |
 | Calcium | 65 mg |
 | Iron | 8.17 mg |
 | Magnesium | 60 mg |
 | Potassium | 723 mg |
 | Zinc | 2.23 mg |
 | Selenium | 0.7 µg |
-| Vitamin A | below 0.5 µg |
+| Vitamin A | 0.5 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.065 mg |
 | Vitamin B2 (riboflavin) | 0.135 mg |
 | Vitamin B3 (niacin) | 1.101 mg |

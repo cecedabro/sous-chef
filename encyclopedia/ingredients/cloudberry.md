@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Rubus chamaemorus*. [Wikipedia](https://en.wikipedia.org/wiki/Rubus_chamaemorus) · [Nederlands](https://nl.wikipedia.org/wiki/Kruipbraam) · [Wikidata Q160092](https://www.wikidata.org/wiki/Q160092)
+Latin: *Rubus chamaemorus*. [Wikipedia](https://en.wikipedia.org/wiki/Rubus_chamaemorus) · [Nederlands](https://nl.wikipedia.org/wiki/Kruipbraam) · [Wikidata Q160092](https://www.wikidata.org/wiki/Q160092)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Choosing and keeping
 

@@ -8,11 +8,12 @@ Rendered animal fat, particularly from cows and sheep, generally processed from 
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[potato](../ingredients/potato.md)**: 3 of our 3 recipes with beef tallow have it, 14.7 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 3 of our 3 recipes with beef tallow have it, 14.8 times as often as by chance
 - **[puff pastry](../ingredients/puff-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
 ## Nutrition per 100 g
@@ -28,7 +29,7 @@ Dripping, beef (as-sold; same food).
 | Carbohydrate | trace |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 0.0125 g |
+| Salt | 0.0125 g (calculated) |
 | Calcium | 1 mg |
 | Iron | 0.2 mg |
 | Magnesium | trace |

@@ -25,7 +25,9 @@ quality: "A"
 - 650-850 g overige groente naar keuze, bijvoorbeeld
 - 300-400 g prei en 300-400 g tomaten
 - 300-400 g courgette, 300-400 g tomaten
-- 250 g paprika, 250 g tomaten, 1 prei
+- 250 g paprika
+- 250 g tomaten
+- 1 prei
 - knolselderij, winterpeen, prei, paprika, tomaten
 - paprika, sperziebonen, prei, witte kool of spitskool, taugé
 - 3-4 eetlepels ketjap

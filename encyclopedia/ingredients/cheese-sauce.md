@@ -8,7 +8,8 @@ Type of sauce. [Wikipedia](https://en.wikipedia.org/wiki/Cheese_sauce) · [Neder
 
 ## Diet
 
-vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -27,7 +28,7 @@ Cheese sauce, made with whole milk, homemade (as-sold; same food).
 | Carbohydrate | 8.9 g |
 | Sugars | 4.1 g |
 | Fibre | 0.2 g |
-| Salt | below 0.53 g |
+| Salt | 0.53 g (calculated) |
 | Calcium | 246 mg |
 | Iron | 0.19 mg |
 | Magnesium | 16 mg |

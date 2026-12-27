@@ -8,7 +8,8 @@ Vernacular name used for a group of fishes. [Wikipedia](https://en.wikipedia.org
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -37,7 +38,7 @@ Bass, sea, flesh only, raw (raw; same food).
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 0.18 g |
+| Salt | 0.18 g (calculated) |
 | Calcium | 14 mg |
 | Iron | 0.27 mg |
 | Magnesium | 30 mg |

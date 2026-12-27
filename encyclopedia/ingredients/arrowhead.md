@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Sagittaria sagittifolia*. [Wikipedia](https://en.wikipedia.org/wiki/Sagittaria_sagittifolia) · [Nederlands](https://nl.wikipedia.org/wiki/Pijlkruid) · [Wikidata Q161565](https://www.wikidata.org/wiki/Q161565)
+Latin: *Sagittaria sagittifolia*. [Wikipedia](https://en.wikipedia.org/wiki/Sagittaria_sagittifolia) · [Nederlands](https://nl.wikipedia.org/wiki/Pijlkruid) · [Wikidata Q161565](https://www.wikidata.org/wiki/Q161565)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ piece large: about 25 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -24,7 +25,7 @@ Arrowhead, raw (raw; same food).
 | Protein | 5 g |
 | Fat | 0.3 g |
 | Carbohydrate | 21.5 g |
-| Salt | below 0.055 g |
+| Salt | 0.055 g (calculated) |
 | Calcium | 13 mg |
 | Iron | 2.6 mg |
 | Magnesium | 51 mg |

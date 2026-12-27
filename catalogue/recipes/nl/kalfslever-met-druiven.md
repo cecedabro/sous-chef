@@ -5,7 +5,8 @@ source: "https://nl.wikibooks.org/wiki/Kookboek/Kalfslever_met_druiven"
 revision: 428106
 license: "CC BY-SA 4.0"
 category: "Meat recipes"
-quality: "B"
+servings: "4 à 5 personen"
+quality: "A"
 ---
 
 # Kalfslever met druiven
@@ -29,5 +30,4 @@ quality: "B"
 1. Verwarm de "zak" in een koekenpan of op een grill en laat hem in ongeveer een uur gaar worden, zodat het een ronde rol wordt.
 1. Garneer de rol aan een kant met eidooiers die vermengd zijn met het sandelhoutpoeder en aan de andere kant met eidooiers en peterselie. Snijd het gerecht in plakken. Pas op met rauwe eieren, zie Waarschuwing!
 1. Het net hoeft niet mee opgegeten te worden, maar dit mag wel.
-1. {{Bron bronvermelding=
 1. Winter, J.M. van (1976) Van soeter cokene. Recepten uit de oudheid en de middeleeuwen, Haarlem: Fibula-van Dishoeck, , p.123.

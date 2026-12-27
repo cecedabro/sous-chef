@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Arctium lappa*. [Wikipedia](https://en.wikipedia.org/wiki/Arctium_lappa) · [Nederlands](https://nl.wikipedia.org/wiki/Grote_klit) · [Wikidata Q26932](https://www.wikidata.org/wiki/Q26932)
+Latin: *Arctium lappa*. [Wikipedia](https://en.wikipedia.org/wiki/Arctium_lappa) · [Nederlands](https://nl.wikipedia.org/wiki/Grote_klit) · [Wikidata Q26932](https://www.wikidata.org/wiki/Q26932)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## In the wild
 
@@ -26,17 +27,17 @@ Burdock root, raw (raw; same food).
 | Protein | 1.53 g |
 | Fat | 0.15 g |
 | Saturated fat | 0.025 g |
-| Carbohydrate | below 14.04 g |
+| Carbohydrate | 14.04 g (calculated) |
 | Sugars | 2.9 g |
 | Fibre | 3.3 g |
-| Salt | below 0.0125 g |
+| Salt | 0.0125 g (calculated) |
 | Calcium | 41 mg |
 | Iron | 0.8 mg |
 | Magnesium | 38 mg |
 | Potassium | 308 mg |
 | Zinc | 0.33 mg |
 | Selenium | 0.7 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.01 mg |
 | Vitamin B2 (riboflavin) | 0.03 mg |
 | Vitamin B3 (niacin) | 0.3 mg |

@@ -8,7 +8,8 @@ Essential condiment used in Japanese cuisine. [Wikipedia](https://en.wikipedia.o
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -21,7 +22,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - **[soy sauce](../ingredients/soy-sauce.md)**: 8 of our 11 recipes with mirin have it, 23.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 11 recipes with mirin have it, 11.3 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 4 of our 11 recipes with mirin have it, 10.6 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 4 of our 11 recipes with mirin have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[ginger](../ingredients/ginger.md)**: 4 of our 11 recipes with mirin have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
 - **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes

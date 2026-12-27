@@ -8,7 +8,7 @@ High-quality chocolate that contains a higher percentage of cocoa butter than ba
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 

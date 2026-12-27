@@ -12,7 +12,7 @@ decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -28,17 +28,17 @@ Cheese, mozzarella, low moisture, part-skim (as-sold; same food).
 | Protein | 23.75 g |
 | Fat | 19.78 g |
 | Saturated fat | 11.295 g |
-| Carbohydrate | below 5.58 g |
+| Carbohydrate | 5.58 g (calculated) |
 | Sugars | 1.9 g |
 | Fibre | 0 g |
-| Salt | below 1.665 g |
+| Salt | 1.665 g (calculated) |
 | Calcium | 697 mg |
 | Iron | 0.22 mg |
 | Magnesium | 27 mg |
 | Potassium | 188 mg |
 | Zinc | 3.62 mg |
 | Selenium | 27.6 µg |
-| Vitamin A | below 231.5 µg |
+| Vitamin A | 231.5 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.024 mg |
 | Vitamin B2 (riboflavin) | 0.353 mg |
 | Vitamin B3 (niacin) | 0.111 mg |

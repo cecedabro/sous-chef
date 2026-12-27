@@ -8,7 +8,8 @@ Dish made from ground meat rolled into a small ball-like form. [Wikipedia](https
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -36,17 +37,17 @@ Meatballs, frozen, Italian style (as-sold; the closest food in the table).
 | Protein | 14.4 g |
 | Fat | 22.21 g |
 | Saturated fat | 7.627 g |
-| Carbohydrate | below 5.76 g |
+| Carbohydrate | 5.76 g (calculated) |
 | Sugars | 3.47 g |
 | Fibre | 2.3 g |
-| Salt | below 1.665 g |
+| Salt | 1.665 g (calculated) |
 | Calcium | 80 mg |
 | Iron | 1.77 mg |
 | Magnesium | 31 mg |
 | Potassium | 296 mg |
 | Zinc | 1.66 mg |
 | Selenium | 15.3 µg |
-| Vitamin A | below 22 µg |
+| Vitamin A | 22 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.136 mg |
 | Vitamin B2 (riboflavin) | 0.23 mg |
 | Vitamin B3 (niacin) | 3.108 mg |

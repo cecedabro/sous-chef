@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Citrus maxima*. [Wikipedia](https://en.wikipedia.org/wiki/Pomelo) · [Nederlands](https://nl.wikipedia.org/wiki/Pompelmoes_%28Citrus_maxima%29) · [Wikidata Q80024](https://www.wikidata.org/wiki/Q80024)
+Latin: *Citrus maxima*. [Wikipedia](https://en.wikipedia.org/wiki/Pomelo) · [Nederlands](https://nl.wikipedia.org/wiki/Pompelmoes_%28Citrus_maxima%29) · [Wikidata Q80024](https://www.wikidata.org/wiki/Q80024)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ piece: about 495 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 

@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Prunus amygdalus*. [Wikipedia](https://en.wikipedia.org/wiki/Almond) · [Nederlands](https://nl.wikipedia.org/wiki/Amandelboom) · [Wikidata Q15545507](https://www.wikidata.org/wiki/Q15545507)
+Latin: *Prunus amygdalus*. [Wikipedia](https://en.wikipedia.org/wiki/Almond) · [Nederlands](https://nl.wikipedia.org/wiki/Amandelboom) · [Wikidata Q15545507](https://www.wikidata.org/wiki/Q15545507)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -59,7 +60,7 @@ Almonds should be stored in an airtight container to prevent rancidity. They hav
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Almond), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Almonds have their peak in mid-summer and stay in season throughout the fall. However, since almonds (like most nuts and seeds) will easily store for a year, their growing season does not significantly impact their availability. Roasted and packaged almonds are available regardless of season, and fresh unprocessed almonds may be hard to find, even in season.
 

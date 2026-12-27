@@ -8,16 +8,17 @@ Thick amber-colored form of inverted sugar syrup. [Wikipedia](https://en.wikiped
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[rolled oats](../ingredients/rolled-oats.md)**: 3 of our 11 recipes with golden syrup have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 11 recipes with golden syrup have it, 21.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 11 recipes with golden syrup have it, 20.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[ground ginger](../ingredients/ground-ginger.md)**: 3 of our 11 recipes with golden syrup have it, 16.3 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 11 recipes with golden syrup have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 11 recipes with golden syrup have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[flour](../ingredients/flour.md)**: 5 of our 11 recipes with golden syrup have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[egg](../ingredients/egg.md)**: 4 of our 11 recipes with golden syrup have it, 1.8 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 4 of our 11 recipes with golden syrup have it, 1.9 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 11 recipes with golden syrup have it, 1.5 times as often as by chance
 - **[baking soda](../ingredients/baking-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 2 of our own recipes
 - **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
@@ -61,7 +62,7 @@ Syrup, golden (as-sold; same food).
 | Carbohydrate | 79 g |
 | Sugars | 79 g |
 | Fibre | 0 g |
-| Salt | below 0.675 g |
+| Salt | 0.675 g (calculated) |
 | Calcium | 16 mg |
 | Iron | 0.4 mg |
 | Magnesium | 3 mg |

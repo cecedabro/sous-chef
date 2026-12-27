@@ -4,11 +4,12 @@
 
 ## What it is
 
-Species of plant. Latin: *Piper longum*. [Wikipedia](https://en.wikipedia.org/wiki/Long_pepper) · [Nederlands](https://nl.wikipedia.org/wiki/Lange_peper) · [Wikidata Q685336](https://www.wikidata.org/wiki/Q685336)
+Latin: *Piper longum*. [Wikipedia](https://en.wikipedia.org/wiki/Long_pepper) · [Nederlands](https://nl.wikipedia.org/wiki/Lange_peper) · [Wikidata Q685336](https://www.wikidata.org/wiki/Q685336)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## In spice mixes and flavour bases
 

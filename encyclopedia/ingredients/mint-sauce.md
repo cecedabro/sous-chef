@@ -24,7 +24,7 @@ Mint sauce (as-sold; same food).
 | Saturated fat | trace |
 | Carbohydrate | 21.5 g |
 | Sugars | 21.5 g |
-| Salt | below 1.2 g |
+| Salt | 1.2 g (calculated) |
 | Calcium | 120 mg |
 | Iron | 7.4 mg |
 | Magnesium | 46 mg |

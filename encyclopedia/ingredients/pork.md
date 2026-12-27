@@ -8,7 +8,8 @@ Meat from a pig. [Wikipedia](https://en.wikipedia.org/wiki/Pork) · [Nederlands]
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -18,14 +19,14 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 ## Goes with
 
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 3 of our 42 recipes with pork have it, 50.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[bean](../ingredients/bean.md)**: 4 of our 42 recipes with pork have it, 13.5 times as often as by chance
+- **[bean](../ingredients/bean.md)**: 4 of our 42 recipes with pork have it, 13.9 times as often as by chance
 - **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 42 recipes with pork have it, 10.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[shrimp](../ingredients/shrimp.md)**: 5 of our 42 recipes with pork have it, 9.7 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 5 of our 42 recipes with pork have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[beef](../ingredients/beef.md)**: 5 of our 42 recipes with pork have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[soy sauce](../ingredients/soy-sauce.md)**: 7 of our 42 recipes with pork have it, 5.4 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 7 of our 42 recipes with pork have it, 5.2 times as often as by chance
 - **[chili pepper](../ingredients/chili-pepper.md)**: 5 of our 42 recipes with pork have it, 5.1 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 4 of our 42 recipes with pork have it, 4.1 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 4 of our 42 recipes with pork have it, 4.2 times as often as by chance
 - **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 42 recipes with pork have it, 4.0 times as often as by chance
 - **[vinegar](../ingredients/vinegar.md)**: 4 of our 42 recipes with pork have it, 3.9 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 4 of our 42 recipes with pork have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
@@ -59,7 +60,7 @@ Pork, lean, average, raw (raw; same food).
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 0.1425 g |
+| Salt | 0.1425 g (calculated) |
 | Calcium | 6 mg |
 | Iron | 0.75 mg |
 | Magnesium | 25 mg |

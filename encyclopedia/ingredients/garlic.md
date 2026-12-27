@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant (for the food, use Q21546392). Latin: *Allium sativum*. [Wikipedia](https://en.wikipedia.org/wiki/Garlic) · [Nederlands](https://nl.wikipedia.org/wiki/Knoflook) · [Wikidata Q23400](https://www.wikidata.org/wiki/Q23400)
+Latin: *Allium sativum*. [Wikipedia](https://en.wikipedia.org/wiki/Garlic) · [Nederlands](https://nl.wikipedia.org/wiki/Knoflook) · [Wikidata Q23400](https://www.wikidata.org/wiki/Q23400)
 
 ## What it weighs
 
@@ -12,22 +12,23 @@ clove: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[tzatziki](../ingredients/tzatziki.md)**: 3 of our 854 recipes with garlic have it, 5.0 times as often as by chance
-- **[tomatillo](../ingredients/tomatillo.md)**: 3 of our 854 recipes with garlic have it, 5.0 times as often as by chance
-- **[tiger prawn](../ingredients/tiger-prawn.md)**: 3 of our 854 recipes with garlic have it, 5.0 times as often as by chance
-- **[sun dried tomato](../ingredients/sun-dried-tomato.md)**: 5 of our 854 recipes with garlic have it, 5.0 times as often as by chance
-- **[shellfish stock](../ingredients/shellfish-stock.md)**: 3 of our 854 recipes with garlic have it, 5.0 times as often as by chance
-- **[navy bean](../ingredients/navy-bean.md)**: 3 of our 854 recipes with garlic have it, 5.0 times as often as by chance
-- **[leg of lamb](../ingredients/leg-of-lamb.md)**: 4 of our 854 recipes with garlic have it, 5.0 times as often as by chance
-- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 854 recipes with garlic have it, 5.0 times as often as by chance
-- **[culantro](../ingredients/culantro.md)**: 4 of our 854 recipes with garlic have it, 5.0 times as often as by chance
-- **[candlenut](../ingredients/candlenut.md)**: 4 of our 854 recipes with garlic have it, 5.0 times as often as by chance
-- **[bitter melon](../ingredients/bitter-melon.md)**: 3 of our 854 recipes with garlic have it, 5.0 times as often as by chance
-- **[annatto](../ingredients/annatto.md)**: 5 of our 854 recipes with garlic have it, 5.0 times as often as by chance
+- **[tzatziki](../ingredients/tzatziki.md)**: 3 of our 851 recipes with garlic have it, 5.0 times as often as by chance
+- **[tomatillo](../ingredients/tomatillo.md)**: 3 of our 851 recipes with garlic have it, 5.0 times as often as by chance
+- **[tiger prawn](../ingredients/tiger-prawn.md)**: 3 of our 851 recipes with garlic have it, 5.0 times as often as by chance
+- **[sun dried tomato](../ingredients/sun-dried-tomato.md)**: 5 of our 851 recipes with garlic have it, 5.0 times as often as by chance
+- **[squash](../ingredients/squash.md)**: 7 of our 851 recipes with garlic have it, 5.0 times as often as by chance
+- **[shellfish stock](../ingredients/shellfish-stock.md)**: 3 of our 851 recipes with garlic have it, 5.0 times as often as by chance
+- **[navy bean](../ingredients/navy-bean.md)**: 3 of our 851 recipes with garlic have it, 5.0 times as often as by chance
+- **[leg of lamb](../ingredients/leg-of-lamb.md)**: 4 of our 851 recipes with garlic have it, 5.0 times as often as by chance
+- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 851 recipes with garlic have it, 5.0 times as often as by chance
+- **[culantro](../ingredients/culantro.md)**: 4 of our 851 recipes with garlic have it, 5.0 times as often as by chance
+- **[candlenut](../ingredients/candlenut.md)**: 4 of our 851 recipes with garlic have it, 5.0 times as often as by chance
+- **[bitter melon](../ingredients/bitter-melon.md)**: 3 of our 851 recipes with garlic have it, 5.0 times as often as by chance
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 14 of our own recipes
 
 ## In spice mixes and flavour bases
@@ -92,7 +93,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/garlic](https://www.britannica.com/plant/garlic) · [GBIF 2856681](https://www.gbif.org/species/2856681) · [NCBI taxonomy 4682](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4682) · [Plants For A Future Allium sativum](https://pfaf.org/user/Plant.aspx?LatinName=Allium%20sativum) · [World Flora Online wfo-0000757248](https://www.worldfloraonline.org/taxon/wfo-0000757248)
 
-## Recipes (854)
+## Recipes (851)
 
 - [Stoofschotel met wintergroenten](../../catalogue/recipes/nl/stoofschotel-met-wintergroenten.md)
 - [Balsamic Vinaigrette Salad Dressing](../../catalogue/recipes/b/balsamic-vinaigrette-salad-dressing.md)

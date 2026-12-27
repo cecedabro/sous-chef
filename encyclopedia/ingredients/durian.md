@@ -8,7 +8,8 @@ Fruit of several tree species belonging to the genus Durio. [Wikipedia](https://
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Choosing and keeping
 
@@ -27,7 +28,7 @@ Durian, flesh only (as-sold; same food).
 | Fat | 1.4 g |
 | Carbohydrate | 28.4 g |
 | Sugars | 23.2 g |
-| Salt | below 0.0025 g |
+| Salt | 0.0025 g (calculated) |
 | Calcium | 14 mg |
 | Iron | 0.9 mg |
 | Magnesium | 33 mg |

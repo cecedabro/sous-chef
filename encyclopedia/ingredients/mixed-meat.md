@@ -4,7 +4,8 @@
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -43,36 +44,37 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Meat), CC B
 
 ## Nutrition per 100 g
 
-Meat (average excluding offal), raw (raw; same food).
+Dried meat (Hobel-, Bündner-, Walliser-, Tessiner- dried meat) (dried; same food).
 
 | What | Amount |
 |---|---|
-| Energy | 140 kcal |
-| Protein | 21.5 g |
-| Fat | 6 g |
-| Saturated fat | 2.1 g |
-| Carbohydrate | 0 g |
-| Sugars | 0 g |
+| Energy | 190 kcal |
+| Protein | 39.3 g |
+| Fat | 3.5 g |
+| Saturated fat | 1.6 g |
+| Carbohydrate | 0.4 g |
+| Sugars | 0.4 g |
 | Fibre | 0 g |
-| Salt | 0.1 g |
-| Calcium | 6.6 mg |
-| Iron | 1 mg |
-| Magnesium | 22 mg |
-| Potassium | 320 mg |
-| Zinc | 2.3 mg |
-| Iodine | 3 µg |
-| Vitamin A | 7 µg |
-| Vitamin B1 (thiamin) | 0.27 mg |
-| Vitamin B2 (riboflavin) | 0.17 mg |
-| Vitamin B3 (niacin) | 5.9 mg |
-| Vitamin B6 | 0.47 mg |
-| Folate (vitamin B11) | 7.2 µg |
-| Vitamin B12 | 1.26 µg |
-| Vitamin C | 0.2 mg |
-| Vitamin D | 0.6 µg |
-| Vitamin E | 0.4 mg |
+| Salt | 4.1 g |
+| Calcium | trace |
+| Iron | 4 mg |
+| Magnesium | 37 mg |
+| Potassium | 640 mg |
+| Zinc | 6.5 mg |
+| Iodine | trace |
+| Selenium | 14 µg |
+| Vitamin A | 3 µg |
+| Vitamin B1 (thiamin) | 0.1 mg |
+| Vitamin B2 (riboflavin) | 0.23 mg |
+| Vitamin B3 (niacin) | 10.44 mg |
+| Vitamin B6 | 0.45 mg |
+| Folate (vitamin B11) | trace |
+| Vitamin B12 | 1.58 µg |
+| Vitamin C | 1.1 mg |
+| Vitamin D | trace |
+| Vitamin E | trace |
 
-Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 1111. A nutrient that is not listed is not known.
+Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 709. A nutrient that is not listed is not known.
 
 ## Recipes (39)
 

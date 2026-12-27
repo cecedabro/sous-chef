@@ -12,7 +12,8 @@ piece: about 665 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -30,8 +31,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[banana](../ingredients/banana.md)**: 4 of our 23 recipes with pineapple have it, 11.3 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: 3 of our 23 recipes with pineapple have it, 7.3 times as often as by chance
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 23 recipes with pineapple have it, 5.4 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 4 of our 23 recipes with pineapple have it, 4.1 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 23 recipes with pineapple have it, 2.7 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 4 of our 23 recipes with pineapple have it, 4.2 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 23 recipes with pineapple have it, 2.5 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 3 of our 23 recipes with pineapple have it, 2.3 times as often as by chance
 - **[dried mango](../ingredients/dried-mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); not in our own recipes
 - **[banana chips](../ingredients/banana-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
@@ -46,7 +47,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[carambola](../ingredients/carambola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[dried cherry](../ingredients/dried-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
-## Season
+## What the cookbook says about the season
 
 Pineapples have their peak season near the end of spring. In some locations, like Hawaii, they are available all year round.
 

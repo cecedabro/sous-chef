@@ -8,7 +8,8 @@ Species of flowering plant. Latin: *Phaseolus coccineus*. [Wikipedia](https://en
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -26,7 +27,7 @@ Beans, runner, raw (raw; same food).
 | Saturated fat | 0.1 g |
 | Carbohydrate | 3.2 g |
 | Sugars | 2.8 g |
-| Salt | below 0 g |
+| Salt | 0 g (calculated) |
 | Calcium | 33 mg |
 | Iron | 1.2 mg |
 | Magnesium | 19 mg |

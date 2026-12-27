@@ -31,16 +31,16 @@ Sauce, plum, ready-to-serve (as-sold; same food).
 | Protein | 0.89 g |
 | Fat | 1.04 g |
 | Saturated fat | 0.153 g |
-| Carbohydrate | below 42.11 g |
+| Carbohydrate | 42.11 g (calculated) |
 | Fibre | 0.7 g |
-| Salt | below 1.345 g |
+| Salt | 1.345 g (calculated) |
 | Calcium | 12 mg |
 | Iron | 1.43 mg |
 | Magnesium | 12 mg |
 | Potassium | 259 mg |
 | Zinc | 0.19 mg |
 | Selenium | 0.4 µg |
-| Vitamin A | below 4.3 µg |
+| Vitamin A | 4.3 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.018 mg |
 | Vitamin B2 (riboflavin) | 0.084 mg |
 | Vitamin B3 (niacin) | 1.014 mg |

@@ -12,7 +12,8 @@ decilitre: about 95.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -59,17 +60,17 @@ Sauce, ready-to-serve, pepper, TABASCO (as-sold; same food).
 | Protein | 1.29 g |
 | Fat | 0.76 g |
 | Saturated fat | 0.106 g |
-| Carbohydrate | below 0.2 g |
+| Carbohydrate | 0.2 g (calculated) |
 | Sugars | 0.13 g |
 | Fibre | 0.6 g |
-| Salt | below 1.5825 g |
+| Salt | 1.5825 g (calculated) |
 | Calcium | 12 mg |
 | Iron | 1.16 mg |
 | Magnesium | 12 mg |
 | Potassium | 128 mg |
 | Zinc | 0.16 mg |
 | Selenium | 0.5 µg |
-| Vitamin A | below 164 µg |
+| Vitamin A | 164 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.032 mg |
 | Vitamin B2 (riboflavin) | 0.084 mg |
 | Vitamin B3 (niacin) | 0.178 mg |

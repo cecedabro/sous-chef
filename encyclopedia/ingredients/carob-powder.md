@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Ceratonia siliqua*. [Wikipedia](https://en.wikipedia.org/wiki/Carob) · [Nederlands](https://nl.wikipedia.org/wiki/Johannesbroodboom) · [Wikidata Q68763](https://www.wikidata.org/wiki/Q68763)
+Latin: *Ceratonia siliqua*. [Wikipedia](https://en.wikipedia.org/wiki/Carob) · [Nederlands](https://nl.wikipedia.org/wiki/Johannesbroodboom) · [Wikidata Q68763](https://www.wikidata.org/wiki/Q68763)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre: about 43.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -33,17 +34,17 @@ Carob flour (as-sold; same food).
 | Protein | 4.62 g |
 | Fat | 0.65 g |
 | Saturated fat | 0.09 g |
-| Carbohydrate | below 49.08 g |
+| Carbohydrate | 49.08 g (calculated) |
 | Sugars | 49.08 g |
 | Fibre | 39.8 g |
-| Salt | below 0.0875 g |
+| Salt | 0.0875 g (calculated) |
 | Calcium | 348 mg |
 | Iron | 2.94 mg |
 | Magnesium | 54 mg |
 | Potassium | 827 mg |
 | Zinc | 0.92 mg |
 | Selenium | 5.3 µg |
-| Vitamin A | below 1.3 µg |
+| Vitamin A | 1.3 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.053 mg |
 | Vitamin B2 (riboflavin) | 0.461 mg |
 | Vitamin B3 (niacin) | 1.897 mg |

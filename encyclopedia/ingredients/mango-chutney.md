@@ -4,7 +4,8 @@
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -25,7 +26,7 @@ Chutney, mango, sweet (as-sold; same food).
 | Saturated fat | trace |
 | Carbohydrate | 48.3 g |
 | Sugars | 45.7 g |
-| Salt | below 3.25 g |
+| Salt | 3.25 g (calculated) |
 | Calcium | 9 mg |
 | Iron | 1.1 mg |
 | Magnesium | 19 mg |

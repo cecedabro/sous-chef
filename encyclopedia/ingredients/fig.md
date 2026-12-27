@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Ficus carica*. [Wikipedia](https://en.wikipedia.org/wiki/Fig) · [Nederlands](https://nl.wikipedia.org/wiki/Vijgenboom) · [Wikidata Q36146](https://www.wikidata.org/wiki/Q36146)
+Latin: *Ficus carica*. [Wikipedia](https://en.wikipedia.org/wiki/Fig) · [Nederlands](https://nl.wikipedia.org/wiki/Vijgenboom) · [Wikidata Q36146](https://www.wikidata.org/wiki/Q36146)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ piece large: about 64 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -29,7 +30,7 @@ Because they are perishable and delicate, fresh figs are not commonly available 
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fig), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Fresh figs are available July through September. Dried figs are never out of season and are available all year.
 

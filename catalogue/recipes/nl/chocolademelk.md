@@ -16,11 +16,13 @@ Chocolademelk is een drank die meestal warm wordt gedronken. Commercieel is ook 
 
 - 2 tl cacaopoeder
 - 2 tl suiker
-- 0,2 l melk
+- 0
+- 2 l melk
 - 2 - 3 tl cacaopoeder
 - 1 schepje suiker
 - flinke scheut koffiemelk
-- 0,2 l melk
+- 0
+- 2 l melk
 
 ## Procedure
 

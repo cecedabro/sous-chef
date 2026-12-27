@@ -8,7 +8,8 @@ decilitre: about 61.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -24,17 +25,17 @@ Whey, sweet, dried (as-sold; same food).
 | Protein | 12.93 g |
 | Fat | 1.07 g |
 | Saturated fat | 0.684 g |
-| Carbohydrate | below 74.46 g |
+| Carbohydrate | 74.46 g (calculated) |
 | Sugars | 74.46 g |
 | Fibre | 0 g |
-| Salt | below 2.6975 g |
+| Salt | 2.6975 g (calculated) |
 | Calcium | 796 mg |
 | Iron | 0.88 mg |
 | Magnesium | 176 mg |
 | Potassium | 2080 mg |
 | Zinc | 1.97 mg |
 | Selenium | 27.2 µg |
-| Vitamin A | below 8.3 µg |
+| Vitamin A | 8.3 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.519 mg |
 | Vitamin B2 (riboflavin) | 2.208 mg |
 | Vitamin B3 (niacin) | 1.258 mg |

@@ -14,9 +14,11 @@ Daiquiri is een cocktaildrank op basis van rum en limoensap.
 
 ## Ingredients
 
-- 4,5 cl witte rum
+- 4
+- 5 cl witte rum
 - 2 cl limoensap
-- 0,5 cl suikersiroop
+- 0
+- 5 cl suikersiroop
 - ijsblokjes
 
 ## Procedure

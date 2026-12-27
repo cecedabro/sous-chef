@@ -21,7 +21,6 @@ quality: "A"
 - 50 g zoete cacao voor een chocoladecake
 - 1 zakje vanillesuiker of vanille aroma (smaak) voor een vanillecake
 - 125 g grof gehakte notenmix (bijvoorbeeld walnoten, pecannoten en hazelnoten) voor een notencake
-- een pan om boter te laten smelten
 - een keukenweegschaal
 - een grote schaal of beslagkom
 - een langwerpig bakvorm

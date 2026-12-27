@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Galium aparine*. [Wikipedia](https://en.wikipedia.org/wiki/Galium_aparine) · [Nederlands](https://nl.wikipedia.org/wiki/Kleefkruid) · [Wikidata Q161581](https://www.wikidata.org/wiki/Q161581)
+Latin: *Galium aparine*. [Wikipedia](https://en.wikipedia.org/wiki/Galium_aparine) · [Nederlands](https://nl.wikipedia.org/wiki/Kleefkruid) · [Wikidata Q161581](https://www.wikidata.org/wiki/Q161581)
 
 ## In the wild
 

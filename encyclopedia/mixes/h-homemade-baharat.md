@@ -19,9 +19,9 @@ Source: [Homemade Baharat](../../catalogue/recipes/h/homemade-baharat.md).
 
 - [Mixed spice](../mixes/w-mixed-spice.md): shares allspice, cinnamon, coriander seed, nutmeg, cloves, cardamom
 - [Xawaash](../mixes/w-xawaash.md): shares black pepper, cinnamon, coriander seed, cumin, cloves, cardamom
-- [Speculaaskruiden](../mixes/nl-speculaaskruiden.md): shares allspice, black pepper, cinnamon, coriander seed, nutmeg, cloves, cardamom
 - [Meat Masala](../mixes/m-meat-masala.md): shares black pepper, cinnamon, coriander seed, cumin, cloves, cardamom
 - [Mulling spices](../mixes/w-mulling-spices.md): shares allspice, black pepper, cinnamon, nutmeg, cloves, cardamom
+- [Thuna paha](../mixes/w-thuna-paha.md): shares black pepper, cinnamon, coriander seed, cumin, cloves, cardamom
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

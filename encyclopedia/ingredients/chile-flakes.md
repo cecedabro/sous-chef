@@ -18,7 +18,7 @@ decilitre: about 36.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[oregano](../ingredients/oregano.md)**: 10 of our 59 recipes with chile flakes have it, 5.9 times as often as by chance
 - **[lime](../ingredients/lime.md)**: 4 of our 59 recipes with chile flakes have it, 5.4 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 8 of our 59 recipes with chile flakes have it, 5.3 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 7 of our 59 recipes with chile flakes have it, 5.2 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 7 of our 59 recipes with chile flakes have it, 5.1 times as often as by chance
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 59 recipes with chile flakes have it, 4.4 times as often as by chance
 - **[tomato purée](../ingredients/tomato-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[sherry](../ingredients/sherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
@@ -68,17 +68,17 @@ Spices, pepper, red or cayenne (dried; the closest food in the table).
 | Protein | 12.01 g |
 | Fat | 17.27 g |
 | Saturated fat | 3.26 g |
-| Carbohydrate | below 29.43 g |
+| Carbohydrate | 29.43 g (calculated) |
 | Sugars | 10.34 g |
 | Fibre | 27.2 g |
-| Salt | below 0.075 g |
+| Salt | 0.075 g (calculated) |
 | Calcium | 148 mg |
 | Iron | 7.8 mg |
 | Magnesium | 152 mg |
 | Potassium | 2014 mg |
 | Zinc | 2.48 mg |
 | Selenium | 8.8 µg |
-| Vitamin A | below 4161 µg |
+| Vitamin A | 4161 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.328 mg |
 | Vitamin B2 (riboflavin) | 0.919 mg |
 | Vitamin B3 (niacin) | 8.701 mg |

@@ -4,11 +4,12 @@
 
 ## What it is
 
-Fruit. [Wikipedia](https://en.wikipedia.org/wiki/Mandarin_%28fruit%29) · [Wikidata Q190024](https://www.wikidata.org/wiki/Q190024)
+[Wikipedia](https://en.wikipedia.org/wiki/Mandarin_%28fruit%29) · [Wikidata Q190024](https://www.wikidata.org/wiki/Q190024)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 

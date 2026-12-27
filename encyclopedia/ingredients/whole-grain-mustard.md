@@ -37,7 +37,7 @@ Mustard, wholegrain (as-sold; same food).
 | Saturated fat | 0.6 g |
 | Carbohydrate | 4.2 g |
 | Sugars | 3.9 g |
-| Salt | below 4.05 g |
+| Salt | 4.05 g (calculated) |
 | Calcium | 120 mg |
 | Iron | 2.8 mg |
 | Magnesium | 93 mg |

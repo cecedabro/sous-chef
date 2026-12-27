@@ -8,7 +8,8 @@ Cut of meat from a pig. [Wikipedia](https://en.wikipedia.org/wiki/Pork_loin) · 
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -17,14 +18,14 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[ice](../ingredients/ice.md)**: 6 of our 18 recipes with pork loin have it, 28.3 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 6 of our 18 recipes with pork loin have it, 26.7 times as often as by chance
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 9 of our 18 recipes with pork loin have it, 26.2 times as often as by chance
 - **[dijon mustard](../ingredients/dijon-mustard.md)**: 5 of our 18 recipes with pork loin have it, 24.0 times as often as by chance
 - **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 18 recipes with pork loin have it, 16.8 times as often as by chance
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 18 recipes with pork loin have it, 14.4 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 8 of our 18 recipes with pork loin have it, 13.2 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 18 recipes with pork loin have it, 6.8 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 5 of our 18 recipes with pork loin have it, 5.1 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 18 recipes with pork loin have it, 6.5 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 5 of our 18 recipes with pork loin have it, 5.2 times as often as by chance
 - **[ginger](../ingredients/ginger.md)**: 3 of our 18 recipes with pork loin have it, 3.8 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 18 recipes with pork loin have it, 2.2 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes

@@ -12,7 +12,8 @@ fillet: about 204 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -46,9 +47,9 @@ Fish, mahimahi, raw (raw; same food).
 | Protein | 18.5 g |
 | Fat | 0.7 g |
 | Saturated fat | 0.188 g |
-| Carbohydrate | below 0 g |
+| Carbohydrate | 0 g (calculated) |
 | Fibre | 0 g |
-| Salt | below 0.22 g |
+| Salt | 0.22 g (calculated) |
 | Calcium | 15 mg |
 | Iron | 1.13 mg |
 | Magnesium | 30 mg |

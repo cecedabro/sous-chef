@@ -4,7 +4,8 @@
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -30,7 +31,7 @@ Salad, green (as-sold; same food).
 | Saturated fat | 0.04 g |
 | Carbohydrate | 1.6 g |
 | Sugars | 1.6 g |
-| Salt | below 0.02 g |
+| Salt | 0.02 g (calculated) |
 | Calcium | 19 mg |
 | Iron | 0.29 mg |
 | Magnesium | 9 mg |

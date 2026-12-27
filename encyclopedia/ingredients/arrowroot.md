@@ -8,7 +8,8 @@ Starch obtained from the rhizomes of several tropical plants. [Wikipedia](https:
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -21,7 +22,7 @@ Arrowroot (as-sold; same food).
 | Fat | 0.1 g |
 | Carbohydrate | 94 g |
 | Sugars | trace |
-| Salt | below 0.0125 g |
+| Salt | 0.0125 g (calculated) |
 | Calcium | 7 mg |
 | Iron | 2 mg |
 | Magnesium | 8 mg |

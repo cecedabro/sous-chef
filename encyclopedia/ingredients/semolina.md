@@ -12,7 +12,8 @@ decilitre: about 70.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -20,7 +21,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[yeast](../ingredients/yeast.md)**: 3 of our 26 recipes with semolina have it, 9.1 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 3 of our 26 recipes with semolina have it, 9.4 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 3 of our 26 recipes with semolina have it, 1.8 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 9 of our 26 recipes with semolina have it, 1.8 times as often as by chance
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
@@ -52,7 +53,7 @@ Semolina, raw (raw; same food).
 | Carbohydrate | 77.9 g |
 | Sugars | 0.6 g |
 | Fibre | 2.9 g |
-| Salt | below 0.0025 g |
+| Salt | 0.0025 g (calculated) |
 | Calcium | 22 mg |
 | Iron | 1.29 mg |
 | Magnesium | 34 mg |

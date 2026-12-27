@@ -24,17 +24,17 @@ Natto (as-sold; same food).
 | Protein | 19.4 g |
 | Fat | 11 g |
 | Saturated fat | 1.591 g |
-| Carbohydrate | below 7.28 g |
+| Carbohydrate | 7.28 g (calculated) |
 | Sugars | 4.89 g |
 | Fibre | 5.4 g |
-| Salt | below 0.0175 g |
+| Salt | 0.0175 g (calculated) |
 | Calcium | 217 mg |
 | Iron | 8.6 mg |
 | Magnesium | 115 mg |
 | Potassium | 729 mg |
 | Zinc | 3.03 mg |
 | Selenium | 8.8 µg |
-| Vitamin A | below 0 µg |
+| Vitamin A | 0 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.16 mg |
 | Vitamin B2 (riboflavin) | 0.19 mg |
 | Vitamin B3 (niacin) | 0 mg |

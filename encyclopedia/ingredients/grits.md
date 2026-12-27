@@ -25,17 +25,17 @@ Cereals, corn grits, white, regular and quick, enriched, dry (dried; same food).
 | Protein | 7.65 g |
 | Fat | 1.75 g |
 | Saturated fat | 0.34 g |
-| Carbohydrate | below 74.49 g |
+| Carbohydrate | 74.49 g (calculated) |
 | Sugars | 0.57 g |
 | Fibre | 4.6 g |
-| Salt | below 0.0025 g |
+| Salt | 0.0025 g (calculated) |
 | Calcium | 4 mg |
 | Iron | 3.05 mg |
 | Magnesium | 36 mg |
 | Potassium | 141 mg |
 | Zinc | 0.72 mg |
 | Selenium | 17 µg |
-| Vitamin A | below 0.2 µg |
+| Vitamin A | 0.2 µg (calculated) |
 | Vitamin B1 (thiamin) | 1.271 mg |
 | Vitamin B2 (riboflavin) | 0.339 mg |
 | Vitamin B3 (niacin) | 4.465 mg |

@@ -12,7 +12,8 @@ floret: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -32,11 +33,11 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[leek](../ingredients/leek.md)**: 4 of our 23 recipes with cauliflower have it, 11.0 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 23 recipes with cauliflower have it, 9.2 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 12 of our 23 recipes with cauliflower have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[bell pepper](../ingredients/bell-pepper.md)**: 4 of our 23 recipes with cauliflower have it, 7.6 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 4 of our 23 recipes with cauliflower have it, 8.4 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 9 of our 23 recipes with cauliflower have it, 5.8 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 3 of our 23 recipes with cauliflower have it, 5.1 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 4 of our 23 recipes with cauliflower have it, 5.0 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 5 of our 23 recipes with cauliflower have it, 4.9 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 5 of our 23 recipes with cauliflower have it, 5.0 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 3 of our 23 recipes with cauliflower have it, 4.9 times as often as by chance
 
 ## In threes
 
@@ -52,6 +53,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 When selecting cauliflower, look for heads that are firm and dense, with no sliminess. Small brown speckles are acceptable if not widespread, as they can be trimmed off. The buds at the tips of the florets should be tightly closed with no dryness or signs of blooming. The leaves should be green and fresh, again with no sliminess. Store cauliflower in the fridge, wrapped in plastic, where it will keep well for about 3 weeks.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cauliflower), CC BY-SA 4.0.
+
+## In season in the Netherlands
+
+autumn. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
 
 ## Cuisines that use it most
 
@@ -107,9 +112,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 - [Polish Cauliflower with Breadcrumbs](../../catalogue/recipes/p/polish-cauliflower-with-breadcrumbs.md)
 - [Couscous met bloemkool](../../catalogue/recipes/nl/couscous-met-bloemkool.md)
+- [Bloemkoolsoep met kaas](../../catalogue/recipes/nl/bloemkoolsoep-met-kaas.md)
 - [Cauliflower Cheese](../../catalogue/recipes/c/cauliflower-cheese.md)
 - [Bloemkool met witte saus](../../catalogue/recipes/nl/bloemkool-met-witte-saus.md)
-- [Bloemkoolsoep met kaas](../../catalogue/recipes/nl/bloemkoolsoep-met-kaas.md)
 - [Tomatengroentesoep](../../catalogue/recipes/nl/tomatengroentesoep.md)
 - [Pasta with Pancetta and Cauliflower](../../catalogue/recipes/p/pasta-with-pancetta-and-cauliflower.md)
 - [Soppa ta' l-Armla (Maltese Widow's Soup)](../../catalogue/recipes/s/soppa-ta-l-armla-maltese-widow-s-soup.md)

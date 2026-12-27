@@ -12,11 +12,11 @@ decilitre: about 86.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[beef](../ingredients/beef.md)**: 3 of our 21 recipes with lard have it, 7.1 times as often as by chance
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 21 recipes with lard have it, 5.9 times as often as by chance
 - **[margarine](../ingredients/margarine.md)**: 4 of our 21 recipes with lard have it, 5.3 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 4 of our 21 recipes with lard have it, 3.6 times as often as by chance
@@ -62,7 +62,7 @@ Lard (as-sold; same food).
 | Carbohydrate | 0 g |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 0.005 g |
+| Salt | 0.005 g (calculated) |
 | Calcium | 1 mg |
 | Iron | 0.1 mg |
 | Magnesium | 1 mg |

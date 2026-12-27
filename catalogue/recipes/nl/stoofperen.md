@@ -26,3 +26,7 @@ quality: "A"
 1. Als bijgerecht: Snijd ze in partjes en haal het klokhuis er uit. Kook ze, al dan niet met wat rode wijn of bessensap, op een laag vuur met het kaneelpijpje, zo'n twee uur. Men strooit er vaak wat suiker en kaneel over.
 1. Als voorgerecht of nagerecht: Laat de peren heel, snijd ook het klokhuis er niet uit. Kook de peren op een laag vuur met de wijn, suiker, het kaneelpijpje (of poeder) en water. De peren moeten net onder water zijn. In ca 2 uur de peren gaar koken. Af en toe controleren of de peren niet droogkoken en zonodig water toevoegen.
 1. Stoofperen kunnen koud of warm worden gegeten.
+
+## Warnings
+
+- In de koelkast slechts enkele dagen houdbaar.

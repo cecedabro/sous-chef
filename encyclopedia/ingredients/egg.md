@@ -12,7 +12,8 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -22,18 +23,18 @@ vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-fo
 
 ## Goes with
 
-- **[lemon extract](../ingredients/lemon-extract.md)**: 4 of our 835 recipes with egg have it, 5.1 times as often as by chance
-- **[custard powder](../ingredients/custard-powder.md)**: 4 of our 835 recipes with egg have it, 5.1 times as often as by chance
-- **[cacao powder](../ingredients/cacao-powder.md)**: 3 of our 835 recipes with egg have it, 5.1 times as often as by chance
-- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 7 of our 835 recipes with egg have it, 4.4 times as often as by chance
-- **[cocoa mass](../ingredients/cocoa-mass.md)**: 7 of our 835 recipes with egg have it, 4.4 times as often as by chance
-- **[gochujang](../ingredients/gochujang.md)**: 4 of our 835 recipes with egg have it, 4.1 times as often as by chance
-- **[candied cherry](../ingredients/candied-cherry.md)**: 4 of our 835 recipes with egg have it, 4.1 times as often as by chance
-- **[cake flour](../ingredients/cake-flour.md)**: 8 of our 835 recipes with egg have it, 4.1 times as often as by chance
-- **[bonito flakes](../ingredients/bonito-flakes.md)**: 4 of our 835 recipes with egg have it, 4.1 times as often as by chance
-- **[mixed spice](../ingredients/mixed-spice.md)**: 10 of our 835 recipes with egg have it, 3.9 times as often as by chance
-- **[suet](../ingredients/suet.md)**: 6 of our 835 recipes with egg have it, 3.8 times as often as by chance
-- **[coffee extract](../ingredients/coffee-extract.md)**: 3 of our 835 recipes with egg have it, 3.8 times as often as by chance
+- **[lemon extract](../ingredients/lemon-extract.md)**: 4 of our 822 recipes with egg have it, 5.2 times as often as by chance
+- **[cacao powder](../ingredients/cacao-powder.md)**: 3 of our 822 recipes with egg have it, 5.2 times as often as by chance
+- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 7 of our 822 recipes with egg have it, 4.5 times as often as by chance
+- **[cocoa mass](../ingredients/cocoa-mass.md)**: 7 of our 822 recipes with egg have it, 4.5 times as often as by chance
+- **[gochujang](../ingredients/gochujang.md)**: 4 of our 822 recipes with egg have it, 4.1 times as often as by chance
+- **[candied cherry](../ingredients/candied-cherry.md)**: 4 of our 822 recipes with egg have it, 4.1 times as often as by chance
+- **[cake flour](../ingredients/cake-flour.md)**: 8 of our 822 recipes with egg have it, 4.1 times as often as by chance
+- **[bonito flakes](../ingredients/bonito-flakes.md)**: 4 of our 822 recipes with egg have it, 4.1 times as often as by chance
+- **[mixed spice](../ingredients/mixed-spice.md)**: 10 of our 822 recipes with egg have it, 4.0 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 6 of our 822 recipes with egg have it, 3.9 times as often as by chance
+- **[old gouda](../ingredients/old-gouda.md)**: 3 of our 822 recipes with egg have it, 3.9 times as often as by chance
+- **[coffee extract](../ingredients/coffee-extract.md)**: 3 of our 822 recipes with egg have it, 3.9 times as often as by chance
 - **[serrano chili](../ingredients/serrano-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Choosing and keeping
@@ -98,7 +99,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/egg-food](https://www.britannica.com/topic/egg-food) · [FoodOn 00001274](http://purl.obolibrary.org/obo/FOODON_00001274)
 
-## Recipes (835)
+## Recipes (822)
 
 - [Hard Cooked Eggs](../../catalogue/recipes/h/hard-cooked-eggs.md)
 - [Surinaamse roti](../../catalogue/recipes/nl/surinaamse-roti.md)

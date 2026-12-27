@@ -12,7 +12,8 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -20,19 +21,19 @@ vegan: no, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-
 
 ## Goes with
 
-- **[guacamole](../ingredients/guacamole.md)**: 3 of our 111 recipes with cheese have it, 19.1 times as often as by chance
-- **[endive](../ingredients/endive.md)**: 5 of our 111 recipes with cheese have it, 19.1 times as often as by chance
-- **[macaroni](../ingredients/macaroni.md)**: 5 of our 111 recipes with cheese have it, 14.7 times as often as by chance
-- **[brown bean](../ingredients/brown-bean.md)**: 3 of our 111 recipes with cheese have it, 11.5 times as often as by chance
-- **[caraway](../ingredients/caraway.md)**: 5 of our 111 recipes with cheese have it, 8.3 times as often as by chance
-- **[ham](../ingredients/ham.md)**: 9 of our 111 recipes with cheese have it, 8.2 times as often as by chance
-- **[mixed herbs](../ingredients/mixed-herbs.md)**: 7 of our 111 recipes with cheese have it, 8.1 times as often as by chance
-- **[puff pastry](../ingredients/puff-pastry.md)**: 4 of our 111 recipes with cheese have it, 6.1 times as often as by chance
-- **[pasta](../ingredients/pasta.md)**: 6 of our 111 recipes with cheese have it, 6.0 times as often as by chance
-- **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 111 recipes with cheese have it, 6.0 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 12 of our 111 recipes with cheese have it, 5.2 times as often as by chance
-- **[sambal](../ingredients/sambal.md)**: 4 of our 111 recipes with cheese have it, 4.9 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[guacamole](../ingredients/guacamole.md)**: 3 of our 95 recipes with cheese have it, 22.3 times as often as by chance
+- **[endive](../ingredients/endive.md)**: 4 of our 95 recipes with cheese have it, 17.8 times as often as by chance
+- **[macaroni](../ingredients/macaroni.md)**: 5 of our 95 recipes with cheese have it, 17.2 times as often as by chance
+- **[brown bean](../ingredients/brown-bean.md)**: 3 of our 95 recipes with cheese have it, 13.4 times as often as by chance
+- **[caraway](../ingredients/caraway.md)**: 5 of our 95 recipes with cheese have it, 9.7 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 9 of our 95 recipes with cheese have it, 9.6 times as often as by chance
+- **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 95 recipes with cheese have it, 7.0 times as often as by chance
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 5 of our 95 recipes with cheese have it, 6.8 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 5 of our 95 recipes with cheese have it, 5.9 times as often as by chance
+- **[puff pastry](../ingredients/puff-pastry.md)**: 3 of our 95 recipes with cheese have it, 5.1 times as often as by chance
+- **[mixed vegetables](../ingredients/mixed-vegetables.md)**: 3 of our 95 recipes with cheese have it, 5.1 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 11 of our 95 recipes with cheese have it, 5.1 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 3 of our own recipes
 
 ## Choosing and keeping
 
@@ -43,6 +44,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cheese), CC
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 5 of 68 recipes
+- [british](../cuisines/british.md): in 3 of 82 recipes
 
 ## Nutrition per 100 g
 
@@ -86,7 +88,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_1507](http://aims.fao.org/aos/agrovoc/c_1507) · [Britannica topic/cheese](https://www.britannica.com/topic/cheese) · [FoodOn 00001013](http://purl.obolibrary.org/obo/FOODON_00001013)
 
-## Recipes (111)
+## Recipes (95)
 
 - [Cheese and Crackers](../../catalogue/recipes/c/cheese-and-crackers.md)
 - [Fruity Cheese Dogs](../../catalogue/recipes/f/fruity-cheese-dogs.md)

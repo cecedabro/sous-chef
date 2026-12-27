@@ -35,3 +35,8 @@ Chocoladefondue is een gerecht waarbij voedsel gedoopt wordt in warme (gesmolten
 1. Meng de chocola met de room
 1. Hou de chocoladefondue warm boven een waxinelichtje
 1. Dip met fondueprikkers of satéstokjes stukjes fruit, marshmallow of cake in de chocolade
+
+## Warnings
+
+- Maak de chocolade niet te heet, om brokkelen te vermijden.
+- Als de chocolade verbrand is, is het ook niet meer lekker.

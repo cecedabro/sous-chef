@@ -12,14 +12,15 @@ decilitre: about 102.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[simple syrup](../ingredients/simple-syrup.md)**: 5 of our 76 recipes with lime juice have it, 55.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[tequila](../ingredients/tequila.md)**: 5 of our 76 recipes with lime juice have it, 25.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[adobo sauce](../ingredients/adobo-sauce.md)**: 3 of our 76 recipes with lime juice have it, 18.6 times as often as by chance
-- **[avocado](../ingredients/avocado.md)**: 7 of our 76 recipes with lime juice have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[avocado](../ingredients/avocado.md)**: 7 of our 76 recipes with lime juice have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[sparkling water](../ingredients/sparkling-water.md)**: 7 of our 76 recipes with lime juice have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[vodka](../ingredients/vodka.md)**: 4 of our 76 recipes with lime juice have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[mango](../ingredients/mango.md)**: 4 of our 76 recipes with lime juice have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
@@ -27,7 +28,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[food coloring](../ingredients/food-coloring.md)**: 3 of our 76 recipes with lime juice have it, 9.8 times as often as by chance
 - **[chicken wing](../ingredients/chicken-wing.md)**: 3 of our 76 recipes with lime juice have it, 8.8 times as often as by chance
 - **[rum](../ingredients/rum.md)**: 3 of our 76 recipes with lime juice have it, 7.6 times as often as by chance
-- **[pineapple](../ingredients/pineapple.md)**: 3 of our 76 recipes with lime juice have it, 7.3 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 7 of our 76 recipes with lime juice have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[orange juice](../ingredients/orange-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes

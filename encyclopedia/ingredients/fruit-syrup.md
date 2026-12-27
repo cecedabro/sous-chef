@@ -45,9 +45,8 @@ Fruit syrup (as-sold; same food).
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food S154000. A nutrient that is not listed is not known.
 
-## Recipes (5)
+## Recipes (4)
 
-- [Vruchtenbowl](../../catalogue/recipes/nl/vruchtenbowl.md)
 - [Boekweitkoek](../../catalogue/recipes/nl/boekweitkoek.md)
 - [Vlaflip](../../catalogue/recipes/nl/vlaflip.md)
 - [Rice with Milk (Arroz con Leche)](../../catalogue/recipes/r/rice-with-milk-arroz-con-leche.md)

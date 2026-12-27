@@ -12,28 +12,29 @@ decilitre: about 85.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[espresso](../ingredients/espresso.md)**: 3 of our 990 recipes with sugar have it, 4.3 times as often as by chance
-- **[cacao powder](../ingredients/cacao-powder.md)**: 3 of our 990 recipes with sugar have it, 4.3 times as often as by chance
-- **[almond extract](../ingredients/almond-extract.md)**: 11 of our 990 recipes with sugar have it, 3.9 times as often as by chance
-- **[orange blossom water](../ingredients/orange-blossom-water.md)**: 10 of our 990 recipes with sugar have it, 3.9 times as often as by chance
-- **[vanilla bean](../ingredients/vanilla-bean.md)**: 15 of our 990 recipes with sugar have it, 3.8 times as often as by chance
-- **[cream of tartar](../ingredients/cream-of-tartar.md)**: 23 of our 990 recipes with sugar have it, 3.6 times as often as by chance
-- **[blueberry](../ingredients/blueberry.md)**: 5 of our 990 recipes with sugar have it, 3.6 times as often as by chance
-- **[blackberry](../ingredients/blackberry.md)**: 5 of our 990 recipes with sugar have it, 3.6 times as often as by chance
-- **[vanilla powder](../ingredients/vanilla-powder.md)**: 4 of our 990 recipes with sugar have it, 3.4 times as often as by chance
-- **[marzipan](../ingredients/marzipan.md)**: 4 of our 990 recipes with sugar have it, 3.4 times as often as by chance
-- **[rosewater](../ingredients/rosewater.md)**: 11 of our 990 recipes with sugar have it, 3.4 times as often as by chance
-- **[rice wine](../ingredients/rice-wine.md)**: 3 of our 990 recipes with sugar have it, 3.2 times as often as by chance
+- **[espresso](../ingredients/espresso.md)**: 3 of our 981 recipes with sugar have it, 4.3 times as often as by chance
+- **[cacao powder](../ingredients/cacao-powder.md)**: 3 of our 981 recipes with sugar have it, 4.3 times as often as by chance
+- **[almond extract](../ingredients/almond-extract.md)**: 11 of our 981 recipes with sugar have it, 4.0 times as often as by chance
+- **[orange blossom water](../ingredients/orange-blossom-water.md)**: 10 of our 981 recipes with sugar have it, 3.9 times as often as by chance
+- **[vanilla bean](../ingredients/vanilla-bean.md)**: 15 of our 981 recipes with sugar have it, 3.8 times as often as by chance
+- **[cream of tartar](../ingredients/cream-of-tartar.md)**: 23 of our 981 recipes with sugar have it, 3.7 times as often as by chance
+- **[blueberry](../ingredients/blueberry.md)**: 5 of our 981 recipes with sugar have it, 3.6 times as often as by chance
+- **[blackberry](../ingredients/blackberry.md)**: 5 of our 981 recipes with sugar have it, 3.6 times as often as by chance
+- **[vanilla powder](../ingredients/vanilla-powder.md)**: 4 of our 981 recipes with sugar have it, 3.5 times as often as by chance
+- **[marzipan](../ingredients/marzipan.md)**: 4 of our 981 recipes with sugar have it, 3.5 times as often as by chance
+- **[rosewater](../ingredients/rosewater.md)**: 11 of our 981 recipes with sugar have it, 3.4 times as often as by chance
+- **[rice wine](../ingredients/rice-wine.md)**: 3 of our 981 recipes with sugar have it, 3.2 times as often as by chance
 - **[absinthe](../ingredients/absinthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[bitters](../ingredients/bitters.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[champagne](../ingredients/champagne.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[sparkling wine](../ingredients/sparkling-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[cognac](../ingredients/cognac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[brown sugar](../ingredients/brown-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 53 of our own recipes
+- **[brown sugar](../ingredients/brown-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 54 of our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -102,16 +103,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/sugar-chemical-compound](https://www.britannica.com/topic/sugar-chemical-compound)
 
-## Recipes (990)
+## Recipes (981)
 
 - [Nigerian Pito](../../catalogue/recipes/n/nigerian-pito.md)
+- [Appelstroop](../../catalogue/recipes/nl/appelstroop.md)
 - [Basic Pizza Sauce](../../catalogue/recipes/b/basic-pizza-sauce.md)
 - [Caramel Sauce I](../../catalogue/recipes/c/caramel-sauce-i.md)
 - [Char Sui (Asian Barbecued Pork)](../../catalogue/recipes/c/char-sui-asian-barbecued-pork.md)
 - [Cherbet Meliana (Algerian Cherry Beverage)](../../catalogue/recipes/c/cherbet-meliana-algerian-cherry-beverage.md)
 - [Dereniówka (Polish Dogwood Liqueur)](../../catalogue/recipes/d/dereniowka-polish-dogwood-liqueur.md)
 - [Fermented Soda](../../catalogue/recipes/f/fermented-soda.md)
-- [Flapjacks](../../catalogue/recipes/f/flapjacks.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

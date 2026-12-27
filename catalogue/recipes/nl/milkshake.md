@@ -29,7 +29,8 @@ Een milkshake is een drank gemaakt van melk, roomijs of softijs en vruchten en/o
 - 275 ml melk
 - ijsblokjes
 - enkele scheppen suiker
-- 0,5 liter melk
+- 0
+- 5 liter melk
 - half bakje aardbeien
 - 2 à 3 scheppen vanille-ijs
 

@@ -8,12 +8,13 @@ Seasoning made from granulated lemon zest and cracked black peppercorns. [Wikipe
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 5 of our 17 recipes with lemon pepper have it, 25.4 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 8 of our 17 recipes with lemon pepper have it, 18.5 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 8 of our 17 recipes with lemon pepper have it, 18.3 times as often as by chance
 - **[chili powder](../ingredients/chili-powder.md)**: 3 of our 17 recipes with lemon pepper have it, 15.6 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 7 of our 17 recipes with lemon pepper have it, 15.4 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 12 of our 17 recipes with lemon pepper have it, 13.1 times as often as by chance

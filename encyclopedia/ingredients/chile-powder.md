@@ -64,17 +64,17 @@ Spices, chili powder (dried; the closest food in the table).
 | Protein | 13.46 g |
 | Fat | 14.28 g |
 | Saturated fat | 2.462 g |
-| Carbohydrate | below 14.9 g |
+| Carbohydrate | 14.9 g (calculated) |
 | Sugars | 7.19 g |
 | Fibre | 34.8 g |
-| Salt | below 7.1675 g |
+| Salt | 7.1675 g (calculated) |
 | Calcium | 330 mg |
 | Iron | 17.3 mg |
 | Magnesium | 149 mg |
 | Potassium | 1950 mg |
 | Zinc | 4.3 mg |
 | Selenium | 20.4 µg |
-| Vitamin A | below 2965 µg |
+| Vitamin A | 2965 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.25 mg |
 | Vitamin B2 (riboflavin) | 0.94 mg |
 | Vitamin B3 (niacin) | 11.6 mg |

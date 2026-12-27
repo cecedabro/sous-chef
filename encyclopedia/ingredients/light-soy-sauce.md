@@ -12,7 +12,8 @@ decilitre: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -30,7 +31,7 @@ vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/op
 - **[cabbage](../ingredients/cabbage.md)**: 3 of our 17 recipes with light soy sauce have it, 16.3 times as often as by chance
 - **[shrimp](../ingredients/shrimp.md)**: 3 of our 17 recipes with light soy sauce have it, 14.4 times as often as by chance
 - **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 17 recipes with light soy sauce have it, 9.8 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 7 of our 17 recipes with light soy sauce have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[ginger](../ingredients/ginger.md)**: 7 of our 17 recipes with light soy sauce have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[rice](../ingredients/rice.md)**: 4 of our 17 recipes with light soy sauce have it, 5.6 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 17 recipes with light soy sauce have it, 2.6 times as often as by chance
 - **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
@@ -71,7 +72,7 @@ Soy sauce, light and dark varieties (as-sold; same food).
 | Carbohydrate | 17.9 g |
 | Sugars | 16.4 g |
 | Fibre | trace |
-| Salt | below 13.75 g |
+| Salt | 13.75 g (calculated) |
 | Calcium | 17 mg |
 | Iron | 2.4 mg |
 | Magnesium | 37 mg |

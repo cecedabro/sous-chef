@@ -6,7 +6,8 @@ revision: 426899
 license: "CC BY-SA 4.0"
 cuisines: ["french"]
 category: "Soup recipes"
-quality: "B"
+servings: "4 personen"
+quality: "A"
 ---
 
 # Oesterveloutésoep
@@ -18,9 +19,11 @@ Oesterveloutésoep, een soepgerecht uit de Franse keuken Velouté aux huîtres.
 - voor 4 personen
 - 12 oesters
 - 1 dl witte wijn
-- 0,5 citroen
+- 0
+- 5 citroen
 - 1 ei
-- 0,5 dl room
+- 0
+- 5 dl room
 - fijngehakte peterselie
 
 ## Procedure

@@ -6,7 +6,8 @@ revision: 421530
 license: "CC BY-SA 4.0"
 cuisines: ["dutch"]
 category: "Main course recipes"
-quality: "B"
+servings: "4 personen"
+quality: "A"
 ---
 
 # Koolrabi
@@ -29,8 +30,5 @@ Koolrabi is een knolgewas, en is een van de vele types eetbare Brassica, bovendi
 
 ### Recepten met koolrabi
 
-1. category= KB-koolrabi
-1. mode=unordered
 1. order=ascending
 1. suppresserrors = true
-1. ordermethod = sortkey

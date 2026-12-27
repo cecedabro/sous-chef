@@ -8,7 +8,8 @@ Cod which has been preserved by drying after salting. [Wikipedia](https://en.wik
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -27,17 +28,17 @@ Fish, cod, Atlantic, dried and salted (dried; same food).
 | Protein | 62.82 g |
 | Fat | 2.37 g |
 | Saturated fat | 0.462 g |
-| Carbohydrate | below 0 g |
+| Carbohydrate | 0 g (calculated) |
 | Sugars | 0 g |
 | Fibre | 0 g |
-| Salt | below 17.5675 g |
+| Salt | 17.5675 g (calculated) |
 | Calcium | 160 mg |
 | Iron | 2.5 mg |
 | Magnesium | 133 mg |
 | Potassium | 1458 mg |
 | Zinc | 1.59 mg |
 | Selenium | 147.8 µg |
-| Vitamin A | below 42 µg |
+| Vitamin A | 42 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.268 mg |
 | Vitamin B2 (riboflavin) | 0.24 mg |
 | Vitamin B3 (niacin) | 7.5 mg |

@@ -12,7 +12,8 @@ piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Cuisines that use it most
 
@@ -27,10 +28,10 @@ Onions, sweet, raw (raw; same food).
 | Energy | 32 kcal |
 | Protein | 0.8 g |
 | Fat | 0.08 g |
-| Carbohydrate | below 6.65 g |
+| Carbohydrate | 6.65 g (calculated) |
 | Sugars | 5.02 g |
 | Fibre | 0.9 g |
-| Salt | below 0.02 g |
+| Salt | 0.02 g (calculated) |
 | Calcium | 20 mg |
 | Iron | 0.26 mg |
 | Magnesium | 9 mg |

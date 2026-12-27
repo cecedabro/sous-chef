@@ -22,7 +22,7 @@ Chutney, mango, sweet (as-sold; the closest food in the table).
 | Saturated fat | trace |
 | Carbohydrate | 48.3 g |
 | Sugars | 45.7 g |
-| Salt | below 3.25 g |
+| Salt | 3.25 g (calculated) |
 | Calcium | 9 mg |
 | Iron | 1.1 mg |
 | Magnesium | 19 mg |

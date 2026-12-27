@@ -8,7 +8,7 @@ Fresh eggs fried whole with minimal accompaniment. [Wikipedia](https://en.wikipe
 
 ## Diet
 
-vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -18,7 +18,7 @@ vegan: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.y
 
 - **[pickle](../ingredients/pickle.md)**: 3 of our 4 recipes with fried egg have it, 127.2 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 4 recipes with fried egg have it, 83.1 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 4 of our 4 recipes with fried egg have it, 23.7 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 4 of our 4 recipes with fried egg have it, 23.9 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 4 recipes with fried egg have it, 21.8 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 3 of our 4 recipes with fried egg have it, 12.4 times as often as by chance
 

@@ -17,8 +17,10 @@ quality: "A"
 - 2 witte koolbladeren
 - 1 ui
 - 1 winterpeen
-- 0,5 theelepel kervel
-- 0,5 fles bier
+- 0
+- 5 theelepel kervel
+- 0
+- 5 fles bier
 - 40 gram boter
 - 3 eetlepels bloem
 - 250 gram geraspte goudse kaas
@@ -38,4 +40,3 @@ quality: "A"
 1. Verdeel de mosselen over enkele vuurvaste schaaltjes en verdeel hierover ook de saus.
 1. Strooi de achtergehouden kaas eroverheen en zet de schaaltjes ongeveer 20 minuten in een voorverwarmde oven van 250 graden tot er een bruin korstje op zit.
 1. Serveren met (stok)brood en kruidenboter.
-1. it:Libro di cucina/Ricette/Cozze Gratinate

@@ -27,7 +27,7 @@ Bread, ciabatta (as-sold; same food).
 | Carbohydrate | 52 g |
 | Sugars | 3.1 g |
 | Fibre | 3.3 g |
-| Salt | below 0.875 g |
+| Salt | 0.875 g (calculated) |
 | Calcium | 121 mg |
 | Iron | 1.4 mg |
 | Magnesium | 22 mg |

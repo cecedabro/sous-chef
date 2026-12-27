@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant (for the food, use Q16587531). Latin: *Solanum tuberosum*. [Wikipedia](https://en.wikipedia.org/wiki/Potato) · [Nederlands](https://nl.wikipedia.org/wiki/Aardappel) · [Wikidata Q10998](https://www.wikidata.org/wiki/Q10998)
+Latin: *Solanum tuberosum*. [Wikipedia](https://en.wikipedia.org/wiki/Potato) · [Nederlands](https://nl.wikipedia.org/wiki/Aardappel) · [Wikidata Q10998](https://www.wikidata.org/wiki/Q10998)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre diced: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -28,18 +29,18 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## Goes with
 
-- **[chaat masala](../ingredients/chaat-masala.md)**: 4 of our 288 recipes with potato have it, 14.7 times as often as by chance
-- **[beef tallow](../ingredients/beef-tallow.md)**: 3 of our 288 recipes with potato have it, 14.7 times as often as by chance
-- **[clam](../ingredients/clam.md)**: 5 of our 288 recipes with potato have it, 10.5 times as often as by chance
-- **[salt pork](../ingredients/salt-pork.md)**: 3 of our 288 recipes with potato have it, 8.8 times as often as by chance
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 288 recipes with potato have it, 7.4 times as often as by chance
-- **[beetroot](../ingredients/beetroot.md)**: 7 of our 288 recipes with potato have it, 6.9 times as often as by chance
-- **[caraway](../ingredients/caraway.md)**: 10 of our 288 recipes with potato have it, 6.4 times as often as by chance
-- **[turnip](../ingredients/turnip.md)**: 6 of our 288 recipes with potato have it, 5.9 times as often as by chance
-- **[brown bean](../ingredients/brown-bean.md)**: 4 of our 288 recipes with potato have it, 5.9 times as often as by chance
-- **[cauliflower](../ingredients/cauliflower.md)**: 9 of our 288 recipes with potato have it, 5.8 times as often as by chance
-- **[pork belly](../ingredients/pork-belly.md)**: 3 of our 288 recipes with potato have it, 5.5 times as often as by chance
-- **[corned beef](../ingredients/corned-beef.md)**: 3 of our 288 recipes with potato have it, 5.5 times as often as by chance
+- **[beef tallow](../ingredients/beef-tallow.md)**: 3 of our 287 recipes with potato have it, 14.8 times as often as by chance
+- **[chaat masala](../ingredients/chaat-masala.md)**: 3 of our 287 recipes with potato have it, 11.1 times as often as by chance
+- **[clam](../ingredients/clam.md)**: 5 of our 287 recipes with potato have it, 10.6 times as often as by chance
+- **[salt pork](../ingredients/salt-pork.md)**: 3 of our 287 recipes with potato have it, 8.9 times as often as by chance
+- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 287 recipes with potato have it, 7.4 times as often as by chance
+- **[beetroot](../ingredients/beetroot.md)**: 7 of our 287 recipes with potato have it, 6.9 times as often as by chance
+- **[caraway](../ingredients/caraway.md)**: 10 of our 287 recipes with potato have it, 6.4 times as often as by chance
+- **[brown bean](../ingredients/brown-bean.md)**: 4 of our 287 recipes with potato have it, 5.9 times as often as by chance
+- **[turnip](../ingredients/turnip.md)**: 6 of our 287 recipes with potato have it, 5.9 times as often as by chance
+- **[cauliflower](../ingredients/cauliflower.md)**: 9 of our 287 recipes with potato have it, 5.8 times as often as by chance
+- **[corned beef](../ingredients/corned-beef.md)**: 3 of our 287 recipes with potato have it, 5.5 times as often as by chance
+- **[chana dal](../ingredients/chana-dal.md)**: 3 of our 287 recipes with potato have it, 5.5 times as often as by chance
 - **[pretzel](../ingredients/pretzel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 3 of our own recipes
 - **[sorrel](../ingredients/sorrel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
@@ -112,7 +113,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/potato](https://www.britannica.com/plant/potato) · [GBIF 2930262](https://www.gbif.org/species/2930262) · [NCBI taxonomy 4113](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4113) · [World Flora Online wfo-0001031908](https://www.worldfloraonline.org/taxon/wfo-0001031908)
 
-## Recipes (288)
+## Recipes (287)
 
 - [Boiled Potatoes](../../catalogue/recipes/b/boiled-potatoes.md)
 - [Potato Snow](../../catalogue/recipes/p/potato-snow.md)

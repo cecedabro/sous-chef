@@ -12,7 +12,8 @@ decilitre: about 68.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -34,17 +35,17 @@ Barley malt flour (as-sold; the closest food in the table).
 | Protein | 10.28 g |
 | Fat | 1.84 g |
 | Saturated fat | 0.386 g |
-| Carbohydrate | below 71.2 g |
+| Carbohydrate | 71.2 g (calculated) |
 | Sugars | 0.8 g |
 | Fibre | 7.1 g |
-| Salt | below 0.0275 g |
+| Salt | 0.0275 g (calculated) |
 | Calcium | 37 mg |
 | Iron | 4.71 mg |
 | Magnesium | 97 mg |
 | Potassium | 224 mg |
 | Zinc | 2.06 mg |
 | Selenium | 37.7 µg |
-| Vitamin A | below 1.8 µg |
+| Vitamin A | 1.8 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.309 mg |
 | Vitamin B2 (riboflavin) | 0.308 mg |
 | Vitamin B3 (niacin) | 5.636 mg |

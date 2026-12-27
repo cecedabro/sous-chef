@@ -12,7 +12,8 @@ decilitre: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -26,7 +27,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - **[refried beans](../ingredients/refried-beans.md)**: 3 of our 39 recipes with lettuce have it, 65.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[black olive](../ingredients/black-olive.md)**: 6 of our 39 recipes with lettuce have it, 23.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 3 of our 39 recipes with lettuce have it, 19.2 times as often as by chance
+- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 3 of our 39 recipes with lettuce have it, 20.4 times as often as by chance
 - **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 39 recipes with lettuce have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 14 of our 39 recipes with lettuce have it, 17.1 times as often as by chance
 - **[pickle](../ingredients/pickle.md)**: 3 of our 39 recipes with lettuce have it, 13.0 times as often as by chance
@@ -65,6 +66,10 @@ When selecting lettuces of any variety, look for crisp leaves that have no sign 
 Lettuce should be stored, unwashed and uncut, in the refrigerator. They should be wrapped in plastic or damp towels to prevent wilting, but excess moisture will speed rot. Head lettuce generally keeps better than leaf lettuce, which is more vulnerable to damage. The cooler the temperature, the longer the shelf life, but freezing will damage lettuce leaves and is not recommended.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Lettuce), CC BY-SA 4.0.
+
+## In season in the Netherlands
+
+spring. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
 
 ## Cuisines that use it most
 

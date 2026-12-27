@@ -29,17 +29,17 @@ Spices, poultry seasoning (as-sold; same food).
 | Protein | 9.59 g |
 | Fat | 7.53 g |
 | Saturated fat | 3.29 g |
-| Carbohydrate | below 54.29 g |
+| Carbohydrate | 54.29 g (calculated) |
 | Sugars | 1.8 g |
 | Fibre | 11.3 g |
-| Salt | below 0.0675 g |
+| Salt | 0.0675 g (calculated) |
 | Calcium | 996 mg |
 | Iron | 35.3 mg |
 | Magnesium | 224 mg |
 | Potassium | 684 mg |
 | Zinc | 3.14 mg |
 | Selenium | 7.2 µg |
-| Vitamin A | below 263.2 µg |
+| Vitamin A | 263.2 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.264 mg |
 | Vitamin B2 (riboflavin) | 0.191 mg |
 | Vitamin B3 (niacin) | 2.97 mg |

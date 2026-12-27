@@ -8,7 +8,8 @@ Edible seaweed. [Wikipedia](https://en.wikipedia.org/wiki/Wakame) · [Nederlands
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -22,7 +23,7 @@ Seaweed, wakame, dried, raw (dried; same food).
 | Saturated fat | 0.3 g |
 | Carbohydrate | trace |
 | Sugars | trace |
-| Salt | below 8.05 g |
+| Salt | 8.05 g (calculated) |
 | Calcium | 660 mg |
 | Iron | 11.6 mg |
 | Magnesium | 470 mg |

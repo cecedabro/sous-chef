@@ -12,7 +12,8 @@ decilitre: about 94.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -48,9 +49,9 @@ Oil, mustard (as-sold; same food).
 | Protein | 0 g |
 | Fat | 100 g |
 | Saturated fat | 11.582 g |
-| Carbohydrate | below 0 g |
+| Carbohydrate | 0 g (calculated) |
 | Fibre | 0 g |
-| Salt | below 0 g |
+| Salt | 0 g (calculated) |
 | Calcium | 0 mg |
 | Iron | 0 mg |
 | Magnesium | 0 mg |

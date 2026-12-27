@@ -4,7 +4,7 @@
 
 ## What it is
 
-Fruit; use Q6401215 for the taxon; Q13223298 for the species. [Wikipedia](https://en.wikipedia.org/wiki/Plum) · [Nederlands](https://nl.wikipedia.org/wiki/Pruim_%28vrucht%29) · [Wikidata Q12372598](https://www.wikidata.org/wiki/Q12372598)
+[Wikipedia](https://en.wikipedia.org/wiki/Plum) · [Nederlands](https://nl.wikipedia.org/wiki/Pruim_%28vrucht%29) · [Wikidata Q12372598](https://www.wikidata.org/wiki/Q12372598)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ piece: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -21,7 +22,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[apricot](../ingredients/apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
-## Season
+## What the cookbook says about the season
 
 Plums are a typical summer fruit. Early-season varieties will start halfway through May (in the northern hemisphere), whereas later season varieties will be harvested until the third week of August. Some late varieties keep well enough to last until late November.
 

@@ -8,7 +8,8 @@ Starch extracted from tropical palm stems. [Wikipedia](https://en.wikipedia.org/
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -22,7 +23,7 @@ Sago, raw (raw; same food).
 | Saturated fat | 0.1 g |
 | Carbohydrate | 94 g |
 | Sugars | trace |
-| Salt | below 0.0075 g |
+| Salt | 0.0075 g (calculated) |
 | Calcium | 10 mg |
 | Iron | 1.2 mg |
 | Magnesium | 3 mg |

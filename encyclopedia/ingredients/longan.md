@@ -12,7 +12,8 @@ piece: about 1.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/u
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Choosing and keeping
 
@@ -34,9 +35,9 @@ Longans, raw (raw; same food).
 | Energy | 60 kcal |
 | Protein | 1.31 g |
 | Fat | 0.1 g |
-| Carbohydrate | below 14.04 g |
+| Carbohydrate | 14.04 g (calculated) |
 | Fibre | 1.1 g |
-| Salt | below 0 g |
+| Salt | 0 g (calculated) |
 | Calcium | 1 mg |
 | Iron | 0.13 mg |
 | Magnesium | 10 mg |

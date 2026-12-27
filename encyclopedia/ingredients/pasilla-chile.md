@@ -12,7 +12,8 @@ piece: about 7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usd
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -41,9 +42,9 @@ Peppers, pasilla, dried (dried; same food).
 | Energy | 345 kcal |
 | Protein | 12.35 g |
 | Fat | 15.85 g |
-| Carbohydrate | below 24.33 g |
+| Carbohydrate | 24.33 g (calculated) |
 | Fibre | 26.8 g |
-| Salt | below 0.2225 g |
+| Salt | 0.2225 g (calculated) |
 | Calcium | 97 mg |
 | Iron | 9.83 mg |
 | Magnesium | 130 mg |

@@ -12,7 +12,8 @@ decilitre: about 104 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Diet
 
-vegan: no, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -31,7 +32,7 @@ Milk, sheeps, raw (raw; same food).
 | Carbohydrate | 5.1 g |
 | Sugars | 5.1 g |
 | Fibre | 0 g |
-| Salt | below 0.11 g |
+| Salt | 0.11 g (calculated) |
 | Calcium | 170 mg |
 | Iron | 0.03 mg |
 | Magnesium | 18 mg |

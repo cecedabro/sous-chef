@@ -8,7 +8,8 @@ Food usually made from ground meat with a skin around it. [Wikipedia](https://en
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -49,7 +50,7 @@ Sausages, pork, raw (raw; same food).
 | Carbohydrate | 9.6 g |
 | Sugars | 2.8 g |
 | Fibre | 2.8 g |
-| Salt | below 1.175 g |
+| Salt | 1.175 g (calculated) |
 | Calcium | 103 mg |
 | Iron | 0.9 mg |
 | Magnesium | 13 mg |

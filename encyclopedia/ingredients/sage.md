@@ -4,20 +4,21 @@
 
 ## What it is
 
-Species of plant, for the culinary/medicinal herb use Q67206399. Latin: *Salvia officinalis*. [Wikipedia](https://en.wikipedia.org/wiki/Salvia_officinalis) · [Nederlands](https://nl.wikipedia.org/wiki/Echte_salie) · [Wikidata Q1111359](https://www.wikidata.org/wiki/Q1111359)
+Latin: *Salvia officinalis*. [Wikipedia](https://en.wikipedia.org/wiki/Salvia_officinalis) · [Nederlands](https://nl.wikipedia.org/wiki/Echte_salie) · [Wikidata Q1111359](https://www.wikidata.org/wiki/Q1111359)
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[rosemary](../ingredients/rosemary.md)**: 7 of our 18 recipes with sage have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[rosemary](../ingredients/rosemary.md)**: 7 of our 18 recipes with sage have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[cream cheese](../ingredients/cream-cheese.md)**: 3 of our 18 recipes with sage have it, 10.9 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 4 of our 18 recipes with sage have it, 6.3 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 4 of our 18 recipes with sage have it, 6.4 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 3 of our 18 recipes with sage have it, 6.3 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 3 of our 18 recipes with sage have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[thyme](../ingredients/thyme.md)**: 4 of our 18 recipes with sage have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[thyme](../ingredients/thyme.md)**: 4 of our 18 recipes with sage have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[carrot](../ingredients/carrot.md)**: 4 of our 18 recipes with sage have it, 3.7 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 5 of our 18 recipes with sage have it, 1.9 times as often as by chance
 - **[savory](../ingredients/savory.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes

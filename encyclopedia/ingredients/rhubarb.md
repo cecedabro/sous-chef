@@ -12,11 +12,12 @@ piece: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
-- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 10 recipes with rhubarb have it, 8.2 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 10 recipes with rhubarb have it, 7.8 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 10 recipes with rhubarb have it, 4.7 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 10 recipes with rhubarb have it, 3.7 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 3 of our 10 recipes with rhubarb have it, 1.5 times as often as by chance

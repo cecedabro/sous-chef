@@ -13,7 +13,7 @@ One of the most famous varieties of huangjiu, or traditional Chinese wines. [Wik
 
 ## Goes with
 
-- **[ginger](../ingredients/ginger.md)**: 3 of our 5 recipes with shaoxing wine have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[ginger](../ingredients/ginger.md)**: 3 of our 5 recipes with shaoxing wine have it, 13.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 5 recipes with shaoxing wine have it, 3.3 times as often as by chance
 - **[fermented black bean](../ingredients/fermented-black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[black vinegar](../ingredients/black-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes

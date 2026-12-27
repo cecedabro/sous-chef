@@ -6,7 +6,7 @@ Words we look for: pat. Named in 78 of 4239 recipes.
 
 ## Ingredients that get this most
 
-[pork loin](../ingredients/pork-loin.md) (5 of 18), [ice](../ingredients/ice.md) (8 of 50), [sirloin](../ingredients/sirloin.md) (2 of 17), [fish](../ingredients/fish.md) (5 of 43), [apple cider vinegar](../ingredients/apple-cider-vinegar.md) (9 of 81), [date](../ingredients/date.md) (2 of 19), [smoked paprika](../ingredients/smoked-paprika.md) (5 of 49), [salmon](../ingredients/salmon.md) (3 of 30), [barbecue rub](../ingredients/barbecue-rub.md) (4 of 42), [honey](../ingredients/honey.md) (12 of 143), [rice vinegar](../ingredients/rice-vinegar.md) (2 of 26), [onion powder](../ingredients/onion-powder.md) (2 of 26), [rosemary](../ingredients/rosemary.md) (8 of 108), [cream of tartar](../ingredients/cream-of-tartar.md) (2 of 27), [eggplant](../ingredients/eggplant.md) (3 of 42)
+[pork loin](../ingredients/pork-loin.md) (5 of 18), [ice](../ingredients/ice.md) (8 of 53), [sirloin](../ingredients/sirloin.md) (2 of 17), [fish](../ingredients/fish.md) (5 of 43), [apple cider vinegar](../ingredients/apple-cider-vinegar.md) (9 of 81), [date](../ingredients/date.md) (2 of 19), [salmon](../ingredients/salmon.md) (3 of 29), [smoked paprika](../ingredients/smoked-paprika.md) (5 of 49), [barbecue rub](../ingredients/barbecue-rub.md) (4 of 42), [honey](../ingredients/honey.md) (12 of 143), [rice vinegar](../ingredients/rice-vinegar.md) (2 of 26), [onion powder](../ingredients/onion-powder.md) (2 of 26), [cream of tartar](../ingredients/cream-of-tartar.md) (2 of 27), [capers](../ingredients/capers.md) (2 of 27), [rosemary](../ingredients/rosemary.md) (8 of 109)
 
 ## Cuisines that do it most
 

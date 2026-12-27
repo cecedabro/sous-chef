@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Chenopodium album*. [Wikipedia](https://en.wikipedia.org/wiki/Chenopodium_album) · [Nederlands](https://nl.wikipedia.org/wiki/Melganzenvoet) · [Wikidata Q158610](https://www.wikidata.org/wiki/Q158610)
+Latin: *Chenopodium album*. [Wikipedia](https://en.wikipedia.org/wiki/Chenopodium_album) · [Nederlands](https://nl.wikipedia.org/wiki/Melganzenvoet) · [Wikidata Q158610](https://www.wikidata.org/wiki/Q158610)
 
 ## In the wild
 
@@ -22,9 +22,9 @@ Lambsquarters, raw (raw; same food).
 | Protein | 4.2 g |
 | Fat | 0.8 g |
 | Saturated fat | 0.059 g |
-| Carbohydrate | below 3.3 g |
+| Carbohydrate | 3.3 g (calculated) |
 | Fibre | 4 g |
-| Salt | below 0.1075 g |
+| Salt | 0.1075 g (calculated) |
 | Calcium | 309 mg |
 | Iron | 1.2 mg |
 | Magnesium | 34 mg |

@@ -20,7 +20,7 @@ Puréed apples. [Wikipedia](https://en.wikipedia.org/wiki/Apple_sauce) · [Neder
 - **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 9 recipes with applesauce have it, 8.2 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 3 of our 9 recipes with applesauce have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 9 recipes with applesauce have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[flour](../ingredients/flour.md)**: 5 of our 9 recipes with applesauce have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[flour](../ingredients/flour.md)**: 5 of our 9 recipes with applesauce have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[egg](../ingredients/egg.md)**: 3 of our 9 recipes with applesauce have it, 1.7 times as often as by chance
 - **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[buttermilk](../ingredients/buttermilk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

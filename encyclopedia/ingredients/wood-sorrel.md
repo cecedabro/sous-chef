@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Oxalis acetosella*. [Wikipedia](https://en.wikipedia.org/wiki/Oxalis_acetosella) · [Nederlands](https://nl.wikipedia.org/wiki/Witte_klaverzuring) · [Wikidata Q158576](https://www.wikidata.org/wiki/Q158576)
+Latin: *Oxalis acetosella*. [Wikipedia](https://en.wikipedia.org/wiki/Oxalis_acetosella) · [Nederlands](https://nl.wikipedia.org/wiki/Witte_klaverzuring) · [Wikidata Q158576](https://www.wikidata.org/wiki/Q158576)
 
 ## In the wild
 

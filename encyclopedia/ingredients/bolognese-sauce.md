@@ -8,7 +8,8 @@ Sauce. [Wikipedia](https://en.wikipedia.org/wiki/Bolognese_sauce) · [Nederlands
 
 ## Diet
 
-vegan: maybe, vegetarian: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -27,7 +28,7 @@ Bolognese sauce (with meat), homemade (as-sold; same food).
 | Carbohydrate | 2.8 g |
 | Sugars | 2.6 g |
 | Fibre | 0.7 g |
-| Salt | below 0.45 g |
+| Salt | 0.45 g (calculated) |
 | Calcium | 16 mg |
 | Iron | 1.13 mg |
 | Magnesium | 16 mg |

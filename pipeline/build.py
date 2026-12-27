@@ -13,6 +13,12 @@ SCHEMA, DB = ROOT/'data/schema.sql', ROOT/'data/knowledge.db'
 SENSES = ('sweet', 'sour', 'bitter', 'umami', 'salt', 'fat')
 
 
+def for_readers(description):
+    """'spice; for the species, use Q158468' -> 'spice'. That part is a note between the people of Wikidata."""
+    text = re.sub(r'[\s;,.(]*(?:\b(?:but )?for (?:the|its|this|a|egg)\b[^;.()]*?,? ?)?\b(?:please )?(?:use|see)\b[^()]*\bQ\d+.*$', '', description or '').strip()
+    return text if text and text not in ('species of plant', 'species of fruit tree', 'fruit', 'spice') else None      # that says nothing
+
+
 def add_taste(db):
     """The Dutch taste database: all foods, and the link to our ingredients."""
     src = 'dutch-taste-database'
@@ -45,10 +51,25 @@ def add_portions(db, foods):
     """What one piece or a decilitre weighs. European tables first; the American one fills the holes."""
     by, order = {f.code: f for some in foods.values() for f in some}, {t: n for n, t in enumerate(foods)}
     wrong = {(r['ingredient'], r['unit'], r['grams']) for r in link.read(LINKS/'never-weights.csv')}
-    links = db.execute("SELECT ingredient_id, state, code, source_id, how, match FROM nutrition_link JOIN nutrition_food USING (code)").fetchall()
-    for i, state, code, source, how, match in sorted(links, key=lambda r: (r[0], r[5] != 'same', order[r[3]], r[1] != 'raw', r[1] != 'as-sold', r[1], r[4], r[2])):
+    links = db.execute('SELECT ingredient_id, state, code, source_id, how, match FROM nutrition_link JOIN nutrition_food USING (code)').fetchall()
+
+    def first(link):
+        """The best link of an ingredient comes first, and the first weight stays"""
+        i, state, code, source, how, match = link
+        return i, match != 'same', order[source], state != 'raw', state != 'as-sold', state, how, code
+
+    def fits(i, unit, grams, state, match):
+        if (i, unit, '') in wrong or (i, unit, f'{grams:g}') in wrong:
+            return False
+        if unit.startswith('can') != (state == 'tinned'):            # only tinned food has a weight per tin, and nothing else has one
+            return False
+        return match == 'same' or unit in SPOONS
+
+    for i, state, code, _, _, match in sorted(links, key=first):
         if state in ('raw', 'as-sold', 'dried', 'tinned'):
-            db.executemany('INSERT OR IGNORE INTO portion VALUES (?,?,?,?)', [(i, unit, g, code) for unit, g in by[code].weighs.items() if (state == 'tinned') == unit.startswith('can') and (match == 'same' or unit in SPOONS) and not {(i, unit, ''), (i, unit, f'{g:g}')} & wrong])
+            for unit, grams in by[code].weighs.items():
+                if fits(i, unit, grams, state, match):
+                    db.execute('INSERT OR IGNORE INTO portion VALUES (?,?,?,?)', (i, unit, grams, code))
 
 
 def add_footprints(db, alias):
@@ -74,7 +95,8 @@ def add_identity(db):
         if r['item'] not in items: raise SystemExit(f"{r['ingredient']}: {r['item']} is not downloaded yet. Run: python3 -m pipeline fetch wikidata")
         x = items[r['item']]; nl = [n for n in (x['nl'], x['article_nl'], *x['also_nl']) if n]
         same = None if not nl else 'confirmed' if {key(re.sub(r' \(.*', '', n)) for n in nl} & dutch[r['ingredient']] else 'differs'
-        db.execute('INSERT INTO identity VALUES (?,?,?,?,?,?,?,?,?)', (r['ingredient'], r['item'], x['en'], x['description'], x['latin'] if (x['latin'] or 'a')[0].isupper() else None, x['article_en'], x['article_nl'], same, 'wikidata'))
+        db.execute('INSERT INTO identity VALUES (?,?,?,?,?,?,?,?,?,?)', (r['ingredient'], r['item'], x['en'], for_readers(x['description']), x['latin'] if (x['latin'] or 'a')[0].isupper() else None, x['article_en'], x['article_nl'], same, r['how'] or 'name', 'wikidata'))
+
 
 def add_season(db, alias, log):
     found, unknown = season.read(alias)
@@ -142,6 +164,8 @@ def build(log=None):
             raise SystemExit(f'{t}: not one number came out. Are its names for the nutrients in knowledge/nutrients.yaml, under `called`?')
     dutchcookbook.convert()
     mistakes = check_links.check(group, foods, [name for name, _ in recipes.all_recipes()], ['w/' + f.stem for f in (ROOT/'catalogue/mixes').glob('*.md')])
+    rules, who = (yaml.safe_load((ROOT/'safety'/f).read_text(encoding='utf-8')) for f in ('rules.yaml', 'sources.yaml'))
+    mistakes += check_links.check_safety(rules, who, group, set(group.values())) + check_links.check_nutrients(foods, tables.nutrients())
     if mistakes:
         raise SystemExit('Nothing is built. First repair this:\n' + '\n'.join(mistakes))
     fresh = DB.with_suffix('.new')

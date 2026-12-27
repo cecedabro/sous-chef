@@ -4,7 +4,8 @@
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Nutrition per 100 g
 
@@ -17,7 +18,7 @@ Drumstick pods, raw (raw; same food).
 | Fat | 0.2 g |
 | Saturated fat | trace |
 | Carbohydrate | 7.2 g |
-| Salt | below 0.105 g |
+| Salt | 0.105 g (calculated) |
 | Calcium | 30 mg |
 | Iron | 0.4 mg |
 | Magnesium | 45 mg |

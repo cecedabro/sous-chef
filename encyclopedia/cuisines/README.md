@@ -6,12 +6,12 @@ Only cuisines with at least 25 recipes, because fewer say too little.
 |---|---|---|
 | [american](american.md) | 473 | chipotle powder, cajun seasoning, chili powder, hickory smoke powder, garlic salt, celery seed |
 | [austrian](austrian.md) | 35 | marjoram, paprika, cinnamon, vanilla extract, parsley |
-| [british](british.md) | 82 | mixed spice, thyme |
+| [british](british.md) | 82 | mixed spice |
 | [chinese](chinese.md) | 35 | five spice powder, cilantro |
 | [dutch](dutch.md) | 50 | cloves, bay leaf, nutmeg, curry powder, cinnamon |
 | [egyptian](egyptian.md) | 26 | mint, coriander seed, cumin, paprika, parsley, cinnamon |
 | [ethiopian](ethiopian.md) | 39 | berbere, turmeric, cilantro, paprika, cumin, cardamom |
-| [french](french.md) | 94 | bouquet garni, white pepper, thyme, bay leaf, nutmeg, parsley |
+| [french](french.md) | 94 | bouquet garni, thyme, bay leaf, white pepper, nutmeg, parsley |
 | [german](german.md) | 26 | cloves, cinnamon, vanilla extract |
 | [greek](greek.md) | 30 | dill, oregano, mint, rosemary, cinnamon, thyme |
 | [indian](indian.md) | 186 | curry leaf, garam masala, chaat masala, black cardamom, asafoetida, fenugreek leaf |

@@ -2,6 +2,7 @@
 
 Plain rules, no AI. The dishes come from `find.py`. The lessons are in knowledge/lessons.yaml, each with its source.
 """
+import collections
 import random
 import re
 from pathlib import Path
@@ -21,6 +22,9 @@ SMALL = {'onion', 'garlic', 'shallot', 'scallion', 'ginger', 'chili-pepper', 'ce
 FRESH = MAIN | {'vegetable', 'fruit', 'dairy and egg'}
 UNTIL = re.compile(r'(?i)\b(?:until|till)\b.*\b(?:tender|done|cooked|soft|reduced|thick\w*|absorbed|evaporated)|\b(?:tot|totdat)\b.*\b(?:gaar|zacht|bruin|dik)|\bgaar\b|\b(?:cook|boil|simmer|add) (?:the |your )?(?:rice|potato(?:es)?|pasta|beans)\b')
 NO_CLOCK = 20                           # minutes for a step that only says "until tender"
+OVEN = re.compile(r'(?i)\b(?:bake|roast)\b(?! (?:sheet|tin|pan|dish|powder|soda))|\bin (?:the|a|de|een) (?:\w+ ){0,2}oven\b')
+IN_THE_OVEN = 30                        # minutes for a step that bakes and does not say how long
+REAL_PART = {'meat': 150, 'fish': 150, 'vegetable': 100, 'plant protein and pulse': 100}      # grams in the whole dish. Less does not use it up
 SHORTLIST = 60                          # dishes we look at more closely
 MUST_WAIT = re.compile(r'(?i)\b(?:overnight|the night before|nacht|dag van tevoren|marineer|weken|refrigerate for (?:at least )?\d+ hours|marinate for (?:at least )?\d+ hours|soak)\b')
 
@@ -51,10 +55,17 @@ def lesson_for(k, steps, ingredients, learned=()):
 
 
 def time_of(info, steps, lines):
-    """-> (minutes, is it our own estimate?). The recipe itself first. Else: the times in the steps, and a minute and a half for each ingredient."""
-    if info:
+    """-> (minutes, is it our own estimate?). The recipe itself first, unless its own steps take clearly longer.
+
+    Else: the times in the steps, and a minute and a half for each ingredient.
+    """
+    def one(text):
+        return minutes(text) or (IN_THE_OVEN if OVEN.search(text) else NO_CLOCK if UNTIL.search(text) else 1)
+
+    told = sum(minutes(text) or 0 for _, text in steps)
+    if info and told <= info * 1.25:
         return info, False
-    return sum(minutes(text) or (NO_CLOCK if UNTIL.search(text) else 1) for _, text in steps) + 1.5 * lines, True
+    return (told if info else sum(one(text) for _, text in steps) + 1.5 * lines), True
 
 
 class Tonight:
@@ -67,7 +78,11 @@ class Tonight:
         if recipe not in self._seen:
             page = self.finder.page(recipe)
             time, guess = time_of(self.finder.minutes[recipe], page['steps'], len(page['lines']))
-            self._seen[recipe] = dict(steps=page['steps'], minutes=time, guess=guess, waits=any(MUST_WAIT.search(t) for _, t in page['steps']),
+            weighs = collections.Counter()
+            for l, w in page['lines']:
+                if l.sure and w:
+                    weighs.update({l.options[0]: w.grams})
+            self._seen[recipe] = dict(weighs=weighs, steps=page['steps'], minutes=time, guess=guess, waits=any(MUST_WAIT.search(t) for _, t in page['steps']),
                                       ingredients=[o for l, _ in page['lines'] if l.sure for o in l.options[:1]], servings=servings(page['servings']))
         return self._seen[recipe]
 
@@ -93,56 +108,98 @@ class Tonight:
         return bool(there) and (all(there) if every else any(there))
 
     def picks(self, kitchen, mine, soon):
-        """-> up to three dicts(id, title, kind, because, hit, minutes, guess, lesson). The same all day, other ones tomorrow.
+        """-> up to three dicts(id, title, kind, because, hit, minutes, guess, lesson). The same all day, other ones tomorrow or when you ask for others.
 
         Only dishes with the main thing at home and little to buy.
         """
-        stock, today = kitchen.stock(), kitchen.today()
-        home, avoid = self.finder.home(stock), self.finder.avoid(kitchen)
-        done = {m['recipe'] for m in kitchen.meals(21)}
-        eaten = {c for m in kitchen.meals() for c in self.cuisines_of.get(m['recipe'], ())}
-        no_meat = kitchen.get('no_meat', False)
+        tonight = Picker(self, kitchen, mine, soon)
+        tonight.use_it_up()
+        tonight.quick()
+        tonight.something_new()
+        while len(tonight.chosen) < 3 and tonight.close_to_home():
+            pass
+        return tonight.chosen
 
-        def allowed(h):
-            everything = {o for l in self.finder.lines[h.id] for o in l.options}
-            return h.id not in done and len(h.unsure) < 3 and len(h.missing) <= TO_BUY and (self.finder.minutes[h.id] or 0) <= LONGEST and self.can_start(h.id, stock, home) \
-                and not any(avoid(i) for i in everything) and not (no_meat and any(self.k.group[i] in ('meat', 'fish') for i in everything))
 
-        hits = [h for h in self.finder.find(stock, mine=mine, soon=soon, limit=None, meal='dinner') if allowed(h)]
-        if any(self.k.group[i] in MAIN for i in stock) and not no_meat:                                # chicken at home: then the dinner is about the chicken
-            hits.sort(key=lambda h: not self.mains(h.id)[1])
-        rnd, chosen, names = random.Random(today.toordinal()), [], self.k.names
+class Picker:
+    """Choosing the dishes of one evening. Each kind adds at most one dish to `chosen`."""
 
-        def pick(kind, some, because, n=6):
-            """One of the first few that are left, so it is not the same every day"""
-            some = [h for h in some if h.id not in {c['id'] for c in chosen}][:SHORTLIST]
-            good = [h for h in some if self.is_dinner(h.id) and not self.look(h.id)['waits'] and self.look(h.id)['minutes'] <= LONGEST][:n]
-            if good:
-                h = rnd.choice(good)
-                seen = self.look(h.id)
-                chosen.append(dict(id=h.id, title=h.title, kind=kind, because=because(h, seen), hit=h, minutes=seen['minutes'], guess=seen['guess'],
-                                   lesson=lesson_for(self.k, seen['steps'], seen['ingredients'], kitchen.learned())))
+    def __init__(self, dishes, kitchen, mine, soon):
+        self.dishes, self.finder, self.k, self.kitchen, self.soon = dishes, dishes.finder, dishes.k, kitchen, soon
+        self.stock, self.today, self.chosen = kitchen.stock(), kitchen.today(), []
+        self.home, self.avoid, self.no_meat = self.finder.home(self.stock), self.finder.avoid(kitchen), kitchen.get('no_meat', False)
+        shown = kitchen.get('shown', {})
+        shown = set(shown['dishes']) if shown.get('day') == self.today.isoformat() else set()          # you asked for others
+        self.done = {m['recipe'] for m in kitchen.meals(21)} | shown | set(kitchen.get('never_dish', []))
+        self.dice = random.Random(self.today.toordinal() + len(shown))
+        self.hits = [h for h in self.finder.find(self.stock, mine=mine, soon=soon, limit=None, meal='dinner') if self.allowed(h)]
+        if any(self.k.group[i] in MAIN for i in self.stock) and not self.no_meat:                      # chicken at home: then the dinner is about the chicken
+            self.hits.sort(key=lambda h: not dishes.mains(h.id)[1])
 
-        def uses(h, i):
-            return any(i in self.k.family(o) or o in self.k.family(i) for o in self.look(h.id)['ingredients'])
+    def allowed(self, h):
+        if h.id in self.done or len(h.unsure) >= 3 or len(h.missing) > TO_BUY or (self.finder.minutes[h.id] or 0) > LONGEST:
+            return False
+        everything = {o for l in self.finder.lines[h.id] for o in l.options}
+        if any(self.avoid(i) for i in everything) or self.no_meat and any(self.k.group[i] in ('meat', 'fish') for i in everything):
+            return False
+        return self.dishes.can_start(h.id, self.stock, self.home)
 
-        days = {i: stock[i].days(today) for i in soon}
-        low = [i for i, x in stock.items() if x.level == 'low' and self.k.group[i] in FRESH]
-        for i in [*sorted(days, key=lambda i: (days[i], self.k.group[i] not in MAIN)), *low]:           # what goes first, comes first
+    def pick(self, kind, some, because, n=6):
+        """One of the first few that are left, so it is not the same every day. -> did we find one?"""
+        look = self.dishes.look
+        left = [h for h in some if h.id not in {c['id'] for c in self.chosen}][:SHORTLIST]
+        good = [h for h in left if self.dishes.is_dinner(h.id) and not look(h.id)['waits'] and look(h.id)['minutes'] <= LONGEST][:n]
+        if not good:
+            return False
+        h = self.dice.choice(good)
+        seen = look(h.id)
+        self.chosen.append(dict(id=h.id, title=h.title, kind=kind, because=because(h), hit=h, minutes=seen['minutes'], guess=seen['guess'],
+                                lesson=lesson_for(self.k, seen['steps'], seen['ingredients'], self.kitchen.learned())))
+        return True
+
+    def uses(self, h, i):
+        """Is a real part of it eaten in this dish? A spoon of salmon in a yam cake does not count."""
+        seen, family = self.dishes.look(h.id), self.k.family
+        for o in seen['ingredients']:
+            if i not in family(o) and o not in family(i):
+                continue
+            if o in seen['weighs']:
+                enough = seen['weighs'][o] >= REAL_PART.get(self.k.group[o], 0)
+            else:
+                enough = i in family(o)                          # no weight: then it must name it, not just "fish"
+            if enough:
+                return True
+        return False
+
+    def use_it_up(self):
+        """What must be eaten first. Meat and fish before the rest; then what is nearly gone."""
+        days = {i: self.stock[i].days(self.today) for i in self.soon}
+        low = [i for i, x in self.stock.items() if x.level == 'low' and self.k.group[i] in FRESH]
+        for i in [*sorted(days, key=lambda i: (days[i], self.k.group[i] not in MAIN)), *low]:
             when = {0: ', today is its last day', 1: ', which must go before tomorrow is over'}.get(days[i], ', which must be used soon') if i in days else ', which is nearly gone'
-            pick('Use it up', [h for h in hits if uses(h, i) and self.look(h.id)['minutes'] <= EVENING], lambda h, _: f'uses your {names[i]}{when}', 3)
-            if chosen:
-                break
-        pick('Quick', [h for h in hits[:SHORTLIST * 2] if self.look(h.id)['minutes'] <= QUICK],
-             lambda h, seen: 'on the table in about ' + f"{round(seen['minutes'] / 5) * 5:.0f} minutes" + (', our estimate' if seen['guess'] else ''))
-        new = [h for h in hits if (c := self.cuisines_of.get(h.id)) and not set(c) & (eaten | {'american'})]
-        pick('Something new', new, lambda h, _: f"you have not logged {a_dish(self.cuisines_of[h.id][0])} yet")
-        while len(chosen) < 3:
-            before = len(chosen)
-            pick('Close to home', hits, lambda h, _: 'you have everything we recognise' if not h.missing else f"you only need {' and '.join(h.missing)}" if len(h.missing) < 3 else f'you have {h.have} of the things in it')
-            if len(chosen) == before:
-                break
-        return chosen
+            some = [h for h in self.hits if self.uses(h, i) and self.dishes.look(h.id)['minutes'] <= EVENING]
+            if self.pick('Use it up', some, lambda h: f'uses your {self.k.names[i]}{when}', 3):
+                return
+
+    def quick(self):
+        def because(h):
+            seen = self.dishes.look(h.id)
+            return f"on the table in about {round(seen['minutes'] / 5) * 5:.0f} minutes" + (', our estimate' if seen['guess'] else '')
+        self.pick('Quick', [h for h in self.hits[:SHORTLIST * 2] if self.dishes.look(h.id)['minutes'] <= QUICK], because)
+
+    def something_new(self):
+        """A cuisine that you did not log yet"""
+        cuisines = self.dishes.cuisines_of
+        eaten = {c for m in self.kitchen.meals() for c in cuisines.get(m['recipe'], ())} | {'american'}
+        new = [h for h in self.hits if (c := cuisines.get(h.id)) and not set(c) & eaten]
+        self.pick('Something new', sorted(new, key=lambda h: len(h.missing)), lambda h: f'you have not logged {a_dish(cuisines[h.id][0])} yet')
+
+    def close_to_home(self):
+        def because(h):
+            if not h.missing:
+                return 'you have everything we recognise'
+            return f"you only need {' and '.join(h.missing)}" if len(h.missing) < 3 else f'you have {h.have} of the things in it'
+        return self.pick('Close to home', [h for h in self.hits if h.have >= len(h.missing)], because)
 
 
 def a_dish(cuisine):

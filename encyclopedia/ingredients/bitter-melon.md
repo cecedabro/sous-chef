@@ -8,7 +8,8 @@ Species of plant in the family Cucurbitaceae. Latin: *Momordica charantia*. [Wik
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -23,7 +24,7 @@ Select firm, unblemished melons that are from 5–12 inches in length. Choose me
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bitter_Melon), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Bitter melons are available fresh from April to September in most Asian markets and can occasionally be found in larger supermarkets. They are primarily grown in tropical climates, including East Africa, Asia, the Caribbean, and South America. Some markets are beginning to carry bitter melons year round. They may also be purchased canned or dried.
 
@@ -38,16 +39,16 @@ Balsam-pear (bitter gourd), pods, raw (raw; same food).
 | Energy | 17 kcal |
 | Protein | 1 g |
 | Fat | 0.17 g |
-| Carbohydrate | below 0.9 g |
+| Carbohydrate | 0.9 g (calculated) |
 | Fibre | 2.8 g |
-| Salt | below 0.0125 g |
+| Salt | 0.0125 g (calculated) |
 | Calcium | 19 mg |
 | Iron | 0.43 mg |
 | Magnesium | 17 mg |
 | Potassium | 296 mg |
 | Zinc | 0.8 mg |
 | Selenium | 0.2 µg |
-| Vitamin A | below 47.1 µg |
+| Vitamin A | 47.1 µg (calculated) |
 | Vitamin B1 (thiamin) | 0.04 mg |
 | Vitamin B2 (riboflavin) | 0.04 mg |
 | Vitamin B3 (niacin) | 0.4 mg |

@@ -8,7 +8,8 @@ Vegetable. [Wikipedia](https://en.wikipedia.org/wiki/Green_bean) · [Nederlands]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -28,7 +29,7 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[broccoli](../ingredients/broccoli.md)**: 4 of our 33 recipes with green bean have it, 22.3 times as often as by chance
 - **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 33 recipes with green bean have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[white onion](../ingredients/white-onion.md)**: 3 of our 33 recipes with green bean have it, 15.4 times as often as by chance
-- **[capers](../ingredients/capers.md)**: 3 of our 33 recipes with green bean have it, 13.8 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 3 of our 33 recipes with green bean have it, 14.3 times as often as by chance
 - **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 33 recipes with green bean have it, 11.7 times as often as by chance
 - **[chickpea](../ingredients/chickpea.md)**: 3 of our 33 recipes with green bean have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[eggplant](../ingredients/eggplant.md)**: 3 of our 33 recipes with green bean have it, 9.2 times as often as by chance
@@ -47,8 +48,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[fried onion](../ingredients/fried-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[curry leaf](../ingredients/curry-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 
 ## In threes
 
@@ -65,7 +66,7 @@ Green beans can be purchased fresh, frozen, or canned. The fresh vegetables can 
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Green_Bean), CC BY-SA 4.0.
 
-## Season
+## What the cookbook says about the season
 
 Fresh green beans are available all year, with a peak season of late spring to early fall.
 

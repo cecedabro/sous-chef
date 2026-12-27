@@ -8,7 +8,8 @@ Order of fishes. Latin: *Siluriformes*. [Wikipedia](https://en.wikipedia.org/wik
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -47,9 +48,9 @@ Fish, catfish, channel, wild, raw (raw; the closest food in the table).
 | Protein | 16.38 g |
 | Fat | 2.82 g |
 | Saturated fat | 0.722 g |
-| Carbohydrate | below 0 g |
+| Carbohydrate | 0 g (calculated) |
 | Fibre | 0 g |
-| Salt | below 0.1075 g |
+| Salt | 0.1075 g (calculated) |
 | Calcium | 14 mg |
 | Iron | 0.3 mg |
 | Magnesium | 23 mg |

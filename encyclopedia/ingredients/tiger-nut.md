@@ -8,7 +8,8 @@ Species of plant in the sedge family Cyperaceae. Latin: *Cyperus esculentus*. [W
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Choosing and keeping
 
@@ -28,7 +29,7 @@ Tigernuts (as-sold; same food).
 | Saturated fat | 4 g |
 | Carbohydrate | 45.7 g |
 | Sugars | 16.1 g |
-| Salt | below 0.0025 g |
+| Salt | 0.0025 g (calculated) |
 | Calcium | 48 mg |
 | Iron | 3.2 mg |
 | Potassium | 14 mg |

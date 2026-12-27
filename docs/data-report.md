@@ -6,8 +6,8 @@
 
 | What | How many | Of all |
 |---|---|---|
-| ingredients | 1,732 |  |
-| with a nutrition profile of their own | 1,215 | 70% |
+| ingredients | 1,734 |  |
+| with a nutrition profile of their own | 1,217 | 70% |
 | with a weight for a piece or a spoon | 533 | 31% |
 | with a number in Wikidata | 1,436 | 83% |
 | with numbers in other databases | 810 | 47% |
@@ -17,11 +17,12 @@
 | on the list of EFSA | 93 |  |
 | with a footprint | 540 | 31% |
 | with a measured taste | 134 | 8% |
-| with vegan or vegetarian known | 1,277 | 74% |
-| recipes | 4,269 |  |
-| claims with a source | 13,026 |  |
+| with vegan or vegetarian known | 1,278 | 74% |
+| with an allergen that a source confirms | 237 | 14% |
+| recipes | 4,267 |  |
+| claims with a source | 13,027 |  |
 
-Of the 36,891 ingredient lines in the recipes we understand 87% with confidence.
+Of the 36,922 ingredient lines in the recipes we understand 87% with confidence.
 
 ## Where the nutrition comes from
 
@@ -35,7 +36,7 @@ A profile always comes from one table. The first table that has the food wins; w
 | Norwegian Food Composition Table (Matvaretabellen) 2026 | 2121 | 516 | 22 |
 | Swedish Food Composition Database (Livsmedelsdatabasen) | 2606 | 1 | 341 |
 | Swiss Food Composition Database 7.1 | 1215 | 4 | 342 |
-| USDA FoodData Central, SR Legacy 2018 | 7793 | 169 | 453 |
+| USDA FoodData Central, SR Legacy 2018 | 7793 | 170 | 453 |
 
 ## Sources
 
@@ -66,11 +67,11 @@ Nothing.
 
 ## Still missing, most used first
 
-**No nutrition:** dijon-mustard (51), barbecue-rub (43), sambal (43), ground-crayfish (41), food-coloring (29), rice-vinegar (28), plum-tomato (24), berbere (23), italian-seasoning (23), ginger-paste (18), lemon-pepper (18), shrimp-paste (18), palm-sugar (17), rosewater (16), garlic-paste (15), pandan-leaf (15), garlic-salt (14), ginger-garlic-paste (14), star-anise (14), mixed-spice (13), almond-extract (12), chipotle-powder (12), lardons (12), locust-bean (12), malt-vinegar (12), orange-blossom-water (12), banana-leaf (11), chipotle-in-adobo (11), galangal (11), kaffir-lime-leaf (11).
+**No nutrition:** dijon-mustard (51), sambal (44), barbecue-rub (43), ground-crayfish (41), food-coloring (29), rice-vinegar (28), plum-tomato (24), berbere (23), italian-seasoning (23), ginger-paste (18), lemon-pepper (18), shrimp-paste (18), palm-sugar (17), rosewater (16), garlic-paste (15), pandan-leaf (15), garlic-salt (14), ginger-garlic-paste (14), star-anise (14), mixed-spice (13), almond-extract (12), chipotle-powder (12), lardons (12), locust-bean (12), malt-vinegar (12), orange-blossom-water (12), banana-leaf (11), chipotle-in-adobo (11), galangal (11), kaffir-lime-leaf (11).
 
-**No weight:** water (1089), tomato-paste (160), stock (137), beef (136), oregano (134), bacon (133), stock-cube (124), ground-beef (123), white-wine (91), mixed-meat (86), fish (74), mixed-herbs (65), shrimp (65), chocolate (63), mozzarella (63), pork (63), yeast (62), seasoned-salt (58), ham (57), mixed-vegetables (57), self-rising-flour (55), tomato-sauce (55), ice (53), chocolate-chips (52), allspice (51), dijon-mustard (51), smoked-paprika (49), mixed-nuts (46), hard-boiled-egg (45), barbecue-rub (43).
+**No weight:** water (1088), tomato-paste (160), stock (137), beef (135), oregano (135), bacon (133), ground-beef (126), stock-cube (124), white-wine (91), mixed-meat (86), fish (75), shrimp (67), mixed-herbs (66), mozzarella (63), pork (63), chocolate (60), yeast (60), ice (58), seasoned-salt (58), ham (57), mixed-vegetables (57), self-rising-flour (57), tomato-sauce (55), chocolate-chips (53), allspice (51), dijon-mustard (51), smoked-paprika (49), mixed-nuts (46), hard-boiled-egg (45), green-bean (44).
 
-**No wikidata number:** mixed-meat (86), dry-yeast (77), mixed-herbs (65), chile-flakes (62), red-chili-pepper (55), smoked-paprika (49), barbecue-rub (43), ground-crayfish (41), lamb (34), sweet-soy-sauce (31), ginger-paste (18), mixed-minced-meat (17), bacon-fat (15), sliced-almond (15), hot-dog (13), chipotle-powder (12), endive (12), chipotle-in-adobo (11), stewing-beef (11), adobo-sauce (10), brown-bean (10), whipped-topping (10), yellow-bell-pepper (10), chana-dal (8), dried-red-chili (8), fresh-yeast (8), mixed-berries (8), sultana (8), apricot-jam (7), bourbon (7).
+**No wikidata number:** mixed-meat (86), dry-yeast (79), mixed-herbs (66), chile-flakes (62), red-chili-pepper (56), smoked-paprika (49), barbecue-rub (43), ground-crayfish (41), mixed-minced-meat (38), lamb (34), sweet-soy-sauce (31), ginger-paste (18), raw-meat (18), bacon-fat (15), sliced-almond (15), endive (13), hot-dog (13), stewing-beef (13), chipotle-powder (12), chipotle-in-adobo (11), yellow-bell-pepper (11), adobo-sauce (10), brown-bean (10), whipped-topping (10), chana-dal (8), dried-red-chili (8), fresh-yeast (8), mixed-berries (8), sultana (8), apricot-jam (7).
 
 ## Numbers to look at
 

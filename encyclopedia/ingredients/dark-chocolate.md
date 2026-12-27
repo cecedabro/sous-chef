@@ -8,7 +8,8 @@ Chocolate with high cocoa percentages. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Diet
 
-vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -25,27 +26,28 @@ vegan: maybe, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open
 
 ## Goes with
 
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 4 of our 18 recipes with dark chocolate have it, 15.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[baking soda](../ingredients/baking-soda.md)**: 4 of our 18 recipes with dark chocolate have it, 7.2 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 8 of our 18 recipes with dark chocolate have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 18 recipes with dark chocolate have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[baking powder](../ingredients/baking-powder.md)**: 5 of our 18 recipes with dark chocolate have it, 5.2 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 18 recipes with dark chocolate have it, 4.6 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 9 of our 18 recipes with dark chocolate have it, 2.5 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 5 of our 18 recipes with dark chocolate have it, 2.5 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 8 of our 18 recipes with dark chocolate have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 5 of our 21 recipes with dark chocolate have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 21 recipes with dark chocolate have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[baking soda](../ingredients/baking-soda.md)**: 4 of our 21 recipes with dark chocolate have it, 6.2 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 8 of our 21 recipes with dark chocolate have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[baking powder](../ingredients/baking-powder.md)**: 5 of our 21 recipes with dark chocolate have it, 4.4 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 21 recipes with dark chocolate have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 21 recipes with dark chocolate have it, 3.7 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 12 of our 21 recipes with dark chocolate have it, 2.9 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 10 of our 21 recipes with dark chocolate have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[milk](../ingredients/milk.md)**: 5 of our 21 recipes with dark chocolate have it, 2.1 times as often as by chance
 - **[cocoa butter](../ingredients/cocoa-butter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[coffee extract](../ingredients/coffee-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[ground hazelnut](../ingredients/ground-hazelnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[hazelnut paste](../ingredients/hazelnut-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[whipped cream](../ingredients/whipped-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[cocoa mass](../ingredients/cocoa-mass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[espresso](../ingredients/espresso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[cocoa nibs](../ingredients/cocoa-nibs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -88,8 +90,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (18)
+## Recipes (21)
 
+- [Chocolademousse](../../catalogue/recipes/nl/chocolademousse.md)
 - [Modeling Chocolate](../../catalogue/recipes/m/modeling-chocolate.md)
 - [Chocolate Mousse](../../catalogue/recipes/c/chocolate-mousse.md)
 - [Hot Chocolate (Orange)](../../catalogue/recipes/h/hot-chocolate-orange.md)
@@ -97,7 +100,6 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Bête Noire (Flourless Chocolate Cake)](../../catalogue/recipes/b/bete-noire-flourless-chocolate-cake.md)
 - [Eclairs](../../catalogue/recipes/e/eclairs.md)
 - [Chocolate Spread](../../catalogue/recipes/c/chocolate-spread.md)
-- [Pan-Seared Scallops with Cayenne Chocolate Sauce](../../catalogue/recipes/p/pan-seared-scallops-with-cayenne-chocolate-sauce.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

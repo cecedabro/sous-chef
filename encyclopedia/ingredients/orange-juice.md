@@ -12,7 +12,8 @@ decilitre: about 104 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -26,7 +27,8 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 29 recipes with orange juice have it, 12.9 times as often as by chance
 - **[apple](../ingredients/apple.md)**: 3 of our 29 recipes with orange juice have it, 5.6 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 29 recipes with orange juice have it, 3.5 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 3 of our 29 recipes with orange juice have it, 3.6 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 29 recipes with orange juice have it, 3.4 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 29 recipes with orange juice have it, 3.3 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 5 of our 29 recipes with orange juice have it, 2.8 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 29 recipes with orange juice have it, 2.7 times as often as by chance

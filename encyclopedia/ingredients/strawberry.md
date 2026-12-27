@@ -12,7 +12,8 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Taste
 
@@ -26,16 +27,16 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 - **[vanilla ice cream](../ingredients/vanilla-ice-cream.md)**: 3 of our 33 recipes with strawberry have it, 32.1 times as often as by chance
 - **[whipped cream](../ingredients/whipped-cream.md)**: 5 of our 33 recipes with strawberry have it, 29.2 times as often as by chance
-- **[ice cream](../ingredients/ice-cream.md)**: 3 of our 33 recipes with strawberry have it, 21.4 times as often as by chance
 - **[peach](../ingredients/peach.md)**: 3 of our 33 recipes with strawberry have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 4 of our 33 recipes with strawberry have it, 13.9 times as often as by chance
 - **[banana](../ingredients/banana.md)**: 6 of our 33 recipes with strawberry have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[ice](../ingredients/ice.md)**: 4 of our 33 recipes with strawberry have it, 10.3 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 4 of our 33 recipes with strawberry have it, 9.7 times as often as by chance
 - **[orange](../ingredients/orange.md)**: 3 of our 33 recipes with strawberry have it, 9.0 times as often as by chance
 - **[yogurt](../ingredients/yogurt.md)**: 5 of our 33 recipes with strawberry have it, 6.8 times as often as by chance
 - **[cream](../ingredients/cream.md)**: 4 of our 33 recipes with strawberry have it, 6.0 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 33 recipes with strawberry have it, 5.9 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 33 recipes with strawberry have it, 4.4 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 7 of our 33 recipes with strawberry have it, 2.8 times as often as by chance
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[sponge cake](../ingredients/sponge-cake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
@@ -48,6 +49,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[pretzel](../ingredients/pretzel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[cake mix](../ingredients/cake-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+
+## In season in the Netherlands
+
+spring. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
 
 ## Nutrition per 100 g
 

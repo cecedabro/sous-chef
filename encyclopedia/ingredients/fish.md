@@ -8,7 +8,8 @@ Vertebrate animal that lives in water and (typically) has gills. Latin: *Pisces*
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -24,9 +25,9 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 - **[palm oil](../ingredients/palm-oil.md)**: 8 of our 43 recipes with fish have it, 11.0 times as often as by chance
 - **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 43 recipes with fish have it, 10.1 times as often as by chance
 - **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 43 recipes with fish have it, 9.9 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 43 recipes with fish have it, 5.2 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 43 recipes with fish have it, 5.1 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 5 of our 43 recipes with fish have it, 4.9 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 43 recipes with fish have it, 4.7 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 43 recipes with fish have it, 4.4 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 6 of our 43 recipes with fish have it, 4.3 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 10 of our 43 recipes with fish have it, 4.3 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 10 of our 43 recipes with fish have it, 4.1 times as often as by chance

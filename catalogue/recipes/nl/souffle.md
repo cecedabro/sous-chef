@@ -16,7 +16,9 @@ Een soufflé is een luchtig gerecht op basis van eieren, dat voor één of meerd
 
 ## Ingredients
 
-- 50 gram bloem, 50 gram boter en 4dl melk
+- 50 gram bloem
+- 50 gram boter
+- 4dl melk
 - 4 eieren, gesplitst
 - Maximaal 250 gram vulling, in kleine stukjes of gepureerd
 - Scheutje drank naar smaak

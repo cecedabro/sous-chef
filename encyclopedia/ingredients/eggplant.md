@@ -4,7 +4,7 @@
 
 ## What it is
 
-Species of plant. Latin: *Solanum melongena*. [Wikipedia](https://en.wikipedia.org/wiki/Eggplant) · [Nederlands](https://nl.wikipedia.org/wiki/Aubergine_%28plant%29) · [Wikidata Q7540](https://www.wikidata.org/wiki/Q7540)
+Latin: *Solanum melongena*. [Wikipedia](https://en.wikipedia.org/wiki/Eggplant) · [Nederlands](https://nl.wikipedia.org/wiki/Aubergine_%28plant%29) · [Wikidata Q7540](https://www.wikidata.org/wiki/Q7540)
 
 ## What it weighs
 
@@ -12,7 +12,8 @@ decilitre cubes: about 34.7 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Diet
 
-vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Goes with
 
@@ -20,10 +21,10 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 - **[tahini](../ingredients/tahini.md)**: 3 of our 42 recipes with eggplant have it, 23.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[okra](../ingredients/okra.md)**: 6 of our 42 recipes with eggplant have it, 22.4 times as often as by chance
 - **[zucchini](../ingredients/zucchini.md)**: 7 of our 42 recipes with eggplant have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 42 recipes with eggplant have it, 12.6 times as often as by chance
+- **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 42 recipes with eggplant have it, 13.2 times as often as by chance
 - **[green bean](../ingredients/green-bean.md)**: 3 of our 42 recipes with eggplant have it, 9.2 times as often as by chance
 - **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 42 recipes with eggplant have it, 8.9 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 6 of our 42 recipes with eggplant have it, 6.2 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 5 of our 42 recipes with eggplant have it, 5.7 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 4 of our 42 recipes with eggplant have it, 5.6 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 6 of our 42 recipes with eggplant have it, 5.4 times as often as by chance
 - **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 42 recipes with eggplant have it, 5.3 times as often as by chance
@@ -37,12 +38,12 @@ vegan: yes, vegetarian: yes. Source: [Open Food Facts](../../data/sources/open-f
 
 ## In threes
 
-- [bell pepper](../ingredients/bell-pepper.md) + [eggplant](../ingredients/eggplant.md) + [zucchini](../ingredients/zucchini.md): 5 recipes
-- [bell pepper](../ingredients/bell-pepper.md) + [eggplant](../ingredients/eggplant.md) + [tomato](../ingredients/tomato.md): 4 recipes
+- [bell pepper](../ingredients/bell-pepper.md) + [eggplant](../ingredients/eggplant.md) + [zucchini](../ingredients/zucchini.md): 4 recipes
 - [carrot](../ingredients/carrot.md) + [eggplant](../ingredients/eggplant.md) + [potato](../ingredients/potato.md): 4 recipes
 - [eggplant](../ingredients/eggplant.md) + [okra](../ingredients/okra.md) + [tomato](../ingredients/tomato.md): 4 recipes
 - [eggplant](../ingredients/eggplant.md) + [tomato](../ingredients/tomato.md) + [zucchini](../ingredients/zucchini.md): 4 recipes
 - [basil](../ingredients/basil.md) + [eggplant](../ingredients/eggplant.md) + [tomato](../ingredients/tomato.md): 3 recipes
+- [bell pepper](../ingredients/bell-pepper.md) + [eggplant](../ingredients/eggplant.md) + [tomato](../ingredients/tomato.md): 3 recipes
 
 ## Choosing and keeping
 
@@ -50,7 +51,11 @@ When selecting eggplants, look for those that are firm and dense-seeming, with t
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Eggplant), CC BY-SA 4.0.
 
-## Season
+## In season in the Netherlands
+
+summer. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
+
+## What the cookbook says about the season
 
 In tropical climates, eggplants are grown all year round, with a peak season in the late summer and fall. In colder regions, they can only be grown in greenhouses or imported.
 
@@ -113,8 +118,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Romanian Roasted Eggplant Spread II](../../catalogue/recipes/r/romanian-roasted-eggplant-spread-ii.md)
 - [Eggplant and Tahini (Moutabbal)](../../catalogue/recipes/e/eggplant-and-tahini-moutabbal.md)
 - [Grilled Eggplant with Garlic Butter](../../catalogue/recipes/g/grilled-eggplant-with-garlic-butter.md)
-- [Baingan Bartha (South Indian Eggplant with Coconut and Chili) I](../../catalogue/recipes/b/baingan-bartha-south-indian-eggplant-with-coconut-and-chili-i.md)
 - [Aubergines in tomatensaus](../../catalogue/recipes/nl/aubergines-in-tomatensaus.md)
+- [Baingan Bartha (South Indian Eggplant with Coconut and Chili) I](../../catalogue/recipes/b/baingan-bartha-south-indian-eggplant-with-coconut-and-chili-i.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

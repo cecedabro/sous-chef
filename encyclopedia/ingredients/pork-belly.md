@@ -8,7 +8,8 @@ Boneless cut of fatty meat from the belly of a pig. [Wikipedia](https://en.wikip
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
+- vegetarian: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
 ## Safety
 
@@ -17,10 +18,8 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[leek](../ingredients/leek.md)**: 3 of our 8 recipes with pork belly have it, 23.7 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 4 of our 8 recipes with pork belly have it, 8.2 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 3 of our 8 recipes with pork belly have it, 5.5 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 8 recipes with pork belly have it, 2.8 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 7 recipes with pork belly have it, 7.1 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 7 recipes with pork belly have it, 3.2 times as often as by chance
 - **[curing salt](../ingredients/curing-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[rock sugar](../ingredients/rock-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -74,14 +73,13 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (8)
+## Recipes (7)
 
 - [Erwtensoep (Split Pea Soup)](../../catalogue/recipes/e/erwtensoep-split-pea-soup.md)
 - [Bánh Chưng](../../catalogue/recipes/b/banh-chung.md)
 - [Bicol Express](../../catalogue/recipes/b/bicol-express.md)
 - [Hongshao Rou (Red Braised Pork Belly)](../../catalogue/recipes/h/hongshao-rou-red-braised-pork-belly.md)
 - [Sinigang (Philippine Sour Soup)](../../catalogue/recipes/s/sinigang-philippine-sour-soup.md)
-- [Erwtensoep](../../catalogue/recipes/nl/erwtensoep.md)
 - [Nasi goreng](../../catalogue/recipes/nl/nasi-goreng.md)
 - [Kawlata (Maltese Vegetable and Pork Soup)](../../catalogue/recipes/k/kawlata-maltese-vegetable-and-pork-soup.md)
 

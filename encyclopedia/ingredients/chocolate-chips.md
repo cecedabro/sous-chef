@@ -8,7 +8,7 @@ Small chunk of chocolate. [Wikipedia](https://en.wikipedia.org/wiki/Chocolate_ch
 
 ## Diet
 
-vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: maybe (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -19,9 +19,9 @@ vegan: maybe. Source: [Open Food Facts](../../data/sources/open-food-facts/sourc
 
 - **[corn syrup](../ingredients/corn-syrup.md)**: 4 of our 40 recipes with chocolate chips have it, 21.2 times as often as by chance
 - **[pecan](../ingredients/pecan.md)**: 5 of our 40 recipes with chocolate chips have it, 19.6 times as often as by chance
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 4 of our 40 recipes with chocolate chips have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[rolled oats](../ingredients/rolled-oats.md)**: 6 of our 40 recipes with chocolate chips have it, 12.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 4 of our 40 recipes with chocolate chips have it, 12.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[condensed milk](../ingredients/condensed-milk.md)**: 3 of our 40 recipes with chocolate chips have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[condensed milk](../ingredients/condensed-milk.md)**: 3 of our 40 recipes with chocolate chips have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 25 of our 40 recipes with chocolate chips have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[baking soda](../ingredients/baking-soda.md)**: 11 of our 40 recipes with chocolate chips have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: 5 of our 40 recipes with chocolate chips have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)

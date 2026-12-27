@@ -4,7 +4,8 @@
 
 ## Diet
 
-vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-food-facts/source.yaml), made by volunteers.
+- vegan: no (our own allergen list and food groups, not checked by a person)
+- vegetarian: no (our own allergen list and food groups, not checked by a person)
 
 ## Safety
 
@@ -13,12 +14,14 @@ vegan: no, vegetarian: no. Source: [Open Food Facts](../../data/sources/open-foo
 
 ## Goes with
 
-- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 11 recipes with stewing beef have it, 10.4 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 3 of our 11 recipes with stewing beef have it, 8.9 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 11 recipes with stewing beef have it, 7.4 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 3 of our 11 recipes with stewing beef have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 11 recipes with stewing beef have it, 2.4 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 11 recipes with stewing beef have it, 1.5 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 13 recipes with stewing beef have it, 12.2 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 3 of our 13 recipes with stewing beef have it, 8.7 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 13 recipes with stewing beef have it, 8.3 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 4 of our 13 recipes with stewing beef have it, 7.5 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 13 recipes with stewing beef have it, 7.5 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 3 of our 13 recipes with stewing beef have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 13 recipes with stewing beef have it, 2.1 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 4 of our 13 recipes with stewing beef have it, 1.6 times as often as by chance
 - **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[stock cube](../ingredients/stock-cube.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[sirloin](../ingredients/sirloin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
@@ -56,16 +59,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (11)
+## Recipes (13)
 
 - [Cheeseburgers](../../catalogue/recipes/c/cheeseburgers.md)
 - [Maffé (West African Peanut Stew) III](../../catalogue/recipes/m/maffe-west-african-peanut-stew-iii.md)
 - [Beef Muchomo (Ugandan Beef Skewers)](../../catalogue/recipes/b/beef-muchomo-ugandan-beef-skewers.md)
 - [Crock Pot Beef Stew](../../catalogue/recipes/c/crock-pot-beef-stew.md)
 - [Green Chili Beef Stew](../../catalogue/recipes/g/green-chili-beef-stew.md)
+- [Vlaamse stoofkarbonaden](../../catalogue/recipes/nl/vlaamse-stoofkarbonaden.md)
 - [Goulash](../../catalogue/recipes/g/goulash.md)
 - [Mincemeat](../../catalogue/recipes/m/mincemeat.md)
-- [Ndole (Cameroonian Bitter Leaf and Peanut Soup)](../../catalogue/recipes/n/ndole-cameroonian-bitter-leaf-and-peanut-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*
