@@ -1,9 +1,9 @@
-{% extends 'base.html' %}{% from 'parts.html' import dish, finding, food, icon, lesson, level, out, pic, place, three, tile with context %}{% block title %}Elements{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import amount, dish, finding, food, icon, lesson, level, names_of, out, pic, place, switch, three, tick, tile with context %}{% block title %}Elements{% endblock %}
 {% block main %}
 <h1>All elements</h1>
 <p class="text">Every building block of the app, with pretend food. The real pages use the same blocks and the same stylesheet, so a change there shows here too. The bar with the parts of the app is the real one, at the edge of your screen.</p>
 
-<nav class="jump" aria-label="On this page">{% for id, name in (('settings', 'Colours and sizes'), ('letters', 'Letters'), ('buttons', 'Buttons'), ('fields', 'Fields'), ('cards', 'Cards and lists'), ('food', 'Food'), ('dishes', 'Dishes'), ('kitchen', 'Kitchen'), ('recipe', 'Recipe'), ('numbers', 'Numbers')) %}<a href="#{{ id }}">{{ name }}</a>{% endfor %}</nav>
+<nav class="jump" aria-label="On this page">{% for id, name in (('settings', 'Colours and sizes'), ('letters', 'Letters'), ('buttons', 'Buttons'), ('fields', 'Fields'), ('cards', 'Cards and lists'), ('food', 'Food'), ('dishes', 'Dishes'), ('filter-parts', 'Filter'), ('kitchen', 'Kitchen'), ('recipe', 'Recipe'), ('numbers', 'Numbers')) %}<a href="#{{ id }}">{{ name }}</a>{% endfor %}</nav>
 
 <h2 id="settings">Colours and sizes</h2>
 <p class="soft">Part 1 of <code>app/static/app.css</code>. Change one there, and the whole app follows.</p>
@@ -18,7 +18,7 @@
 <p class="sample">To buy <span class="count">3</span></p>
 
 <h2 id="buttons">Buttons</h2>
-<div class="sample"><div class="row"><button class="main">Main</button><button>Normal</button><a class="btn" href="#buttons">Link</a><a class="btn main" href="#buttons">Main link</a><a class="btn small" href="#buttons">+</a><button class="plain">Quiet</button><button disabled>Off</button></div>
+<div class="sample"><div class="row"><button class="main">Main</button><button>Normal</button><a class="btn" href="#buttons">Link</a><a class="btn main" href="#buttons">Main link</a><a class="btn small" href="#buttons">+</a><button class="small">{{ icon('used') }}Small</button><button class="plain">Quiet</button><button disabled>Off</button></div>
 <div class="row gap"><button class="time">Timer 7 min</button><button class="time on">6:58</button><button class="time done">Time is up</button></div>
 <div class="chips"><a class="chip" href="#buttons">Chip</a><a class="chip on" href="#buttons">Chosen <small>12</small></a><a class="chip" href="#buttons">{% if picture('lemon') %}<img src="{{ picture('lemon') }}" alt="">{% endif %}With a picture</a><label class="chip pickme"><input type="checkbox" checked> Tap to leave out</label></div>
 <p class="row center"><button>In the middle</button></p>
@@ -29,7 +29,6 @@
 <h2 id="fields">Fields</h2>
 <div class="sample"><div class="row"><div class="grow"><input placeholder="A word" aria-label="A word"><div class="suggest"><button class="at">{% if picture('leek') %}<img src="{{ picture('leek') }}" alt="">{% endif %}<span>leek</span><small>prei</small></button><button><span>lemon</span><small>citroen</small></button></div></div><button class="main">Add</button></div>
 <div class="row gap"><input class="short" type="number" value="4" aria-label="A number"><input type="date" aria-label="A date"><select aria-label="A choice"><option>A choice</option></select></div>
-<div class="row filters"><select aria-label="A filter"><option>every kind</option></select><details class="more-filters" open><summary>More choices</summary><div class="row"><select aria-label="Time"><option>any time</option></select></div></details></div>
 <label class="row"><input type="checkbox" checked> On</label><label class="row one fill"><input type="radio" name="r" checked> One of a few</label><div class="boxes"><label class="row"><input type="checkbox"> egg</label><label class="row"><input type="checkbox"> fish</label></div></div>
 
 <h2 id="cards">Cards and lists</h2>
@@ -49,16 +48,23 @@
 <h3>Top of an ingredient</h3><div class="top">{{ pic('salmon') }}<div><p class="display">salmon</p><p class="soft">zalm</p></div></div></div>
 
 <h2 id="dishes">Dishes</h2>
-<div class="sample"><h3>Tonight</h3>{{ three(picks) }}<h3>In a list</h3><div class="dishes">{% for r in dishes %}{% call dish(r, k.titles[r]) %}<p class="have"><b>You have everything</b></p>{% endcall %}{% endfor %}</div>
+<div class="sample"><h3>Tonight</h3>{{ three(picks) }}<h3>In a list</h3><div class="dishes">{% for r in dishes %}{% call dish(r, k.titles[r]) %}<p class="have"><b>You have everything</b></p><div class="goal"><span>Iron</span>{{ level(34, of='of a day, Iron') }}<b>34%</b></div><div class="goal"><span>Vitamin C</span><small>not known</small></div>{% endcall %}{% endfor %}</div>
 <h3>On top of a recipe</h3><div class="faces wide">{% for i in ('egg', 'potato', 'onion', 'olive-oil') %}{{ pic(i) }}{% endfor %}</div>
 <a class="card idea" href="#dishes"><b>An idea of the AI</b><span>and why</span></a></div>
+
+<h2 id="filter-parts">Filter</h2>
+<p class="soft">Each kind of button has one look. Square: as many as you like. Round: one of these. Red cross: left out. Blue: the order. Cream with a cross: on now, tap to take it off.</p>
+<div class="sample">{{ switch('sample-home', f.homes, 'all', 'A switch') }}
+<div class="labels"><button type="button" class="opens">{{ icon('filter') }}Filter</button><span class="label"><button type="button">Up to 30 min</button><a href="#filter-parts" aria-label="Take off">×</a></span><span class="label leaves"><button type="button">No peanut</button></span></div>
+<div class="box">{{ names_of({'show': 'Show with each', 'sort': 'Sort by'}, {'show': 'chosen'}, 'show') }}<div class="panes">{{ tick('sample-a', '1', 'As many as you like', True, 12) }}{{ tick('sample-b', '1', 'One of these', True, kind='radio') }}<div class="leave">{{ tick('sample-c', '1', 'Left out', True) }}</div><div class="order">{{ tick('sample-d', '1', 'The order', True, kind='radio') }}</div><div class="also">{{ tick('sample-e', '1', 'Also show 12 that we do not know', False) }}</div><p class="hint">A small line</p><p class="hint who">{{ icon('me') }}From your profile</p></div></div>
+<h3>The whole filter</h3>{% include 'filter.html' %}</div>
 
 <h2 id="kitchen">Kitchen</h2>
 <div class="sample"><nav class="places" aria-label="Pretend places"><a href="#kitchen" aria-current="true">All</a><a href="#kitchen">Fridge</a><a href="#kitchen">Pantry</a></nav>
 {{ place('fridge', things) }}{{ place('freezer', []) }}
 <h3>One thing</h3><p class="soft">Red: 2 days or less. Yellow: 5 days or less, or running low.</p><div class="foods">{{ food(things[0]) }}</div>
-<h3>Signs</h3><p class="soft fact">{{ icon('added') }} added</p><p class="soft fact">{{ icon('used') }} last cooked with</p><p class="soft fact">{{ icon('have') }} enough</p><p class="soft fact">{{ icon('low') }} low</p>
-<dialog id="d-salmon"><button data-close>Close</button></dialog></div>
+<h3>Signs</h3><p class="soft fact">{{ icon('added') }} added</p><p class="soft fact">{{ icon('used') }} last cooked with</p><p>{{ amount('have') }} enough · {{ amount('low') }} · {{ amount('gone') }}</p>
+<div class="levels"><button>{{ amount('have') }}Enough</button><button>{{ amount('low', word=False) }}Low</button><button>{{ amount('gone', word=False) }}Gone</button></div><dialog id="d-salmon"><button data-close>Close</button></dialog></div>
 
 <h2 id="recipe">Recipe</h2>
 <div class="sample"><ul class="lines"><li class="ing">{{ pic('potato') }}<span>500 g potatoes<br><span class="soft">about 5</span></span><small class="have">have</small></li></ul>

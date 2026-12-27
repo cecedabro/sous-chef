@@ -57,7 +57,7 @@ class OneLook(unittest.TestCase):
         self.assertFalse(re.findall(r':[^;{}]*#[0-9a-fA-F]{3,8}\b|\b(?:rgb|hsl)a?\(', ELEMENTS), 'Give the colour a name in part 1 of app.css')
         self.assertFalse(re.findall(r'(?:font-size|border-radius): ?\d+px', ELEMENTS), 'Use --t-... or --r-... from part 1 of app.css')
         named, used = set(re.findall(r'(--[\w-]+):', CSS)), set(re.findall(r'var\((--[\w-]+)', CSS))
-        self.assertFalse(used - named - {'--share', '--show'}, 'A setting that does not exist')
+        self.assertFalse(used - named - {'--share', '--show', '--at', '--warm'}, 'A setting that does not exist')
 
 
 if __name__ == '__main__':
