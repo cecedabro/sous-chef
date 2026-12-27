@@ -7,6 +7,7 @@ from fastapi import Form, HTTPException, Request
 from fastapi.responses import JSONResponse
 
 from engine.matching import key
+from engine.words import FROZEN, pieces
 from .. import nudges
 from ..kitchen import LEVELS, PLACES
 
@@ -89,7 +90,7 @@ def add(app, c):
         rest, batch = x['portions'] - eaten if eaten else 0, None
         if eaten:
             batch, _ = kitchen.cooked(x['recipe'], x['title'], kitchen.eaten(meal), [], eaten, x['serves'])
-        kitchen.set('leftovers', [dict(y, portions=rest) if y is x else y for y in some if y is not x or rest > 0])
+        batch = kitchen.set_leftovers([dict(y, portions=rest) if y is x else y for y in some if y is not x or rest > 0], batch)
         return c.go('/', f"Logged: {x['title']}" if eaten else 'Gone', batch)
 
     @app.post('/others')
@@ -129,16 +130,16 @@ def add(app, c):
         """One ingredient by its id, or several by name: "zalm tot 29-12, lemon, eggs". rest: words from last time that are still not understood"""
         if level not in LEVELS or (place and place not in PLACES) or date_kind not in ('', 'use_by', 'best_before'):
             raise HTTPException(400)
-        written = [ingredient] if ingredient else [n.strip() for n in re.split(r'[,\n]', ','.join(name)) if n.strip()][:MOST]
+        written = [ingredient] if ingredient else pieces('\n'.join(name))[:MOST]
         dated = [(n, *(with_date(n, kitchen.today()) if not ingredient else (n, None))) for n in written]
         found = [(n, c.by_name(bare), on) for n, bare, on in dated]
         batch, stock = None, kitchen.stock()
-        for _, i, on in found:
+        for typed, i, on in found:
             if not i:
                 continue
             old = stock.get(i)
-            where = place or (old.place if old else place_of(k, i))
-            keep = old and not date and not on and level != 'have'                                    # a new pack has a new date; the old one keeps its own
+            where = place or ('freezer' if FROZEN.search(typed) else old.place if old else place_of(k, i))
+            keep = old and not (date or on) and not (place and level == "have")                                                       # the old pack is still there: its date counts until it is gone
             until, kind = (old.date, old.date_kind) if keep else (on.isoformat() if on else date or None, date_kind or ('use_by' if on and k.group[i] in ('meat', 'fish') else 'best_before'))
             try:
                 batch = kitchen.put(i, level, where, until, kind, batch)
@@ -152,6 +153,8 @@ def add(app, c):
         if done and not kitchen.get('told_amounts', False) and any(re.search(r'\d', bare) for _, bare, _ in dated):
             said += 'The app keeps what you have, not how much. '
             kitchen.set('told_amounts', True)
+        dates = [(k.names[i], dt.date.fromisoformat(stock[i].date)) for n, i, on in found if i in stock and stock[i].date and not (on or date or ingredient) and level == 'have']
+        said += ''.join(f'The {name} still has the date of the old pack, {d.day} {d:%B}. Tap it to change that. ' for name, d in dates[:2])
         still = [w.strip() for w in rest.split(',') if w.strip()][:MOST]
         return c.go(back, (said + c.unknown(unknown)).strip(), batch, ', '.join([*unknown, *still])[:200])
 

@@ -69,14 +69,21 @@ class Kitchen:
         """ingredient -> Item, without what is gone"""
         q = 'SELECT ingredient, level, place, date, date_kind FROM event WHERE id IN (SELECT max(id) FROM event WHERE undone = 0 GROUP BY ingredient) ORDER BY id'
         return {r[0]: Item(*r) for r in self.db.execute(q) if r[1] != 'gone'}
-    def _batch(self): return self.db.execute('SELECT max((SELECT coalesce(max(batch), 0) FROM event), (SELECT coalesce(max(batch), 0) FROM meal)) + 1').fetchone()[0]
+    def _batch(self): return max(self.db.execute('SELECT max((SELECT coalesce(max(batch), 0) FROM event), (SELECT coalesce(max(batch), 0) FROM meal))').fetchone()[0], self.get('leftovers_before', {}).get('batch', 0)) + 1
+    def set_leftovers(self, some, batch=None):
+        """The portions in the fridge. What was there before is kept, for undo."""
+        batch = batch or self._batch()
+        self.set('leftovers_before', dict(batch=batch, leftovers=self.get('leftovers', []))); self.set('leftovers', some[-10:])
+        return batch
     def put(self, ingredient, level='have', place='cupboard', date=None, date_kind=None, batch=None):
-        if date: dt.date.fromisoformat(date)
+        if date: date = dt.date.fromisoformat(date).isoformat()                   # 20261227 is a date too, but does not sort
         batch = batch or self._batch()
         with self.db: self.db.execute('INSERT INTO event (at, batch, ingredient, level, place, date, date_kind) VALUES (?,?,?,?,?,?,?)', (dt.datetime.now().isoformat(timespec='seconds'), batch, ingredient, level, place, date or None, (date_kind or 'best_before') if date else None))
         return batch
     def undo(self, batch):
-        """Takes back everything that was done at once. Also the meal that caused it."""
+        """Takes back everything that was done at once. Also the meal that caused it, and what it did to the leftovers."""
+        before = self.get('leftovers_before', {})
+        if before.get('batch') == batch: self.set('leftovers', before['leftovers'])
         with self.db: self.db.execute('UPDATE event SET undone = 1 WHERE batch = ?', (batch,)); self.db.execute('DELETE FROM meal WHERE batch = ?', (batch,)); self.db.execute('UPDATE shopping SET bought = NULL WHERE bought = ?', (batch,))
 
     def cooked(self, recipe, title, items, used, eaten=1, servings=None, day=None):
@@ -119,9 +126,25 @@ class Kitchen:
     def want(self, ingredient, text, recipe=None, amount=''):
         """Put something on the list. False when it was there already for the same dish."""
         same = [x for x in self.shopping() if (x['ingredient'] == ingredient if ingredient else x['text'].lower() == text.lower())]
-        if any(x['recipe'] == recipe or not recipe for x in same): return False
+        if any(x['recipe'] == recipe or not recipe for x in same):
+            if amount and not recipe and (mine := [x['id'] for x in same if not x['recipe']]):                  # now with an amount: "2 pakken melk"
+                with self.db: self.db.execute('UPDATE shopping SET amount = ? WHERE id = ?', (amount, mine[0]))
+                return True
+            if not (amount and not recipe): return False
         with self.db: self.db.execute('INSERT INTO shopping (at, ingredient, text, recipe, amount) VALUES (?,?,?,?,?)', (dt.datetime.now().isoformat(timespec='seconds'), ingredient, text, recipe, amount))
         return True
+    def want_for(self, recipe, amounts):
+        """amounts: {ingredient: (name, [every amount the recipe asks])}. It takes the place of what this dish asked before. -> the names that are new or changed"""
+        had, new = {}, []
+        for x in self.shopping():
+            if x['recipe'] == recipe: had.setdefault(x['ingredient'], []).append(x)
+        for i, (name, some) in amounts.items():
+            if [x['amount'] for x in had.get(i, [])] == some: continue
+            new.append(name)
+            with self.db:
+                self.db.executemany('DELETE FROM shopping WHERE id = ?', [(x['id'],) for x in had.get(i, [])])
+                self.db.executemany('INSERT INTO shopping (at, ingredient, text, recipe, amount) VALUES (?,?,?,?,?)', [(dt.datetime.now().isoformat(timespec='seconds'), i, name, recipe, a) for a in some])
+        return new
     def buy(self, some, batch=None):
         """Off the list. With a batch it comes back when you undo that batch."""
         with self.db: self.db.executemany('UPDATE shopping SET bought = ? WHERE id = ?', [(batch or 0, n) for n in some])
@@ -131,8 +154,12 @@ class Kitchen:
         return [dict(zip(('id', 'recipe', 'factor'), r)) for r in self.db.execute('SELECT id, recipe, factor FROM plan ORDER BY id')]
     def add_plan(self, recipe, factor=1):
         with self.db: self.db.execute('DELETE FROM plan WHERE recipe = ?', (recipe,)); self.db.execute('INSERT INTO plan (recipe, factor) VALUES (?,?)', (recipe, factor))
-    def drop_plan(self, recipe):
+    def drop_plan(self, recipe, shopping=False):
+        """shopping: take what only this dish needs off the list too. -> how many things"""
         with self.db: self.db.execute('DELETE FROM plan WHERE recipe = ?', (recipe,))
+        some = [x['id'] for x in self.shopping() if x['recipe'] == recipe] if shopping else []
+        with self.db: self.db.executemany('DELETE FROM shopping WHERE id = ?', [(n,) for n in some])
+        return len(some)
 
     def get(self, key, default=None):
         r = self.db.execute('SELECT value FROM setting WHERE key = ?', (key,)).fetchone(); return json.loads(r[0]) if r else default

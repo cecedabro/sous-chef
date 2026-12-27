@@ -5,9 +5,19 @@ import re
 from .matching import key
 
 AMOUNT = re.compile(r'''^\s*(?:(?:\d+(?:[.,/]\d+)?\s*[½¼¾]?|[½¼¾]|half|halve|een|a|an|wat|some|few|paar)\s+|\d+(?=\s*[a-z]))*
-                        (?:(?:g|gr|gram|grams|kg|kilo|ml|cl|dl|l|liter|litre|el|tl|x|stuks?|pak(?:jes?|ken)?|zak(?:jes?|ken)?|blik(?:jes?|ken)?|pot(?:jes?|ten)?|fles(?:jes?|sen)?|bos(?:jes?)?|teen|tenen|pack(?:s|et)?|cans?|tins?|jars?|bottles?|bunch|bags?)\b\s*)?(?:of\s+|a\s+|an\s+|een\s+)?''', re.I | re.X)
+                        (?:(?:g|gr|gram|grams|kg|kilo|ml|cl|dl|l|liter|litre|el|tl|x|stuks?|pak(?:jes?|ken)?|zak(?:jes?|ken)?|blik(?:jes?|ken)?|pot(?:jes?|ten)?|fles(?:jes?|sen)?|bos(?:jes?)?|teen|tenen|pack(?:s|et)?|cans?|tins?|jars?|bottles?|bunch|bags?|bakjes?|dozen|doos|doosjes?|kuipjes?|netjes?|kroppen|krop|schaaltjes?)\b\s*)?(?:of\s+|a\s+|an\s+|een\s+)?''', re.I | re.X)
 
-DETAIL = re.compile(r'(?i)\b(?:volkoren|magere|halfvolle|volle|diepvries|bevroren|biologische?|verse?|gesneden|restje|restant|gekookte|gewone|frozen|leftover|fresh|organic)\b')      # only when the whole name is not known
+BEHIND = re.compile(r'(?i)\s*\(.*?\)|\s+(?:x\s*)?\d+(?:[.,]\d+)?\s*(?:g|gr|gram|kg|kilo|ml|cl|dl|l|liter|x|stuks?)?\s*$')             # "kipfilet 400g", "melk 1L", "kaas (200 g)"
+SHOP = re.compile(r'(?i)^\s*(?:ah|albert heijn|jumbo|lidl|aldi|plus|dirk|ekoplaza)\s+(?:biologische?\s+|terra\s+)?')      # the shop's own brand
+DETAIL = re.compile(r'(?i)\b(?:volkoren|magere|halfvolle|volle|diepvries|bevroren|biologische?|verse?|gesneden|restjes?|rest|restant|rauwe|geraspte|kruimige|vastkokende|jong belegen|extra belegen|grote|kleine|rijpe|gekookte|gewone|frozen|leftover|fresh|organic)\b')      # only when the whole name is not known
+
+
+FROZEN = re.compile(r'(?i)\b(?:diepvries|bevroren|ingevroren|frozen|(?:uit de |in de )?vriezer)\b')
+
+
+def pieces(text):
+    """What somebody typed or pasted, cut at commas and new lines. Not at the comma of "1,5 liter melk"."""
+    return [p.strip() for p in re.split(r'(?<!\d),|,(?!\d)|[\n;]', text) if p.strip()]
 
 
 def singles(word):
@@ -38,7 +48,7 @@ class Words:
         """-> the ingredient, or None"""
         if text in self.k.names and (key(text), 'nl') not in self.k.aliases:             # paprika: the vegetable in Dutch, the powder in English
             return text
-        plain = AMOUNT.sub('', text, count=1)
+        plain = AMOUNT.sub('', SHOP.sub('', BEHIND.sub('', text)), count=1)
         for t in dict.fromkeys((text, plain, DETAIL.sub('', plain).strip())):
             hit = self._known(key(t))
             if hit:

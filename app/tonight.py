@@ -9,7 +9,7 @@ from pathlib import Path
 
 import yaml
 
-from .find import FREE, minutes, servings
+from .find import FREE, servings, times
 
 ROOT = Path(__file__).resolve().parent.parent
 LESSONS = yaml.safe_load((ROOT/'knowledge/lessons.yaml').read_text(encoding='utf-8'))['lessons']
@@ -60,9 +60,9 @@ def time_of(info, steps, lines):
     Else: the times in the steps, and a minute and a half for each ingredient.
     """
     def one(text):
-        return minutes(text) or (IN_THE_OVEN if OVEN.search(text) else NO_CLOCK if UNTIL.search(text) else 1)
+        return sum(times(text)) or (IN_THE_OVEN if OVEN.search(text) else NO_CLOCK if UNTIL.search(text) else 1)
 
-    told = sum(minutes(text) or 0 for _, text in steps)
+    told = sum(sum(times(text)) for _, text in steps)
     if info and told <= info * 1.25:
         return info, False
     return (told if info else sum(one(text) for _, text in steps) + 1.5 * lines), True
@@ -135,6 +135,13 @@ class Picker:
         self.hits = [h for h in self.finder.find(self.stock, mine=mine, soon=soon, limit=None, meal='dinner') if self.allowed(h)]
         if any(self.k.group[i] in MAIN for i in self.stock) and not self.no_meat:                      # chicken at home: then the dinner is about the chicken
             self.hits.sort(key=lambda h: not dishes.mains(h.id)[1])
+        self.hits.sort(key=lambda h: bool(self.frozen(h)))                                             # what still has to thaw comes last
+
+    def frozen(self, h):
+        """The meat and fish of this dish that is still in the freezer"""
+        some, _ = self.dishes.mains(h.id)
+        mine = [self.finder.at_home(o, self.home) or self.finder.maybe(o, self.stock) for o in some]
+        return list(dict.fromkeys(i for i in mine if i and self.stock[i].place == 'freezer' and self.k.group[i] in ('meat', 'fish')))
 
     def allowed(self, h):
         if h.id in self.done or len(h.unsure) >= 3 or len(h.missing) > TO_BUY or (self.finder.minutes[h.id] or 0) > LONGEST:
@@ -153,7 +160,7 @@ class Picker:
             return False
         h = self.dice.choice(good)
         seen = look(h.id)
-        self.chosen.append(dict(id=h.id, title=h.title, kind=kind, because=because(h), hit=h, minutes=seen['minutes'], guess=seen['guess'],
+        self.chosen.append(dict(id=h.id, title=h.title, kind=kind, because=because(h), hit=h, thaw=[self.k.names[i] for i in self.frozen(h)], minutes=seen['minutes'], guess=seen['guess'],
                                 lesson=lesson_for(self.k, seen['steps'], seen['ingredients'], self.kitchen.learned())))
         return True
 

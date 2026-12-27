@@ -20,7 +20,7 @@
 {% endif %}
 
 {% if hits %}
-<h2>{{ 'Or one of ' if tonight }}{{ total }} dishes{% if want %} with {% for i in want %}{{ names[i] }}{{ (' or ' if either else ' and ') if not loop.last }}{% endfor %}{% endif %}</h2>
+<h2>{{ 'Or one of ' if tonight }}{{ total }} dish{{ 'es' if total != 1 }}{% if want %} with {% for i in want %}{{ names[i] }}{{ (' or ' if either else ' and ') if not loop.last }}{% endfor %}{% endif %}</h2>
 {% if note %}<p>{{ note }}</p>{% endif %}
 {% if stock %}<p class="soft">What you need least extra for comes first.</p>{% endif %}
 <div class="dishes">

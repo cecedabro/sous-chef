@@ -6,6 +6,7 @@ import os
 from urllib.parse import urlsplit
 
 from fastapi import FastAPI, Request
+from fastapi.exceptions import RequestValidationError
 from fastapi.responses import PlainTextResponse
 from fastapi.staticfiles import StaticFiles
 
@@ -55,7 +56,14 @@ def create(kitchen=None, send=None):
     for page in (kitchen_page, cook, shopping, learn, week, sources, settings):
         page.add(app, c)
 
+    @app.exception_handler(RequestValidationError)                         # ?page=abc
+    @app.exception_handler(OverflowError)                                  # a number of thirty digits
     @app.exception_handler(404)
     def lost(request: Request, _):
         return c.show(request, 'lost', 404)
+
+    @app.exception_handler(400)
+    def not_like_that(request: Request, error):
+        """With the sentence that says what is wrong, when there is one"""
+        return c.show(request, 'lost', 400, wrong=error.detail if error.detail != 'Bad Request' else 'The app does not understand that')
     return app

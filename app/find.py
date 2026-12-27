@@ -8,18 +8,20 @@ import yaml
 
 from engine import amounts, dutch
 from engine.allergens import ANIMAL
+from engine.amounts import NUMBER, number
 from engine.knowledge import DB
 from engine.matching import words
 from engine.safety import Safety
 from engine.words import Words
 
 ROOT = Path(__file__).resolve().parent.parent
-FREE = {'water', 'ice'}                                 # everybody has these
+FREE = {'water', 'ice', 'salt', 'black-pepper'}          # everybody has these: never "you only need salt"
 EASY = re.compile(r'-(?:juice|zest|crumbs?|paste|yolk|white)$|^(?:ground|grated|minced|chopped|sliced|crushed|toasted|cooked|boiled|mashed)-')      # what you make at the counter from the whole thing
 QUALITY = {'A': 0, 'B': 1, 'C': 2}                      # how well we could read the recipe
 MEALS = yaml.safe_load((ROOT/'knowledge/meals.yaml').read_text(encoding='utf-8'))
 NOISE = set(MEALS['words that say nothing'])
 HOT_OIL = re.compile(r'(?i)\bheat (?:the |some )?(?:\w+ )?oil\b|\boil .{0,30}(?:skillet|frying pan|deep)')
+WITHOUT = re.compile(r'(?i)\b(?:zonder|without|geen|no)\s+(.+?)(?=\s+(?:met|with|maar|but)\s|$)|\b(\S+)(?:vrije?|[- ]free)\b')          # "kip zonder ui", "glutenvrij"
 EITHER = re.compile(r'\b(?:or|of)\b', re.I)             # "kip of zalm"
 
 
@@ -74,6 +76,25 @@ class Finder:
                 at += 1
         return list(dict.fromkeys(found)), rest, bool(EITHER.search(text))
 
+    def without(self, text):
+        """'kip zonder ui en noten' -> ('kip', [onion], [nut], []): what is left to look for, what must not be in it, and the words we do not know"""
+        ingredients, allergens, unknown = [], [], []
+
+        def take(m):
+            said = [w for w in re.split(r'[\s,]+', (m[1] or m[2]).lower()) if w in dutch.WORDS['leave out']]
+            found, rest, _ = self.read(' '.join(w for w in re.split(r'[\s,]+', m[1] or m[2]) if w.lower() not in said))
+            if not found and not said and not (m[1] and re.match(r'(?i)zonder|without|geen', m[0])):
+                return m[0]                                                # "no bake cheesecake", "smoke-free"
+            allergens.extend(dutch.WORDS['leave out'][w] for w in said)
+            ingredients.extend(found)
+            unknown.extend(rest)
+            return ' '
+        return WITHOUT.sub(take, text).strip(), list(dict.fromkeys(ingredients)), list(dict.fromkeys(allergens)), unknown
+
+    def has_any(self, recipe, ingredients):
+        """Is one of these, or a kind of it, in the recipe, or named in it? Strict: one choice of two counts."""
+        return any(i in self.k.family(there) for there in self.all_named(recipe) for i in ingredients)
+
     def named(self, text):
         """The ingredients in a sentence, in Dutch or English: "ik wil mijn zalm opmaken" -> [salmon]"""
         return self.read(text)[0]
@@ -118,12 +139,17 @@ class Finder:
         """
         if not mine:
             return ()
+        self.all_named(recipe)
+        spoken = self.k.recipe_words.get(recipe, ())
+        return tuple(('a word in the recipe', a) for a in sorted(spoken) if a in mine) + tuple((self.k.names[i], a) for i in self._named[recipe] for a in dict.fromkeys(a for a, _ in self.k.allergens(i)) if a in mine)
+
+    def all_named(self, recipe):
+        """Every ingredient of the recipe, every choice, and what its title and its unclear lines name"""
         if recipe not in self._named:
             texts = [self.info[recipe]['title'], *(l.text for l in self.lines[recipe])]
             ids = [o for l in self.lines[recipe] for o in l.options] + [i for t in texts for i in self.read(t, plurals=self.info[recipe]['language'] == 'nl')[0]]
             self._named[recipe] = tuple(dict.fromkeys(ids))
-        spoken = self.k.recipe_words.get(recipe, ())
-        return tuple(('a word in the recipe', a) for a in sorted(spoken) if a in mine) + tuple((self.k.names[i], a) for i in self._named[recipe] for a in dict.fromkeys(a for a, _ in self.k.allergens(i)) if a in mine)
+        return self._named[recipe]
 
     def fits(self, recipe, diet):
         """vegan or vegetarian, as far as we can see: every line understood, and every choice known to fit. One doubt = no."""
@@ -163,7 +189,7 @@ class Finder:
         """
         home, asked, out = self.home(stock), set(words(text)), []
         for r, info in self.info.items():
-            if info['quality'] == 'C' or (meal and self.meal[r] != meal) or not asked <= self.title_words[r]:
+            if info['quality'] == 'C' or (meal and self.meal[r] != meal) or not all(self.in_title(w, r) for w in asked):
                 continue
             if minutes and not (self.minutes[r] and self.minutes[r] <= minutes):
                 continue
@@ -174,6 +200,13 @@ class Finder:
                 continue
             out.append(hit)
         return sorted(out, key=self.order)[:limit]
+
+    def in_title(self, word, recipe):
+        """A word of the title. In Dutch also the end of one: soep in tomatensoep. And what an English cook calls it: soup."""
+        there = self.title_words[recipe]
+        if word in there or dutch.WORDS['dishes'].get(word) in there:
+            return True
+        return self.info[recipe]['language'] == 'nl' and len(word) >= 4 and any(w.endswith(word) for w in there)
 
     def order(self, hit):
         """Low = first. A missing thing weighs most; a line we did not understand is half a missing thing."""
@@ -247,7 +280,13 @@ def servings(text):
     return int(m[1]) or None if m else None
 
 
-WORDS_FOR = {'one': '1', 'an': '1', 'a': '1', 'two': '2', 'three': '3', 'four': '4', 'five': '5', 'six': '6', 'eight': '8', 'ten': '10', 'fifteen': '15', 'twenty': '20', 'thirty': '30'}
+WORDS_FOR = {'one': '1', 'an': '1', 'a': '1', 'two': '2', 'three': '3', 'four': '4', 'five': '5', 'six': '6', 'seven': '7', 'eight': '8', 'nine': '9', 'ten': '10', 'twelve': '12', 'fifteen': '15',
+             'twenty': '20', 'twenty-five': '25', 'thirty': '30', 'forty': '40', 'forty-five': '45', 'fifty': '50', 'sixty': '60'}
+ONE_TIME = r'(?:\d+(?:\.\d+)?(?:\s*[½¼¾]|\s+\d/\d)?|[½¼¾]|\d/\d)'
+A_TIME = re.compile(rf"""(?<![\d./])(?P<much>{ONE_TIME})(?:\s*(?:-|–|to|or)\s*{ONE_TIME})?\s*-?\s*(?P<unit>minutes?|mins?|hours?|hrs?)\b
+                         (?:\s*(?:and|en|,)?\s*(?P<more>\d+)\s*(?:minutes?|mins?)\b)?
+                         (?!\s*(?:per|for\ each|for\ every|a\ pound|a\ side|on\ each|each|/|before(?!\ (?:serving|slicing|cutting|carving|eating))))""", re.X | re.I)
+NOT_A_WAIT = re.compile(r'(?i)\b(?:every|each|elke|iedere?|om de)\s*$')                      # "stir every 5 minutes"
 
 
 def in_digits(text):
@@ -260,10 +299,24 @@ def in_digits(text):
     return re.sub(rf'(?i)\b({"|".join(WORDS_FOR)})(?: more| full| additional)? (minutes?|hours?)\b', lambda m: f'{WORDS_FOR[m[1].lower()]} {m[2]}', text)
 
 
-def minutes(text):
-    """'bake for 25–30 minutes' -> 25, for the timer. None when the time depends on something: "20 minutes per 450 g"."""
+def times(text):
+    """The times in one step, for the timers: 'bake 1 hour and 15 minutes' -> [75], 'fry 5 minutes, simmer 25–30 minutes' -> [5, 25].
+
+    A range gives its first number. Empty when the time depends on something: "20 minutes per 450 g".
+    """
     text = in_digits(text)
-    m = re.search(r'(?<![\d./])(\d+(?:\.\d+)?)(½)?(?:\s*(?:-|–|to)\s*\d+(?:\.\d+)?½?)?\s*(minutes?|mins?|hours?|hrs?)\b(?!\s*(?:per|for each|for every|a pound|a side|on each|each|before|/))', text)
-    if not m or re.search(r'\b(?:minutes?|mins?|hours?|hrs?)\s*(?:per|for each|for every|a pound|/)', text):
-        return None
-    return (float(m[1]) + (.5 if m[2] else 0)) * (60 if m[3].startswith('h') else 1)
+    if re.search(r'\b(?:minutes?|mins?|hours?|hrs?)\s*(?:per|for each|for every|a pound|/)', text):
+        return []
+    out = []
+    for m in A_TIME.finditer(text):
+        if NOT_A_WAIT.search(text[:m.start()]):
+            continue
+        hours = m['unit'].lower().startswith('h')
+        out.append(number(re.fullmatch(NUMBER, m['much'])) * (60 if hours else 1) + (int(m['more']) if m['more'] and hours else 0))
+    return [t for t in dict.fromkeys(out) if t]
+
+
+def minutes(text):
+    """The first time in a step, or None"""
+    return next(iter(times(text)), None)
+

@@ -25,7 +25,7 @@ def amount(line):
 def time(text):
     """'anderhalf uur' -> '90 minutes', 'een kwartier' -> '15 minutes', '10 à 15 minuten' -> '10 to 15 minutes'"""
     text = re.sub(r'(?i)\b(?:een )?half uur(?:tje)?\b', '30 minutes', text)
-    text = re.sub(r'(?i)\banderhalf uur\b', '90 minutes', text)
+    text = re.sub(r'(?i)\banderhalf uur(?:tje)?\b', '90 minutes', text)
     text = re.sub(r'(?i)\bdrie kwartier\b', '45 minutes', text)
     text = re.sub(r'(?i)\b(?:een )?kwartier(?:tje)?\b', '15 minutes', text)
     text = re.sub(rf'(?i)\b({"|".join(NUMBERS)}) (?=minu|uur)', lambda m: NUMBERS[m[1].lower()] + ' ', text)
@@ -33,8 +33,8 @@ def time(text):
     text = re.sub(r'(?i)\b(?:1 |een )?nacht\b', '8 hours', text)
     text = re.sub(r'^\s*(\d{1,2}):(\d{2})\s*$', lambda m: f'{int(m[1]) * 60 + int(m[2])} minutes', text)
     text = re.sub(r'(\d+),(\d+)(?= ?uur)', r'\1.\2', text)
-    text = re.sub(r'(?i)(?<=\d)\s*(?:minuten|minuut|min\b\.?)', ' minutes', text)
-    return re.sub(r'(?i)(?<=[\d½¼¾])\s*(?:uur|uren)\b', ' hours', text)
+    text = re.sub(r'(?i)(?<=\d)\s*(?:minuten|minuutjes?|minuut|min\b\.?)', ' minutes', text)
+    return re.sub(r'(?i)(?<=[\d½¼¾])\s*(?:uur(?:tje)?|uren)\b', ' hours', text)
 
 
 STEMS = {name: re.compile(rf'(?i)\b(?:{"|".join(some)})') for name, some in WORDS['methods'].items()}

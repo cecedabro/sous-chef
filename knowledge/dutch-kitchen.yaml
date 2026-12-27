@@ -5,7 +5,7 @@ units: {el: tablespoon, eetl: tablespoon, eetlepel: tablespoon, eetlepels: table
   blaadje: leaf, blaadjes: leaf, blik: can, blikje: can, blikjes: can, blikken: can, klein: small, kleine: small, middelgrote: medium, middelgroot: medium, grote: large, groot: large, flinke: large,
   zakje: bag, zakjes: bag, zak: bag, pak: package, pakje: package, pakjes: package, bosje: bunch, bos: bunch, bosjes: bunch, struik: head, krop: head, snufje: pinch, snuf: pinch, mespunt: pinch, mespuntje: pinch, scheutje: dash, scheut: dash,
   handje: handful, handjes: handful, handvol: handful, stuk: piece, stuks: piece, stukje: piece, stukjes: piece, kopje: cup measure, kopjes: cup measure, kop: cup measure, koppen: cup measure, glas: glass, glaasje: glass, pot: jar, potje: jar, potjes: jar, bakje: box, bakjes: box, takje: sprig, takjes: sprig, blokje: cube, blokjes: cube, fles: bottle, rol: package}
-numbers: {een: 1, één: 1, twee: 2, drie: 3, vier: 4, vijf: 5, zes: 6, halve: 1/2, half: 1/2, anderhalve: 1.5, anderhalf: 1.5}
+numbers: {een: 1, één: 1, twee: 2, drie: 3, vier: 4, vijf: 5, zes: 6, zeven: 7, acht: 8, negen: 9, tien: 10, elf: 11, twaalf: 12, vijftien: 15, twintig: 20, vijfentwintig: 25, dertig: 30, veertig: 40, vijfenveertig: 45, vijftig: 50, zestig: 60, halve: 1/2, half: 1/2, anderhalve: 1.5, anderhalf: 1.5}
 # Next to the name of a food these say nothing about which food it is.
 small words: [smelten, smelt, laten, een, de, het, van, voor, met, zonder, wat, beetje, klein, kleine, grote, groot, middelgrote, flinke, verse, vers, ongeveer, circa, ca, eventueel, naar, smaak, liefst, fijngehakte, fijngehakt, gehakte, gesneden, fijngesneden, gesnipperd, gesnipperde, gesnipperd, fijn, grof,
   in, plakjes, blokjes, ringen, reepjes, stukjes, stukken, partjes, geraspte, geraspt, gemalen, geperst, uitgeperst, gepeld, geschild, gewassen, ontpit, gesmolten, zachte, koude, warme, lauwe, warm, koud, optioneel, extra, om, te, bakken, invetten, bestrooien, garneren, garnering, serveren, frituren,
@@ -58,3 +58,8 @@ allergens:
   sesame: [sesam, tahin, hummus, hoemoes]
   sulphite: [wijn, azijn, rozijn, abrikoz, krent, =port, sherry]
   lupin: [lupine]
+# What somebody types in the search box. diets and allergens: "vegetarisch", "zonder gluten". dishes: the same dish has an English title too.
+diets: {vegetarisch: vegetarian, vegetarische: vegetarian, vegetarian: vegetarian, vega: vegetarian, veggie: vegetarian, vegan: vegan, veganistisch: vegan, veganistische: vegan, plantaardig: vegan, plantaardige: vegan}
+leave out: {gluten: gluten, tarwe: gluten, noten: nut, noot: nut, nuts: nut, nut: nut, melk: milk, lactose: milk, zuivel: milk, dairy: milk, milk: milk, ei: egg, eieren: egg, egg: egg, eggs: egg, pinda: peanut, "pinda's": peanut, pindas: peanut, peanut: peanut, peanuts: peanut,
+  soja: soy, soy: soy, vis: fish, fish: fish, schaaldieren: crustacean, shellfish: crustacean, garnalen: crustacean, schelpdieren: mollusc, sesam: sesame, sesame: sesame, selderij: celery, celery: celery, mosterd: mustard, mustard: mustard, sulfiet: sulphite, lupine: lupin}
+dishes: {soep: soup, stoofpot: stew, stoofschotel: stew, salade: salad, taart: cake, koekjes: cookies, pannenkoeken: pancakes, ovenschotel: casserole, saus: sauce, gehaktballen: meatballs, broodje: sandwich}

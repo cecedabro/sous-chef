@@ -26,18 +26,18 @@ piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[tomato](../ingredients/tomato.md)**: 249 of our 1053 recipes with onion have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 142 of our 1053 recipes with onion have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[celery](../ingredients/celery.md)**: 110 of our 1053 recipes with onion have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[parsley](../ingredients/parsley.md)**: 193 of our 1053 recipes with onion have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 85 of our 1053 recipes with onion have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[carrot](../ingredients/carrot.md)**: 178 of our 1053 recipes with onion have it, 2.8 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 63 of our 1053 recipes with onion have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[stock cube](../ingredients/stock-cube.md)**: 72 of our 1053 recipes with onion have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[tomato paste](../ingredients/tomato-paste.md)**: 113 of our 1053 recipes with onion have it, 2.9 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 97 of our 1053 recipes with onion have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cumin](../ingredients/cumin.md)**: 163 of our 1053 recipes with onion have it, 2.4 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 62 of our 1053 recipes with onion have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[tomato](../ingredients/tomato.md)**: 250 of our 1054 recipes with onion have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 142 of our 1054 recipes with onion have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[celery](../ingredients/celery.md)**: 110 of our 1054 recipes with onion have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[parsley](../ingredients/parsley.md)**: 193 of our 1054 recipes with onion have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 85 of our 1054 recipes with onion have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[carrot](../ingredients/carrot.md)**: 178 of our 1054 recipes with onion have it, 2.8 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 63 of our 1054 recipes with onion have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[stock cube](../ingredients/stock-cube.md)**: 72 of our 1054 recipes with onion have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[ground beef](../ingredients/ground-beef.md)**: 72 of our 1054 recipes with onion have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[cumin](../ingredients/cumin.md)**: 164 of our 1054 recipes with onion have it, 2.4 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 113 of our 1054 recipes with onion have it, 2.9 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 149 of our 1054 recipes with onion have it, 2.5 times as often as by chance
 - **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[speck](../ingredients/speck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
@@ -109,7 +109,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/onion-plant](https://www.britannica.com/plant/onion-plant) · [GBIF 2857697](https://www.gbif.org/species/2857697) · [NCBI taxonomy 4679](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4679) · [Plants For A Future Allium cepa](https://pfaf.org/user/Plant.aspx?LatinName=Allium%20cepa) · [World Flora Online wfo-0000755919](https://www.worldfloraonline.org/taxon/wfo-0000755919)
 
-## Recipes (1053)
+## Recipes (1054)
 
 - [Sausage Sizzle](../../catalogue/recipes/s/sausage-sizzle.md)
 - [Gravy Cakes (Hartshorne)](../../catalogue/recipes/g/gravy-cakes-hartshorne.md)

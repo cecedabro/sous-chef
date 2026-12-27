@@ -6,16 +6,18 @@ import re
 from fastapi import Form, HTTPException, Request
 from fastapi.responses import JSONResponse
 
-from engine import baking, cooking, ideas, questions
+from engine import baking, cooking, dutch, ideas, questions
 from engine.amounts import state_of
 from engine.scale import scale, scale_step
 from .. import goals
-from ..find import FREE, minutes, servings
+from ..find import FREE, servings, times
 from ..tonight import LESSONS, lesson_for, named
 from ..helper import Helper, Off
 
 SHOWN = 24
 MOST_KCAL = 2500                        # in one portion: then we read an amount wrongly
+MOST_SALT = 10                          # grams in one portion: then it is the brine, or an amount we read wrongly
+BONES = {'mussel', 'clam', 'oyster', 'cockle', 'scallop', 'crab', 'lobster', 'chicken', 'turkey', 'duck', 'goose', 'veal-bone', 'beef-bone'}      # weighed with shell or bones: says little about for how many
 PORTION = 150                           # grams of raw meat or fish for one person: our own round number, only used when the recipe does not say for how many it is
 KINDS = {'dinner': 'dinner', 'breakfast': 'breakfast', 'small': 'small dishes', 'bread': 'bread', 'sweet': 'sweet', 'drink': 'drinks', 'extra': 'sauces and extras'}
 
@@ -30,21 +32,34 @@ def add(app, c):
         cuisine = cuisine if cuisine in k.cuisines else ''
         diet = diet if diet in ('vegetarian', 'vegan') else ''
         meal = meal if meal in KINDS else ''
-        want, rest, either = finder.read(q)
+        text, out, no_allergens, unknown = finder.without(q)
+        diet = diet or next((d for w, d in dutch.WORDS['diets'].items() if re.search(rf'(?i)\b{w}\b', text)), '')
+        want, rest, either = finder.read(re.sub(rf"(?i)\b(?:{'|'.join(dutch.WORDS['diets'])})\b", ' ', text) if diet else text)
+        avoid = sorted({*c.mine, *no_allergens})
         shown = SHOWN * max(1, min(page, 20))
 
-        def search(text, meal):
-            hits = finder.find(stock, want, ' '.join(text), c.mine, c.soon(), None, int(most[:3]) if most.isdecimal() else None, either, meal, int(minutes[:4]) if minutes.isdecimal() else None)
-            return [h for h in hits if (not cuisine or h.id in k.cuisines[cuisine]) and (not diet or finder.fits(h.id, diet))]
+        def search(text, meal, want=want):
+            hits = finder.find(stock, want, ' '.join(text), avoid, c.soon(), None, int(most[:3]) if most.isdecimal() else None, either, meal, int(minutes[:4]) if minutes.isdecimal() else None)
+            return [h for h in hits if (not cuisine or h.id in k.cuisines[cuisine]) and (not diet or finder.fits(h.id, diet)) and not (out and finder.has_any(h.id, out))]
 
         hits, note = [], ''
+        leaves = [k.names[i] for i in out] + [a for a in no_allergens if a not in {k.names[i] for i in out}]
+        if leaves:
+            note = f"Without {', '.join(leaves)}, as far as we can read. For an allergy: set it in Me, and always read the labels."
+        if unknown:
+            note = f"We do not know \"{' '.join(unknown)}\", so we could NOT leave that out." + (' ' + note if note else '')
         if q or stock or cuisine or diet:
             hits = search(rest, meal)
-            if q and not hits and meal:                                    # somebody who types "cake" wants cake
-                hits, meal = search(rest, ''), ''
+            if q and len(hits) < 3 and meal:                               # somebody who types "cake" wants cake
+                every = search(rest, '')
+                hits, meal = (every, '') if len(every) > len(hits) else (hits, meal)
+            if want and not hits:                                          # no dish says "canned tuna", but many say tuna
+                wider = [k.family(i)[1] if len(k.family(i)) > 1 else i for i in want]
+                if wider != want and (every := search(rest, '', wider)):
+                    hits, meal, note = every, '', f"{note} No dish with {' and '.join(k.names[i] for i in want)}, so these have {' and '.join(k.names[i] for i in wider)}."
             if want and rest and not hits:
-                hits, note = search((), ''), f"No dish has \"{' '.join(rest)}\" in its name, so these are all dishes with the food you named."
-        asked = q or cuisine or diet or most or minutes or page > 1
+                hits, note = search((), ''), f"{note} No dish has \"{' '.join(rest)}\" in its name, so these are all dishes with the food you named."
+        asked = meal != 'dinner' or q or cuisine or diet or most or minutes or page > 1
         tonight = c.tonight.picks(kitchen, c.mine, c.soon()) if len(stock) >= 5 and not asked else []
         return c.show(request, 'cook', tonight=tonight, q=q, want=want, either=either, note=note, hits=hits[:shown], total=len(hits), more=page + 1 if len(hits) > shown else None, stock=stock,
                       most=most, cuisine=cuisine, diet=diet, meal=meal, minutes=minutes, kinds=KINDS, mine=c.mine, exact=c.exact, cuisines_of=c.cuisines_of, times=finder.minutes)
@@ -115,6 +130,8 @@ def add(app, c):
     def people_for(lines):
         """For how many it is, when the recipe is silent: by its meat and fish. None when we cannot tell."""
         grams = [w.grams if w else None for l, w in lines if l.sure and l.options and k.group[l.options[0]] in ('meat', 'fish') and not k.basics & set(k.family(l.options[0]))]
+        if any(l.options[0] in BONES for l, _ in lines if l.sure and l.options):
+            return None
         return min(20, max(1, round(sum(grams) / PORTION))) if grams and None not in grams and sum(grams) >= PORTION else None
 
     @app.get('/recipe/{r:path}')
@@ -126,18 +143,20 @@ def add(app, c):
         serves, people = servings(page['servings']), kitchen.get('people', 0)
         guess = None if serves else people_for(page['lines'])
         serves = serves or guess
-        x = x if 0 < x <= 20 else min(20, people / serves) if serves and people else 1
+        x = x if 0 < x <= 20 else min(20, people / serves) if serves and people and not guess else 1           # never by our own guess
         ingredients = [l.options[0] for l, _ in page['lines'] if l.sure and l.options]
         lesson = lesson_for(k, page['steps'], ingredients, kitchen.learned())
         things = {n[f] for i in ingredients for f in k.family(i) for n in (k.names, k.dutch)}
         steps = [(h, scale_step(t, x, things)) for h, t in page['steps']]
         food, counted, total, heavy = goals.of_recipe(k, page['lines'])
+        thin = counted * 2 < total
+        brine = bool('salt' in food and food['salt'][1] / (serves or 4) > MOST_SALT)
         absurd = bool(serves and 'energy-kcal' in food and food['energy-kcal'][1] / serves > MOST_KCAL)
-        shown = [(x, food[x]) for x in ('energy-kcal', 'protein', 'carbohydrate', 'fat', 'fat-saturated', 'fibre', 'salt') if x in food]
+        shown = [(x, food[x]) for x in ('energy-kcal', 'protein', 'carbohydrate', 'fat', 'fat-saturated', 'fibre', 'salt') if x in food and not (x == 'salt' and brine)]
         care = safety_of([l for l, _ in page['lines']], kitchen.get('vulnerable', False), page['steps'], page['language'])
-        return c.show(request, 'recipe', p=page, steps=steps, lesson=lesson, lines=recipe_lines(page['lines'], stock, x), minutes=minutes,
+        return c.show(request, 'recipe', p=page, steps=steps, lesson=lesson, lines=recipe_lines(page['lines'], stock, x), times=times,
                       care=care, bad=finder.allergens(r, c.mine), mine=c.mine, fits=[d for d in ('vegan', 'vegetarian') if finder.fits(r, d)][:1],
-                      food=shown, heavy=heavy, absurd=absurd, counted=counted, total=total, sv=serves, guess=guess, x=x,
+                      food=shown, heavy=heavy, absurd=absurd, thin=thin, brine=brine, counted=counted, total=total, sv=serves, guess=guess, x=x,
                       planned=r in {p['recipe'] for p in kitchen.plan()}, today=kitchen.today().isoformat(), cuisines=c.cuisines_of.get(r, []),
                       exact=next((n for n, e in c.exact.items() if e.source == r), None))
 
@@ -154,6 +173,8 @@ def add(app, c):
             raise HTTPException(400)
         if not (0 < eaten < 50 and 0 <= serves < 500):
             raise HTTPException(400)
+        if serves and left > 0 and eaten + left > serves + .01:
+            raise HTTPException(400, f'You ate {eaten:g} and {left:g} are left. That is more than the {serves:g} you made')
         day = form.get('day') or None
         try:
             x = float(form.get('x') or 1)                                   # how many times the recipe
@@ -169,7 +190,7 @@ def add(app, c):
         batch, meal = kitchen.cooked(r, page['title'], items, used, eaten, serves or None, day)
         kitchen.drop_plan(r)
         if serves and 0 < left <= serves:
-            kitchen.set('leftovers', [*kitchen.get('leftovers', []), dict(meal=meal, recipe=r, title=page['title'], portions=left, serves=serves, day=day or kitchen.today().isoformat())][-10:])
+            kitchen.set_leftovers([*kitchen.get('leftovers', []), dict(meal=meal, recipe=r, title=page['title'], portions=left, serves=serves, day=day or kitchen.today().isoformat())], batch)
         if form.get('lesson') in LESSONS:
             kitchen.learn(form['lesson'], r, page['title'])
         return c.go('/week', f"Logged: {page['title']}", batch)

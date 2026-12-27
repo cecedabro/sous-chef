@@ -7,7 +7,7 @@ license: "CC BY-SA 4.0"
 cuisines: ["japanese"]
 category: "Meat recipes"
 servings: "1 portie"
-time: "30 minutes , 1 uurtje soep trekken."
+time: "30 minutes , 1 hours soep trekken."
 quality: "A"
 ---
 

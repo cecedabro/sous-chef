@@ -9,6 +9,7 @@
 
 <div class="two"><section>
 <h2>Ingredients</h2>
+<p><a class="btn small" href="#steps">To the steps</a></p>
 <div class="row"><span class="soft">{% if sv %}For {{ 'about ' if guess }}{{ (sv * x)|number }}{% if guess %} (our estimate: 150 g of meat or fish each. The recipe {{ 'says ' ~ p.servings if p.servings else 'does not say' }}){% else %}{{ ' (the recipe says ' ~ p.servings ~ ')' if x != 1 or sv|string != p.servings|string }}{% endif %}{% else %}{{ 'The recipe once' if x == 1 else '%g times the recipe'|format(x) }}. It does not say for how many{% endif %}</span>
 {% if sv %}<a class="btn small" href="?x={{ [(sv * x - 1), 1]|max / sv }}" aria-label="One person less">−</a><a class="btn small" href="?x={{ (sv * x + 1) / sv }}" aria-label="One person more">+</a>{% else %}<a class="btn small" href="?x=0.5">½</a><a class="btn small" href="?x=1">1</a><a class="btn small" href="?x=2">2</a>{% endif %}{% if x != 1 %}<a class="soft" href="?x=1">the original recipe</a>{% endif %}</div>
 {% if x != 1 %}<p class="soft">In the steps the new amount stands behind the old one, in [ ].</p>{% endif %}
@@ -26,19 +27,19 @@
 {% if p.warnings %}<h2>The writer warns</h2><ul class="lines">{% for t in p.warnings %}<li><span>{{ t|metric }}</span></li>{% endfor %}</ul>{% endif %}
 {% if care %}<h2>Safety</h2><ul class="lines">{% for t, why in care.items() %}<li><span>{{ t }}<br><span class="soft">{{ why|cite }}</span></span></li>{% endfor %}</ul>{% endif %}
 
-{% if food and (heavy or absurd) %}
-<h2>Nutrition</h2><p>{% if absurd %}By these amounts one person would get more than 2,500 kcal. Something is not right, so we show no total.{% else %}We do not know how much {{ heavy|join(', ') }} is in it, so a total would be far too low.{% endif %}</p>
+{% if food and (heavy or absurd or thin) %}
+<h2>Nutrition</h2><p>{% if absurd %}By these amounts one person would get more than 2,500 kcal. Something is not right, so we show no total.{% elif heavy %}We do not know how much {{ heavy|join(', ') }} is in it, so a total would be far too low.{% else %}Only {{ counted }} of the {{ total }} lines have a weight we know, so a total would be far too low.{% endif %}</p>
 {% elif food %}
 <h2>Nutrition{{ ' per person, if it is for ' ~ sv if guess else ' per person' if sv else ' of the whole dish' }}</h2>
 <table class="facts">{% for n, v in food %}<tr><td>{{ k.nutrients[n][0] }}</td><td class="n">{{ (v[1] / sv if sv else v[1] * x)|number }} {{ v[2] }}</td></tr>{% endfor %}</table>
-<p class="soft">Counts {{ counted }} of {{ total }} ingredient lines, raw weights. {% if p.frying %}The oil to fry in is not counted: most of it stays in the pan. {% endif %}{{ 'The rest has no amount or weight we know, so the real numbers are higher.' if counted < total }}</p>
+<p class="soft">Counts {{ counted }} of {{ total }} ingredient lines, raw weights. {% if p.frying %}The oil to fry in is not counted: most of it stays in the pan. {% endif %}{{ 'The rest has no amount or weight we know, so the real numbers are higher.' if counted < total }}{{ ' No number for salt: the recipe names so much that most of it cannot end up on your plate.' if brine }}</p>
 {% endif %}
 </section>
 
-<section><h2>Steps</h2>
+<section><h2 id="steps">Steps</h2>
 {% set seen = namespace(h='') %}
-<div data-awake><p class="soft">Tap a step when it is done. The screen stays on.</p>
-<ol class="steps" data-remember>{% for h, s in steps %}{% if h and h != seen.h %}{% set seen.h = h %}<h3>{{ h }}</h3>{% endif %}<li><label class="tick"><input type="checkbox" aria-label="Step {{ loop.index }} is done"></label>{{ s|metric }}{% set m = minutes(s) %}{% if m %}<br><button class="time" data-timer="{{ m }}">Timer {{ '%g'|format(m) }} min</button>{% endif %}{% if lesson and lesson[0] == loop.index0 %}<aside class="lesson" id="lesson"><b>Learn this one tonight: {{ lesson[2].title }}</b><br>{{ lesson[2].do }} <span class="soft">{{ lesson[2].why }} <a href="/read/{{ lesson[2].source }}">Where we read this</a></span></aside>{% endif %}</li>{% else %}<p>We could not split the steps. <a href="/read/catalogue/{{ p.file }}">Read the recipe</a>.</p>{% endfor %}</ol></div>
+<div data-awake><p class="soft">Tap a step when it is done.<span id="awake" hidden> The screen stays on.</span></p>
+<ol class="steps" data-remember>{% for h, s in steps %}{% if h and h != seen.h %}{% set seen.h = h %}<h3>{{ h }}</h3>{% endif %}{% set n = loop.index %}<li id="step-{{ n }}"><label class="tick"><input type="checkbox" aria-label="Step {{ loop.index }} is done"></label>{{ s|metric }}{% set some = times(s) %}{% if some %}<br>{% for m in some[:4] %}<button class="time" data-timer="{{ m }}" data-step="{{ n }}">Timer {{ '%g'|format(m) }} min</button> {% endfor %}{% endif %}{% if lesson and lesson[0] == loop.index0 %}<aside class="lesson" id="lesson"><b>Learn this one tonight: {{ lesson[2].title }}</b><br>{{ lesson[2].do }} <span class="soft">{{ lesson[2].why }} <a href="/read/{{ lesson[2].source }}">Where we read this</a></span></aside>{% endif %}</li>{% else %}<p>We could not split the steps. <a href="/read/catalogue/{{ p.file }}">Read the recipe</a>.</p>{% endfor %}</ol></div>
 <details class="card" id="cooked"><summary>I cooked this</summary><form method="post" action="/cooked"><input type="hidden" name="x" value="{{ x }}"><input type="hidden" name="recipe" value="{{ p.id }}">
 <div class="row"><label>I ate <input type="number" name="eaten" value="1" min="0.5" step="0.5" style="width:80px"> of</label><label><input type="number" name="servings" value="{{ (sv * x)|round(1) if sv else '' }}" min="1" step="0.5" required style="width:80px" placeholder="?"> portions</label><label>on <input type="date" name="day" value="{{ today }}" max="{{ today }}"></label></div>
 <div class="row"><label>Left over for another day <input type="number" name="left" value="0" min="0" step="0.5" style="width:80px"> portions</label></div>

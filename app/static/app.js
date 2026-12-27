@@ -6,16 +6,20 @@ const make = (tag, text, cls) => { const e = document.createElement(tag); if (te
 $$('[data-suggest]').forEach(input => {
   const box = make('div', '', 'suggest'); box.hidden = true; input.after(box); let last = 0, at = -1;
   const close = () => { box.hidden = true; box.replaceChildren(); at = -1 };
-  const choose = name => { input.value = [...input.value.split(',').slice(0, -1).map(s => s.trim()), name].join(', '); close(); input.focus() };
+  const choose = name => { input.value = [...input.value.split(/[,\n]/).slice(0, -1).map(s => s.trim()), name].join(', '); close(); input.focus() };
   input.addEventListener('input', async () => {
-    const word = input.value.split(',').pop().trim(), n = ++last; if (word.length < 2) return close();
+    const word = input.value.split(/[,\n]/).pop().trim(), n = ++last; if (word.length < 2) return close();
     let got; try { got = await (await fetch('/suggest?q=' + encodeURIComponent(word))).json() } catch { return close() }
     if (n !== last) return; at = -1; box.hidden = !got.length;
     box.replaceChildren(...got.map(x => { const b = make('button'); b.type = 'button'; b.tabIndex = -1;
       if (x.picture) { const i = make('img'); i.src = x.picture; i.alt = ''; b.append(i) }
       b.append(make('span', x.name), make('small', x.dutch)); b.onclick = () => choose(x.name); return b }));
   });
-  input.addEventListener('keydown', e => { const all = $$('button', box); if (box.hidden) return;
+  // a pasted list gets room; Enter still sends
+  if (input.rows) input.addEventListener('input', () => { input.style.height = 'auto'; input.style.height = input.scrollHeight + 2 + 'px' });
+  input.addEventListener('keydown', e => { const all = $$('button', box);
+    if (input.rows && e.key === 'Enter' && at < 0 && !e.shiftKey && !e.isComposing) { e.preventDefault(); input.form.requestSubmit(); return }
+    if (box.hidden) return;
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); at = (at + (e.key === 'ArrowDown' ? 1 : -1) + all.length) % all.length; all.forEach((b, i) => b.classList.toggle('at', i === at)) }
     else if (e.key === 'Enter' && at >= 0) { e.preventDefault(); all[at].click() } else if (e.key === 'Escape') close() });
   document.addEventListener('click', e => { if (!box.contains(e.target) && e.target !== input) close() });
@@ -44,7 +48,7 @@ function tick() { const all = recall('timers', []).filter(t => Date.now() - t.en
     x.onclick = e => { e.preventDefault(); store('timers', recall('timers', []).filter(o => o.id !== t.id)); tick() }; a.append(x);
     if (t.end <= Date.now() && !t.rung) { t.rung = true; store('timers', all); beep() } return a })) }
 $$('[data-timer]').forEach((b, n) => b.addEventListener('click', () => { ringing ||= new AudioContext(); const id = location.pathname + '#' + n, all = recall('timers', []).filter(t => t.id !== id);
-  store('timers', [...all, {id, name: here.slice(0, 26), page: location.pathname + location.search, end: Date.now() + b.dataset.timer * 60000}]); tick() }));
+  store('timers', [...all, {id, name: (b.dataset.step ? 'Step ' + b.dataset.step + ', ' : '') + here.slice(0, 20), page: location.pathname + location.search + (b.dataset.step ? '#step-' + b.dataset.step : ''), end: Date.now() + b.dataset.timer * 60000}]); tick() }));
 tick(); setInterval(tick, 1000);
 
 // steps you ticked stay ticked for half a day
@@ -54,7 +58,7 @@ $$('[data-remember]').forEach(list => { const k = 'steps ' + location.pathname, 
 // choosing in a filter is enough, without pressing Find
 $$('.filters select').forEach(s => s.addEventListener('change', () => s.form.submit()));
 $$('.steps:not([data-remember]) li').forEach(l => l.addEventListener('click', e => { if (!e.target.closest('button,a')) l.classList.toggle('past') }));
-if ($('[data-awake]') && 'wakeLock' in navigator) { const hold = () => { if (document.visibilityState === 'visible') navigator.wakeLock.request('screen').catch(() => {}) }; hold(); document.addEventListener('visibilitychange', hold) }
+if ($('[data-awake]') && 'wakeLock' in navigator) { const hold = () => { if (document.visibilityState === 'visible') navigator.wakeLock.request('screen').then(() => $('#awake')?.removeAttribute('hidden')).catch(() => {}) }; hold(); document.addEventListener('visibilitychange', hold) }
 
 // the AI
 const form = $('#ask'); if (form) form.addEventListener('submit', async e => { e.preventDefault(); const out = $('#answer'), b = $('button', form); b.disabled = true; out.hidden = false; out.replaceChildren(make('p', 'Looking in your kitchen and the recipes. This can take a minute.', 'soft'));

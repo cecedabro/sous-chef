@@ -5,6 +5,7 @@ from fastapi import Form, HTTPException, Request
 
 from engine.amounts import grams
 from engine.scale import scale
+from engine.words import pieces
 from ..find import servings
 from .kitchen import MOST, SHELF, SHELVES, place_of
 
@@ -16,9 +17,10 @@ def add(app, c):
         """The list, one row for each thing, with what each dish needs of it: [dict(ids, ingredient, text, needs, grams)]"""
         out = {}
         for x in kitchen.shopping():
-            row = out.setdefault(x['ingredient'] or x['text'].lower(), dict(ids=[], ingredient=x['ingredient'], text=x['text'], needs=[], grams=0))
+            row = out.setdefault(x['ingredient'] or x['text'].lower(), dict(ids=[], ingredient=x['ingredient'], text=x['text'], needs=[], grams=0, typed=''))
             row['ids'].append(x['id'])
             if not x['recipe']:
+                row['typed'] = x['amount']
                 continue
             weight = grams(k, x['ingredient'], x['amount']) if x['ingredient'] and x['amount'] else None
             row['needs'].append((x['amount'], x['recipe'], k.titles.get(x['recipe'], '')))
@@ -45,24 +47,23 @@ def add(app, c):
     @app.post('/shopping')
     def want(name: str = Form(''), ingredient: list[str] = Form([]), back: str = Form('/shopping')):
         """By name (anything, also "washing-up liquid"), or by id"""
-        wanted = [(i, k.names[i]) for i in ingredient if i in k.names]
-        for n in [n.strip() for n in re.split(r'[,\n]', name) if n.strip()][:MOST]:
+        wanted = [(i, k.names[i], '') for i in ingredient if i in k.names]
+        for n in pieces(name)[:MOST]:
             i = c.by_name(n)
-            wanted.append((i, k.names[i] if i else n[:80]))
-        new = [text for i, text in wanted if kitchen.want(i, text)]
+            wanted.append((i, k.names[i] if i else n[:80], n[:80] if i and re.search(r'\d', n) else ''))
+        new = [text for i, text, amount in wanted if kitchen.want(i, text, amount=amount)]
         return c.go(back, listed(new) if new else 'Already on the list' if wanted else '')
 
     def add_missing(recipe, factor):
         """What the page of the recipe calls missing goes on the list, with the amount"""
-        stock, new = kitchen.stock(), []
+        stock, needed = kitchen.stock(), {}
         home = finder.home(stock)
         for line in finder.lines[recipe]:
             if not line.sure or not line.options or {'water', 'ice'} & set(line.options) or finder.at_home(line.options, home) or finder.maybe(line.options, stock):
                 continue                                                   # "maybe" is on the page of the recipe: you have lemon, no lemon juice
             i = line.options[0]
-            if kitchen.want(i, k.names[i], recipe, scale(line.text, factor)[:120]):
-                new.append(k.names[i])
-        return new
+            needed.setdefault(i, (k.names[i], []))[1].append(scale(line.text, factor)[:120])      # sugar for the dough and sugar for the glaze
+        return kitchen.want_for(recipe, needed)
 
     def known(recipe, factor):
         if recipe not in finder.info or not 0 < factor <= 20:
@@ -83,12 +84,15 @@ def add(app, c):
             return c.go('/shopping', 'Tick something first')
         batch, stock = None, kitchen.stock()
         for i in dict.fromkeys(x['ingredient'] for x in some if x['ingredient'] and not only_remove):
-            batch = kitchen.put(i, 'have', stock[i].place if i in stock else place_of(k, i), batch=batch)
+            old = stock.get(i)                                             # the old pack is still there: its date counts until it is gone
+            batch = kitchen.put(i, 'have', old.place if old else place_of(k, i), old and old.date, old and old.date_kind, batch)
         kitchen.buy([x['id'] for x in some], batch)
         inside = list(dict.fromkeys(k.names[x['ingredient']] for x in some if x['ingredient'] and not only_remove))
+        fresh = [k.names[i] for i in dict.fromkeys(x['ingredient'] for x in some if x['ingredient'] and not only_remove) if k.group[i] in ('meat', 'fish')]
         off = [x['text'] for x in some if only_remove or not x['ingredient']]
         said = [f"In your kitchen: {short(inside)}"] if inside else []
         said += [f"Off the list: {short(off)}"] if off else []
+        said += [f'Tell your kitchen the date on the {fresh[0]}, then we remind you: "{fresh[0]} until 29-12"'] if fresh else []
         return c.go('/shopping', '. '.join(said), batch)
 
     # ---- the plan
@@ -100,8 +104,8 @@ def add(app, c):
 
     @app.post('/plan/drop')
     def drop(recipe: str = Form(...)):
-        kitchen.drop_plan(recipe)
-        return c.go('/shopping', 'Out of your plan')
+        off = kitchen.drop_plan(recipe, shopping=True)
+        return c.go('/shopping', 'Out of your plan' + (f', and {off} thing{"s" if off > 1 else ""} off the list' if off else ''))
 
     @app.post('/plan/shop')
     def shop():

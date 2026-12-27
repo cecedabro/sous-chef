@@ -21,6 +21,7 @@ REFERENCES = {'label': 'the EU food label (one number for all adults)', 'men': '
 NOT_AS_SUCH = {'spice', 'herb', 'baking and sweet', 'drink and liquid', 'oil and fat', 'stock and soup', 'sauce and condiment'}       # nobody eats 100 g of these
 EATEN_COOKED = {'plant protein and pulse', 'grain, pasta and bread'}
 HEAVY = {'meat', 'fish', 'plant protein and pulse', 'grain, pasta and bread', 'potato', 'sweet-potato', 'coconut-milk', 'cream', 'cheese'}      # without these a total says nothing
+RICH = {'flour', 'sugar', 'butter'}                     # the same, when the recipe names an amount that we cannot weigh
 NO_GOAL = {'energy-kcal', 'energy-kj', 'energy', 'carbohydrate', 'fat', 'water'}      # a range or a means, not something to get more of
 SALT = {'iodine'}                                       # comes mostly from salt, and "salt to taste" has no amount: we would always say too little
 WHOLE_DAY = 60                                          # percent of a day's energy. With less, breakfast and lunch are not logged
@@ -42,7 +43,7 @@ def reference(kitchen):
 def of_recipe(k, lines):
     """lines: [(Line, Weight or None)] -> (nutrients of the whole dish, how many lines counted, how many lines, names of the heavy things that are not in it)"""
     known = [(l.options[0], w.grams, amounts.state_of(l.text)) for l, w in lines if l.sure and w and k.nutrition(l.options[0])]
-    heavy = [k.names[l.options[0]] for l, w in lines if l.options and not (l.sure and w and k.nutrition(l.options[0])) and (k.group[l.options[0]] in HEAVY or set(k.family(l.options[0])) & HEAVY)]
+    heavy = [k.names[l.options[0]] for l, w in lines if l.options and not (l.sure and w and k.nutrition(l.options[0])) and (k.group[l.options[0]] in HEAVY or set(k.family(l.options[0])) & HEAVY or set(k.family(l.options[0])) & RICH and re.search(r'\d', l.text))]
     heavy += [re.sub(r'^[\d\W]+|\(.*', '', l.text)[:40].strip() for l, w in lines if not l.options and (said := amounts.said_weight(l.text)) and (said is amounts.UNSURE or said.grams >= 100)]
     return amounts.nutrition(k, known), len(known), len(lines), list(dict.fromkeys(heavy))
 

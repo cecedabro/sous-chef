@@ -18,34 +18,54 @@ def nice(x):
     return f'{whole or ""}{sign}' or f'{x:.2g}'
 
 
+UNIT = r'(?:g|kg|ml|cl|dl|l|grams?|fl\.? oz|fluid ounces?|ounces?|oz|pounds?|lbs?|cups?|tablespoons?|tbsp|teaspoons?|tsp|lit(?:re|er)s?|pints?|quarts?|sticks?)'
+BEFORE = r"""(\s*(?:(?:about|ca\.?|c\.a\.|approximately|circa|ongeveer|ruim|minimaal|maximaal|minstens|at\ least|up\ to|±|~)\s*)?
+              (?:(?:the\s+)?(?:(?:grated|finely grated)\s+)?(?:juice|zest|sap|rasp)(?:\s+(?:and|en|\+|&)\s+(?:juice|zest|sap|rasp))?\s+(?:of|van)\s+(?:about\s+)?)?)"""
+BETWEEN = r'\s*(?:-|–|to|or|à|á|a|tot|of)\s*'
+EITHER = re.compile(rf'(\(\s*(?:about |~)?|/|\bor\s|\bplus\s|\+\s?|\band\s|(?<=lb)\s|(?<=pound)\s|(?<=pounds)\s)(\s*)(?P<much>{NUMBER}(?:\s*(?:-|–|to)\s*{NUMBER})?)(?=\s*-?\s*{UNIT}\b)', re.I)
+PER_PIECE = re.compile(r'(?i)\b(?:each|per|every|apiece|at a time|elke?|ieder|balls?|patties|portions of|pieces of|balletjes)\b')          # says how much for one, and one stays one
+
+
+def _grow(text, factor):
+    """Every number in this piece of text, times the factor: '250–375' -> '500–750'"""
+    return re.sub(NUMBER, lambda m: nice(number(m) * factor), text)
+
+
 def scale(text, factor):
     """Only the amounts change, never the words. A range keeps both ends. "2 (400 g) cans" stays 400 g for each can."""
     if factor == 1:
         return text
     text = COUNTED.sub(lambda m: m[1] + NUMBERS[m[2].lower()], tidy(text))
-    m = re.match(r'(\s*(?:about |ca\.? |approximately |circa |ongeveer |ruim |± ?)?)' + r'(?P<first>' + NUMBER + r')(?:(?P<to>\s*(?:-|–|to|or|à|á|a|tot|of)\s*)(?P<last>' + NUMBER + r'))?', text, re.I)
+    text = re.sub(rf'(?i)^(\s*[\d½]+ (?:of|à|tot) )({"|".join(NUMBERS)})\b', lambda m: m[1] + NUMBERS[m[2].lower()], text)      # "1 of twee teentjes"
+    m = re.match(rf'{BEFORE}(?P<much>{NUMBER}(?:{BETWEEN}{NUMBER})?)', text, re.I | re.X)
     if not m:
         return text
-    grow = lambda part: nice(number(re.fullmatch(NUMBER, part)) * factor)
-    out = m[1] + grow(m['first']) + (m['to'] + grow(m['last']) if m['last'] else '')
-    rest = text[m.end():]
+    out, rest = m[1] + _grow(m['much'], factor), text[m.end():]
     if re.match(r'\s*-?\s*(?:inch|cm\b|")', rest):                               # a 1-inch piece of ginger
         return text
     if re.match(r'\s*-?\s*\(', rest):                                      # "2 (400 g) cans": the size of one can
         return out + rest
-    either = re.compile(r'(\(|/|\bor\s|\bplus\s|\+\s?|\band\s|(?<=lb)\s|(?<=pound)\s|(?<=pounds)\s)(\s*)(' + NUMBER + r')(\s*-?\s*(?:g|kg|ml|cl|dl|l|grams?|ounces?|oz|pounds?|lbs?|cups?|tablespoons?|tbsp|teaspoons?|tsp)\b)', re.I)
-    return out + either.sub(lambda e: e[1] + e[2] + grow(e[3]) + e[e.lastindex], rest)          # "4 cups (500 g) flour": both
+    return out + EITHER.sub(lambda e: e[1] + e[2] + _grow(e['much'], factor), rest)          # "4 cups (500 g) flour": both
+
+
+def _clause(text, at):
+    """The part of the sentence around this place, up to the nearest comma or full stop"""
+    ends = [m.start() for m in re.finditer(r'[.;,:](?=\s|$)', text)]
+    return text[max([e for e in ends if e < at], default=0):min([e for e in ends if e >= at], default=len(text))]
 
 
 def scale_step(text, factor, things=()):
     """In the steps the original stays, with the new amount behind it: "add 1 cup [2 cup] of the milk", "beat the 8 eggs [4]".
 
-    Only amounts with a unit, or a number right before a thing of this dish. Never times or temperatures.
+    Only amounts with a unit, or a number right before a thing of this dish. Never times or temperatures, and never what
+    is for one piece: "1 tsp filling on each wedge" is still 1 tsp.
     """
     if factor == 1:
         return text
-    unit = r'(\s*-?\s*)(g|kg|ml|cl|dl|l|grams?|ounces?|oz|pounds?|lbs?|cups?|tablespoons?|tbsp|teaspoons?|tsp|litres?|liters?|pints?|quarts?|el|tl|eetlepels?|theelepels?)\b(?!\s*(?:pan|pot|dish|tin|ramekin|ladle|measure|baking|each))'
+    unit = r'(?P<unit>g|kg|ml|cl|dl|l|grams?|ounces?|oz|pounds?|lbs?|cups?|tablespoons?|tbsp|teaspoons?|tsp|litres?|liters?|pints?|quarts?|el|tl|eetlepels?|theelepels?)\b(?!\s*(?:pan|pot|dish|tin|ramekin|ladle|measure|baking|each))'
+    grown = lambda m, new: m[0] if PER_PIECE.search(_clause(m.string, m.start())) else f'{m[0]} [{new}]'
     names = '|'.join(re.escape(t) for t in sorted(things, key=len, reverse=True))
     if names:
-        text = re.sub(rf'(?i)(?<![\d./–-])(?<!of the )\b(\d{{1,2}})( (?:large |medium |small )?(?:{names})(?:e?s|en)?)\b(?! each)', lambda m: f'{m[0]} [{nice(int(m[1]) * factor)}]', text)
-    return re.sub(r'(?<![\d./½¼¾⅓⅔⅛])' + NUMBER + unit, lambda m: f'{m[0]} [{nice(number(m) * factor)} {m[m.lastindex]}]', text)
+        text = re.sub(rf'(?i)(?<![\d./–-])(?<!of the )\b(\d{{1,2}})( (?:large |medium |small )?(?:{names})(?:e?s|en)?)\b(?! each)', lambda m: grown(m, nice(int(m[1]) * factor)), text)
+    much = rf'(?<![\d./½¼¾⅓⅔⅛\[])(?P<much>{NUMBER}(?:{BETWEEN}{NUMBER})?)\s*-?\s*{unit}'
+    return re.sub(much, lambda m: grown(m, f"{_grow(m['much'], factor)} {m['unit']}"), text)

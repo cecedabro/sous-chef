@@ -3,7 +3,7 @@
 {% block main %}
 <h1>Your kitchen</h1>
 {% if not stock %}<p>Tell me what you have at home. Then you get three dinners every day, with the reason, and one thing to learn.</p>{% endif %}
-<form class="row" method="post" action="/stock"><div class="grow"><input name="name" data-suggest autocomplete="off" aria-label="Add food" value="{{ again }}" placeholder="zalm tot 29-12, eggs"></div><button class="main">Add</button></form>
+<form class="row" method="post" action="/stock"><div class="grow"><textarea name="name" rows="1" data-suggest autocomplete="off" aria-label="Add food" placeholder="zalm tot 29-12, eggs">{{ again }}</textarea></div><button class="main">Add</button></form>
 {% if meant %}<div class="chips" role="group" aria-label="Did you mean">{% for w, g in meant.items() %}<form method="post" action="/stock"><input type="hidden" name="name" value="{{ g }}"><input type="hidden" name="rest" value="{{ meant|reject('equalto', w)|join(', ') }}"><button class="chip" title="{{ w }}">+ {{ g }}</button></form>{% endfor %}</div>{% endif %}
 
 {% if not stock %}

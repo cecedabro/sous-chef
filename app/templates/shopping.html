@@ -6,12 +6,12 @@
 <form method="post" action="/plan/shop" style="margin-top:12px"><button class="main">Put everything that is missing on the list</button></form>
 {% else %}<p class="soft">Nothing planned yet. Open a dish and press "Plan this dish", a few for the week. Then one button here makes the shopping list.</p>{% endif %}
 <h2>Shopping list</h2>
-<form class="row" method="post" action="/shopping"><div class="grow"><input name="name" data-suggest autocomplete="off" aria-label="What to buy" placeholder="eggs, prei, soap"></div><button class="main">Add</button></form>
+<form class="row" method="post" action="/shopping"><div class="grow"><textarea name="name" rows="1" data-suggest autocomplete="off" aria-label="What to buy" placeholder="eggs, prei, soap"></textarea></div><button class="main">Add</button></form>
 {% if low %}<form class="row" method="post" action="/shopping" style="margin-top:10px"><span class="soft">Running low at home: {% for i in low %}{{ names[i] }}{{ ', ' if not loop.last }}<input type="hidden" name="ingredient" value="{{ i }}">{% endfor %}</span><button>Add these</button></form>{% endif %}
 {% if shelves %}
 <form method="post" action="/shopping/bought">
 {% for shelf, items in shelves %}<h3>{{ shelf }}</h3><ul class="lines">
-{% for x in items %}<li><label class="row" style="flex:1;flex-wrap:nowrap"><input type="checkbox" name="item" value="{{ x.ids|join(',') }}">{% if x.ingredient %}<span style="width:44px;flex:none">{{ pic(x.ingredient) }}</span>{% endif %}<span><b>{{ x.text }}</b>{% if x.grams and x.needs|length > 1 %} <span class="soft">about {{ x.grams|number }} g together</span>{% endif %}{% for amount, r, title in x.needs %}<br><span class="soft">{{ amount|metric }} · {{ title }}</span>{% endfor %}</span></label></li>{% endfor %}
+{% for x in items %}<li><label class="row" style="flex:1;flex-wrap:nowrap"><input type="checkbox" name="item" value="{{ x.ids|join(',') }}">{% if x.ingredient %}<span style="width:44px;flex:none">{{ pic(x.ingredient) }}</span>{% endif %}<span><b>{{ x.text }}</b>{% if x.typed %} <span class="soft">{{ x.typed }}</span>{% endif %}{% if x.grams and x.needs|length > 1 %} <span class="soft">about {{ x.grams|number }} g together</span>{% endif %}{% for amount, r, title in x.needs %}<br><span class="soft">{{ amount|metric }} · {{ title }}</span>{% endfor %}</span></label></li>{% endfor %}
 </ul>{% endfor %}
 <p class="row"><button class="main">Bought: put in my kitchen</button><button name="only_remove" value="1">Take off the list</button></p>
 </form>
