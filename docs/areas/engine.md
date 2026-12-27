@@ -33,6 +33,7 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 | 9 | **Built:** dishes per cuisine with country and region; 2,159 of 4,267 recipes name one | UX: the map |
 | 2 | Weekly profiles: filled in from body and lifestyle, changed by hand, saved under a name | Sources: the rules |
 | 11 | Share of the week for a recipe | Weekly profiles |
+| D1 | **Built:** when each thing in the kitchen came in, and when you last cooked with it: `Kitchen.dates()` | UX: the kitchen box |
 
 ## Decisions
 
@@ -46,3 +47,4 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 | E6 | 2026-12-27 | Tools are kept as yes or no for each tool. A tool that was never asked is not known, also one that we add later | Proposed |
 | E7 | 2026-12-27 | Tonight follows the standard diet and leaves out dishes that need a tool you said no to. Nothing changes until you fill them in | Proposed |
 | E8 | 2026-12-27 | Congolese and Korean light up two countries; Jewish is counted but has no country | Proposed |
+| E9 | 2026-12-27 | "Added" starts again when a thing was gone, or was bought from the shopping list. "Last used" is a dish you logged since then; eating leftovers does not count | Proposed |
