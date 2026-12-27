@@ -78,8 +78,9 @@ def ask(text, pictures, shape, most=900):
         try:
             q = urllib.request.Request(os.environ['SOUS_CHEF_SEER'], json.dumps(form).encode(), {'Content-Type': 'application/json', 'Authorization': f'Bearer {key()}'})
             with urllib.request.urlopen(q, timeout=WAIT) as r:
-                got = json.loads(json.load(r)['choices'][0]['message']['content'])
-            if set(got) == set(shape):
+                choice = json.load(r)['choices'][0]
+            got = json.loads(choice['message']['content'])
+            if set(got) == set(shape) and choice.get('finish_reason', 'stop') == 'stop':
                 return got
             why = 'an answer in another form'
         except urllib.error.HTTPError as e:
@@ -153,6 +154,13 @@ def paint(folder):
 # ---- steps 4 and 6
 def judge(picture, must):
     """What the model sees in one painting, and what this script makes of it: {'good': bool, 'wrong': [...], ...}. None = no answer"""
+    # First without telling what it should be: with the list in front of it, the model took pearls for pearl onions and garlic for fennel
+    blind = ask("Look closely at this painting. 1. details: the shapes, surfaces, colours and shine that you see. 2. what: what it is, in a few words. 3. real: true when all of it looks like real food "
+                "that somebody could eat, false when something is another thing, a mix of two things, or cannot exist.", [('The painting', picture)], {'details': TEXT, 'what': TEXT, 'real': YES}, 400)
+    fits = blind and ask(f"""Somebody saw a painting and did not know what it should show. They wrote: {json.dumps([blind['details'], blind['what']], ensure_ascii=False)}
+It should show: {json.dumps(must, ensure_ascii=False)}. Did they see that, or clearly another food? "yes", "partly", or "no" for another food. They need not know the right name.""", [], {'fits': one_of('yes', 'partly', 'no')}, 50)
+    if not fits:
+        return None
     a = ask(f"""Look at this painting of food and say only what you really see. Be strict: a mistake is worse than a no.
 1. foods: every food you can see, before you read on.
 2. seen: for each of these things, in this order, whether it is in the painting: {json.dumps(must, ensure_ascii=False)}. "clear" = anybody would see it, "maybe" = something like it, "no" = not there.
@@ -163,9 +171,10 @@ def judge(picture, must):
         return None
     wrong = [f'{"not clear" if s == "maybe" else "missing"}: {m}' for m, s in zip(must, a['seen']) if s != 'clear']
     wrong += [f'strange: {x}' for x in a['strange']] + ['a person or hand'] * a['people'] + ['letters in it'] * a['letters'] + ([f'{a["dishes"]} plates'] if a['dishes'] > 2 else [])
+    wrong += [f'without a hint it looks like: {blind["what"]}'] * (fits['fits'] == 'no') + [f'not real food: {blind["what"]}'] * (not blind['real'])
     # Good = the most important thing is clear, nothing is missing, at most one thing is not clear, and nothing else is wrong
     good = a['seen'][0] == 'clear' and 'no' not in a['seen'] and len(wrong) <= 1 and all(w.startswith('not clear') for w in wrong)
-    return {**a, 'wrong': wrong, 'good': good}
+    return {**a, 'blind': {**blind, **fits}, 'wrong': wrong, 'good': good}
 
 
 def check(folder):

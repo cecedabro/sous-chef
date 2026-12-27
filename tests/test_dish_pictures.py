@@ -19,10 +19,12 @@ GOOD = {'foods': ['stew'], 'seen': ['clear', 'clear'], 'strange': [], 'people': 
 
 class Pretend(BaseHTTPRequestHandler):
     answers, asked = [], []
+    blind, fits = {'details': 'brown', 'what': 'a stew', 'real': True}, {'fits': 'yes'}
     def do_POST(self):
         form = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
-        Pretend.asked.append(form)
-        a = Pretend.answers.pop(0)
+        asks = form['response_format']['json_schema']['schema']['properties']
+        a = Pretend.blind if 'real' in asks else Pretend.fits if 'fits' in asks else Pretend.answers.pop(0)
+        if a not in (Pretend.blind, Pretend.fits): Pretend.asked.append(form)
         self.send_response(a if isinstance(a, int) else 200)
         self.send_header('Retry-After', '0')
         self.end_headers()
@@ -90,6 +92,12 @@ for line in open(sys.argv[2]): Image.new('RGB', (64, 64), 'brown').save(to/(line
                              ({'people': True}, False), ({'letters': True}, False), ({'dishes': 5}, False)):
             Pretend.answers = [{**GOOD, **change}]
             self.assertEqual(d.judge(self.f/'stew/photo-1.jpg', ['stew', 'bowl'])['good'], good, change)
+
+    def test_what_it_sees_without_a_hint_counts(self):
+        for name, value in (('blind', {**Pretend.blind, 'real': False}), ('fits', {'fits': 'no'})):
+            with mock.patch.object(Pretend, name, value):
+                Pretend.answers = [GOOD]
+                self.assertFalse(d.judge(self.f/'stew/photo-1.jpg', ['stew', 'bowl'])['good'], name)
 
     def test_off_stops_and_a_bad_answer_skips(self):
         Pretend.answers = [502, 503, 502]
