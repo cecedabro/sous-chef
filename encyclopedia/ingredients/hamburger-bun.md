@@ -16,9 +16,14 @@ piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Safety
 
+- allergen: may contain egg
 - allergen: contains gluten
+- allergen: may contain lupin
 - allergen: may contain milk
+- allergen: may contain mustard
+- allergen: may contain nut
 - allergen: may contain sesame
+- allergen: may contain soy
 
 ## Goes with
 

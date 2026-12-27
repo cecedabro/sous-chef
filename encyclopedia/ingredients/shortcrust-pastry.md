@@ -13,7 +13,9 @@ Base used for a tart, quiche or pie. [Wikipedia](https://en.wikipedia.org/wiki/S
 
 ## Safety
 
+- allergen: may contain egg
 - allergen: contains gluten
+- allergen: may contain lupin
 - allergen: may contain milk
 
 ## Goes with

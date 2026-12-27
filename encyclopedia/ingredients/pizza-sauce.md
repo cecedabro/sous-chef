@@ -14,6 +14,7 @@ Type of sauce. [Wikidata Q115618436](https://www.wikidata.org/wiki/Q115618436)
 ## Safety
 
 - allergen: may contain celery
+- allergen: may contain gluten
 
 ## Goes with
 

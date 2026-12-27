@@ -1,4 +1,4 @@
-# Our allergen draft next to official sources, the most used ingredients first. Read on 2026-12-27. Checked by AI in the sources, NOT by a person.
+# Our allergen draft next to official sources, the 300 most used ingredients. Read on 2026-12-27. Checked by AI in the sources, NOT by a person.
 # It decides nothing about an allergy: the app never says "free from". The allergens themselves are in data/ingredients.txt (! and ?).
 sources:
   eu-allergens: {at: "Annex II", says: "The 14 that must be on a label, and everything made of them"}
@@ -12,7 +12,13 @@ sources:
 # One food, and that food is not one of the 14 in the law. Say "not on the EU list", never "free from": a packet can still have a warning.
 not_on_the_list: [salt, black-pepper, onion, water, sugar, garlic, olive-oil, tomato, parsley, cinnamon, potato, cumin, carrot, cilantro, paprika, cayenne-pepper, brown-sugar, ginger, rice, bay-leaf, nutmeg, thyme,
   chili-pepper, chicken, lemon, coriander-seed, spring-onion, honey, turmeric, cloves, beef, oregano, baking-soda, basil, ground-beef, mushroom, rosemary, green-bell-pepper, garlic-powder, cornstarch, apple, red-bell-pepper,
-  bell-pepper, chicken-breast, green-chili-pepper, lemon-zest, chile-powder, shallot, leek, corn, cardamom, caster-sugar, dry-yeast, mint, banana, cucumber, ground-ginger, palm-oil, pea, spinach]
+  bell-pepper, chicken-breast, green-chili-pepper, lemon-zest, chile-powder, shallot, leek, corn, cardamom, caster-sugar, dry-yeast, mint, banana, cucumber, ground-ginger, palm-oil, pea, spinach,
+  # 101 to 300
+  red-onion, cornmeal, pork, chile-flakes, yeast, ice, lime, dill, red-chili-pepper, cabbage, orange, rapeseed-oil, bean, allspice, smoked-paprika, coconut, lettuce, white-pepper, eggplant, green-bean, jalapeno, zucchini,
+  chickpea, strawberry, sweet-potato, chives, mixed-fruit, saffron, beef-steak, bean-sprout, orange-juice, habanero, lamb, marjoram, curry-leaf, pumpkin, broccoli, cauliflower, maple-syrup, black-bean, white-onion, long-grain-rice,
+  peach, okra, plantain, sunflower-oil, sparkling-water, avocado, chickpea-flour, cream-of-tartar, lard, mace, mango, orange-zest, pineapple, scotch-bonnet, kidney-bean, onion-powder, caraway, rice-flour, plum-tomato, tea,
+  brown-rice, corn-syrup, sage, sirloin, basmati-rice, coffee, pork-ribs, tarragon, white-bean, cassava, lemongrass, pork-loin, raspberry, veal, beetroot, chicken-wing, ground-pork, vanilla-bean, fenugreek, turnip,
+  pine-nut]      # pine-nut: the law names eight nuts, and this is not one of them. Somebody can still react to it
 
 # It is the allergen, or cannot be made without it
 contains:
@@ -33,6 +39,52 @@ contains:
   ghee: {milk: [eu-allergens]}
   celery: {celery: [eu-allergens, fsa-2014]}
   fish: {fish: [eu-allergens]}
+  # 101 to 300
+  mozzarella: {milk: [eu-allergens, fsa-2014]}
+  buttermilk: {milk: [eu-allergens]}
+  whole-milk: {milk: [eu-allergens]}
+  condensed-milk: {milk: [eu-allergens]}
+  creme-fraiche: {milk: [eu-allergens, fsa-2014]}
+  evaporated-milk: {milk: [eu-allergens]}
+  ricotta: {milk: [eu-allergens, fsa-2014]}
+  feta: {milk: [eu-allergens, fsa-2014]}
+  monterey-jack: {milk: [eu-allergens, fsa-2014]}
+  whipped-cream: {milk: [eu-allergens, fsa-2014]}
+  mascarpone: {milk: [eu-allergens, fsa-2014]}
+  cottage-cheese: {milk: [eu-allergens, fsa-2014]}
+  half-and-half: {milk: [eu-allergens, fsa-2014]}
+  walnut: {nut: [eu-allergens]}
+  almond: {nut: [eu-allergens]}
+  pecan: {nut: [eu-allergens]}
+  cashew: {nut: [eu-allergens]}
+  hazelnut: {nut: [eu-allergens]}
+  pistachio: {nut: [eu-allergens]}
+  almond-flour: {nut: [eu-allergens]}
+  peanut: {peanut: [eu-allergens]}
+  peanut-butter: {peanut: [eu-allergens]}
+  dijon-mustard: {mustard: [eu-allergens, fsa-2014]}
+  mustard-seed: {mustard: [eu-allergens, fsa-2014]}
+  mustard-powder: {mustard: [eu-allergens, fsa-2014]}
+  sesame-seed: {sesame: [eu-allergens, fsa-2014]}
+  sesame-oil: {sesame: [eu-allergens, fsa-2014]}
+  salmon: {fish: [eu-allergens]}
+  tuna: {fish: [eu-allergens]}
+  anchovy: {fish: [eu-allergens]}
+  fish-sauce: {fish: [eu-allergens, fsa-2014]}
+  ground-crayfish: {crustacean: [eu-allergens]}
+  crab: {crustacean: [eu-allergens]}
+  tofu: {soy: [eu-allergens, fsa-2014]}
+  hard-boiled-egg: {egg: [eu-allergens]}
+  celeriac: {celery: [eu-allergens, fsa-2014]}
+  rolled-oats: {gluten: [eu-allergens]}
+  semolina: {gluten: [eu-allergens]}
+  whole-wheat-flour: {gluten: [eu-allergens]}
+  self-rising-flour: {gluten: [eu-allergens]}
+  bread-flour: {gluten: [eu-allergens]}
+  flour-tortilla: {gluten: [eu-allergens]}
+  white-bread: {gluten: [eu-allergens, vc-grains]}      # and what bread or pasta may contain: the app adds that by itself
+  baguette: {gluten: [eu-allergens, vc-grains]}
+  spaghetti: {gluten: [eu-allergens, vc-grains]}
 
 # Made in a factory: it differs per brand, so always "check the label". The allergens are what we know of, not all there can be.
 # [] = our own draft, no official source found that says it. It stays as a warning.
@@ -65,3 +117,72 @@ check_the_label:
   powdered-sugar: {}
   tomato-paste: {}
   canned-tomato: {}
+  # 101 to 300. "sauces", "meat products" and "dried fruit" are the words of fsa-2014
+  shrimp: {crustacean: [eu-allergens, fsa-2014], sulphite: []}
+  vegetable-stock: {celery: [fsa-2014], gluten: [fsa-2014]}
+  beef-stock: {celery: [fsa-2014], gluten: [fsa-2014]}
+  coconut-milk: {sulphite: []}
+  desiccated-coconut: {sulphite: []}
+  red-wine: {sulphite: [fsa-2014]}
+  wine: {sulphite: [fsa-2014]}
+  sherry: {sulphite: [fsa-2014]}
+  beer: {gluten: [eu-allergens], sulphite: [fsa-2014]}                 # made of barley or wheat
+  currant: {sulphite: [fsa-2014]}
+  date: {sulphite: [fsa-2014]}
+  chocolate: {milk: [], soy: [], nut: [], peanut: [], gluten: []}
+  chocolate-chips: {milk: [], soy: []}
+  dark-chocolate: {milk: [], soy: []}
+  ice-cream: {milk: [eu-allergens], nut: [fsa-2014], soy: [fsa-2014], peanut: [fsa-2014], egg: [], gluten: []}      # peanut: "desserts"
+  mixed-nuts: {nut: [eu-allergens], peanut: []}
+  peanut-oil: {peanut: [eu-allergens, fsa-2014]}
+  cooking-spray: {soy: [eu-allergens]}
+  tomato-sauce: {celery: [], gluten: [fsa-2014]}
+  barbecue-sauce: {gluten: [fsa-2014], mustard: [fsa-2014], soy: [fsa-2014], celery: [], fish: []}
+  chili-sauce: {gluten: [fsa-2014], soy: [fsa-2014], fish: [], sulphite: []}
+  gravy: {gluten: [fsa-2014], milk: [fsa-2014], soy: [fsa-2014], celery: []}
+  sweet-soy-sauce: {soy: [vc-soy, eu-allergens], gluten: []}
+  light-soy-sauce: {soy: [vc-soy, eu-allergens], gluten: []}
+  shrimp-paste: {crustacean: [eu-allergens, fsa-2014], fish: []}
+  sambal: {crustacean: [], fish: []}
+  sausage: {gluten: [fsa-2014], egg: [fsa-2014], mustard: [fsa-2014], celery: [fsa-2014], soy: [fsa-2014], sulphite: [fsa-2014], milk: []}
+  raw-meat: {gluten: [fsa-2014], egg: [fsa-2014], mustard: [fsa-2014], celery: [fsa-2014], soy: [fsa-2014], sulphite: [fsa-2014], milk: []}      # also seasoned strips of meat
+  shortcrust-pastry: {gluten: [eu-allergens, fsa-2014], egg: [fsa-2014], lupin: [fsa-2014], milk: [fsa-2014]}      # egg and milk: "brushed or glazed with"
+  puff-pastry: {gluten: [eu-allergens, fsa-2014], egg: [fsa-2014], lupin: [fsa-2014], milk: [fsa-2014]}
+  hamburger-bun: {gluten: [eu-allergens, vc-grains], sesame: [fsa-2014], nut: [fsa-2014], mustard: [fsa-2014], lupin: [fsa-2014], milk: [], egg: [], soy: []}
+  cracker: {gluten: [eu-allergens], nut: [fsa-2014], milk: [], sesame: []}
+  mixed-vegetables: {celery: []}                                       # celery is a vegetable, so it can be one of them
+  pickle: {mustard: [], sulphite: [fsa-2014]}                          # "vegetables"
+  balsamic-vinegar: {sulphite: []}
+  white-wine-vinegar: {sulphite: []}
+  molasses: {sulphite: []}
+  gelatin: {sulphite: []}
+  marshmallow: {egg: []}
+  seasoned-salt: {celery: []}
+  barbecue-rub: {mustard: [], celery: []}
+  garam-masala: {mustard: [], celery: []}
+  berbere: {mustard: [], celery: [], gluten: []}
+  lemon-pepper: {mustard: [], celery: [], gluten: []}
+  asafoetida: {gluten: []}
+  # No allergen that we know of, but from a factory or mixed
+  ham: {}                                                              # see bacon
+  mixed-minced-meat: {}
+  marinara-sauce: {}                                                   # and what tomato sauce may contain: the app adds that by itself
+  hot-sauce: {}
+  tabasco: {}
+  tomato-puree: {}
+  chili-powder: {}
+  mixed-herbs: {}
+  italian-seasoning: {}
+  ginger-paste: {}
+  cocoa-powder: {}
+  vanilla-sugar: {}
+  jam: {}
+  food-coloring: {}
+  capers: {}
+  olive: {}
+  black-olive: {}
+  white-vinegar: {}
+  rice-vinegar: {}
+  rum: {}
+  brandy: {}
+  vodka: {}                                                            # Annex II leaves out spirits made of grain
