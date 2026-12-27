@@ -159,10 +159,10 @@ It must fit OUR recipe, which gives: {json.dumps(ours, ensure_ascii=False)}. Eve
 1. not_ours: every food in the description that our recipe does not have, or has in another form (chunks of meat where we use minced meat). What the recipe says to serve with it is ours.
 2. forgotten: foods of our recipe that anybody would see in the finished dish and that the description does not name. Not what melts or dissolves, such as salt, oil, garlic or spices.
 3. finished: does our recipe end with a dish or a sauce that is ready to eat, and does the description show that? false for a dough, or when it shows something that our recipe only is a part of.
-4. looks: the description again, three or four sentences, without not_ours and with forgotten. OUR RECIPE says WHICH foods, THE PHOTO says HOW they are served: keep the shape and number of pieces, and what lies next to, on or under what. Only the food: the plate or pan is chosen in 7. A food that is cut or shaped is described by its shape first, "straight rectangular bars with a golden crumb crust, white inside", never by the name of the animal alone, or a painter paints the whole animal. Say how thick, smooth, coarse or runny things are, as our recipe makes them. Every food by its plain name and shape. No name of the dish, no table, no background, no camera words, and do not say what is absent.
+4. looks: the description again, three or four sentences, without not_ours and with forgotten. OUR RECIPE says WHICH foods, THE PHOTO says HOW they are served: keep the shape and number of pieces, and what lies next to, on or under what. Only the food as it comes to the table: no packaging, plastic, price labels or cutlery, also when the photo has them. The plate or pan is chosen in 7. A food that is cut or shaped is described by its shape first, "straight rectangular bars with a golden crumb crust, white inside", never by the name of the animal alone, or a painter paints the whole animal. Say how thick, smooth, coarse or runny things are, as our recipe makes them. Every food by its plain name and shape. No name of the dish, no table, no background, no camera words, and do not say what is absent.
 5. must: three to five things that must be visible, the most important first. ONE food each, with its shape or surface, such as "short pasta tubes" or "smooth white dome". Never two foods in one line, no plates.
-6. served: in one sentence what lies where in the photo. Only our foods, not the plate or pan.
-7. ware: what it is served in or on. Choose what the photo shows, or else what fits this dish best. Never nothing: food does not lie on a table.
+6. served: in one sentence what lies where in the photo. Only our foods, not the plate, pan or packaging.
+7. ware: what it is served in or on. Choose what fits this dish best, as in a good restaurant. The photo only helps: a sauce on a bare plate still goes in a small bowl. Never nothing: food does not lie on a table.
 {chr(10).join(f"{name}: {w['for']}" for name, w in ware.items())}""",
                     [('The photo', dish/a['photo'])], {'not_ours': some(TEXT), 'forgotten': some(TEXT), 'finished': YES, 'looks': TEXT, 'must': some(TEXT, 3, 5), 'served': TEXT, 'ware': one_of(*ware)})
             if b is None:
@@ -195,16 +195,16 @@ def compare(picture, photo, a):
     ware = servings()[a['ware']]['words'] if a.get('ware') else 'one plate, bowl or pan'
     c = ask(f"""Left a real photo of a dish, right a painting of the same dish. Compare only the FORM. Forget style, light, colours of plates, background, garnish and amounts.
 The painting follows our own recipe, so these may differ: {json.dumps(a.get('not_ours', []) + a.get('forgotten', []), ensure_ascii=False)}. It should be served like this: {json.dumps(a.get('served', ''), ensure_ascii=False)}
+Two cooks never make it exactly the same. Neater, rounder, higher, another number of pieces, a bit more spread out: that is "same".
 1. photo_form and painting_form: the shape of the main food in each, and how it lies: next to, on or under the rest.
-2. shape: does the main food have the same shape? A closed roll and an open pastry: "no". Straight bars and whole fish: "no".
-3. served: do the parts lie in the same way? Rice next to the sauce and rice under the sauce: "no".
-4. pan: the photo does not matter here. The painting must show: {json.dumps(ware, ensure_ascii=False)}. Does it, is there only one, is it painted as it exists, and is all the food in or on it?""", [('The photo', photo), ('The painting', picture)],
-            {'photo_form': TEXT, 'painting_form': TEXT, 'shape': one_of('yes', 'partly', 'no'), 'served': one_of('yes', 'partly', 'no'), 'pan': one_of('yes', 'partly', 'no')}, 500)
+2. shape: "same", "a little different", or "another thing": somebody would think that it is another dish, such as an open pastry for a closed roll, or whole fish for straight bars.
+3. served: "same", "a little different", or "another thing": such as sauce over all of the rice where the photo has them side by side.
+4. pan: the photo does not matter here. The painting must show: {json.dumps(ware, ensure_ascii=False)}. "same" when it does, "another thing" when it is something else, there is none, or it cannot exist.""", [('The photo', photo), ('The painting', picture)],
+            {'photo_form': TEXT, 'painting_form': TEXT, **{x: one_of('same', 'a little different', 'another thing') for x in ('shape', 'served', 'pan')}}, 500)
     if c is None:
         return None
     named = {'shape': 'the shape', 'served': 'how it is served', 'pan': 'the pan or plate'}
-    # Something in between only counts as "not clear"
-    return [f'{"not good" if c[x] == "no" else "not clear"}: {name}: {c["painting_form"]}' for x, name in named.items() if c[x] != 'yes']
+    return [f'not good: {name}: {c["painting_form"]}' for x, name in named.items() if c[x] == 'another thing']      # a little different is fine
 
 
 def judge(picture, must, photo=None, look=None):
@@ -226,15 +226,19 @@ It should show: {json.dumps(must, ensure_ascii=False)}. Did they see that, or cl
         return None
     wrong = [f'{"not clear" if s == "maybe" else "missing"}: {m}' for m, s in zip(must, a['seen']) if s != 'clear']
     wrong += [f'strange: {x}' for x in a['strange']] + ['a person or hand'] * a['people'] + ['letters in it'] * a['letters'] + ([f'{a["dishes"]} plates'] if a['dishes'] > 2 else [])
-    wrong += [f'without a hint it looks like: {blind["what"]}'] * (fits['fits'] != 'yes') + [f'not real food: {blind["what"]}'] * (not blind['real'])
+    wrong += [f'{"not clear, " if fits["fits"] == "partly" else ""}without a hint it looks like: {blind["what"]}'] * (fits['fits'] != 'yes') + [f'not real food: {blind["what"]}'] * (not blind['real'])
     wrong += [f'a pan with {a["handles"]} long handles'] * (a['handles'] > 1)
-    if photo and not (len(wrong) > 1 or 'no' in a['seen']):      # already wrong: no need to look at the photo too
+    # Good = the most important thing is clear, and at most two points off: one for what is not clear, two for one other food that is missing (a chopped pepper in a sauce).
+    # Everything else is wrong at once
+    def points():
+        return sum(1 if w.startswith('not clear') else 2 if w.startswith('missing') else 9 for w in wrong)
+    good = a['seen'][0] == 'clear' and points() <= 2
+    if photo and good:                                           # already wrong: no need to look at the photo too
         form = compare(picture, photo, look)
         if form is None:
             return None
         wrong += form
-    # Good = the most important thing is clear, nothing is missing, at most one thing is not clear, and nothing else is wrong
-    good = a['seen'][0] == 'clear' and 'no' not in a['seen'] and len(wrong) <= 1 and all(w.startswith('not clear') for w in wrong)
+        good = not form
     return {**a, 'blind': {**blind, **fits}, 'wrong': wrong, 'good': good}
 
 

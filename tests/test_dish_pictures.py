@@ -22,7 +22,7 @@ class Pretend(BaseHTTPRequestHandler):
     blind, fits = {'details': 'brown', 'what': 'a stew', 'real': True}, {'fits': 'yes'}
     made = {'made': 'a stew', 'visible': ['stew']}
     ours = {'not_ours': [], 'forgotten': [], 'finished': True, 'looks': 'A brown stew in a bowl.', 'must': ['stew', 'bowl'], 'served': 'in the middle', 'ware': 'soup-bowl'}
-    form = {'photo_form': 'a stew', 'painting_form': 'a stew', 'shape': 'yes', 'served': 'yes', 'pan': 'yes'}
+    form = {'photo_form': 'a stew', 'painting_form': 'a stew', 'shape': 'same', 'served': 'same', 'pan': 'same'}
     def do_POST(self):
         form = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
         asks = form['response_format']['json_schema']['schema']['properties']
@@ -103,14 +103,21 @@ for line in open(sys.argv[2]): Image.new('RGB', (64, 64), 'brown').save(to/(line
             self.assertEqual(d.judge(self.f/'stew/photo-1.jpg', ['stew', 'bowl'])['good'], good, change)
 
     def test_what_it_sees_without_a_hint_counts(self):
-        for name, value in (('blind', {**Pretend.blind, 'real': False}), ('fits', {'fits': 'partly'})):
+        for name, value in (('blind', {**Pretend.blind, 'real': False}), ('fits', {'fits': 'no'})):
             with mock.patch.object(Pretend, name, value):
                 Pretend.answers = [GOOD]
                 self.assertFalse(d.judge(self.f/'stew/photo-1.jpg', ['stew', 'bowl'])['good'], name)
 
+    def test_a_little_off_is_fine_and_more_is_not(self):
+        photo, must = self.f/'stew/photo-1.jpg', ['stew', 'carrot', 'pepper']
+        for seen, fits, good in ((['clear', 'clear', 'no'], 'yes', True), (['clear', 'no', 'no'], 'yes', False), (['clear', 'clear', 'no'], 'partly', False),
+                                 (['clear', 'maybe', 'clear'], 'partly', True), (['no', 'clear', 'clear'], 'yes', False)):
+            with mock.patch.object(d, 'ask', side_effect=[{'details': 'x', 'what': 'a stew', 'real': True}, {'fits': fits}, {**GOOD, 'seen': seen}]):
+                self.assertEqual(d.judge(photo, must)['good'], good, (seen, fits))
+
     def test_the_form_comes_from_the_photo(self):
         photo = self.f/'stew/photo-1.jpg'
-        for change, good in (({}, True), ({'shape': 'no'}, False), ({'served': 'no'}, False), ({'pan': 'no'}, False), ({'served': 'partly'}, True), ({'served': 'partly', 'shape': 'partly'}, False)):
+        for change, good in (({}, True), ({'shape': 'another thing'}, False), ({'served': 'another thing'}, False), ({'pan': 'another thing'}, False), ({'served': 'a little different', 'shape': 'a little different'}, True)):
             with mock.patch.object(Pretend, 'form', {**Pretend.form, **change}):
                 Pretend.answers = [GOOD]
                 self.assertEqual(d.judge(photo, ['stew', 'bowl'], photo, {})['good'], good, change)
