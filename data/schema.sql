@@ -107,6 +107,14 @@ CREATE TABLE recipe_tool (
   sentence TEXT NOT NULL,                   -- the words of the recipe
   PRIMARY KEY (recipe_id, tool), CHECK ((need = 'one of') = (one_of IS NOT NULL)));
 
+-- The pans, trays and dishes of a size or kind that not every dish needs, see engine/vessels.yaml. No filter uses them.
+CREATE TABLE recipe_vessel (
+  recipe_id TEXT NOT NULL REFERENCES recipe(id), vessel TEXT NOT NULL,
+  need TEXT NOT NULL CHECK (need IN ('needed','one of','optional')), one_of INTEGER,
+  place TEXT NOT NULL CHECK (place IN ('equipment','step')),
+  sentence TEXT NOT NULL,                   -- the words of the recipe
+  PRIMARY KEY (recipe_id, vessel), CHECK ((need = 'one of') = (one_of IS NOT NULL)));
+
 -- What is in one serving, counted before cooking by engine/portion.py. One row for every recipe; `why` says why there are no numbers, NULL = there are.
 CREATE TABLE recipe_serving (
   recipe_id TEXT PRIMARY KEY REFERENCES recipe(id),

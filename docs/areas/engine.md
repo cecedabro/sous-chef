@@ -34,7 +34,8 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 | 8 | **Built:** effort in three steps with the reason, and filters for cuisine, what is at home, time, effort, diet and tools | UX: the pages |
 | 9 | **Built:** dishes per cuisine with country and region; 2,159 of 4,267 recipes name one | UX: the map |
 | 2 | Weekly profiles: filled in from body and lifestyle, changed by hand, saved under a name | Sources: the rules |
-| 11 | Share of the week for a recipe | Weekly profiles |
+| 11 | **Built:** share of the day and the week for one serving, `goals.shares`. Energy and protein still next to the EU food label, until there are weekly profiles | UX: the bars |
+| Wave 2: 11, 13 | **Built:** the pans that matter, `k.recipe_vessels`, and "make it yourself", `finder.homemade` | UX: the recipe page |
 | D1 | **Built:** when each thing in the kitchen came in, and when you last cooked with it: `Kitchen.dates()` | UX: the kitchen box |
 | D4–D8 | **Built:** more cuisines, regions and continents; allergies; "I do not like"; own quick picks; own standard for one serving. The state of all points is in [filter-data.md](filter-data.md) | UX: the filter |
 | D2, D3, D9, D20–D22 | **Built:** nutrition in one serving, the filters on it, your sex and year of birth, "also show what we do not know", and fast counts. See [06-engine.md](../06-engine.md) | UX: the filter |
@@ -51,6 +52,14 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 | `kitchen.set_about(sex='women', born=1986, after_menopause=False)` | only what changes; `None` takes it off | `kitchen.about()` → `{'sex': 'women', 'age': 40}` |
 | `filters.count(stock, [wish, ...], **search)` | whole wishes | `[Count(shown=214, unsure=160), ...]` |
 | `filters.notes(hit, wish)` | a dish that is shown | `{'allergies': ('check the label: bacon',)}` |
+
+## What the recipe page can ask
+
+| Name | Input | Example answer |
+|---|---|---|
+| `goals.shares(k.recipe_servings[recipe], k.nutrients, kitchen.about())` | one dish, and you | the bars, the most important first: `[Share(id='protein', name='Protein', amount=18.0, unit='g', day=50, percent_day=36, percent_week=5, limit=False, complete=True, missing=(), first=True, note='', because='the EU food label, one number for all adults', url='https://...'), ...]`. `limit` = no more than this. `first` = show at once. `[]` = no numbers, the reason is in `k.recipe_servings[recipe].why` |
+| `finder.homemade.ways(ingredient, on=recipe)` | an ingredient of the recipe on the page | `[Way(recipe='p/pizza-dough', title='Pizza Dough', makes='pizza-dough', sure='same', because='the recipe is called "Pizza Dough"')]`, the surest first. `nearly` = say `because` with it. `a kind` = chicken stock, when the dish asks for stock. `[]` = no recipe |
+| `k.recipe_vessels.get(recipe)` | | `(Need(tool='large-pot', need='needed', one_of=None, how='named', where='step', sentence='Boil the pasta in a large pot.'),)`; names in `tools.VESSELS[need.tool]['en']`. `()` = none that matters, `None` = not known. The machines are in `k.recipe_tools`, the same shape |
 
 ## Decisions
 
@@ -73,3 +82,6 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 | E15 | 2026-12-27 | A number with a food missing is "at least". Enough for a sure yes on "at least" or a sure no on "at most", never the other way round | Proposed |
 | E16 | 2026-12-27 | A food without a number is named from 25 g in one serving. A line without a weight is named, except seasoning, or when 25 g of it has less than 5% of a day | Proposed |
 | E17 | 2026-12-27 | Your own standard for one serving never hides the dishes that we cannot count: they stay and say so. Ask for a vitamin, and they go | Proposed |
+| E18 | 2026-12-27 | Pans and trays are shown when the recipe asks for a size or kind that matters: large pot, large frying pan, baking tray, oven dish, roasting pan, wire rack, non-stick, cast iron. Changes E2. Never a filter, and nobody is asked if they have one | Proposed |
+| E19 | 2026-12-27 | "Make it yourself" links by name, and says how sure it is. Never to a recipe that needs the thing itself, never in a circle | Proposed |
+| E20 | 2026-12-27 | Energy, protein, fat and carbohydrate are compared with the EU food label until we know your weight and how much you move. All others with EFSA, for your sex and age | Proposed |

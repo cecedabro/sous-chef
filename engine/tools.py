@@ -15,6 +15,8 @@ from .recipe_text import read_recipe
 WORDS = yaml.safe_load((Path(__file__).resolve().parent.parent/'knowledge/tools.yaml').read_text(encoding='utf-8'))
 TOOLS = WORDS['tools']                                      # tool -> its names and words
 WAYS = re.compile(WORDS['ways'], re.I)
+_vessels = yaml.safe_load((Path(__file__).resolve().parent/'vessels.yaml').read_text(encoding='utf-8'))
+VESSELS = _vessels['vessels']                              # the same for pans and trays. Never asked about, and no filter: only to show what a dish needs
 NEEDED, ONE_OF, OPTIONAL = 'needed', 'one of', 'optional'
 CLAUSE = re.compile(r'[,;()]|\bthen\b')
 SENTENCE = re.compile(r'(?<=[.!?])\s+(?=[A-Z0-9(*])|(?<=;)\s+')
@@ -47,12 +49,12 @@ def any_of(some, whole=True):
 
 
 class Reader:
-    """All patterns of one language"""
-    def __init__(self, lang):
-        w = WORDS
-        self.tools = {t: re.compile(any_of(x['words'][lang])) for t, x in TOOLS.items()}
-        self.other = re.compile(any_of(w['not a tool'][lang]))
-        self.actions = [(a['tools'], re.compile(any_of(a[lang], whole=False)), re.compile(a['unless']) if a.get('unless') else None) for a in w['actions'] if a[lang]]
+    """All patterns of one language, for the tools or for the vessels"""
+    def __init__(self, lang, vessels=False):
+        w, self.vessels = WORDS, vessels
+        self.tools = {t: re.compile(any_of(x['words'][lang])) for t, x in (VESSELS if vessels else TOOLS).items()}
+        self.other = re.compile(any_of(_vessels['not a vessel'][lang] if vessels else w['not a tool'][lang]))
+        self.actions = [(a['tools'], re.compile(any_of(a[lang], whole=False)), re.compile(a['unless']) if a.get('unless') else None) for a in w['actions'] if a[lang] and not vessels]
         self.start = re.compile(rf"^\W*{any_of(w['optional'][lang]['start'])}")
         self.near = re.compile(any_of(w['optional'][lang]['near']))
         self.aside = re.compile(self.near.pattern + r'(?:\W+\w+){0,2}\W*')
@@ -60,7 +62,7 @@ class Reader:
         self.without = re.compile(rf"\b{any_of(w['without'][lang], whole=False)}(?:\w+ ){{0,2}}$")
         self.no_owner = re.compile(r"(?:not|n't) (?:have|own)|instead of|in place of|than|in plaats van")
         self.oder = re.compile(rf"(?:\b|(?<=\W)){OR[lang]}(?:\b|(?=\W))")
-        plain = any_of(w['everyday'][lang]) + r'(?!\s+gril)'              # "stovetop grill pan" is a grill pan
+        plain = any_of([_vessels['everyday']] if vessels else w['everyday'][lang]) + r'(?!\s+gril)'              # "stovetop grill pan" is a grill pan
         self.after = re.compile(rf"^[\s,(]*(?:\w+ )?{OR[lang]} ?(?:[\w-]+[ -]){{0,4}}?{plain}")
         self.trailing = re.compile(rf'[\s,]*{OR[lang]} (?:other|another|some|ander)')
         self.listed = re.compile(rf"^[^.;,]{{0,40}},[^.;,]{{0,40}}, {OR[lang]} (?:\w+ )?(?:(?:on|in|with|by|op|met) )?(?:an? |the |een |de |het )?{plain}")      # "in a microwave, a pressure cooker, or slowly on a stove"
@@ -111,7 +113,7 @@ class Reader:
                 clause = CLAUSE.split(before)[-1] + text[s:e] + CLAUSE.split(after)[0]
                 aside = re.match(r'\s*\(([^)]*)\)|\s*,\s*([^,.;]*)', after)
                 loose = (re.search(r'\b(?:if|when|als) (?:you are |you\'re |je )?$', before) or self.start.search(text) or self.near.search(clause) or aside and self.aside.fullmatch((aside[1] or aside[2] or '').strip()))
-                instead = bool(self.after.search(after) or self.listed.search(after) or self.before.search(before))
+                instead = not (self.vessels and len(chain) > 1) and bool(self.after.search(after) or self.listed.search(after) or self.before.search(before))      # the "pan" of "or a roasting pan" is no plain pan
                 if self.way.search(text) and earlier and tool not in earlier:
                     out.append(Mention(tool, ONE_OF, (*earlier, tool)))
                 elif loose or instead or self.way.search(text) and tool not in earlier:
@@ -129,6 +131,7 @@ class Reader:
 
 
 READERS = {lang: Reader(lang) for lang in ('en', 'nl')}
+VESSEL_READERS = {lang: Reader(lang, vessels=True) for lang in ('en', 'nl')}
 
 
 def equipment(text):
@@ -155,6 +158,15 @@ def of_recipe(text, language='en'):
     if len(ways) > 1:
         two_ways(found, [{t for t, n in read([], [s for h, s in steps if h == way], READERS[language]).items() if n.need != OPTIONAL} for way in ways])
     return sorted(tidy(found), key=lambda n: ((NEEDED, ONE_OF, OPTIONAL).index(n.need), n.one_of or 0, list(TOOLS).index(n.tool)))
+
+
+def vessels_of(text, language='en'):
+    """-> [Need] of the pans and trays that matter, or None when the recipe has no steps we can read. A list that says "large pot" is a need; "a pan" is not in it."""
+    steps = [s for _, s in read_recipe(text)[1]]
+    if not steps:
+        return None
+    found = tidy(read(equipment(text), steps, VESSEL_READERS[language]))
+    return sorted(found, key=lambda n: ((NEEDED, ONE_OF, OPTIONAL).index(n.need), n.one_of or 0, list(VESSELS).index(n.tool)))
 
 
 def two_ways(found, ways):
