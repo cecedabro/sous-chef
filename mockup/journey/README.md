@@ -31,6 +31,12 @@ Not a mock-up: a page with real examples made by other people. Felt and wool, De
 
 ![Style ideas](04-style-ideas/00-all-ideas.png)
 
+## 5. Pictures in the app (night of 27 December 2026)
+
+Each ingredient in three styles: flat, Dutch master and old print. Here are 60 of them [next to each other](05-pictures-in-the-app/index.html). Every picture was looked at by the AI; Cédric has not seen them yet.
+
+![Dutch master](05-pictures-in-the-app/dutch.jpg)
+
 ## Adding a round
 
 1. Copy `mockup/index.html` to `mockup/journey/NN-name/index.html` and write a `shots.json` next to it (see an older round).
