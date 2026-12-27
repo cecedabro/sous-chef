@@ -39,9 +39,18 @@ Each ingredient in three styles: flat, Dutch master and old print. Here are 60 o
 
 ## 6. Feedback on 0.5.0: one look (27 December 2026)
 
-Cédric chose Dutch master as the only look. [Clickable](06-feedback-one-look/index.html): a real fridge, pantry and spice rack, filters, a map, his own week, and a timer that covers nothing. His words and the plan: [feedback of 12:26](../../docs/feedback/2026-12-27-1226.md). **He does not like it.** The UX chat starts again, first with the kitchen.
+Cédric chose Dutch master as the only look. [Clickable](06-feedback-one-look/index.html): a real fridge, pantry and spice rack, filters, a map, his own week, and a timer that covers nothing. His words and the plan: [feedback of 12:26](../../docs/feedback/2026-12-27-1226.md). **He does not like it:** "it didn't feel like a real kitchen, and the rounded crop with glow just doesn't fit the aesthetic."
 
 ![Kitchen](06-feedback-one-look/01-kitchen.png)
+
+## 7. The filter (27 December 2026)
+
+One filter for the kitchen and for Cook, drawn in three ways to choose from: [clickable](07-the-filter/index.html). Tabs with a sheet, a sentence with words you tap, and a row that opens. Every choice says how many things are left. The food pictures are whole now, side by side, so their tables make one shelf. The kitchen itself is the next round. **Cédric:** not seen yet.
+
+![Tabs](07-the-filter/01-tabs.png)
+![Tabs, the sheet](07-the-filter/02-tabs-sheet.png)
+![A sentence](07-the-filter/04-sentence.png)
+![A row that opens](07-the-filter/05-row.png)
 
 ## Adding a round
 

@@ -25,20 +25,35 @@ A new element must be added there. [test_elements.py](../../tests/test_elements.
 - Respect `prefers-reduced-motion`; buttons at least 44 px high.
 - Mock-ups: cheap, one small HTML file per round, saved as [described here](../../mockup/journey/README.md).
 
-## To do, from [the feedback of 12:26](../feedback/2026-12-27-1226.md)
+## The list
 
-Mock-up round 6 was **not good**, said Cédric. Ask him what he missed, and start again with one screen: the kitchen.
+The one place for what this chat still has to do. Numbers in brackets are the points of [the feedback of 12:26](../feedback/2026-12-27-1226.md). A finished line stays, with "done".
 
-| Point | What | Needs first |
+| # | What | State |
 |---|---|---|
-| 5, 6, 7 | A kitchen that looks like a real one, with filters; your own food first | His yes to a mock-up |
-| 2, 3, 4 | Me: goals that fill themselves in, "I must not have" without the long list, no save button | Engine: profiles |
-| 8, 9 | Cook: filters and the map | Engine: tools, effort, numbers for the map |
-| 11 | Recipe: share of your week | Engine: weekly goals |
-| 12, 13 | The timer that covers the Ingredients button; tables that break words on a phone | Nothing |
-| 14 | Smooth: pages loaded ahead, soft changes | Nothing |
+| 1 | **The filter** (6, 8): one good-looking, smooth way to filter, first for the kitchen, later the same one on Cook | Busy: mock-up round 7, three ways to choose from |
+| 2 | **A kitchen that feels real** (5, 7): fridge, freezer, pantry, spice rack with the food in them, your food first, ideas at the bottom | After 1. Mock-up first |
+| 3 | Timer that covers the Ingredients button (12), tables that break words on a phone (13) | Done, in the pull request of this chat |
+| 4 | Smooth (14): pages loaded ahead, soft changes | Nothing needed first |
+| 5 | Me: "I must not have" without the long list (3), no save button (4) | Mock-up first |
+| 6 | Cook: the filter of 1 with cuisine, at home, time, effort, diet, tools (8, 10) | Needs engine: tools, effort, filters |
+| 7 | Cook: the map (9) | Needs engine: numbers for the map |
+| 8 | Me: weekly goals that fill themselves in (2). Recipe: share of your week (11) | Needs engine: weekly goals |
+
+## What Cédric said
+
+Newest on top, short and close to his words. Feedback on a mock-up also gets one line in [the journey](../../mockup/journey/README.md).
+
+| Date | About | What he said |
+|---|---|---|
+| 2026-12-27 | Mock-up round 6 | "It didn't feel like a real kitchen, and the rounded crop with glow just doesn't fit the aesthetic" |
+| 2026-12-27 | What comes first | Most important is how we build in the filter: "good looking, functional, smooth" |
+| 2026-12-27 | How we work | Keep a list of what is left, start with the first item, and write feedback in one sensible place, not scattered over the repo |
 
 ## Decisions
 
 | # | Date | Decision | Status |
 |---|---|---|---|
+| U1 | 2026-12-27 | No rounded cut-outs and no glow around the food pictures | Agreed |
+| U2 | 2026-12-27 | The filter comes first, then the look of the kitchen | Agreed |
+| U3 | 2026-12-27 | The list and the feedback of this chat live in this file, nowhere else | Proposed |
