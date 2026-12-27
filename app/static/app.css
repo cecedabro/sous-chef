@@ -104,6 +104,10 @@ p {
 img {
   max-width: 100%;
 }
+/* The body may break a long web address anywhere. In a table that would break normal words in the middle */
+td, th {
+  overflow-wrap: break-word;
+}
 a {
   color: inherit;
   text-underline-offset: 3px;
@@ -813,42 +817,59 @@ button.time.done {
   white-space: nowrap;
 }
 
-/* Timers that run stay in sight on every page */
-.has-timers {
-  padding-bottom: 76px;
-}
-.timers {
-  position: fixed;
-  left: 14px;
-  bottom: 14px;
-  max-width: calc(100vw - 28px);
-  grid-auto-flow: column;
-  overflow-x: auto;
-  z-index: 9;
-  display: grid;
+/* Timers that run stay in sight on every page: a row in the bar on top, so they cover nothing */
+.bar-top > .timers {
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
   gap: 6px;
+  min-height: 0;
+  padding-bottom: 8px;
 }
-.timers a {
+.bar-top > .timers:empty {
+  display: none;
+}
+.timers > div {
+  display: flex;
+  align-items: center;
   background: var(--ok);
   color: var(--bg);
   border-radius: var(--r);
-  padding: 8px 14px;
-  font-weight: 700;
-  text-decoration: none;
-  font-variant-numeric: tabular-nums;
-  box-shadow: var(--shadow);
 }
-.timers a.done {
+.timers a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 4px 0 4px 14px;
+  font-size: var(--t-small);
+  line-height: 1.25;
+  text-decoration: none;
+}
+.timers b {
+  font-size: var(--t-lead);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.timers > .done {
   background: var(--hot);
 }
 .timers button {
-  min-height: 44px;
   min-width: 44px;
-  padding: 2px 8px;
-  margin: -8px -14px -8px 8px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-size: var(--t-h2);
+}
+.has-timers .jump {
+  position: static;
 }
 .steps li {
   scroll-margin-top: 80px;
+}
+.has-timers .steps li {
+  scroll-margin-top: 150px;
 }
 textarea[rows='1'] {
   height: 46px;
@@ -1122,7 +1143,7 @@ input.short {
   position: static;
   max-width: 100%;
 }
-.sample .timers, .sample .float, .sample .tabs {
+.sample .float, .sample .tabs {
   position: absolute;
 }
 .swatches {
@@ -1180,6 +1201,7 @@ input.short {
     border-radius: var(--r);
     flex: 1;
     position: relative;
+    white-space: nowrap;
   }
   .count {
     position: absolute;
@@ -1239,8 +1261,41 @@ input.short {
   .tonight .dish > div:last-child {
     padding: 11px 14px 12px;
   }
-  .timers {
-    bottom: calc(78px + env(safe-area-inset-bottom));
+  /* A table with much text: each row becomes a small block */
+  .facts.stack, .stack tbody {
+    display: block;
+  }
+  .stack tr {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 14px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .stack tr:has(th) {
+    display: none;
+  }
+  .stack td {
+    flex: 1 1 100%;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+  }
+  .stack td:first-child {
+    font-weight: 600;
+  }
+  .stack td:has(+ .n:nth-child(2)) {
+    flex: 1 1 55%;
+  }
+  .stack td.n {
+    flex: none;
+  }
+  .stack td:empty {
+    display: none;
+  }
+  .stack td[data-label]::before {
+    content: attr(data-label) " ";
+    color: var(--soft);
   }
   .tiles {
     grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
