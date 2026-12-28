@@ -45,7 +45,7 @@ What we changed in the tables: other names, one unit per nutrient, and an averag
 | Articles | The same | Yes, but most named only the address. An article made from more pages already named each page and the licence | Licence and what we changed added |
 | Paintings of food and dishes | Made by AI on our own computer from words | Yes. Photos of others were only looked at; they are not in the app or in git | Said on the page Sources too |
 | Mock-up 4, art styles | Photos from Wikimedia Commons, The Met and OpenGameArt | Yes, maker and licence are under each one | None |
-| 14 old cookbooks | Project Gutenberg | Public domain in America. For *Chinese recipes* (1927) and *The Khaki Kook Book* (1917) we do not know when the writer died, so for Europe **not clear** | None. The app does not show them; the repo and the image have them |
+| 12 old cookbooks | Project Gutenberg | Public domain in America. Two more, whose rights in Europe were not clear, were taken out on 28 December 2026; they stay in the git history | None. The app does not show them; the repo and the image have them |
 | Which country a cuisine belongs to | Codes and regions of the United Nations (M49) | **Not clear**: the page with the terms did not open | None: codes and names of regions |
 
 ## Cédric chooses
@@ -58,7 +58,6 @@ Nobody has been contacted and no terms were accepted.
 | Ask the Health Council whether about 35 of its daily amounts may stand in the app? | Optional. EFSA is the amount we count with |
 | Ask Staatsbosbeheer, AGES and NVIC? | Not needed for one or two facts each |
 | May the app ever ask for money? | Then first take the WHO page and one protein article (Morton) out of git, and look again at Voedingscentrum |
-| Keep *Chinese recipes* and *The Khaki Kook Book* in the repo? | Leave them out: the app does not use them. They stay in the git history |
 | A licence for our own code and texts? The repo has none, so others may look but not use it | Choose one. Texts from Wikibooks and Wikipedia stay CC BY-SA |
 
 ## How it was checked
