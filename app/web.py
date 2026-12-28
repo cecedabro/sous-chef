@@ -26,7 +26,7 @@ def create(kitchen=None, send=None):
     """kitchen and send are for the tests: an empty kitchen and a pretend AI"""
     app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
     c = Context(kitchen, send)
-    app.state.kitchen, app.state.finder, app.state.k = c.kitchen, c.finder, c.k
+    app.state.kitchen, app.state.finder, app.state.k, app.state.tonight = c.kitchen, c.finder, c.k, c.tonight
     app.mount('/static', StaticFiles(directory=HERE/'static'), name='static')
 
     @app.middleware('http')

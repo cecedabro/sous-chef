@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """The app with a pretend kitchen, to look at your work: .venv/bin/python tools/try.py [port]. It keeps nothing and never opens the real kitchen."""
-import datetime, sys
+import datetime, sys, threading
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -21,4 +21,5 @@ if __name__ == '__main__':
             kitchen.put(i, place='freezer' if i == 'pea' else place_of(app.state.k, i), date=(kitchen.today() + datetime.timedelta(days)).isoformat() if days else None)
     port = int((sys.argv[1:] or ['8020'])[0])
     print(f'A pretend kitchen on http://localhost:{port} (all elements: /elements)', flush=True)
+    threading.Thread(target=app.state.tonight.warm, daemon=True).start()          # as in app/__main__.py
     uvicorn.run(app, host='127.0.0.1', port=port, log_level='warning')

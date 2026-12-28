@@ -5,6 +5,7 @@ Plain rules, no AI. The dishes come from `find.py`. The lessons are in knowledge
 import collections
 import random
 import re
+import time
 from pathlib import Path
 
 import yaml
@@ -76,7 +77,7 @@ def time_of(info, steps, lines):
 class Tonight:
     def __init__(self, k, finder, cuisines_of):
         self.k, self.finder, self.cuisines_of = k, finder, cuisines_of
-        self._seen = {}
+        self._seen, self._mains = {}, {}
 
     def look(self, recipe):
         """Time and steps of one dish, read once"""
@@ -91,6 +92,15 @@ class Tonight:
                                       ingredients=[o for l, _ in page['lines'] if l.sure for o in l.options[:1]], servings=servings(page['servings']))
         return self._seen[recipe]
 
+    def warm(self, rest=.002):
+        """Read every dinner once, right after the start, so nobody waits for it later. It takes a few seconds and lets pages go first"""
+        for recipe in self.finder.info:
+            self.finder.all_named(recipe)
+            if self.finder.meal[recipe] == 'dinner' and self.finder.info[recipe]['quality'] != 'C':
+                self.look(recipe)
+                self.mains(recipe)
+            time.sleep(rest)
+
     def is_dinner(self, recipe):
         """A real plate of food: enough different things, and something to eat with the knife and fork"""
         got = {i for i in self.look(recipe)['ingredients'] if i not in FREE and i not in self.k.basics}
@@ -99,6 +109,11 @@ class Tonight:
 
     def mains(self, recipe):
         """What the dish is about: its meat, fish or beans. Without those its vegetables, any of them. -> (ingredients, need we all of them?)"""
+        if recipe not in self._mains:
+            self._mains[recipe] = self._mains_of(recipe)
+        return self._mains[recipe]
+
+    def _mains_of(self, recipe):
         found = [l.options for l in self.finder.lines[recipe] if l.options]
         for groups, every in ((MAIN, True), ({'vegetable'}, False)):
             some = [o for o in found if self.k.group[o[0]] in groups and not self.k.basics & {*self.k.family(o[0])} and o[0] not in SMALL]
@@ -106,10 +121,10 @@ class Tonight:
                 return some, every
         return [], False
 
-    def can_start(self, recipe, stock, home):
+    def can_start(self, recipe, near):
         """Is the main thing at home? Without the steak there is no steak; without the thyme there is a dinner."""
         some, every = self.mains(recipe)
-        there = [bool(self.finder.at_home(o, home) or self.finder.maybe(o, stock)) for o in some]
+        there = [any(near(o)) for o in some]
         return bool(there) and (all(there) if every else any(there))
 
     def picks(self, kitchen, mine, soon):
@@ -132,7 +147,7 @@ class Picker:
     def __init__(self, dishes, kitchen, mine, soon):
         self.dishes, self.finder, self.k, self.kitchen, self.soon = dishes, dishes.finder, dishes.k, kitchen, soon
         self.stock, self.today, self.chosen = kitchen.stock(), kitchen.today(), []
-        self.home, self.avoid, self.no_meat = self.finder.home(self.stock), self.finder.avoid(kitchen), kitchen.get('no_meat', False)
+        self.near, self.avoid, self.no_meat = self.finder.nearest(self.stock), self.finder.avoid(kitchen), kitchen.get('no_meat', False)
         self.diet, self.tools, self.dislikes = kitchen.diet(), kitchen.tools(), [i for i in kitchen.dislikes() if i in self.k.names]
         shown = kitchen.get('shown', {})
         shown = set(shown['dishes']) if shown.get('day') == self.today.isoformat() else set()          # you asked for others
@@ -147,7 +162,7 @@ class Picker:
     def frozen(self, h):
         """The meat and fish of this dish that is still in the freezer"""
         some, _ = self.dishes.mains(h.id)
-        mine = [self.finder.at_home(o, self.home) or self.finder.maybe(o, self.stock) for o in some]
+        mine = [a or b for a, b in map(self.near, some)]
         return list(dict.fromkeys(i for i in mine if i and self.stock[i].place == 'freezer' and self.k.group[i] in ('meat', 'fish')))
 
     def allowed(self, h):
@@ -160,7 +175,7 @@ class Picker:
             return False
         if any(self.finder.contains(h.id, i) for i in self.dislikes):
             return False
-        return self.dishes.can_start(h.id, self.stock, self.home)
+        return self.dishes.can_start(h.id, self.near)
 
     def pick(self, kind, some, because, n=6):
         """One of the first few that are left, so it is not the same every day. -> did we find one?"""

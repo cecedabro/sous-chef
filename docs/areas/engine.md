@@ -64,6 +64,37 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 
 `k.nutrition(i).filled` says which numbers come from another table: `{'folate': Filled(source='norwegian-food-table', food='Onion, Norwegian, raw', code='no:06.042', url='https://...', match='same')}`. A page that shows such a number must name that table.
 
+## Wave 3: the names, before they are built
+
+### 1. Saved recipes, and how far you were. Built
+
+Everything is in the kitchen database, so the phone and the laptop show the same. A step has the number that the page shows: 1 is the first.
+
+| Name | Input | Example answer |
+|---|---|---|
+| `kitchen.save_recipe(recipe, title)`, `kitchen.unsave_recipe(recipe)` | save, and take off. Twice is no problem | |
+| `kitchen.saved()` | | the newest first: `[{'recipe': 'f/fish-pie', 'title': 'Fish Pie', 'at': '2026-12-28T10:12:00'}, ...]`. Is this one saved: `recipe in {x['recipe'] for x in kitchen.saved()}` |
+| `kitchen.tick(recipe, title, steps, step, on=True, factor=None)` | at each tap. `steps`: how many the recipe has. `on=False` takes the tick away. `factor`: 2 = twice the recipe, as in the plan; `None` leaves it as it was. Without `step` it only keeps the factor | the same as `progress` |
+| `kitchen.progress(recipe)` | the recipe on the page | `{'recipe': 'f/fish-pie', 'title': 'Fish Pie', 'done': [1, 2, 3], 'steps': 9, 'next': 4, 'factor': 1.0, 'started': '2026-12-28T17:50:00', 'at': '2026-12-28T18:05:00'}`. `next` is the first step without a tick, `None` when all are ticked. `None` = not started, finished, or quiet |
+| `kitchen.going()` | for the line "go on with Fish Pie, step 4 of 9" | the same, for every dish you are busy with, the last tap first. `[]` = no line |
+| `kitchen.finish(recipe)` | done, without logging it. Logging the meal does this by itself, and undo takes it back | |
+| `kitchen.stop(recipe)` | "not now": forget the ticks | |
+
+A dish without a tap for 24 hours goes quiet by itself. The next tick starts it again from the beginning. A recipe can disappear from the catalogue: check `recipe in finder.info` before you link to it.
+
+### 2. Who gives how much. Not built yet
+
+| Name | Input | Example answer |
+|---|---|---|
+| `filters.breakdown(recipe, nutrient)` | the number that is tapped | `Breakdown(name='Iron', unit='mg', total=4.1, per='serving', servings=4, complete=False, gives=(Gives(ingredient='lentil', name='lentil', line='300 g lentils', grams=75.0, amount=2.9, share=71, food='Lentils, dried', state='dried', source='ciqual', url='https://...', close=False), ...), without=('stock cube: no number for it',))`, the most first. The amounts add up to `total` |
+| `k.recipe_servings[recipe].per` | | `'serving'`: the recipe says for how many people. `'dish'`: it does not, so all numbers are for the whole dish; never show those next to a day. `'estimate'`: per serving by our own estimate, and `because` says why |
+
+### 3. Search in the ingredients. Not built yet
+
+| Name | Input | Example answer |
+|---|---|---|
+| `foods.find(stock, FoodWish(least={'iron': 5}, most={}, group=(), season='', home=False, diet='', allergies=(), numbers=''), sort='iron', per='100 g')` | `sort`: a nutrient or `'name'`. `per`: `'100 g'` or `'portion'`. `numbers`: `''`, `'known'` or `'unknown'` | `FoundFoods(hits=(FoodHit(id='cocoa-powder', name='cocoa powder', amount=36.0, unit='mg', per='100 g', grams=100, state='dried', cooked=False, food='Cocoa powder', source='ciqual', url='https://...', small='you eat little of it: a spoon is 5 g'), ...), unknown=212, why={'iron': 'have no number for iron'})` |
+
 ## Decisions
 
 | # | Date | Decision | Status |
@@ -88,3 +119,4 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 | E18 | 2026-12-27 | Pans and trays are shown when the recipe asks for a size or kind that matters: large pot, large frying pan, baking tray, oven dish, roasting pan, wire rack, non-stick, cast iron. Changes E2. Never a filter, and nobody is asked if they have one | Proposed |
 | E19 | 2026-12-27 | "Make it yourself" links by name, and says how sure it is. Never to a recipe that needs the thing itself, never in a circle | Proposed |
 | E20 | 2026-12-27 | Energy, protein, fat and carbohydrate are compared with the EU food label until we know your weight and how much you move. All others with EFSA, for your sex and age | Proposed |
+| E21 | 2026-12-28 | A dish you are cooking goes quiet after 24 hours without a tap, so a dough that rises for a night is still there. Logging the meal finishes it | Proposed |

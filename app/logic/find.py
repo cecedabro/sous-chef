@@ -1,6 +1,8 @@
 """Find a dish in the catalogue. Plain code, no AI: it counts what you have and what is missing."""
 import collections
+import dataclasses
 import re
+import threading
 from dataclasses import dataclass
 from functools import cached_property
 
@@ -37,6 +39,24 @@ class Hit:
     soon: tuple                                         # uses something that must be used soon
 
 
+class Recent:
+    """Keeps the last answers, for a slider that asks nearly the same again and again"""
+    def __init__(self, size):
+        self.size, self.some, self.lock = size, collections.OrderedDict(), threading.Lock()
+
+    def get(self, key, make):
+        with self.lock:
+            if key in self.some:
+                self.some.move_to_end(key)
+                return self.some[key]
+        out = make()
+        with self.lock:
+            self.some[key] = out
+            while len(self.some) > self.size:
+                self.some.popitem(last=False)
+        return out
+
+
 class Finder:
     def __init__(self, k, safety=None):
         self.k, self.safety = k, safety or Safety(k)
@@ -52,6 +72,8 @@ class Finder:
         self.allergens_in = {i: tuple(dict.fromkeys(a for a, _ in k.allergens(i))) for i in k.names}
         self.all_allergens = {a for some in self.allergens_in.values() for a in some}
         self._like = {}                                 # ingredient -> everything that is a kind of it, or made from it
+        self._leave_out = {}                            # ingredient -> not for somebody who is vulnerable?
+        self._near, self._compared = Recent(4), Recent(4)                                      # what is in the kitchen -> what fits which line, and each recipe next to it
         self._named = {}                                # recipe -> every ingredient that its words name
 
     # ---- reading what somebody types
@@ -164,11 +186,31 @@ class Finder:
                     return s
         return None
 
+    def nearest(self, stock):
+        """-> a function: options of a line -> (what you have of it, or else what may do). It remembers its answers as long as the same things are in the kitchen"""
+        known, home, order = self._near.get(tuple(stock), dict), self.home(stock), list(stock)
+        fits = collections.defaultdict(list)                               # cheese -> [the places in your kitchen of cheddar and brie]
+        for n, i in enumerate(order):
+            for f in home[i]:
+                fits[f].append(n)
+
+        def near(options):
+            if options not in known:
+                some = sorted({n for o in options for n in fits.get(o, ())})
+                mine = self.at_home(options, {order[n]: home[order[n]] for n in some}) if some else None
+                known[options] = mine, None if mine else self.maybe(options, stock)
+            return known[options]
+        return near
+
     # ---- what you must not have
     def avoid(self, kitchen):
         """-> a function: may we never propose this ingredient to this person?"""
         mine, weak = set(kitchen.get('allergies', [])), kitchen.get('vulnerable', False)
-        return lambda i: bool(mine & {a for a, _ in self.k.allergens(i)}) or (weak and self.safety.leave_out(i))
+        def never(i):
+            if weak and i not in self._leave_out:
+                self._leave_out[i] = self.safety.leave_out(i)
+            return not mine.isdisjoint(self.allergens_in[i]) or weak and self._leave_out[i]
+        return never
 
     def allergens(self, recipe, mine):
         """[(ingredient, allergen)] that this recipe has or may have. Empty is no proof that it is safe.
@@ -217,24 +259,23 @@ class Finder:
         return Answer(NO, never) if never else Answer(UNKNOWN, unclear or (f'we do not know of every ingredient if it is {diet}',))
 
     # ---- the search itself
-    def compare(self, recipe, home, stock, soon=()):
-        """-> Hit, or None when we understand too little of the recipe"""
+    def compare(self, recipe, near):
+        """-> (Hit without what must be used soon, what it uses of yours), or (None, ()) when we understand too little of the recipe. near: from nearest()"""
         needed = [l for l in self.lines[recipe] if l.sure and not FREE & set(l.options)]
         if len(needed) < 2:
-            return None
+            return None, ()
         have, missing, almost, used = 0, [], [], []
         for line in needed:
-            mine = self.at_home(line.options, home)
-            near = None if mine else self.maybe(line.options, stock)
+            mine, other = near(line.options)
             if mine:
                 have += 1
                 used.append(mine)
-            elif near:
-                almost.append(f'{self.k.names[line.options[0]]}: you have {self.k.names[near]}')
+            elif other:
+                almost.append(f'{self.k.names[line.options[0]]}: you have {self.k.names[other]}')
             else:
                 missing.append(' or '.join(self.k.names[o] for o in line.options))
         once = lambda some: tuple(dict.fromkeys(some))
-        return Hit(recipe, self.info[recipe]['title'], have, once(missing), once(almost), tuple(l.text for l in self.lines[recipe] if not l.sure), once(i for i in used if i in soon))
+        return Hit(recipe, self.info[recipe]['title'], have, once(missing), once(almost), tuple(l.text for l in self.lines[recipe] if not l.sure), ()), once(used)
 
     def wanted(self, recipe, want, either):
         """Does it use the ingredients you ask for? A kind of it is fine."""
@@ -246,7 +287,7 @@ class Finder:
 
         want: ingredients. text: words of the title. meal: 'dinner', 'sweet' ... minutes: at most this long, where the recipe says it.
         """
-        home, asked, out = self.home(stock), set(words(text)), []
+        near, compared, asked, out = self.nearest(stock), self._compared.get(tuple(stock), dict), set(words(text)), []
         for r, info in self.info.items():
             if info['quality'] == 'C' or (meal and self.meal[r] != meal) or not all(self.in_title(w, r) for w in asked):
                 continue
@@ -254,10 +295,13 @@ class Finder:
                 continue
             if want and not self.wanted(r, want, either):
                 continue
-            hit = self.compare(r, home, stock, soon)
+            if r not in compared:
+                compared[r] = self.compare(r, near)
+            hit, uses = compared[r]
             if not hit or (most_missing is not None and len(hit.missing) > most_missing) or self.allergens(r, mine):
                 continue
-            out.append(hit)
+            must = tuple(i for i in uses if i in soon)
+            out.append(dataclasses.replace(hit, soon=must) if must else hit)
         return sorted(out, key=self.order)[:limit]
 
     def in_title(self, word, recipe):

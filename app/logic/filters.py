@@ -6,10 +6,8 @@ apart for "no" and for "we do not know", so a page can say: "38 more would fit, 
 A new filter is two things: a field in Wish with the same name, and a method of Filters with @filter above it. The rest follows by itself.
 Two fields are no filter, see NO_FILTER: which "we do not know" you want to see too, and what the goals need to know of you.
 """
-import collections
 import dataclasses
 import json
-import threading
 from dataclasses import dataclass, field
 
 from engine import tools
@@ -18,6 +16,7 @@ from engine.answer import NO, UNKNOWN, YES, Answer
 from engine.cuisines import inside
 from engine.effort import LEVELS, duration, effort
 from . import goals, kitchen
+from .find import Recent
 
 HOME = {'all': 0, 'few': 3, 'more': 8}                  # how many things you may have to buy
 DIETS = (*kitchen.DIETS, 'meat')                       # meat: only dishes that have it
@@ -112,24 +111,6 @@ class Serving:
     because: tuple
     servings: int | None
     parts: dict                                         # nutrient -> Part
-
-
-class Recent:
-    """Keeps the last answers, for a slider that asks nearly the same again and again"""
-    def __init__(self, size):
-        self.size, self.some, self.lock = size, collections.OrderedDict(), threading.Lock()
-
-    def get(self, key, make):
-        with self.lock:
-            if key in self.some:
-                self.some.move_to_end(key)
-                return self.some[key]
-        out = make()
-        with self.lock:
-            self.some[key] = out
-            while len(self.some) > self.size:
-                self.some.popitem(last=False)
-        return out
 
 
 @dataclass(frozen=True)
