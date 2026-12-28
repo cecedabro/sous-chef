@@ -1,14 +1,14 @@
-"""What is in one serving of a dish. The amounts are counted before cooking, and what we do not know is named, never counted as nothing.
+"""What is in one serving of a dish. The amounts are of the raw food, times what is left after cooking where a table says it (heat.py). What we do not know is named, never counted as nothing.
 
 `python3 -m pipeline build` counts every recipe once and keeps it in the database, so a filter can ask it of all dishes at the same time.
 """
 import re
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 import yaml
 
-from . import amounts
+from . import amounts, heat
 from .recipe_text import servings
 
 
@@ -47,6 +47,7 @@ class Line:
     text: str
     sure: bool                                          # did we understand it?
     options: tuple                                      # ingredients. More than one = or
+    cooked: heat.Cooked | None = None                   # how, by the steps. None: we do not know. Filled by weigh
 
 
 @dataclass(frozen=True)
@@ -82,6 +83,12 @@ class Gives:
     source: str
     url: str | None
     close: bool                                         # not the same food but the closest one
+    cooked: str | None                                  # 'boiled, the water thrown away', 'not cooked'. None: we do not know how
+    change: int | None                                  # what cooking does to this number in %: -25. It is in `amount` already. None: not known, so not counted. Never 0 for that
+    why: str                                            # one sentence about that, always filled
+    factor: str                                         # the table of that change. '' = none
+    factor_row: str                                     # and the line in it
+    sentence: str                                       # the words of the recipe by which we know how it is cooked
 
 
 # ---- the whole dish
@@ -111,10 +118,16 @@ def with_or_without(k, line, weight):
 
 def of_recipe(k, lines):
     """lines: [(Line, Weight or None)] -> (nutrients of the whole dish, how many lines counted, how many lines, names of the heavy things that are not in it)"""
-    known = [(l.options[0], on_the_plate(k, l, w), amounts.state_of(l.text)) for l, w in lines if counts(k, l, w)]
+    some = [(l, w) for l, w in lines if counts(k, l, w)]
+    known = [(l.options[0], on_the_plate(k, l, w), amounts.state_of(l.text)) for l, w in some]
     heavy = [k.names[l.options[0]] for l, w in lines if l.options and not counts(k, l, w) and not beside(l) and (k.group[l.options[0]] in HEAVY or set(k.family(l.options[0])) & HEAVY or set(k.family(l.options[0])) & RICH and re.search(r'\d', l.text))]
     heavy += [plain(l.text) for l, w in lines if not l.options and (said := amounts.said_weight(l.text)) and (said is amounts.UNSURE or said.grams >= 100)]
-    return amounts.nutrition(k, known), len(known), len(lines), list(dict.fromkeys(heavy))
+    return amounts.nutrition(k, known, lambda at, profile, nutrient: stays(k, some[at][0], profile, nutrient).share), len(known), len(lines), list(dict.fromkeys(heavy))
+
+
+def stays(k, line, profile, nutrient):
+    """What is left of this nutrient after cooking -> heat.Left"""
+    return heat.left(k, line.options[0], profile.state, line.cooked, nutrient, amounts.state_of(line.text) in ('cooked', 'tinned'))
 
 
 def beside(line):
@@ -134,6 +147,8 @@ def plain(text):
 
 def weigh(k, recipe, lines, steps):
     """-> ([(Line, Weight or None)], the lines with oil that stays in the pan). steps: [(heading, step)]"""
+    ways = heat.cooked_in(k, lines, steps, 'nl' if recipe.startswith('nl/') else 'en')
+    lines = [replace(l, cooked=c) for l, c in zip(lines, ways)]
     out = [(l, amounts.grams(k, l.options[0], l.text) if l.sure and l.options else None) for l in lines]
     in_the_pan = any(HOT_OIL.search(s) for _, s in steps)
     frying = [l.text for l, w in out if stays_in_the_pan(k, recipe, l, w, in_the_pan)]
@@ -192,13 +207,15 @@ def breakdown(k, lines, nutrient, people=None):
         p = counts(k, l, w) and amounts.profile(k, l.options[0], amounts.state_of(l.text))
         if p and nutrient in p.values:
             _, per_100, _, note = p.values[nutrient]
-            some.append((l, p, on_the_plate(k, l, w) / (people or 1), 0 if note == 'below' else per_100))
-    total = sum(g * v / 100 for _, _, g, v in some)
+            s = stays(k, l, p, nutrient)
+            some.append((l, p, on_the_plate(k, l, w) / (people or 1), (0 if note == 'below' else per_100) * s.share, s))
+    total = sum(g * v / 100 for _, _, g, v, _ in some)
     out = []
-    for l, p, g, v in some:
+    for l, p, g, v, s in some:
         f = p.filled.get(nutrient)
         out.append(Gives(l.options[0], k.names[l.options[0]], l.text, g, g * v / 100, round(g * v / total) if total else 0, f.food if f else p.food, p.state, f.source if f else p.source,
-                         f.url if f else k.food_url(p.code), p.note != 'same food' or bool(f and f.match == 'close')))
+                         f.url if f else k.food_url(p.code), p.note != 'same food' or bool(f and f.match == 'close'),
+                         l.cooked and l.cooked.words, round(s.share * 100) - 100 if s.known else None, s.why, s.source, s.row, l.cooked.sentence if l.cooked else ''))
     return tuple(sorted(out, key=lambda x: -x.amount))
 
 

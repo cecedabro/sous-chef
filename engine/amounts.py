@@ -180,12 +180,15 @@ def when_cooked(k, ingredient, state=None):
     return max(1, sorted(grows)[len(grows) // 2]) if grows else 1
 
 
-def nutrition(k, weighed):
-    """[(ingredient, grams)] or [(ingredient, grams, state)] -> {nutrient: (name, amount, unit, how many of them we know it for)}. A missing value is not zero, so the count matters."""
+def nutrition(k, weighed, left=None):
+    """[(ingredient, grams)] or [(ingredient, grams, state)] -> {nutrient: (name, amount, unit, how many of them we know it for)}. A missing value is not zero, so the count matters.
+
+    left: (how many-th food, its profile, nutrient) -> the share that is still there after cooking. None: everything
+    """
     out = {}
-    for i, g, *state in weighed:
+    for at, (i, g, *state) in enumerate(weighed):
         n = profile(k, i, *state)
         for x, (name, v, unit, how) in (n.values if n else {}).items():
             a, c = out.get(x, (name, 0, unit, 0))[1::2]
-            out[x] = (name, a + (0 if how == 'below' else v) * g / 100, unit, c + 1)               # "less than 2" adds nothing: the sum is "at least"
+            out[x] = (name, a + (0 if how == 'below' else v) * g / 100 * (left(at, n, x) if left else 1), unit, c + 1)               # "less than 2" adds nothing: the sum is "at least"
     return out

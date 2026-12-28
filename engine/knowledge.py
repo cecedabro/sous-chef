@@ -405,6 +405,13 @@ class Knowledge:
         return dict(out)
 
     @cached_property
+    def stays(self):
+        """(kind of food, method, 'away', 'kept' or '', nutrient) -> (share that is left after cooking, table, line in it)"""
+        return {tuple(r[:4]): r[4:] for r in self.db.execute('SELECT kind, method, liquid, nutrient, share, source_id, line FROM cooking_left')}
+    @cached_property
+    def cooking_kind(self): return dict(self.db.execute('SELECT ingredient_id, kind FROM cooking_kind'))
+
+    @cached_property
     def _food_pages(self): return dict(self.db.execute('SELECT code, url FROM nutrition_food'))
     def food_url(self, code):
         """The page of one food in its table, or None"""

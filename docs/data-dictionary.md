@@ -100,9 +100,19 @@ The pans, trays and dishes of a size or kind that not every dish needs, see engi
 
 ## recipe_serving
 
-What is in one serving, counted before cooking by engine/portion.py. One row for every recipe; `why` says why there are no numbers, NULL = there are.
+What is in one serving, counted by engine/portion.py from the raw food, times what is left after cooking where a table says it. One row for every recipe; `why` says why there are no numbers, NULL = there are.
 
 4,267 rows. Columns: `recipe_id`, `servings`, `pieces`, `piece`, `why`, `lines`, `left_out`.
+
+## cooking_kind
+
+What is left of a nutrient after cooking (data/fill/cooking.csv), and which ingredient is which kind of food there (knowledge/cooking.yaml). No row: NOT KNOWN, then it is counted raw.
+
+0 rows. Columns: `ingredient_id`, `kind`.
+
+## cooking_left
+
+0 rows. Columns: `kind`, `method`, `liquid`, `nutrient`, `share`, `source_id`, `line`.
 
 ## recipe_nutrition
 

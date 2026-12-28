@@ -386,7 +386,14 @@ One model: a filter is a field in `Wish` and a method with `@filter` above it, t
 - **Beside the dish:** rice "to serve", something optional, flour for the board. Without an amount they do not stop the numbers, but they are named as missing. A line without a weight can be 25 g when it is a spoon or a garnish, and 150 g when it is not ("3 avocados").
 - **Who gives how much:** `filters.breakdown(recipe, nutrient)`. The parts add up to the total; a test does that for every recipe.
 - **When a number is not complete:** the foods without a number are named, and the real amount is "at least" this. So 20 g of protein with the egg missing is a sure yes for "at least 20", and unknown for "at most 30".
-- **What it leaves out:** cooking. The amounts are of the food before it goes into the pan. Mussels in the shell count for 32%, the British "edible proportion"; "100 g mussels" does not say if the shells are on, so it is not known.
+- **Cooking:** `engine/heat.py` reads per food how it is cooked, from the steps, by fixed rules: "fry the onion, add the carrots, simmer" = both simmered. The amount of the raw food is then multiplied by the share that is left, from `data/fill/cooking.csv`.
+    - Water thrown away is not the same as a soup. "Thrown away" only when the recipe says so, or for pasta boiled by itself.
+    - Cooked twice counts once: the way with the water thrown away, else the last way.
+    - Never twice: a number that was measured in cooked or tinned food stays as it is. So does food that goes in cooked.
+    - No way found, no number in the table: counted raw, and `Gives.why` says so. Protein, fat, carbohydrate, fibre and vitamin D are never changed, because the tables say nothing about them.
+    - Wine and beer keep all their alcohol here: that is too high, and not solved yet.
+    - It is rough. Claude read about 140 foods in 40 recipes next to their steps: about 1 in 8 was wrong before the last repairs, and about 1 in 4 not found. Nobody else checked it.
+- **What it leaves out:** the bones and shells. Mussels in the shell count for 32%, the British "edible proportion"; "100 g mussels" does not say if the shells are on, so it is not known.
 
 ### For the recipe page
 
