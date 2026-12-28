@@ -404,10 +404,11 @@ class Knowledge:
             FROM nutrition_fill JOIN nutrition_value USING (code, nutrient) JOIN nutrition_food USING (code) JOIN nutrient ON nutrient.id = nutrient'''): out[i, state].append((n, (name, amount, unit, note), Filled(*rest)))
         return dict(out)
 
+    @cached_property
+    def _food_pages(self): return dict(self.db.execute('SELECT code, url FROM nutrition_food'))
     def food_url(self, code):
         """The page of one food in its table, or None"""
-        r = self.db.execute('SELECT url FROM nutrition_food WHERE code = ?', (code,)).fetchone()
-        return r and r[0]
+        return self._food_pages.get(code)
 
     def nutrition(self, ingredient, state=None):
         """The profile in this state. Without a state: raw, else as it is sold; one with calories before one without. Nothing of its own: that of its family, and it says so. None = not known."""
