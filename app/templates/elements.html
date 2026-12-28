@@ -66,8 +66,8 @@
 <div class="sample"><nav class="places" aria-label="Pretend places"><a href="#kitchen" aria-current="true">All</a><a href="#kitchen">Fridge</a><a href="#kitchen">Pantry</a></nav>
 {{ place('fridge', things) }}{{ place('freezer', []) }}
 <h3>One thing</h3><p class="soft">Red: 2 days or less. Yellow: 5 days or less, or running low.</p><div class="foods">{{ food(things[0]) }}</div>
-<h3>Signs</h3><p class="soft fact">{{ icon('added') }} added</p><p class="soft fact">{{ icon('used') }} last cooked with</p><p>{{ amount('have') }} enough · {{ amount('low') }} · {{ amount('gone') }}</p>
-<div class="levels"><button>{{ amount('have') }}Enough</button><button>{{ amount('low', word=False) }}Low</button><button>{{ amount('gone', word=False) }}Gone</button></div><dialog id="d-salmon"><button data-close>Close</button></dialog></div>
+<h3>Signs</h3><p class="soft fact">{{ icon('added') }} added</p><p class="soft fact">{{ icon('used') }} last cooked with</p><p>{{ amount('have') }} enough · {{ amount('medium') }} medium · {{ amount('low') }} · {{ amount('gone') }}</p>
+<div class="levels"><button>{{ amount('have', word=False) }}Enough</button><button>{{ amount('medium', word=False) }}Medium</button><button>{{ amount('low', word=False) }}Low</button><button>{{ amount('gone', word=False) }}Gone</button></div><dialog id="d-salmon"><button data-close>Close</button></dialog></div>
 
 <h2 id="recipe">Recipe</h2>
 <div class="sample"><ul class="lines"><li class="ing">{{ pic('potato') }}<span>500 g potatoes<br><span class="soft">about 5</span></span><small class="have">have</small></li></ul>

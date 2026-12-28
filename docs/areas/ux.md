@@ -45,6 +45,7 @@ The one place for what this chat still has to do. Numbers in brackets are the po
 | 10 | The recipe page, wave 3 step 2: macros and vitamins, what each ingredient gives, save, go on where you were. **Nutrition always shows where it comes from** (Cédric, 28 December, through the main chat): one short line with the numbers, "an estimate from the ingredients, not measured, not medical advice". Behind a tap, for each ingredient: how much, which food table, how it was cooked and what that changes. The number first, the rest quiet | Built: [phone](../../mockup/journey/17-the-recipe-page/phone.png), [laptop](../../mockup/journey/17-the-recipe-page/laptop.png). [One normal portion](../../mockup/journey/18-one-normal-portion/phone.png) of a whole dish is on it too. Choosing which pasta waits for engine |
 | 11 | The filter in Learn, wave 3 step 3: the most iron per 100 g in two taps, per 100 g or per normal portion, with the cabinet of Cook | Built: [phone](../../mockup/journey/19-the-filter-in-learn/phone.png), [the filter](../../mockup/journey/19-the-filter-in-learn/filter.png), [laptop](../../mockup/journey/19-the-filter-in-learn/laptop.png). Its own page, `/learn/find`, so it fits the old Learn and the one of round 14 |
 | 12 | Share with friends, wave 4: start page, invite, guest, account, invites of the owner | Built like [mock-up 21](../../mockup/journey/21-share-with-friends/index.html), which still waits for his yes: [phone](../../mockup/journey/22-accounts-in-the-app/phone.png), [laptop](../../mockup/journey/22-accounts-in-the-app/laptop.png). Not tried on a real iPhone or with real Face ID |
+| 13 | The filter and the recipe page "still need work" (Cédric, 28 December). Filter: quick picks on Cook itself; four parts on top instead of eight at the side; what is on stands at the top; a number behind every choice; no empty sliders. Recipe: time, work, people and tools in one line; what you still need first; ingredients, steps and nutrition one tap away; cook one step at a time; safety with the step where it matters | [Mock-up 23](../../mockup/journey/23-filter-and-recipe-ideas/index.html), waits for his answer. Do not build yet |
 
 ## How going from page to page works
 
@@ -63,6 +64,11 @@ Newest on top, short and close to his words. Feedback on a mock-up also gets one
 
 | Date | About | What he said |
 |---|---|---|
+| 2026-12-28 | Accounts | The login pages: "that side looks great" |
+| 2026-12-28 | The amount in the kitchen | The same sign as in the filter (three bars), the colours as they are, and a "medium" too: 3, 2, 1 or 0 bars |
+| 2026-12-28 | Tabs | Better, but the lit pill must slide smoothly to the tab you choose, on the laptop and the phone |
+| 2026-12-28 | Nutrition of a recipe | Per 100 g as the standard, clearly an estimate, not "for one person": Pickert said almost 2,000 kcal |
+| 2026-12-28 | Filter and recipe page | "Still need work" |
 | 2026-12-28 | How it feels | "Still the app is a bit choppy, I want the transition between pages, tabs etc everything to be smooth and more comfortable." And a back button as soon as you are deeper than a main page |
 | 2026-12-27 | Round 10, the looks | The wood does not look good, drop it. A texture only if the picture generator on his computer makes it properly. "Show 4 dishes" is ugly, the font does not work there |
 | 2026-12-27 | Round 10, the buttons | "Show, sort" is nice, but with a filter sign instead of the dot. It goes below the row of places, on Cook below the switch; the top right is for the profile. The signs for each section are great, the dots there are crowding. "Start again" becomes "Reset filter" |
@@ -261,6 +267,8 @@ What it needs from the other chats: see [the list above](#what-version-1-of-the-
 | U35 | 2026-12-28 | A guest sees only the tabs Cook and Learn, on every page the line that we do not know their allergies, and dishes at once instead of "your kitchen is empty". No "missing" with a dish or an ingredient | Proposed |
 | U36 | 2026-12-28 | Account, invites and people stand below Me as it is now. An invite asks one number of people, so there is no switch between one person and a group. The page of an invite asks the server what the invite says, with the code in the form and never in an address | Proposed |
 | U37 | 2026-12-28 | Deleting an account asks the password, removing somebody asks their name. Both in a window, both in red | Proposed |
+| U38 | 2026-12-28 | The amount of a food is the sign with three bars: 3 green is enough, 2 green is medium, 1 yellow is low, 0 is gone. It has a name for a screen reader | Agreed; the colour of medium is proposed |
+| U39 | 2026-12-28 | The lit pill in the bar slides to the tab you tap, 0.24 s, and goes on in the new page from where it was. Not with "reduce motion", and not between a tab and Me | Agreed; the last part is proposed |
 | U40 | 2026-12-28 | Nutrition of a dish is per 100 g, and the title says "an estimate". A share of a day stands only with the numbers for one person, never with 100 g | Agreed |
 | U41 | 2026-12-28 | "For one person" stays as the second choice, with a warning when it cannot be a normal plate. When we do not know the weight of a dish, the old numbers stay, with the reason | Proposed |
 | U42 | 2026-12-28 | A card on Cook says per 100 g too. When you filter on nutrition it says "in one serving", because the filter counts that | Proposed |

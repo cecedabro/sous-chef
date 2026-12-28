@@ -19,7 +19,7 @@
   ('shopping', 'Shop', 'M5 9h14l-1.5 11h-11zM9 9l2-5M15 9l-2-5'),
   ('learn', 'Learn', 'M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v14'),
   ('week', 'Week', 'M4 6h16v14H4zM4 11h16M8 3v5M16 3v5')) if not me.guest or id in ('cook', 'learn') %}
-<a href="/{{ id }}"{% if part == id %} class="on" aria-current="page" data-here{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ icon }}"/></svg>{{ name }}{% if id == 'shopping' and to_buy %}<span class="count" aria-label="{{ to_buy }} things to buy">{{ to_buy }}</span>{% endif %}</a>
+<a href="/{{ id }}"{% if part == id %} class="on" aria-current="page" data-here{% endif %}><i></i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ icon }}"/></svg>{{ name }}{% if id == 'shopping' and to_buy %}<span class="count" aria-label="{{ to_buy }} things to buy">{{ to_buy }}</span>{% endif %}</a>
 {% endfor %}
 </nav>
 {% if me.guest %}<a class="btn small" href="/start?back={{ here|urlencode }}">Sign in</a>{% else %}<a class="me{{ ' on' if part == 'me' }}" href="/me" aria-label="Me"{{ ' data-here' if part == 'me' }}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg><span>Me</span></a>{% endif %}

@@ -24,7 +24,7 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 - Text files are the truth, the database is built from them. Everything must run from scripts, without an AI.
 - Every answer has a reason (`because`) and a source. Not known is not known, never zero.
 - The strictest safety rule wins. A number without a source from the sources chat does not go in.
-- The user's data is in `app/logic/kitchen.py` only, on his own server. A change there must work with the kitchen he already has: add, never drop.
+- The user's data is in `app/logic/kitchen.py` only, on his own server. A change there must work with the kitchen he already has: add, never drop. When a rule inside a table must change, the table is written again as in `_renew_levels`: one transaction, every row compared, and a test on a file of the old version in `tests/old/`.
 - Tell UX what a new function gives: name, input and an example of the answer, in your hand-over.
 
 ## To do, from [the feedback of 12:26](../feedback/2026-12-27-1226.md)
@@ -156,3 +156,4 @@ Always show the state and the name of the food: soybeans are "raw" in the table 
 | E35 | 2026-12-28 | Numbers per 100 g are the standard, of all ingredients as they go in. Cédric asked for 100 g; how we weigh is ours: at most 20% of the weight may be missing, and none when a marinade, brine or strained part is thrown away | Proposed. 1,332 of the 2,159 recipes with numbers have them |
 | E36 | 2026-12-28 | One serving over 1,000 kcal (half a day on the EU food label) or over 1 kg is doubtful: shown with that sentence, and unknown for the filters per serving | Proposed. 41 recipes, 37 by energy and 4 by weight |
 | E37 | 2026-12-28 | One normal portion uses the same weight as the numbers per 100 g. Changes E29, which asked a weight for everything that matters | Proposed |
+| E38 | 2026-12-28 | A fourth stock level: have, medium, low, gone. Cédric asked for medium. Cooking with something takes one step, so a full pack is gone after three dishes instead of two. Only low and gone go to the shopping list; medium counts as in stock | Proposed |
