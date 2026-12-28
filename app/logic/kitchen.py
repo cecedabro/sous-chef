@@ -271,6 +271,7 @@ class Kitchen:
     def about(self):
         """{sex: 'women' or 'men', age, after_menopause}, only what you told. {} = nothing told: then the goals are the highest for an adult"""
         said = self.get('about', {})
+        if 'sex' not in said and self.get('reference') in ('men', 'women'): said = {**said, 'sex': self.get('reference')}      # chosen on Me, before we asked for it here
         return {**({'sex': said['sex']} if said.get('sex') else {}), **({'age': self.today().year - said['born']} if said.get('born') else {}), **({'after_menopause': True} if said.get('after_menopause') else {})}
     def set_about(self, **some):
         """sex: 'women', 'men' or None. born: a year or None. after_menopause: True or False. Changes only what you give."""
