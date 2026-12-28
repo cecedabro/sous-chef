@@ -371,6 +371,7 @@ One model: a filter is a field in `Wish` and a method with `@filter` above it, t
 | allergies | we found nothing. That is no proof and never "free from", and the reason says so. Food from a factory gives "check the label: bacon" | one line that we do not fully understand |
 | without | no line names it, or something made from it | one line that we do not understand at all |
 | per_serving | energy, protein, carbohydrate, fat and fibre are within your numbers | we cannot count the dish, or a missing food could change the answer |
+| per_100 | the same, in 100 g of the dish | the same, or we do not know what the dish weighs |
 | of_day | one serving has at least 15, 50 or 100% of what you need in a day, or more than 100% | the same |
 
 `Wish.maybe` names the filters of which you also want to see the unknown dishes; never allergies. `count` gives only the numbers, for many wishes at once: the search and each filter remember their last answers, so a slider costs one filter and not all of them.
@@ -382,8 +383,14 @@ One model: a filter is a field in `Wish` and a method with `@filter` above it, t
 `engine/portion.py` counts it, `python3 -m pipeline build` does that once for every recipe and keeps it in `recipe_serving` and `recipe_nutrition`. The goal of a day is EFSA's, from `knowledge/weekly-goals.yaml`, by your sex and age; what we do not know of you gives the highest amount.
 
 - **The whole dish:** a recipe that does not say for how many people it is gets the numbers of the whole dish, in `Counted.whole`. `Counted.amounts` stays empty, so nothing can show them as one serving or next to a day. `pieces` and `piece` say "12 muffins" when `data/fill/servings.csv` knows it. We never guess for how many people.
-- **When there are no numbers:** a heavy food has no weight, fewer than half of the foods that matter have one (salt, nutmeg and water do not matter), what we can weigh is under 50 kcal, or it is more than 2,500 kcal in one serving or 20,000 in one dish. The reason is kept.
+- **When there are no numbers:** a heavy food has no weight, fewer than half of the foods that matter have one (salt, nutmeg and water do not matter), what we can weigh is under 50 kcal, or it is more than 20,000 kcal in one dish. The reason is kept.
 - **Beside the dish:** rice "to serve", something optional, flour for the board. Without an amount they do not stop the numbers, but they are named as missing. A line without a weight can be 25 g when it is a spoon or a garnish, and 150 g when it is not ("3 avocados").
+- **Per 100 g, the standard:** `filters.per_100(recipe)`. "For 4 people" is often wrong, 100 g is not. It is 100 g of all ingredients together, as they go in, with the water that pasta or rice takes up and without what meat loses in the pan where a table says it.
+    - Water that cooks away is not taken off, because no recipe says how much. So 100 g on your plate can have a little more, and of a sauce that is boiled down much more.
+    - Not in it: oil to fry in, and what is "to serve" or optional without an amount.
+    - No numbers per 100 g when water or stock has no amount, when we do not know how dry rice or beans are cooked, when a marinade, a brine or what stays in the sieve is thrown away, or when more than 20% of the weight can be missing.
+    - `Weighed.unweighed` is what can be missing at most, in grams: a can without a size 500, "3 of something" 150 each, a spoon 25. With a food missing the real number can be more or less, so the filter uses the least it can be: a sure yes for "at least", never a sure yes for "at most".
+- **A doubtful portion:** `Counted.doubt`. One serving over 1,000 kcal (half of the 2,000 for a day on the EU food label) or over 1 kg. The numbers stay, with that sentence. The filters `per_serving` and `of_day` then say unknown, so no dish is chosen or left out by a wrong portion.
 - **Who gives how much:** `filters.breakdown(recipe, nutrient)`. The parts add up to the total; a test does that for every recipe.
 - **When a number is not complete:** the foods without a number are named, and the real amount is "at least" this. So 20 g of protein with the egg missing is a sure yes for "at least 20", and unknown for "at most 30".
 - **Cooking:** `engine/heat.py` reads per food how it is cooked, from the steps, by fixed rules: "fry the onion, add the carrots, simmer" = both simmered. The amount of the raw food is then multiplied by the share that is left, from `data/fill/cooking.csv`.
@@ -394,7 +401,7 @@ One model: a filter is a field in `Wish` and a method with `@filter` above it, t
     - Wine and beer keep all their alcohol here: that is too high, and not solved yet.
     - It is rough. Claude read about 140 foods in 40 recipes next to their steps: about 1 in 8 was wrong before the last repairs, and about 1 in 4 not found. Nobody else checked it.
 - **A doubtful line with a big weight:** "1 package (482 g) beef tips with gravy" is not some gravy. The line is always named, and when it is a quarter of the dish or more (and no vegetable or fruit) there are no numbers.
-- **One normal portion:** `filters.normal_portion(recipe)`, such as "a bowl of soup", 350 g, for a dish that does not say for how many people it is. Only when everything that matters has a weight, also the water. It is None for the most of them, and that is right: half a weight gives a wrong bowl. The weight is before water evaporates.
+- **One normal portion:** `filters.normal_portion(recipe)`, such as "a bowl of soup", 350 g, for a dish that does not say for how many people it is. It uses the same weight as the numbers per 100 g, so also the water has one. Else it is None: half a weight gives a wrong bowl.
 - **What it leaves out:** the bones and shells. Mussels in the shell count for 32%, the British "edible proportion"; "100 g mussels" does not say if the shells are on, so it is not known.
 
 ### For the recipe page

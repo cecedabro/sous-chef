@@ -14,6 +14,7 @@ LEVELS = ('have', 'low', 'gone')
 PLACES = ('fridge', 'cupboard', 'freezer')
 DIETS = ('no meat', 'vegetarian', 'vegan')      # no meat: fish is fine
 PER_SERVING = {'energy-kcal': 5000, 'protein': 500, 'carbohydrate': 500, 'fat': 500, 'fibre': 200}      # what you can set a standard for, and the highest number that makes sense: kcal, and grams
+PER_100 = {'energy-kcal': 900, 'protein': 100, 'carbohydrate': 100, 'fat': 100, 'fibre': 100}                 # the same for 100 g. Pure fat has 900 kcal
 SCHEMA = '''
 CREATE TABLE IF NOT EXISTS event (id INTEGER PRIMARY KEY, at TEXT NOT NULL, batch INTEGER NOT NULL, ingredient TEXT NOT NULL,
   level TEXT NOT NULL CHECK (level IN ('have','low','gone')), place TEXT NOT NULL CHECK (place IN ('fridge','cupboard','freezer')),
@@ -262,12 +263,17 @@ class Kitchen:
     def per_serving(self):
         """{nutrient: (at least or None, at most or None)}: your own standard for one serving. Not in it = any"""
         return {n: tuple(x) for n, x in self.get('per_serving', {}).items() if n in PER_SERVING}
-    def set_per_serving(self, some):
+    def per_100(self):
+        """The same, for 100 g of a dish"""
+        return {n: tuple(x) for n, x in self.get('per_100', {}).items() if n in PER_100}
+    def set_per_100(self, some): self._set_standard('per_100', PER_100, some)
+    def set_per_serving(self, some): self._set_standard('per_serving', PER_SERVING, some)
+    def _set_standard(self, key, known, some):
         """{nutrient: (at least, at most)}. Changes only these; (None, None) takes one off."""
         for n, (least, most) in some.items():
-            if n not in PER_SERVING: raise ValueError(f'no standard for {n}')
-            if not all(x is None or 0 <= x <= PER_SERVING[n] for x in (least, most)) or None not in (least, most) and least > most: raise ValueError(f'{n}: from {least} to {most} cannot be right')
-        self.set('per_serving', {n: x for n, x in {**self.get('per_serving', {}), **some}.items() if tuple(x) != (None, None)})
+            if n not in known: raise ValueError(f'no standard for {n}')
+            if not all(x is None or 0 <= x <= known[n] for x in (least, most)) or None not in (least, most) and least > most: raise ValueError(f'{n}: from {least} to {most} cannot be right')
+        self.set(key, {n: x for n, x in {**self.get(key, {}), **some}.items() if tuple(x) != (None, None)})
     def about(self):
         """{sex: 'women' or 'men', age, after_menopause}, only what you told. {} = nothing told: then the goals are the highest for an adult"""
         said = self.get('about', {})

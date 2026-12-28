@@ -122,6 +122,10 @@ CREATE TABLE recipe_serving (
   pieces INTEGER CHECK (pieces > 0), piece TEXT,          -- "makes 12 muffins" (data/fill/servings.csv). NULL: it does not say that either
   why TEXT, lines INTEGER NOT NULL,
   left_out TEXT NOT NULL,                   -- JSON: the lines that are not in the numbers
+  grams REAL CHECK (grams > 0),             -- the whole dish, as it goes in, before water evaporates. NULL: not known, then no numbers per 100 g
+  unweighed REAL NOT NULL,                  -- grams that can be missing in that at most
+  no_grams TEXT,                            -- why the weight is not known
+  CHECK ((grams IS NULL) = (no_grams IS NOT NULL)),
   CHECK (why IS NOT NULL OR servings IS NOT NULL));
 -- What is left of a nutrient after cooking (data/fill/cooking.csv), and which ingredient is which kind of food there (knowledge/cooking.yaml). No row: NOT KNOWN, then it is counted raw.
 CREATE TABLE cooking_kind (ingredient_id TEXT PRIMARY KEY REFERENCES ingredient(id), kind TEXT NOT NULL);
