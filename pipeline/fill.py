@@ -2,6 +2,8 @@
 
 The files are data/fill/fill.csv and weights.csv. Without them the build goes on: then those places stay "not known".
 """
+import yaml
+
 from . import link
 from .cards import ROOT
 from .check_links import lines, wrong
@@ -38,6 +40,23 @@ def check(ingredients, foods, folder=FOLDER):
                 mistakes.append('a weight must be more than 0')
             out += [where + m for m in mistakes]
     return out
+
+
+def cooking(k, folder=FOLDER, choices=ROOT/'knowledge/cooking.yaml'):
+    """What stays after cooking -> (rows for cooking_kind, rows for cooking_left, every mistake). k: Knowledge, for the families. No files: nothing"""
+    if not (choices.exists() and (folder/'cooking.csv').exists()):
+        return [], [], []
+    said, rows = yaml.safe_load(choices.read_text(encoding='utf-8')), link.read(folder/'cooking.csv')
+    kinds = {x['kind'] for x in said['kinds']} | {'alcohol'}
+    left = [(r['kind'], r['method'], r['liquid'], r['nutrient'], float(r['left']), r['source'], r['row']) for r in rows]
+    wrong = [f'data/fill/cooking.csv: {r[:4]}: unknown kind, nutrient or source, or no share between 0 and 1' for r in left if r[0] not in kinds or r[3] not in k.nutrients or r[5] not in k.sources or not 0 < r[4] <= 1]
+    of = []
+    for i, group in k.group.items():
+        family = set(k.family(i))
+        kind = next((x['kind'] for x in said['kinds'] if not family & set(x.get('not', ())) and (family & set(x.get('for', ())) or group in x.get('groups', ()))), None)
+        if kind and not family & set(said['already']):
+            of.append((i, kind))
+    return of, left, wrong
 
 
 def servings(folder=FOLDER):

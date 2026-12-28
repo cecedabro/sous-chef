@@ -125,6 +125,7 @@ class Breakdown:
     complete: bool                                      # False: the real total is this or more
     gives: tuple                                        # engine.portion.Gives, the most first
     without: tuple                                      # the foods without a number, by name
+    says: str = 'An estimate from the ingredients, roughly counted for how they are cooked where we know it. Not measured, and not medical advice.'      # always show it
 
 
 @dataclass(frozen=True)
@@ -314,7 +315,7 @@ class Filters:
             parts[n] = Part(name, amount, unit, amount is not None and not missing, missing, goal and goal.amount, goals.percent(amount, goal.amount) if goal and amount is not None else None,
                             goal.note if goal else '', goals.too_much(n, c.amounts, goal.amount) if goal else '')
         out = len(c.left_out)
-        return Serving(True, (f'counted before cooking, for {c.servings} {"person" if c.servings == 1 else "people"}', *([f'{out} of its {c.lines} lines {"is" if out == 1 else "are"} not in it: {"; ".join(c.left_out)}'] if out else ())), c.servings, parts)
+        return Serving(True, (f'an estimate, with what cooking takes away where we know it, for {c.servings} {"person" if c.servings == 1 else "people"}', *([f'{out} of its {c.lines} lines {"is" if out == 1 else "are"} not in it: {"; ".join(c.left_out)}'] if out else ())), c.servings, parts)
 
     def whole_dish(self, recipe):
         """{nutrient: Part} of the whole dish, only for a recipe that does not say for how many people it is; else {}. No goal and no percent: a pan of soup is not somebody's day"""

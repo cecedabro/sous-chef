@@ -289,6 +289,13 @@ class Knowledge:
             out[c].append((i, times, articles))
         return dict(out)
 
+    @cached_property
+    def stays(self):
+        """(kind of food, method, 'away', 'kept' or '', nutrient) -> (share that is left after cooking, table, line in it)"""
+        return {tuple(r[:4]): r[4:] for r in self.db.execute('SELECT kind, method, liquid, nutrient, share, source_id, line FROM cooking_left')}
+    @cached_property
+    def cooking_kind(self): return dict(self.db.execute('SELECT ingredient_id, kind FROM cooking_kind'))
+
     def edible(self, ingredient):
         """(what goes away, share that is left, food with it, food without it), or None"""
         q = 'SELECT away, share, a.name_en, b.name_en FROM edible JOIN nutrition_food a ON a.code = code_with JOIN nutrition_food b ON b.code = code_without WHERE ingredient_id = ?'

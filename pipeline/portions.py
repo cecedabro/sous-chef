@@ -12,6 +12,12 @@ from .cards import ROOT
 def add(db, path):
     """path: the file of db, with everything else in it"""
     k, lines, rows, numbers = Knowledge(path), collections.defaultdict(list), [], []
+    kinds, left, wrong = fill.cooking(k)
+    if wrong:
+        raise SystemExit('Nothing is built. First repair this:\n' + '\n'.join(wrong))
+    db.executemany('INSERT INTO cooking_kind VALUES (?,?)', kinds)
+    db.executemany('INSERT INTO cooking_left VALUES (?,?,?,?,?,?,?)', left)
+    db.commit()                                                                 # k reads them from the file
     for recipe, _, text, sure, options in k.recipe_lines():
         lines[recipe].append(Line(text, sure, options))
     said = fill.servings()                                                      # what we could not read in the recipe ourselves
