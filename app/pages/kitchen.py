@@ -76,7 +76,7 @@ def add(app, c):
             part = item.place if item.place != 'cupboard' else 'spices' if k.group[i] in ('spice', 'herb') else 'pantry'
             when = dates.get(i)
             out[part].append(Food(item, item.days(today), when and (today - when.added).days, when and when.used and (today - when.used).days))
-        first = {'days': lambda x: (x.days is None, x.days or 0), 'name': lambda x: (), 'amount': lambda x: (x.item.level != 'low',), 'added': lambda x: (x.added is None, x.added or 0),
+        first = {'days': lambda x: (x.days is None, x.days or 0), 'name': lambda x: (), 'amount': lambda x: ({'low': 0, 'medium': 1}.get(x.item.level, 2),), 'added': lambda x: (x.added is None, x.added or 0),
                  'used': lambda x: (x.used is not None, -(x.used or 0))}[look()['sort']]
         for some in out.values():
             some.sort(key=lambda x: (*first(x), k.names[x.item.ingredient]))
@@ -174,7 +174,7 @@ def add(app, c):
         until = {i: on for _, i, on in found if i and on} or ({ingredient: dt.date.fromisoformat(date)} if ingredient and date else {})
         done = list(dict.fromkeys(k.names[i] + (f' (until {until[i].day} {until[i]:%B})' if i in until else '') for _, i, _ in found if i))
         unknown = [n for n, i, _ in found if not i]
-        word = {'have': 'in your kitchen', 'low': 'running low', 'gone': 'gone'}[level]
+        word = {'have': 'in your kitchen', 'medium': 'in your kitchen, a medium amount', 'low': 'running low', 'gone': 'gone'}[level]
         said = f"{', '.join(done[:6])}{' and more' if len(done) > 6 else ''}: {word}. " if done else ''
         if done and not kitchen.get('told_amounts', False) and any(re.search(r'\d', bare) for _, bare, _ in dated):
             said += 'The app keeps what you have, not how much. '

@@ -88,8 +88,8 @@
 {% endmacro %}
 
 {% macro amount(level, word=True) %}
-{# How much there is: three green blocks is enough, one yellow block is low. Never by the colour alone #}
-<span class="amount {{ level }}"><i></i><i></i><i></i>{% if word and level != 'have' %}<span>{{ level }}</span>{% endif %}</span>
+{# How much there is: the three bars of the sign in the filter, 3, 2, 1 or 0 of them filled. Never by the colour alone. word=False: next to a word that says it already #}
+<span class="amount {{ level }}"{% if not word %} aria-hidden="true"{% elif level in ('have', 'medium') %} role="img" aria-label="{{ {'have': 'enough', 'medium': 'medium'}[level] }}"{% endif %}><svg viewBox="3 3 18 18" aria-hidden="true"><path d="M4 20v-5h4v5z"/><path d="M10 20V10h4v10z"/><path d="M16 20V4h4v16z"/></svg>{% if word and level in ('low', 'gone') %}<span>{{ level }}</span>{% endif %}</span>
 {% endmacro %}
 
 {% macro tick(name, value, text, on, more='', kind='checkbox', id='', off=False) %}
@@ -110,7 +110,7 @@
 {% macro food(x) %}
 {# One thing in the kitchen with its four facts. On the picture: days left and the amount. Below the name: when it came, and when you last cooked with it. Opens the dialog d-<ingredient> #}
 {% set i, low = x.item.ingredient, x.item.level == 'low' %}
-<button class="food" data-key="{{ i }}" data-open="d-{{ i }}" aria-label="{{ names[i] }}{% if x.days is not none %}, {{ 'date passed' if x.days < 0 else 'until today' if x.days == 0 else x.days|span ~ ' left' }}{% endif %}, {{ 'running low' if low else 'enough' }}{% if x.added is not none %}, added {{ x.added|ago }}, {{ 'last cooked with ' ~ x.used|ago if x.used is not none else 'not cooked with yet' }}{% endif %}">
+<button class="food" data-key="{{ i }}" data-open="d-{{ i }}" aria-label="{{ names[i] }}{% if x.days is not none %}, {{ 'date passed' if x.days < 0 else 'until today' if x.days == 0 else x.days|span ~ ' left' }}{% endif %}, {{ {'low': 'running low', 'medium': 'medium left'}.get(x.item.level, 'enough') }}{% if x.added is not none %}, added {{ x.added|ago }}, {{ 'last cooked with ' ~ x.used|ago if x.used is not none else 'not cooked with yet' }}{% endif %}">
 <span class="face">{{ pic(i) }}<span class="marks">{% if x.days is not none %}<span class="mark is-days{{ ' now' if x.days <= 2 else ' soon' if x.days <= 5 }}">{{ 'passed' if x.days < 0 else 'today' if x.days == 0 else x.days|span }}</span>{% endif %}<span class="mark is-amount">{{ amount(x.item.level) }}</span></span></span>
 <b>{{ names[i] }}</b>{% if x.added is not none %}<span class="dates"><span class="is-added">{{ icon('added') }}{{ x.added|ago }}</span><span class="is-used">{{ icon('used') }}{{ x.used|ago if x.used is not none else 'not yet' }}</span></span>{% endif %}</button>
 {% endmacro %}
