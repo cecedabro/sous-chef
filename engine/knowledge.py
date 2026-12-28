@@ -294,6 +294,8 @@ class Knowledge:
         """(kind of food, method, 'away', 'kept' or '', nutrient) -> (share that is left after cooking, table, line in it)"""
         return {tuple(r[:4]): r[4:] for r in self.db.execute('SELECT kind, method, liquid, nutrient, share, source_id, line FROM cooking_left')}
     @cached_property
+    def cooking_weight(self): return {(kind, method): w for kind, method, w in self.db.execute('SELECT kind, method, weight FROM cooking_weight')}
+    @cached_property
     def cooking_kind(self): return dict(self.db.execute('SELECT ingredient_id, kind FROM cooking_kind'))
 
     def edible(self, ingredient):

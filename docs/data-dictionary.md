@@ -114,11 +114,17 @@ What is left of a nutrient after cooking (data/fill/cooking.csv), and which ingr
 
 3,511 rows. Columns: `kind`, `method`, `liquid`, `nutrient`, `share`, `source_id`, `line`.
 
+## cooking_weight
+
+How heavy food is after cooking, divided by before (data/fill/cooking-weight.csv). Only for the weight of a dish, never for its nutrients.
+
+52 rows. Columns: `kind`, `method`, `weight`, `source_id`, `line`.
+
 ## recipe_nutrition
 
 The numbers of the recipes that have them.
 
-117,504 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
+116,370 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
 
 ## taste_food
 

@@ -131,6 +131,10 @@ CREATE TABLE cooking_left (
   nutrient TEXT NOT NULL REFERENCES nutrient(id), share REAL NOT NULL CHECK (share > 0 AND share <= 1),
   source_id TEXT NOT NULL REFERENCES source(id), line TEXT NOT NULL,      -- line: the one in that table
   PRIMARY KEY (kind, method, liquid, nutrient));
+-- How heavy food is after cooking, divided by before (data/fill/cooking-weight.csv). Only for the weight of a dish, never for its nutrients.
+CREATE TABLE cooking_weight (
+  kind TEXT NOT NULL, method TEXT NOT NULL, weight REAL NOT NULL CHECK (weight > 0), source_id TEXT NOT NULL REFERENCES source(id), line TEXT NOT NULL,
+  PRIMARY KEY (kind, method));
 -- The numbers of the recipes that have them.
 CREATE TABLE recipe_nutrition (
   recipe_id TEXT NOT NULL REFERENCES recipe_serving(recipe_id), nutrient TEXT NOT NULL REFERENCES nutrient(id),

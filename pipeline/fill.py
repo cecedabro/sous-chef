@@ -59,6 +59,10 @@ def cooking(k, folder=FOLDER, choices=ROOT/'knowledge/cooking.yaml'):
     return of, left, wrong
 
 
+def cooking_weights(folder=FOLDER):
+    return [(r['kind'], r['method'], float(r['weight']), r['source'], r['row']) for r in link.read(folder/'cooking-weight.csv')]
+
+
 def servings(folder=FOLDER):
     """{(recipe, 'people' or 'pieces'): (number, what one is called)}, for recipes where we could not read it"""
     return {(r['recipe'], r['kind']): (r['number'], r['thing']) for r in link.read(folder/'servings.csv')}

@@ -37,6 +37,9 @@ ON_THE_BOARD = re.compile(r'(?i)\b(?:for|to|voor|om) (?:the |de |het )?(?:dust|d
 PINCH = re.compile(r'(?i)\b(?:pinch|dash|snufje|mespunt\w*)\b')
 USUAL = 4                                               # a dish that does not say for how many people it is: only to decide which foods are big enough to name. Never to divide by
 MOST_IN_A_DISH = 20_000                                 # kcal in a whole dish. More: we read an amount wrongly
+LIQUID = {'drink and liquid', 'stock and soup'}
+DRY = {'pasta', 'rice', 'oats', 'whole grain', 'lentil', 'dried pulse'}         # kinds in knowledge/cooking.yaml that take up water
+BIG_PART = .25                                          # a line that we are not sure of stops the numbers when it is so much of the weight of the dish
 TOO_LITTLE = 50                                         # kcal. Less, and a food is missing: then what is missing is the dish
 SALTY = {'salt', 'sodium'}                              # "salt to taste" does count for these
 
@@ -121,7 +124,11 @@ def of_recipe(k, lines):
     some = [(l, w) for l, w in lines if counts(k, l, w)]
     known = [(l.options[0], on_the_plate(k, l, w), amounts.state_of(l.text)) for l, w in some]
     heavy = [k.names[l.options[0]] for l, w in lines if l.options and not counts(k, l, w) and not beside(l) and (k.group[l.options[0]] in HEAVY or set(k.family(l.options[0])) & HEAVY or set(k.family(l.options[0])) & RICH and re.search(r'\d', l.text))]
-    heavy += [plain(l.text) for l, w in lines if not l.options and (said := amounts.said_weight(l.text)) and (said is amounts.UNSURE or said.grams >= 100)]
+    dish = sum(g for i, g, _ in known if i not in A_LITTLE)
+    for l, _ in lines:
+        light = {k.group[o] for o in l.options} <= {'vegetable', 'fruit'}                # 100 g of some vegetable: name it, but the rest still says something
+        if (g := doubtful_weight(l)) >= 100 and (not l.options or not beside(l) and not light and g >= BIG_PART * (dish + g)):
+            heavy.append(plain(l.text))
     return amounts.nutrition(k, known, lambda at, profile, nutrient: stays(k, some[at][0], profile, nutrient).share), len(known), len(lines), list(dict.fromkeys(heavy))
 
 
@@ -141,8 +148,58 @@ def counts(k, line, weight):
 
 
 def plain(text):
-    """"2 cups (400 g) thing" -> "cups": a line that we do not understand, short enough to name"""
-    return re.sub(r'^[\d\W]+|\(.*', '', text)[:40].strip()
+    """"1 package (17 oz (482 g)) prepared beef tips" -> "package prepared beef tips": a line that we do not understand, short enough to name"""
+    while (shorter := re.sub(r'\s*\([^()]*\)', '', text)) != text:
+        text = shorter
+    return re.sub(rf'^(?:[\d\W]+(?:{"|".join(amounts.GRAMS)})?\b)+[\W\d]*|\(.*', '', text)[:40].strip() or text[:40].strip()
+
+
+def after_cooking(k, line, in_liquid):
+    """How many times its weight a food is after cooking, or None. in_liquid: the recipe names the liquid, so what the food takes up or loses is in the dish already"""
+    i, state = line.options[0], amounts.state_of(line.text)
+    kind, profile = k.cooking_kind.get(i), amounts.profile(k, i, state)
+    if not profile or profile.state in ('cooked', 'tinned') or state in ('cooked', 'tinned'):
+        return 1
+    if kind in DRY and not line.cooked:
+        return None                                     # dry pasta: how is it cooked?
+    if not line.cooked or line.cooked.method in heat.WET and in_liquid and not line.cooked.away:
+        return 1
+    known = k.cooking_weight.get((kind, line.cooked.method))
+    if kind in DRY and line.cooked.method in heat.WET:
+        known = known or amounts.when_cooked(k, i, state)
+        return known if known > 1 else None             # no table has it dry and cooked
+    return known or 1
+
+
+def dish_weight(k, lines):
+    """How heavy the whole dish is, about: everything that goes in, and the water that rice or pasta takes up. -> grams, or None when something that matters has no weight.
+
+    Before cooking: how much water evaporates we do not know. Then a portion holds a little more than we say.
+    """
+    wet = [l for l, w in lines if l.sure and k.group[l.options[0]] in LIQUID]
+    total = 0
+    for l, w in lines:
+        if not l.sure or not l.options:
+            if re.search(r'[a-z]', l.text, re.I) and not beside(l):
+                return None
+            continue
+        if not w:
+            if l in wet and not SMALL.search(l.text) or matters(k, l) and not beside(l) and not SMALL.search(l.text):
+                return None                             # soup without its water would be far too strong
+            continue
+        if l.cooked and l.cooked.away and any('water' in k.family(x.options[0]) for x in wet):
+            return None                                 # is that the water that is thrown away?
+        becomes = after_cooking(k, l, bool(wet))
+        if not becomes:
+            return None
+        total += on_the_plate(k, l, w) * becomes
+    return total or None
+
+
+def doubtful_weight(line):
+    """The grams that stand in a line that we are not sure of: "1 package (482 g) beef tips with gravy" is more than some gravy. 0 = no weight in it"""
+    said = None if line.sure else amounts.said_weight(line.text)
+    return 0 if not said else 100 if said is amounts.UNSURE else said.grams
 
 
 def weigh(k, recipe, lines, steps):
@@ -223,14 +280,14 @@ def one(k, nutrient, food, people, foods, out):
     """One nutrient -> (amount in one serving or None, the foods of which its number is missing). foods: [(name, its Nutrition)] of what weighs enough to matter"""
     if nutrient in SALTY and 'salt' in food and food['salt'][1] / (people or USUAL) > MOST_SALT:
         return None, ('salt',)
-    gaps = [k.names[l.options[0]] if l.options else l.text for l in out if not next_to_nothing(k, l, nutrient)]
+    gaps = [k.names[l.options[0]] if l.options and doubtful_weight(l) < MATTERS else plain(l.text) if l.options else l.text for l in out if not next_to_nothing(k, l, nutrient)]
     gaps += [name for name, profile in foods if nutrient not in profile.values]
     return food[nutrient][1] / (people or 1) if nutrient in food else None, tuple(dict.fromkeys(gaps))
 
 
 def next_to_nothing(k, line, nutrient):
     """A line without a weight that cannot change this nutrient much: "pepper to taste", or oil when you ask for iron. A food without a number is never one."""
-    if not line.options or nutrient in SALTY and 'salt' in line.options:
+    if not line.options or nutrient in SALTY and 'salt' in line.options or doubtful_weight(line) >= MATTERS:
         return False
     if PINCH.search(line.text):
         return True
