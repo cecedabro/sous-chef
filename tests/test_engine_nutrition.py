@@ -103,6 +103,51 @@ class ADay(unittest.TestCase):
         self.assertEqual(say('vitamin-a', 750, vitamin_a=(9000, ()), retinol=(8000, ())), limit['say']) # liver
         self.assertIn('do not know', say('vitamin-a', 750, vitamin_a=(9000, ()), retinol=(None, ('liver',))))
 
+    def test_one_amount_a_day_everywhere(self):
+        kitchen = Kitchen(':memory:')
+        kitchen.cooked('x', 'x', [('carrot', 100), ('salmon', 100)], [], 1, 1)
+        dish = next(c for c in K.recipe_servings.values() if c.per == 'serving')
+        for about in ({}, {'sex': 'women'}, {'sex': 'men', 'born': kitchen.today().year - 20}, {'sex': 'women', 'after_menopause': True}):
+            kitchen.set_about(**{'sex': None, 'born': None, 'after_menopause': False, **about})
+            you = kitchen.about()
+            day = goals.daily(you)
+            seen = [{n: g.amount for n, g in goals.of_a_day(you).items()}, {s.id: s.day for s in goals.shares(dish, K.nutrients, you)}, {n: a[0] for n, a in goals.advice(kitchen).items()},
+                    {n: d[0] for n, d in goals.reference(kitchen)['daily'].items()}, {r['id']: r['goal'] for r in goals.week(K, kitchen)['rows']}]
+            for some in seen:
+                self.assertGreater(len(some), 5)
+                self.assertEqual(some, {n: day[n].amount for n in some})
+
+    def test_who_says_the_amount(self):
+        day = goals.daily({'sex': 'women', 'age': 40})
+        self.assertEqual((day['iron'].amount, day['iron'].who, day['salt'][:2], day['salt'].who, day['salt'].limit), (16, 'EFSA: women, 40 years', (5, 'g'), 'EFSA', True))
+        self.assertEqual({n for n, d in day.items() if d.who == goals.LABEL}, {'energy-kcal', 'protein', 'carbohydrate', 'fat', 'fat-saturated', 'sugars', 'vitamin-b1', 'vitamin-b3'})
+        self.assertEqual({n for n, d in day.items() if d.limit}, {'fat', 'fat-saturated', 'sugars', 'salt'})
+        for n, d in day.items():
+            if n in K.nutrients:
+                self.assertEqual(d.unit, K.nutrients[n][2], n)
+        for at, sex in enumerate(('men', 'women')):                             # the two files of EFSA say the same
+            day = goals.daily({'sex': sex, 'age': 40})
+            self.assertEqual({n: day[n].amount for n in goals.EFSA['amounts']}, {n: row[at] for n, row in goals.EFSA['amounts'].items()})
+
+    def test_the_old_choice_on_me_is_not_lost(self):
+        s = Kitchen(':memory:')
+        s.set('reference', 'men')
+        self.assertEqual((s.about(), goals.reference(s)['daily']['iron'].amount), ({'sex': 'men'}, 11))
+        s.set_about(born=s.today().year - 40)
+        self.assertEqual(s.about(), {'sex': 'men', 'age': 40})
+        s.set_about(sex='women')
+        self.assertEqual(s.about()['sex'], 'women')                             # what you said last
+        s.set_about(sex=None)
+        self.assertNotIn('sex', s.about())
+        s = Kitchen(':memory:')
+        s.set('reference', 'label')
+        self.assertEqual(s.about(), {})
+
+    def test_vitamin_d_is_never_on_the_low_side(self):
+        row = dict(percent=5, limit=False, known=10)
+        week = dict(meals=20, lines=10, counted=10, rows=[dict(id='energy-kcal', percent=100, limit=False, known=10), *[dict(row, id=n) for n in ('vitamin-d', 'iodine', 'vitamin-b3', 'iron')]])
+        self.assertEqual([r['id'] for r in goals.on_the_low_side(week)], ['iron'])
+
     def test_about_you(self):
         s = Kitchen(':memory:')
         self.assertEqual(s.about(), {})
