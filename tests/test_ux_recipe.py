@@ -3,6 +3,8 @@ import re
 import unittest
 from html import unescape
 
+from app.logic.filters import Filters
+from app.logic.find import Finder
 from app.logic.kitchen import Kitchen
 from app.web import create
 from fastapi.testclient import TestClient
@@ -26,6 +28,14 @@ class Recipe(unittest.TestCase):
     @staticmethod
     def energy(page):
         return float(re.search(r'data-key="energy-kcal".*?<b>(?:≥ )?([\d,.]+) kcal', page, re.S)[1].replace(',', ''))
+
+    def test_the_page_shows_the_numbers_of_the_filter(self):
+        filters = Filters(Finder(self.k))
+        for what, get in (('serving', lambda r: filters.serving(r, self.kitchen.about()).parts), ('dish', filters.whole_dish)):
+            for r in [r for r, s in self.k.recipe_servings.items() if s.per == what][::150]:
+                want = get(r)['energy-kcal'].amount
+                if want is not None:
+                    self.assertAlmostEqual(self.energy(self.page(r)), want, delta=max(1, want * .01), msg=r)
 
     def test_numbers_always_stand_with_the_disclaimer(self):
         for r in (self.person, self.dish):

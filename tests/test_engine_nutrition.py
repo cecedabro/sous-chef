@@ -7,7 +7,6 @@ from app.logic import goals
 from app.logic.filters import Count, Filters, Wish
 from app.logic.find import Finder
 from app.logic.kitchen import Kitchen
-from app.pages import cook
 from engine import amounts, portion
 from engine.allergens import compared
 from engine.answer import NO, UNKNOWN, YES
@@ -54,8 +53,7 @@ class OneServing(unittest.TestCase):
         self.assertEqual([amounts.state_of(x) for x in ('1 cup parsley, washed, dried, and chopped', '1 cup parsley, rinsed and dried', '1 tbsp dried parsley')], [None, None, 'dried'])
 
     def test_the_page_and_the_filter_agree(self):
-        """The recipe page counts for itself. It must show numbers for the same dishes, and the same ones"""
-        self.assertEqual((cook.MOST_KCAL, cook.MOST_SALT), (portion.MOST_KCAL, portion.MOST_SALT))
+        """Counting the lines of a recipe gives the same numbers as the filter. The page itself: tests/test_ux_recipe.py"""
         for r in KNOWN[::25]:
             food, counted, total, heavy = goals.of_recipe(K, F.finder.page(r)['lines'])
             self.assertFalse(heavy or counted * 2 < total and not K.recipe_servings[r].per, r)
