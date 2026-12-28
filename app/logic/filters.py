@@ -8,14 +8,16 @@ Two fields are no filter, see NO_FILTER: which "we do not know" you want to see 
 """
 import dataclasses
 import json
+import re
 from dataclasses import dataclass, field
+from functools import cached_property
 
 from engine import tools
 from engine.allergens import compared
 from engine.answer import NO, UNKNOWN, YES, Answer
 from engine.cuisines import inside
 from engine.effort import LEVELS, duration, effort
-from engine.portion import breakdown
+from engine.portion import breakdown, dish_weight, load
 from . import goals, kitchen
 from .find import Recent
 
@@ -23,6 +25,8 @@ HOME = {'all': 0, 'few': 3, 'more': 8}                  # how many things you ma
 DIETS = (*kitchen.DIETS, 'meat')                       # meat: only dishes that have it
 FROM_ME = ('allergies', 'tools')                       # always as in Me: a quick pick never holds them, so an old pick cannot hide a new allergy
 NO_FILTER = ('maybe', 'you')
+DENSEST = {'dessert': 300, 'soup': 250, 'main-dish': 250, 'porridge': 250}            # kcal per 100 g. More is no plate or bowl of it, but dry lasagne sheets, icing or biscuits in the wrong category
+OMELETTE = re.compile(r'(?i)omelet|frittata|tortilla|scrambl|roerei')       # the portion of an egg dish is an omelette, not deviled eggs
 ALL = {}                                                # name -> (method, the sentence for the dishes that we do not know), filled by @filter
 
 
@@ -104,6 +108,17 @@ class Part:
     percent: int | None                                 # of that goal
     note: str                                           # always show it with this nutrient
     say: str                                            # when it is more than a whole day
+
+
+@dataclass(frozen=True)
+class NormalPortion:
+    """What is in one normal portion of a dish that does not say for how many people it is. A help to compare, not the serving of this recipe"""
+    words: str                                          # 'a bowl of soup'
+    grams: int
+    dish: int                                           # what the whole dish weighs, about, before water evaporates
+    parts: dict                                         # nutrient -> Part, without goal and percent
+    says: str = 'A normal portion of this kind of dish, from the Norwegian food table. The recipe does not say how big a portion is. The weight of the dish is roughly counted, and water that cooks away is not taken off.'      # always show it
+    url: str = 'https://www.matvaretabellen.no/en/'
 
 
 @dataclass(frozen=True)
@@ -320,6 +335,24 @@ class Filters:
     def whole_dish(self, recipe):
         """{nutrient: Part} of the whole dish, only for a recipe that does not say for how many people it is; else {}. No goal and no percent: a pan of soup is not somebody's day"""
         return {n: Part(self.k.nutrients[n][0], amount, self.k.nutrients[n][2], amount is not None and not missing, missing, None, None, '', '') for n, (amount, missing) in self.k.recipe_servings[recipe].whole.items()}
+
+    @cached_property
+    def portion_of(self):
+        """category -> (kind of dish, words, grams)"""
+        return {c: (kind, d['words'], d['grams']) for kind, d in load('portions.yaml')['dishes'].items() for c in d['categories']}
+
+    def normal_portion(self, recipe):
+        """One bowl of the soup -> NormalPortion. None: the recipe says for how many people it is, we have no portion for this kind of dish, or we do not know what the dish weighs"""
+        whole, info = self.k.recipe_servings[recipe].whole, self.finder.info[recipe]
+        kind, words, grams = self.portion_of.get(info['category'], ('', '', 0))
+        if not whole or not kind or kind == 'egg-dish' and not OMELETTE.search(info['title']):
+            return None
+        dish = dish_weight(self.k, self.finder.page(recipe)['lines'])
+        kcal = whole['energy-kcal'][0]
+        if not dish or dish < grams or not kcal or kcal / dish * 100 > DENSEST.get(kind, 900):
+            return None
+        parts = {n: Part(p.name, p.amount and p.amount * grams / dish, p.unit, p.complete, p.missing, None, None, '', '') for n, p in self.whole_dish(recipe).items()}
+        return NormalPortion(words, grams, round(dish), parts)
 
     def breakdown(self, recipe, nutrient):
         """Which food gives how much of this number. -> Breakdown, or None when the dish has no numbers"""

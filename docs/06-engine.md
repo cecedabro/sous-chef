@@ -393,6 +393,8 @@ One model: a filter is a field in `Wish` and a method with `@filter` above it, t
     - No way found, no number in the table: counted raw, and `Gives.why` says so. Protein, fat, carbohydrate, fibre and vitamin D are never changed, because the tables say nothing about them.
     - Wine and beer keep all their alcohol here: that is too high, and not solved yet.
     - It is rough. Claude read about 140 foods in 40 recipes next to their steps: about 1 in 8 was wrong before the last repairs, and about 1 in 4 not found. Nobody else checked it.
+- **A doubtful line with a big weight:** "1 package (482 g) beef tips with gravy" is not some gravy. The line is always named, and when it is a quarter of the dish or more (and no vegetable or fruit) there are no numbers.
+- **One normal portion:** `filters.normal_portion(recipe)`, such as "a bowl of soup", 350 g, for a dish that does not say for how many people it is. Only when everything that matters has a weight, also the water. It is None for the most of them, and that is right: half a weight gives a wrong bowl. The weight is before water evaporates.
 - **What it leaves out:** the bones and shells. Mussels in the shell count for 32%, the British "edible proportion"; "100 g mussels" does not say if the shells are on, so it is not known.
 
 ### For the recipe page

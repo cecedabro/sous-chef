@@ -17,6 +17,7 @@ def add(db, path):
         raise SystemExit('Nothing is built. First repair this:\n' + '\n'.join(wrong))
     db.executemany('INSERT INTO cooking_kind VALUES (?,?)', kinds)
     db.executemany('INSERT INTO cooking_left VALUES (?,?,?,?,?,?,?)', left)
+    db.executemany('INSERT INTO cooking_weight VALUES (?,?,?,?,?)', fill.cooking_weights())
     db.commit()                                                                 # k reads them from the file
     for recipe, _, text, sure, options in k.recipe_lines():
         lines[recipe].append(Line(text, sure, options))
