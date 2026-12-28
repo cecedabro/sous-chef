@@ -157,3 +157,10 @@ The app itself, with pretend food. Which food has the most iron, in two taps, pe
 ![Phone](19-the-filter-in-learn/phone.png)
 ![The filter](19-the-filter-in-learn/filter.png)
 ![Laptop](19-the-filter-in-learn/laptop.png)
+
+## 20. One amount for a day (28 December 2026)
+
+The app itself, with pretend food. The page of a nutrient, the list in Learn, the bars of a food and the choice on Me all use the amounts of EFSA now, as the filters did already.
+
+![Phone](20-one-amount-for-a-day/phone.png)
+![Laptop](20-one-amount-for-a-day/laptop.png)

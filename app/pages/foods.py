@@ -95,10 +95,10 @@ class FoodChooser:
             unknown = found.hidden.get(n, (0, 0))[1] if found and getattr(w, n) else 0
             if unknown or n in w.maybe:
                 doubts[n] = (unknown, what, n in w.maybe, to(maybe=tuple(m for m in DOUBT if (m in w.maybe) != (m == n))))
-        day = goals.of_a_day(kitchen.about())
+        day, need = goals.of_a_day(kitchen.about()), goals.daily(kitchen.about())
         limit = lambda n: next(((side, getattr(w, side)[n]) for side in SIDES if n in getattr(w, side)), ('', None))
         macros = [dict(id=n, name=name, unit=unit, side=limit(n)[0] or usual, now=limit(n)[1], steps=steps, step=Chooser.step(steps, limit(n)[1])) for n, (name, unit, usual, steps) in MACROS.items()]
-        micros = [dict(id=n, name=self.name(n), unit=k.nutrients[n][2], side=limit(n)[0] or ('most' if n in goals.INTAKE['limits'] else 'least'), now=limit(n)[1], day=day.get(n)) for some in self.sorts.values() for n in some if n in SMALL]
+        micros = [dict(id=n, name=self.name(n), unit=k.nutrients[n][2], side=limit(n)[0] or ('most' if n in need and need[n].limit else 'least'), now=limit(n)[1], day=day.get(n)) for some in self.sorts.values() for n in some if n in SMALL]
         return dict(choice=x, wish=w, me=me, open=open if open in SECTIONS else '', sections=SECTIONS, says=said, labels=labels, doubts=doubts, here=self.url(x, kitchen), reset=self.url(Choice(self.foods.standard(kitchen), x.q), kitchen), total=found.total if found else 0,
                     sorts={title: {n: self.name(n) for n in some} for title, some in self.sorts.items()}, per=PER, orders=ORDER, top=[(self.name(n), at(sort=n)) for n in TOP], groups=sorted(self.sizes.items(), key=lambda g: -g[1]), seasons=SEASONS, seasons_known=len(k.seasons), homes=HOME, diets=DIETS, states=STATES, numbers=NUMBERS,
                     macros=macros, micros=micros, part=part if part == 'micros' else '', sides=SIDES, portion=at(per='portion'), by=self.name(x.sort).lower() if x.sort != 'name' else '',

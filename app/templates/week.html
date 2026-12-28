@@ -18,7 +18,7 @@
 
 <details><summary>All nutrients, for the {{ w.days }} day{{ 's' if w.days != 1 }} you logged</summary>
 <table class="facts">{% for r in w.rows %}<tr><td class="name">{{ r.name }}{% if r.id == 'fat' %} <span class="soft">(20 to 40% of your energy is fine)</span>{% elif r.limit %} <span class="soft">(less is fine)</span>{% endif %}<br><span class="soft">known for {{ r.known }} of {{ w.counted }}</span></td><td>{{ level(r.percent, 'limit' if r.limit else '') }}</td><td class="n">{{ r.percent|round|int }}%</td><td class="soft best">{% for i in r.best %}{{ names[i] }}{{ ', ' if not loop.last }}{% endfor %}</td></tr>{% endfor %}</table>
-<p class="soft">Compared with {{ reference.name }}: {{ out(reference.url, reference.source) }}. You can change this in <a href="/me">Me</a>. Not medical advice.</p></details>
+<p class="soft">Compared with {{ reference.name }}. {{ out(reference.url, 'The amounts of EFSA') }}. For women or for men: choose it in <a href="/me">Me</a>. Not medical advice.</p></details>
 {% else %}
 <section class="card"><p>Nothing logged in the last 7 days. Open a dish and press "I cooked this". Then you see here how your week looks next to the official advice.</p><p><a class="btn main" href="/cook">Find a dish</a></p></section>
 {% endif %}

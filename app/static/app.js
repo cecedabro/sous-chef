@@ -121,7 +121,7 @@ let slow; const waits = on => { clearTimeout(slow); if (on) slow = setTimeout(()
 const again = performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
 if (!again || history.state?.seen === undefined) address(location.href);
 const inside = () => window.navigation ? navigation.canGoBack : history.length > 1 && document.referrer.startsWith(location.origin + '/');
-addEventListener('pagereveal', e => e.viewTransition?.ready.catch(() => {}));   // a page that nobody sees, in a covered window, opens without the fade
+addEventListener('pagereveal', e => e.viewTransition?.ready.catch(() => {}));   // a page that cannot fade just opens. When app.css is not in the browser yet, Chrome still writes "Transition was aborted" once: no script can catch that
 document.addEventListener('touchstart', () => {}, {passive: true});   // an iPhone shows a pressed button only when somebody listens
 document.addEventListener('click', e => { const timer = e.target.closest('[data-timer]'); if (timer) startTimer(timer);
   const a = e.target.closest('a[href]'); if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target || a.origin !== location.origin) return;

@@ -163,15 +163,16 @@ def add(app, c):
     @app.get('/learn/ingredients/{i}')
     def ingredient(request: Request, i: str):
         c.known(i)
-        d = dossier(book, i, goals.INTAKE['amounts'])
-        rows = [r for some in d.nutrients.values() for r in some if r['percent'] and r['id'] not in goals.INTAKE['limits'] and not r['id'].startswith(('energy', 'carbohydrate'))]
+        day = goals.daily(c.kitchen.about())
+        d = dossier(book, i, day)
+        rows = [r for some in d.nutrients.values() for r in some if r['percent'] and not day[r['id']].limit and not r['id'].startswith(('energy', 'carbohydrate'))]
         wild = book.wild.get(i)
         pairs = collections.defaultdict(list)
         for x, n, why in d.goes_with:
             pairs[next((title for title, groups in PAIRS.items() if k.group[x] in groups), 'Also')].append((x, n, why))
         lessons = [x for x in LESSONS.values() if i in x['needs']]
         return c.show(request, 'ingredient', d=d, pairs={title: pairs[title][:6] for title in [*PAIRS, 'Also'] if pairs[title]}, lessons=lessons, own_mixes=book.mixes_named(i), nobody_eats_100g=d.group in ('herb', 'spice'), season=season_of(c.kitchen.today()), stock=c.kitchen.stock(), rich=sorted(rows, key=lambda r: -r['percent'])[:5], cards=k.cards, titles=k.titles,
-                      wild=wild, wild_page=f"catalogue/wild/{book.articles[wild['article']]}" if wild and wild['article'] in book.articles else None, mine=c.mine, label=goals.INTAKE)
+                      wild=wild, wild_page=f"catalogue/wild/{book.articles[wild['article']]}" if wild and wild['article'] in book.articles else None, mine=c.mine, day=day, says=dict.fromkeys((day[r['id']].who, day[r['id']].url) for some in d.nutrients.values() for r in some if r['percent'] is not None))
 
     @app.get('/learn/nutrients/{n}')
     def nutrient(request: Request, n: str):
@@ -179,7 +180,7 @@ def add(app, c):
         goal = goals.advice(c.kitchen).get(n)
         if not goal:
             raise HTTPException(404)
-        stock, avoid, limit = c.kitchen.stock(), c.finder.avoid(c.kitchen), n in goals.INTAKE['limits']
+        stock, avoid, limit = c.kitchen.stock(), c.finder.avoid(c.kitchen), goals.daily(c.kitchen.about())[n].limit
         some = goals.foods_with(k, n, avoid)
         amount = lambda x: f'{x:.3g} {goal[1]}'
         dishes, seen = [], set()
