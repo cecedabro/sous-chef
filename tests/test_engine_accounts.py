@@ -154,10 +154,10 @@ class Guests(House):
                     continue
                 for method in route.methods - {'HEAD'}:
                     r = self.guest.request(method, fill(route.path), data={'name': 'x', 'token': 'x', 'password': 'x'} if method == 'POST' else None)
-                    if not (r.status_code == 401 and r.text == 'For this you need an account.' or r.status_code == 303 and r.headers['location'].startswith('/start') and route.path != '/start'):
+                    if not (r.status_code == 401 and r.text == 'For this you need an account.' or r.status_code == 303 and r.headers['location'].startswith('/start') and route.path not in ('/start', '/join/look')):
                         got[method].add(route.path)
         self.assertEqual(got, {'GET': {'/start', '/join', '/cook', '/recipe/{r:path}', '/learn', '/learn/find', '/learn/taste', '/learn/ingredients/{i}', '/learn/nutrients/{n}', '/learn/{kind}/{name}', '/read/{f:path}', '/exact/{name}', '/surprise/{i}', '/suggest', '/sources'},
-                               'POST': {'/sign-in', '/join', '/passkeys/ask', '/passkeys/sign-in'}})
+                               'POST': {'/sign-in', '/join', '/join/look', '/passkeys/ask', '/passkeys/sign-in'}})
 
     def test_the_kitchen_of_a_guest_is_locked(self):
         kitchen = self.c.kitchens.of(GUEST)
@@ -171,11 +171,14 @@ class Guests(House):
 
     def test_back_to_where_you_were(self):
         r = self.guest.get('/week')
-        self.assertEqual(r.headers['location'], '/start?back=%2Fweek&said=For%20this%20you%20need%20an%20account.')
+        self.assertEqual(r.headers['location'], '/start?back=%2Fweek&why=open')
         self.assertIn('name="back" value="/week"', self.guest.get(r.headers['location']).text)
         self.assertEqual(browser(self.app).post('/sign-in', data=dict(name='anna', password=SECRET + 'Anna', back='/week')).headers['location'], '/week')
         r = self.guest.post('/save', data=dict(recipe=RECIPE), headers={'referer': f'{URL}/recipe/{RECIPE}'})
         self.assertIn('back=%2Frecipe%2F2%2F20-minute', r.headers['location'])
+        self.assertIn('why=save', r.headers['location'])
+        self.assertIn(f'href="/recipe/{RECIPE}"', self.guest.get(r.headers['location']).text)
+        self.assertEqual([door.for_guests(x) for x in ('/cook?q=leek', '/week', '/', '/start', '//evil.example/cook', 'http://evil.example/cook', '')], ['/cook?q=leek', *['/cook'] * 6])
         r = self.guest.post('/save', data=dict(recipe=RECIPE), headers={'referer': 'http://evil.example/x'})
         self.assertIn('back=%2F&', r.headers['location'])
         who = browser(self.app)
@@ -205,7 +208,7 @@ class Guests(House):
 
 class ComingIn(House):
     def setUp(self):
-        for limit in (*self.c.accounts.wrong.values(), self.c.accounts.joining, self.app.state.door.pages, self.app.state.door.keys):
+        for limit in (*self.c.accounts.wrong.values(), self.c.accounts.joining, self.c.accounts.looking, self.app.state.door.pages, self.app.state.door.keys):
             limit.times.clear()
 
     def test_the_cookie(self):
@@ -282,6 +285,31 @@ class ComingIn(House):
         for people, days in ((0, 1), (21, 1), (1, 0), (1, 31)):
             self.assertRaises(Refused, a.invite, me, people, days)
 
+    def test_look_at_an_invite_first(self):
+        a, day = Accounts(':memory:'), dt.date.today()
+        a.make_owner('0' * 32, 'Olga', SECRET)
+        me = Person('0' * 32, 'Olga', 'owner')
+        token, made = a.invite(me, 2, 7, 'friends')
+        self.assertEqual(a.look(token), acc.Look('good', True, 2, day + dt.timedelta(days=7), 'friends'))
+        self.assertEqual(a.invites()[0].used, 0)
+        a.join(token, 'Anna', SECRET)
+        self.assertEqual((a.look(token).says, a.look(token).left), ('good', 1))
+        a.join(token, 'Ben', SECRET)
+        self.assertEqual(a.look(token).says, 'full')
+        one, made = a.invite(me, 1, 1)
+        self.assertFalse(a.look(one).group)
+        a.today = lambda: day + dt.timedelta(days=2)
+        self.assertEqual(a.look(one).says, 'too old')
+        a.drop_invite(me, made.id)
+        self.assertEqual((a.look(one), a.look('')), (acc.Look('unknown'), acc.Look('unknown')))
+        r = self.guest.post('/join/look', data=dict(token=self.token)).json()
+        self.assertEqual((r['says'], r['group'], r['note']), ('good', True, 'friends'))
+        self.assertEqual(self.guest.post('/join/look').json()['says'], 'unknown')
+        for _ in range(30):
+            r = self.guest.post('/join/look', data=dict(token='x'))
+        self.assertEqual(r.status_code, 429)
+        self.assertIn(acc.RULES['password'], self.guest.get('/join').text)
+
     def test_one_place_and_two_people_at_the_same_moment(self):
         a = Accounts(':memory:')
         a.make_owner('0' * 32, 'Olga', SECRET)
@@ -305,6 +333,15 @@ class ComingIn(House):
             self.assertNotIn('location', r.headers)
             self.assertNotIn('wrong wrong wrong', r.text)
             self.assertNotIn(SECRET, r.text)
+
+    def test_welcome(self):
+        who = browser(self.app)
+        r = who.post('/join', data=dict(token=self.token, name='Gita', password=SECRET))
+        self.assertEqual((r.headers['location'], who.get('/welcome').status_code, 'Gita' in who.get('/welcome').text), ('/welcome', 200, True))
+        with mock.patch.object(passkeys, 'domain_of', lambda host: ''):
+            self.assertEqual(who.get('/welcome').headers['location'], '/')
+        self.assertTrue(browser(self.app).get('/welcome').headers['location'].startswith('/start'))
+        who.post('/account/delete', data=dict(password=SECRET))
 
     def test_leaving(self):
         who = browser(self.app)
