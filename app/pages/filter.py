@@ -4,6 +4,7 @@ The address holds only what differs from Me. So an old link or bookmark can neve
 The form itself sends everything that is ticked, with f=1. app.js then puts the short address in its place.
 """
 import dataclasses
+import functools
 from dataclasses import dataclass
 from urllib.parse import urlencode
 
@@ -12,16 +13,17 @@ from engine.effort import LEVELS
 from engine.tools import NEEDED, ONE_OF, TOOLS
 from ..logic import goals
 from ..logic.filters import ALL, Wish
-from ..logic.kitchen import PER_SERVING
+from ..logic.kitchen import PER_100, PER_SERVING
 
 KINDS = {'dinner': 'Dinner', 'breakfast': 'Breakfast', 'small': 'Small dishes', 'bread': 'Bread', 'sweet': 'Sweet', 'drink': 'Drinks', 'extra': 'Sauces and extras', '': 'Every kind'}
 HOMES = {'': 'Any', 'all': 'All in stock', 'few': 'Buy up to 3'}
 DIETS = {'': 'Everything', 'no meat': 'No meat', 'vegetarian': 'Vegetarian', 'vegan': 'Vegan'}
 EFFORT = {'easy': 'Easy', 'some work': 'Some work', 'project': 'A project'}
-SECTIONS = {'quick': 'Quick picks', 'meal': 'Kind of dish', 'minutes': 'Time to prepare', 'diet': 'Diet', 'cuisine': 'Cuisine', 'nutrition': 'Nutrition', 'allergies': 'Allergies', 'effort': 'Effort, tools'}
-ALSO = {'new': 'quick', 'map': 'cuisine'}                                   # a page inside a section
+SECTIONS = {'basics': 'Basics', 'nutrition': 'Nutrition', 'cuisine': 'Cuisine', 'allergies': 'Leave out'}
+IN = {'minutes': 'basics', 'diet': 'basics', 'effort': 'basics', 'meal': 'basics', 'cuisine': 'cuisine', 'nutrition': 'nutrition', 'allergies': 'allergies'}      # what can be chosen -> its section
+ALSO = {'new': 'basics', 'map': 'cuisine'}                                  # a page inside a section
 MINUTES = (5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 75, 90, 120, 180)   # small steps where most dishes are. All the way to the left is "any", as with every slider
-MARKS = (15, 30, 45, 60, 90)
+MARKS = (15, 30, 45, 60)
 LONGEST = 1440
 ALLERGENS = {'crustacean': ('Crustaceans', 'shrimp, crab'), 'mollusc': ('Molluscs', 'mussel, squid'), 'nut': ('Nuts', ''), 'sulphite': ('Sulphites', '')}
 READY = {'Ready in 30 min': ({'minutes': 30}, 'spaghetti'), 'All in stock': ({'home': 'all'}, 'egg'), 'No meat': ({'diet': 'no meat'}, 'eggplant'), 'Easy to make': ({'effort': ['easy']}, 'potato')}
@@ -32,7 +34,10 @@ MACROS = {                                                                  # na
     'carbohydrate': ('Carbs', 'g', 'most', tuple(range(10, 160, 10))),
     'fat': ('Fat', 'g', 'most', tuple(range(5, 65, 5))),
     'fibre': ('Fibre', 'g', 'least', tuple(range(1, 11)) + (12, 15, 20))}
-STEPS = {x: 'Over a whole day' if x == 'over' else f'{x}% or more' for x in goals.STEPS}      # short: the list is narrow
+IN_100 = {                                                                  # per 100 g: the steps, and where a slider starts when you add it. Half of the dishes have 102 to 284 kcal
+    'energy-kcal': (tuple(range(25, 401, 25)) + (450, 500, 600), 200), 'protein': ((2, 4, 6, 8, 10, 12, 15, 20, 25, 30), 10), 'carbohydrate': ((2, 5, 10, 15, 20, 25, 30, 40, 50, 60), 20),
+    'fat': ((1, 2, 3, 5, 8, 10, 15, 20, 30, 40), 10), 'fibre': ((1, 2, 3, 4, 5, 6, 8, 10, 15), 3)}
+OF_A_DAY = (1, 2, 5, 10, 15, 20, 30, 50, 75, 100)                           # a vitamin has no usual amount. So its steps are parts of a day, shown as amounts
 SIDES = {'least': 'at least', 'most': 'at most'}
 MOST_TOOLS = 10                                                             # in sight; the rest behind "more"
 LANDS = {'Northern America': '1/1/span 2/span 4', 'Northern Europe': '1/5/auto/span 4', 'Eastern Asia': '1/9/span 2/span 4', 'Western Europe': '2/5/auto/span 2', 'Eastern Europe': '2/7/auto/span 2',
@@ -50,6 +55,12 @@ def vitamin(n):
 def nice(name):
     """costa-rican -> Costa Rican, Southern Europe stays"""
     return name if name[:1].isupper() else name.replace('-', ' ').title()
+
+
+def about(x):
+    """0.4137 -> 0.41, 137.2 -> 140: a step of a slider that you can say"""
+    out = float(f'{x:.2g}')
+    return int(out) if out == int(out) else out
 
 
 @dataclass(frozen=True)
@@ -89,7 +100,7 @@ class Chooser:
             if word.strip():
                 i = self.c.by_name(word.strip())
                 without, unknown = ((*without, i), unknown) if i else (without, [*unknown, word.strip()])
-        wish = Wish(per_serving=self.read_macros(query, {} if full else me.per_serving), of_day=self.read_micros(query), you=me.you,
+        wish = Wish(per_serving=self.read_macros(query, {} if full else me.per_serving), per_100=self.read_100(query, {} if full else me.per_100), of_day=self.read_micros(query), you=me.you,
                     maybe=[n for n in ALL if n != 'allergies' and (n in query.getlist('maybe') or not full and n in me.maybe and n not in query.getlist('sure'))], cuisine=self.widest(x for x in query.getlist('cuisine') if not self.filters.strange(Wish(cuisine=(x,)))), home=one('home', HOMES, ''),
                     minutes=min(int(minutes[:6]), LONGEST) if minutes.isascii() and minutes.isdecimal() else 0, effort=some('effort', LEVELS),
                     diet='' if diet == 'any' else diet if diet in DIETS and diet else '' if full else me.diet,
@@ -106,6 +117,22 @@ class Chooser:
             if number.isascii() and number.isdecimal() and side in SIDES:
                 x = min(int(number[:6]), PER_SERVING[n])
                 out[n] = (x, None) if side == 'least' else (None, x)
+            elif said == 'any':
+                out.pop(n, None)
+        return out
+
+    @staticmethod
+    def read_100(query, mine):
+        """protein-100, written like protein. Also the vitamins and minerals, in their own unit: iron-100=least-1.5"""
+        out = dict(mine)
+        for n in (*MACROS, *goals.DISH['nutrients']):
+            said = query.get(n + '-100', '').strip().replace(',', '.')
+            side, _, number = said.partition('-') if '-' in said else (query.get(n + '-100-is', MACROS[n][2] if n in MACROS else 'least'), '', said)
+            if number.isascii() and number.replace('.', '', 1).isdecimal() and side in SIDES:
+                x = min(round(float(number[:9]), 2), PER_100.get(n, 100000))
+                x = int(x) if x == int(x) else x
+                if x or side == 'most':
+                    out[n] = (x, None) if side == 'least' else (None, x)
             elif said == 'any':
                 out.pop(n, None)
         return out
@@ -146,6 +173,7 @@ class Chooser:
                 *([('minutes', w.minutes)] if w.minutes else []), *([('diet', w.diet or 'any')] if w.diet != me.diet else []),
                 *(('cuisine', x) for x in w.cuisine), *(('effort', x) for x in w.effort),
                 *((n, f'least-{lo}' if lo is not None else f'most-{hi}') for n, (lo, hi) in w.per_serving.items() if me.per_serving.get(n) != (lo, hi)), *((n, 'any') for n in me.per_serving if n not in w.per_serving),
+                *((f'{n}-100', f'least-{lo}' if lo is not None else f'most-{hi}') for n, (lo, hi) in w.per_100.items() if me.per_100.get(n) != (lo, hi)), *((f'{n}-100', 'any') for n in me.per_100 if n not in w.per_100),
                 *w.of_day.items(), *(('maybe', x) for x in w.maybe if x not in me.maybe), *(('sure', x) for x in me.maybe if x not in w.maybe),
                 *(('also', x) for x in w.allergies if x not in me.allergies), *(('allow', x) for x in me.allergies if x not in w.allergies),
                 *(('no', x) for x in w.without if x not in me.without), *(('yes', x) for x in me.without if x not in w.without),
@@ -170,12 +198,23 @@ class Chooser:
         if name == 'per_serving':
             some = [f'{"≥" if lo is not None else "≤"} {hi if lo is None else lo} {MACROS[n][1]}' + ('' if n == 'energy-kcal' else f' {MACROS[n][0].lower()}') for n, (lo, hi) in value.items()]
             return some[0] + (f' +{len(some) - 1}' if len(some) > 1 else '') if some else ''
+        if name == 'per_100':
+            some = [f'{"≥" if lo is not None else "≤"} {hi if lo is None else lo} {self.unit(n)}' + ('' if n == 'energy-kcal' else f' {self.name(n)}') for n, (lo, hi) in value.items()]
+            return some[0] + (f' +{len(some) - 1}' if len(some) > 1 else '') if some else ''
         if name == 'of_day':
             some = [f'{vitamin(n)} {">100" if x == "over" else x}%' for n, x in value.items()]
             return some[0] + (f' +{len(some) - 1}' if len(some) > 1 else '') if some else ''
         if name == 'without':
             return self.first('No', [self.k.names[i] for i in value])
         return ''
+
+    def unit(self, n):
+        return self.k.nutrients[n][2]
+
+    @staticmethod
+    def name(n):
+        """In the middle of a sentence: protein, iron, but vitamin C"""
+        return MACROS[n][0].lower() if n in MACROS else vitamin(n)[0].lower() + vitamin(n)[1:]
 
     @staticmethod
     def first(word, some):
@@ -186,7 +225,7 @@ class Chooser:
 
     def doubtful(self, wish):
         """What the dishes are called that are only in sight because of "also show": 268 we cannot count"""
-        return 'we cannot count' if {n for n in wish.maybe if getattr(wish, n)} <= {'per_serving', 'of_day'} else 'we are not sure of'
+        return 'we cannot count' if {n for n in wish.maybe if getattr(wish, n)} <= {'per_serving', 'per_100', 'of_day'} else 'we are not sure of'
 
     @staticmethod
     def step(steps, now):
@@ -198,10 +237,10 @@ class Chooser:
         s, hundred, short = self.filters.serving(hit.id, wish.you), self.filters.per_100(hit.id), []
         one = bool(wish.per_serving or wish.of_day) or not hundred.known
         shown = s.parts if one else hundred.parts
-        for n in dict.fromkeys(('energy-kcal', 'protein', *wish.per_serving)):
+        for n in dict.fromkeys(('energy-kcal', 'protein', *(wish.per_serving if one else wish.per_100))):
             p = shown.get(n)
             if p and p.amount is not None and not (one and s.doubt and not wish.per_serving):
-                short.append(f'{"" if p.complete else "at least " if one else "about "}{p.amount:.0f} {MACROS[n][1]}' + ('' if n == 'energy-kcal' else f' {MACROS[n][0].lower()}'))
+                short.append(f'{"" if p.complete else "at least " if one else "about "}{f"{p.amount:.0f}" if n in MACROS else about(p.amount)} {p.unit}' + ('' if n == 'energy-kcal' else f' {self.name(n)}'))
         if short:
             short[-1] += ' in one serving' if one else ' per 100 g'
         bars = [(vitamin(n), p.percent, p.complete, p.say) for n in wish.of_day if (p := s.parts.get(n))]
@@ -212,17 +251,17 @@ class Chooser:
     def allergen(a):
         return ALLERGENS.get(a, (a.capitalize(), ''))
 
-    def view(self, choice, kitchen, open='', found=None, edit='', unknown=(), look=None, part=''):
-        """Everything that templates/filter.html needs. look(wish) -> Found: for the numbers on the quick picks and behind "Also show" """
+    def view(self, choice, kitchen, open='', found=None, edit='', unknown=(), look=None, counts=None):
+        """Everything that templates/filter.html needs. look(wish) -> Found: for the numbers on the quick picks and behind "Also show". counts: Filters.counts, the number behind every choice"""
         w, me, filters = choice.wish, self.filters.standard(kitchen), self.filters
         to = lambda **new: self.url(dataclasses.replace(choice, wish=dataclasses.replace(w, **new)), kitchen)
         lack = [t for t, yes in w.tools.items() if not yes]
         tool = lambda t: TOOLS[t]['en'].split(' (')[0].split(', ')[0]
         says = {'meal': KINDS[choice.meal], 'minutes': self.words('minutes', w.minutes), 'diet': self.words('diet', w.diet), 'cuisine': self.words('cuisine', w.cuisine), 'allergies': self.leaves_out(w),
-                'nutrition': (self.words('per_serving', w.per_serving) or self.words('of_day', w.of_day)).split(' +')[0] + (f' +{n - 1}' if (n := len(w.per_serving) + len(w.of_day)) > 1 else ''),
+                'nutrition': (self.words('per_100', w.per_100) or self.words('per_serving', w.per_serving) or self.words('of_day', w.of_day)).split(' +')[0] + (f' +{n - 1}' if (n := len(w.per_100) + len(w.per_serving) + len(w.of_day)) > 1 else ''),
                 'effort': ', '.join(x for x in (self.words('effort', w.effort), self.first('no', [tool(t) for t in lack])) if x)}
-        off = {'meal': self.url(dataclasses.replace(choice, meal='dinner'), kitchen), 'minutes': to(minutes=0), 'diet': to(diet=''), 'cuisine': to(cuisine=()), 'nutrition': to(per_serving={}, of_day={}), 'effort': to(effort=(), tools=me.tools)}
-        labels = [(name, says[name], off.get(name)) for name in SECTIONS if says.get(name) and not (name == 'meal' and choice.meal == 'dinner')]
+        off = {'meal': self.url(dataclasses.replace(choice, meal='dinner'), kitchen), 'minutes': to(minutes=0), 'diet': to(diet=''), 'cuisine': to(cuisine=()), 'nutrition': to(per_serving={}, per_100={}, of_day={}), 'effort': to(effort=(), tools=me.tools)}
+        labels = [(name, says[name], off.get(name)) for name in IN if says.get(name) and not (name == 'meal' and choice.meal == 'dinner')]
         if asleep := [a for a in me.allergies if a not in w.allergies]:            # never in silence
             labels.append(('allergies', f'{self.allergen(asleep[0])[0]}{" +" + str(len(asleep) - 1) if len(asleep) > 1 else ""} not left out now', to(allergies=tuple(dict.fromkeys((*me.allergies, *w.allergies))))))
         picks = []
@@ -236,7 +275,8 @@ class Chooser:
         ticked = set().union(*(cuisines.inside(self.k, x) for x in w.cuisine)) if w.cuisine else set()
         chosen = lambda g: g.name in w.cuisine or bool(ticked) and cuisines.inside(self.k, g.name) <= ticked
         some = lambda g: bool(ticked & cuisines.inside(self.k, g.name))
-        most = max((r.dishes for g in self.tree for r in g.inside), default=1)
+        dishes = lambda g: g.dishes if not counts else c.shown - c.unsure if (c := counts['cuisine'].get(g.name)) else 0
+        most = max((dishes(r) for g in self.tree for r in g.inside), default=1) or 1
         doubts = {}                                                           # filter -> (how many dishes we do not know, why, are they shown, the address that turns it around)
         for name in filters.on(w):
             shown = name in w.maybe
@@ -244,21 +284,26 @@ class Chooser:
             h = (look(other) if shown and look else found).hidden.get(name) if found else None
             if h and (h.unknown or shown):
                 doubts[name] = (h.unknown, h.why, shown, to(maybe=other.maybe))
-        need = goals.of_a_day(w.you)
-        macros = []
-        for n, (name, unit, usual, steps) in MACROS.items():
-            lo, hi = w.per_serving.get(n, (None, None))
+        need, numbers = goals.of_a_day(w.you), counts or {}
+        count = lambda group, value: c.shown - c.unsure if (c := numbers.get(group, {}).get(value)) else 0 if group in numbers else None      # those that surely fit, like on the button
+        steps_of = lambda n: IN_100[n][0] if n in MACROS else tuple(sorted({about(need[n].amount * x / 100) for x in OF_A_DAY}))
+        start = lambda n: (None, IN_100[n][1]) if n in MACROS and MACROS[n][2] == 'most' else (IN_100[n][1] if n in MACROS else about(need[n].amount * .1), None)
+        sliders = []
+        for n, (lo, hi) in w.per_100.items():
             x = lo if lo is not None else hi
-            macros.append(dict(id=n, name=name, unit=unit, side=usual if x is None else 'least' if lo is not None else 'most', now=x, steps=steps, step=self.step(steps, x)))
+            sliders.append(dict(id=f'{n}-100', name=MACROS[n][0] if n in MACROS else vitamin(n), unit=self.unit(n), side='least' if lo is not None else 'most', now=x, steps=steps_of(n), step=self.step(steps_of(n), x), note=need[n].note if n in need else '',
+                                url=to(per_100={m: v for m, v in w.per_100.items() if m != n})))
+        add = lambda some: [(MACROS[n][0] if n in MACROS else vitamin(n), to(per_100={**w.per_100, n: start(n)})) for n in some if n not in w.per_100]
+        older = [(n, lo if lo is not None else hi, 'least' if lo is not None else 'most', self.words('per_serving', {n: (lo, hi)}), to(per_serving={m: v for m, v in w.per_serving.items() if m != n})) for n, (lo, hi) in w.per_serving.items()]      # in one serving: they stay, but no new ones
+        older += [(n, x, '', self.words('of_day', {n: x}) + ' of a day', to(of_day={m: v for m, v in w.of_day.items() if m != n})) for n, x in w.of_day.items()]
         return dict(
-            choice=choice, wish=w, me=me, open=open if open in SECTIONS or open in ALSO else '', at=ALSO.get(open, open), sections=SECTIONS, says=says, labels=labels, sure=len(found.hits) - found.unsure if found else 0, unsure=found.unsure if found else 0, doubtful=self.doubtful(w),
+            choice=choice, wish=w, me=me, open=(at := IN.get(open, open if open in SECTIONS or open in ALSO else '')), at=ALSO.get(at, at), into=IN, count=count, counts={g: functools.partial(count, g) for g in ('diet', 'effort', 'meal', 'home')}, sections=SECTIONS, says=says, labels=labels, sure=len(found.hits) - found.unsure if found else 0, unsure=found.unsure if found else 0, doubtful=self.doubtful(w),
             reset=self.url(Choice(filters.standard(kitchen, home=w.home), choice.q, 'dinner'), kitchen), here=self.url(choice, kitchen),
-            homes=HOMES, kinds=KINDS, diets=DIETS, efforts=EFFORT, minutes=MINUTES, marks=MARKS, step=self.step(MINUTES, w.minutes), macros=macros, sides=SIDES, micros={n: (vitamin(n), g.note) for n, g in need.items()}, micro_steps=STEPS, part=part if part == 'micros' else '',
-            about=', '.join(x for x in ({'women': 'for women', 'men': 'for men'}.get(w.you.get('sex')), f"{w.you['age']} years" if w.you.get('age') else '') if x),
-            tree=self.tree, elsewhere=self.elsewhere, chosen=chosen, some=some, nice=nice, named=len(set().union(*self.k.dishes_of.values())), all_dishes=len(self.k.titles),
-            lands=[(r.name, r.dishes, LANDS[r.name], round((r.dishes / most) ** .5 * 100)) for g in self.tree for r in g.inside if r.name in LANDS],
+            homes=HOMES, kinds=KINDS, diets=DIETS, efforts=EFFORT, minutes=MINUTES, marks=MARKS, step=self.step(MINUTES, w.minutes), sliders=sliders, older=older, add=add(MACROS), add_more=add(need), sides=SIDES,
+            tree=self.tree, dishes=dishes, elsewhere=self.elsewhere, chosen=chosen, some=some, nice=nice, named=len(set().union(*self.k.dishes_of.values())), all_dishes=len(self.k.titles),
+            lands=[(r.name, n, LANDS[r.name], round((n / most) ** .5 * 100)) for g in self.tree for r in g.inside if r.name in LANDS for n in [dishes(r)]],
             allergens=[(a, *self.allergen(a), a in w.allergies, a in me.allergies) for a in sorted(self.c.finder.all_allergens, key=lambda a: (a not in me.allergies, a))],
             without=list(dict.fromkeys((*me.without, *w.without))), unknown=self.c.unknown(list(unknown)), tools=[(t, tool(t), t not in lack) for t in self.tools], most_tools=MOST_TOOLS,
             picks=picks, art=[i for i in ART if self.c.pictures.url(i)], edit=edit if old else '', art_now=old['picture'] if old else ART[0],
             keep=[(name, self.words(name, tuple(v) if isinstance(v, list) else v) or {'diet': 'Everything', 'home': 'Any'}.get(name, 'Any')) for name, v in keep.items() if name != 'maybe'],
-            doubts=doubts, asleep_doubts=[n for n in w.maybe if n not in doubts], changed={n: getattr(w, n) != getattr(me, n) for n in ('diet', 'without', 'per_serving')} | {'tools': set(lack) != {t for t, yes in me.tools.items() if not yes}})
+            doubts=doubts, asleep_doubts=[n for n in w.maybe if n not in doubts], changed={n: getattr(w, n) != getattr(me, n) for n in ('diet', 'without', 'per_100')} | {'tools': set(lack) != {t for t, yes in me.tools.items() if not yes}})

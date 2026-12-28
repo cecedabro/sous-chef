@@ -97,9 +97,14 @@
 <label class="tickline"><input type="{{ kind }}" name="{{ name }}" value="{{ value }}"{% if id %} id="{{ id }}"{% endif %}{{ ' checked' if on }}{{ ' disabled' if off }}><span>{{ text }}</span>{% if more is not none and more != '' %}<small>{{ more }}</small>{% endif %}</label>
 {% endmacro %}
 
-{% macro switch(name, some, now, label) %}
+{% macro switch(name, some, now, label, count=None) %}
 {# One of two or three, in sight: a block slides behind the words #}
-<div class="switch" role="radiogroup" aria-label="{{ label }}" style="--share:{{ some|length }}"><i></i>{% for v, t in some.items() %}<label><input type="radio" name="{{ name }}" value="{{ v }}"{{ ' checked' if v == now }}><span>{{ t }}</span></label>{% endfor %}</div>
+<div class="switch" role="radiogroup" aria-label="{{ label }}" style="--share:{{ some|length }}"><i></i>{% for v, t in some.items() %}<label><input type="radio" name="{{ name }}" value="{{ v }}"{{ ' checked' if v == now }}><span>{{ t }}{% if count and count(v) is not none %} <small>{{ '{:,}'.format(count(v)) }}</small>{% endif %}</span></label>{% endfor %}</div>
+{% endmacro %}
+
+{% macro options(name, some, now, label, count, kind='radio') %}
+{# Choices next to each other, each with the number of dishes behind it. some: {value: word}. count(value): that number, or none #}
+<div class="options" role="group" aria-label="{{ label }}">{% for v, t in some.items() %}{% set n = count(v) %}<label{% if n == 0 %} class="zero"{% endif %}><input type="{{ kind }}" name="{{ name }}" value="{{ v }}"{{ ' checked' if (v in now if kind == 'checkbox' else v == now) }}><b>{{ t }}</b>{% if n is not none %}<small>{{ '{:,}'.format(n) }}</small>{% endif %}</label>{% endfor %}</div>
 {% endmacro %}
 
 {% macro names_of(sections, says, now) %}
@@ -124,7 +129,38 @@
 
 {% macro go_on(x) %}
 {# A dish you are cooking: back to the step where you were, with the same amounts #}
-<div class="go-on" data-key="{{ x.recipe }}"><a href="/recipe/{{ x.recipe }}?x={{ '%g'|format(x.factor) }}#{{ 'step-' ~ x.next if x.next else 'done' }}">{{ icon('used') }}<span>{% if x.next %}Go on with <b>{{ x.title }}</b>, step {{ x.next }} of {{ x.steps }}{% else %}<b>{{ x.title }}</b>: all steps done. Did you eat it?{% endif %}</span></a><form method="post" action="/cooking/stop"><input type="hidden" name="recipe" value="{{ x.recipe }}"><input type="hidden" name="back" value="{{ here }}"><button class="plain">Not now</button></form></div>
+<div class="go-on" data-key="{{ x.recipe }}"><a href="/recipe/{{ x.recipe }}?x={{ '%g'|format(x.factor) }}&step={{ x.next or x.steps + 1 }}">{{ icon('used') }}<span>{% if x.next %}Go on with <b>{{ x.title }}</b>, step {{ x.next }} of {{ x.steps }}{% else %}<b>{{ x.title }}</b>: all steps done. Did you eat it?{% endif %}</span></a><form method="post" action="/cooking/stop"><input type="hidden" name="recipe" value="{{ x.recipe }}"><input type="hidden" name="back" value="{{ here }}"><button class="plain">Not now</button></form></div>
+{% endmacro %}
+
+{% macro lasts(m) %}
+{#- How long it takes: 45 min, 2 h 30 min, and from ten hours on whole hours: nobody plans 775 minutes -#}
+{% if m < 120 %}{{ '%g'|format(m|round(1)) }} min{% elif m < 600 %}{{ (m|round|int) // 60 }} h{{ ' ' ~ (m|round|int) % 60 ~ ' min' if (m|round|int) % 60 }}{% else %}{{ (m / 60)|round|int }} hours{% endif %}
+{%- endmacro %}
+
+{% macro facts_of(some) %}
+{# What you want to know first of a dish, in one line. some: [(value, what it is)]; what we do not know is left out #}
+<dl class="facts">{% for value, what in some if value %}<div><dt>{{ what }}</dt><dd>{{ value }}</dd></div>{% endfor %}</dl>
+{% endmacro %}
+
+{% macro learn_now(it) %}
+{# The lesson that belongs to a step #}
+<aside class="lesson" id="lesson"><b>Learn this one tonight: {{ it.title }}</b><br>{{ it.do }} <span class="soft">{{ it.why }} <a href="/read/{{ it.source }}">Where we read this</a></span></aside>
+{% endmacro %}
+
+{% macro safe(some, words='Safe') %}
+{# Our safety rules, each with its source. some: [(what to do, why)] #}
+{% if some %}<div class="safe"><b>{{ words }}</b><ul>{% for t, why in some %}<li>{{ t }} <span class="soft">{{ why|cite }}</span></li>{% endfor %}</ul></div>{% endif %}
+{% endmacro %}
+
+{% macro one_step(now, lesson=None) %}
+{# One step in big letters, with what you need for it and what keeps it safe #}
+<section class="one-step" data-key="step-{{ now.n }}"><h2 tabindex="-1">Step {{ now.n }} of {{ now.of }}{{ ': ' ~ now.head if now.head }}</h2>{{ level(now.n / now.of * 100, of='of the steps') }}
+{{ safe(now.always, 'For the whole dish') }}
+<p class="big">{{ now.text|metric }}</p>
+{% if now.food %}<p class="soft">For this step: {% for t in now.food %}<b>{{ t|metric }}</b>{{ ', ' if not loop.last }}{% endfor %}</p>{% endif %}
+{% if now.times %}<p class="row">{% for m in now.times %}<button class="time" data-timer="{{ m }}" data-step="{{ now.n }}">Timer {{ lasts(m) }}</button>{% endfor %}</p>{% endif %}
+{{ safe(now.safe, 'Safe, read this before you start' if now.n == 1 else 'Safe') }}
+{% if lesson %}{{ learn_now(lesson) }}{% endif %}</section>
 {% endmacro %}
 
 {% macro value(v, url, open=False, tile=False) %}
@@ -146,9 +182,9 @@
 <details><summary><span>{{ g.grams|number }} g, {{ g.cooked or 'cooking not known' }}{% if g.change %}, {{ '+' if g.change > 0 else '−' }}{{ g.change|abs }}%{% endif %}</span></summary><p>The recipe: "{{ g.line|metric }}".</p><p>The table: {{ out(g.url, g.food) if g.url else g.food }}{{ ', ' ~ g.state|replace('-', ' ') if g.state|replace('-', ' ') not in g.food|lower }}. {{ k.cards[g.source].name if g.source in k.cards else g.source }}.{{ ' This is a food that comes close, not the same one.' if g.close }}</p><p>Cooking: {{ g.why }}.{% if g.factor %} {{ k.cards[g.factor].name if g.factor in k.cards else g.factor }}, "{{ g.factor_row }}".{% endif %}</p></details></li>{% else %}{% if not food.hardly %}<li>We could not find which ingredient gives it.</li>{% endif %}{% endfor %}</ul>{% if food.hardly %}<p class="soft">Almost nothing from: {{ food.hardly|join(', ') }}.</p>{% endif %}</section>
 {% endmacro %}
 
-{% macro slider(x, words='') %}
+{% macro slider(x, words='', least=0) %}
 {# The slider of a filter. x: its steps and where it stands. All the way to the left is "any" #}
-<input type="range" min="0" max="{{ x.steps|length }}" value="{{ x.step }}" style="--share:{{ (x.step / x.steps|length * 100)|round|int }}%" aria-label="{{ words }}">{% endmacro %}
+<input type="range" min="{{ least }}" max="{{ x.steps|length }}" value="{{ x.step }}" style="--share:{{ ((x.step - least) / (x.steps|length - least) * 100)|round|int }}%" aria-label="{{ words }}">{% endmacro %}
 
 {% macro hit(h, by='') %}
 {# A food in the filter of Learn: how much is in it, of which food in which table, and what else must stand with the number #}

@@ -202,3 +202,24 @@ The app itself, with pretend food. The amount of a food as three bars, now with 
 
 ![Phone](25-bars-and-the-sliding-tab/phone.png)
 ![Laptop](25-bars-and-the-sliding-tab/laptop.png)
+
+## 26. Cooking one step at a time (28 December 2026)
+
+The app itself, with a pretend kitchen: the first part of mock-up 23 that is built. From left to right on the phone: the button on the recipe page, the first step, the step where the heat is, the longest step of all our recipes, and the end.
+
+![Phone](26-cook-step-by-step/phone.png)
+![Laptop](26-cook-step-by-step/laptop.png)
+
+## 27. The recipe page in parts (28 December 2026)
+
+The app itself, with a pretend kitchen: the second part of mock-up 23. The facts in one line, what you still need first, and on a phone three parts. On a laptop everything stays in sight, side by side.
+
+![Phone](27-the-recipe-page-in-parts/phone.png)
+![Laptop](27-the-recipe-page-in-parts/laptop.png)
+
+## 28. The filter with four parts (28 December 2026)
+
+The app itself, with a pretend kitchen: the last part of mock-up 23. Quick picks on Cook, four parts on top, what is on above them, the number of dishes behind every choice, and nutrition per 100 g with only the sliders you add.
+
+![Phone](28-the-filter-with-four-parts/phone.png)
+![Laptop](28-the-filter-with-four-parts/laptop.png)

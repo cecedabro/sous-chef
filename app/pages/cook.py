@@ -10,9 +10,9 @@ from engine import baking, cooking, dutch, ideas, questions
 from engine.matching import words
 from engine.tools import TOOLS
 from ..logic.find import ANY_MEAT
-from ..logic.kitchen import PER_SERVING
+from ..logic.kitchen import PER_100, PER_SERVING
 from ..logic.helper import Helper, Off
-from .filter import ART, EFFORT, Chooser
+from .filter import ART, EFFORT, MINUTES, Chooser
 
 SHOWN = 24
 
@@ -22,7 +22,7 @@ def add(app, c):
     chooser, busy = Chooser(c), asyncio.Lock()
 
     @app.get('/cook')
-    def cook(request: Request, page: int = 1, open: str = '', edit: str = '', part: str = ''):
+    def cook(request: Request, page: int = 1, open: str = '', edit: str = ''):
         choice, strange = chooser.read(request.query_params, kitchen)
         q, stock, wish = choice.q, kitchen.stock(), choice.wish
         text, out, no_allergens, unknown = finder.without(q)
@@ -55,7 +55,7 @@ def add(app, c):
             note = f"Without {', '.join(leaves)}, as far as we can read. For an allergy: set it in Me, and always read the labels."
         if unknown:
             note = f"We do not know \"{' '.join(unknown)}\", so we could NOT leave that out." + (' ' + note if note else '')
-        some = search(rest, choice.meal)
+        some, seek = search(rest, choice.meal), (want, rest)                   # seek: what the numbers in the filter count too
         if q and len(some.hits) < 3 and choice.meal:                       # somebody who types "cake" wants cake
             every = search(rest, '')
             if len(every.hits) > len(some.hits):
@@ -63,19 +63,22 @@ def add(app, c):
         if want and not some.hits:                                         # no dish says "canned tuna", but many say tuna
             wider = [k.family(i)[1] if len(k.family(i)) > 1 else i for i in want]
             if wider != want and (every := search(rest, '', wider)).hits:
+                seek = (wider, rest)
                 some, choice, note = every, dataclasses.replace(choice, meal=''), f"{note} No dish with {' and '.join(k.names[i] for i in want)}, so these have {' and '.join(k.names[i] for i in wider)}."
         if want and rest and not some.hits:
+            seek, choice = (want, ()), dataclasses.replace(choice, meal='')
             some, note = search((), ''), f"{note} No dish has \"{' '.join(rest)}\" in its name, so these are all dishes with the food you named."
         if len(want) == 1 and not rest and (way := next(iter(finder.homemade.ways(want[0])), None)) and way.recipe.startswith('own/'):
             first = [h for h in search(words(way.title), '', want=()).hits if h.id == way.recipe]      # "pizza dough": how to make it, before the dishes with it. Only when it passes your filters
             some = dataclasses.replace(some, hits=(*first, *(h for h in some.hits if h.id != way.recipe)))
         asked = chooser.query(choice, kitchen) or page > 1
         typed = dict(allergies=tuple(dict.fromkeys((*choice.wish.allergies, *no_allergens))))       # "without nuts" in the search box counts for the numbers too
-        look = lambda w: search(rest, choice.meal, wish=dataclasses.replace(w, **typed))
+        look = lambda w: search(seek[1], choice.meal, seek[0], wish=dataclasses.replace(w, **typed))
+        numbers = None if out else c.filters.counts(stock, dataclasses.replace(choice.wish, **typed), steps=MINUTES, **{n: x for n, x in (('want', seek[0]), ('text', ' '.join(seek[1])), ('either', either), ('meal', choice.meal)) if x})      # only what is asked: then it is the same question as Filters.warm() at the start. What must go first changes the order, not the number. "without onion" in the search box is no filter: then no numbers, rather than wrong ones
         tonight = c.tonight.picks(kitchen, c.mine, c.soon()) if len(stock) >= 5 and not asked else []
         meant = c.words.guess(q) if q and not some.hits else None
         return c.show(request, 'cook', meant=meant, tonight=tonight, going=c.going(), saved=len(kitchen.saved()), q=q, want=want, either=either, note=note, hits=some.hits[:shown] if asked or stock or c.me.guest else (), total=len(some.hits), sure=len(some.hits) - some.unsure, stock=stock, asked=asked,
-                      more=chooser.url(choice, kitchen, page=page + 1) if len(some.hits) > shown else None, f=chooser.view(choice, kitchen, open, some, edit, strange, look, part), on_card=lambda h: chooser.on_card(h, wish),
+                      more=chooser.url(choice, kitchen, page=page + 1) if len(some.hits) > shown else None, f=chooser.view(choice, kitchen, open, some, edit, strange, look, numbers), on_card=lambda h: chooser.on_card(h, wish),
                       exact=c.exact, cuisines_of=c.cuisines_of, times=finder.minutes, effort_of=c.filters.effort, efforts=EFFORT)
 
     @app.post('/cook/pick')
@@ -86,7 +89,7 @@ def add(app, c):
         name, old, keep = form.get('pick-name', '')[:200], form.get('pick-old') or None, form.getlist('pick-keep')
         if form.get('pick-do') == 'drop':
             kitchen.drop_pick(old)
-            return c.go(chooser.url(choice, kitchen, open='quick'), f'{old} is gone')
+            return c.go(chooser.url(choice, kitchen), f'{old} is gone')
         was = kitchen.picks().get(old)
         choices = {n: x for n, x in was['choices'].items() if n in keep or n == 'maybe'} if was else c.filters.choices(choice.wish, kitchen, only=keep)
         again = lambda why: c.go(chooser.url(choice, kitchen, open='new', edit=old), why, again=name)
@@ -96,7 +99,7 @@ def add(app, c):
             kitchen.save_pick(name, choices, form.get('pick-art') if form.get('pick-art') in ART else ART[0], old)
         except ValueError as e:
             return again(str(e).capitalize())
-        return c.go(chooser.url(choice, kitchen, open='quick'), f"Kept: {' '.join(name.split())}")
+        return c.go(chooser.url(choice, kitchen), f"Kept: {' '.join(name.split())}")
 
     @app.post('/cook/standard')
     async def standard(request: Request):
@@ -113,11 +116,13 @@ def add(app, c):
                 kitchen.dislike(i)
         elif what == 'per_serving':
             kitchen.set_per_serving({n: wish.per_serving.get(n, (None, None)) for n in PER_SERVING})
+        elif what == 'per_100':
+            kitchen.set_per_100({n: wish.per_100.get(n, (None, None)) for n in PER_100})      # a vitamin cannot be a standard
         elif what == 'tools':
             kitchen.set_tools({t: wish.tools.get(t, True) for t in TOOLS})
         else:
             raise HTTPException(400)
-        return c.go(chooser.url(choice, kitchen, open={'diet': 'diet', 'per_serving': 'nutrition', 'without': 'allergies', 'tools': 'effort'}[what]), 'This is your standard now')
+        return c.go(chooser.url(choice, kitchen, open={'diet': 'diet', 'per_serving': 'nutrition', 'per_100': 'nutrition', 'without': 'allergies', 'tools': 'effort'}[what]), 'This is your standard now')
 
     @app.post('/ask')
     async def ask(question: str = Form(...)):

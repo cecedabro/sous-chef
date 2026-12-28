@@ -52,7 +52,7 @@ let ringing;
 const beep = () => { try { const a = ringing ||= new AudioContext(); [0, .35, .7].forEach(t => { const o = a.createOscillator(), g = a.createGain(); o.frequency.value = 880; g.gain.value = .15; o.connect(g).connect(a.destination); o.start(a.currentTime + t); o.stop(a.currentTime + t + .2) }) } catch {} };
 // They stand in the bar on top, so they never cover the page. On the page of the dish itself only the step is named
 const shelf = make('div', '', 'timers'); $('.bar-top')?.append(shelf); let shown = '';
-const left = end => { const s = Math.max(0, Math.round((end - Date.now()) / 1000)); return s ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}` : 'Time is up' };
+const left = end => { const s = Math.max(0, Math.round((end - Date.now()) / 1000)); return s >= 3600 ? `${Math.floor(s / 3600)} h ${Math.floor(s % 3600 / 60)} min` : s ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}` : 'Time is up' };
 const here = $('h1')?.textContent || '';
 function tick() { const all = recall('timers', []).filter(t => Date.now() - t.end < 30 * 60000);   // a bell nobody answered goes away after half an hour
 
@@ -63,7 +63,7 @@ function tick() { const all = recall('timers', []).filter(t => Date.now() - t.en
     x.onclick = () => { store('timers', recall('timers', []).filter(o => o.id !== t.id)); tick() }; box.append(a, x); return box })) }
   all.forEach((t, i) => { const box = shelf.children[i], over = t.end <= Date.now(); $('b', box).textContent = left(t.end); box.classList.toggle('done', over);
     if (over && !t.rung) { t.rung = true; store('timers', all); beep() } }) }
-function startTimer(b) { ringing ||= new AudioContext(); const id = location.pathname + '#' + $$('[data-timer]').indexOf(b), all = recall('timers', []).filter(t => t.id !== id);
+function startTimer(b) { ringing ||= new AudioContext(); const id = [location.pathname, b.dataset.step, b.dataset.timer].join('#'), all = recall('timers', []).filter(t => t.id !== id);
   store('timers', [...all, {id, step: b.dataset.step ? 'Step ' + b.dataset.step : '', name: here, page: location.pathname + location.search + (b.dataset.step ? '#step-' + b.dataset.step : ''), end: Date.now() + b.dataset.timer * 60000}]); tick() }
 tick(); setInterval(tick, 1000);
 
@@ -73,12 +73,18 @@ document.addEventListener('click', e => { const l = e.target.closest('.steps li'
   if (e.target.closest('label') && !e.target.matches('input')) return; const on = !l.classList.contains('past'), show = x => { l.classList.toggle('past', x); setTimeout(() => $('input', l).checked = x) }; show(on);
   const body = new URLSearchParams({recipe: list.dataset.remember, step: l.id.slice(5), x: list.dataset.x, on: on ? '1' : ''});
   kept = kept.then(() => fetch('/cooking/tick', {method: 'POST', body, keepalive: true})).then(r => { if (!r.ok) throw 0; changed(); address(location.href) }).catch(() => { show(!on); say('That step was not kept. Is the server on?') }) });
-if ($('[data-awake]') && 'wakeLock' in navigator) { const hold = () => { if (document.visibilityState === 'visible') navigator.wakeLock.request('screen').then(() => $('#awake')?.removeAttribute('hidden')).catch(() => {}) }; hold(); document.addEventListener('visibilitychange', hold) }
+if ($('[data-awake]') && 'wakeLock' in navigator) { const hold = () => { if (document.visibilityState === 'visible') navigator.wakeLock.request('screen').then(() => document.body.setAttribute('data-lit', '')).catch(() => {}) }; hold(); document.addEventListener('visibilitychange', hold) }
+
+// The parts of a recipe: on a phone one at a time (app.css), on a laptop all of them. Without this file everything is in sight. to: something in the part you want
+function parts(to) { const box = $('.parts'); if (!box) return; const part = [...box.children].find(s => to && s.contains(to))?.id || box.dataset.part || box.dataset.first; box.dataset.part = part;
+  $$('.parts-nav a').forEach(a => a.hash === '#' + part ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')) }
+const aim = () => { try { return location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))) } catch { return null } };
+parts(aim()); if ($('.parts') && aim()) aim().scrollIntoView();
 
 // ---- the filter. Every change goes to the server, and only what is different in its answer changes on the page, so everything can move softly
 const EASE = 'cubic-bezier(.2,.8,.2,1)', move = (e, frames, ms = 240) => calm.matches || !e.animate ? null : e.animate(frames, {duration: ms, easing: EASE});
 const keyOf = n => n.nodeType !== 1 ? '#' + n.nodeType : [n.tagName, n.id, n.dataset.key, n.dataset.pane, n.dataset.section, n.name, ['checkbox', 'radio'].includes(n.type) ? n.value : '', n.className.split?.(' ').find(c => c !== 'past')].join();
-const OURS = new Set(['open', 'data-open-now', 'aria-expanded', 'data-show']);   // what this file keeps itself
+const OURS = new Set(['data-part', 'open', 'data-open-now', 'aria-expanded', 'data-show']);   // what this file keeps itself
 const ours = n => n.closest?.('#look') && n.matches('[data-pane], .names button');
 const mine = n => n.nodeType === 1 && n.matches('.suggest, .timers');
 function patch(old, now) {
@@ -105,9 +111,10 @@ async function visit(url, options, from) { const n = ++turn, sent = options?.met
     const page = new DOMParser().parseFromString(await r.text(), 'text/html'); if (n !== turn) return;
     const wrong = !r.ok && $('main [role=alert]', page);   // the same page again, with what was wrong: a password, an invite
     if (!r.ok && !wrong) { if (!sent) throw 0; return say($('h1', page)?.textContent + '. Nothing was changed.') }
-    const was = cards(), at = from?.getBoundingClientRect().top; if (sent) $$('dialog[open]:not(#filter)').forEach(d => d.close());
-    patch($('main'), $('main', page)); if ($('.tabs')) patch($('.tabs'), $('.tabs', page)); document.title = page.title; if (!wrong) address(to); door(); suggest(); settle(); tick();
-    if ((sent || from?.matches('.value')) && at && from.isConnected && scrollY > 80) scrollBy(0, from.getBoundingClientRect().top - at); const add = $('[name=add]'); if (add && String(url).includes('add=')) add.value = '';
+    const was = cards(), at = from?.getBoundingClientRect().top, stood = $('.one-step')?.dataset.key; if (sent) $$('dialog[open]:not(#filter)').forEach(d => d.close());
+    patch($('main'), $('main', page)); if ($('.tabs')) patch($('.tabs'), $('.tabs', page)); document.title = page.title; if (!wrong) address(to); door(); suggest(); settle(); parts(); tick();
+    const step = $('.one-step'); if (step && step.dataset.key !== stood) { scrollTo({top: 0, behavior: 'instant'}); $('h2', step).focus({preventScroll: true}) }   // the next step starts at its top
+    else if ((sent || from?.matches('.value')) && at && from.isConnected && scrollY > 80) scrollBy(0, from.getBoundingClientRect().top - at); const add = $('[name=add]'); if (add && String(url).includes('add=')) add.value = '';
     const here = $('#choose')?.dataset.here; if (here && !to.searchParams.has('page')) address(here);
     $$('.dish[data-key], .food[data-key], .hit[data-key]').forEach(e => { const a = was.get(e.dataset.key), b = e.getBoundingClientRect(); if (b.top > innerHeight + 200 || b.bottom < -200) return;
       if (!a) move(e, [{opacity: 0}, {opacity: 1}]); else if (a.left !== b.left || a.top !== b.top) move(e, [{transform: `translate(${a.left - b.left}px, ${a.top - b.top}px)`}, {transform: 'none'}]) }) }
@@ -132,7 +139,7 @@ document.addEventListener('click', e => { const timer = e.target.closest('[data-
   if (a.matches('[data-in]')) { e.preventDefault(); return placeIn(a) }
   if (a.matches('[data-back]') && inside()) { e.preventDefault(); waits(true); return history.back() }
   if (a.hash && a.pathname === location.pathname && a.search === location.search) { const to = $('#' + CSS.escape(decodeURIComponent(a.hash.slice(1)))); if (!to) return; e.preventDefault(); address(a.href);
-    return soft(() => { to.scrollIntoView({behavior: 'instant'}); to.tabIndex = -1; to.focus({preventScroll: true}) }) }
+    return soft(() => { parts(to); const box = to.closest('.parts'); if (!box || to.parentNode !== box || $('.parts-nav').offsetParent === null) to.scrollIntoView({behavior: 'instant'}); else { const low = $('.bar-top').getBoundingClientRect().bottom + $('.parts-nav').offsetHeight, top = box.getBoundingClientRect().top; if (top < low || top > innerHeight / 2) scrollBy({top: top - low, behavior: 'instant'}) } to.tabIndex = -1; to.focus({preventScroll: true}) }) }
   if (a.matches('[data-swap]')) { e.preventDefault(); return visit(a.href, undefined, a) }
   if (a.matches('.tabs a, .me')) pick(a);   // you see at once that it heard you
   waits(true) });
@@ -148,11 +155,11 @@ addEventListener('pageshow', e => { waits(false); if (e.persisted) tick();
   if ((e.persisted || again) && history.state?.seen !== changes()) visit(location.href) });
 
 // a part of the filter: its choices come in sight, and the lit block slides to its name
-function section(id, box) { const pane = $(`[data-pane="${id}"]`, box); if (!pane) return; const before = $('.names [aria-current]', box), at = {new: 'quick', map: 'cuisine'}[id] || id;
+function section(id, box) { const pane = $(`[data-pane="${id}"]`, box); if (!pane) return; const before = $('.names [aria-current]', box), at = {new: 'basics', map: 'cuisine'}[id] || id;
   $$('[data-pane]', box).forEach(p => p.hidden = p !== pane); $$('.names button', box).forEach(b => b.dataset.section === at ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'));
   $('.panes', box).scrollTop = 0; move(pane, [{opacity: 0}, {opacity: 1}]); const now = $('.names [aria-current]', box);
   if (before && now && before !== now && !calm.matches) { const a = before.getBoundingClientRect(), b = now.getBoundingClientRect();
-    now.animate([{transform: `translateY(${a.top - b.top}px)`, height: a.height + 'px'}, {transform: 'none', height: b.height + 'px'}], {duration: 240, easing: EASE, pseudoElement: '::before'}) } }
+    now.animate([{transform: `translate(${a.left - b.left}px, ${a.top - b.top}px)`, width: a.width + 'px', height: a.height + 'px'}, {transform: 'none', width: b.width + 'px', height: b.height + 'px'}], {duration: 240, easing: EASE, pseudoElement: '::before'}) } }
 // Europe is half on when only Greek is on. The browser knows no word for that in the page itself
 const settle = () => $$('.branch input').forEach(i => { const inside = $$('input', i.closest('.branch').nextElementSibling?.matches('.fold') ? i.closest('.branch').nextElementSibling : make('i')); i.indeterminate = !i.checked && inside.some(x => x.checked) });
 
@@ -166,10 +173,10 @@ if (chosen) {
   const withOpen = href => { const u = new URL(href, location); if (cab.open && !u.searchParams.has('open')) u.searchParams.set('open', openNow()); return u.pathname + u.search };
   // the slider and the box beside it say the same
   const show = (slide, minutes) => { const steps = slide.dataset.steps.split(' ').map(Number), range = $('[type=range]', slide), word = $('[data-now]', slide), at = steps.findIndex(s => s >= minutes), pos = !minutes ? 0 : at < 0 ? steps.length : at + 1; slide.classList.toggle('set', !!minutes);
-    if (range !== document.activeElement || +range.value !== pos) range.value = pos; range.setAttribute('style', `--share:${pos / steps.length * 100}%`); if (word) word.textContent = minutes ? word.dataset.text.replace('#', minutes) : word.dataset.any;
+    if (range !== document.activeElement || +range.value !== pos) range.value = pos; range.setAttribute('style', `--share:${(pos - range.min) / (steps.length - range.min) * 100}%`); if (word) word.textContent = minutes ? word.dataset.text.replace('#', minutes) : word.dataset.any;
     $$('[data-set]', slide).forEach(b => +b.dataset.set === minutes ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current')) };
   chosen.addEventListener('input', e => { const slide = e.target.closest('.slide'); if (!slide) return; const box = $('.number input', slide);
-    if (e.target.type === 'range') { box.value = slide.dataset.steps.split(' ')[e.target.value - 1] || ''; show(slide, +box.value); send(140) } else { show(slide, parseInt(box.value) || 0); send(350) } });
+    if (e.target.type === 'range') { box.value = slide.dataset.steps.split(' ')[e.target.value - 1] || ''; show(slide, +box.value); send(140) } else { show(slide, parseFloat(box.value.replace(',', '.')) || 0); send(350) } });
   chosen.addEventListener('change', e => { const t = e.target; if (t.closest('.slide') || t.name === 'q' || t.name?.startsWith('pick-')) return;
     if (t.name === 'cuisine') { const branch = t.closest('.branch'), fold = branch.nextElementSibling; if (fold?.matches('.fold')) $$('input', fold).forEach(i => i.checked = t.checked);
       if (!t.checked) for (let f = branch.closest('.fold'); f; f = f.parentElement.closest('.fold')) $('input', f.previousElementSibling).checked = false; settle() }

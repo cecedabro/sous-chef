@@ -165,6 +165,47 @@ class Filter(unittest.TestCase):
         self.assertNotRegex(page, r'(?i)source of|rich in|high in')
         self.assertIn('class="goal"', page)
 
+    def test_the_number_behind_a_choice_is_what_you_get(self):
+        """The number stands there before you tap, and on the button after it"""
+        page = self.get(minutes=60)
+        tile = lambda page, group, value: int(re.search(rf'name="{group}" value="{value}"[^>]*><b>[^<]*</b><small>([\d,]+)', page)[1].replace(',', ''))
+        for group, value in (('diet', 'vegetarian'), ('effort', 'easy'), ('meal', 'sweet')):
+            self.assertEqual(tile(page, group, value), self.sure(self.get(minutes=60, **{group: value}))[0], value)
+        self.assertEqual(int(re.search(r'data-set="30"[^>]*><b>30</b><small>([\d,]+)', page)[1].replace(',', '')), self.sure(self.get(minutes=30))[0])
+        europe = int(re.search(r'name="cuisine" value="Europe".*?<small>([\d,]+)</small>', page, re.S)[1].replace(',', ''))
+        self.assertEqual(europe, self.sure(self.get(minutes=60, cuisine='Europe'))[0])
+
+    def test_no_number_rather_than_a_wrong_one(self):
+        self.assertNotIn('<b>Easy</b><small>', self.get(q='soup zonder onion'))
+
+    def test_per_100_g(self):
+        form = {'f': 1, 'allergy': 'peanut', 'without': 'olive', 'maybe': 'per_100', 'protein-100': '10', 'protein-100-is': 'least', 'iron-100': '1,5'}
+        page = self.get(**form)
+        self.assertEqual(self.here(page), '/cook?protein-100=least-10&iron-100=least-1.5')
+        self.assertIn('≥ 10 g protein +1', page)
+        self.assertRegex(page, r'protein[^<]* per 100 g</p>')
+        self.assertNotRegex(page, r'(?i)source of|rich in|high in')
+        for one in ('x', 'least-²', 'least-', '9' * 40, 'least-1.2.3', 'least-0'):
+            self.get(**{'protein-100': one, 'iron-100': one})
+
+    def test_a_slider_is_only_there_when_you_add_it(self):
+        page = self.get()
+        self.assertNotIn('name="protein-100"', page)
+        url = unescape(re.search(r'href="([^"]*)" data-soft>\+ Protein<', page)[1])
+        self.assertEqual(url, '/cook?protein-100=least-10')
+        self.assertIn('name="protein-100"', self.web.get(url).text)
+
+    def test_an_older_choice_for_one_serving_stays_and_can_go(self):
+        page = self.get(protein='least-20', iron='15')
+        self.assertRegex(page, r'<input type="hidden" name="protein" value="20"><input type="hidden" name="protein-is" value="least">')
+        self.assertIn('<input type="hidden" name="iron" value="15">', page)
+        self.assertIn('href="/cook?iron=15"', page)                                    # the cross of protein
+
+    def test_my_standard_per_100_g(self):
+        self.web.post('/cook/standard', data={'f': 1, 'protein-100': '10', 'iron-100': '2', 'maybe': 'per_100', 'keep': 'per_100'})
+        self.assertEqual(self.k.per_100(), {'protein': (10, None)})                    # iron cannot be one
+        self.k.set('per_100', {})
+
     def test_the_box_in_the_kitchen(self):
         self.web.post('/look', data={'show': ['days', 'x'], 'sort': 'name'})
         page = self.web.get('/').text

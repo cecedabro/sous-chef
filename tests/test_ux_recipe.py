@@ -134,11 +134,74 @@ class Recipe(unittest.TestCase):
         self.assertNotIn('/recipe/' + self.person, self.web.get('/saved').text)
         self.assertEqual(self.web.post('/save', data={'recipe': 'no/such'}).status_code, 404)
 
+    def test_what_you_still_need_comes_first_and_nothing_is_lost(self):
+        self.kitchen.put('salmon', place='fridge')
+        r = 'c/crispy-salmon'
+        page = self.page(r)
+        part = page[page.index('<section id="ingredients">'):page.index('<section id="nutrition">')]
+        need, rest = part[part.index('class="need"'):part.index('Put ')], part[part.index('Put '):]
+        n = int(re.search(r'You still need (\d+)', need)[1])
+        self.assertEqual((need.count('class="ing"'), need.count('class="missing"'), rest.count('class="missing"')), (n, n, 0))
+        self.assertEqual(part.count('class="ing"'), len(self.app.state.context.finder.page(r)['lines']))
+        self.assertIn('<small class="have">have</small>', rest)
+
+    def test_the_facts_say_only_what_we_know(self):
+        minutes, facts = self.app.state.context.finder.minutes, lambda r: self.page(r).split('<dl class="facts">')[1].split('</dl>')[0]
+        self.assertIn('<dt>time</dt>', facts(next(r for r in minutes if minutes[r])))
+        self.assertNotIn('<dt>time</dt>', facts(next(r for r in minutes if not minutes[r])))
+
+    def test_the_ingredients_lead_to_the_safety(self):
+        page = self.page('s/slow-cooker-pork-chops')
+        part = page[page.index('<section id="ingredients">'):page.index('<section id="nutrition">')]
+        self.assertIn('href="#safety"', part)
+        steps = page[page.index('<section id="steps">'):]
+        self.assertIn('75 °C in the middle', steps[steps.index('id="safety"'):steps.index('class="steps"')])
+
+    def test_one_step_at_a_time(self):
+        steps = len(self.app.state.context.finder.page(self.person)['steps'])
+        self.assertIn('Start cooking', self.page(self.person))
+        page = self.page(self.person, '?x=2&step=1')
+        self.assertIn(f'Step 1 of {steps}', page)
+        self.assertIn('?x=2#steps">All steps</a>', page)
+        got = self.web.post('/cooking/next', data={'recipe': self.person, 'step': 1, 'x': 2}, follow_redirects=False)
+        self.assertEqual((got.status_code, got.headers['location']), (303, f'/recipe/{self.person}?x=2&step=2'))
+        self.assertEqual(self.kitchen.progress(self.person)['done'], [1])
+        self.assertIn('Go on with step 2', self.page(self.person))
+        self.assertIn('That was the last step', self.page(self.person, f'?step={steps + 1}'))
+        self.assertIn('id="steps"', self.page(self.person, '?step=999'))                 # a step that is not there: the whole recipe
+        for wrong in ({'step': 0}, {'step': steps + 1}, {'step': 1, 'x': 99}, {'step': 1, 'recipe': 'no/such'}):
+            self.assertEqual(self.web.post('/cooking/next', data={'recipe': self.person, **wrong}).status_code, 400)
+        self.web.post('/cooking/stop', data={'recipe': self.person})
+
+    def test_safety_stands_where_the_heat_is(self):
+        """"Cook on low 7-8 hours" does not say pork, but there it matters most"""
+        steps = self.app.state.context.finder.page('s/slow-cooker-pork-chops')['steps']
+        n = next(n for n, (_, s) in enumerate(steps, 1) if s.startswith('Cook on low'))
+        page = self.page('s/slow-cooker-pork-chops', f'?step={n}')
+        self.assertIn('75 °C in the middle', page)
+        self.assertRegex(page, r'Timer \d+ h')
+
+    def test_no_safety_line_gets_lost(self):
+        """Every line of the recipe page stands with step 1 too. After that: with a step that names the food, or above every step"""
+        said = lambda page: set(re.findall(r'<li>(.*?) <span class="soft">', page[page.index('<h1'):page.index('class="turn"')], re.S))
+        some = [r for r in self.app.state.context.finder.info if self.app.state.context.finder.page(r)['steps']][::60]
+        found = later = 0
+        for r in some:
+            page = self.page(r)
+            part = page.split('<h2>Safety</h2>')[1].split('</ul>')[0] if '<h2>Safety</h2>' in page else ''
+            all_ = set(re.findall(r'<li><span>(.*?)<br>', part, re.S))
+            steps = [said(self.page(r, f'?step={n}')) for n in range(1, len(self.app.state.context.finder.page(r)['steps']) + 1)]
+            self.assertLessEqual(all_, steps[0], r)
+            self.assertLessEqual(set().union(*steps[1:]), all_, r)
+            found, later = found + len(all_), later + sum(map(len, steps[1:]))
+        self.assertGreater(found, 20)
+        self.assertGreater(later, 20)
+
     def test_go_on_where_you_were(self):
         tick = lambda step, on='1', x=2: self.web.post('/cooking/tick', data={'recipe': self.person, 'step': step, 'on': on, 'x': x})
         self.assertEqual(tick(1).json(), {'done': [1]})
         for url in ('/', '/cook'):
-            self.assertIn(f'href="/recipe/{self.person}?x=2#step-2"', self.web.get(url).text)
+            self.assertIn(f'href="/recipe/{self.person}?x=2&step=2"', self.web.get(url).text)
         page = self.page(self.person)
         self.assertRegex(page, r'id="step-1" class="past"')
         self.assertIn('data-x="2.0"', page)
