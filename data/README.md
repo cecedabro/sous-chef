@@ -11,6 +11,9 @@ Everything the app knows comes from here, and can be traced back to here. **You 
 | `links/never-values.csv` | One number in a table that cannot be right: bay leaf that is all sugar. Left out, so the app says "not known" | By hand |
 | `fill/fill.csv` | Which food in **another** table fills an empty place in a nutrition profile. The number itself is not in it: the build reads it in that table | `.venv/bin/python data/fill/fill.py`, where the rules are. Never edit |
 | `fill/weights.csv` | What a cup, a piece or a slice weighs, where we had nothing, with the row in the table it comes from | `.venv/bin/python data/fill/weights.py`, where the choices are. Never edit |
+| `fill/servings.csv` | For how many people, or how many pieces, a recipe is, where the app cannot read it, with the words | `.venv/bin/python data/fill/servings.py`, where the rules are. Never edit |
+| `fill/cooking.csv` | The share of each vitamin and mineral that is left after cooking, per kind of food and way of cooking, with the line in the table | `.venv/bin/python data/fill/cooking.py`; the choices are in `knowledge/cooking.yaml`. Never edit |
+| `fill/cooking-weight.csv` | How much weight food loses or gains by cooking, for the weight of a portion | The same script |
 | `links/edible.csv` | Which British food tells how much is left after peeling or boning, where the food has no link of its own | By AI, not checked |
 | `links/checked.csv` | Which links a person looked at | By `python3 -m pipeline review`, never by the AI |
 | `links/never-weights.csv` | Weights in a table that belong to something else: a sugar cube is no "piece" of sugar | By hand |
@@ -131,6 +134,7 @@ sqlite3 data/knowledge.db "SELECT amount, unit, food, record, folder FROM number
 | [swiss-food-table](sources/swiss-food-table/source.yaml) | Measured | Nutrition, fifth choice |
 | [swedish-food-table](sources/swedish-food-table/source.yaml) | Measured | Nutrition, sixth choice |
 | [usda-sr-legacy](sources/usda-sr-legacy/source.yaml), America | Measured | Nutrition, **only when no European table has it**. Also weights of pieces and cups |
+| [usda-retention](sources/usda-retention/source.yaml), America | Measured | What is left after cooking: **minerals, and whether the water is thrown away**. No open European table has that |
 | [dutch-taste-database](sources/dutch-taste-database/source.yaml) | Measured | Taste of 627 foods by a trained panel |
 | [rivm-footprint](sources/rivm-footprint/source.yaml), Netherlands | Calculated | Greenhouse gas, land and water per kilo |
 | [agribalyse](sources/agribalyse/source.yaml), France | Calculated | The same, where RIVM has nothing |

@@ -30,8 +30,8 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Goes with
 
 - **[carrot](../ingredients/carrot.md)**: 4 of our 8 recipes with tomato juice have it, 8.2 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 3 of our 8 recipes with tomato juice have it, 13.0 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 3 of our 8 recipes with tomato juice have it, 10.7 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 3 of our 8 recipes with tomato juice have it, 13.1 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 8 recipes with tomato juice have it, 10.8 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 5 of our 8 recipes with tomato juice have it, 4.2 times as often as by chance
 - **[celery salt](../ingredients/celery-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[tabasco](../ingredients/tabasco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes

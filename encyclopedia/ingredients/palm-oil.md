@@ -19,20 +19,20 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 - **[ground crayfish](../ingredients/ground-crayfish.md)**: 30 of our 72 recipes with palm oil have it, 44.2 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 38 of our 72 recipes with palm oil have it, 22.2 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 15 of our 72 recipes with palm oil have it, 36.8 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 15 of our 72 recipes with palm oil have it, 22.6 times as often as by chance
-- **[locust bean](../ingredients/locust-bean.md)**: 9 of our 72 recipes with palm oil have it, 48.2 times as often as by chance
-- **[dried fish](../ingredients/dried-fish.md)**: 8 of our 72 recipes with palm oil have it, 52.3 times as often as by chance
-- **[smoked fish](../ingredients/smoked-fish.md)**: 6 of our 72 recipes with palm oil have it, 39.2 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 15 of our 72 recipes with palm oil have it, 36.9 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 16 of our 72 recipes with palm oil have it, 23.6 times as often as by chance
+- **[locust bean](../ingredients/locust-bean.md)**: 9 of our 72 recipes with palm oil have it, 48.3 times as often as by chance
+- **[dried fish](../ingredients/dried-fish.md)**: 8 of our 72 recipes with palm oil have it, 52.4 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 25 of our 72 recipes with palm oil have it, 3.9 times as often as by chance
+- **[smoked fish](../ingredients/smoked-fish.md)**: 6 of our 72 recipes with palm oil have it, 39.3 times as often as by chance
 - **[habanero](../ingredients/habanero.md)**: 9 of our 72 recipes with palm oil have it, 17.1 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 24 of our 72 recipes with palm oil have it, 3.8 times as often as by chance
-- **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 72 recipes with palm oil have it, 58.9 times as often as by chance
-- **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 72 recipes with palm oil have it, 58.9 times as often as by chance
-- **[bitterleaf](../ingredients/bitterleaf.md)**: 4 of our 72 recipes with palm oil have it, 47.1 times as often as by chance
+- **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 72 recipes with palm oil have it, 59.0 times as often as by chance
+- **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 72 recipes with palm oil have it, 59.0 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 12 of our 72 recipes with palm oil have it, 7.1 times as often as by chance
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 44 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 44 of 153 recipes
 
 ## Nutrition per 100 g
 
@@ -85,11 +85,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Nigerian Cauliflower Fufu](../../catalogue/recipes/n/nigerian-cauliflower-fufu.md)
 - [Aadun (Nigerian Corn Flour with Palm Oil)](../../catalogue/recipes/a/aadun-nigerian-corn-flour-with-palm-oil.md)
 - [Atyever Soup](../../catalogue/recipes/a/atyever-soup.md)
-- [Eba with Efo Gbure (Cassava Flake Swallow with Waterleaf Soup)](../../catalogue/recipes/e/eba-with-efo-gbure-cassava-flake-swallow-with-waterleaf-soup.md)
 - [Ogolale (Mashed Yam and Plantain)](../../catalogue/recipes/o/ogolale-mashed-yam-and-plantain.md)
 - [Okpa (Boiled Bambara Bean Pudding)](../../catalogue/recipes/o/okpa-boiled-bambara-bean-pudding.md)
 - [Ager Soup](../../catalogue/recipes/a/ager-soup.md)
 - [Ashwe Soup](../../catalogue/recipes/a/ashwe-soup.md)
+- [Ata Ekuru (Ekuru Sauce)](../../catalogue/recipes/a/ata-ekuru-ekuru-sauce.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

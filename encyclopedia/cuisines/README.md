@@ -15,11 +15,11 @@ Only cuisines with at least 25 recipes, because fewer say too little.
 | [german](german.md) | 26 | cloves, cinnamon, vanilla extract |
 | [greek](greek.md) | 30 | dill, oregano, mint, rosemary, cinnamon, thyme |
 | [indian](indian.md) | 186 | curry leaf, garam masala, chaat masala, asafoetida, fenugreek leaf, mustard seed |
-| [indonesian](indonesian.md) | 36 | fresh turmeric, candlenut, salam leaf, turmeric, coriander seed |
+| [indonesian](indonesian.md) | 36 | salam leaf, fresh turmeric, candlenut, turmeric, coriander seed |
 | [italian](italian.md) | 163 | italian seasoning, basil, oregano, rosemary, chile flakes, parsley |
 | [japanese](japanese.md) | 40 | sesame seed |
 | [mexican](mexican.md) | 68 | mexican oregano, chili powder, cilantro, chile flakes, cumin, cinnamon |
-| [nigerian](nigerian.md) | 152 | scent leaf, seasoned salt, ground ginger |
+| [nigerian](nigerian.md) | 153 | scent leaf, seasoned salt, ground ginger |
 | [spanish](spanish.md) | 34 | bay leaf, paprika, rosemary, parsley |
 | [thai](thai.md) | 40 | cilantro, coriander seed |
 

@@ -17,20 +17,20 @@ decilitre: about 38.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[curry leaf](../ingredients/curry-leaf.md)**: 5 of our 24 recipes with chickpea flour have it, 27.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[turmeric](../ingredients/turmeric.md)**: 8 of our 24 recipes with chickpea flour have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[asafoetida](../ingredients/asafoetida.md)**: 4 of our 24 recipes with chickpea flour have it, 26.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[chile powder](../ingredients/chile-powder.md)**: 5 of our 24 recipes with chickpea flour have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 24 recipes with chickpea flour have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[cilantro](../ingredients/cilantro.md)**: 7 of our 24 recipes with chickpea flour have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[ghee](../ingredients/ghee.md)**: 4 of our 24 recipes with chickpea flour have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 4 of our 24 recipes with chickpea flour have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[cumin](../ingredients/cumin.md)**: 6 of our 24 recipes with chickpea flour have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 24 recipes with chickpea flour have it, 2.5 times as often as by chance
+- **[curry leaf](../ingredients/curry-leaf.md)**: 5 of our 25 recipes with chickpea flour have it, 26.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[turmeric](../ingredients/turmeric.md)**: 8 of our 25 recipes with chickpea flour have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[asafoetida](../ingredients/asafoetida.md)**: 4 of our 25 recipes with chickpea flour have it, 25.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[cilantro](../ingredients/cilantro.md)**: 8 of our 25 recipes with chickpea flour have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[chile powder](../ingredients/chile-powder.md)**: 5 of our 25 recipes with chickpea flour have it, 10.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 5 of our 25 recipes with chickpea flour have it, 10.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 25 recipes with chickpea flour have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[rice flour](../ingredients/rice-flour.md)**: 3 of our 25 recipes with chickpea flour have it, 21.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[ghee](../ingredients/ghee.md)**: 4 of our 25 recipes with chickpea flour have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[cumin](../ingredients/cumin.md)**: 6 of our 25 recipes with chickpea flour have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 12 of our 25 recipes with chickpea flour have it, 2.6 times as often as by chance
 - **[ajwain](../ingredients/ajwain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); not in our own recipes
 - **[guar gum](../ingredients/guar-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[rice flour](../ingredients/rice-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -42,7 +42,7 @@ decilitre: about 38.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 12 of 186 recipes
+- [indian](../cuisines/indian.md): in 13 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -86,7 +86,7 @@ That table has no number for these, so they come from another one: Sugars: Gram 
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (24)
+## Recipes (25)
 
 - [Mandoca (Fried Breaded Pepper)](../../catalogue/recipes/m/mandoca-fried-breaded-pepper.md)
 - [Calentita (Gibraltarian Chickpea Bread)](../../catalogue/recipes/c/calentita-gibraltarian-chickpea-bread.md)

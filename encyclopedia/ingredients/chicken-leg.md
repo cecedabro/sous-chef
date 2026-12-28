@@ -16,6 +16,10 @@ piece: about 170 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
 
+## Goes with
+
+- **[paprika](../ingredients/paprika.md)**: 3 of our 5 recipes with chicken leg have it, 11.1 times as often as by chance
+
 ## Nutrition per 100 g
 
 Chicken, leg, meat, raw (raw; same food).

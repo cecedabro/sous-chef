@@ -37,3 +37,4 @@ main     README.md
 main     requirements.txt
 main     docs/areas/filter-data.md
 main     docs/areas/wave-2.md
+main     docs/areas/wave-3.md

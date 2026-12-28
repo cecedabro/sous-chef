@@ -58,7 +58,7 @@
 <div class="micros"><p class="hint who">{{ icon('me') }}{{ 'Part of what you need in a day, ' ~ f.about if f.about else 'Part of what an adult needs in a day. We take the highest amounts' }}</p>
 {% for n, (name, note) in f.micros.items() %}<label class="micro{{ ' set' if n in f.wish.of_day }}"><span>{{ name }}</span><select name="{{ n }}"><option value="">any</option>{% for v, t in f.micro_steps.items() %}<option value="{{ v }}"{{ ' selected' if f.wish.of_day.get(n) == v }}>{{ t }}</option>{% endfor %}</select>{% if note %}<small>{{ note }}</small>{% endif %}</label>{% endfor %}
 {{ doubt('of_day') }}</div>
-<p class="hint">Counted from the recipe, before cooking. The amounts for a day come from EFSA, see <a href="/sources">the sources</a>.</p></section>
+<p class="hint">Counted from the recipe and, roughly, the way it is cooked: an estimate, not measured and not medical advice. The amounts for a day come from EFSA, see <a href="/sources">the sources</a>.</p></section>
 
 <section data-pane="allergies"{{ ' hidden' if f.open != 'allergies' }}><h3>Leave out</h3><div class="leave">{% for a, name, such, on, mine in f.allergens %}{{ tick('allergy', a, name, on, ('profile' if on else 'off now') if mine else such) }}{% endfor %}</div>
 {% if f.me.allergies|reject('in', f.wish.allergies)|list %}<p class="hint warn">Off for now. It is back on next time.</p>{% endif %}

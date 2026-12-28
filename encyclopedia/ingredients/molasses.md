@@ -21,18 +21,18 @@ decilitre: about 142 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Goes with
 
-- **[brown sugar](../ingredients/brown-sugar.md)**: 14 of our 45 recipes with molasses have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 12 of our 45 recipes with molasses have it, 14.0 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 14 of our 45 recipes with molasses have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 12 of our 45 recipes with molasses have it, 13.8 times as often as by chance
 - **[baking soda](../ingredients/baking-soda.md)**: 9 of our 45 recipes with molasses have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[ground ginger](../ingredients/ground-ginger.md)**: 7 of our 45 recipes with molasses have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[ketchup](../ingredients/ketchup.md)**: 5 of our 45 recipes with molasses have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[ground ginger](../ingredients/ground-ginger.md)**: 7 of our 45 recipes with molasses have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[ketchup](../ingredients/ketchup.md)**: 5 of our 45 recipes with molasses have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 8 of our 45 recipes with molasses have it, 9.1 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 6 of our 45 recipes with molasses have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[cloves](../ingredients/cloves.md)**: 6 of our 45 recipes with molasses have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[cinnamon](../ingredients/cinnamon.md)**: 13 of our 45 recipes with molasses have it, 3.5 times as often as by chance
 - **[chili powder](../ingredients/chili-powder.md)**: 5 of our 45 recipes with molasses have it, 9.8 times as often as by chance
 - **[pork ribs](../ingredients/pork-ribs.md)**: 3 of our 45 recipes with molasses have it, 25.7 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 6 of our 45 recipes with molasses have it, 5.2 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 7 of our 45 recipes with molasses have it, 4.2 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 45 recipes with molasses have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes

@@ -18,10 +18,11 @@ piece large: about 220 g ([Norwegian Food Composition Table (Matvaretabellen) 20
 ## Goes with
 
 - **[lime juice](../ingredients/lime-juice.md)**: 7 of our 23 recipes with avocado have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[salsa](../ingredients/salsa.md)**: 3 of our 23 recipes with avocado have it, 46.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[salsa](../ingredients/salsa.md)**: 3 of our 23 recipes with avocado have it, 46.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[lime](../ingredients/lime.md)**: 4 of our 23 recipes with avocado have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[cilantro](../ingredients/cilantro.md)**: 7 of our 23 recipes with avocado have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[red onion](../ingredients/red-onion.md)**: 4 of our 23 recipes with avocado have it, 11.7 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 23 recipes with avocado have it, 6.6 times as often as by chance
 - **[alfalfa](../ingredients/alfalfa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -110,9 +111,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 - [Chunky Guacamole](../../catalogue/recipes/c/chunky-guacamole.md)
 - [Chocolate Mousse (Vegan)](../../catalogue/recipes/c/chocolate-mousse-vegan.md)
-- [Guacamole Dip](../../catalogue/recipes/g/guacamole-dip.md)
 - [Quick Guacamole I](../../catalogue/recipes/q/quick-guacamole-i.md)
 - [Avocado Relish](../../catalogue/recipes/a/avocado-relish.md)
+- [Guacamole Dip](../../catalogue/recipes/g/guacamole-dip.md)
 - [Quick Guacamole II](../../catalogue/recipes/q/quick-guacamole-ii.md)
 - [Guacamole (Chile- and Herb-Free)](../../catalogue/recipes/g/guacamole-chile-and-herb-free.md)
 - [Guacamole II](../../catalogue/recipes/g/guacamole-ii.md)

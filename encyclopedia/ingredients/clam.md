@@ -19,9 +19,10 @@ Common name for several kinds of bivalve molluscs. [Wikipedia](https://en.wikipe
 
 ## Goes with
 
-- **[salt pork](../ingredients/salt-pork.md)**: 3 of our 7 recipes with clam have it, 363.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[potato](../ingredients/potato.md)**: 5 of our 7 recipes with clam have it, 10.6 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 3 of our 7 recipes with clam have it, 12.3 times as often as by chance
+- **[salt pork](../ingredients/salt-pork.md)**: 3 of our 8 recipes with clam have it, 265.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[potato](../ingredients/potato.md)**: 5 of our 8 recipes with clam have it, 9.0 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 3 of our 8 recipes with clam have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[celery](../ingredients/celery.md)**: 3 of our 8 recipes with clam have it, 10.8 times as often as by chance
 - **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
@@ -29,8 +30,8 @@ Common name for several kinds of bivalve molluscs. [Wikipedia](https://en.wikipe
 - **[linguine](../ingredients/linguine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[monkfish](../ingredients/monkfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[monkfish](../ingredients/monkfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[aioli](../ingredients/aioli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[chorizo](../ingredients/chorizo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -85,12 +86,13 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica animal/clam](https://www.britannica.com/animal/clam)
 
-## Recipes (7)
+## Recipes (8)
 
 - [Manhattan Clam Chowder I](../../catalogue/recipes/m/manhattan-clam-chowder-i.md)
 - [Dashi (Japanese Soup Stock)](../../catalogue/recipes/d/dashi-japanese-soup-stock.md)
 - [Southern Clam Chowder](../../catalogue/recipes/s/southern-clam-chowder.md)
 - [Clams Steamed in Aluminum Foil](../../catalogue/recipes/c/clams-steamed-in-aluminum-foil.md)
+- [Spaghetti with Clams](../../catalogue/recipes/s/spaghetti-with-clams.md)
 - [Miso Soup (Traditional)](../../catalogue/recipes/m/miso-soup-traditional.md)
 - [New England Clam Chowder](../../catalogue/recipes/n/new-england-clam-chowder.md)
 - [Manhattan Clam Chowder II](../../catalogue/recipes/m/manhattan-clam-chowder-ii.md)

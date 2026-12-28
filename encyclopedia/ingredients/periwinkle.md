@@ -15,12 +15,12 @@
 
 ## Goes with
 
-- **[smoked fish](../ingredients/smoked-fish.md)**: 3 of our 4 recipes with periwinkle have it, 353.2 times as often as by chance
+- **[smoked fish](../ingredients/smoked-fish.md)**: 3 of our 4 recipes with periwinkle have it, 353.9 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 3 of our 4 recipes with periwinkle have it, 31.5 times as often as by chance
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 4 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 4 of 153 recipes
 
 ## Nutrition per 100 g
 

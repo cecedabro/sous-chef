@@ -22,7 +22,7 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Goes with
 
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 36 recipes with whole milk have it, 3.9 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 15 of our 36 recipes with whole milk have it, 2.1 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 15 of our 36 recipes with whole milk have it, 2.2 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 15 of our 36 recipes with whole milk have it, 2.1 times as often as by chance
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[egg yolk](../ingredients/egg-yolk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
@@ -77,14 +77,14 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 ## Recipes (36)
 
-- [Butter Tea](../../catalogue/recipes/b/butter-tea.md)
 - [Eshabwe (Ugandan Milk Cream)](../../catalogue/recipes/e/eshabwe-ugandan-milk-cream.md)
-- [Teurgoule (Norman Cinnamon Rice Pudding)](../../catalogue/recipes/t/teurgoule-norman-cinnamon-rice-pudding.md)
 - [Ayib (Ethiopian Fresh Cheese)](../../catalogue/recipes/a/ayib-ethiopian-fresh-cheese.md)
+- [Butter Tea](../../catalogue/recipes/b/butter-tea.md)
 - [Classic Vanilla Milkshake](../../catalogue/recipes/c/classic-vanilla-milkshake.md)
 - [Hot Chocolate with Cayenne](../../catalogue/recipes/h/hot-chocolate-with-cayenne.md)
 - [Mishti Doi (Bengali Sweetened Yogurt)](../../catalogue/recipes/m/mishti-doi-bengali-sweetened-yogurt.md)
 - [Creamy Cornstarch Scrambled Eggs](../../catalogue/recipes/c/creamy-cornstarch-scrambled-eggs.md)
+- [Hazelnut and Black Raspberry Panna Cotta](../../catalogue/recipes/h/hazelnut-and-black-raspberry-panna-cotta.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

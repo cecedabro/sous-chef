@@ -2,11 +2,11 @@
 
 No heat.
 
-Words we look for: blend, puree, purée, liquidize, blitz. Named in 525 of 4239 recipes.
+Words we look for: blend, puree, purée, liquidize, blitz. Named in 525 of 4247 recipes.
 
 ## Ingredients that get this most
 
-[berbere](../ingredients/berbere.md) (21 of 22), [tomato purée](../ingredients/tomato-puree.md) (16 of 26), [scotch bonnet](../ingredients/scotch-bonnet.md) (13 of 24), [strawberry](../ingredients/strawberry.md) (15 of 33), [ground crayfish](../ingredients/ground-crayfish.md) (18 of 40), [date](../ingredients/date.md) (8 of 19), [habanero](../ingredients/habanero.md) (13 of 31), [palm oil](../ingredients/palm-oil.md) (28 of 72), [ice](../ingredients/ice.md) (18 of 53), [white bean](../ingredients/white-bean.md) (6 of 18), [ice cream](../ingredients/ice-cream.md) (5 of 15), [stock cube](../ingredients/stock-cube.md) (33 of 101), [peanut](../ingredients/peanut.md) (10 of 32), [vegetable stock](../ingredients/vegetable-stock.md) (17 of 60), [white wine vinegar](../ingredients/white-wine-vinegar.md) (5 of 18)
+[berbere](../ingredients/berbere.md) (21 of 22), [tomato purée](../ingredients/tomato-puree.md) (16 of 26), [scotch bonnet](../ingredients/scotch-bonnet.md) (13 of 24), [ground crayfish](../ingredients/ground-crayfish.md) (18 of 40), [strawberry](../ingredients/strawberry.md) (15 of 34), [habanero](../ingredients/habanero.md) (13 of 31), [date](../ingredients/date.md) (8 of 20), [palm oil](../ingredients/palm-oil.md) (28 of 72), [white bean](../ingredients/white-bean.md) (6 of 18), [ice cream](../ingredients/ice-cream.md) (5 of 15), [ice](../ingredients/ice.md) (18 of 54), [stock cube](../ingredients/stock-cube.md) (33 of 101), [peanut](../ingredients/peanut.md) (12 of 38), [vegetable stock](../ingredients/vegetable-stock.md) (17 of 60), [pumpkin](../ingredients/pumpkin.md) (7 of 25)
 
 ## Cuisines that do it most
 

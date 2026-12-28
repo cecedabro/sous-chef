@@ -30,18 +30,18 @@ decilitre: about 92 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 
 ## Goes with
 
-- **[chile powder](../ingredients/chile-powder.md)**: 47 of our 763 recipes with vegetable oil have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[turmeric](../ingredients/turmeric.md)**: 67 of our 763 recipes with vegetable oil have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 68 of our 763 recipes with vegetable oil have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[tomato](../ingredients/tomato.md)**: 140 of our 763 recipes with vegetable oil have it, 2.1 times as often as by chance
-- **[curry leaf](../ingredients/curry-leaf.md)**: 27 of our 763 recipes with vegetable oil have it, 4.7 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 95 of our 763 recipes with vegetable oil have it, 2.2 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 100 of our 763 recipes with vegetable oil have it, 2.0 times as often as by chance
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 11 of our 763 recipes with vegetable oil have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 42 of our 763 recipes with vegetable oil have it, 2.8 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 41 of our 763 recipes with vegetable oil have it, 2.8 times as often as by chance
-- **[garam masala](../ingredients/garam-masala.md)**: 18 of our 763 recipes with vegetable oil have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[baking powder](../ingredients/baking-powder.md)**: 78 of our 763 recipes with vegetable oil have it, 1.9 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 71 of our 770 recipes with vegetable oil have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[chile powder](../ingredients/chile-powder.md)**: 47 of our 770 recipes with vegetable oil have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 68 of our 770 recipes with vegetable oil have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[tomato](../ingredients/tomato.md)**: 142 of our 770 recipes with vegetable oil have it, 2.1 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 99 of our 770 recipes with vegetable oil have it, 2.3 times as often as by chance
+- **[curry leaf](../ingredients/curry-leaf.md)**: 27 of our 770 recipes with vegetable oil have it, 4.7 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 103 of our 770 recipes with vegetable oil have it, 2.1 times as often as by chance
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 43 of our 770 recipes with vegetable oil have it, 2.9 times as often as by chance
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 11 of our 770 recipes with vegetable oil have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[curry powder](../ingredients/curry-powder.md)**: 41 of our 770 recipes with vegetable oil have it, 2.8 times as often as by chance
+- **[garam masala](../ingredients/garam-masala.md)**: 18 of our 770 recipes with vegetable oil have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 23 of our 770 recipes with vegetable oil have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[spelt flour](../ingredients/spelt-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[wax bean](../ingredients/wax-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[black lentil](../ingredients/black-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -61,8 +61,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Vegetable_O
 ## Cuisines that use it most
 
 - [chinese](../cuisines/chinese.md): in 15 of 35 recipes
+- [thai](../cuisines/thai.md): in 17 of 40 recipes
 - [indian](../cuisines/indian.md): in 77 of 186 recipes
-- [thai](../cuisines/thai.md): in 16 of 40 recipes
 - [indonesian](../cuisines/indonesian.md): in 12 of 36 recipes
 
 ## Nutrition per 100 g
@@ -105,10 +105,10 @@ That table has no number for these, so they come from another one: Selenium: Oil
 
 [Britannica topic/vegetable-oil](https://www.britannica.com/topic/vegetable-oil)
 
-## Recipes (763)
+## Recipes (770)
 
 - [Fried Onion Blooms](../../catalogue/recipes/f/fried-onion-blooms.md)
-- [Toad in the Hole](../../catalogue/recipes/t/toad-in-the-hole.md)
+- [Börek (Turkish Filled Pastries)](../../catalogue/recipes/b/borek-turkish-filled-pastries.md)
 - [Ifinkubala (Zambian Fried Caterpillars)](../../catalogue/recipes/i/ifinkubala-zambian-fried-caterpillars.md)
 - [Inswa (Zambian Fried Flying Ants)](../../catalogue/recipes/i/inswa-zambian-fried-flying-ants.md)
 - [Nigerian Fried Cheese Curds (Wara)](../../catalogue/recipes/n/nigerian-fried-cheese-curds-wara.md)

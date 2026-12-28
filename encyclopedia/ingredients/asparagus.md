@@ -17,7 +17,7 @@ piece: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 9 recipes with asparagus have it, 3.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 10 recipes with asparagus have it, 3.3 times as often as by chance
 - **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pea](../ingredients/pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
@@ -81,16 +81,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_26366](http://aims.fao.org/aos/agrovoc/c_26366) · [GBIF 2768885](https://www.gbif.org/species/2768885) · [NCBI taxonomy 4686](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4686) · [Plants For A Future Asparagus officinalis](https://pfaf.org/user/Plant.aspx?LatinName=Asparagus%20officinalis) · [World Flora Online wfo-0000634022](https://www.worldfloraonline.org/taxon/wfo-0000634022)
 
-## Recipes (9)
+## Recipes (10)
 
 - [Asperges à la Flamande](../../catalogue/recipes/nl/asperges-a-la-flamande.md)
 - [Neapolitan Soup](../../catalogue/recipes/n/neapolitan-soup.md)
 - [Asperges met zalm](../../catalogue/recipes/nl/asperges-met-zalm.md)
 - [Garlic Asparagus](../../catalogue/recipes/g/garlic-asparagus.md)
 - [Asparagus Frittata](../../catalogue/recipes/a/asparagus-frittata.md)
+- [Chargrilled Asparagus Salad](../../catalogue/recipes/c/chargrilled-asparagus-salad.md)
 - [Pork Tenderloin with Asparagus and Prosciutto](../../catalogue/recipes/p/pork-tenderloin-with-asparagus-and-prosciutto.md)
 - [Turmeric Chicken and Asparagus Stir-Fry](../../catalogue/recipes/t/turmeric-chicken-and-asparagus-stir-fry.md)
-- [Marsala Chicken Scallopini](../../catalogue/recipes/m/marsala-chicken-scallopini.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

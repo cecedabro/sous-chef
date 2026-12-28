@@ -23,7 +23,7 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[paprika](../ingredients/paprika.md)**: 75 of our 275 recipes with cumin have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[chile powder](../ingredients/chile-powder.md)**: 34 of our 275 recipes with cumin have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 54 of our 275 recipes with cumin have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 25 of our 275 recipes with cumin have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 26 of our 275 recipes with cumin have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[chili powder](../ingredients/chili-powder.md)**: 19 of our 275 recipes with cumin have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[cardamom](../ingredients/cardamom.md)**: 23 of our 275 recipes with cumin have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[garam masala](../ingredients/garam-masala.md)**: 15 of our 275 recipes with cumin have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)

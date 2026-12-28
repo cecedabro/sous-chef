@@ -75,8 +75,11 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [GBIF 2223418](https://www.gbif.org/species/2223418) · [NCBI taxonomy 6687](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6687)
 
-## Recipes (3)
+## Recipes (6)
 
+- [Tangy Fried Shrimp](../../catalogue/recipes/t/tangy-fried-shrimp.md)
+- [Shrimp Curry](../../catalogue/recipes/s/shrimp-curry.md)
+- [Dynamite Shrimp](../../catalogue/recipes/d/dynamite-shrimp.md)
 - [Garlic Shrimp with Lemon Butter Sauce](../../catalogue/recipes/g/garlic-shrimp-with-lemon-butter-sauce.md)
 - [Seafood Risotto](../../catalogue/recipes/s/seafood-risotto.md)
 - [Thai Shrimp](../../catalogue/recipes/t/thai-shrimp.md)

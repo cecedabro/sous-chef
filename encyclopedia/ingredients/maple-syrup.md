@@ -17,10 +17,9 @@ decilitre: about 132 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 28 recipes with maple syrup have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 5 of our 28 recipes with maple syrup have it, 9.3 times as often as by chance
-- **[almond](../ingredients/almond.md)**: 3 of our 28 recipes with maple syrup have it, 8.0 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 3 of our 28 recipes with maple syrup have it, 7.0 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 29 recipes with maple syrup have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 5 of our 29 recipes with maple syrup have it, 8.9 times as often as by chance
+- **[almond](../ingredients/almond.md)**: 3 of our 29 recipes with maple syrup have it, 7.7 times as often as by chance
 - **[rolled oats](../ingredients/rolled-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[skim milk](../ingredients/skim-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[waffle](../ingredients/waffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -76,8 +75,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/maple-syrup](https://www.britannica.com/topic/maple-syrup)
 
-## Recipes (28)
+## Recipes (29)
 
+- [Maple Cream](../../catalogue/recipes/m/maple-cream.md)
 - [Cocoa-Coconut Bites](../../catalogue/recipes/c/cocoa-coconut-bites.md)
 - [Maple Cumin Glazed Grilled Bananas](../../catalogue/recipes/m/maple-cumin-glazed-grilled-bananas.md)
 - [Microwave 1-2-3 Cake](../../catalogue/recipes/m/microwave-1-2-3-cake.md)
@@ -85,7 +85,6 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Grilled Peaches with Vanilla Maple Sauce](../../catalogue/recipes/g/grilled-peaches-with-vanilla-maple-sauce.md)
 - [Imitation Caramel Sauce (vegan)](../../catalogue/recipes/i/imitation-caramel-sauce-vegan.md)
 - [Supercharger Tea](../../catalogue/recipes/s/supercharger-tea.md)
-- [Crispy Sweet Potato Fries](../../catalogue/recipes/c/crispy-sweet-potato-fries.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

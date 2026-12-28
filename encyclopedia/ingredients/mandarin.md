@@ -22,6 +22,7 @@
 ## Goes with
 
 - **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 2 of our own recipes
+- **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[fruit cocktail](../ingredients/fruit-cocktail.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[spinach](../ingredients/spinach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -30,9 +31,8 @@
 - **[marshmallow](../ingredients/marshmallow.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[pudding mix](../ingredients/pudding-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[wheat berry](../ingredients/wheat-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## Nutrition per 100 g
 

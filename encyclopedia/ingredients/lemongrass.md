@@ -17,17 +17,17 @@ decilitre: about 28.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[shrimp paste](../ingredients/shrimp-paste.md)**: 6 of our 17 recipes with lemongrass have it, 93.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 5 of our 17 recipes with lemongrass have it, 124.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[ginger](../ingredients/ginger.md)**: 10 of our 17 recipes with lemongrass have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[galangal](../ingredients/galangal.md)**: 4 of our 17 recipes with lemongrass have it, 142.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
-- **[shallot](../ingredients/shallot.md)**: 7 of our 17 recipes with lemongrass have it, 21.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[coconut milk](../ingredients/coconut-milk.md)**: 6 of our 17 recipes with lemongrass have it, 25.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[candlenut](../ingredients/candlenut.md)**: 3 of our 17 recipes with lemongrass have it, 187.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[fresh turmeric](../ingredients/fresh-turmeric.md)**: 3 of our 17 recipes with lemongrass have it, 187.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[chili pepper](../ingredients/chili-pepper.md)**: 6 of our 17 recipes with lemongrass have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[fish sauce](../ingredients/fish-sauce.md)**: 4 of our 17 recipes with lemongrass have it, 30.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
-- **[palm sugar](../ingredients/palm-sugar.md)**: 3 of our 17 recipes with lemongrass have it, 53.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[shrimp paste](../ingredients/shrimp-paste.md)**: 6 of our 17 recipes with lemongrass have it, 93.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 5 of our 17 recipes with lemongrass have it, 124.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
+- **[ginger](../ingredients/ginger.md)**: 10 of our 17 recipes with lemongrass have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[galangal](../ingredients/galangal.md)**: 4 of our 17 recipes with lemongrass have it, 142.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[shallot](../ingredients/shallot.md)**: 7 of our 17 recipes with lemongrass have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[coconut milk](../ingredients/coconut-milk.md)**: 6 of our 17 recipes with lemongrass have it, 25.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[candlenut](../ingredients/candlenut.md)**: 3 of our 17 recipes with lemongrass have it, 187.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[fresh turmeric](../ingredients/fresh-turmeric.md)**: 3 of our 17 recipes with lemongrass have it, 187.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[chili pepper](../ingredients/chili-pepper.md)**: 6 of our 17 recipes with lemongrass have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 4 of our 17 recipes with lemongrass have it, 30.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
+- **[palm sugar](../ingredients/palm-sugar.md)**: 3 of our 17 recipes with lemongrass have it, 53.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[turmeric](../ingredients/turmeric.md)**: 5 of our 17 recipes with lemongrass have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[tom yum paste](../ingredients/tom-yum-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes

@@ -26,13 +26,15 @@ piece: about 665 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[orange](../ingredients/orange.md)**: 4 of our 23 recipes with pineapple have it, 17.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[banana](../ingredients/banana.md)**: 4 of our 23 recipes with pineapple have it, 11.3 times as often as by chance
+- **[orange](../ingredients/orange.md)**: 4 of our 23 recipes with pineapple have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[banana](../ingredients/banana.md)**: 4 of our 23 recipes with pineapple have it, 10.7 times as often as by chance
 - **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 23 recipes with pineapple have it, 16.8 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: 3 of our 23 recipes with pineapple have it, 7.3 times as often as by chance
 - **[dried mango](../ingredients/dried-mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); not in our own recipes
 - **[banana chips](../ingredients/banana-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
+- **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
+- **[fruit cocktail](../ingredients/fruit-cocktail.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[macadamia](../ingredients/macadamia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[papaya](../ingredients/papaya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
@@ -40,8 +42,6 @@ piece: about 665 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 - **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[dried apricot](../ingredients/dried-apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[carambola](../ingredients/carambola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[dried cherry](../ingredients/dried-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## What the cookbook says about the season
 

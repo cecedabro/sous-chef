@@ -8,9 +8,9 @@ Type of seasoning. [Wikipedia](https://en.wikipedia.org/wiki/Italian_seasoning) 
 
 ## Goes with
 
-- **[parmesan](../ingredients/parmesan.md)**: 8 of our 20 recipes with italian seasoning have it, 15.1 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 8 of our 20 recipes with italian seasoning have it, 15.2 times as often as by chance
 - **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 20 recipes with italian seasoning have it, 11.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 20 recipes with italian seasoning have it, 8.6 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 20 recipes with italian seasoning have it, 8.4 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 20 recipes with italian seasoning have it, 7.5 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 6 of our 20 recipes with italian seasoning have it, 3.4 times as often as by chance
 - **[marinara sauce](../ingredients/marinara-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
@@ -61,11 +61,11 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 ## Recipes (20)
 
-- [Bean Soup (Vegetarian)](../../catalogue/recipes/b/bean-soup-vegetarian.md)
 - [Crispy Roast Potatoes](../../catalogue/recipes/c/crispy-roast-potatoes.md)
 - [Italian Marinated Chicken](../../catalogue/recipes/i/italian-marinated-chicken.md)
 - [Quick Baked Beef-Pasta Dish](../../catalogue/recipes/q/quick-baked-beef-pasta-dish.md)
 - [Simple Italian Sausage Spaghetti Dinner](../../catalogue/recipes/s/simple-italian-sausage-spaghetti-dinner.md)
+- [Bean Soup (Vegetarian)](../../catalogue/recipes/b/bean-soup-vegetarian.md)
 - [Caprese Salad](../../catalogue/recipes/c/caprese-salad.md)
 - [Crushed Tomato Sauce](../../catalogue/recipes/c/crushed-tomato-sauce.md)
 - [Rodelinzensoep](../../catalogue/recipes/nl/rodelinzensoep.md)

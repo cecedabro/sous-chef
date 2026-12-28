@@ -17,25 +17,30 @@ piece: about 335 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[lime juice](../ingredients/lime-juice.md)**: 4 of our 17 recipes with mango have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[red onion](../ingredients/red-onion.md)**: 4 of our 17 recipes with mango have it, 15.8 times as often as by chance
-- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 17 recipes with mango have it, 16.6 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 17 recipes with mango have it, 14.7 times as often as by chance
-- **[mint](../ingredients/mint.md)**: 3 of our 17 recipes with mango have it, 10.2 times as often as by chance
-- **[chile powder](../ingredients/chile-powder.md)**: 3 of our 17 recipes with mango have it, 9.1 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 4 of our 18 recipes with mango have it, 12.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 18 recipes with mango have it, 21.0 times as often as by chance
+- **[red onion](../ingredients/red-onion.md)**: 4 of our 18 recipes with mango have it, 15.0 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 4 of our 18 recipes with mango have it, 11.5 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 18 recipes with mango have it, 13.9 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 3 of our 18 recipes with mango have it, 9.7 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 5 of our 18 recipes with mango have it, 4.3 times as often as by chance
+- **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.67); not in our own recipes
 - **[papaya](../ingredients/papaya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
+- **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[peach](../ingredients/peach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[passion fruit](../ingredients/passion-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[carambola](../ingredients/carambola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[lime](../ingredients/lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[jicama](../ingredients/jicama.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[habanero](../ingredients/habanero.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
+- [chile powder](../ingredients/chile-powder.md) + [cumin](../ingredients/cumin.md) + [mango](../ingredients/mango.md): 4 recipes
 - [cilantro](../ingredients/cilantro.md) + [mango](../ingredients/mango.md) + [red onion](../ingredients/red-onion.md): 4 recipes
-- [chile powder](../ingredients/chile-powder.md) + [cumin](../ingredients/cumin.md) + [mango](../ingredients/mango.md): 3 recipes
 - [cilantro](../ingredients/cilantro.md) + [lime juice](../ingredients/lime-juice.md) + [mango](../ingredients/mango.md): 3 recipes
 - [lime juice](../ingredients/lime-juice.md) + [mango](../ingredients/mango.md) + [red onion](../ingredients/red-onion.md): 3 recipes
 
@@ -97,7 +102,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/mango-plant-and-fruit](https://www.britannica.com/plant/mango-plant-and-fruit)
 
-## Recipes (17)
+## Recipes (18)
 
 - [Asian-Inspired Chicken Salad](../../catalogue/recipes/a/asian-inspired-chicken-salad.md)
 - [Fruit Ice Pops](../../catalogue/recipes/f/fruit-ice-pops.md)

@@ -19,9 +19,9 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 - **[cloves](../ingredients/cloves.md)**: 3 of our 10 recipes with red cabbage have it, 9.8 times as often as by chance
 - **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[mayonnaise](../ingredients/mayonnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[jicama](../ingredients/jicama.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g

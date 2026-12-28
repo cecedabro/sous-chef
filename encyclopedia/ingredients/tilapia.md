@@ -6,6 +6,10 @@
 
 Common name for nearly a hundred species of cichlid fish from the tilapiine cichlid tribe. [Wikipedia](https://en.wikipedia.org/wiki/Tilapia) · [Nederlands](https://nl.wikipedia.org/wiki/Tilapia_%28verzamelnaam%29) · [Wikidata Q47793](https://www.wikidata.org/wiki/Q47793)
 
+## What it weighs
+
+fillet: about 116 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Fish, tilapia, raw").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

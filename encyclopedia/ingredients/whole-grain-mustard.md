@@ -53,8 +53,8 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 ## Recipes (5)
 
 - [New Orleans Style Chicken Wing Dipping Sauce](../../catalogue/recipes/n/new-orleans-style-chicken-wing-dipping-sauce.md)
-- [Tarbes Salad](../../catalogue/recipes/t/tarbes-salad.md)
 - [Steak Tartare](../../catalogue/recipes/s/steak-tartare.md)
+- [Tarbes Salad](../../catalogue/recipes/t/tarbes-salad.md)
 - [Ale, Mustard and Winter Vegetable Pie](../../catalogue/recipes/a/ale-mustard-and-winter-vegetable-pie.md)
 - [Rundvlees in bier](../../catalogue/recipes/nl/rundvlees-in-bier.md)
 

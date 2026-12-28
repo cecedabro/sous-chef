@@ -66,8 +66,8 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 - [Boiled Yellow Split Peas](../../catalogue/recipes/b/boiled-yellow-split-peas.md)
 - [Pease Pudding](../../catalogue/recipes/p/pease-pudding.md)
 - [Yellow Split Pea Soup](../../catalogue/recipes/y/yellow-split-pea-soup.md)
-- [Kik Alicha (Yellow Split Pea Stew)](../../catalogue/recipes/k/kik-alicha-yellow-split-pea-stew.md)
 - [Rice with Lemon Coconut and Eggplant (Vangibhat)](../../catalogue/recipes/r/rice-with-lemon-coconut-and-eggplant-vangibhat.md)
+- [Kik Alicha (Yellow Split Pea Stew)](../../catalogue/recipes/k/kik-alicha-yellow-split-pea-stew.md)
 - [Pea Soup (Québécois Style)](../../catalogue/recipes/p/pea-soup-quebecois-style.md)
 
 ---

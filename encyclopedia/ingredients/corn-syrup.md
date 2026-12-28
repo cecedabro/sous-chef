@@ -17,15 +17,17 @@ decilitre: about 138.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[pecan](../ingredients/pecan.md)**: 5 of our 20 recipes with corn syrup have it, 39.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[pecan](../ingredients/pecan.md)**: 5 of our 20 recipes with corn syrup have it, 39.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[peanut](../ingredients/peanut.md)**: 3 of our 20 recipes with corn syrup have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 20 recipes with corn syrup have it, 7.1 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 20 recipes with corn syrup have it, 21.2 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 20 recipes with corn syrup have it, 5.9 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 20 recipes with corn syrup have it, 20.7 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 20 recipes with corn syrup have it, 6.8 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 11 of our 20 recipes with corn syrup have it, 2.8 times as often as by chance
 - **[margarine](../ingredients/margarine.md)**: 5 of our 20 recipes with corn syrup have it, 7.0 times as often as by chance
 - **[peanut butter](../ingredients/peanut-butter.md)**: 3 of our 20 recipes with corn syrup have it, 12.7 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 20 recipes with corn syrup have it, 6.5 times as often as by chance
 - **[popcorn](../ingredients/popcorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[horseradish](../ingredients/horseradish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[puffed rice](../ingredients/puffed-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -33,7 +35,6 @@ decilitre: about 138.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 - **[bourbon](../ingredients/bourbon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[maple extract](../ingredients/maple-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[macadamia](../ingredients/macadamia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
-- **[peanut](../ingredients/peanut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## Choosing and keeping
 
@@ -90,8 +91,8 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 - [Fudge Frosting](../../catalogue/recipes/f/fudge-frosting.md)
 - [Vanilla Fudge I](../../catalogue/recipes/v/vanilla-fudge-i.md)
 - [Chocolate Bourbon Pecan Pie](../../catalogue/recipes/c/chocolate-bourbon-pecan-pie.md)
-- [Layered Pecan Pie](../../catalogue/recipes/l/layered-pecan-pie.md)
-- [Peanut Brittle](../../catalogue/recipes/p/peanut-brittle.md)
+- [Alabama White Sauce](../../catalogue/recipes/a/alabama-white-sauce.md)
+- [Granola Bars](../../catalogue/recipes/g/granola-bars.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

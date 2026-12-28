@@ -25,27 +25,27 @@ piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[cilantro](../ingredients/cilantro.md)**: 76 of our 370 recipes with tomato have it, 3.6 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 140 of our 370 recipes with tomato have it, 2.1 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 45 of our 370 recipes with tomato have it, 4.5 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 32 of our 370 recipes with tomato have it, 5.5 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 36 of our 370 recipes with tomato have it, 4.7 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 17 of our 370 recipes with tomato have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[cumin](../ingredients/cumin.md)**: 67 of our 370 recipes with tomato have it, 2.8 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 59 of our 370 recipes with tomato have it, 3.0 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 45 of our 370 recipes with tomato have it, 3.5 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 72 of our 370 recipes with tomato have it, 2.4 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 44 of our 370 recipes with tomato have it, 3.0 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 32 of our 370 recipes with tomato have it, 3.7 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 76 of our 374 recipes with tomato have it, 3.6 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 142 of our 374 recipes with tomato have it, 2.1 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 46 of our 374 recipes with tomato have it, 4.5 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 32 of our 374 recipes with tomato have it, 5.4 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 36 of our 374 recipes with tomato have it, 4.6 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 17 of our 374 recipes with tomato have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cumin](../ingredients/cumin.md)**: 68 of our 374 recipes with tomato have it, 2.8 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 60 of our 374 recipes with tomato have it, 3.0 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 46 of our 374 recipes with tomato have it, 3.6 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 74 of our 374 recipes with tomato have it, 2.4 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 45 of our 374 recipes with tomato have it, 3.1 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 33 of our 374 recipes with tomato have it, 3.8 times as often as by chance
 
 ## In threes
 
-- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [tomato](../ingredients/tomato.md): 34 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [tomato](../ingredients/tomato.md): 35 recipes
+- [cumin](../ingredients/cumin.md) + [tomato](../ingredients/tomato.md) + [turmeric](../ingredients/turmeric.md): 32 recipes
 - [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [tomato](../ingredients/tomato.md): 31 recipes
 - [cilantro](../ingredients/cilantro.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 31 recipes
-- [cumin](../ingredients/cumin.md) + [tomato](../ingredients/tomato.md) + [turmeric](../ingredients/turmeric.md): 31 recipes
-- [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 28 recipes
-- [coriander seed](../ingredients/coriander-seed.md) + [tomato](../ingredients/tomato.md) + [turmeric](../ingredients/turmeric.md): 24 recipes
+- [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 29 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [tomato](../ingredients/tomato.md) + [turmeric](../ingredients/turmeric.md): 25 recipes
 
 ## In spice mixes and flavour bases
 
@@ -60,8 +60,8 @@ summer. Source: [Fruit and vegetables calendar of the European Commission](../..
 - [spanish](../cuisines/spanish.md): in 8 of 34 recipes
 - [mexican](../cuisines/mexican.md): in 14 of 68 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 7 of 39 recipes
-- [indian](../cuisines/indian.md): in 31 of 186 recipes
-- [nigerian](../cuisines/nigerian.md): in 21 of 152 recipes
+- [indian](../cuisines/indian.md): in 32 of 186 recipes
+- [nigerian](../cuisines/nigerian.md): in 22 of 153 recipes
 
 ## Nutrition per 100 g
 
@@ -108,16 +108,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 2930137](https://www.gbif.org/species/2930137) · [NCBI taxonomy 4081](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4081) · [World Flora Online wfo-0001029216](https://www.worldfloraonline.org/taxon/wfo-0001029216)
 
-## Recipes (370)
+## Recipes (374)
 
 - [Gevulde tomaten](../../catalogue/recipes/nl/gevulde-tomaten.md)
 - [Tomato Concassé](../../catalogue/recipes/t/tomato-concasse.md)
 - [Friggione (Onion and Tomato Relish)](../../catalogue/recipes/f/friggione-onion-and-tomato-relish.md)
 - [Tomatensoep](../../catalogue/recipes/nl/tomatensoep.md)
-- [Choripán (Argentine Chorizo Sandwich)](../../catalogue/recipes/c/choripan-argentine-chorizo-sandwich.md)
 - [Italian Tricolor Soup](../../catalogue/recipes/i/italian-tricolor-soup.md)
 - [Tomatensalade](../../catalogue/recipes/nl/tomatensalade.md)
 - [Vliegenzwammen](../../catalogue/recipes/nl/vliegenzwammen.md)
+- [Quick Tomato Noodle Soup](../../catalogue/recipes/q/quick-tomato-noodle-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

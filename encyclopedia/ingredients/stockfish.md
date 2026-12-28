@@ -19,13 +19,13 @@ Unsalted fish preserved by drying in cold air and wind. [Wikipedia](https://en.w
 ## Goes with
 
 - **[stock cube](../ingredients/stock-cube.md)**: 5 of our 6 recipes with stockfish have it, 35.0 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 6 recipes with stockfish have it, 70.7 times as often as by chance
-- **[dried fish](../ingredients/dried-fish.md)**: 3 of our 6 recipes with stockfish have it, 235.5 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 6 recipes with stockfish have it, 39.2 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 6 recipes with stockfish have it, 70.8 times as often as by chance
+- **[dried fish](../ingredients/dried-fish.md)**: 3 of our 6 recipes with stockfish have it, 235.9 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 6 recipes with stockfish have it, 39.3 times as often as by chance
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 5 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 5 of 153 recipes
 
 ## Nutrition per 100 g
 
@@ -66,9 +66,9 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 - [Ora Soup II](../../catalogue/recipes/o/ora-soup-ii.md)
 - [Mmong ikong (water leaf soup)](../../catalogue/recipes/m/mmong-ikong-water-leaf-soup.md)
 - [Osumade Soup](../../catalogue/recipes/o/osumade-soup.md)
-- [Ndole (Cameroonian Bitter Leaf and Peanut Soup)](../../catalogue/recipes/n/ndole-cameroonian-bitter-leaf-and-peanut-soup.md)
 - [Ekpang Nkukwo](../../catalogue/recipes/e/ekpang-nkukwo.md)
 - [Groundnut Soup](../../catalogue/recipes/g/groundnut-soup.md)
+- [Ndole (Cameroonian Bitter Leaf and Peanut Soup)](../../catalogue/recipes/n/ndole-cameroonian-bitter-leaf-and-peanut-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

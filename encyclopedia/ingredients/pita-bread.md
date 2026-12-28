@@ -36,17 +36,20 @@ piece: about 75 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
+- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 10 recipes with pita bread have it, 5.3 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 4 of our 10 recipes with pita bread have it, 4.8 times as often as by chance
+- **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[tzatziki](../ingredients/tzatziki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[hummus](../ingredients/hummus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[sumac](../ingredients/sumac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[tahini](../ingredients/tahini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[ground lamb](../ingredients/ground-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[alfalfa](../ingredients/alfalfa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[chickpea](../ingredients/chickpea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
-- **[feta](../ingredients/feta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[lettuce](../ingredients/lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
-- **[kalamata olive](../ingredients/kalamata-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
+- **[feta](../ingredients/feta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[milk](../ingredients/milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -94,7 +97,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/pita-bread](https://www.britannica.com/topic/pita-bread) · [FoodOn 00003060](http://purl.obolibrary.org/obo/FOODON_00003060)
 
-## Recipes (8)
+## Recipes (10)
 
 - [Fried Pita Bread with Eggs](../../catalogue/recipes/f/fried-pita-bread-with-eggs.md)
 - [Portable Eggs Benedict](../../catalogue/recipes/p/portable-eggs-benedict.md)

@@ -25,7 +25,7 @@ decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 4 of our 18 recipes with brown rice have it, 33.6 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 4 of our 18 recipes with brown rice have it, 33.7 times as often as by chance
 - **[wild rice](../ingredients/wild-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[lentil](../ingredients/lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

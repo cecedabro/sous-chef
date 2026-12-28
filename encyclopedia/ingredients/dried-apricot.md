@@ -21,7 +21,7 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[honey](../ingredients/honey.md)**: 3 of our 6 recipes with dried apricot have it, 14.8 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 3 of our 7 recipes with dried apricot have it, 12.6 times as often as by chance
 - **[prune](../ingredients/prune.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[peach](../ingredients/peach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[dried pear](../ingredients/dried-pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -75,14 +75,15 @@ That table has no number for these, so they come from another one: Selenium: Apr
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (6)
+## Recipes (7)
 
 - [Candied Apricots](../../catalogue/recipes/c/candied-apricots.md)
 - [Apricot Chicken Salad](../../catalogue/recipes/a/apricot-chicken-salad.md)
 - [Charoset (Maghrebi)](../../catalogue/recipes/c/charoset-maghrebi.md)
 - [Apricot Wine](../../catalogue/recipes/a/apricot-wine.md)
-- [Müsli](../../catalogue/recipes/m/musli.md)
 - [Colonial Goose](../../catalogue/recipes/c/colonial-goose.md)
+- [Müsli](../../catalogue/recipes/m/musli.md)
+- [Moroccan Soup](../../catalogue/recipes/m/moroccan-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

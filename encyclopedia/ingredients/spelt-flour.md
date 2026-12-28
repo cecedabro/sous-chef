@@ -79,8 +79,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## Recipes (4)
 
 - [Spelt Bread](../../catalogue/recipes/s/spelt-bread.md)
-- [Bean Spelt Oat Spread](../../catalogue/recipes/b/bean-spelt-oat-spread.md)
 - [Spring Onion Spelt Spread](../../catalogue/recipes/s/spring-onion-spelt-spread.md)
+- [Bean Spelt Oat Spread](../../catalogue/recipes/b/bean-spelt-oat-spread.md)
 - [Spelt Yellow Cake](../../catalogue/recipes/s/spelt-yellow-cake.md)
 
 ---

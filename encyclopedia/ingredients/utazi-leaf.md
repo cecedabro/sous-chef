@@ -4,12 +4,12 @@
 
 ## Goes with
 
-- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 4 recipes with utazi leaf have it, 58.9 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 4 recipes with utazi leaf have it, 79.5 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 4 recipes with utazi leaf have it, 59.0 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 4 recipes with utazi leaf have it, 79.6 times as often as by chance
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 3 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 3 of 153 recipes
 
 ## Nutrition per 100 g
 

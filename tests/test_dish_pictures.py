@@ -7,6 +7,7 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT/'art'))
 import dish_pictures as d
+import review
 
 try:
     from PIL import Image
@@ -19,6 +20,7 @@ GOOD = {'foods': ['stew'], 'seen': ['clear', 'clear'], 'strange': [], 'people': 
 
 class Pretend(BaseHTTPRequestHandler):
     answers, asked, names = [], [], []
+    new = {'change': 'More dill.', 'looks': 'White sauce full of green dill.', 'must': ['green dill'], 'ware': 'soup-bowl'}
     blind, fits = {'details': 'brown', 'what': 'a stew', 'real': True}, {'fits': 'yes'}
     made = {'made': 'a stew', 'visible': ['stew']}
     ours = {'not_ours': [], 'forgotten': [], 'finished': True, 'looks': 'A brown stew in a bowl.', 'must': ['stew', 'bowl'], 'served': 'in the middle', 'ware': 'soup-bowl', 'colours': ['stew: brown']}
@@ -27,7 +29,7 @@ class Pretend(BaseHTTPRequestHandler):
     def do_POST(self):
         form = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
         asks = form['response_format']['json_schema']['schema']['properties']
-        a = Pretend.blind if 'real' in asks else Pretend.fits if 'fits' in asks else Pretend.ours if 'not_ours' in asks else Pretend.made if 'made' in asks else Pretend.form if 'photo_form' in asks else Pretend.points if 'whole' in asks else {'colour': Pretend.colour[0 if len(Pretend.names) % 2 == 0 else 1]} if 'colour' in asks else Pretend.answers.pop(0)
+        a = Pretend.new if 'change' in asks else Pretend.blind if 'real' in asks else Pretend.fits if 'fits' in asks else Pretend.ours if 'not_ours' in asks else Pretend.made if 'made' in asks else Pretend.form if 'photo_form' in asks else Pretend.points if 'whole' in asks else {'colour': Pretend.colour[0 if len(Pretend.names) % 2 == 0 else 1]} if 'colour' in asks else Pretend.answers.pop(0)
         if set(asks) == {'colour'}: Pretend.names.append(1)
         elif a not in (Pretend.blind, Pretend.fits, Pretend.ours, Pretend.made, Pretend.form, Pretend.points): Pretend.asked.append(form)
         self.send_response(a if isinstance(a, int) else 200)
@@ -101,6 +103,54 @@ for line in open(sys.argv[2]): Image.new('RGB', (64, 64), 'brown').save(to/(line
         self.assertEqual(d.read(self.f/'stew/look-3.json')['photo'], 'photo-2.jpg')
         self.assertTrue((self.f/'approved/stew.png').exists())
         self.assertEqual(d.read(self.f/'failed.json'), [])
+
+    def test_a_person_goes_first(self):
+        Pretend.answers = [LOOK, GOOD]
+        d.everything(self.f)
+        stew = self.f/'stew'
+        self.assertEqual((review.item(stew)['state'], review.item(stew)['show']), ('new', '1-7'))
+        with self.assertRaises(ValueError): review.save(stew, 'again', '1-7', ' ')
+        with self.assertRaises(ValueError): review.save(stew, 'yes', '../x', '')
+        review.save(stew, 'again', '1-7', 'more dill')
+        self.assertEqual(review.item(stew)['state'], 'sent')
+        d.page(self.f)
+        self.assertFalse((self.f/'approved/stew.png').exists())   # the check said yes, the person did not
+        for _ in 1, 2: d.redo(self.f)                             # the second time there is nothing to do
+        self.assertEqual(d.rounds_of(stew), [1, 4])
+        self.assertEqual((review.item(stew)['state'], review.item(stew)['tries']), ('back', ['4-7', '4-8', '1-7', '1-8']))
+        review.save(stew, 'again', '4-8', 'less sauce')
+        d.redo(self.f)
+        self.assertEqual(d.rounds_of(stew), [1, 4, 5])
+        review.save(stew, 'yes', '5-8', '')
+        d.page(self.f)
+        self.assertTrue((self.f/'approved/stew.png').exists())
+        self.assertEqual(d.read(self.f/'failed.json'), [])
+
+    def test_feedback_without_a_photo_or_recipe(self):
+        x = self.dish('mace', photos=0)
+        d.write(x/'dish.json', {'title': 'Mace', 'recipe': None, 'photos': [], 'around': '{item}'})
+        d.write(x/'look-1.json', {'looks': 'Orange flakes.', 'photo': None})
+        review.save(x, 'again', None, 'thinner flakes')
+        with mock.patch.object(Pretend, 'new', {k: v for k, v in Pretend.new.items() if k != 'ware'}):
+            d.redo(self.f)
+        self.assertEqual(review.item(x)['tries'], ['4-7', '4-8'])
+
+    def test_the_review_page_is_only_for_this_computer(self):
+        import urllib.error, urllib.request
+        s = review.server([self.f], 0); threading.Thread(target=s.serve_forever, daemon=True).start()
+        self.addCleanup(s.server_close); self.addCleanup(s.shutdown)
+        def get(path, body=None, **headers):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(f'http://127.0.0.1:{s.server_port}{path}', body, headers)) as r: return r.status, r.read()
+            except urllib.error.HTTPError as e: return e.code, b''
+        self.assertEqual(json.loads(get('/items')[1])['folders'][0]['items'][0]['name'], 'stew')
+        self.assertEqual(get('/picture/0/stew/photo')[0], 200)
+        self.assertEqual(get('/picture/0/stew/..%2Fdish.json')[0], 404)
+        self.assertEqual(get('/', Host='evil.example')[0], 403)
+        no = json.dumps({'folder': 0, 'name': 'stew', 'verdict': 'no', 'painting': None, 'text': ''}).encode()
+        self.assertEqual(get('/say', no, **{'Content-Type': 'text/plain'})[0], 403)
+        self.assertEqual(get('/say', no, **{'Content-Type': 'application/json'})[0], 200)
+        self.assertEqual(d.read(self.f/'stew/review.json')['verdict'], 'no')
 
     def test_the_sanity_check(self):
         photo = self.f/'stew/photo-1.jpg'

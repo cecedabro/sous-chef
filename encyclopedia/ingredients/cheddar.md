@@ -21,15 +21,15 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: 3 of our 58 recipes with cheddar have it, 36.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[tortilla chips](../ingredients/tortilla-chips.md)**: 3 of our 58 recipes with cheddar have it, 27.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: 3 of our 58 recipes with cheddar have it, 36.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[tortilla chips](../ingredients/tortilla-chips.md)**: 3 of our 58 recipes with cheddar have it, 27.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[salsa](../ingredients/salsa.md)**: 3 of our 58 recipes with cheddar have it, 18.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[garlic salt](../ingredients/garlic-salt.md)**: 4 of our 58 recipes with cheddar have it, 26.6 times as often as by chance
-- **[chili powder](../ingredients/chili-powder.md)**: 6 of our 58 recipes with cheddar have it, 9.1 times as often as by chance
+- **[garlic salt](../ingredients/garlic-salt.md)**: 4 of our 58 recipes with cheddar have it, 24.4 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 6 of our 58 recipes with cheddar have it, 9.2 times as often as by chance
 - **[sour cream](../ingredients/sour-cream.md)**: 7 of our 58 recipes with cheddar have it, 6.1 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 7 of our 58 recipes with cheddar have it, 4.7 times as often as by chance
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 6 of our 58 recipes with cheddar have it, 4.9 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 15 of our 58 recipes with cheddar have it, 2.3 times as often as by chance
-- **[bacon](../ingredients/bacon.md)**: 6 of our 58 recipes with cheddar have it, 4.4 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 7 of our 58 recipes with cheddar have it, 3.5 times as often as by chance
 - **[dijon mustard](../ingredients/dijon-mustard.md)**: 4 of our 58 recipes with cheddar have it, 6.0 times as often as by chance
 - **[mustard powder](../ingredients/mustard-powder.md)**: 3 of our 58 recipes with cheddar have it, 7.1 times as often as by chance
@@ -40,11 +40,11 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[half and half](../ingredients/half-and-half.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[hash browns](../ingredients/hash-browns.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[skim milk](../ingredients/skim-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[pimiento](../ingredients/pimiento.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[enchilada sauce](../ingredients/enchilada-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Choosing and keeping
 
@@ -109,11 +109,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Frito Pie (Baked)](../../catalogue/recipes/f/frito-pie-baked.md)
 - [Grilled Cheese Sandwich II](../../catalogue/recipes/g/grilled-cheese-sandwich-ii.md)
 - [Easy Nachos](../../catalogue/recipes/e/easy-nachos.md)
-- [Four Cheese Pizza](../../catalogue/recipes/f/four-cheese-pizza.md)
 - [Fried Cheese Balls with Sausage](../../catalogue/recipes/f/fried-cheese-balls-with-sausage.md)
 - [Nachos](../../catalogue/recipes/n/nachos.md)
-- [Sausage-Egg Breakfast Dish](../../catalogue/recipes/s/sausage-egg-breakfast-dish.md)
+- [Four Cheese Pizza](../../catalogue/recipes/f/four-cheese-pizza.md)
 - [Macho Nachos](../../catalogue/recipes/m/macho-nachos.md)
+- [Sausage-Egg Breakfast Dish](../../catalogue/recipes/s/sausage-egg-breakfast-dish.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

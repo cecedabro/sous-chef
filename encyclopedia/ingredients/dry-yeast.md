@@ -8,11 +8,11 @@ decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 60 of our 75 recipes with dry yeast have it, 4.1 times as often as by chance
-- **[bread flour](../ingredients/bread-flour.md)**: 8 of our 75 recipes with dry yeast have it, 30.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[milk](../ingredients/milk.md)**: 20 of our 75 recipes with dry yeast have it, 2.4 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 24 of our 75 recipes with dry yeast have it, 1.8 times as often as by chance
-- **[sesame seed](../ingredients/sesame-seed.md)**: 4 of our 75 recipes with dry yeast have it, 5.5 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 60 of our 76 recipes with dry yeast have it, 4.0 times as often as by chance
+- **[bread flour](../ingredients/bread-flour.md)**: 8 of our 76 recipes with dry yeast have it, 29.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[milk](../ingredients/milk.md)**: 20 of our 76 recipes with dry yeast have it, 2.3 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 25 of our 76 recipes with dry yeast have it, 1.8 times as often as by chance
+- **[sesame seed](../ingredients/sesame-seed.md)**: 4 of our 76 recipes with dry yeast have it, 5.5 times as often as by chance
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[whey powder](../ingredients/whey-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -29,7 +29,7 @@ decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Cuisines that use it most
 
 - [dutch](../cuisines/dutch.md): in 3 of 50 recipes
-- [nigerian](../cuisines/nigerian.md): in 7 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 7 of 153 recipes
 - [italian](../cuisines/italian.md): in 6 of 163 recipes
 - [french](../cuisines/french.md): in 3 of 94 recipes
 
@@ -70,16 +70,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 That table has no number for these, so they come from another one: Selenium: Leavening agents, yeast, baker's, active dry ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
-## Recipes (75)
+## Recipes (76)
 
 - [Quick Sourdough Starter](../../catalogue/recipes/q/quick-sourdough-starter.md)
 - [Baguette](../../catalogue/recipes/b/baguette.md)
+- [Quick Finnish Lemon Mead (Sima)](../../catalogue/recipes/q/quick-finnish-lemon-mead-sima.md)
 - [Baozi (Steamed Yeasted Dumplings)](../../catalogue/recipes/b/baozi-steamed-yeasted-dumplings.md)
 - [Basic Bread Dough](../../catalogue/recipes/b/basic-bread-dough.md)
 - [Ciabatta](../../catalogue/recipes/c/ciabatta.md)
 - [Fanke (Hausa Puff Puff)](../../catalogue/recipes/f/fanke-hausa-puff-puff.md)
 - [Focaccia (Genovese)](../../catalogue/recipes/f/focaccia-genovese.md)
-- [Focaccia I](../../catalogue/recipes/f/focaccia-i.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

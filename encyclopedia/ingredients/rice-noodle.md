@@ -21,10 +21,10 @@ Noodles that are made from rice. [Wikipedia](https://en.wikipedia.org/wiki/Rice_
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[peanut](../ingredients/peanut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[yellow curry paste](../ingredients/yellow-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[chili sauce](../ingredients/chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
-- **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[spring roll wrapper](../ingredients/spring-roll-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[sambal](../ingredients/sambal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
 ## Nutrition per 100 g
 

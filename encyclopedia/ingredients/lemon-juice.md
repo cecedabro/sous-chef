@@ -29,18 +29,18 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[parsley](../ingredients/parsley.md)**: 62 of our 316 recipes with lemon juice have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[olive oil](../ingredients/olive-oil.md)**: 88 of our 316 recipes with lemon juice have it, 1.9 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 44 of our 316 recipes with lemon juice have it, 2.1 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 38 of our 316 recipes with lemon juice have it, 2.2 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 29 of our 316 recipes with lemon juice have it, 2.3 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 19 of our 316 recipes with lemon juice have it, 2.9 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 19 of our 316 recipes with lemon juice have it, 2.7 times as often as by chance
-- **[mint](../ingredients/mint.md)**: 16 of our 316 recipes with lemon juice have it, 2.9 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 15 of our 316 recipes with lemon juice have it, 3.0 times as often as by chance
-- **[arugula](../ingredients/arugula.md)**: 4 of our 316 recipes with lemon juice have it, 8.9 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 33 of our 316 recipes with lemon juice have it, 1.9 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 23 of our 316 recipes with lemon juice have it, 2.1 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 63 of our 318 recipes with lemon juice have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[olive oil](../ingredients/olive-oil.md)**: 89 of our 318 recipes with lemon juice have it, 1.9 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 44 of our 318 recipes with lemon juice have it, 2.1 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 38 of our 318 recipes with lemon juice have it, 2.2 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 29 of our 318 recipes with lemon juice have it, 2.3 times as often as by chance
+- **[arugula](../ingredients/arugula.md)**: 5 of our 318 recipes with lemon juice have it, 9.5 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 19 of our 318 recipes with lemon juice have it, 2.8 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 19 of our 318 recipes with lemon juice have it, 2.6 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 16 of our 318 recipes with lemon juice have it, 2.9 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 15 of our 318 recipes with lemon juice have it, 3.0 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 33 of our 318 recipes with lemon juice have it, 1.8 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 23 of our 318 recipes with lemon juice have it, 2.1 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 
 ## In threes
@@ -104,7 +104,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (316)
+## Recipes (318)
 
 - [Vruchtenbowl](../../catalogue/recipes/nl/vruchtenbowl.md)
 - [Vruchtensalade](../../catalogue/recipes/nl/vruchtensalade.md)
@@ -112,8 +112,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Lemonade](../../catalogue/recipes/l/lemonade.md)
 - [Mazagran (Algerian Iced Coffee)](../../catalogue/recipes/m/mazagran-algerian-iced-coffee.md)
 - [Pimento Cheese Spread II](../../catalogue/recipes/p/pimento-cheese-spread-ii.md)
-- [Apple Stuffed Pork Chops](../../catalogue/recipes/a/apple-stuffed-pork-chops.md)
 - [Beer and Rye Bread Porridge (Øllebrød)](../../catalogue/recipes/b/beer-and-rye-bread-porridge-llebrd.md)
+- [Corn Bread Fish](../../catalogue/recipes/c/corn-bread-fish.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

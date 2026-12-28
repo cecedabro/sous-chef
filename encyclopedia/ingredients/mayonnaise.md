@@ -30,18 +30,18 @@ decilitre: about 93.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[lettuce](../ingredients/lettuce.md)**: 14 of our 89 recipes with mayonnaise have it, 17.1 times as often as by chance
-- **[mustard](../ingredients/mustard.md)**: 13 of our 89 recipes with mayonnaise have it, 11.3 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 7 of our 89 recipes with mayonnaise have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[ketchup](../ingredients/ketchup.md)**: 10 of our 89 recipes with mayonnaise have it, 7.9 times as often as by chance
-- **[hamburger bun](../ingredients/hamburger-bun.md)**: 6 of our 89 recipes with mayonnaise have it, 15.0 times as often as by chance
-- **[beef chuck](../ingredients/beef-chuck.md)**: 4 of our 89 recipes with mayonnaise have it, 23.8 times as often as by chance
-- **[crab](../ingredients/crab.md)**: 3 of our 89 recipes with mayonnaise have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[lemon juice](../ingredients/lemon-juice.md)**: 19 of our 89 recipes with mayonnaise have it, 2.9 times as often as by chance
-- **[mustard powder](../ingredients/mustard-powder.md)**: 6 of our 89 recipes with mayonnaise have it, 9.2 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 8 of our 89 recipes with mayonnaise have it, 4.7 times as often as by chance
-- **[chipotle in adobo](../ingredients/chipotle-in-adobo.md)**: 3 of our 89 recipes with mayonnaise have it, 17.9 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 7 of our 89 recipes with mayonnaise have it, 5.0 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 14 of our 90 recipes with mayonnaise have it, 16.9 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 14 of our 90 recipes with mayonnaise have it, 11.6 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 7 of our 90 recipes with mayonnaise have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[ketchup](../ingredients/ketchup.md)**: 11 of our 90 recipes with mayonnaise have it, 8.4 times as often as by chance
+- **[hamburger bun](../ingredients/hamburger-bun.md)**: 6 of our 90 recipes with mayonnaise have it, 14.9 times as often as by chance
+- **[beef chuck](../ingredients/beef-chuck.md)**: 4 of our 90 recipes with mayonnaise have it, 23.6 times as often as by chance
+- **[crab](../ingredients/crab.md)**: 3 of our 90 recipes with mayonnaise have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[lemon juice](../ingredients/lemon-juice.md)**: 19 of our 90 recipes with mayonnaise have it, 2.8 times as often as by chance
+- **[mustard powder](../ingredients/mustard-powder.md)**: 6 of our 90 recipes with mayonnaise have it, 9.1 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 9 of our 90 recipes with mayonnaise have it, 5.2 times as often as by chance
+- **[chipotle in adobo](../ingredients/chipotle-in-adobo.md)**: 3 of our 90 recipes with mayonnaise have it, 17.7 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 7 of our 90 recipes with mayonnaise have it, 4.9 times as often as by chance
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[white cabbage](../ingredients/white-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -119,16 +119,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_12442](http://aims.fao.org/aos/agrovoc/c_12442) · [Britannica topic/mayonnaise](https://www.britannica.com/topic/mayonnaise)
 
-## Recipes (89)
+## Recipes (90)
 
 - [Fry Sauce](../../catalogue/recipes/f/fry-sauce.md)
 - [Mustard Dip](../../catalogue/recipes/m/mustard-dip.md)
 - [Pimento Cheese Spread II](../../catalogue/recipes/p/pimento-cheese-spread-ii.md)
-- [Choripán (Argentine Chorizo Sandwich)](../../catalogue/recipes/c/choripan-argentine-chorizo-sandwich.md)
 - [Crab and Corn Salad](../../catalogue/recipes/c/crab-and-corn-salad.md)
 - [Nigerian Coleslaw](../../catalogue/recipes/n/nigerian-coleslaw.md)
 - [Tonijnsalade](../../catalogue/recipes/nl/tonijnsalade.md)
 - [Vliegenzwammen](../../catalogue/recipes/nl/vliegenzwammen.md)
+- [Choripán (Argentine Chorizo Sandwich)](../../catalogue/recipes/c/choripan-argentine-chorizo-sandwich.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

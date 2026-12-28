@@ -23,7 +23,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Corn_Flour)
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 4 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 4 of 153 recipes
 
 ## Nutrition per 100 g
 
@@ -62,8 +62,8 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 - [Nsima (Cornmeal Swallow)](../../catalogue/recipes/n/nsima-cornmeal-swallow.md)
 - [Tuwo Masara (Nigerian Corn Fufu)](../../catalogue/recipes/t/tuwo-masara-nigerian-corn-fufu.md)
-- [Cornmeal Pancakes (Arepa)](../../catalogue/recipes/c/cornmeal-pancakes-arepa.md)
 - [Aadun (Nigerian Corn Flour with Palm Oil)](../../catalogue/recipes/a/aadun-nigerian-corn-flour-with-palm-oil.md)
+- [Cornmeal Pancakes (Arepa)](../../catalogue/recipes/c/cornmeal-pancakes-arepa.md)
 - [Posho (Ugandan Cornmeal Porridge)](../../catalogue/recipes/p/posho-ugandan-cornmeal-porridge.md)
 - [Mató de Pedralbes (Spanish Maize Custard)](../../catalogue/recipes/m/mato-de-pedralbes-spanish-maize-custard.md)
 - [Dambun Masara](../../catalogue/recipes/d/dambun-masara.md)

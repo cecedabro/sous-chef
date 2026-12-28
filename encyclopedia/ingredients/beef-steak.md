@@ -6,6 +6,10 @@
 
 Flat cut of beef. [Wikipedia](https://en.wikipedia.org/wiki/Beefsteak) · [Nederlands](https://nl.wikipedia.org/wiki/Biefstuk) · [Wikidata Q10859394](https://www.wikidata.org/wiki/Q10859394)
 
+## What it weighs
+
+piece top sirloin: about 594 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beef, top sirloin, steak, separable lean and fat, trimmed to 1/8" fat, select, raw"); piece tenderloin: about 177 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beef, tenderloin, steak, separable lean and fat, trimmed to 1/8" fat, choice, raw").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
@@ -26,14 +30,19 @@ Flat cut of beef. [Wikipedia](https://en.wikipedia.org/wiki/Beefsteak) · [Neder
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 8 of our 17 recipes with beef steak have it, 3.2 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 8 of our 18 recipes with beef steak have it, 3.0 times as often as by chance
 - **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
+- **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[noodle](../ingredients/noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[port](../ingredients/port.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[cognac](../ingredients/cognac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[egg noodle](../ingredients/egg-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[green peppercorn](../ingredients/green-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[montreal steak seasoning](../ingredients/montreal-steak-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[red wine](../ingredients/red-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
+- **[stock cube](../ingredients/stock-cube.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -76,16 +85,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (17)
+## Recipes (18)
 
-- [Pan-fried Beef Steak](../../catalogue/recipes/p/pan-fried-beef-steak.md)
 - [Steak Sandwiches](../../catalogue/recipes/s/steak-sandwiches.md)
 - [Biefstuk](../../catalogue/recipes/nl/biefstuk.md)
+- [Pan-fried Beef Steak](../../catalogue/recipes/p/pan-fried-beef-steak.md)
 - [Broiled Sirloin Steak](../../catalogue/recipes/b/broiled-sirloin-steak.md)
 - [Blackened Sirloin](../../catalogue/recipes/b/blackened-sirloin.md)
 - [Grilled Sirloin Steak](../../catalogue/recipes/g/grilled-sirloin-steak.md)
 - [Duitse biefstuk](../../catalogue/recipes/nl/duitse-biefstuk.md)
-- [Beef Tenderloin Steak](../../catalogue/recipes/b/beef-tenderloin-steak.md)
+- [Steak Tacos](../../catalogue/recipes/s/steak-tacos.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

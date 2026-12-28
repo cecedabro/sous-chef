@@ -21,11 +21,11 @@ decilitre: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](
 - **[mozzarella](../ingredients/mozzarella.md)**: 20 of our 112 recipes with basil have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[olive oil](../ingredients/olive-oil.md)**: 68 of our 112 recipes with basil have it, 4.1 times as often as by chance
 - **[parmesan](../ingredients/parmesan.md)**: 24 of our 112 recipes with basil have it, 8.1 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 13 of our 112 recipes with basil have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[bocconcini](../ingredients/bocconcini.md)**: 3 of our 112 recipes with basil have it, 37.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[canned tomato](../ingredients/canned-tomato.md)**: 13 of our 112 recipes with basil have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[bocconcini](../ingredients/bocconcini.md)**: 3 of our 112 recipes with basil have it, 37.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[ricotta](../ingredients/ricotta.md)**: 10 of our 112 recipes with basil have it, 13.1 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 14 of our 112 recipes with basil have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
 - **[plum tomato](../ingredients/plum-tomato.md)**: 7 of our 112 recipes with basil have it, 12.6 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 13 of our 112 recipes with basil have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
 - **[chile flakes](../ingredients/chile-flakes.md)**: 10 of our 112 recipes with basil have it, 6.4 times as often as by chance
 - **[pine nut](../ingredients/pine-nut.md)**: 4 of our 112 recipes with basil have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[capers](../ingredients/capers.md)**: 7 of our 112 recipes with basil have it, 9.8 times as often as by chance

@@ -6,6 +6,11 @@
 
 decilitre: about 65 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cornmeal"); tablespoon: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cornmeal").
 
+## Goes with
+
+- **[marinara sauce](../ingredients/marinara-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[fontina](../ingredients/fontina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
 ## Nutrition per 100 g
 
 Polenta or maize/corn semolina, pre-cooked, raw (raw; same food).
@@ -47,6 +52,10 @@ That table has no number for these, so they come from another one: Saturated fat
 - 1.5 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Polenta or Maize/corn semolina, pre-cooked, dried"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## Recipes (1)
+
+- [Basic Polenta](../../catalogue/recipes/b/basic-polenta.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -17,27 +17,27 @@ decilitre: about 38.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[yogurt](../ingredients/yogurt.md)**: 13 of our 73 recipes with mint have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[yogurt](../ingredients/yogurt.md)**: 14 of our 73 recipes with mint have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[cucumber](../ingredients/cucumber.md)**: 10 of our 73 recipes with mint have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[simple syrup](../ingredients/simple-syrup.md)**: 3 of our 73 recipes with mint have it, 34.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[simple syrup](../ingredients/simple-syrup.md)**: 3 of our 73 recipes with mint have it, 34.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[cumin](../ingredients/cumin.md)**: 21 of our 73 recipes with mint have it, 4.4 times as often as by chance
-- **[bulgur](../ingredients/bulgur.md)**: 3 of our 73 recipes with mint have it, 21.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[sparkling water](../ingredients/sparkling-water.md)**: 4 of our 73 recipes with mint have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[parsley](../ingredients/parsley.md)**: 19 of our 73 recipes with mint have it, 3.2 times as often as by chance
-- **[dill](../ingredients/dill.md)**: 7 of our 73 recipes with mint have it, 7.7 times as often as by chance
+- **[bulgur](../ingredients/bulgur.md)**: 3 of our 73 recipes with mint have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[sparkling water](../ingredients/sparkling-water.md)**: 4 of our 73 recipes with mint have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[parsley](../ingredients/parsley.md)**: 19 of our 73 recipes with mint have it, 3.1 times as often as by chance
+- **[dill](../ingredients/dill.md)**: 7 of our 73 recipes with mint have it, 7.5 times as often as by chance
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 73 recipes with mint have it, 16.6 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 16 of our 73 recipes with mint have it, 2.9 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 11 of our 73 recipes with mint have it, 3.8 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 11 of our 73 recipes with mint have it, 3.9 times as often as by chance
 - **[lemon](../ingredients/lemon.md)**: 8 of our 73 recipes with mint have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[grape leaf](../ingredients/grape-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[ground lamb](../ingredients/ground-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[rice paper](../ingredients/rice-paper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[rice paper](../ingredients/rice-paper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[rice vermicelli](../ingredients/rice-vermicelli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[honeydew](../ingredients/honeydew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[sumac](../ingredients/sumac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[rum](../ingredients/rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[raspberry](../ingredients/raspberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[raspberry](../ingredients/raspberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[lamb chop](../ingredients/lamb-chop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[watermelon](../ingredients/watermelon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[melon](../ingredients/melon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -116,12 +116,12 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 - [Creme de Papaya](../../catalogue/recipes/c/creme-de-papaya.md)
 - [Meringata di Frutta in Coppa (Meringue with Fruit and Cream)](../../catalogue/recipes/m/meringata-di-frutta-in-coppa-meringue-with-fruit-and-cream.md)
-- [Summer Pudding](../../catalogue/recipes/s/summer-pudding.md)
 - [Yogurt Dip](../../catalogue/recipes/y/yogurt-dip.md)
 - [Algerian Mint Tea](../../catalogue/recipes/a/algerian-mint-tea.md)
 - [Ayran (Turkish Yogurt Drink)](../../catalogue/recipes/a/ayran-turkish-yogurt-drink.md)
 - [Jal-jeera (Cumin Mango Lemonade)](../../catalogue/recipes/j/jal-jeera-cumin-mango-lemonade.md)
 - [Ayran](../../catalogue/recipes/nl/ayran.md)
+- [Mojito](../../catalogue/recipes/nl/mojito.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

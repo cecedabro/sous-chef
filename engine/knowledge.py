@@ -170,7 +170,8 @@ class Knowledge:
         for r, n, amount, missing in self.db.execute('SELECT recipe_id, nutrient, amount, missing FROM recipe_nutrition'):
             if missing not in read: read[missing] = tuple(json.loads(missing))
             numbers[r][n] = (amount, read[missing])
-        return {r: Counted(people, why or '', lines, tuple(json.loads(out)), numbers.get(r, {})) for r, people, why, lines, out in self.db.execute('SELECT recipe_id, servings, why, lines, left_out FROM recipe_serving')}
+        return {r: Counted(people, why or '', lines, tuple(json.loads(out)), *((numbers.get(r, {}), {}) if people else ({}, numbers.get(r, {}))), pieces, piece or '')
+                for r, people, pieces, piece, why, lines, out in self.db.execute('SELECT recipe_id, servings, pieces, piece, why, lines, left_out FROM recipe_serving')}
     @cached_property
     def places(self):
         """cuisine -> [(country code, country, place, region, continent)]"""
@@ -288,6 +289,13 @@ class Knowledge:
             out[c].append((i, times, articles))
         return dict(out)
 
+    @cached_property
+    def stays(self):
+        """(kind of food, method, 'away', 'kept' or '', nutrient) -> (share that is left after cooking, table, line in it)"""
+        return {tuple(r[:4]): r[4:] for r in self.db.execute('SELECT kind, method, liquid, nutrient, share, source_id, line FROM cooking_left')}
+    @cached_property
+    def cooking_kind(self): return dict(self.db.execute('SELECT ingredient_id, kind FROM cooking_kind'))
+
     def edible(self, ingredient):
         """(what goes away, share that is left, food with it, food without it), or None"""
         q = 'SELECT away, share, a.name_en, b.name_en FROM edible JOIN nutrition_food a ON a.code = code_with JOIN nutrition_food b ON b.code = code_without WHERE ingredient_id = ?'
@@ -402,6 +410,12 @@ class Knowledge:
         for i, state, n, name, amount, unit, note, *rest in self.db.execute('''SELECT ingredient_id, state, nutrient, nutrient.name, amount, unit, note, source_id, name_en, code, url, match
             FROM nutrition_fill JOIN nutrition_value USING (code, nutrient) JOIN nutrition_food USING (code) JOIN nutrient ON nutrient.id = nutrient'''): out[i, state].append((n, (name, amount, unit, note), Filled(*rest)))
         return dict(out)
+
+    @cached_property
+    def _food_pages(self): return dict(self.db.execute('SELECT code, url FROM nutrition_food'))
+    def food_url(self, code):
+        """The page of one food in its table, or None"""
+        return self._food_pages.get(code)
 
     def nutrition(self, ingredient, state=None):
         """The profile in this state. Without a state: raw, else as it is sold; one with calories before one without. Nothing of its own: that of its family, and it says so. None = not known."""

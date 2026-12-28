@@ -17,9 +17,9 @@
 - **[ricotta](../ingredients/ricotta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[orange blossom water](../ingredients/orange-blossom-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[mace](../ingredients/mace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[raisin](../ingredients/raisin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[dried fig](../ingredients/dried-fig.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[kirsch](../ingredients/kirsch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 

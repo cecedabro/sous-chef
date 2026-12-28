@@ -23,9 +23,9 @@ decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 
 - **[currant](../ingredients/currant.md)**: 5 of our 23 recipes with brandy have it, 40.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[cinnamon](../ingredients/cinnamon.md)**: 10 of our 23 recipes with brandy have it, 5.3 times as often as by chance
-- **[lemon zest](../ingredients/lemon-zest.md)**: 6 of our 23 recipes with brandy have it, 12.4 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 23 recipes with brandy have it, 5.4 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 4 of our 23 recipes with brandy have it, 7.0 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 6 of our 23 recipes with brandy have it, 12.3 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 5 of our 23 recipes with brandy have it, 8.3 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 23 recipes with brandy have it, 5.3 times as often as by chance
 - **[almond](../ingredients/almond.md)**: 3 of our 23 recipes with brandy have it, 9.7 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 10 of our 23 recipes with brandy have it, 2.2 times as often as by chance
 - **[apple](../ingredients/apple.md)**: 3 of our 23 recipes with brandy have it, 7.0 times as often as by chance

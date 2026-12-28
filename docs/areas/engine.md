@@ -64,6 +64,45 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 
 `k.nutrition(i).filled` says which numbers come from another table: `{'folate': Filled(source='norwegian-food-table', food='Onion, Norwegian, raw', code='no:06.042', url='https://...', match='same')}`. A page that shows such a number must name that table.
 
+## Wave 3: the names
+
+### 1. Saved recipes, and how far you were. Built
+
+Everything is in the kitchen database, so the phone and the laptop show the same. A step has the number that the page shows: 1 is the first.
+
+| Name | Input | Example answer |
+|---|---|---|
+| `kitchen.save_recipe(recipe, title)`, `kitchen.unsave_recipe(recipe)` | save, and take off. Twice is no problem | |
+| `kitchen.saved()` | | the newest first: `[{'recipe': 'f/fish-pie', 'title': 'Fish Pie', 'at': '2026-12-28T10:12:00'}, ...]`. Is this one saved: `recipe in {x['recipe'] for x in kitchen.saved()}` |
+| `kitchen.tick(recipe, title, steps, step, on=True, factor=None)` | at each tap. `steps`: how many the recipe has. `on=False` takes the tick away. `factor`: 2 = twice the recipe, as in the plan; `None` leaves it as it was. Without `step` it only keeps the factor | the same as `progress` |
+| `kitchen.progress(recipe)` | the recipe on the page | `{'recipe': 'f/fish-pie', 'title': 'Fish Pie', 'done': [1, 2, 3], 'steps': 9, 'next': 4, 'factor': 1.0, 'started': '2026-12-28T17:50:00', 'at': '2026-12-28T18:05:00'}`. `next` is the first step without a tick, `None` when all are ticked. `None` = not started, finished, or quiet |
+| `kitchen.going()` | for the line "go on with Fish Pie, step 4 of 9" | the same, for every dish you are busy with, the last tap first. `[]` = no line |
+| `kitchen.finish(recipe)` | done, without logging it. Logging the meal does this by itself, and undo takes it back | |
+| `kitchen.stop(recipe)` | "not now": forget the ticks | |
+
+A dish without a tap for 24 hours goes quiet by itself. The next tick starts it again from the beginning. A recipe can disappear from the catalogue: check `recipe in finder.info` before you link to it.
+
+### 2. Who gives how much. Built, in pull request 22. How it was cooked: pull request 26
+
+| Name | Input | Example answer |
+|---|---|---|
+| `filters.breakdown(recipe, nutrient)` | the number that is tapped | `Breakdown(name='Iron', unit='mg', total=4.1, per='serving', servings=4, complete=False, gives=(Gives(ingredient='lentil', name='lentil', line='300 g lentils', grams=75.0, amount=2.9, share=71, food='Lentils, dried', state='dried', source='ciqual', url='https://...', close=False), ...), without=('stock cube: no number for it',))`, the most first. The amounts add up to `total` |
+| `k.recipe_servings[recipe].per` | | `'serving'`: the recipe says for how many people. `'dish'`: it does not, so all numbers are for the whole dish; never show those next to a day. `''`: no numbers, and `.why` says why. `.pieces` and `.piece`: 12 and `'muffins'`, or `None` and `''` |
+| `filters.whole_dish(recipe)` | | `{'iron': Part(name='Iron', amount=16.4, unit='mg', complete=False, missing=('rice',), goal=None, percent=None, ...), ...}`, only when `per` is `'dish'`; else `{}` |
+
+Pull request 26 adds to each row of `gives`: `cooked` (`'boiled, the water thrown away'`, `'not cooked'`, or `None` = we do not know), `change` (`-25` in percent, in `amount` already; `None` = not known and so not counted, never 0 for that), `why` (one sentence, always filled), `factor` and `factor_row` (the table and its line, `''` = none) and `sentence` (the words of the recipe). `Breakdown.says` is the line that always stands with it.
+
+### 3. Search in the ingredients. Built, in pull request 24
+
+| Name | Input | Example answer |
+|---|---|---|
+| `foods = Foods(finder)`, from `app/logic/foods.py` | once, at the start | |
+| `foods.count(stock, wish, per='100 g', text='')` | | `41`, for the button |
+| `foods.standard(kitchen, **more)` | | the wish to start with: allergies and diet from Me |
+| `foods.find(stock, wish, sort='name', per='100 g', text='', least_first=False, limit=None)` | `wish`: `FoodWish(least={'iron': 5}, most={}, group=('vegetable',), season='winter', home=False, diet='vegan', allergies=('nut',), numbers='', state='', maybe=())`. `sort`: `'name'` or a nutrient, the most first. `per`: `'100 g'` or `'portion'`. `numbers`: `''`, `'known'` or `'unknown'`. `state`: `''` = as you buy it, or `'cooked'`. `maybe`: also show what we do not know, never for allergies. A wrong word gives a `ValueError` | `FoundFoods(hits=(FoodHit(id='spearmint', name='spearmint', amount=87.5, unit='mg', per='100 g', grams=100, state='dried', food='Spearmint, dried', source='usda-sr-legacy', url=None, close=False, less=False, small='you eat little of it: a teaspoon, dried is 1 g', notes=()), ...), total=172, unsure=0, hidden={'least': (1225, 337)}, unsorted=0)`. `hidden`: how many do not fit, how many we do not know. `less`: the table says "less than" |
+
+Always show the state and the name of the food: soybeans are "raw" in the table and mean dry ones. With an allergy filter the page says once that this is no proof, and to read the label. The season is known for 25 ingredients only.
+
 ## Decisions
 
 | # | Date | Decision | Status |
@@ -88,3 +127,10 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 | E18 | 2026-12-27 | Pans and trays are shown when the recipe asks for a size or kind that matters: large pot, large frying pan, baking tray, oven dish, roasting pan, wire rack, non-stick, cast iron. Changes E2. Never a filter, and nobody is asked if they have one | Proposed |
 | E19 | 2026-12-27 | "Make it yourself" links by name, and says how sure it is. Never to a recipe that needs the thing itself, never in a circle | Proposed |
 | E20 | 2026-12-27 | Energy, protein, fat and carbohydrate are compared with the EU food label until we know your weight and how much you move. All others with EFSA, for your sex and age | Proposed |
+| E21 | 2026-12-28 | A dish you are cooking goes quiet after 24 hours without a tap, so a dough that rises for a night is still there. Logging the meal finishes it | Proposed |
+| E22 | 2026-12-28 | A recipe that does not say for how many people gets the numbers of the whole dish, never next to a day. We do not guess for how many people | Proposed |
+| E23 | 2026-12-28 | Salt, spices and water without an amount do not stop the numbers of a dish. Rice "to serve" does not either, but it is named as missing | Proposed |
+| E24 | 2026-12-28 | A line without a weight counts as 25 g at most when it is a spoon or a garnish, and as 150 g when it is not. That decides if it is named as missing | Proposed |
+| E25 | 2026-12-28 | In the search for ingredients a borrowed number does not count: a red onion with the numbers of an onion has none of its own | Proposed |
+| E26 | 2026-12-28 | Dried herbs stay in the list of "most iron", with a sentence about how little you eat of them | Proposed |
+| E27 | 2026-12-28 | The way a food is cooked counts, by fixed rules from the steps and shares from a table. Cédric asked for it: roughly, with the lineage and a disclaimer. The rules are ours: cooked twice counts once, not found = raw | Proposed |

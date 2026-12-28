@@ -18,7 +18,7 @@ decilitre: about 36.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[paprika](../ingredients/paprika.md)**: 79 of our 228 recipes with cayenne pepper have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[garlic powder](../ingredients/garlic-powder.md)**: 38 of our 228 recipes with cayenne pepper have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[garlic powder](../ingredients/garlic-powder.md)**: 38 of our 228 recipes with cayenne pepper have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[cumin](../ingredients/cumin.md)**: 54 of our 228 recipes with cayenne pepper have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 33 of our 228 recipes with cayenne pepper have it, 12.5 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 40 of our 228 recipes with cayenne pepper have it, 4.5 times as often as by chance
@@ -107,11 +107,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Cayenne Hot Sauce](../../catalogue/recipes/c/cayenne-hot-sauce.md)
 - [Sauce Mornay](../../catalogue/recipes/s/sauce-mornay.md)
 - [Hot Chocolate with Cayenne](../../catalogue/recipes/h/hot-chocolate-with-cayenne.md)
-- [Popcorn](../../catalogue/recipes/p/popcorn.md)
-- [Roasted Oysters with Madeira](../../catalogue/recipes/r/roasted-oysters-with-madeira.md)
 - [Balsamic Marinade](../../catalogue/recipes/b/balsamic-marinade.md)
 - [Breaded Fried Oysters](../../catalogue/recipes/b/breaded-fried-oysters.md)
 - [Corom Chatni (Mango Chutney with Hot Chillies)](../../catalogue/recipes/c/corom-chatni-mango-chutney-with-hot-chillies.md)
+- [Popcorn](../../catalogue/recipes/p/popcorn.md)
+- [Poultry Shake](../../catalogue/recipes/p/poultry-shake.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

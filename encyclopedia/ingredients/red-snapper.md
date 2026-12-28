@@ -6,6 +6,10 @@
 
 Index of animals with the same common name. [Wikipedia](https://en.wikipedia.org/wiki/Red_snapper) · [Wikidata Q2168429](https://www.wikidata.org/wiki/Q2168429)
 
+## What it weighs
+
+fillet: about 218 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Fish, snapper, mixed species, raw").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

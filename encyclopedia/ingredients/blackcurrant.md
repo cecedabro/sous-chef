@@ -15,6 +15,12 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Goes with
+
+- **[red currant](../ingredients/red-currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 1 of our own recipes
+- **[raspberry](../ingredients/raspberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[blackberry](../ingredients/blackberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
 ## Choosing and keeping
 
 Like many berries, blackcurrants should be plump, shiny, and intense in color. Avoid wrinkled, crushed, or discolored berries, as well as any that show signs of mold. They can be stored in the fridge away from moisture for about one week. For long-term storage, they can be frozen, dried, or dehydrated. Note that it can be difficult to find fresh blackcurrants in countries outside of their native range due to growing needs and import restrictions.
@@ -66,6 +72,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## The same in other databases
 
 [AGROVOC c_6589](http://aims.fao.org/aos/agrovoc/c_6589) · [Britannica plant/black-currant](https://www.britannica.com/plant/black-currant) · [GBIF 2986192](https://www.gbif.org/species/2986192) · [NCBI taxonomy 78511](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=78511) · [World Flora Online wfo-0000405161](https://www.worldfloraonline.org/taxon/wfo-0000405161)
+
+## Recipes (1)
+
+- [Summer Pudding](../../catalogue/recipes/s/summer-pudding.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

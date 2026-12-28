@@ -19,10 +19,10 @@ Common name for a group of crustaceans. [Wikipedia](https://en.wikipedia.org/wik
 
 ## Goes with
 
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 13 recipes with crab have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 13 recipes with crab have it, 7.0 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 13 recipes with crab have it, 11.1 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with crab have it, 3.1 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 15 recipes with crab have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 15 recipes with crab have it, 6.1 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 15 recipes with crab have it, 3.1 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 15 recipes with crab have it, 8.9 times as often as by chance
 - **[old bay seasoning](../ingredients/old-bay-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[cocktail sauce](../ingredients/cocktail-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[remoulade](../ingredients/remoulade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -97,16 +97,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/crab](https://www.britannica.com/animal/crab)
 
-## Recipes (13)
+## Recipes (15)
 
 - [Crab Dip](../../catalogue/recipes/c/crab-dip.md)
+- [Spicy Crab and Arugula Salad](../../catalogue/recipes/s/spicy-crab-and-arugula-salad.md)
 - [Crab Fried Rice](../../catalogue/recipes/c/crab-fried-rice.md)
 - [Stuffed Mushrooms with Crabmeat](../../catalogue/recipes/s/stuffed-mushrooms-with-crabmeat.md)
-- [Arroz Negro (Valencian Squid Rice)](../../catalogue/recipes/a/arroz-negro-valencian-squid-rice.md)
 - [Callaloo (Caribbean Stewed Greens)](../../catalogue/recipes/c/callaloo-caribbean-stewed-greens.md)
+- [Chilli Crab](../../catalogue/recipes/c/chilli-crab.md)
 - [Crab Meat Ravioli Filling](../../catalogue/recipes/c/crab-meat-ravioli-filling.md)
 - [Florida Style Crab Cakes](../../catalogue/recipes/f/florida-style-crab-cakes.md)
-- [Paella de Marisco](../../catalogue/recipes/p/paella-de-marisco.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

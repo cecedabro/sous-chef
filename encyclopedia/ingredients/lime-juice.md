@@ -21,23 +21,22 @@ decilitre: about 102.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[simple syrup](../ingredients/simple-syrup.md)**: 5 of our 76 recipes with lime juice have it, 55.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[simple syrup](../ingredients/simple-syrup.md)**: 5 of our 76 recipes with lime juice have it, 55.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[avocado](../ingredients/avocado.md)**: 7 of our 76 recipes with lime juice have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[sparkling water](../ingredients/sparkling-water.md)**: 7 of our 76 recipes with lime juice have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[sparkling water](../ingredients/sparkling-water.md)**: 7 of our 76 recipes with lime juice have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[tequila](../ingredients/tequila.md)**: 5 of our 76 recipes with lime juice have it, 25.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[cilantro](../ingredients/cilantro.md)**: 16 of our 76 recipes with lime juice have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[ice](../ingredients/ice.md)**: 7 of our 76 recipes with lime juice have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[cilantro](../ingredients/cilantro.md)**: 17 of our 76 recipes with lime juice have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[ice](../ingredients/ice.md)**: 7 of our 76 recipes with lime juice have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[vodka](../ingredients/vodka.md)**: 4 of our 76 recipes with lime juice have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[mango](../ingredients/mango.md)**: 4 of our 76 recipes with lime juice have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[hot sauce](../ingredients/hot-sauce.md)**: 6 of our 76 recipes with lime juice have it, 9.8 times as often as by chance
+- **[mango](../ingredients/mango.md)**: 4 of our 76 recipes with lime juice have it, 12.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 76 recipes with lime juice have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[hot sauce](../ingredients/hot-sauce.md)**: 6 of our 76 recipes with lime juice have it, 9.6 times as often as by chance
 - **[adobo sauce](../ingredients/adobo-sauce.md)**: 3 of our 76 recipes with lime juice have it, 18.6 times as often as by chance
 - **[red onion](../ingredients/red-onion.md)**: 6 of our 76 recipes with lime juice have it, 5.3 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 9 of our 76 recipes with lime juice have it, 3.4 times as often as by chance
 - **[orange juice](../ingredients/orange-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
-- **[flour tortilla](../ingredients/flour-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[serrano chili](../ingredients/serrano-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[jalapeño](../ingredients/jalapeno.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
@@ -45,6 +44,7 @@ decilitre: about 102.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 - **[jicama](../ingredients/jicama.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[lemon juice](../ingredients/lemon-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[mezcal](../ingredients/mezcal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
@@ -64,6 +64,7 @@ decilitre: about 102.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 - [mexican](../cuisines/mexican.md): in 10 of 68 recipes
 - [thai](../cuisines/thai.md): in 3 of 40 recipes
 - [american](../cuisines/american.md): in 14 of 473 recipes
+- [indian](../cuisines/indian.md): in 5 of 186 recipes
 
 ## Nutrition per 100 g
 

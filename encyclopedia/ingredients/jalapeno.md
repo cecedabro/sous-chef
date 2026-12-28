@@ -18,12 +18,12 @@ piece: about 14 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 ## Goes with
 
 - **[cilantro](../ingredients/cilantro.md)**: 13 of our 37 recipes with jalapeño have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[lime](../ingredients/lime.md)**: 4 of our 37 recipes with jalapeño have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[guacamole](../ingredients/guacamole.md)**: 3 of our 37 recipes with jalapeño have it, 57.3 times as often as by chance
+- **[lime](../ingredients/lime.md)**: 4 of our 37 recipes with jalapeño have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[guacamole](../ingredients/guacamole.md)**: 3 of our 37 recipes with jalapeño have it, 57.4 times as often as by chance
 - **[sour cream](../ingredients/sour-cream.md)**: 5 of our 37 recipes with jalapeño have it, 6.8 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 3 of our 37 recipes with jalapeño have it, 13.7 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 37 recipes with jalapeño have it, 13.8 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 6 of our 37 recipes with jalapeño have it, 4.7 times as often as by chance
-- **[bacon](../ingredients/bacon.md)**: 5 of our 37 recipes with jalapeño have it, 5.7 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 5 of our 37 recipes with jalapeño have it, 5.3 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 6 of our 37 recipes with jalapeño have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[tomato](../ingredients/tomato.md)**: 9 of our 37 recipes with jalapeño have it, 2.8 times as often as by chance
 - **[cabbage](../ingredients/cabbage.md)**: 3 of our 37 recipes with jalapeño have it, 7.5 times as often as by chance

@@ -9,8 +9,8 @@ Source: [Chermoula](../../catalogue/mixes/chermoula.md). A script picked the nam
 - [Bafat](../mixes/w-bafat.md): shares cumin, coriander seed, chili pepper, black pepper, cloves, cinnamon
 - [Kala masala](../mixes/w-kala-masala.md): shares cumin, coriander seed, chili pepper, cloves, cinnamon
 - [Meat Masala](../mixes/m-meat-masala.md): shares cumin, coriander seed, chili pepper, black pepper, cloves, cinnamon
-- [Tandoori Masala](../mixes/t-tandoori-masala.md): shares garlic, cumin, coriander seed, vegetable oil, lemon juice, salt, paprika, jalapeño
 - [Chili Powder II](../mixes/c-chili-powder-ii.md): shares cumin, coriander seed, chili pepper, cloves, paprika
+- [Tandoori Masala](../mixes/t-tandoori-masala.md): shares garlic, cumin, coriander seed, vegetable oil, lemon juice, salt, paprika, jalapeño
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

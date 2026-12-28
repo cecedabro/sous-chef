@@ -18,13 +18,14 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[lettuce](../ingredients/lettuce.md)**: 6 of our 28 recipes with black olive have it, 23.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 8 of our 28 recipes with black olive have it, 27.5 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 8 of our 28 recipes with black olive have it, 27.6 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 16 of our 28 recipes with black olive have it, 3.8 times as often as by chance
-- **[capers](../ingredients/capers.md)**: 3 of our 28 recipes with black olive have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[tomato](../ingredients/tomato.md)**: 11 of our 28 recipes with black olive have it, 4.5 times as often as by chance
-- **[salsa](../ingredients/salsa.md)**: 3 of our 28 recipes with black olive have it, 37.8 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 3 of our 28 recipes with black olive have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[tomato](../ingredients/tomato.md)**: 12 of our 28 recipes with black olive have it, 4.9 times as often as by chance
+- **[salsa](../ingredients/salsa.md)**: 3 of our 28 recipes with black olive have it, 37.9 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 28 recipes with black olive have it, 7.9 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 5 of our 28 recipes with black olive have it, 4.3 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 5 of our 28 recipes with black olive have it, 4.1 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 7 of our 28 recipes with black olive have it, 3.0 times as often as by chance
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[artichoke heart](../ingredients/artichoke-heart.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[tortilla chips](../ingredients/tortilla-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -40,12 +41,12 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## In threes
 
+- [black olive](../ingredients/black-olive.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [tomato](../ingredients/tomato.md): 4 recipes
+- [black olive](../ingredients/black-olive.md) + [lemon juice](../ingredients/lemon-juice.md) + [tomato](../ingredients/tomato.md): 4 recipes
 - [black olive](../ingredients/black-olive.md) + [lettuce](../ingredients/lettuce.md) + [tomato](../ingredients/tomato.md): 4 recipes
+- [black olive](../ingredients/black-olive.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 4 recipes
 - [basil](../ingredients/basil.md) + [black olive](../ingredients/black-olive.md) + [green bell pepper](../ingredients/green-bell-pepper.md): 3 recipes
 - [black olive](../ingredients/black-olive.md) + [cilantro](../ingredients/cilantro.md) + [lettuce](../ingredients/lettuce.md): 3 recipes
-- [black olive](../ingredients/black-olive.md) + [cilantro](../ingredients/cilantro.md) + [tomato](../ingredients/tomato.md): 3 recipes
-- [black olive](../ingredients/black-olive.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [tomato](../ingredients/tomato.md): 3 recipes
-- [black olive](../ingredients/black-olive.md) + [lemon juice](../ingredients/lemon-juice.md) + [tomato](../ingredients/tomato.md): 3 recipes
 
 ## Cuisines that use it most
 
@@ -94,9 +95,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - [Cypriot Salad](../../catalogue/recipes/c/cypriot-salad.md)
 - [Salt Cod and Potato Casserole (Bacalhau à Gomes de Sá)](../../catalogue/recipes/s/salt-cod-and-potato-casserole-bacalhau-a-gomes-de-sa.md)
 - [Spicy Cheddar Dip with Olives](../../catalogue/recipes/s/spicy-cheddar-dip-with-olives.md)
-- [Tomato and Onion Salad](../../catalogue/recipes/t/tomato-and-onion-salad.md)
-- [Basic Omelet](../../catalogue/recipes/b/basic-omelet.md)
 - [Causa Rellena con Pollo (Peruvian Layered Potato and Chicken)](../../catalogue/recipes/c/causa-rellena-con-pollo-peruvian-layered-potato-and-chicken.md)
+- [Southwest Pasta](../../catalogue/recipes/s/southwest-pasta.md)
+- [Tomato and Onion Salad](../../catalogue/recipes/t/tomato-and-onion-salad.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -8,15 +8,15 @@ Salt mixtures that contain potassium in water-soluble form, mainly: halite, sylv
 
 ## Goes with
 
-- **[stock cube](../ingredients/stock-cube.md)**: 6 of our 9 recipes with potash have it, 28.0 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 9 recipes with potash have it, 26.2 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 9 recipes with potash have it, 36.2 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 9 recipes with potash have it, 35.3 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 9 recipes with potash have it, 14.4 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 7 of our 10 recipes with potash have it, 29.4 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 5 of our 10 recipes with potash have it, 29.5 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 10 recipes with potash have it, 42.5 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 10 recipes with potash have it, 31.9 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 10 recipes with potash have it, 12.9 times as often as by chance
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 9 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 10 of 153 recipes
 
 ## Nutrition per 100 g
 
@@ -43,7 +43,7 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 [Britannica science/potash](https://www.britannica.com/science/potash)
 
-## Recipes (9)
+## Recipes (10)
 
 - [Tuwon Dawa (Nigerian Sorghum Swallow)](../../catalogue/recipes/t/tuwon-dawa-nigerian-sorghum-swallow.md)
 - [Danwake](../../catalogue/recipes/d/danwake.md)

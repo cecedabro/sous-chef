@@ -6,6 +6,10 @@
 
 Family of birds (Aves). Latin: *Columbidae*. [Wikipedia](https://en.wikipedia.org/wiki/Columbidae) · [Nederlands](https://nl.wikipedia.org/wiki/Duiven_%28vogels%29) · [Wikidata Q10856](https://www.wikidata.org/wiki/Q10856)
 
+## What it weighs
+
+piece: about 168 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Squab, (pigeon), meat only, raw").
+
 ## Diet
 
 - vegan: no (our own allergen list and food groups, not checked by a person)

@@ -13,19 +13,18 @@ Latin: *Illicium verum*. [Wikipedia](https://en.wikipedia.org/wiki/Illicium_veru
 
 ## Goes with
 
-- **[fennel seed](../ingredients/fennel-seed.md)**: 4 of our 12 recipes with star anise have it, 128.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cloves](../ingredients/cloves.md)**: 7 of our 12 recipes with star anise have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[cinnamon](../ingredients/cinnamon.md)**: 9 of our 12 recipes with star anise have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 12 recipes with star anise have it, 13.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[ginger](../ingredients/ginger.md)**: 4 of our 12 recipes with star anise have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 12 recipes with star anise have it, 7.3 times as often as by chance
-- **[lemon](../ingredients/lemon.md)**: 3 of our 12 recipes with star anise have it, 6.3 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 8 of our 13 recipes with star anise have it, 20.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[cinnamon](../ingredients/cinnamon.md)**: 10 of our 13 recipes with star anise have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[fennel seed](../ingredients/fennel-seed.md)**: 4 of our 13 recipes with star anise have it, 118.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 13 recipes with star anise have it, 12.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[ginger](../ingredients/ginger.md)**: 4 of our 13 recipes with star anise have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 13 recipes with star anise have it, 6.7 times as often as by chance
 - **[fennel](../ingredients/fennel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[rock sugar](../ingredients/rock-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[tea](../ingredients/tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[oxtail](../ingredients/oxtail.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[rice](../ingredients/rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -35,7 +34,7 @@ Latin: *Illicium verum*. [Wikipedia](https://en.wikipedia.org/wiki/Illicium_veru
 
 ## In threes
 
-- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [star anise](../ingredients/star-anise.md): 6 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [star anise](../ingredients/star-anise.md): 7 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [fennel seed](../ingredients/fennel-seed.md) + [star anise](../ingredients/star-anise.md): 4 recipes
 - [cloves](../ingredients/cloves.md) + [fennel seed](../ingredients/fennel-seed.md) + [star anise](../ingredients/star-anise.md): 4 recipes
 - [cardamom](../ingredients/cardamom.md) + [cilantro](../ingredients/cilantro.md) + [star anise](../ingredients/star-anise.md): 3 recipes
@@ -44,7 +43,7 @@ Latin: *Illicium verum*. [Wikipedia](https://en.wikipedia.org/wiki/Illicium_veru
 
 ## In spice mixes and flavour bases
 
-[Curry paste](../mixes/w-curry-paste.md), [Five-spice powder](../mixes/w-five-spice-powder.md), [Garam masala](../mixes/w-garam-masala.md), [Homemade Five-Spice Powder](../mixes/h-homemade-five-spice-powder.md), [Húng lìu](../mixes/w-hung-liu.md), [Mulling spices](../mixes/w-mulling-spices.md)
+[Curry paste](../mixes/w-curry-paste.md), [Five-spice powder](../mixes/w-five-spice-powder.md), [Garam masala](../mixes/w-garam-masala.md), [Homemade Five-Spice Powder](../mixes/h-homemade-five-spice-powder.md), [Húng lìu](../mixes/w-hung-liu.md), [Mulling Spice with Anise](../mixes/m-mulling-spice-with-anise.md), [Mulling spices](../mixes/w-mulling-spices.md)
 
 ## Cuisines that use it most
 
@@ -58,16 +57,16 @@ Not known: no clear match in our nutrition tables.
 
 [GBIF 2889756](https://www.gbif.org/species/2889756) · [NCBI taxonomy 124778](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=124778) · [Plants For A Future Illicium verum](https://pfaf.org/user/Plant.aspx?LatinName=Illicium%20verum) · [World Flora Online wfo-0000730107](https://www.worldfloraonline.org/taxon/wfo-0000730107)
 
-## Recipes (12)
+## Recipes (13)
 
 - [Homemade Five-Spice Powder](../../catalogue/recipes/h/homemade-five-spice-powder.md)
+- [Mulling Spice with Anise](../../catalogue/recipes/m/mulling-spice-with-anise.md)
 - [Appelmoes](../../catalogue/recipes/nl/appelmoes.md)
 - [Lemon Pickle II](../../catalogue/recipes/l/lemon-pickle-ii.md)
 - [Hongshao Rou (Red Braised Pork Belly)](../../catalogue/recipes/h/hongshao-rou-red-braised-pork-belly.md)
 - [Pork Spare Rib Soup (Bah Kut Teh)](../../catalogue/recipes/p/pork-spare-rib-soup-bah-kut-teh.md)
 - [Indian Baked Yoghurt with Saffron and Cardamom](../../catalogue/recipes/i/indian-baked-yoghurt-with-saffron-and-cardamom.md)
 - [Asian Grilled Duck Breasts](../../catalogue/recipes/a/asian-grilled-duck-breasts.md)
-- [Pepper Soda](../../catalogue/recipes/p/pepper-soda.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

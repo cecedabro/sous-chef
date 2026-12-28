@@ -8,13 +8,13 @@ Latin: *Ocimum gratissimum*. [Wikipedia](https://en.wikipedia.org/wiki/Ocimum_gr
 
 ## Goes with
 
-- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 5 recipes with scent leaf have it, 47.1 times as often as by chance
-- **[habanero](../ingredients/habanero.md)**: 3 of our 5 recipes with scent leaf have it, 82.0 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 5 recipes with scent leaf have it, 47.2 times as often as by chance
+- **[habanero](../ingredients/habanero.md)**: 3 of our 5 recipes with scent leaf have it, 82.2 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 3 of our 5 recipes with scent leaf have it, 25.2 times as often as by chance
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 5 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 5 of 153 recipes
 
 ## Nutrition per 100 g
 
@@ -55,9 +55,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 ## Recipes (5)
 
 - [Banga Rice](../../catalogue/recipes/b/banga-rice.md)
-- [Ator mboro](../../catalogue/recipes/a/ator-mboro.md)
 - [Native Jollof Spaghetti](../../catalogue/recipes/n/native-jollof-spaghetti.md)
 - [Obe Eja Kika (Nigerian Smoked Fish Stew)](../../catalogue/recipes/o/obe-eja-kika-nigerian-smoked-fish-stew.md)
+- [Ator mboro](../../catalogue/recipes/a/ator-mboro.md)
 - [Native Jollof Rice](../../catalogue/recipes/n/native-jollof-rice.md)
 
 ---

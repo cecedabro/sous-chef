@@ -53,9 +53,10 @@ Pasta, dry, unenriched (dried; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168927. A nutrient that is not listed is not known.
 
-## Recipes (3)
+## Recipes (4)
 
 - [Shrimp Scampi Angel Hair Pasta with Lemon and Pine Nuts](../../catalogue/recipes/s/shrimp-scampi-angel-hair-pasta-with-lemon-and-pine-nuts.md)
+- [Bean Soup (Vegetarian)](../../catalogue/recipes/b/bean-soup-vegetarian.md)
 - [Sesame Noodle Salad](../../catalogue/recipes/s/sesame-noodle-salad.md)
 - [Garlic Parmesan Pasta](../../catalogue/recipes/g/garlic-parmesan-pasta.md)
 

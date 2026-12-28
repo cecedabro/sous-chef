@@ -23,11 +23,11 @@ piece: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[mace](../ingredients/mace.md)**: 5 of our 10 recipes with oyster have it, 96.3 times as often as by chance
-- **[cream](../ingredients/cream.md)**: 3 of our 10 recipes with oyster have it, 15.0 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 10 recipes with oyster have it, 7.4 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 3 of our 10 recipes with oyster have it, 9.8 times as often as by chance
-- **[lemon](../ingredients/lemon.md)**: 3 of our 10 recipes with oyster have it, 7.6 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 5 of our 12 recipes with oyster have it, 80.4 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 5 of our 12 recipes with oyster have it, 7.8 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 3 of our 12 recipes with oyster have it, 12.5 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 12 recipes with oyster have it, 8.2 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 3 of our 12 recipes with oyster have it, 6.4 times as often as by chance
 - **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[hollandaise](../ingredients/hollandaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -83,16 +83,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/oyster](https://www.britannica.com/animal/oyster)
 
-## Recipes (10)
+## Recipes (12)
 
+- [Simple Roasted Oysters](../../catalogue/recipes/s/simple-roasted-oysters.md)
 - [Stewed Oysters II](../../catalogue/recipes/s/stewed-oysters-ii.md)
 - [Oysters Kilpatrick](../../catalogue/recipes/o/oysters-kilpatrick.md)
-- [Pickled Oysters](../../catalogue/recipes/p/pickled-oysters.md)
+- [Roasted Oysters with Madeira](../../catalogue/recipes/r/roasted-oysters-with-madeira.md)
 - [Stewed Oysters I](../../catalogue/recipes/s/stewed-oysters-i.md)
 - [Oesterveloutésoep](../../catalogue/recipes/nl/oesterveloutesoep.md)
+- [Pickled Oysters](../../catalogue/recipes/p/pickled-oysters.md)
 - [Scalloped Oysters](../../catalogue/recipes/s/scalloped-oysters.md)
-- [Spiced Oysters](../../catalogue/recipes/s/spiced-oysters.md)
-- [Carpetbag Steak](../../catalogue/recipes/c/carpetbag-steak.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

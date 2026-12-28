@@ -17,18 +17,18 @@ decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Goes with
 
-- **[cilantro](../ingredients/cilantro.md)**: 21 of our 98 recipes with chili pepper have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[lemongrass](../ingredients/lemongrass.md)**: 6 of our 98 recipes with chili pepper have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[tomato](../ingredients/tomato.md)**: 32 of our 98 recipes with chili pepper have it, 3.7 times as often as by chance
-- **[fish sauce](../ingredients/fish-sauce.md)**: 6 of our 98 recipes with chili pepper have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[palm oil](../ingredients/palm-oil.md)**: 11 of our 98 recipes with chili pepper have it, 6.6 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 12 of our 98 recipes with chili pepper have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[turmeric](../ingredients/turmeric.md)**: 15 of our 98 recipes with chili pepper have it, 4.4 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 38 of our 98 recipes with chili pepper have it, 2.2 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 12 of our 98 recipes with chili pepper have it, 5.1 times as often as by chance
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 98 recipes with chili pepper have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 98 recipes with chili pepper have it, 8.9 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 19 of our 98 recipes with chili pepper have it, 3.0 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 21 of our 99 recipes with chili pepper have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[tomato](../ingredients/tomato.md)**: 33 of our 99 recipes with chili pepper have it, 3.8 times as often as by chance
+- **[lemongrass](../ingredients/lemongrass.md)**: 6 of our 99 recipes with chili pepper have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 6 of our 99 recipes with chili pepper have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[palm oil](../ingredients/palm-oil.md)**: 12 of our 99 recipes with chili pepper have it, 7.1 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 13 of our 99 recipes with chili pepper have it, 5.5 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 12 of our 99 recipes with chili pepper have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[turmeric](../ingredients/turmeric.md)**: 15 of our 99 recipes with chili pepper have it, 4.4 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 38 of our 99 recipes with chili pepper have it, 2.1 times as often as by chance
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 99 recipes with chili pepper have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 99 recipes with chili pepper have it, 8.8 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 19 of our 99 recipes with chili pepper have it, 3.0 times as often as by chance
 - **[candlenut](../ingredients/candlenut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[tamarind](../ingredients/tamarind.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
@@ -67,7 +67,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chiles), CC
 - [mexican](../cuisines/mexican.md): in 8 of 68 recipes
 - [thai](../cuisines/thai.md): in 4 of 40 recipes
 - [chinese](../cuisines/chinese.md): in 3 of 35 recipes
-- [nigerian](../cuisines/nigerian.md): in 12 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 13 of 153 recipes
 
 ## Nutrition per 100 g
 
@@ -115,7 +115,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/chili-pepper](https://www.britannica.com/plant/chili-pepper)
 
-## Recipes (98)
+## Recipes (99)
 
 - [Frito Pie (Baked)](../../catalogue/recipes/f/frito-pie-baked.md)
 - [Aadun (Nigerian Corn Flour with Palm Oil)](../../catalogue/recipes/a/aadun-nigerian-corn-flour-with-palm-oil.md)
@@ -123,8 +123,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Deep Fried Lentil Dough Balls (Punugu)](../../catalogue/recipes/d/deep-fried-lentil-dough-balls-punugu.md)
 - [Green Mango and Cumin Drink (Aam Panna)](../../catalogue/recipes/g/green-mango-and-cumin-drink-aam-panna.md)
 - [Ashwe Soup](../../catalogue/recipes/a/ashwe-soup.md)
+- [Eba with Efo Gbure (Cassava Flake Swallow with Waterleaf Soup)](../../catalogue/recipes/e/eba-with-efo-gbure-cassava-flake-swallow-with-waterleaf-soup.md)
 - [Miyan Lalo (Hausa Jute Leaf Soup)](../../catalogue/recipes/m/miyan-lalo-hausa-jute-leaf-soup.md)
-- [Nigerian Egg Stew](../../catalogue/recipes/n/nigerian-egg-stew.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

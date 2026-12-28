@@ -2,6 +2,10 @@
 
 *tarwekiemen*, grain, pasta and bread. 
 
+## What it weighs
+
+decilitre: about 48.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Wheat germ, crude").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

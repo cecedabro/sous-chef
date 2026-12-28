@@ -8,7 +8,7 @@
 |---|---|---|
 | ingredients | 1,734 |  |
 | with a nutrition profile of their own | 1,433 | 83% |
-| with a weight for a piece or a spoon | 620 | 36% |
+| with a weight for a piece or a spoon | 641 | 37% |
 | with a number in Wikidata | 1,436 | 83% |
 | with numbers in other databases | 810 | 47% |
 | with a page in the open cookbook | 366 | 21% |
@@ -23,11 +23,11 @@
 | recipes with steps we can read | 4,260 |  |
 | recipes that name a kitchen tool | 2,332 |  |
 | recipes that name a pan or tray that matters | 1,390 |  |
-| recipes with nutrition in one serving | 760 |  |
+| recipes with nutrition in one serving | 879 |  |
 | cuisines on the map | 132 |  |
-| claims with a source | 13,421 |  |
+| claims with a source | 13,452 |  |
 
-Of the 36,922 ingredient lines in the recipes we understand 87% with confidence.
+Of the 36,922 ingredient lines in the recipes we understand 88% with confidence.
 
 ## Where the nutrition comes from
 
@@ -41,7 +41,7 @@ A profile always comes from one table. The first table that has the food wins; w
 | Norwegian Food Composition Table (Matvaretabellen) 2026 | 2121 | 535 | 22 |
 | Swedish Food Composition Database (Livsmedelsdatabasen) | 2606 | 5 | 337 |
 | Swiss Food Composition Database 7.1 | 1215 | 7 | 338 |
-| USDA FoodData Central, SR Legacy 2018 | 7793 | 205 | 457 |
+| USDA FoodData Central, SR Legacy 2018 | 7793 | 207 | 455 |
 
 ## Sources
 
@@ -74,6 +74,7 @@ A profile always comes from one table. The first table that has the food wins; w
 | Staatsbosbeheer: rules for picking | written |  | 2026-12-27 | All rights reserved |
 | Swedish Food Composition Database (Livsmedelsdatabasen) | measured |  | 2026-12-27 | CC BY 4.0 |
 | Swiss Food Composition Database 7.1 | measured | 7.1 | 2026-12-27 | Free to use, also commercially, when the source is named |
+| USDA Table of Nutrient Retention Factors, Release 6 (2007) | measured |  | 2026-12-28 | CC0 1.0 (public domain) |
 | USDA FoodData Central, SR Legacy 2018 | measured | 2018-04 | 2026-12-27 | CC0 1.0 (public domain) |
 | Voedingscentrum: safe food, pregnancy and sport | written |  | 2026-12-27 | Not clear: we did not find where the site says it |
 | WHO: Healthy diet, fact sheet | written |  | 2026-12-27 | CC BY-NC-SA 3.0 IGO |
@@ -89,7 +90,7 @@ Nothing.
 
 **No nutrition:** barbecue-rub (43), food-coloring (29), berbere (23), lemon-pepper (18), shrimp-paste (18), rosewater (16), pandan-leaf (15), ginger-garlic-paste (14), star-anise (14), almond-extract (12), locust-bean (12), orange-blossom-water (12), banana-leaf (11), chipotle-in-adobo (11), kaffir-lime-leaf (11), maggi-seasoning (11), mirin (11), adobo-sauce (10), beef-bone (10), bouquet-garni (10), liquid-smoke (9), annatto (8), gum-arabic (7), juniper-berry (7), cajun-seasoning (6), five-spice-powder (6), hickory-smoke-powder (6), injera (6), bitterleaf (5), bonito-flakes (5).
 
-**No weight:** water (1088), beef (135), oregano (135), ground-beef (126), mixed-meat (86), fish (75), red-onion (67), shrimp (67), mixed-herbs (66), mozzarella (63), pork (63), chocolate (60), ice (58), seasoned-salt (58), mixed-vegetables (57), dijon-mustard (51), smoked-paprika (49), sambal (44), barbecue-rub (43), ground-crayfish (41), sausage (41), mixed-fruit (38), mixed-minced-meat (38), beef-steak (36), shortcrust-pastry (36), bean-sprout (35), habanero (34), lamb (34), curry-leaf (33), dark-chocolate (31).
+**No weight:** water (1088), beef (135), oregano (135), ground-beef (126), fish (75), red-onion (67), mixed-herbs (66), mozzarella (63), pork (63), chocolate (60), ice (58), seasoned-salt (58), mixed-vegetables (57), dijon-mustard (51), smoked-paprika (49), sambal (44), barbecue-rub (43), ground-crayfish (41), sausage (41), mixed-fruit (38), mixed-minced-meat (38), shortcrust-pastry (36), bean-sprout (35), habanero (34), lamb (34), curry-leaf (33), dark-chocolate (31), white-onion (31), beer (30), spaghetti (30).
 
 **No wikidata number:** mixed-meat (86), dry-yeast (79), mixed-herbs (66), chile-flakes (62), red-chili-pepper (56), smoked-paprika (49), barbecue-rub (43), ground-crayfish (41), mixed-minced-meat (38), lamb (34), sweet-soy-sauce (31), ginger-paste (18), raw-meat (18), bacon-fat (15), sliced-almond (15), endive (13), hot-dog (13), stewing-beef (13), chipotle-powder (12), chipotle-in-adobo (11), yellow-bell-pepper (11), adobo-sauce (10), brown-bean (10), whipped-topping (10), chana-dal (8), dried-red-chili (8), fresh-yeast (8), mixed-berries (8), sultana (8), apricot-jam (7).
 
@@ -393,6 +394,7 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | usda-sr-legacy | Yam, cooked, boiled, drained, or baked, with salt | yam | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Buckwheat groats, roasted, dry | buckwheat | dry, not cooked |
 | usda-sr-legacy | Pasta, cooked, unenriched, with added salt | pasta | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Winged beans, mature seeds, cooked, boiled, without salt | winged-bean | the ripe dry seeds; we eat the fresh pod |
 | usda-sr-legacy | Pigeon peas (red gram), mature seeds, cooked, boiled, with salt | toor-dal | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Winged beans, mature seeds, cooked, boiled, with salt | winged-bean | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Horseradish, prepared | horseradish | prepared with salt |
@@ -406,6 +408,7 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | usda-sr-legacy | Peanuts, all types, cooked, boiled, with salt | peanut | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Peanuts, all types, oil-roasted, with salt | peanut-oil | these are peanuts roasted in oil |
 | usda-sr-legacy | Peanuts, all types, dry-roasted, with salt | peanut | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Winged beans, mature seeds, raw | winged-bean | the ripe dry seeds; we eat the fresh pod |
 | usda-sr-legacy | Soybeans, mature seeds, cooked, boiled, with salt | soybean | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Yardlong beans, mature seeds, cooked, boiled, with salt | yardlong-bean | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Figs, dried, stewed | fig | stewed |

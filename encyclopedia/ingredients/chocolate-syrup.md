@@ -23,8 +23,8 @@ tablespoon: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 8 recipes with chocolate syrup have it, 72.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 8 recipes with chocolate syrup have it, 11.0 times as often as by chance
+- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 8 recipes with chocolate syrup have it, 72.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 8 recipes with chocolate syrup have it, 10.8 times as often as by chance
 - **[ice cream](../ingredients/ice-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[vanilla ice cream](../ingredients/vanilla-ice-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[chocolate milk](../ingredients/chocolate-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -84,8 +84,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Banana Split I](../../catalogue/recipes/b/banana-split-i.md)
 - [Mascarpone Chocolate Sauce](../../catalogue/recipes/m/mascarpone-chocolate-sauce.md)
 - [Cappucino Mousse](../../catalogue/recipes/c/cappucino-mousse.md)
-- [Soft Boiled Meringues](../../catalogue/recipes/s/soft-boiled-meringues.md)
 - [Creamy Mascarpone Dessert](../../catalogue/recipes/c/creamy-mascarpone-dessert.md)
+- [Soft Boiled Meringues](../../catalogue/recipes/s/soft-boiled-meringues.md)
 - [Sweet Masa Bites with Hazelnut Chocolate Dipping Sauce](../../catalogue/recipes/s/sweet-masa-bites-with-hazelnut-chocolate-dipping-sauce.md)
 - [Crêpes I](../../catalogue/recipes/c/crepes-i.md)
 

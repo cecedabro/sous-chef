@@ -21,8 +21,8 @@ tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[parmesan](../ingredients/parmesan.md)**: 6 of our 15 recipes with cottage cheese have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 15 recipes with cottage cheese have it, 19.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[parmesan](../ingredients/parmesan.md)**: 6 of our 15 recipes with cottage cheese have it, 15.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 15 recipes with cottage cheese have it, 19.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[egg](../ingredients/egg.md)**: 10 of our 15 recipes with cottage cheese have it, 3.4 times as often as by chance
 - **[sour cream](../ingredients/sour-cream.md)**: 3 of our 15 recipes with cottage cheese have it, 10.1 times as often as by chance
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
@@ -33,6 +33,7 @@ tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[cream cheese](../ingredients/cream-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[cannelloni](../ingredients/cannelloni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[spinach](../ingredients/spinach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[egg noodle](../ingredients/egg-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[shell pasta](../ingredients/shell-pasta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[wheat berry](../ingredients/wheat-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 

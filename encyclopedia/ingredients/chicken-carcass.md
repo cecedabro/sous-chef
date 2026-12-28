@@ -15,7 +15,7 @@
 ## Goes with
 
 - **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 3 recipes with chicken carcass have it, 22.7 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 3 recipes with chicken carcass have it, 16.5 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 3 recipes with chicken carcass have it, 16.4 times as often as by chance
 
 ## Nutrition per 100 g
 

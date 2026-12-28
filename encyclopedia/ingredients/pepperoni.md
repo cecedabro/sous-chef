@@ -6,6 +6,10 @@
 
 American variety of salami, usually made from cured pork and beef mixed together. [Wikipedia](https://en.wikipedia.org/wiki/Pepperoni) · [Nederlands](https://nl.wikipedia.org/wiki/Pepperoni) · [Wikidata Q855131](https://www.wikidata.org/wiki/Q855131)
 
+## What it weighs
+
+slice: about 2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pepperoni, beef and pork, sliced").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
@@ -18,8 +22,8 @@ American variety of salami, usually made from cured pork and beef mixed together
 
 ## Goes with
 
-- **[pizza sauce](../ingredients/pizza-sauce.md)**: 3 of our 7 recipes with pepperoni have it, 363.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
-- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 7 recipes with pepperoni have it, 42.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[pizza sauce](../ingredients/pizza-sauce.md)**: 3 of our 7 recipes with pepperoni have it, 364.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
+- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 7 recipes with pepperoni have it, 42.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[provolone](../ingredients/provolone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[coppa](../ingredients/coppa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
@@ -31,7 +35,7 @@ American variety of salami, usually made from cured pork and beef mixed together
 - **[italian seasoning](../ingredients/italian-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[mortadella](../ingredients/mortadella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[sausage](../ingredients/sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[pizza base](../ingredients/pizza-base.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[pizza base](../ingredients/pizza-base.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
 ## Cuisines that use it most
 
@@ -77,8 +81,8 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 - [Chicken Alfredo Pizza](../../catalogue/recipes/c/chicken-alfredo-pizza.md)
 - [Pepperoni Pasta Salad](../../catalogue/recipes/p/pepperoni-pasta-salad.md)
 - [Cheese-Stuffed Crust Pizza](../../catalogue/recipes/c/cheese-stuffed-crust-pizza.md)
-- [Four in One Pizza](../../catalogue/recipes/f/four-in-one-pizza.md)
 - [Pizza Vanegas](../../catalogue/recipes/p/pizza-vanegas.md)
+- [Four in One Pizza](../../catalogue/recipes/f/four-in-one-pizza.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -26,17 +26,17 @@ piece medium: about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2
 ## Goes with
 
 - **[cinnamon](../ingredients/cinnamon.md)**: 33 of our 79 recipes with apple have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[raisin](../ingredients/raisin.md)**: 15 of our 79 recipes with apple have it, 7.6 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 15 of our 79 recipes with apple have it, 7.3 times as often as by chance
 - **[cider](../ingredients/cider.md)**: 4 of our 79 recipes with apple have it, 30.7 times as often as by chance
-- **[suet](../ingredients/suet.md)**: 4 of our 79 recipes with apple have it, 26.8 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 4 of our 79 recipes with apple have it, 26.9 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 13 of our 79 recipes with apple have it, 4.0 times as often as by chance
 - **[currant](../ingredients/currant.md)**: 5 of our 79 recipes with apple have it, 11.7 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 12 of our 79 recipes with apple have it, 3.7 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 7 of our 79 recipes with apple have it, 6.5 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 7 of our 79 recipes with apple have it, 6.1 times as often as by chance
 - **[pear](../ingredients/pear.md)**: 3 of our 79 recipes with apple have it, 16.1 times as often as by chance
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 79 recipes with apple have it, 11.5 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 7 of our 79 recipes with apple have it, 4.0 times as often as by chance
 - **[margarine](../ingredients/margarine.md)**: 9 of our 79 recipes with apple have it, 3.2 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 11 of our 79 recipes with apple have it, 2.7 times as often as by chance
-- **[rolled oats](../ingredients/rolled-oats.md)**: 5 of our 79 recipes with apple have it, 5.2 times as often as by chance
+- **[rolled oats](../ingredients/rolled-oats.md)**: 5 of our 79 recipes with apple have it, 4.9 times as often as by chance
 - **[calvados](../ingredients/calvados.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[carambola](../ingredients/carambola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -124,13 +124,13 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## Recipes (79)
 
 - [Homemade Cider Vinegar](../../catalogue/recipes/h/homemade-cider-vinegar.md)
-- [Baked Pork Chops](../../catalogue/recipes/b/baked-pork-chops.md)
 - [Chapman (Nigerian Party Drink)](../../catalogue/recipes/c/chapman-nigerian-party-drink.md)
 - [Charoset (Ashkenazi)](../../catalogue/recipes/c/charoset-ashkenazi.md)
 - [Homemade Applesauce](../../catalogue/recipes/h/homemade-applesauce.md)
 - [Microwave Applesauce](../../catalogue/recipes/m/microwave-applesauce.md)
 - [Appel-komkommersalade](../../catalogue/recipes/nl/appel-komkommersalade.md)
 - [Appelflap](../../catalogue/recipes/nl/appelflap.md)
+- [Tarte tatin](../../catalogue/recipes/nl/tarte-tatin.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -18,9 +18,9 @@ Domesticated mammal raised for its meat and milk. Latin: *Capra aegagrus hircus*
 
 ## Goes with
 
-- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 7 recipes with goat have it, 33.6 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 7 recipes with goat have it, 33.7 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 4 of our 7 recipes with goat have it, 24.0 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 7 recipes with goat have it, 45.4 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 7 recipes with goat have it, 45.5 times as often as by chance
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[curry powder](../ingredients/curry-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
@@ -34,7 +34,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Goat), CC B
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 4 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 4 of 153 recipes
 
 ## Nutrition per 100 g
 

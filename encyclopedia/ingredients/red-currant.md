@@ -15,6 +15,14 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Goes with
+
+- **[blackcurrant](../ingredients/blackcurrant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 1 of our own recipes
+- **[raspberry](../ingredients/raspberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
+- **[blackberry](../ingredients/blackberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+
 ## Nutrition per 100 g
 
 Red currant, raw (raw; same food).
@@ -60,6 +68,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## The same in other databases
 
 [AGROVOC c_6479](http://aims.fao.org/aos/agrovoc/c_6479) · [FoodOn 00003766](http://purl.obolibrary.org/obo/FOODON_00003766)
+
+## Recipes (1)
+
+- [Summer Pudding](../../catalogue/recipes/s/summer-pudding.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

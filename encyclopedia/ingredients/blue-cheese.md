@@ -72,12 +72,13 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/blue-cheese](https://www.britannica.com/topic/blue-cheese)
 
-## Recipes (4)
+## Recipes (5)
 
 - [Focaccia with Onion Marmalade, Blue Cheese, and Walnuts](../../catalogue/recipes/f/focaccia-with-onion-marmalade-blue-cheese-and-walnuts.md)
 - [Hot Wing Dip](../../catalogue/recipes/h/hot-wing-dip.md)
 - [Fresh Herb and Cheese Ravioli Filling](../../catalogue/recipes/f/fresh-herb-and-cheese-ravioli-filling.md)
 - [Gorgonzola Stuffed Chateaubriand](../../catalogue/recipes/g/gorgonzola-stuffed-chateaubriand.md)
+- [Basic Omelet](../../catalogue/recipes/b/basic-omelet.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

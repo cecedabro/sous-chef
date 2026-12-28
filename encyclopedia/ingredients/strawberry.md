@@ -25,30 +25,30 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[banana](../ingredients/banana.md)**: 6 of our 33 recipes with strawberry have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[whipped cream](../ingredients/whipped-cream.md)**: 5 of our 33 recipes with strawberry have it, 29.2 times as often as by chance
-- **[peach](../ingredients/peach.md)**: 3 of our 33 recipes with strawberry have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[vanilla ice cream](../ingredients/vanilla-ice-cream.md)**: 3 of our 33 recipes with strawberry have it, 32.1 times as often as by chance
-- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 4 of our 33 recipes with strawberry have it, 13.9 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 33 recipes with strawberry have it, 5.9 times as often as by chance
-- **[ice](../ingredients/ice.md)**: 4 of our 33 recipes with strawberry have it, 9.7 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 5 of our 33 recipes with strawberry have it, 6.8 times as often as by chance
-- **[orange](../ingredients/orange.md)**: 3 of our 33 recipes with strawberry have it, 9.0 times as often as by chance
-- **[cream](../ingredients/cream.md)**: 4 of our 33 recipes with strawberry have it, 6.0 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 33 recipes with strawberry have it, 4.4 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 6 of our 33 recipes with strawberry have it, 1.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[banana](../ingredients/banana.md)**: 6 of our 34 recipes with strawberry have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[whipped cream](../ingredients/whipped-cream.md)**: 5 of our 34 recipes with strawberry have it, 28.4 times as often as by chance
+- **[peach](../ingredients/peach.md)**: 3 of our 34 recipes with strawberry have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[vanilla ice cream](../ingredients/vanilla-ice-cream.md)**: 3 of our 34 recipes with strawberry have it, 31.2 times as often as by chance
+- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 4 of our 34 recipes with strawberry have it, 13.5 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 34 recipes with strawberry have it, 5.7 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 4 of our 34 recipes with strawberry have it, 9.3 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 5 of our 34 recipes with strawberry have it, 6.5 times as often as by chance
+- **[orange](../ingredients/orange.md)**: 3 of our 34 recipes with strawberry have it, 8.7 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 4 of our 34 recipes with strawberry have it, 5.9 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 34 recipes with strawberry have it, 4.2 times as often as by chance
+- **[lime](../ingredients/lime.md)**: 3 of our 34 recipes with strawberry have it, 7.1 times as often as by chance
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[sponge cake](../ingredients/sponge-cake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
-- **[raspberry](../ingredients/raspberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[raspberry](../ingredients/raspberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[blackberry](../ingredients/blackberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
-- **[rhubarb](../ingredients/rhubarb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[rhubarb](../ingredients/rhubarb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[fruit syrup](../ingredients/fruit-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[pretzel](../ingredients/pretzel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[cake mix](../ingredients/cake-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 
 ## In season in the Netherlands
 
@@ -100,7 +100,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/Fragaria-ananassa](https://www.britannica.com/plant/Fragaria-ananassa) · [GBIF 3029912](https://www.gbif.org/species/3029912) · [Plants For A Future Fragaria x ananassa](https://pfaf.org/user/Plant.aspx?LatinName=Fragaria%20x%20ananassa) · [World Flora Online wfo-0001005541](https://www.worldfloraonline.org/taxon/wfo-0001005541)
 
-## Recipes (33)
+## Recipes (34)
 
 - [Superbeitjes](../../catalogue/recipes/nl/superbeitjes.md)
 - [Bowl zonder alcohol](../../catalogue/recipes/nl/bowl-zonder-alcohol.md)

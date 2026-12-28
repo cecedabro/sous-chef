@@ -28,10 +28,15 @@ slice: about 29 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 
 ## Goes with
 
-- **[mustard](../ingredients/mustard.md)**: 5 of our 47 recipes with bread have it, 8.2 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 4 of our 47 recipes with bread have it, 9.3 times as often as by chance
-- **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 47 recipes with bread have it, 7.2 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 5 of our 53 recipes with bread have it, 7.0 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 4 of our 53 recipes with bread have it, 8.2 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 14 of our 53 recipes with bread have it, 2.3 times as often as by chance
+- **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 53 recipes with bread have it, 6.4 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 7 of our 53 recipes with bread have it, 1.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[serrano ham](../ingredients/serrano-ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 
 ## Choosing and keeping
 
@@ -43,6 +48,10 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bread), CC 
 
 - **[cracker](../ingredients/cracker.md)**: "Crackers or crispbreads may also be substituted, depending on the function." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Bread))
 - **[crispbread](../ingredients/crispbread.md)**: "Crackers or crispbreads may also be substituted, depending on the function." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Bread))
+
+## Cuisines that use it most
+
+- [spanish](../cuisines/spanish.md): in 3 of 34 recipes
 
 ## Nutrition per 100 g
 
@@ -85,7 +94,7 @@ That table has no number for these, so they come from another one: Vitamin B12: 
 
 [Britannica topic/bread](https://www.britannica.com/topic/bread) · [FoodOn 03000288](http://purl.obolibrary.org/obo/FOODON_03000288)
 
-## Recipes (47)
+## Recipes (53)
 
 - [Cheese on Toast](../../catalogue/recipes/c/cheese-on-toast.md)
 - [Toast Sandwich](../../catalogue/recipes/t/toast-sandwich.md)

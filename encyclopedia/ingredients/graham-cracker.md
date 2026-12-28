@@ -8,7 +8,7 @@ Cracker confectionery usually sweetened with honey. [Wikipedia](https://en.wikip
 
 ## What it weighs
 
-decilitre crushed: about 35.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cookies, graham crackers, plain or honey (includes cinnamon)").
+decilitre crushed: about 35.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cookies, graham crackers, plain or honey (includes cinnamon)"); piece: about 14 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cookies, graham crackers, plain or honey (includes cinnamon)").
 
 ## Diet
 
@@ -21,10 +21,13 @@ decilitre crushed: about 35.5 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Goes with
 
-- **[marshmallow](../ingredients/marshmallow.md)**: 3 of our 7 recipes with graham cracker have it, 106.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[marshmallow](../ingredients/marshmallow.md)**: 3 of our 7 recipes with graham cracker have it, 107.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[condensed milk](../ingredients/condensed-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[cream cheese](../ingredients/cream-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[chocolate](../ingredients/chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[strawberry jam](../ingredients/strawberry-jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[pudding mix](../ingredients/pudding-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[jelly powder](../ingredients/jelly-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[coconut flakes](../ingredients/coconut-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
@@ -78,8 +81,8 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 ## Recipes (7)
 
-- [Campfire S'mores](../../catalogue/recipes/c/campfire-s-mores.md)
 - [S'mores](../../catalogue/recipes/s/s-mores.md)
+- [Campfire S'mores](../../catalogue/recipes/c/campfire-s-mores.md)
 - [Cherry Delight](../../catalogue/recipes/c/cherry-delight.md)
 - [Mocha Delight](../../catalogue/recipes/m/mocha-delight.md)
 - [Nutty Buddy Chocolate Cookie Bars](../../catalogue/recipes/n/nutty-buddy-chocolate-cookie-bars.md)

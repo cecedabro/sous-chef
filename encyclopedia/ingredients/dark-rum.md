@@ -21,7 +21,7 @@ decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 
 ## Goes with
 
-- **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 16 recipes with dark rum have it, 9.1 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 16 recipes with dark rum have it, 9.0 times as often as by chance
 - **[allspice](../ingredients/allspice.md)**: 3 of our 16 recipes with dark rum have it, 15.9 times as often as by chance
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[passion fruit juice](../ingredients/passion-fruit-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -70,9 +70,9 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 - [Maple Planked Salmon with Rum Glaze](../../catalogue/recipes/m/maple-planked-salmon-with-rum-glaze.md)
 - [Caramelized Pineapple](../../catalogue/recipes/c/caramelized-pineapple.md)
 - [Coffee Rum Glazed Apples](../../catalogue/recipes/c/coffee-rum-glazed-apples.md)
-- [Boston Baked Beans](../../catalogue/recipes/b/boston-baked-beans.md)
 - [Cherries Jubilee](../../catalogue/recipes/c/cherries-jubilee.md)
 - [Banana Chocolate Bread Pudding](../../catalogue/recipes/b/banana-chocolate-bread-pudding.md)
+- [Boston Baked Beans](../../catalogue/recipes/b/boston-baked-beans.md)
 - [Eggnog](../../catalogue/recipes/e/eggnog.md)
 
 ---

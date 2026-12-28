@@ -18,8 +18,8 @@ Counted in our own 39 open recipes, so this shows what those cooks do, not a who
 
 ## Other ingredients that stand out
 
-- [niter kibbeh](../ingredients/niter-kibbeh.md): in 3 recipes, and in no other cuisine we have
 - [injera](../ingredients/injera.md): in 6 recipes, and in no other cuisine we have
+- [niter kibbeh](../ingredients/niter-kibbeh.md): in 7 recipes, and in no other cuisine we have
 - [red lentil](../ingredients/red-lentil.md): in 3 recipes, 36 times as often as in all recipes
 - [collard greens](../ingredients/collard-greens.md): in 3 recipes, 25 times as often as in all recipes
 - [cauliflower](../ingredients/cauliflower.md): in 3 recipes, 14 times as often as in all recipes
@@ -27,8 +27,8 @@ Counted in our own 39 open recipes, so this shows what those cooks do, not a who
 - [green bean](../ingredients/green-bean.md): in 4 recipes, 13 times as often as in all recipes
 - [vegetable stock](../ingredients/vegetable-stock.md): in 6 recipes, 11 times as often as in all recipes
 - [ginger](../ingredients/ginger.md): in 15 recipes, 9 times as often as in all recipes
+- [beef](../ingredients/beef.md): in 6 recipes, 7 times as often as in all recipes
 - [cabbage](../ingredients/cabbage.md): in 3 recipes, 7 times as often as in all recipes
-- [beef](../ingredients/beef.md): in 5 recipes, 7 times as often as in all recipes
 - [beef stock](../ingredients/beef-stock.md): in 3 recipes, 6 times as often as in all recipes
 
 ## Flavours that return in threes
@@ -49,7 +49,7 @@ Counted in our own 39 open recipes, so this shows what those cooks do, not a who
 - [fry](../methods/fry.md): 69% of the recipes (32% overall)
 - [reduce](../methods/reduce.md): 49% of the recipes (15% overall)
 - [simmer](../methods/simmer.md): 44% of the recipes (19% overall)
-- [boil](../methods/boil.md): 26% of the recipes (35% overall)
+- [boil](../methods/boil.md): 26% of the recipes (34% overall)
 - [bake](../methods/bake.md): 10% of the recipes (29% overall)
 - [melt](../methods/melt.md): 10% of the recipes (14% overall)
 

@@ -6,6 +6,10 @@
 
 [Wikipedia](https://en.wikipedia.org/wiki/Cracker_%28food%29) · [Nederlands](https://nl.wikipedia.org/wiki/Cracker_%28voedsel%29) · [Wikidata Q856330](https://www.wikidata.org/wiki/Q856330)
 
+## What it weighs
+
+piece: about 3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Crackers, saltines (includes oyster, soda, soup)").
+
 ## Diet
 
 - vegan: maybe (our own allergen list and food groups, not checked by a person)
@@ -19,6 +23,7 @@
 
 ## Goes with
 
+- **[brie](../ingredients/brie.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[mixed vegetables](../ingredients/mixed-vegetables.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[cocktail sauce](../ingredients/cocktail-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

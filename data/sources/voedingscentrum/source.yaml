@@ -6,7 +6,7 @@ licence: "Not clear: we did not find where the site says it"
 licence_url: "https://www.voedingscentrum.nl/"
 retrieved: 2026-12-27
 kind: written
-gives: "Dutch advice on heating, fish, eggs, grains, pulses, potatoes, mushrooms, pregnancy and sport"
+gives: "Dutch advice on main meals, heating, fish, eggs, grains, pulses, potatoes, mushrooms, pregnancy and sport"
 limits: >
   Written for everybody; the web pages change without notice.
 fetch: {by hand: "a page or report we read; when it changes, read it again before you take a new copy"}
@@ -25,6 +25,7 @@ documents:              # which source name in knowledge/ and safety/ stands on 
   - {file: vc-sport.pdf, proves: [vc-sport], url: "https://mobiel.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Professionals/Pers/Factsheets/Factsheet%20Sport%20en%20voeding.pdf"}
   - {file: vc-allergens.html, proves: [vc-allergens], url: "https://www.voedingscentrum.nl/encyclopedie/allergenen.aspx"}
   - {file: vc-soy.html, proves: [vc-soy], url: "https://www.voedingscentrum.nl/encyclopedie/soja.aspx"}
+  - {file: vc-main-meals.pdf, proves: [vc-main-meals], url: "https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Professionals/Schijf%20van%20Vijf/Onderbouwing%20Schijf%20van%20Vijf/Adviezen%20hoofdmaaltijden.pdf"}
 files: {}
 files_not_in_git:       # SHA-256, to see that it is still the same file
   vc-core-temperature.html: 305be874d38b9bbbcf619498812377b287986f399e91485535d3178f6cb64c73
@@ -40,3 +41,4 @@ files_not_in_git:       # SHA-256, to see that it is still the same file
   vc-sport.pdf: 8cb1bf5213f118bb5163f3c013960662df1669d64d9d2cb4f2e3a98a37bcc96d
   vc-allergens.html: bbd895a65c4efa5cf7f598f40dd219021c5288f64ca7ba099484c58c8ecfe157
   vc-soy.html: 1679d2c1cae5b146e761cfcd0edd6b4886f94256e45cb78d90d532310c0ebfc7
+  vc-main-meals.pdf: 2c2994af3031362709ea48f6bd22aa3a207806aea06849e5f08f1fb7b8be562c

@@ -21,9 +21,9 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[chile flakes](../ingredients/chile-flakes.md)**: 3 of our 9 recipes with pecorino have it, 23.9 times as often as by chance
+- **[chile flakes](../ingredients/chile-flakes.md)**: 3 of our 9 recipes with pecorino have it, 24.0 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 9 recipes with pecorino have it, 4.5 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 9 recipes with pecorino have it, 14.3 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 9 recipes with pecorino have it, 14.0 times as often as by chance
 - **[orecchiette](../ingredients/orecchiette.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[pancetta](../ingredients/pancetta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -95,7 +95,7 @@ That table has no number for these, so they come from another one: Magnesium: Ch
 - [Penne alla Casa (Penne in Creamy Tomato Sauce)](../../catalogue/recipes/p/penne-alla-casa-penne-in-creamy-tomato-sauce.md)
 - [Spaghetti alla Carbonara](../../catalogue/recipes/s/spaghetti-alla-carbonara.md)
 - [New York City–Style Pizza](../../catalogue/recipes/n/new-york-citystyle-pizza.md)
-- [Qarabagħli Mimli (Maltese Stuffed Summer Squash)](../../catalogue/recipes/q/qarabagli-mimli-maltese-stuffed-summer-squash.md)
+- [Spaghetti and Meatballs](../../catalogue/recipes/s/spaghetti-and-meatballs.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -17,11 +17,12 @@ decilitre: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cucumber](../ingredients/cucumber.md)**: 3 of our 6 recipes with romaine lettuce have it, 31.6 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 3 of our 6 recipes with romaine lettuce have it, 31.7 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 3 of our 6 recipes with romaine lettuce have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[olive oil](../ingredients/olive-oil.md)**: 4 of our 6 recipes with romaine lettuce have it, 4.5 times as often as by chance
 - **[thousand island dressing](../ingredients/thousand-island-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[croutons](../ingredients/croutons.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
+- **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[anchovy](../ingredients/anchovy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[anchovy paste](../ingredients/anchovy-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[spring onion](../ingredients/spring-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
@@ -31,7 +32,6 @@ decilitre: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[yogurt](../ingredients/yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[whole wheat bread](../ingredients/whole-wheat-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[avocado](../ingredients/avocado.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[hummus](../ingredients/hummus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 

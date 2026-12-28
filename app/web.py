@@ -9,6 +9,7 @@ from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import PlainTextResponse
 from fastapi.staticfiles import StaticFiles
+from starlette.middleware.gzip import GZipMiddleware
 
 from .context import HERE, Context
 from .pages import cook, elements, kitchen as kitchen_page, learn, settings, shopping, sources, week
@@ -22,11 +23,17 @@ HEADERS = {
 }
 
 
+class Smaller(GZipMiddleware):
+    """Pages and the stylesheet go over the line about ten times smaller. Pictures are small already"""
+    async def __call__(self, scope, receive, send):
+        await (self.app if scope.get('path', '').startswith('/static/art/') else super().__call__)(scope, receive, send)
+
+
 def create(kitchen=None, send=None):
     """kitchen and send are for the tests: an empty kitchen and a pretend AI"""
     app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
     c = Context(kitchen, send)
-    app.state.kitchen, app.state.finder, app.state.k = c.kitchen, c.finder, c.k
+    app.state.kitchen, app.state.finder, app.state.k, app.state.tonight = c.kitchen, c.finder, c.k, c.tonight
     app.mount('/static', StaticFiles(directory=HERE/'static'), name='static')
 
     @app.middleware('http')
@@ -51,7 +58,13 @@ def create(kitchen=None, send=None):
         response.headers.update(HEADERS)
         if request.url.path.startswith('/static/art/'):
             response.headers['Cache-Control'] = 'max-age=604800'           # a week: pictures hardly change
+        elif request.url.path.startswith('/static/') and request.url.query == 'v=' + c.version:
+            response.headers['Cache-Control'] = 'max-age=31536000, immutable'                 # a change gives it a new address
+        else:
+            response.headers.setdefault('Cache-Control', 'no-cache')       # always ask: your kitchen may have changed
         return response
+
+    app.add_middleware(Smaller, minimum_size=1000, compresslevel=5)
 
     for page in (kitchen_page, cook, shopping, learn, week, sources, settings, elements):
         page.add(app, c)

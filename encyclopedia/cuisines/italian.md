@@ -11,21 +11,21 @@ Counted in our own 163 open recipes, so this shows what those cooks do, not a wh
 - [chile flakes](../ingredients/chile-flakes.md): in 5 recipes, 2.2 times as often as in all recipes
 - [parsley](../ingredients/parsley.md): in 25 recipes, 1.9 times as often as in all recipes
 - [bay leaf](../ingredients/bay-leaf.md): in 12 recipes, 1.7 times as often as in all recipes
-- [thyme](../ingredients/thyme.md): in 11 recipes, 1.7 times as often as in all recipes
+- [thyme](../ingredients/thyme.md): in 11 recipes, 1.6 times as often as in all recipes
 - [garlic powder](../ingredients/garlic-powder.md): in 7 recipes, 1.6 times as often as in all recipes
-- [black pepper](../ingredients/black-pepper.md): in 77 recipes, 1.5 times as often as in all recipes
+- [black pepper](../ingredients/black-pepper.md): in 79 recipes, 1.5 times as often as in all recipes
 
 ## Other ingredients that stand out
 
 - [risotto rice](../ingredients/risotto-rice.md): in 9 recipes, 23 times as often as in all recipes
 - [lasagna sheet](../ingredients/lasagna-sheet.md): in 3 recipes, 16 times as often as in all recipes
+- [italian sausage](../ingredients/italian-sausage.md): in 5 recipes, 14 times as often as in all recipes
 - [penne](../ingredients/penne.md): in 3 recipes, 13 times as often as in all recipes
-- [italian sausage](../ingredients/italian-sausage.md): in 4 recipes, 13 times as often as in all recipes
 - [marinara sauce](../ingredients/marinara-sauce.md): in 6 recipes, 12 times as often as in all recipes
 - [pecorino](../ingredients/pecorino.md): in 4 recipes, 12 times as often as in all recipes
-- [mozzarella](../ingredients/mozzarella.md): in 23 recipes, 10 times as often as in all recipes
+- [mozzarella](../ingredients/mozzarella.md): in 23 recipes, 11 times as often as in all recipes
+- [pasta](../ingredients/pasta.md): in 14 recipes, 9 times as often as in all recipes
 - [ricotta](../ingredients/ricotta.md): in 10 recipes, 9 times as often as in all recipes
-- [pasta](../ingredients/pasta.md): in 13 recipes, 9 times as often as in all recipes
 - [parmesan](../ingredients/parmesan.md): in 38 recipes, 9 times as often as in all recipes
 - [plum tomato](../ingredients/plum-tomato.md): in 7 recipes, 9 times as often as in all recipes
 - [pine nut](../ingredients/pine-nut.md): in 6 recipes, 9 times as often as in all recipes
@@ -45,7 +45,7 @@ Counted in our own 163 open recipes, so this shows what those cooks do, not a wh
 
 ## Methods
 
-- [boil](../methods/boil.md): 48% of the recipes (35% overall)
+- [boil](../methods/boil.md): 48% of the recipes (34% overall)
 - [fry](../methods/fry.md): 39% of the recipes (32% overall)
 - [simmer](../methods/simmer.md): 27% of the recipes (19% overall)
 - [bake](../methods/bake.md): 26% of the recipes (29% overall)

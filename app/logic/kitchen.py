@@ -24,7 +24,11 @@ CREATE TABLE IF NOT EXISTS learned (lesson TEXT PRIMARY KEY, day TEXT NOT NULL, 
 CREATE TABLE IF NOT EXISTS idea (id INTEGER PRIMARY KEY, at TEXT NOT NULL, question TEXT NOT NULL, data TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS shopping (id INTEGER PRIMARY KEY, at TEXT NOT NULL, ingredient TEXT, text TEXT NOT NULL, recipe TEXT, amount TEXT NOT NULL DEFAULT '', bought INTEGER);
 CREATE TABLE IF NOT EXISTS plan (id INTEGER PRIMARY KEY, recipe TEXT NOT NULL, factor REAL NOT NULL DEFAULT 1);
+CREATE TABLE IF NOT EXISTS saved (recipe TEXT PRIMARY KEY, title TEXT NOT NULL, at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS cooking (recipe TEXT PRIMARY KEY, title TEXT NOT NULL, steps INTEGER NOT NULL, done TEXT NOT NULL DEFAULT '[]', factor REAL NOT NULL DEFAULT 1, started TEXT NOT NULL, at TEXT NOT NULL, finished TEXT, batch INTEGER);
 CREATE TABLE IF NOT EXISTS setting (key TEXT PRIMARY KEY, value TEXT NOT NULL);'''
+
+QUIET = dt.timedelta(hours=24)                                                  # no tap for so long: you are not cooking it any more. A dough may rise for a night
 
 @dataclass(frozen=True)
 class Item:
@@ -74,6 +78,7 @@ class Kitchen:
         self.db.db.commit(); fresh.close()
 
     def today(self): return dt.date.today()
+    def now(self): return dt.datetime.now().replace(microsecond=0)
     def stock(self):
         """ingredient -> Item, without what is gone"""
         q = 'SELECT ingredient, level, place, date, date_kind FROM event WHERE id IN (SELECT max(id) FROM event WHERE undone = 0 GROUP BY ingredient) ORDER BY id'
@@ -122,7 +127,7 @@ class Kitchen:
                 self.db.execute('DELETE FROM learned WHERE lesson = ?', (was['lesson'],))
                 if was['factor']: self.db.execute('DELETE FROM plan WHERE recipe = ?', (was['recipe'],)); self.db.execute('INSERT INTO plan (recipe, factor) VALUES (?,?)', (was['recipe'], was['factor']))
             self.set('cooked_before', {})
-        with self.db: self.db.execute('UPDATE event SET undone = 1 WHERE batch = ?', (batch,)); self.db.execute('DELETE FROM meal WHERE batch = ?', (batch,)); self.db.execute('UPDATE shopping SET bought = NULL WHERE bought = ?', (batch,))
+        with self.db: self.db.execute('UPDATE cooking SET finished = NULL, batch = NULL WHERE batch = ?', (batch,)); self.db.execute('UPDATE event SET undone = 1 WHERE batch = ?', (batch,)); self.db.execute('DELETE FROM meal WHERE batch = ?', (batch,)); self.db.execute('UPDATE shopping SET bought = NULL WHERE bought = ?', (batch,))
 
     def cooked(self, recipe, title, items, used, eaten=1, servings=None, day=None, leftovers=False):
         """items: [(ingredient, grams or None, tinned, cooked, dried or None)] of the whole dish. used: the ingredients that go one level down in the kitchen. leftovers: you ate what was left, nothing was cooked."""
@@ -130,6 +135,7 @@ class Kitchen:
         with self.db:
             meal = self.db.execute('INSERT INTO meal (day, recipe, title, eaten, servings, batch, leftovers) VALUES (?,?,?,?,?,?,?)', (day or self.today().isoformat(), recipe, title, eaten, servings, batch, int(leftovers))).lastrowid
             self.db.executemany('INSERT INTO meal_item (meal, ingredient, grams, state) VALUES (?,?,?,?)', [(meal, i, g, *(state or (None,))) for i, g, *state in items])
+        if not leftovers: self.finish(recipe, batch)
         for i in dict.fromkeys(used):
             x = stock.get(i)
             if x: self.put(i, 'low' if x.level == 'have' else 'gone', x.place, x.date, x.date_kind, batch)
@@ -147,6 +153,40 @@ class Kitchen:
         return {r[0]: r[1:] for r in self.db.execute('SELECT lesson, day, recipe, title FROM learned ORDER BY day DESC, lesson')}
 
     def eaten(self, meal): return self.db.execute('SELECT ingredient, grams, state FROM meal_item WHERE meal = ?', (meal,)).fetchall()
+
+    def save_recipe(self, recipe, title):
+        """Saving it twice keeps the first day"""
+        with self.db: self.db.execute('INSERT OR IGNORE INTO saved VALUES (?,?,?)', (recipe, title, self.now().isoformat()))
+    def unsave_recipe(self, recipe):
+        with self.db: self.db.execute('DELETE FROM saved WHERE recipe = ?', (recipe,))
+    def saved(self):
+        """[dict(recipe, title, at)], the newest first"""
+        return [dict(zip(('recipe', 'title', 'at'), r)) for r in self.db.execute('SELECT recipe, title, at FROM saved ORDER BY at DESC, rowid DESC')]
+
+    def tick(self, recipe, title, steps, step=None, on=True, factor=None):
+        """One tap: this step is done, or not after all. One step at a time, so the phone and the laptop do not undo each other. -> progress. factor 2 = twice the recipe"""
+        if steps < 1 or step is not None and not 1 <= step <= steps: raise ValueError(f'step {step} of {steps} cannot be right')
+        if factor is not None and not 0 < factor <= 100: raise ValueError(f'{factor} times the recipe cannot be right')
+        with self.db:
+            was, now = self.progress(recipe), self.now().isoformat()
+            done = {n for n in (was['done'] if was else ()) if n <= steps}
+            if step: done = done | {step} if on else done - {step}
+            self.db.execute('REPLACE INTO cooking (recipe, title, steps, done, factor, started, at) VALUES (?,?,?,?,?,?,?)',
+                            (recipe, title, steps, json.dumps(sorted(done)), factor or (was['factor'] if was else 1), was['started'] if was else now, now))
+        return self.progress(recipe)
+    def going(self):
+        """The dishes you are busy with, the last tap first: [dict(recipe, title, done, steps, next, factor, started, at)]"""
+        rows = self.db.execute('SELECT recipe, title, done, steps, factor, started, at FROM cooking WHERE finished IS NULL AND at > ? ORDER BY at DESC, rowid DESC', ((self.now() - QUIET).isoformat(),))
+        out = [dict(zip(('recipe', 'title', 'done', 'steps', 'factor', 'started', 'at'), r), done=json.loads(r[2])) for r in rows]
+        return [{**x, 'next': next((n for n in range(1, x['steps'] + 1) if n not in x['done']), None)} for x in out]
+    def progress(self, recipe):
+        """How far you are with this one, or None: not started, finished, or too long ago"""
+        return next((x for x in self.going() if x['recipe'] == recipe), None)
+    def finish(self, recipe, batch=None):
+        """batch: the meal that finished it, for undo"""
+        with self.db: self.db.execute('UPDATE cooking SET finished = ?, batch = ? WHERE recipe = ? AND finished IS NULL', (self.now().isoformat(), batch, recipe))
+    def stop(self, recipe):
+        with self.db: self.db.execute('DELETE FROM cooking WHERE recipe = ?', (recipe,))
 
     def save_idea(self, question, data):
         with self.db: return self.db.execute('INSERT INTO idea (at, question, data) VALUES (?,?,?)', (dt.datetime.now().isoformat(timespec='seconds'), question, json.dumps(data))).lastrowid

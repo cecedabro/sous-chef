@@ -2,6 +2,10 @@
 
 *gemengd vlees*, meat. 
 
+## What it weighs
+
+decilitre cooked: about 59.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Chicken, roasting, meat only, cooked, roasted").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
@@ -14,18 +18,18 @@
 
 ## Goes with
 
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 13 of our 39 recipes with mixed meat have it, 35.3 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 15 of our 39 recipes with mixed meat have it, 22.6 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 14 of our 39 recipes with mixed meat have it, 15.1 times as often as by chance
-- **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 39 recipes with mixed meat have it, 60.4 times as often as by chance
-- **[dried fish](../ingredients/dried-fish.md)**: 4 of our 39 recipes with mixed meat have it, 48.3 times as often as by chance
-- **[dried shrimp](../ingredients/dried-shrimp.md)**: 3 of our 39 recipes with mixed meat have it, 81.5 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 5 of our 39 recipes with mixed meat have it, 22.6 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 7 of our 39 recipes with mixed meat have it, 7.8 times as often as by chance
-- **[potash](../ingredients/potash.md)**: 3 of our 39 recipes with mixed meat have it, 36.2 times as often as by chance
-- **[locust bean](../ingredients/locust-bean.md)**: 3 of our 39 recipes with mixed meat have it, 29.6 times as often as by chance
-- **[spinach](../ingredients/spinach.md)**: 5 of our 39 recipes with mixed meat have it, 8.8 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 7 of our 39 recipes with mixed meat have it, 4.8 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 16 of our 40 recipes with mixed meat have it, 23.6 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 13 of our 40 recipes with mixed meat have it, 34.5 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 14 of our 40 recipes with mixed meat have it, 14.7 times as often as by chance
+- **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 40 recipes with mixed meat have it, 59.0 times as often as by chance
+- **[dried fish](../ingredients/dried-fish.md)**: 4 of our 40 recipes with mixed meat have it, 47.2 times as often as by chance
+- **[dried shrimp](../ingredients/dried-shrimp.md)**: 3 of our 40 recipes with mixed meat have it, 79.6 times as often as by chance
+- **[locust bean](../ingredients/locust-bean.md)**: 4 of our 40 recipes with mixed meat have it, 38.6 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 5 of our 40 recipes with mixed meat have it, 22.1 times as often as by chance
+- **[bitterleaf](../ingredients/bitterleaf.md)**: 3 of our 40 recipes with mixed meat have it, 63.7 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 7 of our 40 recipes with mixed meat have it, 7.5 times as often as by chance
+- **[potash](../ingredients/potash.md)**: 3 of our 40 recipes with mixed meat have it, 31.9 times as often as by chance
+- **[spinach](../ingredients/spinach.md)**: 5 of our 40 recipes with mixed meat have it, 8.4 times as often as by chance
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In spice mixes and flavour bases
@@ -40,7 +44,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Meat), CC B
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 13 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 14 of 153 recipes
 
 ## Nutrition per 100 g
 
@@ -76,7 +80,7 @@ Dried meat (Hobel-, Bündner-, Walliser-, Tessiner- dried meat) (dried; same foo
 
 Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 709. A nutrient that is not listed is not known.
 
-## Recipes (39)
+## Recipes (40)
 
 - [Po' Boy](../../catalogue/recipes/p/po-boy.md)
 - [Miyan Karkashi (Nigerian Sesame Leaf Soup)](../../catalogue/recipes/m/miyan-karkashi-nigerian-sesame-leaf-soup.md)

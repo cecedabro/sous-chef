@@ -17,15 +17,15 @@ decilitre: about 65 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[baking powder](../ingredients/baking-powder.md)**: 12 of our 52 recipes with cornmeal have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[chicken wing](../ingredients/chicken-wing.md)**: 6 of our 52 recipes with cornmeal have it, 25.7 times as often as by chance
-- **[peanut oil](../ingredients/peanut-oil.md)**: 4 of our 52 recipes with cornmeal have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 5 of our 52 recipes with cornmeal have it, 9.7 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 22 of our 52 recipes with cornmeal have it, 2.2 times as often as by chance
-- **[shortening](../ingredients/shortening.md)**: 5 of our 52 recipes with cornmeal have it, 6.7 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 20 of our 52 recipes with cornmeal have it, 2.0 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 4 of our 52 recipes with cornmeal have it, 6.7 times as often as by chance
-- **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 52 recipes with cornmeal have it, 7.2 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 12 of our 53 recipes with cornmeal have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[chicken wing](../ingredients/chicken-wing.md)**: 6 of our 53 recipes with cornmeal have it, 25.3 times as often as by chance
+- **[peanut oil](../ingredients/peanut-oil.md)**: 4 of our 53 recipes with cornmeal have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 5 of our 53 recipes with cornmeal have it, 9.5 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 22 of our 53 recipes with cornmeal have it, 2.1 times as often as by chance
+- **[shortening](../ingredients/shortening.md)**: 5 of our 53 recipes with cornmeal have it, 6.6 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 20 of our 53 recipes with cornmeal have it, 1.9 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 4 of our 53 recipes with cornmeal have it, 6.5 times as often as by chance
+- **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 53 recipes with cornmeal have it, 6.9 times as often as by chance
 - **[catfish](../ingredients/catfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[buttermilk](../ingredients/buttermilk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -83,7 +83,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (52)
+## Recipes (53)
 
 - [Makki di Roti (Indian Cornmeal Flatbread)](../../catalogue/recipes/m/makki-di-roti-indian-cornmeal-flatbread.md)
 - [Polenta](../../catalogue/recipes/p/polenta.md)

@@ -186,7 +186,7 @@ def build(log=None):
     mistakes = check_links.check(group, foods, [name for name, _ in recipes.all_recipes()], ['w/' + f.stem for f in (ROOT/'catalogue/mixes').glob('*.md')])
     rules, who = (yaml.safe_load((ROOT/'safety'/f).read_text(encoding='utf-8')) for f in ('rules.yaml', 'sources.yaml'))
     mistakes += check_links.check_safety(rules, who, group, set(group.values())) + check_links.check_nutrients(foods, tables.nutrients())
-    mistakes += fill.check(group, foods)
+    mistakes += fill.check(group, foods) + fill.check_servings({name for name, _ in recipes.all_recipes()})
     if mistakes:
         raise SystemExit('Nothing is built. First repair this:\n' + '\n'.join(mistakes))
     fresh = DB.with_suffix('.new')

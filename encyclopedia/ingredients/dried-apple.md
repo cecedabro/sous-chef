@@ -21,11 +21,11 @@ decilitre: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cornbread](../ingredients/cornbread.md)**: 5 of our 10 recipes with dried apple have it, 211.9 times as often as by chance
-- **[jam](../ingredients/jam.md)**: 4 of our 10 recipes with dried apple have it, 65.2 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 4 of our 10 recipes with dried apple have it, 29.2 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 3 of our 10 recipes with dried apple have it, 10.3 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 3 of our 10 recipes with dried apple have it, 8.9 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: 5 of our 10 recipes with dried apple have it, 212.3 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 5 of our 10 recipes with dried apple have it, 34.2 times as often as by chance
+- **[jam](../ingredients/jam.md)**: 4 of our 10 recipes with dried apple have it, 65.3 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 3 of our 10 recipes with dried apple have it, 10.4 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 3 of our 10 recipes with dried apple have it, 8.8 times as often as by chance
 - **[dried pear](../ingredients/dried-pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[peach](../ingredients/peach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[prune](../ingredients/prune.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -78,8 +78,8 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 - [Apple Crusted Ham](../../catalogue/recipes/a/apple-crusted-ham.md)
 - [Slow Cooker Pork Chops](../../catalogue/recipes/s/slow-cooker-pork-chops.md)
 - [Apple Stuffing](../../catalogue/recipes/a/apple-stuffing.md)
-- [Brioche Stuffing](../../catalogue/recipes/b/brioche-stuffing.md)
 - [Holiday Stuffing](../../catalogue/recipes/h/holiday-stuffing.md)
+- [Brioche Stuffing](../../catalogue/recipes/b/brioche-stuffing.md)
 - [Cheese-Stuffed Chicken Breasts](../../catalogue/recipes/c/cheese-stuffed-chicken-breasts.md)
 - [Grill Seasoning](../../catalogue/recipes/g/grill-seasoning.md)
 - [Müsli](../../catalogue/recipes/m/musli.md)

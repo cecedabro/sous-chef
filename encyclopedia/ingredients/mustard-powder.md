@@ -21,13 +21,13 @@ decilitre: about 42.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[celery seed](../ingredients/celery-seed.md)**: 3 of our 31 recipes with mustard powder have it, 37.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[celery seed](../ingredients/celery-seed.md)**: 3 of our 31 recipes with mustard powder have it, 37.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 4 of our 31 recipes with mustard powder have it, 34.2 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 7 of our 31 recipes with mustard powder have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 6 of our 31 recipes with mustard powder have it, 9.2 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 6 of our 31 recipes with mustard powder have it, 9.1 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 31 recipes with mustard powder have it, 4.4 times as often as by chance
 - **[red onion](../ingredients/red-onion.md)**: 4 of our 31 recipes with mustard powder have it, 8.7 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 31 recipes with mustard powder have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 31 recipes with mustard powder have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[oregano](../ingredients/oregano.md)**: 5 of our 31 recipes with mustard powder have it, 5.6 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 7 of our 31 recipes with mustard powder have it, 3.5 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 5 of our 31 recipes with mustard powder have it, 4.6 times as often as by chance
@@ -84,10 +84,10 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 - [German Style Sweet Mustard (Senf)](../../catalogue/recipes/g/german-style-sweet-mustard-senf.md)
 - [Pickled Green Mango (Aavakaaya)](../../catalogue/recipes/p/pickled-green-mango-aavakaaya.md)
 - [Barbecue Chicken Rub](../../catalogue/recipes/b/barbecue-chicken-rub.md)
-- [Fresh Tomato Galette](../../catalogue/recipes/f/fresh-tomato-galette.md)
-- [Boston Baked Beans](../../catalogue/recipes/b/boston-baked-beans.md)
 - [Dry Rub](../../catalogue/recipes/d/dry-rub.md)
 - [Mayonaise](../../catalogue/recipes/nl/mayonaise.md)
+- [Boston Baked Beans](../../catalogue/recipes/b/boston-baked-beans.md)
+- [Fresh Tomato Galette](../../catalogue/recipes/f/fresh-tomato-galette.md)
 - [Homemade Ketchup](../../catalogue/recipes/h/homemade-ketchup.md)
 
 ---

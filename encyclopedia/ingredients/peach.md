@@ -25,7 +25,7 @@ piece: about 150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[strawberry](../ingredients/strawberry.md)**: 3 of our 21 recipes with peach have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[strawberry](../ingredients/strawberry.md)**: 3 of our 21 recipes with peach have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[orange](../ingredients/orange.md)**: 3 of our 21 recipes with peach have it, 14.1 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 21 recipes with peach have it, 3.5 times as often as by chance
 - **[apple](../ingredients/apple.md)**: 3 of our 21 recipes with peach have it, 7.7 times as often as by chance
@@ -34,13 +34,13 @@ piece: about 150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 - **[dried apricot](../ingredients/dried-apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[prune](../ingredients/prune.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[dried fig](../ingredients/dried-fig.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[apricot](../ingredients/apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[plum](../ingredients/plum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[mixed fruit](../ingredients/mixed-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[nectarine](../ingredients/nectarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
 ## Cuisines that use it most
 
@@ -99,10 +99,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Fruit Ice Pops](../../catalogue/recipes/f/fruit-ice-pops.md)
 - [Peach Cobbler](../../catalogue/recipes/p/peach-cobbler.md)
 - [Easy Peach Cobbler](../../catalogue/recipes/e/easy-peach-cobbler.md)
-- [Scheiterhaufen (Austrian Bread Pudding)](../../catalogue/recipes/s/scheiterhaufen-austrian-bread-pudding.md)
 - [California Fusion Peach Salsa](../../catalogue/recipes/c/california-fusion-peach-salsa.md)
 - [Ginger-Glazed Grilled Peaches](../../catalogue/recipes/g/ginger-glazed-grilled-peaches.md)
 - [Ginger Peach Glazed Ham](../../catalogue/recipes/g/ginger-peach-glazed-ham.md)
+- [Peach Curry Chutney](../../catalogue/recipes/p/peach-curry-chutney.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

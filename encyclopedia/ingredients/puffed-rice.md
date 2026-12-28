@@ -21,13 +21,14 @@ decilitre: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](
 
 ## Goes with
 
-- **[peanut butter](../ingredients/peanut-butter.md)**: 3 of our 5 recipes with puffed rice have it, 50.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 3 of our 5 recipes with puffed rice have it, 62.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[peanut butter](../ingredients/peanut-butter.md)**: 3 of our 5 recipes with puffed rice have it, 51.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[marshmallow](../ingredients/marshmallow.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[corn syrup](../ingredients/corn-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[peanut](../ingredients/peanut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[coconut](../ingredients/coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[rolled oats](../ingredients/rolled-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[coconut](../ingredients/coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
 ## Nutrition per 100 g
 

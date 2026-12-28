@@ -19,6 +19,7 @@ tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 - **[sponge cake](../ingredients/sponge-cake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[custard](../ingredients/custard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[graham cracker](../ingredients/graham-cracker.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 

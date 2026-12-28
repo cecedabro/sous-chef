@@ -7,9 +7,9 @@ Source: [Epis](../../catalogue/mixes/epis.md). A script picked the names from th
 ## Looks like
 
 - [Persillade](../mixes/w-persillade.md): shares garlic, parsley, vinegar
-- [Mulling Spice with Anise](../mixes/m-mulling-spice-with-anise.md): shares cloves, allspice
 - [Recado rojo](../mixes/w-recado-rojo.md): shares black pepper, vinegar, cloves, allspice
 - [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md): shares cloves, allspice
+- [Mulling Spice with Anise](../mixes/m-mulling-spice-with-anise.md): shares cloves, allspice
 - [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md): shares cloves, allspice
 
 ---

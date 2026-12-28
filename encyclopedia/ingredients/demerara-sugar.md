@@ -21,6 +21,7 @@ decilitre: about 93.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[cooking apple](../ingredients/cooking-apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[agar](../ingredients/agar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -28,7 +29,6 @@ decilitre: about 93.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[baking soda](../ingredients/baking-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 
 ## Nutrition per 100 g
 

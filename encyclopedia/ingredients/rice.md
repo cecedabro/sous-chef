@@ -25,18 +25,18 @@ decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[chicken](../ingredients/chicken.md)**: 24 of our 177 recipes with rice have it, 4.2 times as often as by chance
-- **[peanut](../ingredients/peanut.md)**: 8 of our 177 recipes with rice have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 14 of our 177 recipes with rice have it, 6.6 times as often as by chance
-- **[bean sprout](../ingredients/bean-sprout.md)**: 7 of our 177 recipes with rice have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[saffron](../ingredients/saffron.md)**: 7 of our 177 recipes with rice have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 177 recipes with rice have it, 23.9 times as often as by chance
-- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 4 of our 177 recipes with rice have it, 23.9 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 15 of our 177 recipes with rice have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cabbage](../ingredients/cabbage.md)**: 8 of our 177 recipes with rice have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[ground beef](../ingredients/ground-beef.md)**: 17 of our 177 recipes with rice have it, 3.7 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 8 of our 177 recipes with rice have it, 7.7 times as often as by chance
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 8 of our 177 recipes with rice have it, 6.8 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 25 of our 183 recipes with rice have it, 4.1 times as often as by chance
+- **[saffron](../ingredients/saffron.md)**: 8 of our 183 recipes with rice have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 14 of our 183 recipes with rice have it, 6.4 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 7 of our 183 recipes with rice have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[peanut](../ingredients/peanut.md)**: 8 of our 183 recipes with rice have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 183 recipes with rice have it, 23.2 times as often as by chance
+- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 4 of our 183 recipes with rice have it, 23.2 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 15 of our 183 recipes with rice have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cabbage](../ingredients/cabbage.md)**: 8 of our 183 recipes with rice have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[spring onion](../ingredients/spring-onion.md)**: 20 of our 183 recipes with rice have it, 3.2 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 17 of our 183 recipes with rice have it, 3.5 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 8 of our 183 recipes with rice have it, 7.4 times as often as by chance
 - **[nori](../ingredients/nori.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
@@ -55,8 +55,8 @@ decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - [egyptian](../cuisines/egyptian.md): in 9 of 26 recipes
 - [indonesian](../cuisines/indonesian.md): in 6 of 36 recipes
 - [thai](../cuisines/thai.md): in 6 of 40 recipes
-- [japanese](../cuisines/japanese.md): in 3 of 40 recipes
-- [mexican](../cuisines/mexican.md): in 5 of 68 recipes
+- [spanish](../cuisines/spanish.md): in 3 of 34 recipes
+- [chinese](../cuisines/chinese.md): in 3 of 35 recipes
 
 ## Nutrition per 100 g
 
@@ -106,14 +106,14 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_6599](http://aims.fao.org/aos/agrovoc/c_6599) · [Britannica plant/rice](https://www.britannica.com/plant/rice)
 
-## Recipes (177)
+## Recipes (183)
 
 - [Rice and Peas (Risi e Bisi)](../../catalogue/recipes/r/rice-and-peas-risi-e-bisi.md)
 - [Kleefrijst met klapper en gula djawa](../../catalogue/recipes/nl/kleefrijst-met-klapper-en-gula-djawa.md)
 - [Oat Rice](../../catalogue/recipes/o/oat-rice.md)
 - [Rice Milk](../../catalogue/recipes/r/rice-milk.md)
 - [Browned Rice](../../catalogue/recipes/b/browned-rice.md)
-- [Kunun Gyada (Groundnut and Rice Gruel)](../../catalogue/recipes/k/kunun-gyada-groundnut-and-rice-gruel.md)
+- [Khichdi (South Asian Rice and Lentils)](../../catalogue/recipes/k/khichdi-south-asian-rice-and-lentils.md)
 - [Tim’s salade](../../catalogue/recipes/nl/tims-salade.md)
 - [Queens Soup](../../catalogue/recipes/q/queens-soup.md)
 

@@ -17,7 +17,7 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[rice flour](../ingredients/rice-flour.md)**: 3 of our 8 recipes with coconut cream have it, 69.1 times as often as by chance
+- **[rice flour](../ingredients/rice-flour.md)**: 3 of our 8 recipes with coconut cream have it, 66.4 times as often as by chance
 
 ## Nutrition per 100 g
 

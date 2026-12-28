@@ -29,14 +29,15 @@ Chocolate with high cocoa percentages. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Goes with
 
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 5 of our 21 recipes with dark chocolate have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 8 of our 21 recipes with dark chocolate have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 21 recipes with dark chocolate have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[flour](../ingredients/flour.md)**: 10 of our 21 recipes with dark chocolate have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[egg](../ingredients/egg.md)**: 12 of our 21 recipes with dark chocolate have it, 2.9 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 21 recipes with dark chocolate have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[baking soda](../ingredients/baking-soda.md)**: 4 of our 21 recipes with dark chocolate have it, 6.2 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 5 of our 21 recipes with dark chocolate have it, 4.4 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 22 recipes with dark chocolate have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 5 of our 22 recipes with dark chocolate have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[flour](../ingredients/flour.md)**: 11 of our 22 recipes with dark chocolate have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[egg](../ingredients/egg.md)**: 13 of our 22 recipes with dark chocolate have it, 3.0 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 22 recipes with dark chocolate have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[baking soda](../ingredients/baking-soda.md)**: 5 of our 22 recipes with dark chocolate have it, 7.4 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 22 recipes with dark chocolate have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 22 recipes with dark chocolate have it, 4.4 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 5 of our 22 recipes with dark chocolate have it, 4.3 times as often as by chance
 - **[cocoa butter](../ingredients/cocoa-butter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[coffee extract](../ingredients/coffee-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
@@ -91,7 +92,7 @@ That table has no number for these, so they come from another one: Folate (vitam
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (21)
+## Recipes (22)
 
 - [Chocolademousse](../../catalogue/recipes/nl/chocolademousse.md)
 - [Modeling Chocolate](../../catalogue/recipes/m/modeling-chocolate.md)

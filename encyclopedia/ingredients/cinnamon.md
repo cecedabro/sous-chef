@@ -21,18 +21,18 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[cloves](../ingredients/cloves.md)**: 76 of our 345 recipes with cinnamon have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.66)
-- **[nutmeg](../ingredients/nutmeg.md)**: 60 of our 345 recipes with cinnamon have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[cardamom](../ingredients/cardamom.md)**: 40 of our 345 recipes with cinnamon have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 59 of our 345 recipes with cinnamon have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[raisin](../ingredients/raisin.md)**: 40 of our 345 recipes with cinnamon have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[apple](../ingredients/apple.md)**: 33 of our 345 recipes with cinnamon have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[baking soda](../ingredients/baking-soda.md)**: 42 of our 345 recipes with cinnamon have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[allspice](../ingredients/allspice.md)**: 22 of our 345 recipes with cinnamon have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[ground ginger](../ingredients/ground-ginger.md)**: 26 of our 345 recipes with cinnamon have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[star anise](../ingredients/star-anise.md)**: 9 of our 345 recipes with cinnamon have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 7 of our 345 recipes with cinnamon have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 33 of our 345 recipes with cinnamon have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cloves](../ingredients/cloves.md)**: 77 of our 347 recipes with cinnamon have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.66)
+- **[nutmeg](../ingredients/nutmeg.md)**: 62 of our 347 recipes with cinnamon have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[cardamom](../ingredients/cardamom.md)**: 40 of our 347 recipes with cinnamon have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[raisin](../ingredients/raisin.md)**: 41 of our 347 recipes with cinnamon have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 59 of our 347 recipes with cinnamon have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[apple](../ingredients/apple.md)**: 33 of our 347 recipes with cinnamon have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[baking soda](../ingredients/baking-soda.md)**: 42 of our 347 recipes with cinnamon have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[allspice](../ingredients/allspice.md)**: 23 of our 347 recipes with cinnamon have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[ground ginger](../ingredients/ground-ginger.md)**: 26 of our 347 recipes with cinnamon have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[star anise](../ingredients/star-anise.md)**: 10 of our 347 recipes with cinnamon have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 7 of our 347 recipes with cinnamon have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 33 of our 347 recipes with cinnamon have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[apple cider](../ingredients/apple-cider.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[white poppy seed](../ingredients/white-poppy-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -49,7 +49,7 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## In threes
 
 - [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 27 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [nutmeg](../ingredients/nutmeg.md): 21 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [nutmeg](../ingredients/nutmeg.md): 22 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md): 19 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [coriander seed](../ingredients/coriander-seed.md) + [turmeric](../ingredients/turmeric.md): 17 recipes
 - [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [cumin](../ingredients/cumin.md): 16 recipes
@@ -57,7 +57,7 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## In spice mixes and flavour bases
 
-[Advieh](../mixes/w-advieh.md), [Awaze](../mixes/w-awaze.md), [Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md), [Berbere](../mixes/nl-berbere.md), [Brown Sugar Mulling Spice Mix](../mixes/b-brown-sugar-mulling-spice-mix.md), [Chermoula](../mixes/w-chermoula.md), [Chili Mix](../mixes/c-chili-mix.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Dhana jiru](../mixes/w-dhana-jiru.md), [Garam masala](../mixes/w-garam-masala.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Homemade Five-Spice Powder](../mixes/h-homemade-five-spice-powder.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Húng lìu](../mixes/w-hung-liu.md), [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Kala masala](../mixes/w-kala-masala.md), [Meat Masala](../mixes/m-meat-masala.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mitmita](../mixes/w-mitmita.md), [Mixed spice](../mixes/w-mixed-spice.md), [Mole (sauce)](../mixes/w-mole-sauce.md), [Mulling spices](../mixes/w-mulling-spices.md), [Niter kibbeh](../mixes/nl-niter-kibbeh.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Powder-douce](../mixes/w-powder-douce.md), [Powder-forte](../mixes/w-powder-forte.md), [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md), [Quatre épices](../mixes/w-quatre-epices.md), [Qâlat daqqa](../mixes/w-qalat-daqqa.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Recado rojo](../mixes/w-recado-rojo.md), [Rib Rub](../mixes/r-rib-rub.md), [Seafood Seasoning](../mixes/s-seafood-seasoning.md), [Seeni sambol](../mixes/w-seeni-sambol.md), [Speculaaskruiden](../mixes/nl-speculaaskruiden.md), [Sweetened Mulling Spice Mix](../mixes/s-sweetened-mulling-spice-mix.md)
+[Advieh](../mixes/w-advieh.md), [Awaze](../mixes/w-awaze.md), [Bafat](../mixes/w-bafat.md), [Baharat](../mixes/w-baharat.md), [Basic Mulling Spice](../mixes/b-basic-mulling-spice.md), [Berbere](../mixes/nl-berbere.md), [Brown Sugar Mulling Spice Mix](../mixes/b-brown-sugar-mulling-spice-mix.md), [Chermoula](../mixes/w-chermoula.md), [Chili Mix](../mixes/c-chili-mix.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Dhana jiru](../mixes/w-dhana-jiru.md), [Garam masala](../mixes/w-garam-masala.md), [Hawaij](../mixes/w-hawaij.md), [Homemade Baharat](../mixes/h-homemade-baharat.md), [Homemade Five-Spice Powder](../mixes/h-homemade-five-spice-powder.md), [Homemade Garam Masala](../mixes/h-homemade-garam-masala.md), [Húng lìu](../mixes/w-hung-liu.md), [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Kala masala](../mixes/w-kala-masala.md), [Meat Masala](../mixes/m-meat-masala.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mitmita](../mixes/w-mitmita.md), [Mixed spice](../mixes/w-mixed-spice.md), [Mole (sauce)](../mixes/w-mole-sauce.md), [Mulling Spice with Anise](../mixes/m-mulling-spice-with-anise.md), [Mulling spices](../mixes/w-mulling-spices.md), [Niter kibbeh](../mixes/nl-niter-kibbeh.md), [Niter kibbeh](../mixes/w-niter-kibbeh.md), [Powder-douce](../mixes/w-powder-douce.md), [Powder-forte](../mixes/w-powder-forte.md), [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md), [Quatre épices](../mixes/w-quatre-epices.md), [Qâlat daqqa](../mixes/w-qalat-daqqa.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Recado rojo](../mixes/w-recado-rojo.md), [Rib Rub](../mixes/r-rib-rub.md), [Seafood Seasoning](../mixes/s-seafood-seasoning.md), [Seeni sambol](../mixes/w-seeni-sambol.md), [Speculaaskruiden](../mixes/nl-speculaaskruiden.md)
 
 ## Choosing and keeping
 
@@ -117,16 +117,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_9862](http://aims.fao.org/aos/agrovoc/c_9862) · [FoodOn 03301175](http://purl.obolibrary.org/obo/FOODON_03301175)
 
-## Recipes (345)
+## Recipes (347)
 
 - [Hot Peach Drink](../../catalogue/recipes/h/hot-peach-drink.md)
 - [Stoofperen](../../catalogue/recipes/nl/stoofperen.md)
 - [Tuttifrutti](../../catalogue/recipes/nl/tuttifrutti.md)
-- [Teurgoule (Norman Cinnamon Rice Pudding)](../../catalogue/recipes/t/teurgoule-norman-cinnamon-rice-pudding.md)
 - [Albanian Stewed Fig Pudding](../../catalogue/recipes/a/albanian-stewed-fig-pudding.md)
 - [Banana Milkshake](../../catalogue/recipes/b/banana-milkshake.md)
 - [Camotes Enmielados (Mexican Sweet Yams)](../../catalogue/recipes/c/camotes-enmielados-mexican-sweet-yams.md)
 - [Charoset (Ashkenazi)](../../catalogue/recipes/c/charoset-ashkenazi.md)
+- [Cherbet Mazhar (Algerian Flower Water Drink)](../../catalogue/recipes/c/cherbet-mazhar-algerian-flower-water-drink.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

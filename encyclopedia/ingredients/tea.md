@@ -25,9 +25,9 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 7 recipes with tea have it, 23.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[cloves](../ingredients/cloves.md)**: 3 of our 7 recipes with tea have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 7 recipes with tea have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 11 recipes with tea have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[cloves](../ingredients/cloves.md)**: 3 of our 11 recipes with tea have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 11 recipes with tea have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[orange juice](../ingredients/orange-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -75,15 +75,16 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/tea-beverage](https://www.britannica.com/topic/tea-beverage)
 
-## Recipes (7)
+## Recipes (11)
 
+- [Dud Patti (Milk Tea)](../../catalogue/recipes/d/dud-patti-milk-tea.md)
+- [Tea Extract](../../catalogue/recipes/t/tea-extract.md)
+- [Traditional British Brewed Tea](../../catalogue/recipes/t/traditional-british-brewed-tea.md)
 - [Iced Tea](../../catalogue/recipes/i/iced-tea.md)
 - [Indian Chai](../../catalogue/recipes/i/indian-chai.md)
+- [Butter Tea](../../catalogue/recipes/b/butter-tea.md)
 - [Basic Chai](../../catalogue/recipes/b/basic-chai.md)
 - [Russian Tea](../../catalogue/recipes/r/russian-tea.md)
-- [Supercharger Tea](../../catalogue/recipes/s/supercharger-tea.md)
-- [Yogi Tea](../../catalogue/recipes/y/yogi-tea.md)
-- [Masala Chai II](../../catalogue/recipes/m/masala-chai-ii.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

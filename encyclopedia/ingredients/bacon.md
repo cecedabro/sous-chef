@@ -8,7 +8,7 @@ Salt cured pork belly, back, or side, sometimes smoked. [Wikipedia](https://en.w
 
 ## What it weighs
 
-slice: about 28 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pork, cured, bacon, unprepared").
+slice: about 28 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pork, cured, bacon, unprepared"); slice cooked: about 8.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pork, cured, bacon, cooked, baked").
 
 ## Diet
 
@@ -31,24 +31,28 @@ slice: about 28 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 
 ## Goes with
 
-- **[potato](../ingredients/potato.md)**: 21 of our 100 recipes with bacon have it, 3.1 times as often as by chance
-- **[sausage](../ingredients/sausage.md)**: 3 of our 100 recipes with bacon have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[pearl onion](../ingredients/pearl-onion.md)**: 3 of our 100 recipes with bacon have it, 31.8 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 9 of our 100 recipes with bacon have it, 4.0 times as often as by chance
-- **[smoked sausage](../ingredients/smoked-sausage.md)**: 3 of our 100 recipes with bacon have it, 14.1 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 7 of our 100 recipes with bacon have it, 4.4 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 18 of our 100 recipes with bacon have it, 2.2 times as often as by chance
-- **[jalapeño](../ingredients/jalapeno.md)**: 5 of our 100 recipes with bacon have it, 5.7 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 8 of our 100 recipes with bacon have it, 3.6 times as often as by chance
-- **[cheddar](../ingredients/cheddar.md)**: 6 of our 100 recipes with bacon have it, 4.4 times as often as by chance
-- **[red wine](../ingredients/red-wine.md)**: 6 of our 100 recipes with bacon have it, 4.4 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 10 of our 100 recipes with bacon have it, 2.9 times as often as by chance
+- **[pearl onion](../ingredients/pearl-onion.md)**: 4 of our 108 recipes with bacon have it, 39.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[sausage](../ingredients/sausage.md)**: 4 of our 108 recipes with bacon have it, 12.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[potato](../ingredients/potato.md)**: 21 of our 108 recipes with bacon have it, 2.8 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 11 of our 108 recipes with bacon have it, 4.5 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 8 of our 108 recipes with bacon have it, 4.7 times as often as by chance
+- **[cheddar](../ingredients/cheddar.md)**: 7 of our 108 recipes with bacon have it, 4.7 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 7 of our 108 recipes with bacon have it, 4.7 times as often as by chance
+- **[molasses](../ingredients/molasses.md)**: 6 of our 108 recipes with bacon have it, 5.2 times as often as by chance
+- **[smoked sausage](../ingredients/smoked-sausage.md)**: 3 of our 108 recipes with bacon have it, 13.1 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 11 of our 108 recipes with bacon have it, 2.9 times as often as by chance
+- **[jalapeño](../ingredients/jalapeno.md)**: 5 of our 108 recipes with bacon have it, 5.3 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 8 of our 108 recipes with bacon have it, 3.3 times as often as by chance
 - **[chestnut mushroom](../ingredients/chestnut-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
-- **[chicken stock](../ingredients/chicken-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 3 of our own recipes
+- **[beef steak](../ingredients/beef-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[curly endive](../ingredients/curly-endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
-- **[bouquet garni](../ingredients/bouquet-garni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[baked beans](../ingredients/baked-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[bouquet garni](../ingredients/bouquet-garni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
+- **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[baked beans](../ingredients/baked-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[bratwurst](../ingredients/bratwurst.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Choosing and keeping
 
@@ -58,9 +62,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bacon), CC 
 
 ## Cuisines that use it most
 
+- [french](../cuisines/french.md): in 7 of 94 recipes
 - [dutch](../cuisines/dutch.md): in 3 of 50 recipes
-- [french](../cuisines/french.md): in 5 of 94 recipes
-- [american](../cuisines/american.md): in 17 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -106,7 +109,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/bacon](https://www.britannica.com/topic/bacon)
 
-## Recipes (100)
+## Recipes (108)
 
 - [Breakfast Burrito](../../catalogue/recipes/b/breakfast-burrito.md)
 - [Jersey Breakfast Dog](../../catalogue/recipes/j/jersey-breakfast-dog.md)

@@ -17,28 +17,29 @@ decilitre: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[nutmeg](../ingredients/nutmeg.md)**: 8 of our 25 recipes with orange zest have it, 7.9 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 11 of our 25 recipes with orange zest have it, 5.4 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 8 of our 25 recipes with orange zest have it, 7.8 times as often as by chance
 - **[allspice](../ingredients/allspice.md)**: 5 of our 25 recipes with orange zest have it, 17.0 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 10 of our 25 recipes with orange zest have it, 4.9 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 6 of our 25 recipes with orange zest have it, 7.8 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 25 recipes with orange zest have it, 5.5 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 25 recipes with orange zest have it, 5.4 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 7 of our 25 recipes with orange zest have it, 5.2 times as often as by chance
-- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 25 recipes with orange zest have it, 15.0 times as often as by chance
+- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 25 recipes with orange zest have it, 14.2 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 11 of our 25 recipes with orange zest have it, 2.3 times as often as by chance
-- **[shortening](../ingredients/shortening.md)**: 3 of our 25 recipes with orange zest have it, 8.3 times as often as by chance
+- **[shortening](../ingredients/shortening.md)**: 3 of our 25 recipes with orange zest have it, 8.4 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 25 recipes with orange zest have it, 6.6 times as often as by chance
 - **[lemon zest](../ingredients/lemon-zest.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
 - **[orange extract](../ingredients/orange-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[cranberry](../ingredients/cranberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[lime zest](../ingredients/lime-zest.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
+- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [orange zest](../ingredients/orange-zest.md): 6 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md) + [orange zest](../ingredients/orange-zest.md): 6 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [orange zest](../ingredients/orange-zest.md): 5 recipes
-- [allspice](../ingredients/allspice.md) + [cinnamon](../ingredients/cinnamon.md) + [orange zest](../ingredients/orange-zest.md): 4 recipes
+- [allspice](../ingredients/allspice.md) + [cinnamon](../ingredients/cinnamon.md) + [orange zest](../ingredients/orange-zest.md): 5 recipes
 - [cloves](../ingredients/cloves.md) + [nutmeg](../ingredients/nutmeg.md) + [orange zest](../ingredients/orange-zest.md): 4 recipes
 - [allspice](../ingredients/allspice.md) + [cloves](../ingredients/cloves.md) + [orange zest](../ingredients/orange-zest.md): 3 recipes
 - [allspice](../ingredients/allspice.md) + [nutmeg](../ingredients/nutmeg.md) + [orange zest](../ingredients/orange-zest.md): 3 recipes
@@ -86,8 +87,8 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 ## Recipes (25)
 
-- [Mulling Spice with Anise](../../catalogue/recipes/m/mulling-spice-with-anise.md)
 - [Basic Mulling Spice](../../catalogue/recipes/b/basic-mulling-spice.md)
+- [Mulling Spice with Anise](../../catalogue/recipes/m/mulling-spice-with-anise.md)
 - [Brown Sugar Mulling Spice Mix](../../catalogue/recipes/b/brown-sugar-mulling-spice-mix.md)
 - [Holiday Soda](../../catalogue/recipes/h/holiday-soda.md)
 - [Cherries Jubilee](../../catalogue/recipes/c/cherries-jubilee.md)

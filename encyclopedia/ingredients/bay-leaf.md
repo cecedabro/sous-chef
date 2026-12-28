@@ -21,13 +21,13 @@ decilitre crumbled: about 12.2 g ([USDA FoodData Central, SR Legacy 2018](../../
 - **[celery](../ingredients/celery.md)**: 40 of our 187 recipes with bay leaf have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[carrot](../ingredients/carrot.md)**: 50 of our 187 recipes with bay leaf have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[cloves](../ingredients/cloves.md)**: 29 of our 187 recipes with bay leaf have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[red wine](../ingredients/red-wine.md)**: 17 of our 187 recipes with bay leaf have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[red wine](../ingredients/red-wine.md)**: 17 of our 187 recipes with bay leaf have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[tomato paste](../ingredients/tomato-paste.md)**: 25 of our 187 recipes with bay leaf have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[parsley](../ingredients/parsley.md)**: 34 of our 187 recipes with bay leaf have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[beef stock](../ingredients/beef-stock.md)**: 11 of our 187 recipes with bay leaf have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[savory](../ingredients/savory.md)**: 6 of our 187 recipes with bay leaf have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[leek](../ingredients/leek.md)**: 16 of our 187 recipes with bay leaf have it, 5.4 times as often as by chance
-- **[celeriac](../ingredients/celeriac.md)**: 7 of our 187 recipes with bay leaf have it, 14.4 times as often as by chance
+- **[celeriac](../ingredients/celeriac.md)**: 7 of our 187 recipes with bay leaf have it, 14.5 times as often as by chance
 - **[pearl onion](../ingredients/pearl-onion.md)**: 3 of our 187 recipes with bay leaf have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[grana padano](../ingredients/grana-padano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
@@ -46,7 +46,7 @@ decilitre crumbled: about 12.2 g ([USDA FoodData Central, SR Legacy 2018](../../
 - [bay leaf](../ingredients/bay-leaf.md) + [celery](../ingredients/celery.md) + [thyme](../ingredients/thyme.md): 18 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [parsley](../ingredients/parsley.md) + [thyme](../ingredients/thyme.md): 17 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [parsley](../ingredients/parsley.md): 15 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md): 13 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md): 15 recipes
 
 ## In spice mixes and flavour bases
 
@@ -113,11 +113,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Beer-can Chicken](../../catalogue/recipes/b/beer-can-chicken.md)
 - [Adobo Chicken (Philippine)](../../catalogue/recipes/a/adobo-chicken-philippine.md)
 - [Central Texan Pinto Beans](../../catalogue/recipes/c/central-texan-pinto-beans.md)
-- [Hartshorne Sweet Sauce](../../catalogue/recipes/h/hartshorne-sweet-sauce.md)
 - [South Texan Pinto Beans](../../catalogue/recipes/s/south-texan-pinto-beans.md)
 - [Stewed Oysters I](../../catalogue/recipes/s/stewed-oysters-i.md)
 - [Cajun Red Beans and Rice](../../catalogue/recipes/c/cajun-red-beans-and-rice.md)
 - [Duck Confit](../../catalogue/recipes/d/duck-confit.md)
+- [Hartshorne Sweet Sauce](../../catalogue/recipes/h/hartshorne-sweet-sauce.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

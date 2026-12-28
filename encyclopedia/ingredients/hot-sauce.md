@@ -17,15 +17,15 @@ decilitre: about 95.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[chicken wing](../ingredients/chicken-wing.md)**: 8 of our 34 recipes with hot sauce have it, 52.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 6 of our 34 recipes with hot sauce have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[lime juice](../ingredients/lime-juice.md)**: 6 of our 34 recipes with hot sauce have it, 9.8 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 34 recipes with hot sauce have it, 5.8 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 4 of our 34 recipes with hot sauce have it, 8.3 times as often as by chance
-- **[peanut oil](../ingredients/peanut-oil.md)**: 3 of our 34 recipes with hot sauce have it, 10.4 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 4 of our 34 recipes with hot sauce have it, 6.2 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 34 recipes with hot sauce have it, 8.9 times as often as by chance
-- **[cornmeal](../ingredients/cornmeal.md)**: 3 of our 34 recipes with hot sauce have it, 7.2 times as often as by chance
+- **[chicken wing](../ingredients/chicken-wing.md)**: 8 of our 35 recipes with hot sauce have it, 51.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 6 of our 35 recipes with hot sauce have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[lime juice](../ingredients/lime-juice.md)**: 6 of our 35 recipes with hot sauce have it, 9.6 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 35 recipes with hot sauce have it, 5.6 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 4 of our 35 recipes with hot sauce have it, 7.8 times as often as by chance
+- **[peanut oil](../ingredients/peanut-oil.md)**: 3 of our 35 recipes with hot sauce have it, 10.1 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 4 of our 35 recipes with hot sauce have it, 5.9 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 35 recipes with hot sauce have it, 8.7 times as often as by chance
+- **[cornmeal](../ingredients/cornmeal.md)**: 3 of our 35 recipes with hot sauce have it, 6.9 times as often as by chance
 - **[remoulade](../ingredients/remoulade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## In threes
@@ -45,7 +45,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Hot_Sauce),
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 11 of 473 recipes
+- [american](../cuisines/american.md): in 12 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -81,7 +81,7 @@ Sauce, ready-to-serve, pepper, TABASCO (as-sold; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 174528. A nutrient that is not listed is not known.
 
-## Recipes (34)
+## Recipes (35)
 
 - [Apple BBQ Sauce](../../catalogue/recipes/a/apple-bbq-sauce.md)
 - [Chicken and Ricotta Paninis](../../catalogue/recipes/c/chicken-and-ricotta-paninis.md)

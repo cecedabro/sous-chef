@@ -24,8 +24,8 @@ Preserved, sweetened cherry. [Wikipedia](https://en.wikipedia.org/wiki/Maraschin
 - **[rum](../ingredients/rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[coconut rum](../ingredients/coconut-rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[ham](../ingredients/ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[lemon lime soda](../ingredients/lemon-lime-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[chocolate syrup](../ingredients/chocolate-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Choosing and keeping
 

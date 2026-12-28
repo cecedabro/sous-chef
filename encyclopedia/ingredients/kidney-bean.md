@@ -8,7 +8,7 @@ Variety of common bean with reddish seeds and kidney shape. [Wikipedia](https://
 
 ## What it weighs
 
-decilitre: about 77.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beans, kidney, red, mature seeds, raw").
+decilitre: about 77.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beans, kidney, red, mature seeds, raw"); can drained: about 266 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beans, kidney, red, mature seeds, canned, drained solids").
 
 ## Diet
 
@@ -21,10 +21,10 @@ decilitre: about 77.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[black bean](../ingredients/black-bean.md)**: 5 of our 20 recipes with kidney bean have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[black bean](../ingredients/black-bean.md)**: 5 of our 20 recipes with kidney bean have it, 42.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[chili powder](../ingredients/chili-powder.md)**: 5 of our 20 recipes with kidney bean have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[corn](../ingredients/corn.md)**: 5 of our 20 recipes with kidney bean have it, 20.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 20 recipes with kidney bean have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[corn](../ingredients/corn.md)**: 5 of our 20 recipes with kidney bean have it, 19.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[canned tomato](../ingredients/canned-tomato.md)**: 5 of our 20 recipes with kidney bean have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 20 recipes with kidney bean have it, 5.4 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 5 of our 20 recipes with kidney bean have it, 4.1 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 20 recipes with kidney bean have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
@@ -94,8 +94,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## Recipes (20)
 
 - [Azteca (Aztec-inspired Bean Soup)](../../catalogue/recipes/a/azteca-aztec-inspired-bean-soup.md)
-- [Boston Baked Beans](../../catalogue/recipes/b/boston-baked-beans.md)
 - [Three Bean Confetti Salad](../../catalogue/recipes/t/three-bean-confetti-salad.md)
+- [Boston Baked Beans](../../catalogue/recipes/b/boston-baked-beans.md)
 - [Bell Pepper Chili](../../catalogue/recipes/b/bell-pepper-chili.md)
 - [Indian Beans](../../catalogue/recipes/i/indian-beans.md)
 - [Habichuela con Dulce (Dominican Sweet Beans)](../../catalogue/recipes/h/habichuela-con-dulce-dominican-sweet-beans.md)

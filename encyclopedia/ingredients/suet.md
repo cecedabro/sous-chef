@@ -18,14 +18,14 @@ Raw, hard fat of cows or sheep, found around the loins and kidneys. [Wikipedia](
 
 ## Goes with
 
-- **[currant](../ingredients/currant.md)**: 4 of our 8 recipes with suet have it, 92.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[raisin](../ingredients/raisin.md)**: 4 of our 8 recipes with suet have it, 20.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[apple](../ingredients/apple.md)**: 4 of our 8 recipes with suet have it, 26.8 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 4 of our 8 recipes with suet have it, 12.3 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 8 recipes with suet have it, 18.1 times as often as by chance
-- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 8 recipes with suet have it, 17.9 times as often as by chance
+- **[currant](../ingredients/currant.md)**: 4 of our 8 recipes with suet have it, 92.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[raisin](../ingredients/raisin.md)**: 4 of our 8 recipes with suet have it, 19.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 8 recipes with suet have it, 15.3 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 4 of our 8 recipes with suet have it, 26.9 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 8 recipes with suet have it, 17.7 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 8 recipes with suet have it, 16.8 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 6 of our 8 recipes with suet have it, 3.9 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 4 of our 8 recipes with suet have it, 4.5 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 4 of our 8 recipes with suet have it, 4.4 times as often as by chance
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[mace](../ingredients/mace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes

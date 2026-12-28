@@ -17,18 +17,18 @@ clove: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 310 of our 851 recipes with garlic have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[tomato](../ingredients/tomato.md)**: 191 of our 851 recipes with garlic have it, 2.6 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 143 of our 851 recipes with garlic have it, 3.0 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 156 of our 851 recipes with garlic have it, 2.8 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 86 of our 851 recipes with garlic have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[parsley](../ingredients/parsley.md)**: 173 of our 851 recipes with garlic have it, 2.5 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 103 of our 851 recipes with garlic have it, 3.3 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 129 of our 851 recipes with garlic have it, 2.8 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 110 of our 851 recipes with garlic have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[thyme](../ingredients/thyme.md)**: 81 of our 851 recipes with garlic have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 73 of our 851 recipes with garlic have it, 3.2 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 57 of our 851 recipes with garlic have it, 3.2 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 312 of our 852 recipes with garlic have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[tomato](../ingredients/tomato.md)**: 193 of our 852 recipes with garlic have it, 2.6 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 156 of our 852 recipes with garlic have it, 2.8 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 143 of our 852 recipes with garlic have it, 3.0 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 86 of our 852 recipes with garlic have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[parsley](../ingredients/parsley.md)**: 175 of our 852 recipes with garlic have it, 2.5 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 104 of our 852 recipes with garlic have it, 3.3 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 129 of our 852 recipes with garlic have it, 2.8 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 111 of our 852 recipes with garlic have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[thyme](../ingredients/thyme.md)**: 82 of our 852 recipes with garlic have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 73 of our 852 recipes with garlic have it, 3.2 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 57 of our 852 recipes with garlic have it, 3.1 times as often as by chance
 
 ## In spice mixes and flavour bases
 
@@ -94,16 +94,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/garlic](https://www.britannica.com/plant/garlic) · [GBIF 2856681](https://www.gbif.org/species/2856681) · [NCBI taxonomy 4682](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4682) · [Plants For A Future Allium sativum](https://pfaf.org/user/Plant.aspx?LatinName=Allium%20sativum) · [World Flora Online wfo-0000757248](https://www.worldfloraonline.org/taxon/wfo-0000757248)
 
-## Recipes (851)
+## Recipes (852)
 
 - [Stoofschotel met wintergroenten](../../catalogue/recipes/nl/stoofschotel-met-wintergroenten.md)
-- [Balsamic Vinaigrette Salad Dressing](../../catalogue/recipes/b/balsamic-vinaigrette-salad-dressing.md)
 - [Confederate Cush](../../catalogue/recipes/c/confederate-cush.md)
 - [Garlic Bread](../../catalogue/recipes/g/garlic-bread.md)
-- [Guacamole Dip](../../catalogue/recipes/g/guacamole-dip.md)
 - [Romanian Grilled Sausages (Mititei)](../../catalogue/recipes/r/romanian-grilled-sausages-mititei.md)
 - [Rosemary Garlic Oil](../../catalogue/recipes/r/rosemary-garlic-oil.md)
 - [Salsa Fresca](../../catalogue/recipes/s/salsa-fresca.md)
+- [Spicy Garlic Oil](../../catalogue/recipes/s/spicy-garlic-oil.md)
+- [Balsamic Vinaigrette Salad Dressing](../../catalogue/recipes/b/balsamic-vinaigrette-salad-dressing.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

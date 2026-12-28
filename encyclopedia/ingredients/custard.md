@@ -66,8 +66,8 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 - [Trifle](../../catalogue/recipes/t/trifle.md)
 - [Bananenvla](../../catalogue/recipes/nl/bananenvla.md)
-- [Soft Boiled Meringues](../../catalogue/recipes/s/soft-boiled-meringues.md)
 - [Chocolate Orange Hot Cross Bun Trifle](../../catalogue/recipes/c/chocolate-orange-hot-cross-bun-trifle.md)
+- [Soft Boiled Meringues](../../catalogue/recipes/s/soft-boiled-meringues.md)
 - [Bløtkake (Norwegian Berries and Cream Cake)](../../catalogue/recipes/b/bltkake-norwegian-berries-and-cream-cake.md)
 - [Custard Creams](../../catalogue/recipes/c/custard-creams.md)
 - [Vlaflip](../../catalogue/recipes/nl/vlaflip.md)

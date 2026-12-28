@@ -21,13 +21,15 @@ decilitre: about 16.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
+- **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: 3 of our 6 recipes with egg noodle have it, 212.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[soy sauce](../ingredients/soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[tuna](../ingredients/tuna.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[beef steak](../ingredients/beef-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[cottage cheese](../ingredients/cottage-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 - **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -69,12 +71,13 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 That table has no number for these, so they come from another one: Fibre: Egg noodles dried ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Salt: Egg noodles dried ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
-## Recipes (5)
+## Recipes (6)
 
 - [Tuna Casserole](../../catalogue/recipes/t/tuna-casserole.md)
 - [Bami](../../catalogue/recipes/nl/bami.md)
 - [Quick and Easy Beef Stroganoff](../../catalogue/recipes/q/quick-and-easy-beef-stroganoff.md)
 - [Tuna Noodle Casserole](../../catalogue/recipes/t/tuna-noodle-casserole.md)
+- [20-Minute Beef Stroganoff](../../catalogue/recipes/2/20-minute-beef-stroganoff.md)
 - [Bami goreng](../../catalogue/recipes/nl/bami-goreng.md)
 
 ---

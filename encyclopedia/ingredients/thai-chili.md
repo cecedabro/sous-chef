@@ -17,9 +17,9 @@ decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Goes with
 
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 6 recipes with thai chili have it, 81.5 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 3 of our 6 recipes with thai chili have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 6 recipes with thai chili have it, 21.7 times as often as by chance
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 6 recipes with thai chili have it, 78.6 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 3 of our 6 recipes with thai chili have it, 11.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 6 recipes with thai chili have it, 21.6 times as often as by chance
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes

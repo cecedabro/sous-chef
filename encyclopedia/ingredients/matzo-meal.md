@@ -53,9 +53,10 @@ Crackers, matzo, plain (as-sold; the closest food in the table).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172740. A nutrient that is not listed is not known.
 
-## Recipes (2)
+## Recipes (3)
 
 - [Bouballe (Sweetened Matzo Meal Omelette)](../../catalogue/recipes/b/bouballe-sweetened-matzo-meal-omelette.md)
+- [Passover Carrot Almond Cake](../../catalogue/recipes/p/passover-carrot-almond-cake.md)
 - [Sweet Charoset](../../catalogue/recipes/s/sweet-charoset.md)
 
 ---

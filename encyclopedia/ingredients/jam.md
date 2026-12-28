@@ -25,12 +25,12 @@ decilitre: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[cornbread](../ingredients/cornbread.md)**: 4 of our 26 recipes with jam have it, 65.2 times as often as by chance
-- **[dried apple](../ingredients/dried-apple.md)**: 4 of our 26 recipes with jam have it, 65.2 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: 4 of our 26 recipes with jam have it, 65.3 times as often as by chance
+- **[dried apple](../ingredients/dried-apple.md)**: 4 of our 26 recipes with jam have it, 65.3 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 7 of our 26 recipes with jam have it, 8.7 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 13 of our 26 recipes with jam have it, 2.6 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 26 recipes with jam have it, 8.7 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 3 of our 26 recipes with jam have it, 8.4 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 26 recipes with jam have it, 8.8 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 3 of our 26 recipes with jam have it, 7.9 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 11 of our 26 recipes with jam have it, 2.2 times as often as by chance
 - **[waffle](../ingredients/waffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes

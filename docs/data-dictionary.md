@@ -10,7 +10,7 @@ sqlite3 data/knowledge.db "SELECT what, says, source_id, url FROM claim WHERE in
 
 ## source
 
-33 rows. Columns: `id`, `name`, `makers`, `url`, `licence`, `kind`, `gives`, `limits`, `retrieved`, `version`.
+34 rows. Columns: `id`, `name`, `makers`, `url`, `licence`, `kind`, `gives`, `limits`, `retrieved`, `version`.
 
 ## ingredient
 
@@ -66,13 +66,13 @@ No row here means UNKNOWN, not safe. Only ingredient.status = 'checked' makes "n
 
 More than one row for a line means "or": butter OR margarine.
 
-38,009 rows. Columns: `recipe_id`, `pos`, `ingredient_id`.
+38,011 rows. Columns: `recipe_id`, `pos`, `ingredient_id`.
 
 ## pairing
 
 What goes together, with the evidence kept apart per source.
 
-38,003 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`, `record`.
+38,699 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`, `record`.
 
 ## recipe_method
 
@@ -100,15 +100,25 @@ The pans, trays and dishes of a size or kind that not every dish needs, see engi
 
 ## recipe_serving
 
-What is in one serving, counted before cooking by engine/portion.py. One row for every recipe; `why` says why there are no numbers, NULL = there are.
+What is in one serving, counted by engine/portion.py from the raw food, times what is left after cooking where a table says it. One row for every recipe; `why` says why there are no numbers, NULL = there are.
 
-4,267 rows. Columns: `recipe_id`, `servings`, `why`, `lines`, `left_out`.
+4,267 rows. Columns: `recipe_id`, `servings`, `pieces`, `piece`, `why`, `lines`, `left_out`.
+
+## cooking_kind
+
+What is left of a nutrient after cooking (data/fill/cooking.csv), and which ingredient is which kind of food there (knowledge/cooking.yaml). No row: NOT KNOWN, then it is counted raw.
+
+710 rows. Columns: `ingredient_id`, `kind`.
+
+## cooking_left
+
+3,511 rows. Columns: `kind`, `method`, `liquid`, `nutrient`, `share`, `source_id`, `line`.
 
 ## recipe_nutrition
 
 The numbers of the recipes that have them.
 
-41,040 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
+117,504 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
 
 ## taste_food
 
@@ -160,7 +170,7 @@ An empty place in a profile, filled with the number of the same food in another 
 
 What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
 
-1,050 rows. Columns: `ingredient_id`, `unit`, `grams`, `code`.
+1,081 rows. Columns: `ingredient_id`, `unit`, `grams`, `code`.
 
 ## edible
 
@@ -200,11 +210,11 @@ Vegan or vegetarian, by the source. No row = unknown.
 
 Spice mixtures, marinades and flavour bases. A share only when the source gives amounts we can compare; otherwise the source only names the ingredient.
 
-143 rows. Columns: `id`, `title`, `kind`, `file`, `source_id`.
+144 rows. Columns: `id`, `title`, `kind`, `file`, `source_id`.
 
 ## mix_ingredient
 
-1,098 rows. Columns: `mix_id`, `ingredient_id`, `share`.
+1,103 rows. Columns: `mix_id`, `ingredient_id`, `share`.
 
 ## footprint_food
 
@@ -238,9 +248,9 @@ The same thing in other databases, by way of Wikidata: species, plant registers,
 
 LINEAGE. Every single thing we claim about an ingredient, with who says it and where to look it up. Where one number comes from: SELECT * FROM number_claim WHERE ingredient_id = 'leek' AND nutrient = 'vitamin-c'. In the file of the source, look for `record` without the letters in front.
 
-176,736 rows. Columns: `ingredient_id`, `state`, `nutrient`, `amount`, `unit`, `note`, `source_id`, `record`, `food`, `url`, `folder`, `match`, `how`.
+176,732 rows. Columns: `ingredient_id`, `state`, `nutrient`, `amount`, `unit`, `note`, `source_id`, `record`, `food`, `url`, `folder`, `match`, `how`.
 
 ## claim
 
-14,707 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
+14,738 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
 

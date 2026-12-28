@@ -18,8 +18,9 @@ Salt-cured pork, usually prepared from pork belly, or, more rarely, fatback.. [W
 
 ## Goes with
 
-- **[clam](../ingredients/clam.md)**: 3 of our 5 recipes with salt pork have it, 363.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[potato](../ingredients/potato.md)**: 3 of our 5 recipes with salt pork have it, 8.9 times as often as by chance
+- **[clam](../ingredients/clam.md)**: 3 of our 6 recipes with salt pork have it, 265.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 6 recipes with salt pork have it, 11.4 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 3 of our 6 recipes with salt pork have it, 7.2 times as often as by chance
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[turnip greens](../ingredients/turnip-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[white bean](../ingredients/white-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -71,13 +72,14 @@ Pork, cured, salt pork, raw (raw; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168287. A nutrient that is not listed is not known.
 
-## Recipes (5)
+## Recipes (6)
 
 - [Hopping John with Pinto or Great Northern Beans](../../catalogue/recipes/h/hopping-john-with-pinto-or-great-northern-beans.md)
 - [Southern Clam Chowder](../../catalogue/recipes/s/southern-clam-chowder.md)
 - [New England Clam Chowder](../../catalogue/recipes/n/new-england-clam-chowder.md)
 - [Manhattan Clam Chowder II](../../catalogue/recipes/m/manhattan-clam-chowder-ii.md)
 - [Cachupa (Cape Verdean Corn Stew)](../../catalogue/recipes/c/cachupa-cape-verdean-corn-stew.md)
+- [Coq au Vin II](../../catalogue/recipes/c/coq-au-vin-ii.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

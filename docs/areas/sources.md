@@ -15,6 +15,9 @@ You decide what is true, and you can prove it. Every fact in the app leads back 
 | Which food in a table is our ingredient | `data/links/*.csv`; what must never be linked: `never.csv`, `never-values.csv` |
 | Which other table fills an empty number | [fill.py](../../data/fill/fill.py) has the rules, `fill.csv` is what comes out |
 | What a cup, a piece or a slice weighs | [weights.py](../../data/fill/weights.py) has the choices, `weights.csv` is what comes out |
+| A normal portion per kind of dish and per kind of food | [portions.yaml](../../knowledge/portions.yaml). [portions.py](../../data/fill/portions.py) tests it on our own recipes |
+| For how many people or pieces, where the app cannot read it | [servings.py](../../data/fill/servings.py) has the rules and what was read by hand, `servings.csv` is what comes out |
+| What stays after cooking | [cooking.yaml](../../knowledge/cooking.yaml) has the kinds of food and the choices, [cooking.py](../../data/fill/cooking.py) takes the numbers out of the tables, `cooking.csv` and `cooking-weight.csv` are what comes out |
 | A new dataset | [data/README.md](../../data/README.md). The original file is never edited |
 | Recipes and articles | `catalogue/`, made by scripts: fix the script (engine), not the text |
 
@@ -32,7 +35,7 @@ You decide what is true, and you can prove it. Every fact in the app leads back 
 | What | Why |
 |---|---|
 | Allergens after the first 300 ingredients, and a person who looks at the first 300 | They are checked by AI in the sources |
-| Weights from Portie-online (RIVM), the Dutch list of what a slice or a piece weighs | Cédric has to accept its conditions first. Now 60 of our 101 new weights come from America |
+| Weights and portions from Portie-online (RIVM), the Dutch list of what a slice, a piece or a portion weighs | Cédric has to look at its conditions first: only unchanged, with the name and the version. Now our portions are Norwegian. Now 60 of our 101 new weights come from America |
 | Seasons: only 25 ingredients have one | Needs a better source |
 | How long food keeps: no official Dutch table found yet | The kitchen could then propose dates |
 
@@ -50,3 +53,5 @@ You decide what is true, and you can prove it. Every fact in the app leads back 
 | S8 | 2026-12-27 | Over 100% is called "more than a whole day", not better. Above the upper limit there is a calm warning, for seven nutrients; for vitamin A only retinol counts | Proposed. Words and the list: `dish_filter` in weekly-goals.yaml |
 | S9 | 2026-12-27 | An allergen stands on one of three lists: contains, check the label, or not on the EU list. An official source may add a warning; it never takes one of our own away | Proposed. A warning too many costs a look at the label, one too few can hurt someone |
 | S10 | 2026-12-27 | An empty place in a nutrition profile may be filled from another table: the same food, Europe first, never over a number that is there, and the page says which table. This changes 53 and 62 in decisions.md, "never mixed" | Proposed. Without it 219 of 694 dishes have all eleven nutrients of the filter, with it 609. Tables measure in slightly other ways, so a filled number is a bit less exact |
+| S11 | 2026-12-28 | A recipe that does not say for how many people it is: show the whole dish, and **one normal portion** ("a bowl of soup, 350 g"). Not "estimate: 4 people": tested on our recipes that do say it, such a guess is more than 1.5 times wrong in 40 to 45 of 100 soups and main dishes, and more often for desserts and sauces | Proposed |
+| S12 | 2026-12-28 | Cooking counts roughly, with average factors: Sweden for six vitamins in fried, baked and grilled food, America for minerals and for everything cooked in water. No factor = counted raw, and the page says so. The more complete German table (Bognár, 2002) is not used: its licence allows only scientific and own use | Proposed. He asked for the rough count, the lineage and the disclaimer himself; the choice of tables is ours |

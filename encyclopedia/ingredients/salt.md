@@ -17,29 +17,32 @@ decilitre: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 484 of our 2348 recipes with salt have it, 1.4 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 203 of our 2348 recipes with salt have it, 1.6 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 586 of our 2348 recipes with salt have it, 1.3 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 228 of our 2348 recipes with salt have it, 1.5 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 188 of our 2348 recipes with salt have it, 1.5 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 527 of our 2348 recipes with salt have it, 1.2 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 266 of our 2348 recipes with salt have it, 1.4 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 126 of our 2348 recipes with salt have it, 1.6 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 190 of our 2348 recipes with salt have it, 1.4 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 272 of our 2348 recipes with salt have it, 1.3 times as often as by chance
-- **[dry yeast](../ingredients/dry-yeast.md)**: 70 of our 2348 recipes with salt have it, 1.7 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 67 of our 2348 recipes with salt have it, 1.7 times as often as by chance
-- **[oyster](../ingredients/oyster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 5 of our own recipes
+- **[olive oil](../ingredients/olive-oil.md)**: 484 of our 2353 recipes with salt have it, 1.4 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 204 of our 2353 recipes with salt have it, 1.6 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 590 of our 2353 recipes with salt have it, 1.3 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 228 of our 2353 recipes with salt have it, 1.5 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 189 of our 2353 recipes with salt have it, 1.5 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 269 of our 2353 recipes with salt have it, 1.4 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 532 of our 2353 recipes with salt have it, 1.2 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 126 of our 2353 recipes with salt have it, 1.5 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 190 of our 2353 recipes with salt have it, 1.4 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 276 of our 2353 recipes with salt have it, 1.3 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 67 of our 2353 recipes with salt have it, 1.7 times as often as by chance
+- **[dry yeast](../ingredients/dry-yeast.md)**: 70 of our 2353 recipes with salt have it, 1.7 times as often as by chance
+- **[oyster](../ingredients/oyster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 7 of our own recipes
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 146 of our own recipes
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 24 of our own recipes
 - **[agave syrup](../ingredients/agave-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[coconut flour](../ingredients/coconut-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[egg](../ingredients/egg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 528 of our own recipes
+- **[egg](../ingredients/egg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 530 of our own recipes
 - **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 5 of our own recipes
-- **[semolina](../ingredients/semolina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 17 of our own recipes
+- **[egg white powder](../ingredients/egg-white-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[waffle](../ingredients/waffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In spice mixes and flavour bases
 
-[Adobo](../mixes/w-adobo.md), [Balsamic Marinade](../mixes/b-balsamic-marinade.md), [Barbecue Chicken Rub](../mixes/b-barbecue-chicken-rub.md), [Barbecue Rub](../mixes/b-barbecue-rub.md), [Berbere](../mixes/nl-berbere.md), [Buknu](../mixes/w-buknu.md), [Chaat masala](../mixes/w-chaat-masala.md), [Chermoula](../mixes/w-chermoula.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Chile Lime Marinade](../mixes/c-chile-lime-marinade.md), [Chili Mix](../mixes/c-chili-mix.md), [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md), [Chop Rub](../mixes/c-chop-rub.md), [Country Roast Chicken Seasoning](../mixes/c-country-roast-chicken-seasoning.md), [Doubanjiang](../mixes/w-doubanjiang.md), [Dry Rub](../mixes/d-dry-rub.md), [Duqqa](../mixes/w-duqqa.md), [Firecracker Marinade](../mixes/f-firecracker-marinade.md), [Firecracker Rub](../mixes/f-firecracker-rub.md), [Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md), [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md), [Garlic salt](../mixes/w-garlic-salt.md), [Gochujang](../mixes/w-gochujang.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Honey Apple Marinade](../mixes/h-honey-apple-marinade.md), [Honey Bourbon Marinade](../mixes/h-honey-bourbon-marinade.md), [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md), [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md), [Lunumiris](../mixes/w-lunumiris.md), [Merkén](../mixes/w-merken.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mexican Tequila Marinade](../mixes/m-mexican-tequila-marinade.md), [Mitmita](../mixes/w-mitmita.md), [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md), [Montreal steak seasoning](../mixes/w-montreal-steak-seasoning.md), [Nam phrik](../mixes/w-nam-phrik.md)
+[Adobo](../mixes/w-adobo.md), [Balsamic Marinade](../mixes/b-balsamic-marinade.md), [Barbecue Chicken Rub](../mixes/b-barbecue-chicken-rub.md), [Barbecue Rub](../mixes/b-barbecue-rub.md), [Berbere](../mixes/nl-berbere.md), [Buknu](../mixes/w-buknu.md), [Chaat masala](../mixes/w-chaat-masala.md), [Chermoula](../mixes/w-chermoula.md), [Chicken Marinade](../mixes/c-chicken-marinade.md), [Chile Lime Marinade](../mixes/c-chile-lime-marinade.md), [Chili Mix](../mixes/c-chili-mix.md), [Chipotle BBQ Rub](../mixes/c-chipotle-bbq-rub.md), [Chop Rub](../mixes/c-chop-rub.md), [Country Roast Chicken Seasoning](../mixes/c-country-roast-chicken-seasoning.md), [Doubanjiang](../mixes/w-doubanjiang.md), [Dry Rub](../mixes/d-dry-rub.md), [Duqqa](../mixes/w-duqqa.md), [Firecracker Marinade](../mixes/f-firecracker-marinade.md), [Firecracker Rub](../mixes/f-firecracker-rub.md), [Fry Seasoning for Chicken](../mixes/f-fry-seasoning-for-chicken.md), [Garlic Lemon Marinade](../mixes/g-garlic-lemon-marinade.md), [Garlic Salt](../mixes/g-garlic-salt.md), [Garlic salt](../mixes/w-garlic-salt.md), [Gochujang](../mixes/w-gochujang.md), [Grill Seasoning](../mixes/g-grill-seasoning.md), [Hickory BBQ Rub](../mixes/h-hickory-bbq-rub.md), [Honey Apple Marinade](../mixes/h-honey-apple-marinade.md), [Honey Bourbon Marinade](../mixes/h-honey-bourbon-marinade.md), [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md), [Italian Garlic and Herb Marinade](../mixes/i-italian-garlic-and-herb-marinade.md), [Jamaican Jerk Spice I](../mixes/j-jamaican-jerk-spice-i.md), [Jamaican Jerk Spice II](../mixes/j-jamaican-jerk-spice-ii.md), [Lawry's Seasoned Salt](../mixes/w-lawry-s-seasoned-salt.md), [Lunumiris](../mixes/w-lunumiris.md), [Merkén](../mixes/w-merken.md), [Mexican Seasoning](../mixes/m-mexican-seasoning.md), [Mexican Tequila Marinade](../mixes/m-mexican-tequila-marinade.md), [Mitmita](../mixes/w-mitmita.md), [Montreal Steak Seasoning](../mixes/m-montreal-steak-seasoning.md), [Montreal steak seasoning](../mixes/w-montreal-steak-seasoning.md)
 
 ## Cuisines that use it most
 
@@ -90,7 +93,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica science/salt](https://www.britannica.com/science/salt)
 
-## Recipes (2348)
+## Recipes (2353)
 
 - [Eastern North Carolina Barbecued Pig](../../catalogue/recipes/e/eastern-north-carolina-barbecued-pig.md)
 - [Homemade Tomato Paste](../../catalogue/recipes/h/homemade-tomato-paste.md)

@@ -381,15 +381,35 @@ One model: a filter is a field in `Wish` and a method with `@filter` above it, t
 
 `engine/portion.py` counts it, `python3 -m pipeline build` does that once for every recipe and keeps it in `recipe_serving` and `recipe_nutrition`. The goal of a day is EFSA's, from `knowledge/weekly-goals.yaml`, by your sex and age; what we do not know of you gives the highest amount.
 
-- **When there are no numbers:** the recipe does not say for how many people (2,641), a heavy food has no weight, fewer than half of the lines have one, or one serving would have more than 2,500 kcal. The reason is kept.
+- **The whole dish:** a recipe that does not say for how many people it is gets the numbers of the whole dish, in `Counted.whole`. `Counted.amounts` stays empty, so nothing can show them as one serving or next to a day. `pieces` and `piece` say "12 muffins" when `data/fill/servings.csv` knows it. We never guess for how many people.
+- **When there are no numbers:** a heavy food has no weight, fewer than half of the foods that matter have one (salt, nutmeg and water do not matter), what we can weigh is under 50 kcal, or it is more than 2,500 kcal in one serving or 20,000 in one dish. The reason is kept.
+- **Beside the dish:** rice "to serve", something optional, flour for the board. Without an amount they do not stop the numbers, but they are named as missing. A line without a weight can be 25 g when it is a spoon or a garnish, and 150 g when it is not ("3 avocados").
+- **Who gives how much:** `filters.breakdown(recipe, nutrient)`. The parts add up to the total; a test does that for every recipe.
 - **When a number is not complete:** the foods without a number are named, and the real amount is "at least" this. So 20 g of protein with the egg missing is a sure yes for "at least 20", and unknown for "at most 30".
-- **What it leaves out:** cooking. The amounts are of the food before it goes into the pan. Mussels in the shell count for 32%, the British "edible proportion"; "100 g mussels" does not say if the shells are on, so it is not known.
+- **Cooking:** `engine/heat.py` reads per food how it is cooked, from the steps, by fixed rules: "fry the onion, add the carrots, simmer" = both simmered. The amount of the raw food is then multiplied by the share that is left, from `data/fill/cooking.csv`.
+    - Water thrown away is not the same as a soup. "Thrown away" only when the recipe says so, or for pasta boiled by itself.
+    - Cooked twice counts once: the way with the water thrown away, else the last way.
+    - Never twice: a number that was measured in cooked or tinned food stays as it is. So does food that goes in cooked.
+    - No way found, no number in the table: counted raw, and `Gives.why` says so. Protein, fat, carbohydrate, fibre and vitamin D are never changed, because the tables say nothing about them.
+    - Wine and beer keep all their alcohol here: that is too high, and not solved yet.
+    - It is rough. Claude read about 140 foods in 40 recipes next to their steps: about 1 in 8 was wrong before the last repairs, and about 1 in 4 not found. Nobody else checked it.
+- **What it leaves out:** the bones and shells. Mussels in the shell count for 32%, the British "edible proportion"; "100 g mussels" does not say if the shells are on, so it is not known.
 
 ### For the recipe page
 
 - **Bars:** `goals.shares`, one serving next to a day and a week of seven days.
 - **Make it yourself:** `engine/homemade.py`. 163 ingredients have 261 recipes; about 1,780 recipes use one of those. 184 have the same name, 77 nearly. By name alone, so a few pairs that are something else are listed by hand in that file. There is no recipe for butter.
 - **Pans and trays that matter:** the words are in `engine/vessels.yaml`, read in the same way as the tools. 1,390 recipes name one.
+
+### Search in the ingredients
+
+`app/logic/foods.py`: "the most iron per 100 g". The filters are at least and at most of any nutrient, group, season, at home, diet, allergies, and numbers known or not. They answer yes, no or not known, as with the dishes, and what is not known is counted.
+
+- **Raw or cooked:** the numbers are of the food as you buy it, or only of cooked food with `state='cooked'`. Every hit says its state and the name of the food in the table.
+- **Per 100 g or per normal portion:** the portions come from `knowledge/portions.yaml`. No portion known = not known, never a guess.
+- **Dried herbs** are at the top for iron, with the sentence "you eat little of it: a teaspoon, dried is 1 g".
+- **Borrowed numbers** do not count here: a red onion with the numbers of an onion has none of its own.
+- **Season:** we know it for 25 ingredients only. The others are "not known", not "out of season".
 
 ### Map
 

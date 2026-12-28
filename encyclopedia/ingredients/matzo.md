@@ -6,6 +6,10 @@
 
 Unleavened flatbread in Jewish cuisine; an element of the Passover festival. [Wikipedia](https://en.wikipedia.org/wiki/Matzah) · [Nederlands](https://nl.wikipedia.org/wiki/Matse) · [Wikidata Q211361](https://www.wikidata.org/wiki/Q211361)
 
+## What it weighs
+
+piece: about 28 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Crackers, matzo, plain").
+
 ## Diet
 
 - vegan: maybe (our own allergen list and food groups, not checked by a person)

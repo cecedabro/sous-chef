@@ -25,20 +25,20 @@ decilitre: about 57.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 18 of our 33 recipes with mixed nuts have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[baking soda](../ingredients/baking-soda.md)**: 7 of our 33 recipes with mixed nuts have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[baking powder](../ingredients/baking-powder.md)**: 12 of our 33 recipes with mixed nuts have it, 6.8 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 33 recipes with mixed nuts have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 33 recipes with mixed nuts have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[cinnamon](../ingredients/cinnamon.md)**: 13 of our 33 recipes with mixed nuts have it, 4.8 times as often as by chance
-- **[cocoa mass](../ingredients/cocoa-mass.md)**: 3 of our 33 recipes with mixed nuts have it, 48.2 times as often as by chance
+- **[cocoa mass](../ingredients/cocoa-mass.md)**: 3 of our 33 recipes with mixed nuts have it, 42.9 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 17 of our 33 recipes with mixed nuts have it, 2.7 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 17 of our 33 recipes with mixed nuts have it, 2.6 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 33 recipes with mixed nuts have it, 5.9 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 5 of our 33 recipes with mixed nuts have it, 6.1 times as often as by chance
-- **[yeast](../ingredients/yeast.md)**: 3 of our 33 recipes with mixed nuts have it, 7.4 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 5 of our 33 recipes with mixed nuts have it, 5.8 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 3 of our 33 recipes with mixed nuts have it, 7.0 times as often as by chance
 - **[pretzel](../ingredients/pretzel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[mixed fruit](../ingredients/mixed-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[popcorn](../ingredients/popcorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[date](../ingredients/date.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
-- **[coconut](../ingredients/coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[coconut](../ingredients/coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[white chocolate](../ingredients/white-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
@@ -102,8 +102,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Chocolate and Banana Bread](../../catalogue/recipes/c/chocolate-and-banana-bread.md)
 - [Asida bil Zibda (Libyan Semolina Pudding)](../../catalogue/recipes/a/asida-bil-zibda-libyan-semolina-pudding.md)
 - [Choco-Nutty Pie](../../catalogue/recipes/c/choco-nutty-pie.md)
-- [Chocolate Balls](../../catalogue/recipes/c/chocolate-balls.md)
 - [Chocolate Chip Coffee Cake](../../catalogue/recipes/c/chocolate-chip-coffee-cake.md)
+- [Egyptian Sweet Rice Pudding (Roz Bil Laban)](../../catalogue/recipes/e/egyptian-sweet-rice-pudding-roz-bil-laban.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

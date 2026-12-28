@@ -17,6 +17,13 @@ Order of molluscs. Latin: *Octopoda*. [Wikipedia](https://en.wikipedia.org/wiki/
 - allergen: contains mollusc
 - Octopus: cooked through ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/vis.aspx))
 
+## Goes with
+
+- **[bonito flakes](../ingredients/bonito-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[pickled ginger](../ingredients/pickled-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
 ## Nutrition per 100 g
 
 Octopus, common, raw (raw; same food).
@@ -55,6 +62,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 ## The same in other databases
 
 [Britannica animal/octopus-mollusk](https://www.britannica.com/animal/octopus-mollusk) · [GBIF 459](https://www.gbif.org/species/459) · [NCBI taxonomy 6638](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6638)
+
+## Recipes (1)
+
+- [Bouillabaisse](../../catalogue/recipes/b/bouillabaisse.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -23,7 +23,7 @@ decilitre: about 12.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 13 recipes with croutons have it, 11.8 times as often as by chance
 - **[cream](../ingredients/cream.md)**: 3 of our 13 recipes with croutons have it, 11.5 times as often as by chance
-- **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 13 recipes with croutons have it, 10.5 times as often as by chance
+- **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 13 recipes with croutons have it, 10.4 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 13 recipes with croutons have it, 5.7 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with croutons have it, 3.1 times as often as by chance
 - **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes

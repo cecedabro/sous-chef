@@ -21,18 +21,18 @@ decilitre chopped: about 42.7 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 78 of our 148 recipes with celery have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[carrot](../ingredients/carrot.md)**: 78 of our 148 recipes with celery have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[bay leaf](../ingredients/bay-leaf.md)**: 40 of our 148 recipes with celery have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[thyme](../ingredients/thyme.md)**: 28 of our 148 recipes with celery have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[parsley](../ingredients/parsley.md)**: 33 of our 148 recipes with celery have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[leek](../ingredients/leek.md)**: 18 of our 148 recipes with celery have it, 7.7 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 22 of our 148 recipes with celery have it, 4.4 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 17 of our 148 recipes with celery have it, 4.9 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 17 of our 148 recipes with celery have it, 4.8 times as often as by chance
 - **[beef stock](../ingredients/beef-stock.md)**: 13 of our 148 recipes with celery have it, 6.4 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 19 of our 148 recipes with celery have it, 4.0 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 19 of our 148 recipes with celery have it, 3.9 times as often as by chance
 - **[pea](../ingredients/pea.md)**: 11 of our 148 recipes with celery have it, 5.6 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 27 of our 148 recipes with celery have it, 2.6 times as often as by chance
 - **[bell pepper](../ingredients/bell-pepper.md)**: 13 of our 148 recipes with celery have it, 4.2 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 25 of our 148 recipes with celery have it, 2.5 times as often as by chance
 - **[celeriac](../ingredients/celeriac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[turkey stock](../ingredients/turkey-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -45,7 +45,7 @@ decilitre chopped: about 42.7 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 - [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md): 27 recipes
 - [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [parsley](../ingredients/parsley.md): 25 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [potato](../ingredients/potato.md): 20 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [potato](../ingredients/potato.md): 22 recipes
 - [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [thyme](../ingredients/thyme.md): 19 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [celery](../ingredients/celery.md) + [thyme](../ingredients/thyme.md): 18 recipes
 - [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [tomato](../ingredients/tomato.md): 17 recipes

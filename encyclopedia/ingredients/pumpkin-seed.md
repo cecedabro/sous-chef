@@ -64,8 +64,8 @@ That table has no number for these, so they come from another one: Selenium: Pum
 
 ## Recipes (2)
 
-- [Müsli](../../catalogue/recipes/m/musli.md)
 - [Pumpkin Bread II](../../catalogue/recipes/p/pumpkin-bread-ii.md)
+- [Müsli](../../catalogue/recipes/m/musli.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

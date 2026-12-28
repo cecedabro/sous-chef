@@ -8,7 +8,7 @@ Confection composed of relatively large sugar crystals. [Wikipedia](https://en.w
 
 ## What it weighs
 
-decilitre: about 85.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sugars, granulated").
+decilitre: about 85.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Sugars, granulated"); cube: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sugar, white, caster sugar, cube sugar").
 
 ## Diet
 

@@ -115,17 +115,26 @@ CREATE TABLE recipe_vessel (
   sentence TEXT NOT NULL,                   -- the words of the recipe
   PRIMARY KEY (recipe_id, vessel), CHECK ((need = 'one of') = (one_of IS NOT NULL)));
 
--- What is in one serving, counted before cooking by engine/portion.py. One row for every recipe; `why` says why there are no numbers, NULL = there are.
+-- What is in one serving, counted by engine/portion.py from the raw food, times what is left after cooking where a table says it. One row for every recipe; `why` says why there are no numbers, NULL = there are.
 CREATE TABLE recipe_serving (
   recipe_id TEXT PRIMARY KEY REFERENCES recipe(id),
   servings INTEGER CHECK (servings > 0),    -- NULL: the recipe does not say for how many people it is
+  pieces INTEGER CHECK (pieces > 0), piece TEXT,          -- "makes 12 muffins" (data/fill/servings.csv). NULL: it does not say that either
   why TEXT, lines INTEGER NOT NULL,
   left_out TEXT NOT NULL,                   -- JSON: the lines that are not in the numbers
   CHECK (why IS NOT NULL OR servings IS NOT NULL));
+-- What is left of a nutrient after cooking (data/fill/cooking.csv), and which ingredient is which kind of food there (knowledge/cooking.yaml). No row: NOT KNOWN, then it is counted raw.
+CREATE TABLE cooking_kind (ingredient_id TEXT PRIMARY KEY REFERENCES ingredient(id), kind TEXT NOT NULL);
+CREATE TABLE cooking_left (
+  kind TEXT NOT NULL, method TEXT NOT NULL,             -- boil, simmer, steam, fry, bake, grill. For the kind alcohol: how long, "30 min"
+  liquid TEXT NOT NULL CHECK (liquid IN ('away','kept','')),       -- the water: thrown away, eaten too, or '' = the table makes no difference
+  nutrient TEXT NOT NULL REFERENCES nutrient(id), share REAL NOT NULL CHECK (share > 0 AND share <= 1),
+  source_id TEXT NOT NULL REFERENCES source(id), line TEXT NOT NULL,      -- line: the one in that table
+  PRIMARY KEY (kind, method, liquid, nutrient));
 -- The numbers of the recipes that have them.
 CREATE TABLE recipe_nutrition (
   recipe_id TEXT NOT NULL REFERENCES recipe_serving(recipe_id), nutrient TEXT NOT NULL REFERENCES nutrient(id),
-  amount REAL,                              -- in one serving. NULL: of none of its foods. Never zero because we do not know
+  amount REAL,                              -- in one serving, or in the WHOLE dish when recipe_serving.servings is NULL. NULL: of none of its foods. Never zero because we do not know
   missing TEXT NOT NULL,                    -- JSON: the foods without a number. Not empty = the real amount is this or MORE
   PRIMARY KEY (recipe_id, nutrient));
 

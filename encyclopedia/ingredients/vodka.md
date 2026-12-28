@@ -21,7 +21,7 @@ decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 
 ## Goes with
 
-- **[ice](../ingredients/ice.md)**: 5 of our 15 recipes with vodka have it, 26.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[ice](../ingredients/ice.md)**: 5 of our 15 recipes with vodka have it, 26.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[lime juice](../ingredients/lime-juice.md)**: 4 of our 15 recipes with vodka have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[crème de menthe](../ingredients/creme-de-menthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[cranberry juice](../ingredients/cranberry-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes

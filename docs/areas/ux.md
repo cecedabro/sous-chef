@@ -12,7 +12,7 @@ You decide how the app looks and feels. Cédric decides about you: **show him a 
 | Which elements a page has, and in which order | `app/templates/<page>.html` |
 | The filter on Cook: its address, words and lists | [filter.py](../../app/pages/filter.py) and [filter.html](../../app/templates/filter.html). What fits is decided in `app/logic/filters.py` |
 | What a page gets to show | `app/pages/<page>.py`. It asks `app/logic/` and does not calculate itself |
-| Timers, suggestions, ticking steps | [app.js](../../app/static/app.js) |
+| Timers, suggestions, ticking steps, going from page to page | [app.js](../../app/static/app.js) |
 
 **All elements together: `/elements`** in the app, made by [elements.html](../../app/templates/elements.html). It uses the real macros and the real stylesheet, so it follows by itself.
 A new element must be added there. [test_elements.py](../../tests/test_elements.py) fails when one is missing, when a page has a style of its own, or when a colour stands outside part 1.
@@ -35,12 +35,24 @@ The one place for what this chat still has to do. Numbers in brackets are the po
 | 1 | **The filter** (6, 8): one good-looking, smooth way to filter, on Cook and in the kitchen | Built like round 11: [pictures](../../mockup/journey/13-the-filter-in-the-app/after-cook.png). [Nutrition](../../mockup/journey/13-the-filter-in-the-app/after-nutrition.png) is in it, with "also show the ones we do not know" and the number of dishes on a quick pick. Mediterranean waits for D18, sex and age for the page Me |
 | 2 | **A kitchen that feels real** (5, 7): fridge, freezer, pantry, spice rack with the food in them, your food first, ideas at the bottom | Built like [round 11](../../mockup/journey/11-the-quiet-cabinet/index.html): places, four facts, your food first. [Pictures](../../mockup/journey/12-the-kitchen-in-the-app/after.png). The button "Show, sort" comes with the filter |
 | 3 | Timer that covers the Ingredients button (12), tables that break words on a phone (13) | Done, in the pull request of this chat |
-| 4 | Smooth (14): pages loaded ahead, soft changes | Nothing needed first |
+| 4 | Smooth (14), and points 4 and 5 of [28 December](https://github.com/cecedabro/sous-chef/pull/18): soft changes, one back button | Built: [phone](../../mockup/journey/16-smooth-and-back/after-phone.png), [laptop](../../mockup/journey/16-smooth-and-back/after-laptop.png). How it works is below. Kitchen and Cook still wait for the server: engine makes that faster. Not yet tried on a real iPhone |
 | 5 | Me: "I must not have" without the long list (3), no save button (4) | [Mock-up 14](../../mockup/journey/14-learn-me-idea/index.html), waits for his yes |
 | 6 | Cook: the filter of 1 with cuisine, at home, time, effort, diet, tools (8, 10) | Done with 1 |
 | 7 | Cook: the map (9) | The blocks of round 11 are in the filter, with the real numbers. A real map comes later |
 | 8 | Me: weekly goals that fill themselves in (2). Recipe: share of your week (11) | Needs engine: weekly goals |
 | 9 | Learn in a better order, and the why of an idea without the wall of text (points 14 and 5 of [21:45](../feedback/2026-12-27-2145.md)) | Mock-up 14, waits for his yes |
+| 10 | The recipe page, wave 3 step 2: macros and vitamins, what each ingredient gives, save, go on where you were. **Nutrition always shows where it comes from** (Cédric, 28 December, through the main chat): one short line with the numbers, "an estimate from the ingredients, not measured, not medical advice". Behind a tap, for each ingredient: how much, which food table, how it was cooked and what that changes. The number first, the rest quiet | Waits for engine's first and second pull request, and the form they send |
+
+## How going from page to page works
+
+Every page is a plain link and every button a plain form. Without the script, or in an older browser, all of it still works, only less softly.
+
+- **To another page:** the stylesheet does it (`@view-transition`). The bar stays, the rest fades in 0.18 s. Nothing waits for it. With "reduce motion" there is no movement.
+- **A button that keeps you on the page** (Buy, Plan, Add, one person more): the script asks the page again and changes only what is different (`visit` in app.js). You stay where you were, and what happened stands in a line below the bar. A form that leads to another page opens that page.
+- **Another version of the same page** has `data-swap` on its link or form: the amounts, "Show more", another list in Learn. It is no step in the history, so back never goes through them one by one.
+- **Back:** the macro `back`, shown when `above()` in `app/context.py` gives a main page. With the script it goes to where you came from, like the button of the browser. Opened from a link, it goes to that main page.
+- **An old page after back:** it comes at once as it was, and when something was changed since, it asks for the new version.
+- A new page or button needs nothing special for this. Do not attach things to an element when the page loads: it may be replaced. Listen on the document, as app.js does.
 
 ## What Cédric said
 
@@ -48,6 +60,7 @@ Newest on top, short and close to his words. Feedback on a mock-up also gets one
 
 | Date | About | What he said |
 |---|---|---|
+| 2026-12-28 | How it feels | "Still the app is a bit choppy, I want the transition between pages, tabs etc everything to be smooth and more comfortable." And a back button as soon as you are deeper than a main page |
 | 2026-12-27 | Round 10, the looks | The wood does not look good, drop it. A texture only if the picture generator on his computer makes it properly. "Show 4 dishes" is ugly, the font does not work there |
 | 2026-12-27 | Round 10, the buttons | "Show, sort" is nice, but with a filter sign instead of the dot. It goes below the row of places, on Cook below the switch; the top right is for the profile. The signs for each section are great, the dots there are crowding. "Start again" becomes "Reset filter" |
 | 2026-12-27 | Round 10, food | The text under the food looks like one long sentence. Different colours, something between, or on the picture |
@@ -228,3 +241,6 @@ What it needs from the other chats: see [the list above](#what-version-1-of-the-
 | U18 | 2026-12-27 | Every slider starts at the left with "any", also the time. Protein and fibre are "at least", the rest "at most"; a tap turns it around | Proposed |
 | U19 | 2026-12-27 | Calories and protein stand on every dish card that we can count. Bars only for the vitamins and minerals you asked for | Proposed |
 | U20 | 2026-12-27 | Dishes that surely fit always come first and give the number on the button. The ones we do not know come after them, under their own heading, for every filter with "Also show" and also for a standard from Me | Proposed |
+| U21 | 2026-12-28 | One back button, at the left in the bar, in the place of the name Sous-chef. Not on the five parts and Me | Proposed |
+| U22 | 2026-12-28 | No movement takes longer than 0.25 s, also in the filter (that was 0.32). After 0.2 s of waiting a thin line in the bar says that something is on its way | Proposed |
+| U23 | 2026-12-28 | A button that keeps you on the page does not load the page again, and other amounts of a recipe are no steps in the history | Proposed |

@@ -21,7 +21,7 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 9 of our 21 recipes with tofu have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 9 of our 21 recipes with tofu have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[spring onion](../ingredients/spring-onion.md)**: 6 of our 21 recipes with tofu have it, 8.3 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 9 of our 21 recipes with tofu have it, 2.4 times as often as by chance
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
@@ -92,7 +92,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Ground Tofu](../../catalogue/recipes/g/ground-tofu.md)
 - [Tofu and Couscous](../../catalogue/recipes/t/tofu-and-couscous.md)
 - [Tofu Bacon (Vegan)](../../catalogue/recipes/t/tofu-bacon-vegan.md)
-- [Tofu Scramble II](../../catalogue/recipes/t/tofu-scramble-ii.md)
+- [Tofu voor Surinaamse roti](../../catalogue/recipes/nl/tofu-voor-surinaamse-roti.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*
