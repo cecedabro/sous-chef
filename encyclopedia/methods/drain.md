@@ -2,7 +2,7 @@
 
 No heat.
 
-Words we look for: drain, strain, squeeze, sift, sieve. Named in 1201 of 4247 recipes.
+Words we look for: drain, strain, squeeze, sift, sieve. Named in 1201 of 4248 recipes.
 
 ## Ingredients that get this most
 

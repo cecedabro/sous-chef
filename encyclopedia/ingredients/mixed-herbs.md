@@ -10,7 +10,7 @@
 ## Goes with
 
 - **[ground beef](../ingredients/ground-beef.md)**: 5 of our 37 recipes with mixed herbs have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[cheese](../ingredients/cheese.md)**: 6 of our 37 recipes with mixed herbs have it, 7.2 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 6 of our 37 recipes with mixed herbs have it, 7.3 times as often as by chance
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: 5 of our 37 recipes with mixed herbs have it, 6.0 times as often as by chance
 - **[crème fraîche](../ingredients/creme-fraiche.md)**: 3 of our 37 recipes with mixed herbs have it, 12.8 times as often as by chance
 - **[mustard](../ingredients/mustard.md)**: 4 of our 37 recipes with mixed herbs have it, 8.1 times as often as by chance

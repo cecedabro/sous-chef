@@ -19,7 +19,7 @@ Common name for several kinds of bivalve molluscs. [Wikipedia](https://en.wikipe
 
 ## Goes with
 
-- **[salt pork](../ingredients/salt-pork.md)**: 3 of our 8 recipes with clam have it, 265.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[salt pork](../ingredients/salt-pork.md)**: 3 of our 8 recipes with clam have it, 265.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[potato](../ingredients/potato.md)**: 5 of our 8 recipes with clam have it, 9.0 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 3 of our 8 recipes with clam have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[celery](../ingredients/celery.md)**: 3 of our 8 recipes with clam have it, 10.8 times as often as by chance

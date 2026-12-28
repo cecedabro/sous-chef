@@ -21,7 +21,7 @@ decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[coconut](../ingredients/coconut.md)**: 5 of our 24 recipes with rice flour have it, 23.9 times as often as by chance
 - **[coconut cream](../ingredients/coconut-cream.md)**: 3 of our 24 recipes with rice flour have it, 66.4 times as often as by chance
 - **[jaggery](../ingredients/jaggery.md)**: 3 of our 24 recipes with rice flour have it, 53.1 times as often as by chance
-- **[coconut milk](../ingredients/coconut-milk.md)**: 5 of our 24 recipes with rice flour have it, 14.7 times as often as by chance
+- **[coconut milk](../ingredients/coconut-milk.md)**: 5 of our 24 recipes with rice flour have it, 14.8 times as often as by chance
 - **[ghee](../ingredients/ghee.md)**: 4 of our 24 recipes with rice flour have it, 10.9 times as often as by chance
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: 3 of our 24 recipes with rice flour have it, 16.1 times as often as by chance
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 4 of our 24 recipes with rice flour have it, 8.5 times as often as by chance

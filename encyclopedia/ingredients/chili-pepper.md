@@ -21,7 +21,7 @@ decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../d
 - **[tomato](../ingredients/tomato.md)**: 33 of our 99 recipes with chili pepper have it, 3.8 times as often as by chance
 - **[lemongrass](../ingredients/lemongrass.md)**: 6 of our 99 recipes with chili pepper have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[fish sauce](../ingredients/fish-sauce.md)**: 6 of our 99 recipes with chili pepper have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[palm oil](../ingredients/palm-oil.md)**: 12 of our 99 recipes with chili pepper have it, 7.1 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 12 of our 99 recipes with chili pepper have it, 7.2 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 13 of our 99 recipes with chili pepper have it, 5.5 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 12 of our 99 recipes with chili pepper have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[turmeric](../ingredients/turmeric.md)**: 15 of our 99 recipes with chili pepper have it, 4.4 times as often as by chance

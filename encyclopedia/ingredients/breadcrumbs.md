@@ -32,7 +32,7 @@ decilitre: about 45.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[parmesan](../ingredients/parmesan.md)**: 19 of our 95 recipes with breadcrumbs have it, 7.6 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 25 of our 95 recipes with breadcrumbs have it, 3.2 times as often as by chance
 - **[ground pork](../ingredients/ground-pork.md)**: 4 of our 95 recipes with breadcrumbs have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[ricotta](../ingredients/ricotta.md)**: 6 of our 95 recipes with breadcrumbs have it, 9.2 times as often as by chance
+- **[ricotta](../ingredients/ricotta.md)**: 6 of our 95 recipes with breadcrumbs have it, 9.3 times as often as by chance
 - **[cheese](../ingredients/cheese.md)**: 10 of our 95 recipes with breadcrumbs have it, 4.7 times as often as by chance
 - **[mashed potato](../ingredients/mashed-potato.md)**: 3 of our 95 recipes with breadcrumbs have it, 22.4 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 10 of our 95 recipes with breadcrumbs have it, 4.0 times as often as by chance
@@ -63,7 +63,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bread_Crumb
 
 - [austrian](../cuisines/austrian.md): in 4 of 35 recipes
 - [british](../cuisines/british.md): in 8 of 82 recipes
-- [italian](../cuisines/italian.md): in 8 of 163 recipes
+- [italian](../cuisines/italian.md): in 8 of 164 recipes
 
 ## Nutrition per 100 g
 

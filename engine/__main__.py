@@ -25,7 +25,7 @@ def main(args):
     if len(args) < 2 or args[0] not in ('analyse', 'surprise', 'check', 'about'): sys.exit(__doc__)
     k = Knowledge()
     if args[0] == 'analyse':
-        own = args[1] in k.titles; f = ROOT/f'catalogue/recipes/{args[1]}.md' if own else Path(args[1])
+        own = args[1] in k.titles; f = ROOT/'catalogue'/k.recipe_info()[args[1]]['file'] if own else Path(args[1])
         if not f.exists(): sys.exit(f'No recipe or file called {args[1]}')
         print(analyse.show(k, analyse.analyse(k, *analyse.read_markdown(f.read_text(encoding='utf-8')), recipe_id=args[1] if own else None)))
     elif args[0] == 'check':

@@ -10,8 +10,8 @@ Counted in our own 153 open recipes, so this shows what those cooks do, not a wh
 
 ## Other ingredients that stand out
 
-- [psyllium husk](../ingredients/psyllium-husk.md): in 3 recipes, and in no other cuisine we have
 - [potash](../ingredients/potash.md): in 10 recipes, and in no other cuisine we have
+- [psyllium husk](../ingredients/psyllium-husk.md): in 3 recipes, and in no other cuisine we have
 - [periwinkle](../ingredients/periwinkle.md): in 4 recipes, and in no other cuisine we have
 - [catfish](../ingredients/catfish.md): in 3 recipes, and in no other cuisine we have
 - [locust bean](../ingredients/locust-bean.md): in 11 recipes, and in no other cuisine we have

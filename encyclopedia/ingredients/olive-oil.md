@@ -52,7 +52,7 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - [greek](../cuisines/greek.md): in 21 of 30 recipes
 - [egyptian](../cuisines/egyptian.md): in 16 of 26 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 21 of 39 recipes
-- [italian](../cuisines/italian.md): in 75 of 163 recipes
+- [italian](../cuisines/italian.md): in 75 of 164 recipes
 
 ## Nutrition per 100 g
 

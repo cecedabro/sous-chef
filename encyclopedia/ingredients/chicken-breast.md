@@ -49,7 +49,7 @@ piece: about 272 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/u
 ## Cuisines that use it most
 
 - [thai](../cuisines/thai.md): in 4 of 40 recipes
-- [italian](../cuisines/italian.md): in 8 of 163 recipes
+- [italian](../cuisines/italian.md): in 8 of 164 recipes
 - [american](../cuisines/american.md): in 18 of 473 recipes
 
 ## Nutrition per 100 g

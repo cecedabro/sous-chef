@@ -21,7 +21,7 @@ decilitre: about 75.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[asafoetida](../ingredients/asafoetida.md)**: 5 of our 15 recipes with fenugreek have it, 52.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[turmeric](../ingredients/turmeric.md)**: 7 of our 15 recipes with fenugreek have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 15 recipes with fenugreek have it, 25.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 15 recipes with fenugreek have it, 26.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 15 recipes with fenugreek have it, 26.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 4 of our 15 recipes with fenugreek have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 15 recipes with fenugreek have it, 10.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[cilantro](../ingredients/cilantro.md)**: 3 of our 15 recipes with fenugreek have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)

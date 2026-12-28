@@ -25,7 +25,7 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: 4 of our 15 recipes with hoisin sauce have it, 113.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 15 recipes with hoisin sauce have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 3 of our 15 recipes with hoisin sauce have it, 84.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 3 of our 15 recipes with hoisin sauce have it, 85.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 15 recipes with hoisin sauce have it, 50.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[ginger](../ingredients/ginger.md)**: 5 of our 15 recipes with hoisin sauce have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[spring onion](../ingredients/spring-onion.md)**: 5 of our 15 recipes with hoisin sauce have it, 9.6 times as often as by chance

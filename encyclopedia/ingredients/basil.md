@@ -65,7 +65,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Basil), CC 
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 35 of 163 recipes
+- [italian](../cuisines/italian.md): in 35 of 164 recipes
 
 ## Nutrition per 100 g
 

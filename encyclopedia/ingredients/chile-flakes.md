@@ -56,7 +56,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chile_Flake
 
 - [mexican](../cuisines/mexican.md): in 4 of 68 recipes
 - [american](../cuisines/american.md): in 15 of 473 recipes
-- [italian](../cuisines/italian.md): in 5 of 163 recipes
+- [italian](../cuisines/italian.md): in 5 of 164 recipes
 
 ## Nutrition per 100 g
 

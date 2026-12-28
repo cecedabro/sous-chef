@@ -54,7 +54,7 @@ teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 - [greek](../cuisines/greek.md): in 3 of 30 recipes
 - [spanish](../cuisines/spanish.md): in 3 of 34 recipes
-- [italian](../cuisines/italian.md): in 11 of 163 recipes
+- [italian](../cuisines/italian.md): in 11 of 164 recipes
 
 ## Nutrition per 100 g
 

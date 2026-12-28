@@ -49,7 +49,7 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 17 of 26 recipes
-- [italian](../cuisines/italian.md): in 79 of 163 recipes
+- [italian](../cuisines/italian.md): in 79 of 164 recipes
 
 ## Nutrition per 100 g
 

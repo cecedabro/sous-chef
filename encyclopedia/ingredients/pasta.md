@@ -36,7 +36,7 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[canned tomato](../ingredients/canned-tomato.md)**: 6 of our 39 recipes with pasta have it, 6.5 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 15 of our 39 recipes with pasta have it, 2.6 times as often as by chance
 - **[parmesan](../ingredients/parmesan.md)**: 6 of our 39 recipes with pasta have it, 5.8 times as often as by chance
-- **[mascarpone](../ingredients/mascarpone.md)**: 3 of our 39 recipes with pasta have it, 14.8 times as often as by chance
+- **[mascarpone](../ingredients/mascarpone.md)**: 3 of our 39 recipes with pasta have it, 14.9 times as often as by chance
 - **[pea](../ingredients/pea.md)**: 4 of our 39 recipes with pasta have it, 7.8 times as often as by chance
 - **[zucchini](../ingredients/zucchini.md)**: 3 of our 39 recipes with pasta have it, 10.2 times as often as by chance
 - **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: 3 of our 39 recipes with pasta have it, 9.6 times as often as by chance
@@ -44,7 +44,7 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 14 of 163 recipes
+- [italian](../cuisines/italian.md): in 14 of 164 recipes
 
 ## Nutrition per 100 g
 

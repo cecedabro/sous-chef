@@ -66,6 +66,9 @@ def add(app, c):
                 some, choice, note = every, dataclasses.replace(choice, meal=''), f"{note} No dish with {' and '.join(k.names[i] for i in want)}, so these have {' and '.join(k.names[i] for i in wider)}."
         if want and rest and not some.hits:
             some, note = search((), ''), f"{note} No dish has \"{' '.join(rest)}\" in its name, so these are all dishes with the food you named."
+        if len(want) == 1 and not rest and (way := next(iter(finder.homemade.ways(want[0])), None)) and way.recipe.startswith('own/'):
+            first = [h for h in search(words(way.title), '', want=()).hits if h.id == way.recipe]      # "pizza dough": how to make it, before the dishes with it. Only when it passes your filters
+            some = dataclasses.replace(some, hits=(*first, *(h for h in some.hits if h.id != way.recipe)))
         asked = chooser.query(choice, kitchen) or page > 1
         typed = dict(allergies=tuple(dict.fromkeys((*choice.wish.allergies, *no_allergens))))       # "without nuts" in the search box counts for the numbers too
         look = lambda w: search(rest, choice.meal, wish=dataclasses.replace(w, **typed))

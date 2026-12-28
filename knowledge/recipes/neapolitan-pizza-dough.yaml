@@ -1,0 +1,18 @@
+# Our own recipe. `from` = where a step comes from: a source below with its place, or "ours" = our advice, not in the rules.
+# For 1 litre of water the rules say 1600 to 1800 g flour, 40 to 60 g salt and 0.1 to 3 g fresh yeast (avpn-2024, 2.1.2). Here: 1699, 49 and 2.7.
+title: Neapolitan Pizza Dough
+source: own/neapolitan-pizza-dough
+sources:
+  avpn-2024: {who: Associazione Verace Pizza Napoletana, title: "International Regulations, 2024", url: "https://www.pizzanapoletana.org/public/pdf/Disciplinare-2024-ENG.pdf"}
+  eu-pizza-2010: {who: European Union, title: "Regulation (EU) No 97/2010, Annex II, point 3.6; read in the Spanish edition", url: "https://www.boe.es/doue/2010/034/L00007-00016.pdf"}
+  home-stone: {who: "America's Test Kitchen", title: "How to make pizza without a pizza oven", url: "https://www.americastestkitchen.com/articles/7754-how-to-make-pizza-without-a-pizza-oven"}
+  home-steel: {who: "Baking Steel, a shop that sells steels", title: "The best way to cook pizza at home", url: "https://bakingsteel.com/blogs/recipes/what-s-the-best-way-to-cook-pizza-at-home"}
+steps:
+  - {id: salt-water, method: mix, from: "avpn-2024, 2.1.3", uses: [{item: water, amount: "365 g, cool", grams: 365}, {item: salt, amount: 18 g, grams: 18}]}
+  - {id: mass, method: mix, from: "eu-pizza-2010 (10 minutes); avpn-2024, 2.1.3", minutes: 10, uses: [{item: salt-water}, {item: fresh-yeast, state: raw, amount: 1 g, grams: 1}, {item: tipo-00-flour, amount: 620 g, grams: 620}], done_when: one soft ball that does not stick}
+  - {id: kneaded, method: knead, from: "ours for 10 to 15 minutes by hand; avpn-2024, 2.1.3: at most 20 minutes in a machine", minutes: 15, minutes_to: 20, uses: [{item: mass}], done_when: smooth and elastic}
+  - {id: first-rise, method: rest, from: "eu-pizza-2010 (2 hours)", minutes: 120, uses: [{item: kneaded}], done_when: it has rested under a damp cloth}
+  - {id: balls, method: shape, from: "avpn-2024, 2.1.4 (200 to 280 g)", uses: [{item: first-rise}], done_when: 4 smooth balls of 250 g}
+  - {id: second-rise, method: rest, from: "avpn-2024, 2.1.2: 12 to 24 hours with the first rise, at 18 to 20 °C", minutes: 600, minutes_to: 1320, uses: [{item: balls}], done_when: "soft and puffy. The oven and the stone need the last hour to get hot"}
+  - {id: discs, method: shape, from: "avpn-2024, 2.2", uses: [{item: second-rise}], done_when: about 28 cm wide with a thicker edge}
+  - {id: baked, method: bake, from: "ours, looking at home-stone and home-steel; avpn-2024, 2.3: 60 to 90 seconds in a real pizza oven", heat_c: 250, minutes: 5, minutes_to: 10, uses: [{item: discs}], done_when: the edge is golden brown with a few dark spots}

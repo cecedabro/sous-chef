@@ -25,10 +25,10 @@ decilitre: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[tomato](../ingredients/tomato.md)**: 17 of our 39 recipes with lettuce have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[tomato](../ingredients/tomato.md)**: 17 of our 39 recipes with lettuce have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 14 of our 39 recipes with lettuce have it, 16.9 times as often as by chance
 - **[black olive](../ingredients/black-olive.md)**: 6 of our 39 recipes with lettuce have it, 23.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[refried beans](../ingredients/refried-beans.md)**: 3 of our 39 recipes with lettuce have it, 65.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[refried beans](../ingredients/refried-beans.md)**: 3 of our 39 recipes with lettuce have it, 65.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[cucumber](../ingredients/cucumber.md)**: 8 of our 39 recipes with lettuce have it, 13.0 times as often as by chance
 - **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 39 recipes with lettuce have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[mustard](../ingredients/mustard.md)**: 5 of our 39 recipes with lettuce have it, 9.6 times as often as by chance

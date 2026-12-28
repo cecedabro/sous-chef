@@ -36,7 +36,7 @@ decilitre: about 103.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 6 of 163 recipes
+- [italian](../cuisines/italian.md): in 6 of 164 recipes
 
 ## Nutrition per 100 g
 

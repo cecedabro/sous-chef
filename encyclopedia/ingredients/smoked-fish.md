@@ -20,7 +20,7 @@ Fish preserved by smoking. [Wikipedia](https://en.wikipedia.org/wiki/Smoked_fish
 
 - **[palm oil](../ingredients/palm-oil.md)**: 6 of our 9 recipes with smoked fish have it, 39.3 times as often as by chance
 - **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 9 recipes with smoked fish have it, 59.0 times as often as by chance
-- **[periwinkle](../ingredients/periwinkle.md)**: 3 of our 9 recipes with smoked fish have it, 353.9 times as often as by chance
+- **[periwinkle](../ingredients/periwinkle.md)**: 3 of our 9 recipes with smoked fish have it, 354.0 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 5 of our 9 recipes with smoked fish have it, 23.4 times as often as by chance
 - **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 9 recipes with smoked fish have it, 47.2 times as often as by chance
 

@@ -26,7 +26,7 @@ teaspoon: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[allspice](../ingredients/allspice.md)**: 5 of our 72 recipes with ground ginger have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[sambal](../ingredients/sambal.md)**: 6 of our 72 recipes with ground ginger have it, 11.4 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 12 of our 72 recipes with ground ginger have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[anise](../ingredients/anise.md)**: 4 of our 72 recipes with ground ginger have it, 18.1 times as often as by chance
+- **[anise](../ingredients/anise.md)**: 4 of our 72 recipes with ground ginger have it, 18.2 times as often as by chance
 - **[pumpkin](../ingredients/pumpkin.md)**: 5 of our 72 recipes with ground ginger have it, 11.8 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 10 of our 72 recipes with ground ginger have it, 3.8 times as often as by chance
 - **[pumpkin puree](../ingredients/pumpkin-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes

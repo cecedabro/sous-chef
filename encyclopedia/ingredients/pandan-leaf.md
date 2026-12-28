@@ -8,7 +8,7 @@ Latin: *Pandanus amaryllifolius*. [Wikipedia](https://en.wikipedia.org/wiki/Pand
 
 ## Goes with
 
-- **[coconut milk](../ingredients/coconut-milk.md)**: 7 of our 10 recipes with pandan leaf have it, 49.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[coconut milk](../ingredients/coconut-milk.md)**: 7 of our 10 recipes with pandan leaf have it, 49.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 

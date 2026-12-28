@@ -17,7 +17,7 @@ decilitre: about 38.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[curry leaf](../ingredients/curry-leaf.md)**: 5 of our 25 recipes with chickpea flour have it, 26.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 5 of our 25 recipes with chickpea flour have it, 26.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[turmeric](../ingredients/turmeric.md)**: 8 of our 25 recipes with chickpea flour have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[asafoetida](../ingredients/asafoetida.md)**: 4 of our 25 recipes with chickpea flour have it, 25.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[cilantro](../ingredients/cilantro.md)**: 8 of our 25 recipes with chickpea flour have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)

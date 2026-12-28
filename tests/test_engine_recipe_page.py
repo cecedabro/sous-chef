@@ -30,7 +30,7 @@ class Bars(unittest.TestCase):
 
 class MakeItYourself(unittest.TestCase):
     def test_good_ones(self):
-        for i, recipe, sure in (('pizza-dough', 'p/pizza-dough', 'same'), ('hummus', 'nl/hummus', 'same'), ('ghee', 'g/ghee-iii', 'same'), ('mayonnaise', 'm/mayonnaise-vegan', 'nearly'), ('stock', 'c/chicken-stock', 'a kind')):
+        for i, recipe, sure in (('pizza-dough', 'own/neapolitan-pizza-dough', 'nearly'), ('hummus', 'nl/hummus', 'same'), ('ghee', 'g/ghee-iii', 'same'), ('mayonnaise', 'm/mayonnaise-vegan', 'nearly'), ('stock', 'c/chicken-stock', 'a kind')):
             self.assertIn((recipe, sure), [(w.recipe, w.sure) for w in H.ways(i)])
         self.assertEqual(H.ways('mayonnaise')[0].sure, 'same')
 

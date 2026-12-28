@@ -25,8 +25,8 @@ decilitre: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[cornbread](../ingredients/cornbread.md)**: 4 of our 26 recipes with jam have it, 65.3 times as often as by chance
-- **[dried apple](../ingredients/dried-apple.md)**: 4 of our 26 recipes with jam have it, 65.3 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: 4 of our 26 recipes with jam have it, 65.4 times as often as by chance
+- **[dried apple](../ingredients/dried-apple.md)**: 4 of our 26 recipes with jam have it, 65.4 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 7 of our 26 recipes with jam have it, 8.7 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 13 of our 26 recipes with jam have it, 2.6 times as often as by chance
 - **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 26 recipes with jam have it, 8.8 times as often as by chance

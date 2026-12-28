@@ -28,7 +28,7 @@ piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 ## Goes with
 
 - **[ground beef](../ingredients/ground-beef.md)**: 7 of our 19 recipes with hamburger bun have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[pepper jack](../ingredients/pepper-jack.md)**: 4 of our 19 recipes with hamburger bun have it, 127.7 times as often as by chance
+- **[pepper jack](../ingredients/pepper-jack.md)**: 4 of our 19 recipes with hamburger bun have it, 127.8 times as often as by chance
 - **[lettuce](../ingredients/lettuce.md)**: 3 of our 19 recipes with hamburger bun have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 6 of our 19 recipes with hamburger bun have it, 14.9 times as often as by chance
 - **[beef chuck](../ingredients/beef-chuck.md)**: 3 of our 19 recipes with hamburger bun have it, 83.8 times as often as by chance

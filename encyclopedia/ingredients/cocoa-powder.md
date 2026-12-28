@@ -20,7 +20,7 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 23 of our 63 recipes with cocoa powder have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 15 of our 63 recipes with cocoa powder have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[dark chocolate](../ingredients/dark-chocolate.md)**: 5 of our 63 recipes with cocoa powder have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[mascarpone](../ingredients/mascarpone.md)**: 7 of our 63 recipes with cocoa powder have it, 21.4 times as often as by chance
+- **[mascarpone](../ingredients/mascarpone.md)**: 7 of our 63 recipes with cocoa powder have it, 21.5 times as often as by chance
 - **[coffee](../ingredients/coffee.md)**: 3 of our 63 recipes with cocoa powder have it, 28.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 63 recipes with cocoa powder have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[heavy cream](../ingredients/heavy-cream.md)**: 11 of our 63 recipes with cocoa powder have it, 5.0 times as often as by chance

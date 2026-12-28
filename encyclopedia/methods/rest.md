@@ -2,7 +2,7 @@
 
 No heat.
 
-Words we look for: rest, stand, rise, prove, proof. Named in 643 of 4247 recipes.
+Words we look for: rest, stand, rise, prove, proof. Named in 644 of 4248 recipes.
 
 ## Ingredients that get this most
 
@@ -10,7 +10,7 @@ Words we look for: rest, stand, rise, prove, proof. Named in 643 of 4247 recipes
 
 ## Cuisines that do it most
 
-[austrian](../cuisines/austrian.md) (40%), [ethiopian](../cuisines/ethiopian.md) (36%), [german](../cuisines/german.md) (31%), [french](../cuisines/french.md) (19%), [mexican](../cuisines/mexican.md) (18%)
+[austrian](../cuisines/austrian.md) (40%), [ethiopian](../cuisines/ethiopian.md) (36%), [german](../cuisines/german.md) (31%), [french](../cuisines/french.md) (19%), [italian](../cuisines/italian.md) (18%)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

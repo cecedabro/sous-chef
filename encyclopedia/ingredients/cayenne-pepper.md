@@ -24,7 +24,7 @@ decilitre: about 36.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[coriander seed](../ingredients/coriander-seed.md)**: 40 of our 228 recipes with cayenne pepper have it, 4.5 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 44 of our 228 recipes with cayenne pepper have it, 3.4 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 53 of our 228 recipes with cayenne pepper have it, 2.8 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 12 of our 228 recipes with cayenne pepper have it, 13.1 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 12 of our 228 recipes with cayenne pepper have it, 13.2 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 26 of our 228 recipes with cayenne pepper have it, 4.4 times as often as by chance
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 22 of our 228 recipes with cayenne pepper have it, 5.0 times as often as by chance
 - **[berbere](../ingredients/berbere.md)**: 11 of our 228 recipes with cayenne pepper have it, 9.3 times as often as by chance

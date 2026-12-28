@@ -64,7 +64,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Celery), CC
 
 - [chinese](../cuisines/chinese.md): in 4 of 35 recipes
 - [indonesian](../cuisines/indonesian.md): in 3 of 36 recipes
-- [italian](../cuisines/italian.md): in 13 of 163 recipes
+- [italian](../cuisines/italian.md): in 13 of 164 recipes
 - [french](../cuisines/french.md): in 7 of 94 recipes
 - [american](../cuisines/american.md): in 32 of 473 recipes
 

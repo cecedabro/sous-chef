@@ -79,7 +79,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mushroom), 
 
 - [chinese](../cuisines/chinese.md): in 4 of 35 recipes
 - [french](../cuisines/french.md): in 7 of 94 recipes
-- [italian](../cuisines/italian.md): in 8 of 163 recipes
+- [italian](../cuisines/italian.md): in 8 of 164 recipes
 
 ## Nutrition per 100 g
 

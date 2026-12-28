@@ -2,7 +2,7 @@
 
 No heat.
 
-Words we look for: crush, mash, grind, pound, smash. Named in 519 of 4247 recipes.
+Words we look for: crush, mash, grind, pound, smash. Named in 519 of 4248 recipes.
 
 ## Ingredients that get this most
 
