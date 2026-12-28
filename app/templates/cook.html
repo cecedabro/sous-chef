@@ -20,13 +20,15 @@
 {% macro card(h) %}{% call dish(h.id, h.title) %}
 {% set e = effort_of(h.id) %}{% if cuisines_of[h.id] or times[h.id] or e %}<p class="soft">{{ [cuisines_of[h.id]|map('title')|join(', '), times[h.id]|round|int ~ ' min' if times[h.id] else '', efforts[e.level]|lower if e else '']|select|join(' · ') }}</p>{% endif %}
 {% set numbers, bars, notes = on_card(h) %}{% if numbers %}<p class="soft">{{ numbers|join(' · ') }}</p>{% endif %}
-{% if h.missing %}<p><b class="missing">Missing {{ h.missing|length }}:</b> <span class="soft">{{ h.missing[:4]|join(', ') }}{{ ' and more' if h.missing|length > 4 }}</span></p>{% elif h.almost %}<p class="have"><b>Nearly everything at home</b></p>{% elif not h.unsure %}<p class="have"><b>You have everything</b></p>{% endif %}
-{% if h.almost %}<p class="soft">Maybe: {{ h.almost[:3]|join('; ') }}</p>{% endif %}
+{% if me.guest %}{% elif h.missing %}<p><b class="missing">Missing {{ h.missing|length }}:</b> <span class="soft">{{ h.missing[:4]|join(', ') }}{{ ' and more' if h.missing|length > 4 }}</span></p>{% elif h.almost %}<p class="have"><b>Nearly everything at home</b></p>{% elif not h.unsure %}<p class="have"><b>You have everything</b></p>{% endif %}
+{% if h.almost and not me.guest %}<p class="soft">Maybe: {{ h.almost[:3]|join('; ') }}</p>{% endif %}
 {% if h.soon %}<p><span class="tag">uses {{ names[h.soon[0]] }} in time</span></p>{% endif %}
-{% if h.unsure %}<p class="low">Check yourself: {% for t in h.unsure[:2] %}{{ t|truncate(38) }}{{ '; ' if not loop.last }}{% endfor %}{{ ' and ' ~ (h.unsure|length - 2) ~ ' more' if h.unsure|length > 2 }}</p>{% endif %}
+{% if h.unsure and not me.guest %}<p class="low">Check yourself: {% for t in h.unsure[:2] %}{{ t|truncate(38) }}{{ '; ' if not loop.last }}{% endfor %}{{ ' and ' ~ (h.unsure|length - 2) ~ ' more' if h.unsure|length > 2 }}</p>{% endif %}
 {% for name, percent, sure, say in bars %}<div class="goal"><span>{{ name }}</span>{% if percent is not none %}{{ level(percent, of='of a day, ' ~ name) }}<b>{{ '' if sure else '≥ ' }}{{ percent }}%</b>{% if say %}<small>{{ say }}</small>{% endif %}{% else %}<small>not known</small>{% endif %}</div>{% endfor %}
 {% for t in notes %}<p class="soft first">{{ t|truncate(110) }}</p>{% endfor %}
 {% endcall %}{% endmacro %}
+{% macro cuisines() %}<div class="tiles gap">{% for x in ('italian', 'thai', 'french', 'indian', 'mexican', 'japanese') if x in k.cuisines %}<a class="btn" href="/cook?cuisine={{ x }}">{{ x|title }}</a>{% endfor %}</div>{% endmacro %}
+{% if me.guest and not asked %}{{ cuisines() }}{% endif %}
 {% if hits %}
 <h2>{% if sure %}{{ 'Or one of ' if tonight }}{{ '{:,}'.format(sure) }} dish{{ 'es' if sure != 1 }}{% else %}No dish that surely fits{% endif %}{% if want %} with {% for i in want %}{{ names[i] }}{{ (' or ' if either else ' and ') if not loop.last }}{% endfor %}{% endif %}</h2>
 {% if note %}<p>{{ note }}</p>{% endif %}
@@ -42,7 +44,7 @@
 <section class="card"><p><b>No dish found.</b> {% if meant %}Did you mean <a href="/cook?q={{ meant|urlencode }}"><b>{{ meant }}</b></a>? {% endif %}Take something off, or <a href="{{ f.reset }}" data-soft>reset the filter</a>.</p></section>
 {% else %}
 <section class="card"><p>Your kitchen is empty. <a href="/">Add some food</a>, type what you feel like, or pick a cuisine.</p></section>
-<div class="tiles gap">{% for x in ('italian', 'thai', 'french', 'indian', 'mexican', 'japanese') if x in k.cuisines %}<a class="btn" href="/cook?cuisine={{ x }}">{{ x|title }}</a>{% endfor %}</div>
+{{ cuisines() }}
 {% endif %}
 
 {% for name, (n, why, shown, url) in f.doubts.items() if n %}<p class="soft">{% if shown %}{{ '{:,}'.format(n) }} of these {{ why }}. <a href="{{ url }}" data-soft>Hide them</a>{% else %}{{ '{:,}'.format(n) }} more would fit, but they {{ why }}.{% if name != 'allergies' %} <a href="{{ url }}" data-soft>Show them too</a>{% endif %}{% endif %}</p>{% endfor %}

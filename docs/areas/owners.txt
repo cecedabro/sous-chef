@@ -6,6 +6,10 @@ ux       mockup/
 ux       tests/test_elements.py
 ux       docs/areas/ux.md
 engine   app/logic/
+engine   app/door.py
+engine   app/owner.py
+engine   app/pages/accounts.py
+engine   app/static/passkeys.js
 engine   engine/
 engine   pipeline/
 engine   tools/

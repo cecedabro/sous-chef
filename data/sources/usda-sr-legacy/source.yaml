@@ -3,6 +3,7 @@ name: USDA FoodData Central, SR Legacy 2018
 makers: U.S. Department of Agriculture, Agricultural Research Service
 url: https://fdc.nal.usda.gov/download-datasets/
 licence: CC0 1.0 (public domain)
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
 retrieved: 2026-12-27
 version: 2018-04
 kind: measured

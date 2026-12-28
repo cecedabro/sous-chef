@@ -1,9 +1,9 @@
-{% extends 'base.html' %}{% from 'parts.html' import amount, back, cover, dish, finding, food, gives, go_on, hit, icon, lesson, level, names_of, out, pic, place, portion, slider, switch, three, tick, tile, value with context %}{% block title %}Elements{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import amount, back, copied, cover, dish, field, finding, food, gives, go_on, hit, icon, lesson, level, names_of, out, paint, pic, place, portion, slider, switch, three, tick, tile, value with context %}{% block title %}Elements{% endblock %}
 {% block main %}
 <h1>All elements</h1>
 <p class="text">Every building block of the app, with pretend food. The real pages use the same blocks and the same stylesheet, so a change there shows here too. The bar with the parts of the app is the real one, at the edge of your screen.</p>
 
-<nav class="jump" aria-label="On this page">{% for id, name in (('settings', 'Colours and sizes'), ('letters', 'Letters'), ('buttons', 'Buttons'), ('fields', 'Fields'), ('cards', 'Cards and lists'), ('food', 'Food'), ('dishes', 'Dishes'), ('filter-parts', 'Filter'), ('kitchen', 'Kitchen'), ('recipe', 'Recipe'), ('numbers', 'Numbers')) %}<a href="#{{ id }}">{{ name }}</a>{% endfor %}</nav>
+<nav class="jump" aria-label="On this page">{% for id, name in (('settings', 'Colours and sizes'), ('letters', 'Letters'), ('buttons', 'Buttons'), ('fields', 'Fields'), ('cards', 'Cards and lists'), ('food', 'Food'), ('dishes', 'Dishes'), ('filter-parts', 'Filter'), ('kitchen', 'Kitchen'), ('recipe', 'Recipe'), ('numbers', 'Numbers'), ('people', 'Start and account')) %}<a href="#{{ id }}">{{ name }}</a>{% endfor %}</nav>
 
 <h2 id="settings">Colours and sizes</h2>
 <p class="soft">Part 1 of <code>app/static/app.css</code>. Change one there, and the whole app follows.</p>
@@ -12,7 +12,7 @@
 <h2 id="letters">Letters</h2>
 <div class="sample"><h1>Title of a page</h1><h2>Title of a part</h2><h3>Small title</h3><p>Normal text with <a href="#letters">a link</a>.</p><p class="display">Text that stands out</p><p class="first">starts with a capital by itself</p><p class="soft">Soft: extra information</p>
 <p class="warn">Warning</p><p><b class="have">have</b> · <b class="low">low</b> · <b class="missing">missing</b> · <b class="gone">gone</b></p>
-<p><span class="tag">tag</span> <span class="tag hot">contains milk</span> <span class="tag ai">AI</span></p><p class="proof">Proof: <a href="/sources">where it comes from</a></p><div class="quote">"What a source says" <span class="proof">with the source</span></div>
+<p><span class="tag">tag</span> <span class="tag hot">contains milk</span> <span class="tag ai">AI</span></p><p class="proof">Proof: <a href="/sources">where it comes from</a></p><p class="proof">From {{ copied('https://en.wikipedia.org/wiki/Berbere') }}</p><div class="quote">"What a source says" <span class="proof">with the source</span></div>
 <div class="text"><p>Long text, not wider than you read easily.</p><ul><li>one</li><li>two</li></ul><table><tr><th>In a</th><th>table</th></tr><tr><td>one</td><td>two</td></tr></table><pre>Something copied</pre></div>
 <a class="skip" href="#main">Only with the keyboard: to the page</a> <span class="brand">The name in the bar</span> <span class="best soft">Not on a phone</span></div>
 <p class="sample">To buy <span class="count">3</span></p>
@@ -83,4 +83,10 @@
 <div class="nutri"><div><h3>In two columns</h3><p>one</p></div><div><h3>on a wide screen</h3><p>two</p></div></div><div class="scroll"><table class="facts"><tr><td>A wide table can be moved sideways</td></tr></table></div>
 <h3>Much text: on a phone each row is a block</h3><table class="facts stack"><tr><th>Food</th><th>Protein</th><th>Source</th></tr><tr><td>Salmon</td><td class="n" data-label="protein">20 g</td><td class="proof">Where it comes from</td></tr></table>
 <div class="row"><span class="thumb">{{ pic('leek') }}</span><span>A small picture. {{ out('https://www.efsa.europa.eu/', 'A link to another website') }}</span></div></div>
+
+<h2 id="people">Start and account</h2>
+<p class="guest"><b>You are a guest.</b> On every page of a guest.</p>
+<div class="sample"><div class="door">{{ paint('c--ciabatta') }}<div class="in">{{ field('A field', 'sample-field', hint='With a hint below it') }}<button type="button" class="main wide">As wide as the page</button><button type="button" class="wide">{{ icon('face') }}Use Face ID or fingerprint</button>
+<p class="or"><span>or</span></p><div class="ways"><a class="way" href="#people"><b>Another way</b><small>What it does</small></a></div><blockquote>A note with an invite</blockquote><div class="honest"><b>Who can see my things?</b><p>The honest answer.</p></div></div></div>
+<div class="card made"><p class="web">https://kitchen.example/join#a-link-to-copy</p></div><button type="button" class="danger">Delete, and it cannot be undone</button></div>
 {% endblock %}

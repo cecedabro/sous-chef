@@ -39,6 +39,13 @@ def body_of(text):
     return re.sub(r'(?m)^# .+$', '', re.sub(r'^---\n.*?\n---\n', '', text, flags=re.S), count=1)
 
 
+def origins_of(text):
+    """The pages on the web that an article was copied from. The text on top is from the first one"""
+    front = re.match(r'^---\n(.*?)\n---\n', text, re.S)
+    line = front and re.search(r'^(?:sources?|url): (.+)$', front[1], re.M)
+    return re.findall(r'https?://[^\s"\],]+', line[1]) if line else []
+
+
 def article_of(kind, name):
     """The article in the open cookbook about a cuisine or a method, or None"""
     file = f'catalogue/cuisines/{name}.md' if kind == 'cuisines' else METHOD_ARTICLE.get(name, f'catalogue/techniques/{name}ing.md')
@@ -209,7 +216,7 @@ def add(app, c):
         mix = c.mixes[name] if kind == 'mixes' else None
         return c.show(request, 'page', title=title[2:], body=c.markdown(body), kind=kind, mix=mix, home=c.finder.home(c.kitchen.stock()) if mix else (),
                       parts=sorted(mix.items.items(), key=lambda x: -(x[1] or 0)) if mix and any(mix.items.values()) else [], bought=book.as_ingredient(mix) if mix else None,
-                      lead=lead, article=article, lessons=lessons, dishes=dishes, faces_of=faces, jar=bool(mix and c.for_a_jar(mix)), like=like, from_article=kind == 'cuisines' and name not in k.cuisines, cook=f'/cook?cuisine={name}' if kind == 'cuisines' and name in k.every_cuisine else None)
+                      lead=lead, article=article, origin=next(iter(origins_of((ROOT/article).read_text(encoding='utf-8'))), None) if lead else None, lessons=lessons, dishes=dishes, faces_of=faces, jar=bool(mix and c.for_a_jar(mix)), like=like, from_article=kind == 'cuisines' and name not in k.cuisines, cook=f'/cook?cuisine={name}' if kind == 'cuisines' and name in k.every_cuisine else None)
 
     @app.get('/read/{f:path}')
     def read(request: Request, f: str):
@@ -221,7 +228,6 @@ def add(app, c):
             raise HTTPException(404)
         text = path.read_text(encoding='utf-8')
         front = re.match(r'^---\n(.*?)\n---\n', text, re.S)
-        url = front and re.search(r'^(?:source|url): "?(https?://\S+?)"?$', front[1], re.M)
         if path.suffix == '.yaml':
             title, body = path.stem.replace('-', ' '), f'```\n{text}\n```'
         else:
@@ -229,4 +235,4 @@ def add(app, c):
             head = re.search(r'^# (.+)$', body, re.M)
             title = head[1] if head else path.stem
             body = body.replace(head[0], '', 1) if head else body
-        return c.show(request, 'page', title=title, body=c.markdown(body, path.parent.relative_to(ROOT)), kind='read', faces_of=[], cook=None, url=url[1] if url else None)
+        return c.show(request, 'page', title=title, body=c.markdown(body, path.parent.relative_to(ROOT)), kind='read', faces_of=[], cook=None, url=origins[0] if len(origins := origins_of(text)) == 1 else None)          # with more, each part of the text names its own

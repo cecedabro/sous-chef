@@ -1,0 +1,15 @@
+{% extends 'base.html' %}{% from 'parts.html' import field, icon, paint %}{% block title %}Start{% endblock %}
+{% block main %}
+{% set outside = guest_to != '/cook' %}
+{{ paint('c--ciabatta') }}<div class="in">
+<h1>{{ {'save': 'To save this, sign in', 'open': 'That page is for people with a kitchen here'}[why] if why else 'Cook with what you have' }}</h1>
+<p class="soft">{{ 'After signing in you go back to where you were.' if why else 'Your kitchen, good recipes, and why they work.' }}</p>
+{% if error %}<p class="warn" role="alert">{{ error }}</p>{% endif %}
+{% if ready %}<form method="post" action="/sign-in"><input type="hidden" name="back" value="{{ after }}">
+{{ field('Name', 'name', name, 'username webauthn') }}{{ field('Password', 'password', kind='password', fill='current-password') }}
+<button class="main wide">Sign in</button>{% if passkeys %}<button type="button" class="wide" data-passkey="in" hidden>{{ icon('face') }}Use Face ID or fingerprint</button>{% endif %}</form>
+{% else %}<p class="warn">Nobody can sign in yet. The owner must first be made on the server.</p>{% endif %}
+<p class="or"><span>or</span></p>
+<div class="ways"><a class="way" href="/join"><b>I have an invite</b><small>Make your own kitchen here</small></a>
+<a class="way" href="{{ guest_to }}"><b>{{ 'Go on as a guest' if outside else 'Look around as a guest' }}</b><small>{{ 'Back to where you were, without saving' if outside else 'Recipes and Learn. Nothing is saved' }}</small></a></div></div>
+{% endblock %}

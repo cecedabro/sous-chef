@@ -8,3 +8,10 @@ uvicorn==0.34.0
 python-multipart==0.0.20
 httpx==0.28.1
 markdown-it-py==3.0.0
+# accounts: passwords, and passkeys with what they pull in
+argon2-cffi==25.1.0
+webauthn==2.2.0
+cbor2==6.3.0
+cryptography==50.0.2
+asn1crypto==1.5.1
+pyOpenSSL==26.4.0

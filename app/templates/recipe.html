@@ -2,7 +2,7 @@
 {% block main %}
 {{ cover(p.id, 4, lazy=False) }}
 <h1 class="gap">{{ p.title }}</h1>
-<p class="soft">{% if cuisines %}{{ cuisines|map('title')|join(', ') }}. {% endif %}{% if p.time %}{{ p.time }}. {% endif %}{% for d in fits %}<span class="tag">{{ d }}</span> {% endfor %}{{ out(p.url, 'Wikibooks Kookboek, in Dutch' if p.language == 'nl' else 'Wikibooks Cookbook') }}, CC BY-SA 4.0</p>
+<p class="soft">{% if cuisines %}{{ cuisines|map('title')|join(', ') }}. {% endif %}{% if p.time %}{{ p.time }}. {% endif %}{% for d in fits %}<span class="tag">{{ d }}</span> {% endfor %}{{ out(p.url, 'Wikibooks Kookboek, in Dutch' if p.language == 'nl' else 'Wikibooks Cookbook') }}, {{ out('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0') }}</p>
 <div class="row"><button class="small" data-open="cooked">{{ icon('used') }}I cooked this</button><form method="post" action="/save"><input type="hidden" name="recipe" value="{{ p.id }}"><input type="hidden" name="back" value="{{ here }}">{% if kept %}<input type="hidden" name="off" value="1">{% endif %}<button class="small{{ ' kept' if kept }}">{{ icon('keep') }}{{ 'Saved' if kept else 'Save' }}</button></form></div>
 {% if p.intro %}<p class="text">{{ p.intro|metric }}</p>{% endif %}
 {% if bad %}<p class="card warn">Not for you: {% for i, a in bad %}{{ i }} has or may have {{ a }}{{ '; ' if not loop.last }}{% endfor %}.</p>{% elif mine %}<p class="soft">We did not see {{ mine|join(' or ') }} in the ingredients. That is no proof: we may have missed it, and we do not read the steps. Always read the labels.</p>{% endif %}
@@ -19,11 +19,11 @@
 {% for l in lines %}
 <li class="ing">{% if l.options %}<a href="/learn/ingredients/{{ l.options[0] }}" aria-label="About {{ names[l.options[0]] }}">{{ pic(l.options[0]) }}</a>{% else %}<span></span>{% endif %}
 <span>{{ l.text|metric }}{% if l.estimate %}<br><span class="soft" title="{{ l.weight.because }}">about {{ l.grams|number }} g</span>{% endif %}{% if l.maybe %}<br><span class="soft">you have {{ names[l.maybe] }}</span>{% endif %}{% if l.way %}<br><a class="soft" href="/recipe/{{ l.way.recipe }}">Make it yourself: {{ l.way.title }}</a>{% if l.way.sure != 'same' %} <span class="soft">({{ l.way.because }})</span>{% endif %}{% endif %}</span>
-<small class="{{ l.state }}">{{ {'have': 'have', 'low': 'low', 'missing': 'missing', 'maybe': 'maybe', 'unsure': 'check', 'free': ''}[l.state] }}</small></li>
+{% if not me.guest %}<small class="{{ l.state }}">{{ {'have': 'have', 'low': 'low', 'missing': 'missing', 'maybe': 'maybe', 'unsure': 'check', 'free': ''}[l.state] }}</small>{% endif %}</li>
 {% endfor %}
 </ul>
 {% set buy = lines|selectattr('state', 'equalto', 'missing')|list %}
-{% if buy %}<form method="post" action="/shopping/recipe" class="gap"><input type="hidden" name="recipe" value="{{ p.id }}"><input type="hidden" name="factor" value="{{ x }}"><input type="hidden" name="back" value="{{ here }}?x={{ x }}"><button>Put the {{ buy|length }} missing on my list</button></form>{% endif %}
+{% if buy and not me.guest %}<form method="post" action="/shopping/recipe" class="gap"><input type="hidden" name="recipe" value="{{ p.id }}"><input type="hidden" name="factor" value="{{ x }}"><input type="hidden" name="back" value="{{ here }}?x={{ x }}"><button>Put the {{ buy|length }} missing on my list</button></form>{% endif %}
 <form method="post" action="/plan" class="gap"><input type="hidden" name="recipe" value="{{ p.id }}"><input type="hidden" name="factor" value="{{ x }}"><input type="hidden" name="back" value="{{ here }}?x={{ x }}"><button>{{ 'Planned. Change the number' if planned else 'Plan this dish' }}</button></form>
 
 {% if p.warnings %}<h2>The writer warns</h2><ul class="lines">{% for t in p.warnings %}<li><span>{{ t|metric }}</span></li>{% endfor %}</ul>{% endif %}

@@ -2,8 +2,8 @@ id: nvic-advice
 name: "NVIC: wild garlic and its poisonous doubles"
 makers: "NVIC, the Dutch poisons information centre"
 url: https://nvic.umcutrecht.nl/
-licence: "Not clear: we did not find where the site says it"
-licence_url: "https://nvic.umcutrecht.nl/nl/disclaimer"
+licence: "All rights reserved, says the site of UMC Utrecht, where NVIC is. Its own page only allows parts of the yearly report"
+licence_url: https://www.umcutrecht.nl/nl/disclaimer
 retrieved: 2026-12-27
 kind: written
 gives: "Why picking wild garlic can go wrong"

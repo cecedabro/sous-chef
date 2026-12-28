@@ -164,3 +164,20 @@ The app itself, with pretend food. The page of a nutrient, the list in Learn, th
 
 ![Phone](20-one-amount-for-a-day/phone.png)
 ![Laptop](20-one-amount-for-a-day/laptop.png)
+
+## 21. Share it with friends (28 December 2026)
+
+A mock-up, with an invented name and invites. The start page, an invite, what a guest sees, my account, and the invites of the owner. Waits for Cédric's answer.
+
+![Start](21-share-with-friends/01-start-laptop.png)
+![Invite](21-share-with-friends/05-invite-phone.png)
+![Guest](21-share-with-friends/08-guest-phone.png)
+![Account](21-share-with-friends/09-account-phone.png)
+![Invites](21-share-with-friends/11-invites-phone.png)
+
+## 22. Accounts in the app (28 December 2026)
+
+The app itself, with made-up people and food. Different from round 21: invites stand on Me, and ask one number of people.
+
+![Phone](22-accounts-in-the-app/phone.png)
+![Laptop](22-accounts-in-the-app/laptop.png)

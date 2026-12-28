@@ -2,15 +2,15 @@ id: fsa-allergens
 name: "Food Standards Agency: where the 14 allergens hide"
 makers: "Food Standards Agency (UK)"
 url: https://www.hertsmere.gov.uk/asset-library/Documents/04-Environment-Refuse-Recycling/Environmental-Health/Food-Hygiene/14-Allergens.poster.pdf
-licence: "Not on the leaflet. The agency often uses the Open Government Licence, but we could not read that for this one"
-licence_url: "https://www.gov.uk/help/terms-conditions"
+licence: "Open Government Licence v3.0, say the terms of the agency for all its content, unless stated otherwise. The leaflet itself says nothing"
+licence_url: https://www.gov.uk/government/organisations/food-standards-agency/about/about-our-services
 retrieved: 2026-12-27
 kind: written
 gives: "Per allergen a few foods it is often found in, such as celery in stock cubes"
 limits: >
   Of 2014, and examples, not a complete list. A food that is not named can still contain the allergen.
 fetch: {by hand: "gone from the site of the agency; this copy is from the site of a council"}
-copy: not in git               # The licence is not clear. The copy is in ~/sous-chef-sources/fsa-allergens/ on the Mac of the owner of this repo.
+copy: not in git               # The leaflet itself names no licence. The copy is in ~/sous-chef-sources/fsa-allergens/ on the Mac of the owner of this repo.
 documents:              # which source name in knowledge/ and safety/ stands on which file
   - {file: 14-allergens-2014.pdf, proves: [fsa-2014], url: "https://www.hertsmere.gov.uk/asset-library/Documents/04-Environment-Refuse-Recycling/Environmental-Health/Food-Hygiene/14-Allergens.poster.pdf"}
 files: {}

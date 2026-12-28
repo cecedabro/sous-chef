@@ -3,6 +3,7 @@ name: Norwegian Food Composition Table (Matvaretabellen) 2026
 makers: Norwegian Food Safety Authority (Mattilsynet)
 url: https://www.matvaretabellen.no/en/
 licence: CC BY 4.0
+licence_url: https://creativecommons.org/licenses/by/4.0/
 retrieved: 2026-12-26
 kind: measured
 gives: Nutrition of 2,121 foods per 100 g, and what a piece, a clove, a slice or a spoon weighs, and a normal portion of 560 foods and dishes

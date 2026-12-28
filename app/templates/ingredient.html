@@ -24,7 +24,7 @@
 {% for x in lessons %}{{ lesson(x) }}{% endfor %}
 {% for m in own_mixes %}<p class="card"><b>Make it yourself:</b> <a href="/learn/mixes/{{ m.id|replace('/', '-') }}">{{ m.title }}</a>, {{ m.items|length }} things in it.</p>{% endfor %}
 {% if d.guides %}
-<section id="guide">{% for title, (text, url) in d.guides.items() %}<h2>{{ title }}</h2><div class="text">{{ text|metric|markdown }}</div><p class="proof">{{ out(url, 'Wikibooks Cookbook') }}, CC BY-SA 4.0</p>{% endfor %}</section>
+<section id="guide">{% for title, (text, url) in d.guides.items() %}<h2>{{ title }}</h2><div class="text">{{ text|metric|markdown }}</div><p class="proof">{{ out(url, 'Wikibooks Cookbook') }}, {{ out('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0') }}</p>{% endfor %}</section>
 {% endif %}
 
 {% if d.goes_with or d.mixes %}
@@ -38,7 +38,7 @@
 {% endif %}
 
 {% if d.swaps or d.replaces or d.instead %}
-<section id="swaps">{% if d.swaps or d.instead %}<h2>Instead of it</h2>{% for text, url in d.instead %}<div class="text">{{ text|metric|markdown }}</div><p class="proof">{{ out(url, 'Wikibooks Cookbook') }}, CC BY-SA 4.0</p>{% endfor %}
+<section id="swaps">{% if d.swaps or d.instead %}<h2>Instead of it</h2>{% for text, url in d.instead %}<div class="text">{{ text|metric|markdown }}</div><p class="proof">{{ out(url, 'Wikibooks Cookbook') }}, {{ out('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0') }}</p>{% endfor %}
 {% for i, n, text, url in d.swaps %}<div class="quote"><a href="/learn/ingredients/{{ i }}"><b class="first">{{ n }}</b></a><br>"{{ text }}" <span class="proof">{{ out(url, 'Wikibooks') }}</span></div>{% endfor %}{% endif %}
 {% if d.replaces %}<h3>It can stand in for</h3><div class="chips">{% for i, n, text, url in d.replaces %}<a class="chip" href="/learn/ingredients/{{ i }}#swaps">{{ n }}</a>{% endfor %}</div>{% endif %}</section>
 {% endif %}
