@@ -14,6 +14,7 @@ from ..logic import goals
 from ..logic.filters import Breakdown
 from ..logic.find import FREE
 from ..logic.tonight import LESSONS, lesson_for, named
+from .filter import EFFORT
 
 FIRST = ('energy-kcal', 'protein', 'carbohydrate', 'fat')                      # at once
 MORE = {'More of these': ('fibre', 'sugars', 'fat-saturated', 'salt'),          # behind one tap
@@ -99,7 +100,7 @@ def add(app, c):
         day = {s.id: s for s in goals.shares(counted, k.nutrients, you)} if one else {}
         value = lambda n: dict(id=n, name=parts[n].name, amount=parts[n].amount * times_, unit=parts[n].unit, complete=parts[n].complete, about=per == '100 g', share=day.get(n))
         known = {n for n in parts if parts[n].amount is not None}
-        out = dict(per=per, both=both, doubt=one.doubt if one else '', what=hundred.says if per == '100 g' else '', left_out='; '.join(hundred.because) if per == '100 g' else '', no_100=hundred.because[0] if not hundred.known else '', first=[value(n) for n in FIRST if n in known], more={title: [value(n) for n in some if n in known] for title, some in MORE.items()},
+        out = dict(per=per, both=both, asked=portion, doubt=one.doubt if one else '', what=hundred.says if per == '100 g' else '', left_out='; '.join(hundred.because) if per == '100 g' else '', no_100=hundred.because[0] if not hundred.known else '', first=[value(n) for n in FIRST if n in known], more={title: [value(n) for n in some if n in known] for title, some in MORE.items()},
                    unknown=[k.nutrients[n][0] for some in MORE.values() for n in some if n not in known], open=any(chosen in some for some in MORE.values()),
                    pieces=(counted.pieces, counted.piece, [(k.nutrients[n][0], counted.whole[n][0] / counted.pieces, k.nutrients[n][2]) for n in FIRST[:2] if counted.whole[n][0] is not None]) if counted.per == 'dish' and counted.pieces else None)
         bowl = c.filters.normal_portion(r)                                     # stays the same when you make more
@@ -130,7 +131,7 @@ def add(app, c):
         return c.show(request, 'step' if cooking else 'recipe', now=now, p=page, steps=steps, lesson=lesson, lines=lines, times=times,
                       care=care, bad=finder.allergens(r, c.mine), mine=c.mine, fits=[d for d in ('vegan', 'vegetarian') if finder.fits(r, d)][:1],
                       food=nutrition(r, x, value, per == 'portion'), sv=serves, x=x, needs=needs(r), busy=busy, kept=r in {s['recipe'] for s in kitchen.saved()},
-                      planned=r in {p['recipe'] for p in kitchen.plan()}, today=kitchen.today().isoformat(), cuisines=c.cuisines_of.get(r, []),
+                      minutes=finder.minutes[r], effort=c.filters.effort(r), efforts=EFFORT, planned=r in {p['recipe'] for p in kitchen.plan()}, today=kitchen.today().isoformat(), cuisines=c.cuisines_of.get(r, []),
                       exact=next((n for n, e in c.exact.items() if e.source == r), None))
 
     @app.get('/saved')

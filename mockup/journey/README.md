@@ -209,3 +209,10 @@ The app itself, with a pretend kitchen: the first part of mock-up 23 that is bui
 
 ![Phone](26-cook-step-by-step/phone.png)
 ![Laptop](26-cook-step-by-step/laptop.png)
+
+## 27. The recipe page in parts (28 December 2026)
+
+The app itself, with a pretend kitchen: the second part of mock-up 23. The facts in one line, what you still need first, and on a phone three parts. On a laptop everything stays in sight, side by side.
+
+![Phone](27-the-recipe-page-in-parts/phone.png)
+![Laptop](27-the-recipe-page-in-parts/laptop.png)

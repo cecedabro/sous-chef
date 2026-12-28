@@ -132,6 +132,11 @@
 {% if m < 120 %}{{ '%g'|format(m|round(1)) }} min{% elif m < 600 %}{{ (m|round|int) // 60 }} h{{ ' ' ~ (m|round|int) % 60 ~ ' min' if (m|round|int) % 60 }}{% else %}{{ (m / 60)|round|int }} hours{% endif %}
 {%- endmacro %}
 
+{% macro facts_of(some) %}
+{# What you want to know first of a dish, in one line. some: [(value, what it is)]; what we do not know is left out #}
+<dl class="facts">{% for value, what in some if value %}<div><dt>{{ what }}</dt><dd>{{ value }}</dd></div>{% endfor %}</dl>
+{% endmacro %}
+
 {% macro learn_now(it) %}
 {# The lesson that belongs to a step #}
 <aside class="lesson" id="lesson"><b>Learn this one tonight: {{ it.title }}</b><br>{{ it.do }} <span class="soft">{{ it.why }} <a href="/read/{{ it.source }}">Where we read this</a></span></aside>

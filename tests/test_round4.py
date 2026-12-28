@@ -139,7 +139,7 @@ class Honest(unittest.TestCase):
     def test_the_button_buys_what_the_page_calls_missing(self):
         web, kitchen = app()
         web.post('/stock', data={'name': 'salmon, lemon, flour, egg, salt, pepper'})
-        said = int(re.search(r'Put the (\d+) missing', web.get('/recipe/c/crispy-salmon?x=1').text)[1])
+        said = int(re.search(r'You still need (\d+)', web.get('/recipe/c/crispy-salmon?x=1').text)[1])
         web.post('/shopping/recipe', data={'recipe': 'c/crispy-salmon'})
         self.assertEqual(len(kitchen.shopping()), said)
 

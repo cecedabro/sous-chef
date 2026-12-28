@@ -134,6 +134,29 @@ class Recipe(unittest.TestCase):
         self.assertNotIn('/recipe/' + self.person, self.web.get('/saved').text)
         self.assertEqual(self.web.post('/save', data={'recipe': 'no/such'}).status_code, 404)
 
+    def test_what_you_still_need_comes_first_and_nothing_is_lost(self):
+        self.kitchen.put('salmon', place='fridge')
+        r = 'c/crispy-salmon'
+        page = self.page(r)
+        part = page[page.index('<section id="ingredients">'):page.index('<section id="nutrition">')]
+        need, rest = part[part.index('class="need"'):part.index('Put ')], part[part.index('Put '):]
+        n = int(re.search(r'You still need (\d+)', need)[1])
+        self.assertEqual((need.count('class="ing"'), need.count('class="missing"'), rest.count('class="missing"')), (n, n, 0))
+        self.assertEqual(part.count('class="ing"'), len(self.app.state.context.finder.page(r)['lines']))
+        self.assertIn('<small class="have">have</small>', rest)
+
+    def test_the_facts_say_only_what_we_know(self):
+        minutes, facts = self.app.state.context.finder.minutes, lambda r: self.page(r).split('<dl class="facts">')[1].split('</dl>')[0]
+        self.assertIn('<dt>time</dt>', facts(next(r for r in minutes if minutes[r])))
+        self.assertNotIn('<dt>time</dt>', facts(next(r for r in minutes if not minutes[r])))
+
+    def test_the_ingredients_lead_to_the_safety(self):
+        page = self.page('s/slow-cooker-pork-chops')
+        part = page[page.index('<section id="ingredients">'):page.index('<section id="nutrition">')]
+        self.assertIn('href="#safety"', part)
+        steps = page[page.index('<section id="steps">'):]
+        self.assertIn('75 °C in the middle', steps[steps.index('id="safety"'):steps.index('class="steps"')])
+
     def test_one_step_at_a_time(self):
         steps = len(self.app.state.context.finder.page(self.person)['steps'])
         self.assertIn('Start cooking', self.page(self.person))

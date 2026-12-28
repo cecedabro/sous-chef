@@ -1804,9 +1804,6 @@ button.side {
   fill: var(--brass);
   stroke: var(--brass);
 }
-.needs {
-  margin-top: 0;
-}
 button.time {
   margin-top: 8px;
   font-variant-numeric: tabular-nums;
@@ -1828,6 +1825,55 @@ button.time.done {
 }
 .float {
   display: none;
+}
+/* What you want to know first, in one line */
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 26px;
+  margin: 12px 0 14px;
+}
+.facts div {
+  display: flex;
+  flex-direction: column-reverse;
+  max-width: 100%;
+}
+.facts dt {
+  font-size: var(--t-small);
+  color: var(--soft);
+}
+.facts dd {
+  margin: 0;
+  font-weight: 700;
+}
+/* The parts of a recipe: side by side, on a phone one at a time */
+.parts {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  grid-template-rows: auto 1fr;
+  gap: 0 34px;
+}
+.parts > section {
+  outline: none;
+}
+.parts > :last-child {
+  grid-area: 1 / 2 / 3 / 3;
+}
+.parts-nav {
+  display: none;
+}
+.need {
+  margin: 12px 0;
+  padding: 12px 14px;
+  border-left: 3px solid var(--hot);
+  border-radius: var(--r-small);
+  background: var(--fill);
+}
+.need h3 {
+  margin: 0;
+}
+.need form {
+  margin-top: 12px;
 }
 /* Cooking one step at a time */
 .cooking {
@@ -2437,6 +2483,34 @@ button.danger {
 
 /* 16. A phone */
 @media (max-width: 780px) {
+  .parts {
+    display: block;
+    min-height: 75vh;
+  }
+  #safety, .steps li {
+    scroll-margin-top: 112px;
+  }
+  .has-timers #safety, .has-timers .steps li {
+    scroll-margin-top: 164px;
+  }
+  .parts[data-part=ingredients] > :not(#ingredients), .parts[data-part=steps] > :not(#steps), .parts[data-part=nutrition] > :not(#nutrition) {
+    display: none;
+  }
+  .parts-nav {
+    display: flex;
+    position: sticky;
+    top: 50px;
+    z-index: 7;
+    padding: 4px 0;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+  }
+  .has-timers .parts-nav {
+    top: 102px;
+  }
+  .sample .parts-nav {
+    position: static;
+  }
   .turn {
     bottom: calc(66px + env(safe-area-inset-bottom));
   }

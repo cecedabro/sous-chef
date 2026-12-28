@@ -75,10 +75,16 @@ document.addEventListener('click', e => { const l = e.target.closest('.steps li'
   kept = kept.then(() => fetch('/cooking/tick', {method: 'POST', body, keepalive: true})).then(r => { if (!r.ok) throw 0; changed(); address(location.href) }).catch(() => { show(!on); say('That step was not kept. Is the server on?') }) });
 if ($('[data-awake]') && 'wakeLock' in navigator) { const hold = () => { if (document.visibilityState === 'visible') navigator.wakeLock.request('screen').then(() => document.body.setAttribute('data-lit', '')).catch(() => {}) }; hold(); document.addEventListener('visibilitychange', hold) }
 
+// The parts of a recipe: on a phone one at a time (app.css), on a laptop all of them. Without this file everything is in sight. to: something in the part you want
+function parts(to) { const box = $('.parts'); if (!box) return; const part = [...box.children].find(s => to && s.contains(to))?.id || box.dataset.part || box.dataset.first; box.dataset.part = part;
+  $$('.parts-nav a').forEach(a => a.hash === '#' + part ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')) }
+const aim = () => { try { return location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))) } catch { return null } };
+parts(aim()); if ($('.parts') && aim()) aim().scrollIntoView();
+
 // ---- the filter. Every change goes to the server, and only what is different in its answer changes on the page, so everything can move softly
 const EASE = 'cubic-bezier(.2,.8,.2,1)', move = (e, frames, ms = 240) => calm.matches || !e.animate ? null : e.animate(frames, {duration: ms, easing: EASE});
 const keyOf = n => n.nodeType !== 1 ? '#' + n.nodeType : [n.tagName, n.id, n.dataset.key, n.dataset.pane, n.dataset.section, n.name, ['checkbox', 'radio'].includes(n.type) ? n.value : '', n.className.split?.(' ').find(c => c !== 'past')].join();
-const OURS = new Set(['open', 'data-open-now', 'aria-expanded', 'data-show']);   // what this file keeps itself
+const OURS = new Set(['data-part', 'open', 'data-open-now', 'aria-expanded', 'data-show']);   // what this file keeps itself
 const ours = n => n.closest?.('#look') && n.matches('[data-pane], .names button');
 const mine = n => n.nodeType === 1 && n.matches('.suggest, .timers');
 function patch(old, now) {
@@ -106,7 +112,7 @@ async function visit(url, options, from) { const n = ++turn, sent = options?.met
     const wrong = !r.ok && $('main [role=alert]', page);   // the same page again, with what was wrong: a password, an invite
     if (!r.ok && !wrong) { if (!sent) throw 0; return say($('h1', page)?.textContent + '. Nothing was changed.') }
     const was = cards(), at = from?.getBoundingClientRect().top, stood = $('.one-step')?.dataset.key; if (sent) $$('dialog[open]:not(#filter)').forEach(d => d.close());
-    patch($('main'), $('main', page)); if ($('.tabs')) patch($('.tabs'), $('.tabs', page)); document.title = page.title; if (!wrong) address(to); door(); suggest(); settle(); tick();
+    patch($('main'), $('main', page)); if ($('.tabs')) patch($('.tabs'), $('.tabs', page)); document.title = page.title; if (!wrong) address(to); door(); suggest(); settle(); parts(); tick();
     const step = $('.one-step'); if (step && step.dataset.key !== stood) { scrollTo({top: 0, behavior: 'instant'}); $('h2', step).focus({preventScroll: true}) }   // the next step starts at its top
     else if ((sent || from?.matches('.value')) && at && from.isConnected && scrollY > 80) scrollBy(0, from.getBoundingClientRect().top - at); const add = $('[name=add]'); if (add && String(url).includes('add=')) add.value = '';
     const here = $('#choose')?.dataset.here; if (here && !to.searchParams.has('page')) address(here);
@@ -133,7 +139,7 @@ document.addEventListener('click', e => { const timer = e.target.closest('[data-
   if (a.matches('[data-in]')) { e.preventDefault(); return placeIn(a) }
   if (a.matches('[data-back]') && inside()) { e.preventDefault(); waits(true); return history.back() }
   if (a.hash && a.pathname === location.pathname && a.search === location.search) { const to = $('#' + CSS.escape(decodeURIComponent(a.hash.slice(1)))); if (!to) return; e.preventDefault(); address(a.href);
-    return soft(() => { to.scrollIntoView({behavior: 'instant'}); to.tabIndex = -1; to.focus({preventScroll: true}) }) }
+    return soft(() => { parts(to); const box = to.closest('.parts'); if (!box || to.parentNode !== box || $('.parts-nav').offsetParent === null) to.scrollIntoView({behavior: 'instant'}); else { const low = $('.bar-top').getBoundingClientRect().bottom + $('.parts-nav').offsetHeight, top = box.getBoundingClientRect().top; if (top < low || top > innerHeight / 2) scrollBy({top: top - low, behavior: 'instant'}) } to.tabIndex = -1; to.focus({preventScroll: true}) }) }
   if (a.matches('[data-swap]')) { e.preventDefault(); return visit(a.href, undefined, a) }
   if (a.matches('.tabs a, .me')) pick(a);   // you see at once that it heard you
   waits(true) });
