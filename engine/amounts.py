@@ -43,6 +43,8 @@ CUT = r'chopped|sliced|diced|grated|shredded|crumbled|mashed|ground|cubes|halves
 PART = r'\b(cloves?|slices?|stalks?|fillets?|lea(?:f|ves)|wedges?|florets?|ribs?|halves|half|pieces?|segments?|strips?|cubes?|juiced|juice|zest|peel|rind)\b'
 NOT_ONE = re.compile(r'(?:punnet|portion|serving|bundle|slab|rack|volume|square|chunk|round|squirt|grind|sprinkle|couple|teacup|shot|tuber|link|rasher|can|tin|pack|package|packet|bag|box|jar|bottle|bunch|handful|head|stick|pinch|dash|sprig|piece|inch|cm|strip|cube|part|drop|glass|bowl|scoop|block|sheet|bulb|knob|spoon|ladle|envelope|container|carton|cup)')
 EACH_PERSON = re.compile(r'(?i)\b(?:per person|per persoon|for each person|p\.p\.)')
+SOME_OF_EACH = re.compile(r'(?i)[\W\d½¼¾]*(?:ea\.?|each)\b.*,.*\band\b')       # "2 each chicken thighs, legs, and breasts": we would count only the thighs
+SIZES = ('small', 'medium', 'large')
 BIRDS = {'chicken', 'turkey', 'duck', 'goose'}
 PARTS = r'(?i)\b(?:breasts?|thighs?|legs?|wings?|drumsticks?|borst\w*|dij\w*|poten|bouten|vleugels?)\b'
 DUTCH_CAN = re.compile(r'(?i)\bblik')
@@ -58,20 +60,28 @@ def grams(k, ingredient, line):
     said = said_weight(line)
     if said: return None if said is UNSURE else said
     if ingredient == 'bacon':
-        if state_of(line) == 'cooked': return None                               # a slice is weighed raw, and gets lighter in the pan
         line = re.sub(r'(?i)\bstrip(s?)\b', r'slice\1', line)
     if ingredient in BIRDS and re.search(PARTS, line): return None               # a chicken breast does not weigh a chicken
+    if ingredient.startswith('chicken') and SOME_OF_EACH.match(line) or ingredient == 'pork-chop' and re.search(r'(?i)\bthin\b', line): return None
     first = re.match(r'\s*' + NUMBER + RANGE + r'\s*([a-zA-Z]+)?', line)
     if not first: return None
     n, word = number(first), first[9] or ''
     known = {u: (g, f'"{food}", {k.sources[source][0]}') for u, g, food, source in k.portions(ingredient)}
+    if ingredient == 'bacon' and state_of(line) == 'cooked':                    # a slice gets much lighter in the pan
+        known = {'slice': known['slice cooked']} if 'slice cooked' in known else {}
     unit = word.lower() if word.lower() in VOLUME else word.lower().rstrip('s')
     if unit in VOLUME: return by_volume(ingredient, n, word, unit, known, line)
     if unit in ONES and unit in known: return times(n, word, known[unit])
     if 'cube' in known and re.search(r'(?i)\bcubes?\b', line): return times(n, 'cubes', known['cube'])               # "2 chicken stock cubes"
+    if 'can small' in known and re.match(r'(?i)[\W\d]*\(?small\)? (?:can|tin)s?\b', line): return times(n, 'small can', known['can small'])
+    if 'package' in known and unit in ('package', 'packet', 'pack', 'box', 'boxe'): return times(n, word, known['package'])
+    if ingredient == 'chicken-breast' and 'piece' in known and re.search(r'(?i)\bbreast hal(?:f|ves)\b', line):
+        return Weight(n * known['piece'][0] / 2, f'{n:g} halves of a breast of {known["piece"][0]:g} g ({known["piece"][1]})')
     if unit in ('can', 'tin'): return times(n, word, known.get('can drained') or known.get('can') or can_size(k, ingredient, written))
     part = re.search(PART, re.split(r'[,(]', line)[0].lower())
     if part: return by_part(n, part[1], known)
+    named = next((u for u in known if u.startswith('piece ') and u[6:] not in SIZES and re.search(rf'(?i)\b{re.escape(u[6:])}\b', line)), None)          # "1 top sirloin steak"
+    if named: return None if state_of(line) == 'cooked' or n >= MOST else times(n, named[6:], known[named])
     return None if NOT_ONE.match(unit) or n >= MOST or ingredient in OWN_SIZE else by_piece(n, unit, known)
 
 
@@ -131,7 +141,7 @@ def by_volume(ingredient, n, word, unit, known, line):
         g, food = known['teaspoon']
         return Weight(n * 3 * g, f'{n:g} {word}; three teaspoons of {g:g} g ({food})')
     cut = re.search(rf'(?i)\b({CUT})\b', line)
-    measure = next((u for u in (cut and f'decilitre {cut[1].lower()}', 'decilitre') if u in known), None)
+    measure = next((u for u in (state_of(line) == 'cooked' and 'decilitre cooked', cut and f'decilitre {cut[1].lower()}', 'decilitre') if u in known), None)
     if not measure: return None
     g, food = known[measure]
     return Weight(n * VOLUME[unit] * g, f'{n:g} {word}; a {measure} is {g:g} g ({food})')
@@ -145,7 +155,7 @@ def by_part(n, word, known):
 
 def by_piece(n, word, known):
     """"4 potatoes", "1 small onion". A size that the table does not have: the ordinary one."""
-    size = f'piece {word}' if word in ('small', 'medium', 'large') else 'piece'
+    size = f'piece {word}' if word in SIZES else 'piece'
     one = known.get(size) or known.get('piece') or known.get('piece medium')
     return Weight(n * one[0], f'{n:g} of about {one[0]:g} g ({one[1]})') if one else None
 
