@@ -394,6 +394,16 @@ One model: a filter is a field in `Wish` and a method with `@filter` above it, t
 - **Make it yourself:** `engine/homemade.py`. 163 ingredients have 261 recipes; about 1,780 recipes use one of those. 184 have the same name, 77 nearly. By name alone, so a few pairs that are something else are listed by hand in that file. There is no recipe for butter.
 - **Pans and trays that matter:** the words are in `engine/vessels.yaml`, read in the same way as the tools. 1,390 recipes name one.
 
+### Search in the ingredients
+
+`app/logic/foods.py`: "the most iron per 100 g". The filters are at least and at most of any nutrient, group, season, at home, diet, allergies, and numbers known or not. They answer yes, no or not known, as with the dishes, and what is not known is counted.
+
+- **Raw or cooked:** the numbers are of the food as you buy it, or only of cooked food with `state='cooked'`. Every hit says its state and the name of the food in the table.
+- **Per 100 g or per normal portion:** the portions come from `knowledge/portions.yaml`. No portion known = not known, never a guess.
+- **Dried herbs** are at the top for iron, with the sentence "you eat little of it: a teaspoon, dried is 1 g".
+- **Borrowed numbers** do not count here: a red onion with the numbers of an onion has none of its own.
+- **Season:** we know it for 25 ingredients only. The others are "not known", not "out of season".
+
 ### Map
 
 `engine/cuisines.py`, `world_map`. Countries and regions follow the [list of the United Nations](https://unstats.un.org/unsd/methodology/m49/overview/), in [cuisine-places.yaml](../knowledge/cuisine-places.yaml). 2,108 recipes name no cuisine and are not on it.
