@@ -133,9 +133,6 @@ class Recent:
         return out
 
 
-ESTIMATE = 'An estimate from the ingredients, roughly counted for how they are cooked where we know it. Not measured, and not medical advice.'
-
-
 @dataclass(frozen=True)
 class Breakdown:
     """Where one number of a dish comes from. The amounts of `gives` add up to `total`"""
@@ -147,7 +144,7 @@ class Breakdown:
     complete: bool                                      # False: the real total is this or more
     gives: tuple                                        # engine.portion.Gives, the most first
     without: tuple                                      # the foods without a number, by name
-    says: str                                           # the line that always stands with it: an estimate, not measured
+    says: str = 'An estimate from the ingredients, roughly counted for how they are cooked where we know it. Not measured, and not medical advice.'      # always show it
 
 
 @dataclass(frozen=True)
@@ -351,7 +348,7 @@ class Filters:
         total, missing = (c.amounts or c.whole)[nutrient]
         name, _, unit, _ = self.k.nutrients[nutrient]
         gives = breakdown(self.k, self.finder.page(recipe)['lines'], nutrient, c.servings) if total is not None else ()
-        return Breakdown(name, unit, total, c.per, c.servings, total is not None and not missing, gives, missing, ESTIMATE)
+        return Breakdown(name, unit, total, c.per, c.servings, total is not None and not missing, gives, missing)
 
     # ---- all together
     def on(self, wish):
