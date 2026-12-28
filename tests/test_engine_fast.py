@@ -43,6 +43,7 @@ class Fast(unittest.TestCase):
             self.assertLess(asked, 300, path)                               # it was 9,500
 
     def test_something_new_is_compared_once(self):
+        self.app.state.context.filters.warm()                               # as python -m app does at the start
         self.page.get('/')
         self.kitchen.put('broccoli', place='fridge')
         compared, _ = self.work('/')

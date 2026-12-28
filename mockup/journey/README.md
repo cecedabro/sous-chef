@@ -216,3 +216,10 @@ The app itself, with a pretend kitchen: the second part of mock-up 23. The facts
 
 ![Phone](27-the-recipe-page-in-parts/phone.png)
 ![Laptop](27-the-recipe-page-in-parts/laptop.png)
+
+## 28. The filter with four parts (28 December 2026)
+
+The app itself, with a pretend kitchen: the last part of mock-up 23. Quick picks on Cook, four parts on top, what is on above them, the number of dishes behind every choice, and nutrition per 100 g with only the sliders you add.
+
+![Phone](28-the-filter-with-four-parts/phone.png)
+![Laptop](28-the-filter-with-four-parts/laptop.png)

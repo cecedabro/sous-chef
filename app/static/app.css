@@ -1307,8 +1307,13 @@ button.unfold {
 /* Quick picks: small paintings */
 .picks {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
-  gap: 12px;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(86px, 118px);
+  justify-content: start;
+  gap: 8px;
+  margin: 14px 0 0;
+  overflow-x: auto;
+  scrollbar-width: none;
 }
 .pick > a:first-child, .pick .plus {
   position: relative;
@@ -1331,6 +1336,13 @@ button.unfold {
   display: block;
   padding: 7px 8px;
   font-weight: 500;
+}
+.picks .pick {
+  display: flex;
+  flex-direction: column;
+}
+.pick > a:first-child {
+  flex: 1;
 }
 .pick > a[aria-current] {
   border-color: var(--brass);
@@ -1444,23 +1456,6 @@ input[type=range]::-moz-range-thumb {
   border-radius: 50%;
   background: var(--cream);
 }
-.stops {
-  display: flex;
-  justify-content: space-between;
-}
-.stops button {
-  min-width: 34px;
-  padding: 0;
-  border: 0;
-  background: none;
-  color: var(--soft);
-  font-size: var(--t-small);
-  font-weight: 400;
-}
-.stops button[aria-current] {
-  color: var(--brass);
-  font-weight: 700;
-}
 /* Nutrition: one slider for each macro, one list for each vitamin or mineral. What is set lights up */
 .macros .slide {
   border-bottom: 1px solid var(--line);
@@ -1509,13 +1504,6 @@ button.side {
   font-size: var(--t-tiny);
   line-height: 1.3;
 }
-.micro select {
-  width: 100%;
-  min-height: 44px;
-  padding: 4px 8px;
-  background-color: var(--deep);
-  font-size: var(--t-small);
-}
 .micro.by-number {
   grid-template-columns: 1fr auto auto;
 }
@@ -1556,10 +1544,6 @@ button.side {
 .hit > p {
   margin: 2px 0 0 58px;
   font-size: var(--t-small);
-}
-.micro.set select {
-  border-color: var(--edge);
-  color: var(--brass);
 }
 [data-pane=nutrition]:has([name=part][value=micros]:checked) .macros, [data-pane=nutrition]:not(:has([name=part][value=micros]:checked)) .micros {
   display: none;
@@ -1619,6 +1603,111 @@ button.side {
 }
 .land.on {
   box-shadow: inset 0 0 0 3px var(--ink);
+}
+/* The filter of Cook: what is on, four names on top, and tiles with the number of dishes behind them */
+.cabinet.on-top[open] {
+  grid-template: auto auto auto minmax(0, 1fr) auto / minmax(0, 1fr);
+}
+.on-top .on-now {
+  margin: 0;
+  padding: 8px 14px;
+  align-items: center;
+  max-height: 122px;
+  overflow-y: auto;
+}
+.on-now .plain {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  color: var(--soft);
+  font-size: var(--t-small);
+}
+.on-top .names {
+  display: flex;
+  overflow: hidden;
+}
+.on-top .names button {
+  display: grid;
+  grid-template-columns: auto;
+  justify-content: center;
+  flex: 1 1 auto;
+  width: auto;
+  min-height: 46px;
+  padding: 0 6px;
+}
+.on-top .names .icon {
+  display: none;
+}
+.on-top .names button::before {
+  border-left: 0;
+  border-bottom: 3px solid var(--brass);
+}
+.on-top .foot .main {
+  flex: 1;
+}
+.options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(76px, 1fr));
+  gap: 6px;
+  margin: 6px 0;
+}
+.options:has(> :nth-child(5):last-child) {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.options label, .options button {
+  position: relative;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 1px;
+  min-height: 54px;
+  padding: 5px 4px;
+  border: 1.5px solid transparent;
+  border-radius: var(--r-small);
+  background: var(--deep);
+  color: var(--ink);
+  font-size: var(--t-small);
+  line-height: 1.2;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color var(--quick), background var(--quick);
+}
+.options input {
+  position: absolute;
+  opacity: 0;
+}
+.options b {
+  font-weight: 600;
+}
+.options small {
+  color: var(--soft);
+  font-size: var(--t-tiny);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+.options label:has(input:checked), .options button[aria-current] {
+  border-color: var(--brass);
+  background: var(--lit);
+}
+.options label:has(:focus-visible) {
+  outline: 3px solid var(--focus);
+}
+.options .zero b {
+  color: var(--soft);
+}
+.switch small {
+  font-weight: 400;
+  opacity: .8;
+}
+.off {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  min-height: 44px;
+  margin-right: -10px;
+  color: var(--soft);
+  font-size: var(--t-lead);
+  text-decoration: none;
 }
 /* The small box in the kitchen */
 .box {
