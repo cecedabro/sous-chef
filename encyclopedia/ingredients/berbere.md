@@ -15,7 +15,7 @@ Spice mixture in Ethiopia and Eritrea. [Wikipedia](https://en.wikipedia.org/wiki
 ## Goes with
 
 - **[cilantro](../ingredients/cilantro.md)**: 19 of our 22 recipes with berbere have it, 15.3 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 17 of our 22 recipes with berbere have it, 9.3 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 17 of our 22 recipes with berbere have it, 9.4 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 13 of our 22 recipes with berbere have it, 17.1 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 15 of our 22 recipes with berbere have it, 10.5 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 14 of our 22 recipes with berbere have it, 11.8 times as often as by chance

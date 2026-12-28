@@ -27,7 +27,7 @@ Nutritionally dense or sweet food product from the seed of Theobroma cacao - coc
 - **[egg yolk](../ingredients/egg-yolk.md)**: 8 of our 35 recipes with chocolate have it, 7.9 times as often as by chance
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: 4 of our 35 recipes with chocolate have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 35 recipes with chocolate have it, 9.3 times as often as by chance
-- **[mascarpone](../ingredients/mascarpone.md)**: 3 of our 35 recipes with chocolate have it, 16.5 times as often as by chance
+- **[mascarpone](../ingredients/mascarpone.md)**: 3 of our 35 recipes with chocolate have it, 16.6 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 35 recipes with chocolate have it, 5.6 times as often as by chance
 - **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 35 recipes with chocolate have it, 6.5 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 14 of our 35 recipes with chocolate have it, 2.1 times as often as by chance

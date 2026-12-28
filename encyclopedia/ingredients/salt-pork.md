@@ -18,7 +18,7 @@ Salt-cured pork, usually prepared from pork belly, or, more rarely, fatback.. [W
 
 ## Goes with
 
-- **[clam](../ingredients/clam.md)**: 3 of our 6 recipes with salt pork have it, 265.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[clam](../ingredients/clam.md)**: 3 of our 6 recipes with salt pork have it, 265.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 6 recipes with salt pork have it, 11.4 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 3 of our 6 recipes with salt pork have it, 7.2 times as often as by chance
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes

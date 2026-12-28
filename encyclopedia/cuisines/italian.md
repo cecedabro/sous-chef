@@ -1,6 +1,6 @@
 # Italian cuisine
 
-Counted in our own 163 open recipes, so this shows what those cooks do, not a whole country. Background: [article](../../catalogue/cuisines/italian.md).
+Counted in our own 164 open recipes, so this shows what those cooks do, not a whole country. Background: [article](../../catalogue/cuisines/italian.md).
 
 ## Spices and herbs that stand out
 
@@ -9,7 +9,7 @@ Counted in our own 163 open recipes, so this shows what those cooks do, not a wh
 - [oregano](../ingredients/oregano.md): in 22 recipes, 5 times as often as in all recipes
 - [rosemary](../ingredients/rosemary.md): in 11 recipes, 2.6 times as often as in all recipes
 - [chile flakes](../ingredients/chile-flakes.md): in 5 recipes, 2.2 times as often as in all recipes
-- [parsley](../ingredients/parsley.md): in 25 recipes, 1.9 times as often as in all recipes
+- [parsley](../ingredients/parsley.md): in 25 recipes, 1.8 times as often as in all recipes
 - [bay leaf](../ingredients/bay-leaf.md): in 12 recipes, 1.7 times as often as in all recipes
 - [thyme](../ingredients/thyme.md): in 11 recipes, 1.6 times as often as in all recipes
 - [garlic powder](../ingredients/garlic-powder.md): in 7 recipes, 1.6 times as often as in all recipes
@@ -23,7 +23,7 @@ Counted in our own 163 open recipes, so this shows what those cooks do, not a wh
 - [penne](../ingredients/penne.md): in 3 recipes, 13 times as often as in all recipes
 - [marinara sauce](../ingredients/marinara-sauce.md): in 6 recipes, 12 times as often as in all recipes
 - [pecorino](../ingredients/pecorino.md): in 4 recipes, 12 times as often as in all recipes
-- [mozzarella](../ingredients/mozzarella.md): in 23 recipes, 11 times as often as in all recipes
+- [mozzarella](../ingredients/mozzarella.md): in 23 recipes, 10 times as often as in all recipes
 - [pasta](../ingredients/pasta.md): in 14 recipes, 9 times as often as in all recipes
 - [ricotta](../ingredients/ricotta.md): in 10 recipes, 9 times as often as in all recipes
 - [parmesan](../ingredients/parmesan.md): in 38 recipes, 9 times as often as in all recipes
@@ -47,8 +47,8 @@ Counted in our own 163 open recipes, so this shows what those cooks do, not a wh
 
 - [boil](../methods/boil.md): 48% of the recipes (34% overall)
 - [fry](../methods/fry.md): 39% of the recipes (32% overall)
+- [bake](../methods/bake.md): 27% of the recipes (29% overall)
 - [simmer](../methods/simmer.md): 27% of the recipes (19% overall)
-- [bake](../methods/bake.md): 26% of the recipes (29% overall)
 - [reduce](../methods/reduce.md): 17% of the recipes (15% overall)
 - [melt](../methods/melt.md): 13% of the recipes (14% overall)
 

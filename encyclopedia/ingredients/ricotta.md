@@ -23,10 +23,10 @@ decilitre: about 104.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 - **[mozzarella](../ingredients/mozzarella.md)**: 11 of our 29 recipes with ricotta have it, 28.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.62)
 - **[parmesan](../ingredients/parmesan.md)**: 12 of our 29 recipes with ricotta have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[spinach](../ingredients/spinach.md)**: 6 of our 29 recipes with ricotta have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[spinach](../ingredients/spinach.md)**: 6 of our 29 recipes with ricotta have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[egg](../ingredients/egg.md)**: 21 of our 29 recipes with ricotta have it, 3.7 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 10 of our 29 recipes with ricotta have it, 13.1 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 6 of our 29 recipes with ricotta have it, 9.2 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 6 of our 29 recipes with ricotta have it, 9.3 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 6 of our 29 recipes with ricotta have it, 7.2 times as often as by chance
 - **[cream cheese](../ingredients/cream-cheese.md)**: 3 of our 29 recipes with ricotta have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[tomato paste](../ingredients/tomato-paste.md)**: 6 of our 29 recipes with ricotta have it, 5.6 times as often as by chance
@@ -45,7 +45,7 @@ decilitre: about 104.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 10 of 163 recipes
+- [italian](../cuisines/italian.md): in 10 of 164 recipes
 
 ## Nutrition per 100 g
 

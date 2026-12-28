@@ -56,7 +56,7 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 - [ethiopian](../cuisines/ethiopian.md): in 3 of 39 recipes
 - [british](../cuisines/british.md): in 5 of 82 recipes
 - [french](../cuisines/french.md): in 3 of 94 recipes
-- [italian](../cuisines/italian.md): in 4 of 163 recipes
+- [italian](../cuisines/italian.md): in 4 of 164 recipes
 
 ## Nutrition per 100 g
 

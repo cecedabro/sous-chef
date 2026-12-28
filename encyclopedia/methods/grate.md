@@ -2,7 +2,7 @@
 
 No heat.
 
-Words we look for: grate, zest. Named in 323 of 4247 recipes.
+Words we look for: grate, zest. Named in 323 of 4248 recipes.
 
 ## Ingredients that get this most
 

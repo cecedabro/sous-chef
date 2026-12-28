@@ -64,7 +64,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Eggplant), 
 ## Cuisines that use it most
 
 - [indian](../cuisines/indian.md): in 6 of 186 recipes
-- [italian](../cuisines/italian.md): in 3 of 163 recipes
+- [italian](../cuisines/italian.md): in 3 of 164 recipes
 
 ## Nutrition per 100 g
 

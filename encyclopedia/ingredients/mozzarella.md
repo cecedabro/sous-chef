@@ -62,7 +62,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mozzarella_
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 23 of 163 recipes
+- [italian](../cuisines/italian.md): in 23 of 164 recipes
 - [american](../cuisines/american.md): in 11 of 473 recipes
 
 ## Nutrition per 100 g

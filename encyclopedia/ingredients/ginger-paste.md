@@ -10,7 +10,7 @@
 ## Goes with
 
 - **[garlic paste](../ingredients/garlic-paste.md)**: 11 of our 16 recipes with ginger paste have it, 194.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.85)
-- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 16 recipes with ginger paste have it, 54.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 16 recipes with ginger paste have it, 54.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
 - **[turmeric](../ingredients/turmeric.md)**: 9 of our 16 recipes with ginger paste have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[chile powder](../ingredients/chile-powder.md)**: 7 of our 16 recipes with ginger paste have it, 22.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[cumin](../ingredients/cumin.md)**: 9 of our 16 recipes with ginger paste have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)

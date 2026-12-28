@@ -19,7 +19,7 @@ Seasoning made from granulated lemon zest and cracked black peppercorns. [Wikipe
 
 ## Goes with
 
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 12 of our 17 recipes with lemon pepper have it, 13.1 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 12 of our 17 recipes with lemon pepper have it, 13.2 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 8 of our 17 recipes with lemon pepper have it, 18.3 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 7 of our 17 recipes with lemon pepper have it, 15.3 times as often as by chance
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 5 of our 17 recipes with lemon pepper have it, 25.5 times as often as by chance

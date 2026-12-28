@@ -25,7 +25,7 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[ricotta](../ingredients/ricotta.md)**: 6 of our 63 recipes with spinach have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[ricotta](../ingredients/ricotta.md)**: 6 of our 63 recipes with spinach have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[salsa](../ingredients/salsa.md)**: 4 of our 63 recipes with spinach have it, 22.5 times as often as by chance
 - **[parmesan](../ingredients/parmesan.md)**: 9 of our 63 recipes with spinach have it, 5.4 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 7 of our 63 recipes with spinach have it, 6.6 times as often as by chance
@@ -77,7 +77,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Spinach), C
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 8 of 163 recipes
+- [italian](../cuisines/italian.md): in 8 of 164 recipes
 - [mexican](../cuisines/mexican.md): in 3 of 68 recipes
 
 ## Nutrition per 100 g

@@ -21,7 +21,7 @@ decilitre crumbled: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../
 
 ## Goes with
 
-- **[kalamata olive](../ingredients/kalamata-olive.md)**: 3 of our 21 recipes with feta have it, 121.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[kalamata olive](../ingredients/kalamata-olive.md)**: 3 of our 21 recipes with feta have it, 121.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[oregano](../ingredients/oregano.md)**: 7 of our 21 recipes with feta have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[olive oil](../ingredients/olive-oil.md)**: 13 of our 21 recipes with feta have it, 4.1 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 3 of our 21 recipes with feta have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)

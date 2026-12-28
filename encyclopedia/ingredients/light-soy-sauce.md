@@ -25,7 +25,7 @@ decilitre: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[spring onion](../ingredients/spring-onion.md)**: 11 of our 17 recipes with light soy sauce have it, 18.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[sesame oil](../ingredients/sesame-oil.md)**: 5 of our 17 recipes with light soy sauce have it, 37.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[ginger](../ingredients/ginger.md)**: 7 of our 17 recipes with light soy sauce have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 17 recipes with light soy sauce have it, 74.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 17 recipes with light soy sauce have it, 75.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 17 recipes with light soy sauce have it, 50.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 17 recipes with light soy sauce have it, 25.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 17 recipes with light soy sauce have it, 19.6 times as often as by chance

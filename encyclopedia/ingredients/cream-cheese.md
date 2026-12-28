@@ -63,7 +63,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cream_Chees
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 14 of 473 recipes
-- [italian](../cuisines/italian.md): in 4 of 163 recipes
+- [italian](../cuisines/italian.md): in 4 of 164 recipes
 
 ## Nutrition per 100 g
 

@@ -57,7 +57,7 @@ Finely chopped beef. [Wikipedia](https://en.wikipedia.org/wiki/Ground_beef) · [
 - [mexican](../cuisines/mexican.md): in 5 of 68 recipes
 - [american](../cuisines/american.md): in 32 of 473 recipes
 - [dutch](../cuisines/dutch.md): in 3 of 50 recipes
-- [italian](../cuisines/italian.md): in 8 of 163 recipes
+- [italian](../cuisines/italian.md): in 8 of 164 recipes
 
 ## Nutrition per 100 g
 

@@ -30,7 +30,7 @@ decilitre: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[raisin](../ingredients/raisin.md)**: 9 of our 62 recipes with walnut have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[dried apple](../ingredients/dried-apple.md)**: 5 of our 62 recipes with walnut have it, 34.2 times as often as by chance
+- **[dried apple](../ingredients/dried-apple.md)**: 5 of our 62 recipes with walnut have it, 34.3 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 19 of our 62 recipes with walnut have it, 3.8 times as often as by chance
 - **[cornbread](../ingredients/cornbread.md)**: 4 of our 62 recipes with walnut have it, 27.4 times as often as by chance
 - **[date](../ingredients/date.md)**: 3 of our 62 recipes with walnut have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)

@@ -25,7 +25,7 @@ Type of seasoning. [Wikipedia](https://en.wikipedia.org/wiki/Italian_seasoning) 
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 8 of 163 recipes
+- [italian](../cuisines/italian.md): in 8 of 164 recipes
 - [american](../cuisines/american.md): in 6 of 473 recipes
 
 ## Nutrition per 100 g

@@ -15,7 +15,9 @@ The licence of each source, with a link, is on its card. The app shows them all 
 | [fsa-allergens](fsa-allergens/source.yaml) | The terms of the agency: all its content under the Open Government Licence, unless stated otherwise. The leaflet, on the site of a council, says nothing | Which allergen can be in which food | No | The card now has this licence. Before it said "not clear". The new guide of the agency has the 14 allergens but not the hidden ones, so it cannot take the place of the leaflet |
 | [health-council](health-council/source.yaml) | The website is CC0, but each report says all rights reserved | Dutch daily amounts next to those of EFSA, and advice for a week | No sentence; about 35 daily amounts, 28 of them from one report | None now. **Not clear** for that many numbers, see below |
 | [henry-2005](henry-2005/source.yaml) | Copyright of the publisher | The formula for energy | A formula, no text | None |
+| [home-pizza](home-pizza/source.yaml) | All rights reserved | Where the stone goes in a normal oven, and about how long a pizza bakes | No | None |
 | [nvic-advice](nvic-advice/source.yaml) | UMC Utrecht: all rights reserved. NVIC itself only allows parts of its yearly report | What wild garlic is mistaken for, and that the smell is no proof | No | None. The open BfR page is named next to it |
+| [pizza-napoletana](pizza-napoletana/source.yaml) | AVPN: all rights reserved. The European text may be used again | Amounts, times and temperatures for our own pizza dough, in our own words | No | None |
 | [protein-studies](protein-studies/source.yaml) | One CC BY, one CC BY-NC: not for commercial use | Grams of protein for strength training. Both articles are in git | No | None while nobody pays for the app |
 | [rivm-advice](rivm-advice/source.yaml) | Rights with RIVM; its reports may be used with the name, web pages are not mentioned | No honey under 1 year, no home-made garlic oil, where the fox tapeworm is | No | None |
 | [sport-dietitians](sport-dietitians/source.yaml) | Copyright of the makers | One range: 1.2 to 2.0 g protein per kg | No | None |
@@ -41,6 +43,7 @@ What we changed in the tables: other names, one unit per nutrient, and an averag
 | What | From | Allowed? | Repair |
 |---|---|---|---|
 | Recipes, also the exact ones | Wikibooks | Yes, CC BY-SA. The name and the link were on the page | The licence is a link now |
+| Our own recipes, in `catalogue/own/` | Written by us, with the source of each number | Yes | None |
 | Text on top of a cuisine, a method and a mix | Copied from Wikipedia and Wikibooks | Yes, but **the page named no source and no licence** | It does now |
 | Articles | The same | Yes, but most named only the address. An article made from more pages already named each page and the licence | Licence and what we changed added |
 | Paintings of food and dishes | Made by AI on our own computer from words | Yes. Photos of others were only looked at; they are not in the app or in git | Said on the page Sources too |

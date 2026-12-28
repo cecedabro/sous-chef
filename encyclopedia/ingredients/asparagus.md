@@ -17,7 +17,7 @@ piece: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 10 recipes with asparagus have it, 3.3 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 10 recipes with asparagus have it, 3.4 times as often as by chance
 - **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pea](../ingredients/pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes

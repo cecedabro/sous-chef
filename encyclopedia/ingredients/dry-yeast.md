@@ -30,7 +30,7 @@ decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 - [dutch](../cuisines/dutch.md): in 3 of 50 recipes
 - [nigerian](../cuisines/nigerian.md): in 7 of 153 recipes
-- [italian](../cuisines/italian.md): in 6 of 163 recipes
+- [italian](../cuisines/italian.md): in 6 of 164 recipes
 - [french](../cuisines/french.md): in 3 of 94 recipes
 
 ## Nutrition per 100 g

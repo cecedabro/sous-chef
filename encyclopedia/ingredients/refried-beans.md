@@ -8,7 +8,7 @@ Mexican dish. [Wikipedia](https://en.wikipedia.org/wiki/Refried_beans) · [Wikid
 
 ## Goes with
 
-- **[lettuce](../ingredients/lettuce.md)**: 3 of our 5 recipes with refried beans have it, 65.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[lettuce](../ingredients/lettuce.md)**: 3 of our 5 recipes with refried beans have it, 65.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[sour cream](../ingredients/sour-cream.md)**: 3 of our 5 recipes with refried beans have it, 30.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[tomato](../ingredients/tomato.md)**: 3 of our 5 recipes with refried beans have it, 6.8 times as often as by chance
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes

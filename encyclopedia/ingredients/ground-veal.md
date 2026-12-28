@@ -14,7 +14,7 @@
 
 ## Goes with
 
-- **[ground pork](../ingredients/ground-pork.md)**: 3 of our 3 recipes with ground veal have it, 249.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[ground pork](../ingredients/ground-pork.md)**: 3 of our 3 recipes with ground veal have it, 249.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
 - **[parsley](../ingredients/parsley.md)**: 3 of our 3 recipes with ground veal have it, 12.1 times as often as by chance
 - **[pork](../ingredients/pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); not in our own recipes
 - **[ground beef](../ingredients/ground-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes

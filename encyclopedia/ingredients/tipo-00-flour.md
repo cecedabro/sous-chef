@@ -44,5 +44,9 @@ Wheat flour, type 45 (for pastry) (as-sold; the closest food in the table).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 9440. A nutrient that is not listed is not known.
 
+## Recipes (1)
+
+- [Neapolitan Pizza Dough](../../catalogue/own/neapolitan-pizza-dough.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

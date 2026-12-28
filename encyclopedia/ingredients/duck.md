@@ -26,7 +26,7 @@ Common name for many species in the bird family Anatidae. [Wikipedia](https://en
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 10 recipes with duck have it, 3.3 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 10 recipes with duck have it, 3.4 times as often as by chance
 - **[duck fat](../ingredients/duck-fat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes

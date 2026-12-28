@@ -30,7 +30,7 @@ piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 46 of our 374 recipes with tomato have it, 4.5 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 32 of our 374 recipes with tomato have it, 5.4 times as often as by chance
 - **[bell pepper](../ingredients/bell-pepper.md)**: 36 of our 374 recipes with tomato have it, 4.6 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 17 of our 374 recipes with tomato have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[lettuce](../ingredients/lettuce.md)**: 17 of our 374 recipes with tomato have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[cumin](../ingredients/cumin.md)**: 68 of our 374 recipes with tomato have it, 2.8 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 60 of our 374 recipes with tomato have it, 3.0 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 46 of our 374 recipes with tomato have it, 3.6 times as often as by chance

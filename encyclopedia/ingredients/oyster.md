@@ -23,7 +23,7 @@ piece: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[mace](../ingredients/mace.md)**: 5 of our 12 recipes with oyster have it, 80.4 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 5 of our 12 recipes with oyster have it, 80.5 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 5 of our 12 recipes with oyster have it, 7.8 times as often as by chance
 - **[cream](../ingredients/cream.md)**: 3 of our 12 recipes with oyster have it, 12.5 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 3 of our 12 recipes with oyster have it, 8.2 times as often as by chance
