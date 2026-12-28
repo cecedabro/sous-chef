@@ -112,7 +112,8 @@ async function visit(url, options, from) { const n = ++turn, sent = options?.met
       if (!a) move(e, [{opacity: 0}, {opacity: 1}]); else if (a.left !== b.left || a.top !== b.top) move(e, [{transform: `translate(${a.left - b.left}px, ${a.top - b.top}px)`}, {transform: 'none'}]) }) }
   catch { if (n !== turn) return; if (sent) say('That did not work. Is the server on? Look first if it was done, before you try again.'); else location.href = url } finally { if (n === turn) waits(false) } }
 const changed = () => { try { sessionStorage.setItem('changes', changes() + 1) } catch {} };
-function say(text) { $('main > .said')?.remove(); const line = make('div', '', 'said'); line.setAttribute('role', 'status'); line.append(make('span', text)); $('main').prepend(line) }
+// In the open window when there is one: the page behind it is out of sight
+function say(text) { const room = $$('dialog[open]').pop() || $('main'); $$('main > .said, dialog > .said').forEach(e => e.remove()); const line = make('div', '', 'said'); line.setAttribute('role', 'status'); line.append(make('span', text)); room.prepend(line) }
 // Something is on its way: a thin line in the bar, but only when it takes longer than a moment
 let slow; const waits = on => { clearTimeout(slow); if (on) slow = setTimeout(() => document.body.setAttribute('aria-busy', 'true'), 200); else document.body.removeAttribute('aria-busy') };
 
