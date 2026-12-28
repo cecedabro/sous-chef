@@ -201,7 +201,7 @@ class Chooser:
         for n in dict.fromkeys(('energy-kcal', 'protein', *wish.per_serving)):
             p = shown.get(n)
             if p and p.amount is not None and not (one and s.doubt and not wish.per_serving):
-                short.append(f'{"" if p.complete else "at least "}{p.amount:.0f} {MACROS[n][1]}' + ('' if n == 'energy-kcal' else f' {MACROS[n][0].lower()}'))
+                short.append(f'{"" if p.complete else "at least " if one else "about "}{p.amount:.0f} {MACROS[n][1]}' + ('' if n == 'energy-kcal' else f' {MACROS[n][0].lower()}'))
         if short:
             short[-1] += ' in one serving' if one else ' per 100 g'
         bars = [(vitamin(n), p.percent, p.complete, p.say) for n in wish.of_day if (p := s.parts.get(n))]

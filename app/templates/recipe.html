@@ -39,7 +39,7 @@
 {% if food.per == 'dish' or food.pieces %}<p class="soft">{{ 'The recipe does not say for how many people it is.' if food.per == 'dish' }}{% if food.pieces %} One of the {{ food.pieces[0] }} {{ food.pieces[1] }}: {% for name, amount, unit in food.pieces[2] %}{{ amount|number }} {{ unit }} {{ name|lower }}{{ ', ' if not loop.last }}{% endfor %}.{% endif %}</p>{% endif %}
 {% if food.portion %}{{ portion(food) }}{% endif %}
 {% if food.no_100 %}<p class="soft">Not per 100 g, because {{ food.no_100 }}.</p>{% endif %}
-{% if food.left_out %}<p class="soft">At least, because {{ food.left_out }}.</p>{% endif %}
+{% if food.left_out %}<p class="soft">≈ is about, because {{ food.left_out }}. So the real number can be higher or lower.</p>{% endif %}
 <p class="soft">{{ food.what }} {{ food.says }} Tap a number to see where it comes from.</p>
 <details class="micros"{{ ' open' if food.open }}><summary>Vitamins, minerals and more</summary>
 {% for title, some in food.more.items() if some %}<h3>{{ title }}</h3><div>{% for v in some %}{{ value(v, url, v.id == now) }}{% if v.id == now %}{{ gives(food) }}{% endif %}{% endfor %}</div>{% endfor %}

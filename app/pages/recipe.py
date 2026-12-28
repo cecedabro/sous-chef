@@ -71,7 +71,7 @@ def add(app, c):
     def nutrition(r, x, chosen, portion=False):
         """What the page shows of the numbers. The engine counts. 100 g when we know what the dish weighs, else one serving or the whole dish.
         portion: you asked for one serving. A share of a day stands only with a serving: 100 g is nobody's day"""
-        counted, you, hundred = k.recipe_servings[r], kitchen.about(), c.filters.per_100(r)
+        counted, you, hundred = k.recipe_servings[r], kitchen.about(), c.filters.per_100(r, kitchen.about())
         if not counted.per:
             return dict(why=counted.why)
         both = hundred.known and counted.per == 'serving'
@@ -81,7 +81,7 @@ def add(app, c):
         one = c.filters.serving(r, you) if per == 'serving' else None
         parts = hundred.parts if per == '100 g' else c.filters.whole_dish(r) if whole else one.parts
         day = {s.id: s for s in goals.shares(counted, k.nutrients, you)} if one else {}
-        value = lambda n: dict(id=n, name=parts[n].name, amount=parts[n].amount * times_, unit=parts[n].unit, complete=parts[n].complete, share=day.get(n))
+        value = lambda n: dict(id=n, name=parts[n].name, amount=parts[n].amount * times_, unit=parts[n].unit, complete=parts[n].complete, about=per == '100 g', share=day.get(n))
         known = {n for n in parts if parts[n].amount is not None}
         out = dict(per=per, both=both, doubt=one.doubt if one else '', what=hundred.says if per == '100 g' else '', left_out='; '.join(hundred.because) if per == '100 g' else '', no_100=hundred.because[0] if not hundred.known else '', first=[value(n) for n in FIRST if n in known], more={title: [value(n) for n in some if n in known] for title, some in MORE.items()},
                    unknown=[k.nutrients[n][0] for some in MORE.values() for n in some if n not in known], open=any(chosen in some for some in MORE.values()),

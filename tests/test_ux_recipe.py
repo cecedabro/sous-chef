@@ -27,7 +27,7 @@ class Recipe(unittest.TestCase):
 
     @staticmethod
     def energy(page):
-        return float(re.search(r'data-key="energy-kcal".*?<b>(?:≥ )?([\d,.]+) kcal', page, re.S)[1].replace(',', ''))
+        return float(re.search(r'data-key="energy-kcal".*?<b>(?:[≥≈] )?([\d,.]+) kcal', page, re.S)[1].replace(',', ''))
 
     def test_the_page_shows_the_numbers_of_the_engine(self):
         """100 g when we know what the dish weighs, else one serving or the whole dish"""
@@ -52,6 +52,16 @@ class Recipe(unittest.TestCase):
         page = self.page(r, '?per=portion&value=iron')
         self.assertIn('Iron, for one person', page)
         self.assertIn('of a day', page)
+
+    def test_at_least_only_where_it_is_true(self):
+        """What is missing in 100 g has a weight too, so the real number can be lower. Of one serving it can only be higher"""
+        filters = Filters(Finder(self.k))
+        r = next(r for r, s in self.k.recipe_servings.items() if s.per == 'serving' and (p := filters.per_100(r)).known and p.parts['energy-kcal'].amount and p.parts['energy-kcal'].missing)
+        page = self.page(r, '?value=energy-kcal')
+        self.assertIn('≈ ', page)
+        self.assertNotIn('≥ ', page)
+        self.assertNotIn('At least', page)
+        self.assertIn('≥ ', self.page(r, '?per=portion'))
 
     def test_a_portion_that_cannot_be_says_so(self):
         filters = Filters(Finder(self.k))
