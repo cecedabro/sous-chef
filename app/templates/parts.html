@@ -124,7 +124,33 @@
 
 {% macro go_on(x) %}
 {# A dish you are cooking: back to the step where you were, with the same amounts #}
-<div class="go-on" data-key="{{ x.recipe }}"><a href="/recipe/{{ x.recipe }}?x={{ '%g'|format(x.factor) }}#{{ 'step-' ~ x.next if x.next else 'done' }}">{{ icon('used') }}<span>{% if x.next %}Go on with <b>{{ x.title }}</b>, step {{ x.next }} of {{ x.steps }}{% else %}<b>{{ x.title }}</b>: all steps done. Did you eat it?{% endif %}</span></a><form method="post" action="/cooking/stop"><input type="hidden" name="recipe" value="{{ x.recipe }}"><input type="hidden" name="back" value="{{ here }}"><button class="plain">Not now</button></form></div>
+<div class="go-on" data-key="{{ x.recipe }}"><a href="/recipe/{{ x.recipe }}?x={{ '%g'|format(x.factor) }}&step={{ x.next or x.steps + 1 }}">{{ icon('used') }}<span>{% if x.next %}Go on with <b>{{ x.title }}</b>, step {{ x.next }} of {{ x.steps }}{% else %}<b>{{ x.title }}</b>: all steps done. Did you eat it?{% endif %}</span></a><form method="post" action="/cooking/stop"><input type="hidden" name="recipe" value="{{ x.recipe }}"><input type="hidden" name="back" value="{{ here }}"><button class="plain">Not now</button></form></div>
+{% endmacro %}
+
+{% macro lasts(m) %}
+{#- How long it takes: 45 min, 2 h 30 min, and from ten hours on whole hours: nobody plans 775 minutes -#}
+{% if m < 120 %}{{ '%g'|format(m|round(1)) }} min{% elif m < 600 %}{{ (m|round|int) // 60 }} h{{ ' ' ~ (m|round|int) % 60 ~ ' min' if (m|round|int) % 60 }}{% else %}{{ (m / 60)|round|int }} hours{% endif %}
+{%- endmacro %}
+
+{% macro learn_now(it) %}
+{# The lesson that belongs to a step #}
+<aside class="lesson" id="lesson"><b>Learn this one tonight: {{ it.title }}</b><br>{{ it.do }} <span class="soft">{{ it.why }} <a href="/read/{{ it.source }}">Where we read this</a></span></aside>
+{% endmacro %}
+
+{% macro safe(some, words='Safe') %}
+{# Our safety rules, each with its source. some: [(what to do, why)] #}
+{% if some %}<div class="safe"><b>{{ words }}</b><ul>{% for t, why in some %}<li>{{ t }} <span class="soft">{{ why|cite }}</span></li>{% endfor %}</ul></div>{% endif %}
+{% endmacro %}
+
+{% macro one_step(now, lesson=None) %}
+{# One step in big letters, with what you need for it and what keeps it safe #}
+<section class="one-step" data-key="step-{{ now.n }}"><h2 tabindex="-1">Step {{ now.n }} of {{ now.of }}{{ ': ' ~ now.head if now.head }}</h2>{{ level(now.n / now.of * 100, of='of the steps') }}
+{{ safe(now.always, 'For the whole dish') }}
+<p class="big">{{ now.text|metric }}</p>
+{% if now.food %}<p class="soft">For this step: {% for t in now.food %}<b>{{ t|metric }}</b>{{ ', ' if not loop.last }}{% endfor %}</p>{% endif %}
+{% if now.times %}<p class="row">{% for m in now.times %}<button class="time" data-timer="{{ m }}" data-step="{{ now.n }}">Timer {{ lasts(m) }}</button>{% endfor %}</p>{% endif %}
+{{ safe(now.safe, 'Safe, read this before you start' if now.n == 1 else 'Safe') }}
+{% if lesson %}{{ learn_now(lesson) }}{% endif %}</section>
 {% endmacro %}
 
 {% macro value(v, url, open=False, tile=False) %}

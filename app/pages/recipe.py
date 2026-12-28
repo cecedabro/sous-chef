@@ -20,6 +20,8 @@ MORE = {'More of these': ('fibre', 'sugars', 'fat-saturated', 'salt'),          
         'Minerals': ('iron', 'calcium', 'magnesium', 'potassium', 'zinc', 'selenium', 'iodine', 'phosphorus'),
         'Vitamins': ('vitamin-a', 'vitamin-b1', 'vitamin-b2', 'vitamin-b3', 'vitamin-b6', 'folate', 'vitamin-b12', 'vitamin-c', 'vitamin-d', 'vitamin-e', 'vitamin-k1')}
 
+HOT = re.compile(r'(?i)\b(?:cook|heat|hot|warm|oven|fire|kook|gekookt|bak|gebakken|verwarm|verhit|vuur|gaar|heet)|°|\bdone\b')      # words of heat that are no method, "cook on low". Too many is fine here: then a safety line stands there once more
+
 
 def add(app, c):
     k, kitchen, finder, safety = c.k, c.kitchen, c.finder, c.safety
@@ -52,12 +54,26 @@ def add(app, c):
         return any(named(k, ingredient, text) and any(c.methods.heat(m) != 'none' for m in c.methods.in_recipe('1. ' + text, language)) for _, text in steps)
 
     def safety_of(lines, weak, steps, language):
-        """{what to do: why}, by our safety rules. A line that we understand by half counts too: rather one warning too many."""
-        out = {}
+        """({what to do: why}, {what to do: the foods it is about}), by our safety rules. A line that we understand by half counts too: rather one warning too many."""
+        out, foods = {}, {}
         for line in lines:
             for i in line.options:
-                out.update(safety.advice(i, weak, line.text, raw=not heated(i, steps, language)))
-        return out
+                said = safety.advice(i, weak, line.text, raw=not heated(i, steps, language))
+                out.update(said)
+                for text, _ in said:
+                    foods.setdefault(text, set()).add(i)
+        return out, foods
+
+    def one_step(n, steps, plain, lines, care, foods, language):
+        """What you see when you cook one step at a time. plain: the steps as the recipe has them.
+        A safety line stands with every step that names its food, and after that with every step that heats something: "cook on low for 7 hours" does not say pork.
+        Step 1 shows all of them. A line that fits no step stands above every step, so nothing gets lost"""
+        head, text = steps[n - 1]
+        names_it = {t: [any(named(k, i, s) for i in some) for _, s in plain] for t, some in foods.items()}
+        hot = bool(HOT.search(plain[n - 1][1]) or times(plain[n - 1][1])) or any(c.methods.heat(m) != 'none' for m in c.methods.in_recipe('1. ' + plain[n - 1][1], language))
+        here = [t for t in care if n == 1 or any(names_it[t]) and (names_it[t][n - 1] or hot and any(names_it[t][:n]))]
+        return dict(n=n, of=len(steps), head=head, text=text, times=times(text)[:4], food=[l['text'] for l in lines if l['options'] and named(k, l['options'][0], plain[n - 1][1])],
+                    safe=[(t, care[t]) for t in here], always=[(t, care[t]) for t in care if t not in here and not any(names_it[t])])
 
     def needs(r):
         """The machines and pans that matter -> [[names, one of them is enough], ...], and those that are only handy"""
@@ -96,8 +112,9 @@ def add(app, c):
         return out | dict(says=Breakdown.says)
 
     @app.get('/recipe/{r:path}')
-    def recipe(request: Request, r: str, x: float = 0, value: str = '', per: str = ''):
-        """x: how many times the recipe. Not said: as you were cooking it, or for as many people as you cook for. value: the number that you tapped. per=portion: the numbers of one serving, not of 100 g"""
+    def recipe(request: Request, r: str, x: float = 0, value: str = '', per: str = '', step: int = 0):
+        """x: how many times the recipe. Not said: as you were cooking it, or for as many people as you cook for. value: the number that you tapped. per=portion: the numbers of one serving, not of 100 g.
+        step: cook one step at a time, this one. One more than there are: the end"""
         if r not in finder.info:
             raise HTTPException(404)
         page, stock, busy = finder.page(r), kitchen.stock(), kitchen.progress(r)
@@ -107,8 +124,10 @@ def add(app, c):
         lesson = lesson_for(k, page['steps'], ingredients, kitchen.learned())
         things = {n[f] for i in ingredients for f in k.family(i) for n in (k.names, k.dutch)}
         steps = [(h, scale_step(t, x, things)) for h, t in page['steps']]
-        care = safety_of([l for l, _ in page['lines']], kitchen.get('vulnerable', False), page['steps'], page['language'])
-        return c.show(request, 'recipe', p=page, steps=steps, lesson=lesson, lines=recipe_lines(page['lines'], stock, x, r), times=times,
+        care, foods = safety_of([l for l, _ in page['lines']], kitchen.get('vulnerable', False), page['steps'], page['language'])
+        lines, cooking = recipe_lines(page['lines'], stock, x, r), 0 < step <= len(steps) + 1 and bool(steps)
+        now = one_step(step, steps, page['steps'], lines, care, foods, page['language']) if cooking and step <= len(steps) else None
+        return c.show(request, 'step' if cooking else 'recipe', now=now, p=page, steps=steps, lesson=lesson, lines=lines, times=times,
                       care=care, bad=finder.allergens(r, c.mine), mine=c.mine, fits=[d for d in ('vegan', 'vegetarian') if finder.fits(r, d)][:1],
                       food=nutrition(r, x, value, per == 'portion'), sv=serves, x=x, needs=needs(r), busy=busy, kept=r in {s['recipe'] for s in kitchen.saved()},
                       planned=r in {p['recipe'] for p in kitchen.plan()}, today=kitchen.today().isoformat(), cuisines=c.cuisines_of.get(r, []),
@@ -137,6 +156,15 @@ def add(app, c):
             raise HTTPException(400)
         now = kitchen.tick(recipe, k.titles[recipe], steps, step, on=bool(on), factor=x)
         return JSONResponse({'done': now['done'] if now else []})
+
+    @app.post('/cooking/next')
+    def next_step(recipe: str = Form(...), step: int = Form(...), x: float = Form(1)):
+        """This step is done: on to the next one. A plain form, so it works without the script"""
+        steps = len(finder.page(recipe)['steps']) if recipe in finder.info else 0
+        if not (1 <= step <= steps and 0 < x <= 20):
+            raise HTTPException(400)
+        kitchen.tick(recipe, k.titles[recipe], steps, step, factor=x)
+        return c.go(f'/recipe/{recipe}?x={x:.6g}&step={step + 1}')
 
     @app.post('/cooking/stop')
     def stop(recipe: str = Form(...), back: str = Form('/')):

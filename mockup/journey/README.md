@@ -202,3 +202,10 @@ The app itself, with pretend food. The amount of a food as three bars, now with 
 
 ![Phone](25-bars-and-the-sliding-tab/phone.png)
 ![Laptop](25-bars-and-the-sliding-tab/laptop.png)
+
+## 26. Cooking one step at a time (28 December 2026)
+
+The app itself, with a pretend kitchen: the first part of mock-up 23 that is built. From left to right on the phone: the button on the recipe page, the first step, the step where the heat is, the longest step of all our recipes, and the end.
+
+![Phone](26-cook-step-by-step/phone.png)
+![Laptop](26-cook-step-by-step/laptop.png)

@@ -60,6 +60,7 @@
   --t-body: 16px;
   --t-lead: 18px;
   --t-h2: 22px;
+  --t-step: 27px;   /* a step while you cook: to read from a distance */
   --t-h1: 36px;
 
   /* Corners, shadows, speed */
@@ -1828,6 +1829,71 @@ button.time.done {
 .float {
   display: none;
 }
+/* Cooking one step at a time */
+.cooking {
+  font: 600 var(--t-body) var(--serif);
+  color: var(--soft);
+  margin: 0;
+}
+.one-step h2 {
+  font-size: var(--t-body);
+  margin: 14px 0 8px;
+  outline: none;
+}
+.one-step .big {
+  font: 400 var(--t-step)/1.4 var(--serif);
+  margin: 18px 0;
+  overflow-wrap: anywhere;
+}
+.safe {
+  margin: 14px 0;
+  padding: 12px 14px;
+  border-left: 3px solid var(--soon);
+  border-radius: var(--r-small);
+  background: var(--fill);
+}
+.safe ul {
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.safe li + li {
+  margin-top: 8px;
+}
+.turn {
+  position: sticky;
+  bottom: 0;
+  z-index: 8;
+  display: flex;
+  gap: 10px;
+  max-width: 560px;
+  padding: 12px 0;
+  background: var(--bg);
+}
+.turn form {
+  flex: 2;
+}
+.turn .btn, .turn button {
+  flex: 1;
+  width: 100%;
+  min-height: 56px;
+  justify-content: center;
+}
+.turn .btn.main {
+  flex: 2;
+}
+.btn.wide {
+  width: 100%;
+  max-width: 420px;
+  min-height: 52px;
+  justify-content: center;
+}
+#awake {
+  display: none;
+}
+[data-lit] #awake {
+  display: inline;
+}
 .ing .pic {
   width: 42px;
   border-radius: var(--r-small);
@@ -2371,6 +2437,12 @@ button.danger {
 
 /* 16. A phone */
 @media (max-width: 780px) {
+  .turn {
+    bottom: calc(66px + env(safe-area-inset-bottom));
+  }
+  .sample .turn {
+    position: static;
+  }
   body {
     padding-bottom: calc(66px + env(safe-area-inset-bottom));
   }

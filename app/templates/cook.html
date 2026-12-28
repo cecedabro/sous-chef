@@ -1,4 +1,4 @@
-{% extends 'base.html' %}{% from 'parts.html' import dish, go_on, icon, level, switch, three with context %}{% block title %}Cook{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import dish, lasts, go_on, icon, level, switch, three with context %}{% block title %}Cook{% endblock %}
 {% block main %}
 <h1>What shall we cook?</h1>
 {% for x in going %}{{ go_on(x) }}{% endfor %}
@@ -18,7 +18,7 @@
 {% endif %}
 
 {% macro card(h) %}{% call dish(h.id, h.title) %}
-{% set e = effort_of(h.id) %}{% if cuisines_of[h.id] or times[h.id] or e %}<p class="soft">{{ [cuisines_of[h.id]|map('title')|join(', '), times[h.id]|round|int ~ ' min' if times[h.id] else '', efforts[e.level]|lower if e else '']|select|join(' · ') }}</p>{% endif %}
+{% set e = effort_of(h.id) %}{% if cuisines_of[h.id] or times[h.id] or e %}<p class="soft">{{ [cuisines_of[h.id]|map('title')|join(', '), lasts(times[h.id]|round)|trim if times[h.id] else '', efforts[e.level]|lower if e else '']|select|join(' · ') }}</p>{% endif %}
 {% set numbers, bars, notes = on_card(h) %}{% if numbers %}<p class="soft">{{ numbers|join(' · ') }}</p>{% endif %}
 {% if me.guest %}{% elif h.missing %}<p><b class="missing">Missing {{ h.missing|length }}:</b> <span class="soft">{{ h.missing[:4]|join(', ') }}{{ ' and more' if h.missing|length > 4 }}</span></p>{% elif h.almost %}<p class="have"><b>Nearly everything at home</b></p>{% elif not h.unsure %}<p class="have"><b>You have everything</b></p>{% endif %}
 {% if h.almost and not me.guest %}<p class="soft">Maybe: {{ h.almost[:3]|join('; ') }}</p>{% endif %}

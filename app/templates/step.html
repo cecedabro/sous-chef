@@ -1,0 +1,15 @@
+{% extends 'base.html' %}{% from 'parts.html' import icon, one_step with context %}{% block title %}{{ p.title }}{% endblock %}
+{% block main %}
+{% set same = '?x=' ~ '%.6g'|format(x) %}
+<div data-awake><h1 class="cooking">{{ p.title }}</h1>
+{% if bad %}<p class="card warn">Not for you: {% for i, a in bad %}{{ i }} has or may have {{ a }}{{ '; ' if not loop.last }}{% endfor %}.</p>{% endif %}
+<p class="row"><a class="btn small" href="{{ same }}#steps">All steps</a><button class="small" data-open="all-lines">Ingredients</button><span id="awake" class="soft">The screen stays on.</span></p>
+{% if now %}{% if now.n == 1 and p.warnings %}<div class="safe"><b>The writer warns</b><ul>{% for t in p.warnings %}<li>{{ t|metric }}</li>{% endfor %}</ul></div>{% endif %}
+{% if now.n == 1 and x != 1 %}<p class="soft">In the steps the new amount stands behind the old one, in [ ].</p>{% endif %}
+{{ one_step(now, lesson[2] if lesson and lesson[0] == now.n - 1 else None) }}
+<div class="turn">{% if now.n > 1 %}<a class="btn" data-swap href="{{ same }}&step={{ now.n - 1 }}">Previous</a>{% endif %}{% if me.guest %}<a class="btn main" data-swap href="{{ same }}&step={{ now.n + 1 }}">{{ 'Next step' if now.n < now.of else 'Done' }}</a>{% else %}<form method="post" action="/cooking/next"><input type="hidden" name="recipe" value="{{ p.id }}"><input type="hidden" name="step" value="{{ now.n }}"><input type="hidden" name="x" value="{{ x }}"><button class="main">{{ 'Next step' if now.n < now.of else 'Done' }}</button></form>{% endif %}</div>
+{% else %}<section class="one-step" data-key="end"><h2 tabindex="-1">That was the last step</h2><p class="big">Enjoy your meal.</p>{% if not me.guest %}<p class="row"><button class="main" data-open="cooked">{{ icon('used') }}I cooked this</button></p>{% endif %}</section>
+<div class="turn"><a class="btn" data-swap href="{{ same }}&step={{ steps|length }}">Previous</a></div>{% endif %}
+{% if not me.guest %}{% include 'cooked.html' %}{% endif %}
+<dialog id="all-lines" aria-label="Ingredients"><h2>Ingredients</h2><ul class="lines">{% for l in lines %}<li>{{ l.text|metric }}</li>{% endfor %}</ul><p><button class="main" data-close>Back to the step</button></p></dialog></div>
+{% endblock %}
