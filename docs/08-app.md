@@ -66,9 +66,32 @@ The `Dockerfile` makes an image with the knowledge inside and nothing personal. 
 |---|---|
 | `SOUS_CHEF_HOSTS` | The names it answers to, with spaces between them. Any other name is refused |
 | `SOUS_CHEF_PRIVATE` | The folder with your kitchen (`kitchen.db`, `ai.yaml`). `/data` in the image: keep it on a disk with a backup |
+| `SOUS_CHEF_PUBLIC` | The address for the links of invites, such as `https://kitchen.example.org`. Without it: the address you are on |
+| `SOUS_CHEF_PASSKEY_DOMAIN` | The shared parent of all its names, such as `example.org`. Then one passkey works on all of them. Set it before the first passkey: after a change the old ones do not work |
+| `SOUS_CHEF_ADDRESS_HEADER` | The header with the address of the visitor, for the limits, such as `Cf-Connecting-IP`. Only when every visitor comes through a server that writes this header itself: else anybody can invent an address. Without it all visitors behind a proxy count as one |
 | `SOUS_CHEF_BIND` | The address it listens on. `127.0.0.1` normally, `0.0.0.0` in the image |
 
 It needs no internet. `/healthz` answers `ok` and tells nothing else.
+
+## Accounts
+
+There is one owner. Everybody else comes in with an invite link of the owner, or looks around as a guest. Before the first owner nobody can sign in:
+
+```bash
+python -m app.owner NAME                 # once, on the server. It asks for a password, and copies private/kitchen.db to this account
+python -m app.owner --password NAME      # another password for somebody who forgot it
+```
+
+| File | Job |
+|---|---|
+| `app/door.py` | Every question comes past here: who is it, may they open this, is it not too much. What a guest may open is one list. A page that is not on it is closed |
+| `app/logic/accounts.py` | Accounts, devices, invites, limits. In `private/accounts.db`, with only a hash of each password, device and invite |
+| `app/logic/kitchens.py` | One file for each person, `private/kitchens/<id>.db`. `c.kitchen` in a page is always the one of who is asking; when nobody is asking it is an error |
+| `app/logic/passkeys.py`, `app/static/passkeys.js` | Signing in with Face ID or a fingerprint |
+| `app/pages/accounts.py`, `app/owner.py` | The buttons for all this, and the command above |
+
+The old `private/kitchen.db` is only read, and stays where it is. A guest has one empty kitchen that the database itself keeps locked.
+Try it with made-up people: `.venv/bin/python tools/try.py --accounts`. The tests are in `tests/test_engine_accounts.py`.
 
 ## Limits
 
@@ -76,5 +99,5 @@ It needs no internet. `/healthz` answers `ok` and tells nothing else.
 - In the week, food counts with its weight in the recipe. Dried beans weigh more on your plate than in the pack, so there it is "at least".
 - Most recipes do not say how many people they serve. You fill that in when you log it.
 - The time plan of a bread knows no time for steps where the recipe gives none, such as shaping. The page names them.
-- No login. Everybody who can reach it can read and change it, so never put it on the internet like this.
+- Everybody has an own kitchen, but it is not encrypted: who owns the server can open the files. A forgotten password can only be changed on the server.
 - `private/` on your own computer has no backup.

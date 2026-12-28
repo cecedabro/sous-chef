@@ -3,6 +3,7 @@
 Each part of the app has its own file in app/pages/. What they share is in app/context.py.
 """
 import os
+import sqlite3
 from urllib.parse import urlsplit
 
 from fastapi import FastAPI, Request
@@ -12,7 +13,8 @@ from fastapi.staticfiles import StaticFiles
 from starlette.middleware.gzip import GZipMiddleware
 
 from .context import HERE, Context
-from .pages import cook, elements, foods, kitchen as kitchen_page, learn, recipe, settings, shopping, sources, week
+from .door import Door
+from .pages import accounts, cook, elements, foods, kitchen as kitchen_page, learn, recipe, settings, shopping, sources, week
 
 HOSTS = {'127.0.0.1', 'localhost'} | set(os.environ.get('SOUS_CHEF_HOSTS', '').split())          # the names this app answers to
 MOST = 100_000                                                             # bytes of one form; nothing here is ever that long
@@ -29,11 +31,12 @@ class Smaller(GZipMiddleware):
         await (self.app if scope.get('path', '').startswith('/static/art/') else super().__call__)(scope, receive, send)
 
 
-def create(kitchen=None, send=None):
-    """kitchen and send are for the tests: an empty kitchen and a pretend AI"""
+def create(kitchen=None, send=None, private=None):
+    """All three are for the tests: one kitchen without accounts, a pretend AI, and another folder than private/"""
     app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
-    c = Context(kitchen, send)
-    app.state.kitchen, app.state.finder, app.state.k, app.state.tonight = c.kitchen, c.finder, c.k, c.tonight
+    c = Context(kitchen, send, private)
+    door = Door(c)
+    app.state.kitchen, app.state.finder, app.state.k, app.state.tonight, app.state.context, app.state.door = c.kitchen if kitchen is None else kitchen, c.finder, c.k, c.tonight, c, door
     app.mount('/static', StaticFiles(directory=HERE/'static'), name='static')
 
     @app.middleware('http')
@@ -54,7 +57,7 @@ def create(kitchen=None, send=None):
             size = request.headers.get('content-length', '')
             if not size.isdecimal() or int(size) > MOST:                   # the server itself holds a body to the length it says
                 return PlainTextResponse('Too much at once.', 413)
-        response = await call_next(request)
+        response = await door.answer(request, call_next)
         response.headers.update(HEADERS)
         if request.url.path.startswith('/static/art/'):
             response.headers['Cache-Control'] = 'max-age=604800'           # a week: pictures hardly change
@@ -66,7 +69,7 @@ def create(kitchen=None, send=None):
 
     app.add_middleware(Smaller, minimum_size=1000, compresslevel=5)
 
-    for page in (kitchen_page, recipe, cook, shopping, foods, learn, week, sources, settings, elements):
+    for page in (kitchen_page, recipe, cook, shopping, foods, learn, week, sources, settings, elements, accounts):
         page.add(app, c)
 
     @app.exception_handler(RequestValidationError)                         # ?page=abc
@@ -74,6 +77,13 @@ def create(kitchen=None, send=None):
     @app.exception_handler(404)
     def lost(request: Request, _):
         return c.show(request, 'lost', 404)
+
+    @app.exception_handler(sqlite3.OperationalError)
+    def not_kept(request: Request, error):
+        """A guest who comes past the list in door.py is stopped by the database itself"""
+        if not c.me.guest:
+            raise error
+        return door.closed(request)
 
     @app.exception_handler(400)
     def not_like_that(request: Request, error):
