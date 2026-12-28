@@ -1,6 +1,6 @@
-{% extends 'base.html' %}{% block title %}Me{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import field, icon %}{% block title %}Me{% endblock %}
 {% block main %}
-<h1>Me</h1><p class="soft">This stays in your own kitchen database, on your own server.</p>
+<h1>Me</h1><p class="soft">This stays in your own kitchen{{ ', on your own server' if me.owner }}. Other people here never see it.</p>
 <form method="post">
 <h2>I cook for</h2><label class="row"><input type="number" name="people" min="0" max="30" value="{{ people or '' }}" class="short" placeholder="?"> people</label><p class="soft">Recipes then open with the amounts for you. Leave it empty to see them as they were written.</p>
 <h2>I must not have</h2><div class="boxes">{% for a in allergens %}<label class="row"><input type="checkbox" name="allergy" value="{{ a }}"{{ ' checked' if a in mine }}> {{ a }}</label>{% endfor %}</div><p class="warn">This list is our own draft and not complete. Always read the label.</p>
@@ -12,5 +12,6 @@
 </form>
 <h2 id="learned">What I learned</h2>
 {% if learned %}<p class="soft">{{ learned|length }} of {{ lessons }} small lessons, each one cooked.</p><ul class="lines">{% for x, day, recipe, title in learned %}<li><span><b>{{ x.title }}</b><br>{{ x.do }}<br><span class="soft">{{ x.why }} <a href="/read/{{ x.source }}">Source</a>. Cooked with <a href="/recipe/{{ recipe }}">{{ title }}</a>, {{ day }}.</span></span></li>{% endfor %}</ul>{% else %}<p class="soft">Nothing yet. Every dish has one small lesson at the step where it matters. Cook it, log it, and it is kept here.</p>{% endif %}
-<p class="soft gap">The pictures are made with AI from our own descriptions. <a href="/elements">All elements of the app</a></p>
+{% if account %}{% include 'account.html' %}{% endif %}
+<p class="soft gap">The pictures are made with AI from our own descriptions.{% if me.owner %} <a href="/elements">All elements of the app</a>{% endif %}</p>
 {% endblock %}

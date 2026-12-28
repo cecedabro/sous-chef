@@ -518,6 +518,9 @@ main > .said {
   align-items: center;
   gap: 12px;
 }
+.lines li > form, .lines li > button {
+  flex: none;
+}
 .lines li > small {
   white-space: nowrap;
   font-weight: 700;
@@ -2118,7 +2121,173 @@ input.short {
   grid-template-columns: repeat(3, minmax(0, 220px));
 }
 
-/* 14. The page with all elements. .sample keeps what floats, like a timer, in its own box */
+/* 14. The start page, an invite, and what a guest and an account see */
+.door {
+  display: grid;
+  align-content: start;
+  max-width: none;
+  min-height: 100dvh;
+  padding: 0 0 40px;
+}
+.door .in, .door > .said {
+  width: calc(100% - 40px);
+  max-width: 420px;
+  margin: 0 auto;
+}
+.door > .said {
+  margin-bottom: 14px;
+}
+.paint {
+  position: relative;
+  order: -1;
+  height: 250px;
+}
+.paint img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 62%;
+}
+.paint::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 45%, var(--bg)), linear-gradient(var(--label), transparent 90px);
+}
+.paint .brand {
+  position: absolute;
+  z-index: 1;
+  left: 20px;
+  top: 16px;
+}
+.field {
+  display: block;
+  margin: 14px 0;
+}
+.field[hidden] {
+  display: none;
+}
+.field span, .field small {
+  display: block;
+}
+.field span {
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+.field small {
+  margin-top: 4px;
+  color: var(--soft);
+  font-size: var(--t-small);
+}
+.field input {
+  width: 100%;
+}
+.wide {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 12px;
+}
+button[hidden] {
+  display: none;
+}
+.or {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 22px 0 14px;
+  color: var(--soft);
+}
+.or::before, .or::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+.ways {
+  display: grid;
+  gap: 10px;
+}
+.way {
+  padding: 13px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: var(--card);
+  text-decoration: none;
+}
+.way:hover {
+  border-color: var(--edge);
+}
+.way small {
+  display: block;
+  color: var(--soft);
+  font-size: var(--t-small);
+}
+.door blockquote {
+  margin: 10px 0;
+  padding: 2px 0 2px 14px;
+  border-left: 3px solid var(--brass);
+  font: italic var(--t-lead) var(--serif);
+}
+.honest {
+  margin: 24px 0 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: var(--t-small);
+}
+.honest p {
+  color: var(--soft);
+}
+.guest {
+  margin: 0 0 18px;
+  padding: 11px 15px;
+  border-left: 3px solid var(--low);
+  border-radius: var(--r-small);
+  background: var(--card);
+}
+.made {
+  border-color: var(--edge);
+}
+.web {
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+button.danger {
+  border-color: var(--leave-edge);
+  color: var(--hot);
+}
+@media (min-width: 860px) {
+  .door {
+    grid-template: 1fr auto auto 1fr / 1.1fr 1fr;
+    padding: 0;
+  }
+  .paint {
+    grid-area: 1 / 1 / 5 / 2;
+    height: 100dvh;
+    position: sticky;
+    top: 0;
+  }
+  .paint::after {
+    background: linear-gradient(90deg, transparent 65%, var(--bg)), linear-gradient(var(--label), transparent 90px);
+  }
+  .door > .said {
+    grid-area: 2 / 2;
+  }
+  .door .in {
+    grid-area: 3 / 2;
+    padding: 20px 0;
+  }
+}
+
+/* 15. The page with all elements. .sample keeps what floats, like a timer, in its own box */
+.sample .door {
+  display: block;
+  min-height: 0;
+}
+.sample .paint {
+  position: relative;
+  height: 250px;
+}
 .sample {
   position: relative;
   transform: translate(0);
@@ -2154,7 +2323,7 @@ input.short {
   background: var(--show);
 }
 
-/* 15. A phone */
+/* 16. A phone */
 @media (max-width: 780px) {
   body {
     padding-bottom: calc(66px + env(safe-area-inset-bottom));

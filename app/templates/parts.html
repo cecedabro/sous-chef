@@ -64,6 +64,7 @@
   'amount': 'M4 20v-5h4v5zM10 20V10h4v10zM16 20V4h4v16z',
   'added': 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M12 12.500v5M9.500 15h5',
   'used': 'M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM2 11h20M9 7c0-2 2-2 2-4M14 7c0-2 2-2 2-4',
+  'face': 'M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M9 9v1.500M15 9v1.500M12 9v4h-1M9 15.500c2 1.500 4 1.500 6 0',
   'filter': 'M4 7h9.400M18.600 7H20M4 17h1.400M10.600 17H20M13.400 7a2.600 2.600 0 1 0 5.200 0a2.600 2.600 0 1 0-5.200 0M5.400 17a2.600 2.600 0 1 0 5.200 0a2.600 2.600 0 1 0-5.200 0',
   'quick': 'M4 4h16v16H4zM8 8h8v8H8z',
   'meal': 'M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0',
@@ -154,4 +155,14 @@
 <li class="hit" data-key="{{ h.id }}"><a href="/learn/ingredients/{{ h.id }}">{{ pic(h.id) }}<b class="first">{{ h.name }}</b>{% if by %}<span class="n">{% if h.amount is none %}<small>not known</small>{% else %}<b>{{ 'less than ' if h.less }}{{ h.amount|number }} {{ h.unit }}</b><small>in {{ h.grams|number }} g</small>{% endif %}</span>{% endif %}</a>
 {% if h.food %}<p class="soft">{{ out(h.url, h.food) if h.url else h.food }}{{ ', ' ~ h.state|replace('-', ' ') if h.state and h.state|replace('-', ' ') not in h.food|lower }}. {{ k.cards[h.source].name if h.source in k.cards else h.source }}{{ ', the closest food we found' if h.close }}</p>{% endif %}
 {% if by and h.small and h.amount is not none %}<p class="low">{{ h.small|capitalize }}</p>{% endif %}{% for t in h.notes %}<p class="soft">{{ t|capitalize }}</p>{% endfor %}</li>
+{% endmacro %}
+
+{% macro field(label, name, value='', fill='', hint='', kind='text', least=0, most=0, must=True) %}
+{# A field with its name above it and a hint below it. fill: what a password manager may put in. least, most: letters of a password, or the number itself #}
+<label class="field"><span>{{ label }}</span><input type="{{ kind }}" name="{{ name }}"{% if kind != 'password' %} value="{{ value }}"{% endif %}{% if fill %} autocomplete="{{ fill }}"{% endif %}{% if kind == 'text' %} autocapitalize="none" spellcheck="false" maxlength="300"{% endif %}{% if least %} {{ 'min' if kind == 'number' else 'minlength' }}="{{ least }}"{% endif %}{% if most %} max="{{ most }}"{% endif %}{{ ' required' if must }}>{% if hint %}<small>{{ hint }}</small>{% endif %}</label>
+{% endmacro %}
+
+{% macro paint(dish) %}
+{# The painting on the start page and the invite, with the name of the app on it #}
+<div class="paint"><img src="/static/art/dishes/{{ dish }}.webp" alt=""><b class="brand">Sous-chef</b></div>
 {% endmacro %}

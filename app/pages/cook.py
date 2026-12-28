@@ -71,7 +71,7 @@ def add(app, c):
         look = lambda w: search(rest, choice.meal, wish=dataclasses.replace(w, **typed))
         tonight = c.tonight.picks(kitchen, c.mine, c.soon()) if len(stock) >= 5 and not asked else []
         meant = c.words.guess(q) if q and not some.hits else None
-        return c.show(request, 'cook', meant=meant, tonight=tonight, going=c.going(), saved=len(kitchen.saved()), q=q, want=want, either=either, note=note, hits=some.hits[:shown] if asked or stock else (), total=len(some.hits), sure=len(some.hits) - some.unsure, stock=stock, asked=asked,
+        return c.show(request, 'cook', meant=meant, tonight=tonight, going=c.going(), saved=len(kitchen.saved()), q=q, want=want, either=either, note=note, hits=some.hits[:shown] if asked or stock or c.me.guest else (), total=len(some.hits), sure=len(some.hits) - some.unsure, stock=stock, asked=asked,
                       more=chooser.url(choice, kitchen, page=page + 1) if len(some.hits) > shown else None, f=chooser.view(choice, kitchen, open, some, edit, strange, look, part), on_card=lambda h: chooser.on_card(h, wish),
                       exact=c.exact, cuisines_of=c.cuisines_of, times=finder.minutes, effort_of=c.filters.effort, efforts=EFFORT)
 
