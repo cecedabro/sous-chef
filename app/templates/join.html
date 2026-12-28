@@ -6,7 +6,7 @@
 {% if error %}<p class="warn" role="alert">{{ error }}</p>{% endif %}
 <form method="post" action="/join">
 {{ field('Your invite link', 'token', token, 'off', 'Open the link that you got, or paste it here') }}
-{{ field('Choose a name', 'name', name, 'username', 'You use it to sign in. 2 to 30 letters or digits') }}{{ field('Choose a password', 'password', kind='password', fill='new-password', hint='At least 10 letters. A short sentence is easy to remember', least=10) }}
+{{ field('Choose a name', 'name', name, 'username', rules.name) }}{{ field('Choose a password', 'password', kind='password', fill='new-password', hint=rules.password, least=10) }}
 <button class="main wide">Make my kitchen</button></form>
 <div class="honest"><b>Who can see my things?</b><p>Your food, meals and allergies are only for you. The app never shows them to other people. But the owner of this server can technically open the files. You can delete your account at any time.</p></div>
 <p><a class="btn wide" href="/start">I have a kitchen already</a></p></div>
