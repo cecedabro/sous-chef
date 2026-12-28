@@ -1,6 +1,6 @@
 """Make it yourself: from an ingredient to the recipes for it. No AI, only names, and it says how sure it is.
 
-A recipe of our own (own/...) goes first. Then three ways to fit, the surest first:
+A recipe of our own (own/...) goes first, but not when it only makes a kind of it. Three ways to fit, the surest first:
   same      the title is the name of the ingredient: "Pizza Dough"
   nearly    the title is another name for it, or says what is different: "Mayonnaise (Vegan)", "White Sauce"
   a kind    a recipe for a kind of it: chicken stock, when a dish asks for stock
@@ -67,7 +67,7 @@ class Homemade:
         return out
 
     def order(self, way):
-        return not way.recipe.startswith('own/'), (SAME, NEARLY, KIND).index(way.sure), self.info[way.recipe]['quality'], way.title, way.recipe
+        return way.sure == KIND, not way.recipe.startswith('own/'), (SAME, NEARLY, KIND).index(way.sure), self.info[way.recipe]['quality'], way.title, way.recipe
 
     def ways(self, ingredient, on=None):
         """The recipes that make this ingredient, the surest first. on: the recipe you look at; what leads back to it is left out. -> [Way]"""

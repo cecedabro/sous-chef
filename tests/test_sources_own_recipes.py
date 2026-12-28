@@ -9,7 +9,8 @@ from fastapi.testclient import TestClient
 
 from app.logic.kitchen import Kitchen
 from app.web import create
-from engine import baking, recipe
+from engine import recipe
+from engine.homemade import Homemade
 from engine.matching import Matcher, key
 from engine.methods import Methods
 
@@ -63,6 +64,19 @@ class Own(unittest.TestCase):
         self.assertNotIn(DOUGH, self.dishes('pizza dough without gluten'))
         self.assertIn('/recipe/' + DOUGH, self.web.get('/recipe/t/tomato-pizza').text)
         self.assertEqual(self.web.get('/recipe/b/basic-pizza-crust').status_code, 200)         # the others stay
+
+    def test_our_own_kind_of_it_does_not_go_first(self):
+        """Our chicken stock is one of the stocks: a recipe for stock itself goes before it"""
+        class Stocks:
+            names = dutch = {'stock': 'stock', 'chicken-stock': 'chicken stock'}
+            group = dict.fromkeys(names, 'stock and soup')
+            aliases = {('stock', 'en'): 'stock', ('chicken stock', 'en'): 'chicken-stock'}
+            family = staticmethod(lambda i: [i, 'stock'] if i == 'chicken-stock' else [i])
+            recipe_info = staticmethod(lambda: {r: dict(title=title, language='en', quality='A') for r, title in (('own/chicken-stock', 'Chicken Stock'), ('c/chicken-stock', 'Chicken Stock'), ('s/stock', 'Stock'))})
+            recipe_lines = staticmethod(lambda: [])
+        ways = lambda i: [w.recipe for w in Homemade(Stocks).ways(i)]
+        self.assertEqual(ways('stock'), ['s/stock', 'own/chicken-stock', 'c/chicken-stock'])
+        self.assertEqual(ways('chicken-stock'), ['own/chicken-stock', 'c/chicken-stock'])
 
     def test_never_with_a_gluten_allergy(self):
         self.kitchen.set('allergies', ['gluten'])
