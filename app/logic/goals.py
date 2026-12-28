@@ -2,6 +2,7 @@
 import collections
 from dataclasses import dataclass
 from pathlib import Path
+from typing import NamedTuple
 
 import yaml
 
@@ -15,13 +16,14 @@ def load(name):
     return yaml.safe_load((ROOT/'knowledge'/name).read_text(encoding='utf-8'))
 
 
-INTAKE = load('daily-intake.yaml')                      # EU food labels: one number for all adults
-EFSA = load('reference-intakes.yaml')                   # EFSA: men and women apart
+INTAKE = load('daily-intake.yaml')                      # EU food labels: one number for all adults. Only where EFSA has none
+EFSA = load('reference-intakes.yaml')                   # EFSA, for the page with the sources. We count with WEEKLY, which has the ages too
 GUIDELINES = load('guidelines.yaml')                    # Health Council of the Netherlands: food groups
 WEEKLY = load('weekly-goals.yaml')                      # what you need in a day, by sex and age, and how a filter may use it
 DISH = WEEKLY['dish_filter']
 STEPS = {**{n: f'At least {n}% of a day' for n in DISH['at_least']}, 'over': DISH['over_goal']['name']}
-REFERENCES = {'label': 'the EU food label (one number for all adults)', 'men': 'EFSA, men', 'women': 'EFSA, women'}
+LABEL = 'the EU food label, one number for all adults'
+REFERENCES = {'label': 'EFSA, the highest for women and men', 'men': 'EFSA, men', 'women': 'EFSA, women'}      # the old choice on Me. Kitchen.about() reads it; it goes when the page asks about()
 NOT_AS_SUCH = {'spice', 'herb', 'baking and sweet', 'drink and liquid', 'oil and fat', 'stock and soup', 'sauce and condiment'}       # nobody eats 100 g of these
 BY_THE_SPOON = {'lemongrass', 'sun-dried-tomato', 'garlic', 'horseradish', 'capers', 'tamarind', 'maraschino-cherry', 'candied-cherry', 'chili-pepper', 'green-chili-pepper', 'red-chili-pepper', 'jalapeno', 'ghee', 'suet', 'ginger', 'wheat-germ', 'tahini', 'serrano-chili', 'wasabi',
                 'desiccated-coconut', 'marzipan', 'salt-pork', 'lardons', 'croutons', 'condensed-milk', 'evaporated-milk', 'lemon', 'parmesan', 'pecorino', 'processed-cheese', 'egg-yolk', 'butter', 'creme-fraiche', 'heavy-cream',
@@ -29,31 +31,45 @@ BY_THE_SPOON = {'lemongrass', 'sun-dried-tomato', 'garlic', 'horseradish', 'cape
 EATEN_COOKED = {'plant protein and pulse', 'grain, pasta and bread'}
 NAMES = {'epa-and-dha': 'Omega 3 from fish (EPA and DHA)', 'vitamin-b5': 'Vitamin B5'}
 NO_GOAL = {'energy-kcal', 'energy-kj', 'energy', 'carbohydrate', 'fat', 'water'}      # a range or a means, not something to get more of
-SALT = {'iodine'}                                       # comes mostly from salt, and "salt to taste" has no amount: we would always say too little
+NOT_LOW = {n for n, rule in WEEKLY['nutrients'].items() if rule['week'] == 'extra'}      # such as vitamin D (the sun) and iodine (salt): we would always say too little
 WHOLE_DAY = 60                                          # percent of a day's energy. With less, breakfast and lunch are not logged
 ENOUGH = 5                                              # meals logged in a week before we say anything about nutrients
 
 
+class Daily(NamedTuple):
+    """What an adult needs of one nutrient in a day, or at most"""
+    amount: float
+    unit: str
+    name: str
+    who: str                                            # who says it, and for whom
+    url: str
+    limit: bool                                         # True: no more than this
+
+
+def daily(you=None):
+    """{nutrient: Daily}, the one place where the amounts of a day come from. you: Kitchen.about(). EFSA when it gives an amount, else the EU food label, and `who` says which."""
+    out = {n: Daily(amount, unit, name, LABEL, INTAKE['url'], n in INTAKE['limits']) for n, (amount, unit, name) in INTAKE['amounts'].items()}
+    for n, rule in WEEKLY['nutrients'].items():
+        if isinstance(rule['efsa'], list):
+            amount, who = need(n, you or {})
+        elif 'amount' in rule['efsa']:
+            amount, who = rule['efsa']['amount'], 'EFSA'
+        else:
+            continue                                    # it goes with your energy, and we do not know that
+        name = out[n].name if n in out else NAMES.get(n, n.replace('-', ' ').capitalize())
+        out[n] = Daily(amount, rule['unit'], name, who, WEEKLY['sources'][rule.get('source', 'efsa-drv')]['url'], rule['week'] == 'limit')
+    return out
+
+
 def reference(kitchen):
-    """The daily amounts you chose: {nutrient: (amount, unit, name)}, with the source. EFSA has no numbers for salt or sugar, there the label stays."""
-    choice = kitchen.get('reference', 'label')
-    daily = {n: tuple(v) for n, v in INTAKE['amounts'].items()}
-    if choice in ('men', 'women'):
-        for n, (men, women, unit, _) in EFSA['amounts'].items():
-            name = daily[n][2] if n in daily else NAMES.get(n, n.replace('-', ' ').capitalize())
-            daily[n] = (men if choice == 'men' else women, unit, name)
-    source = EFSA if choice in ('men', 'women') else INTAKE
-    return dict(choice=choice, name=REFERENCES[choice], daily=daily, source=source['source'], url=source['url'])
+    """What your week is compared with, and the source to show with it"""
+    you = kitchen.about()
+    return dict(name=f"{need('iron', you)[1]}. Where EFSA has no number: {LABEL}", daily=daily(you), source=EFSA['source'], url=EFSA['url'])
 
 
 def advice(kitchen):
-    """{nutrient: (amount, unit, name, who says it, url)}: your own list, and what only EFSA has, such as fibre and omega 3"""
-    mine = reference(kitchen)
-    out = {n: (*v, mine['name'], mine['url']) for n, v in mine['daily'].items() if n not in NO_GOAL}
-    for n, (men, women, unit, _) in EFSA['amounts'].items():
-        if n not in out and men == women:
-            out[n] = (men, unit, NAMES.get(n, n.replace('-', ' ').capitalize()), 'EFSA, the same for men and women', EFSA['url'])
-    return out
+    """{nutrient: (amount, unit, name, who says it, url)}: what has a page of its own"""
+    return {n: d[:5] for n, d in daily(kitchen.about()).items() if n not in NO_GOAL}
 
 
 # ---- one serving next to one day
@@ -70,11 +86,8 @@ class Goal:
 
 def of_a_day(you=None):
     """{nutrient: Goal} for the vitamins and minerals of the filter. you: Kitchen.about(). What we do not know of you gives the highest amount, so that nobody gets too little."""
-    out = {}
-    for n in DISH['nutrients']:
-        amount, why = need(n, you or {})
-        out[n] = Goal(n.replace('-', ' ').title(), amount, WEEKLY['nutrients'][n]['unit'], DISH['notes'].get(n, ''), why, WEEKLY['sources']['efsa-drv']['url'])
-    return out
+    day = daily(you)
+    return {n: Goal(day[n].name, day[n].amount, day[n].unit, DISH['notes'].get(n, ''), day[n].who, day[n].url) for n in DISH['nutrients']}
 
 
 def need(nutrient, you):
@@ -110,24 +123,16 @@ def shares(counted, names, you=None):
 
     Energy, protein, fat and carbohydrate depend on your weight and how much you move. We do not know those, so there it is the EU food label: one number for all adults.
     """
-    you, out, first = you or {}, [], [{'energy': 'energy-kcal'}.get(n, n) for n in WEEKLY['show_first']['nutrients']]
-    label = {n: (amount, n in INTAKE['limits'], 'the EU food label, one number for all adults', INTAKE['url'], '') for n, (amount, *_) in INTAKE['amounts'].items() if n in ('energy-kcal', 'protein', 'carbohydrate', 'fat', 'fat-saturated')}
-    yours = {}
-    for n, rule in WEEKLY['nutrients'].items():
-        if n not in label and rule['week'] in ('goal', 'limit') and n in counted.amounts:                     # not vitamin D: an empty bar would worry people for nothing
-            if isinstance(rule['efsa'], list):
-                amount, why = need(n, you)
-            elif 'amount' in rule['efsa']:
-                amount, why = rule['efsa']['amount'], 'EFSA'
-            else:
-                continue                                                                                      # it goes with your energy
-            yours[n] = (amount, rule['week'] == 'limit', why, WEEKLY['sources'][rule.get('source', 'efsa-drv')]['url'], '"Salt to taste" is not in it' if n == 'salt' else DISH['notes'].get(n, ''))
-    goals = {**label, **yours}
-    for n in sorted(goals, key=lambda n: (first.index(n) if n in first else len(first), list(goals).index(n))):
+    first = [{'energy': 'energy-kcal'}.get(n, n) for n in WEEKLY['show_first']['nutrients']]
+    label = ('energy-kcal', 'protein', 'carbohydrate', 'fat', 'fat-saturated')
+    goals = {n: d for n, d in daily(you).items() if n in label or WEEKLY['nutrients'].get(n, {}).get('week') in ('goal', 'limit') and d.who != LABEL}      # not vitamin D: an empty bar would worry people for nothing
+    order = [*label, *WEEKLY['nutrients']]
+    out = []
+    for n in sorted(goals, key=lambda n: (first.index(n) if n in first else len(first), order.index(n))):
         amount, missing = counted.amounts.get(n, (None, ()))
         if amount is not None:
-            day, limit, why, url, note = goals[n]
-            out.append(Share(n, names[n][0], amount, names[n][2], day, percent(amount, day), percent(amount, 7 * day), limit, not missing, missing, n in first, note, why, url))
+            d, note = goals[n], '"Salt to taste" is not in it' if n == 'salt' else DISH['notes'].get(n, '') if n not in label else ''
+            out.append(Share(n, names[n][0], amount, names[n][2], d.amount, percent(amount, d.amount), percent(amount, 7 * d.amount), d.limit, not missing, missing, n in first, note, d.who, d.url))
     return out
 
 
@@ -172,7 +177,7 @@ def amount_of(nutrition, nutrient):
 
 def week(k, kitchen, days=7):
     """-> rows (name, amount, unit, percent of the daily amount for the days you logged, foods that give most) and how complete it is"""
-    daily, total, best = reference(kitchen)['daily'], collections.Counter(), collections.defaultdict(collections.Counter)
+    day, total, best = daily(kitchen.about()), collections.Counter(), collections.defaultdict(collections.Counter)
     lines, counted, knows = 0, 0, collections.Counter()
     for i, grams, state in eaten(kitchen, days):
         lines += 1
@@ -180,7 +185,7 @@ def week(k, kitchen, days=7):
         if grams is None or not nutrition:
             continue
         counted += 1
-        for n in daily:
+        for n in day:
             per_100 = amount_of(nutrition, n)
             if per_100 is not None:
                 knows[n] += 1
@@ -188,8 +193,8 @@ def week(k, kitchen, days=7):
                 best[n][i] += per_100 * grams / 100
     meals = kitchen.meals(days)
     logged = len({m['day'] for m in meals}) or 1                                # a week with two days in it is compared with two days
-    rows = [dict(id=n, name=name, amount=total[n], unit=unit, goal=per_day * logged, percent=100 * total[n] / (per_day * logged), limit=n in INTAKE['limits'], known=knows[n],
-                 best=[i for i, v in best[n].most_common(3) if v]) for n, (per_day, unit, name) in daily.items() if n in total]
+    rows = [dict(id=n, name=d.name, amount=total[n], unit=d.unit, goal=d.amount * logged, percent=100 * total[n] / (d.amount * logged), limit=d.limit, who=d.who, known=knows[n],
+                 best=[i for i, v in best[n].most_common(3) if v]) for n, d in day.items() if n in total]
     return dict(rows=rows, meals=len(meals), days=logged if meals else 0, lines=lines, counted=counted)
 
 
@@ -211,7 +216,7 @@ def on_the_low_side(result, n=3):
     if not judged(result):
         return []
     share = 100 / part_of_a_day(result)
-    rows = [dict(r, percent=r['percent'] * share) for r in result['rows'] if not r['limit'] and r['id'] not in NO_GOAL | SALT and r['percent'] * share < 67 and r['known'] >= .7 * result['counted']]
+    rows = [dict(r, percent=r['percent'] * share) for r in result['rows'] if not r['limit'] and r['id'] not in NO_GOAL | NOT_LOW and r['percent'] * share < 67 and r['known'] >= .7 * result['counted']]
     return sorted(rows, key=lambda r: r['percent'])[:n]
 
 
