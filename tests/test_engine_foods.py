@@ -81,6 +81,12 @@ class Filters(unittest.TestCase):
         self.assertEqual((more.unsure, len(more.hits)), (unknown, len(found.hits) + unknown))
         self.assertEqual(ids(more)[:len(found.hits)], ids(found))           # what surely fits stays in front
 
+    def test_the_count_and_a_limit(self):
+        wish = FoodWish(least={'iron': 5}, maybe=('least',))
+        everything, some = F.find(wish=wish, sort='iron'), F.find(wish=wish, sort='iron', limit=10)
+        self.assertEqual((some.hits, some.total, some.unsure), (everything.hits[:10], len(everything.hits), everything.unsure))
+        self.assertEqual(F.count(wish=wish), len(everything.hits))
+
     def test_two_limits_group_and_home(self):
         wish = FoodWish(least={'protein': 15}, most={'fat': 5}, group=('fish',))
         for h in F.find(wish=wish, sort='protein').hits:

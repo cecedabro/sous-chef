@@ -61,7 +61,8 @@ class FoodHit:
 
 @dataclass(frozen=True)
 class FoundFoods:
-    hits: tuple
+    hits: tuple                                         # not more than the limit
+    total: int                                          # how many there are without the limit
     unsure: int                                         # so many of them are only there because of `maybe`. They come last
     hidden: dict                                        # filter -> (how many do not fit, how many we do not know). An ingredient can count in more than one
     unsorted: int                                       # so many hits have no number to sort on. They come after the others
@@ -165,7 +166,7 @@ class Foods:
         return Answer(UNKNOWN, ('we do not know if there is meat in it',))
 
     # ---- the search
-    def find(self, stock=(), wish=FoodWish(), sort='name', per='100 g', text='', least_first=False):
+    def find(self, stock=(), wish=FoodWish(), sort='name', per='100 g', text='', least_first=False, limit=None):
         """-> FoundFoods. sort: 'name', or a nutrient, the most first. text: a part of the name, in English or Dutch"""
         self.check(wish, sort, per)
         k, asked, home, hidden, sure, unsure = self.k, key(text), self.finder.home(stock), {}, [], []
@@ -185,7 +186,11 @@ class Foods:
         order = lambda h: (h.amount is None, (h.amount or 0) * (1 if least_first else -1) if not h.less or least_first else 0, h.name)
         for some in (sure, unsure):
             some.sort(key=order)
-        return FoundFoods((*sure, *unsure), len(unsure), hidden, sum(h.amount is None for h in (*sure, *unsure)) if sort != 'name' else 0)
+        return FoundFoods((*sure, *unsure)[:limit], len(sure) + len(unsure), len(unsure), hidden, sum(h.amount is None for h in (*sure, *unsure)) if sort != 'name' else 0)
+
+    def count(self, stock=(), wish=FoodWish(), per='100 g', text=''):
+        """How many ingredients fit, for the button "Show 41 foods" """
+        return self.find(stock, wish, per=per, text=text, limit=0).total
 
     def hit(self, i, sort, per, state, notes):
         k, n = self.k, self.numbers(i, state)
