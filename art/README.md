@@ -45,12 +45,13 @@ The big originals (about 1.5 MB each) are not in git.
 
 ## Pictures of the dishes
 
-A test, not in the app yet. Two scripts, no pictures in git:
+A test, not in the app yet. Three scripts, no pictures in git:
 
 | Script | What |
 |---|---|
 | [dish_photos.py](dish_photos.py) | Collects a few real photos for each recipe, from its own page, Wikipedia and Wikimedia Commons, with the maker and the licence. No AI |
 | [dish_pictures.py](dish_pictures.py) | The loop with two models on our own computer: one that sees and one that paints |
+| [review.py](review.py) | A page to look at the paintings yourself, one by one. What you say goes to the painter |
 
 The rules of the loop:
 
@@ -71,3 +72,14 @@ export SOUS_CHEF_PAINTER=<command>     # the same as for the ingredients
 .venv/bin/python art/dish_photos.py ~/Pictures/dishes own 100          # 100 recipes with a photo on their own page
 .venv/bin/python art/dish_pictures.py all ~/Pictures/dishes      # then open ~/Pictures/dishes/index.html
 ```
+
+### Look at them yourself
+
+```bash
+.venv/bin/python art/review.py ~/Pictures/dishes      # the same three exports; then open http://localhost:8790
+```
+
+One painting at a time next to the photo. Approve it, choose another try, or write what must be different, in English or Dutch. Each click is saved at
+once. "Paint my feedback" sends all your words together: the model that sees writes each description again with your words first, before the photo and
+the recipe, and the painter makes two new ones. They come back in the list. **A person decides here, not the check.** A dish without a good photo can be
+painted too when you say how it looks. Only this computer can open the page.
