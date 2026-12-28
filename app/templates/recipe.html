@@ -1,4 +1,4 @@
-{% extends 'base.html' %}{% from 'parts.html' import gives, icon, level, out, pic, value with context %}{% block title %}{{ p.title }}{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import gives, icon, level, out, pic, portion, value with context %}{% block title %}{{ p.title }}{% endblock %}
 {% block main %}
 <div class="faces wide">{% for i in faces(p.id, 4) %}{{ pic(i, lazy=False) }}{% endfor %}</div>
 <h1 class="gap">{{ p.title }}</h1>
@@ -35,6 +35,7 @@
 <div class="values">{% for v in food.first %}{{ value(v, url, v.id == now, tile=True) }}{% endfor %}</div>
 {% if food.chosen and not food.open %}{{ gives(food) }}{% endif %}
 {% if food.whole %}<p class="soft">The recipe does not say for how many people it is.{% if food.pieces %} One of the {{ food.pieces[0] }} {{ food.pieces[1] }}: {% for name, amount, unit in food.pieces[2] %}{{ amount|number }} {{ unit }} {{ name|lower }}{{ ', ' if not loop.last }}{% endfor %}.{% endif %}</p>{% endif %}
+{% if food.portion %}{{ portion(food) }}{% endif %}
 <p class="soft">{{ food.says }} Tap a number to see where it comes from.</p>
 <details class="micros"{{ ' open' if food.open }}><summary>Vitamins, minerals and more</summary>
 {% for title, some in food.more.items() if some %}<h3>{{ title }}</h3><div>{% for v in some %}{{ value(v, url, v.id == now) }}{% if v.id == now %}{{ gives(food) }}{% endif %}{% endfor %}</div>{% endfor %}

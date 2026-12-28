@@ -142,3 +142,10 @@ The app itself, with pretend food. Four numbers at once, vitamins and minerals b
 
 ![Phone](17-the-recipe-page/phone.png)
 ![Laptop](17-the-recipe-page/laptop.png)
+
+## 18. One normal portion (28 December 2026)
+
+The app itself. A dish that does not say for how many people it is now also shows one normal portion, when the Norwegian food table has one for that kind of dish.
+
+![Phone](18-one-normal-portion/phone.png)
+![Laptop](18-one-normal-portion/laptop.png)

@@ -53,6 +53,25 @@ class Recipe(unittest.TestCase):
             self.assertNotIn('of a day', page)
             self.assertNotIn('share of a day', page)
 
+    def test_a_normal_portion(self):
+        filters = Filters(Finder(self.k))
+        r, p = next((r, p) for r in self.k.recipe_servings for p in [filters.normal_portion(r)] if p)
+        for x in ('?x=1', '?x=3'):                                          # more of the dish is not a bigger bowl
+            page = self.page(r, x)
+            part = page[page.index('class="portion"'):][:1200]
+            self.assertIn(f'For {p.words}, {p.grams} g', part)
+            self.assertIn(p.says, part)
+            self.assertIn(p.url, part)
+            self.assertAlmostEqual(float(re.search(r'([\d,.]+) kcal', part)[1].replace(',', '')), p.parts['energy-kcal'].amount, delta=5)
+        self.assertNotIn('class="portion"', self.page(self.person))
+
+    def test_a_state_is_said_once(self):
+        filters = Filters(Finder(self.k))
+        r, food = next((r, g.food) for r, s in self.k.recipe_servings.items() if s.per for g in filters.breakdown(r, 'protein').gives if g.share >= 1 and g.food.endswith(', raw') and g.state == 'raw')
+        page = self.page(r, '?value=protein')
+        self.assertIn(food, page)
+        self.assertNotRegex(page, r', raw(</a>)?, raw')
+
     def test_a_number_shows_where_it_comes_from(self):
         self.assertNotIn('class="gives"', self.page(self.person))
         page = self.page(self.person, '?value=protein')
