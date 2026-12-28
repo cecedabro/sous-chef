@@ -155,11 +155,11 @@ addEventListener('pageshow', e => { waits(false); if (e.persisted) tick();
   if ((e.persisted || again) && history.state?.seen !== changes()) visit(location.href) });
 
 // a part of the filter: its choices come in sight, and the lit block slides to its name
-function section(id, box) { const pane = $(`[data-pane="${id}"]`, box); if (!pane) return; const before = $('.names [aria-current]', box), at = {new: 'quick', map: 'cuisine'}[id] || id;
+function section(id, box) { const pane = $(`[data-pane="${id}"]`, box); if (!pane) return; const before = $('.names [aria-current]', box), at = {new: 'basics', map: 'cuisine'}[id] || id;
   $$('[data-pane]', box).forEach(p => p.hidden = p !== pane); $$('.names button', box).forEach(b => b.dataset.section === at ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'));
   $('.panes', box).scrollTop = 0; move(pane, [{opacity: 0}, {opacity: 1}]); const now = $('.names [aria-current]', box);
   if (before && now && before !== now && !calm.matches) { const a = before.getBoundingClientRect(), b = now.getBoundingClientRect();
-    now.animate([{transform: `translateY(${a.top - b.top}px)`, height: a.height + 'px'}, {transform: 'none', height: b.height + 'px'}], {duration: 240, easing: EASE, pseudoElement: '::before'}) } }
+    now.animate([{transform: `translate(${a.left - b.left}px, ${a.top - b.top}px)`, width: a.width + 'px', height: a.height + 'px'}, {transform: 'none', width: b.width + 'px', height: b.height + 'px'}], {duration: 240, easing: EASE, pseudoElement: '::before'}) } }
 // Europe is half on when only Greek is on. The browser knows no word for that in the page itself
 const settle = () => $$('.branch input').forEach(i => { const inside = $$('input', i.closest('.branch').nextElementSibling?.matches('.fold') ? i.closest('.branch').nextElementSibling : make('i')); i.indeterminate = !i.checked && inside.some(x => x.checked) });
 
@@ -173,10 +173,10 @@ if (chosen) {
   const withOpen = href => { const u = new URL(href, location); if (cab.open && !u.searchParams.has('open')) u.searchParams.set('open', openNow()); return u.pathname + u.search };
   // the slider and the box beside it say the same
   const show = (slide, minutes) => { const steps = slide.dataset.steps.split(' ').map(Number), range = $('[type=range]', slide), word = $('[data-now]', slide), at = steps.findIndex(s => s >= minutes), pos = !minutes ? 0 : at < 0 ? steps.length : at + 1; slide.classList.toggle('set', !!minutes);
-    if (range !== document.activeElement || +range.value !== pos) range.value = pos; range.setAttribute('style', `--share:${pos / steps.length * 100}%`); if (word) word.textContent = minutes ? word.dataset.text.replace('#', minutes) : word.dataset.any;
+    if (range !== document.activeElement || +range.value !== pos) range.value = pos; range.setAttribute('style', `--share:${(pos - range.min) / (steps.length - range.min) * 100}%`); if (word) word.textContent = minutes ? word.dataset.text.replace('#', minutes) : word.dataset.any;
     $$('[data-set]', slide).forEach(b => +b.dataset.set === minutes ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current')) };
   chosen.addEventListener('input', e => { const slide = e.target.closest('.slide'); if (!slide) return; const box = $('.number input', slide);
-    if (e.target.type === 'range') { box.value = slide.dataset.steps.split(' ')[e.target.value - 1] || ''; show(slide, +box.value); send(140) } else { show(slide, parseInt(box.value) || 0); send(350) } });
+    if (e.target.type === 'range') { box.value = slide.dataset.steps.split(' ')[e.target.value - 1] || ''; show(slide, +box.value); send(140) } else { show(slide, parseFloat(box.value.replace(',', '.')) || 0); send(350) } });
   chosen.addEventListener('change', e => { const t = e.target; if (t.closest('.slide') || t.name === 'q' || t.name?.startsWith('pick-')) return;
     if (t.name === 'cuisine') { const branch = t.closest('.branch'), fold = branch.nextElementSibling; if (fold?.matches('.fold')) $$('input', fold).forEach(i => i.checked = t.checked);
       if (!t.checked) for (let f = branch.closest('.fold'); f; f = f.parentElement.closest('.fold')) $('input', f.previousElementSibling).checked = false; settle() }

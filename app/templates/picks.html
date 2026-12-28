@@ -1,0 +1,4 @@
+{# The quick picks, on Cook itself: one tap, another tap takes it off. `f` comes from app/pages/filter.py #}
+{% from 'parts.html' import pic with context %}
+<div class="picks">{% for p in f.picks %}<div class="pick" data-key="{{ p.name }}"><a href="{{ p.url }}" data-soft{% if p.on %} aria-current="true"{% endif %}>{{ pic(p.picture) }}<b>{{ p.name }}</b>{% if p.dishes is not none %}{% set sure, unsure, doubtful = p.dishes %}<small>{{ '{:,}'.format(sure) }} dish{{ 'es' if sure != 1 }}{% if unsure %}, and {{ '{:,}'.format(unsure) }} {{ doubtful }}{% endif %}</small>{% endif %}{% if p.gone %}<small>partly gone</small>{% endif %}</a>{% if p.own %}<a class="edit" href="{{ f.here }}{{ '&' if '?' in f.here else '?' }}open=new&edit={{ p.name|urlencode }}" data-soft>Change</a>{% endif %}</div>{% endfor %}
+<div class="pick"><button type="button" class="plus" data-section="new"><i>+</i>Your own</button></div></div>
