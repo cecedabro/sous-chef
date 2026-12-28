@@ -160,7 +160,7 @@ An empty place in a profile, filled with the number of the same food in another 
 
 What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
 
-1,050 rows. Columns: `ingredient_id`, `unit`, `grams`, `code`.
+1,049 rows. Columns: `ingredient_id`, `unit`, `grams`, `code`.
 
 ## edible
 
@@ -238,9 +238,9 @@ The same thing in other databases, by way of Wikidata: species, plant registers,
 
 LINEAGE. Every single thing we claim about an ingredient, with who says it and where to look it up. Where one number comes from: SELECT * FROM number_claim WHERE ingredient_id = 'leek' AND nutrient = 'vitamin-c'. In the file of the source, look for `record` without the letters in front.
 
-176,736 rows. Columns: `ingredient_id`, `state`, `nutrient`, `amount`, `unit`, `note`, `source_id`, `record`, `food`, `url`, `folder`, `match`, `how`.
+176,732 rows. Columns: `ingredient_id`, `state`, `nutrient`, `amount`, `unit`, `note`, `source_id`, `record`, `food`, `url`, `folder`, `match`, `how`.
 
 ## claim
 
-14,707 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
+14,706 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
 
