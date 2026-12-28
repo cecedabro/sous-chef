@@ -3,6 +3,7 @@ name: Fruit and vegetables calendar of the European Commission
 makers: European Commission, Directorate-General for Agriculture and Rural Development
 url: https://agriculture.ec.europa.eu/farming/crops/fruit-and-vegetables/calendar_en
 licence: CC BY 4.0
+licence_url: https://creativecommons.org/licenses/by/4.0/
 retrieved: 2026-12-27
 version: "2026-12"
 kind: written

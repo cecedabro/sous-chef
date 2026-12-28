@@ -3,6 +3,7 @@ name: Swiss Food Composition Database 7.1
 makers: Federal Food Safety and Veterinary Office (FSVO), Switzerland
 url: https://naehrwertdaten.ch/en/downloads/
 licence: Free to use, also commercially, when the source is named
+licence_url: https://naehrwertdaten.ch/en/downloads/
 retrieved: 2026-12-27
 version: "7.1"
 kind: measured

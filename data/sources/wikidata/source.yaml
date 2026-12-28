@@ -3,6 +3,7 @@ name: Wikidata
 makers: Wikidata contributors
 url: https://www.wikidata.org
 licence: CC0 1.0
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
 retrieved: 2026-12-27
 kind: written
 gives: What an ingredient is, its Latin name, its Dutch name, and a number that links it to Wikipedia and hundreds of other databases

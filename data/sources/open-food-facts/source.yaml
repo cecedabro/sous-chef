@@ -3,6 +3,7 @@ name: Open Food Facts, the ingredient taxonomy
 makers: Open Food Facts contributors
 url: https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/food/ingredients.txt
 licence: Open Database Licence (ODbL) 1.0
+licence_url: https://opendatacommons.org/licenses/odbl/1-0/
 retrieved: 2026-12-26
 kind: written
 gives: For about 5,000 ingredients the allergen, whether it is vegan or vegetarian, names in many languages and the Wikidata number

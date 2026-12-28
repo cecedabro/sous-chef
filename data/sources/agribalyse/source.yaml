@@ -3,6 +3,7 @@ name: Agribalyse 3.1, synthesis
 makers: ADEME and INRAE, France
 url: https://data.ademe.fr/datasets/agribalyse-31-synthese
 licence: Licence Ouverte (Open Licence, Etalab)
+licence_url: https://www.etalab.gouv.fr/licence-ouverte-open-licence/
 retrieved: 2026-12-27
 version: "3.1"
 kind: calculated

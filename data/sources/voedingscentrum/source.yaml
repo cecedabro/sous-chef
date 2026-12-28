@@ -2,8 +2,8 @@ id: voedingscentrum
 name: "Voedingscentrum: safe food, pregnancy and sport"
 makers: "Voedingscentrum"
 url: https://www.voedingscentrum.nl/
-licence: "Not clear: we did not find where the site says it"
-licence_url: "https://www.voedingscentrum.nl/"
+licence: "Personal and not commercial use only. Quotes are allowed with the source; the rest needs written permission"
+licence_url: https://www.voedingscentrum.nl/nl/service/over-ons/privacy/over-de-site.aspx
 retrieved: 2026-12-27
 kind: written
 gives: "Dutch advice on main meals, heating, fish, eggs, grains, pulses, potatoes, mushrooms, pregnancy and sport"

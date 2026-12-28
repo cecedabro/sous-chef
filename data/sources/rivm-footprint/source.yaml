@@ -3,6 +3,7 @@ name: Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024)
 makers: RIVM, with Mérieux NutriSciences | Blonk
 url: https://www.rivm.nl/voedsel-en-voeding/duurzaam-voedsel/database-milieubelasting-voedingsmiddelen
 licence: CC BY 4.0
+licence_url: https://creativecommons.org/licenses/by/4.0/
 retrieved: 2026-12-27
 version: "2024-09-23"
 kind: calculated

@@ -1,15 +1,15 @@
-{% extends 'base.html' %}{% from 'parts.html' import dish, lesson, out, tile with context %}{% block title %}{{ title }}{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import copied, dish, lesson, tile with context %}{% block title %}{{ title }}{% endblock %}
 {% block main %}
 <p class="soft"><a href="/learn">Learn</a>{% if kind in ('mixes', 'cuisines', 'methods') %} › <a href="/learn?kind={{ kind }}">{{ kind|capitalize }}</a>{% endif %}</p>
 <h1 class="first">{{ title }}</h1>
-{% if url %}<p class="soft">From {{ out(url, url) }}</p>{% endif %}
+{% if url %}<p class="soft">From {{ copied(url) }}</p>{% endif %}
 {% if cook %}<p><a class="btn main" href="{{ cook }}">Find a dish: {{ title }}</a></p>{% endif %}
 {% if bought %}<p>You can also buy it: <a href="/learn/ingredients/{{ bought }}">{{ names[bought] }}</a>, and what goes with it.</p>{% endif %}
 {% if mix %}{% set have = mix.items|select('in_kitchen', home)|list %}<p class="soft">You have {{ have|length }} of the {{ mix.items|length }}{% if have|length and have|length < mix.items|length %}. Not at home: {{ mix.items|reject('in_kitchen', home)|map('name_of')|join(', ') }}{% endif %}.</p>
 {% if parts %}<h2>To mix it</h2><ul class="lines">{% for i, share in parts %}<li><span class="first">{{ names[i] }}</span><b>{{ (share * 20)|spoons if share else 'see the recipe' }}</b></li>{% endfor %}</ul><p class="soft">{{ 'Parts of 20, so 20 teaspoons fill a small jar.' if jar else 'Parts of 20. Make it for today, and keep what is left in the fridge.' }} Worked out from the recipe; in a recipe in grams they are parts of the weight.</p>{% endif %}{% endif %}
 {% if faces_of %}<div class="strip">{% for i in faces_of %}{{ tile(i) }}{% endfor %}</div>{% endif %}
 {% if from_article %}<p class="soft">These are what the article about it names more than the articles about other cuisines.</p>{% endif %}
-{% if lead %}<div class="text">{{ lead|markdown }}</div><p class="proof"><a href="/read/{{ article }}">Read the whole article</a></p>{% endif %}
+{% if lead %}<div class="text">{{ lead|markdown }}</div><p class="proof"><a href="/read/{{ article }}">Read the whole article</a>{% if origin %}. From {{ copied(origin, 'Shortened by us') }}{% endif %}</p>{% endif %}
 {% for x in lessons %}{{ lesson(x) }}{% endfor %}
 {% if dishes %}<h2>{{ 'Dishes with it' if kind == 'mixes' else 'Good ones to start with' }}</h2><div class="dishes">{% for r in dishes %}{% call dish(r, k.titles[r]) %}{% endcall %}{% endfor %}</div>{% endif %}
 {% if like %}<h2>Dishes with these flavours</h2><p class="soft">These come from anywhere, and use at least three of the things above.</p><div class="dishes">{% for r, some in like %}{% call dish(r, k.titles[r]) %}<p class="soft">{{ some|map('name_of')|join(', ') }}</p>{% endcall %}{% endfor %}</div>{% endif %}

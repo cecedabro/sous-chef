@@ -3,6 +3,7 @@ name: FlavorGraph
 makers: D. Park, K. Kim, S. Kim, M. Spranger, J. Kang
 url: https://github.com/lamypark/FlavorGraph
 licence: Apache-2.0
+licence_url: https://www.apache.org/licenses/LICENSE-2.0
 retrieved: 2026-12-25
 kind: counted
 gives: Which ingredients are used together, from about a million recipes

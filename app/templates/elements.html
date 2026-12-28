@@ -1,4 +1,4 @@
-{% extends 'base.html' %}{% from 'parts.html' import amount, back, cover, dish, finding, food, gives, go_on, hit, icon, lesson, level, names_of, out, pic, place, portion, slider, switch, three, tick, tile, value with context %}{% block title %}Elements{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import copied, amount, back, cover, dish, finding, food, gives, go_on, hit, icon, lesson, level, names_of, out, pic, place, portion, slider, switch, three, tick, tile, value with context %}{% block title %}Elements{% endblock %}
 {% block main %}
 <h1>All elements</h1>
 <p class="text">Every building block of the app, with pretend food. The real pages use the same blocks and the same stylesheet, so a change there shows here too. The bar with the parts of the app is the real one, at the edge of your screen.</p>
@@ -12,7 +12,7 @@
 <h2 id="letters">Letters</h2>
 <div class="sample"><h1>Title of a page</h1><h2>Title of a part</h2><h3>Small title</h3><p>Normal text with <a href="#letters">a link</a>.</p><p class="display">Text that stands out</p><p class="first">starts with a capital by itself</p><p class="soft">Soft: extra information</p>
 <p class="warn">Warning</p><p><b class="have">have</b> · <b class="low">low</b> · <b class="missing">missing</b> · <b class="gone">gone</b></p>
-<p><span class="tag">tag</span> <span class="tag hot">contains milk</span> <span class="tag ai">AI</span></p><p class="proof">Proof: <a href="/sources">where it comes from</a></p><div class="quote">"What a source says" <span class="proof">with the source</span></div>
+<p><span class="tag">tag</span> <span class="tag hot">contains milk</span> <span class="tag ai">AI</span></p><p class="proof">Proof: <a href="/sources">where it comes from</a></p><p class="proof">From {{ copied('https://en.wikipedia.org/wiki/Berbere') }}</p><div class="quote">"What a source says" <span class="proof">with the source</span></div>
 <div class="text"><p>Long text, not wider than you read easily.</p><ul><li>one</li><li>two</li></ul><table><tr><th>In a</th><th>table</th></tr><tr><td>one</td><td>two</td></tr></table><pre>Something copied</pre></div>
 <a class="skip" href="#main">Only with the keyboard: to the page</a> <span class="brand">The name in the bar</span> <span class="best soft">Not on a phone</span></div>
 <p class="sample">To buy <span class="count">3</span></p>

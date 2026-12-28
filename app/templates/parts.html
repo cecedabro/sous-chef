@@ -28,6 +28,11 @@
 
 {% macro out(url, text) %}<a href="{{ url }}" target="_blank" rel="noreferrer noopener">{{ text }}</a>{% endmacro %}
 
+{% macro copied(url, how='We changed the layout and the units') %}
+{# Below text that others wrote: the page, the licence and what we changed. The licence asks for all three #}
+{{ out(url, 'Wikibooks Kookboek' if '//nl.wikibooks' in url else 'Wikibooks Cookbook' if 'wikibooks.org' in url else 'Wikipedia' if 'wikipedia.org' in url else url) }}{% if 'wikibooks.org' in url or 'wikipedia.org' in url %} and its authors, {{ out('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0') }}. {{ how }}{% endif %}
+{% endmacro %}
+
 {% macro finding(f) %}
 {# One answer of the engine, with its reason #}
 <p><b class="{{ {'problem': 'missing', 'advice': 'low', 'unknown': 'low'}.get(f.status, 'have') }}">{{ {'ok': 'Good', 'problem': 'Stop', 'advice': 'Advice', 'unknown': 'Unknown'}[f.status] }}</b> {{ f.text }}<br><span class="soft">{{ f.because|cite }}</span></p>
