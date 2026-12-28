@@ -29,7 +29,7 @@ class Smooth(unittest.TestCase):
 
     def test_every_other_page_has_one_to_the_main_page_above_it(self):
         for url, up in ((self.recipe, '/cook'), (self.recipe + '?x=2', '/cook'), ('/surprise/salmon', '/cook'), ('/exact/' + next(iter(self.exact())), '/cook'), ('/learn?kind=mixes', '/learn'), ('/learn?q=iron', '/learn'),
-                        ('/learn/ingredients/salmon', '/learn'), ('/learn/nutrients/iron', '/learn'), ('/learn/taste', '/learn'), ('/sources', '/learn'), ('/read/docs/decisions.md', '/learn'), ('/elements', '/me'), ('/nothing', '/')):
+                        ('/learn/ingredients/salmon', '/learn'), ('/learn/nutrients/iron', '/learn'), ('/learn/taste', '/learn'), ('/sources', '/learn'), ('/saved', '/cook'), ('/read/docs/decisions.md', '/learn'), ('/elements', '/me'), ('/nothing', '/')):
             self.assertEqual(self.back(url), up, url)
 
     def exact(self):

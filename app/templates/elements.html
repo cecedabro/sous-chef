@@ -1,4 +1,4 @@
-{% extends 'base.html' %}{% from 'parts.html' import amount, back, dish, finding, food, icon, lesson, level, names_of, out, pic, place, switch, three, tick, tile with context %}{% block title %}Elements{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import amount, back, dish, finding, food, gives, go_on, icon, lesson, level, names_of, out, pic, place, switch, three, tick, tile, value with context %}{% block title %}Elements{% endblock %}
 {% block main %}
 <h1>All elements</h1>
 <p class="text">Every building block of the app, with pretend food. The real pages use the same blocks and the same stylesheet, so a change there shows here too. The bar with the parts of the app is the real one, at the edge of your screen.</p>
@@ -71,6 +71,8 @@
 <div class="sample"><ul class="lines"><li class="ing">{{ pic('potato') }}<span>500 g potatoes<br><span class="soft">about 5</span></span><small class="have">have</small></li></ul>
 <ol class="steps"><li class="past"><label class="tick"><input type="checkbox" checked aria-label="Step 1 is done"></label>A step that is done</li><li>A step to do<br><button class="time">Timer 7 min</button></li></ol>
 {{ lesson(a_lesson, 'learned') }}
+<h3>A dish you are cooking</h3>{{ go_on(busy) }}<div class="row"><button class="small">{{ icon('keep') }}Save</button><button class="small kept">{{ icon('keep') }}Saved</button></div><p class="needs"><b>You need:</b> oven</p>
+<h3>The numbers of a dish</h3><div class="values">{% for v in numbers.first %}{{ value(v, '#recipe', tile=True, open=loop.first) }}{% endfor %}</div><details class="micros"><summary>Vitamins and minerals</summary>{% for v in numbers.more['Minerals'] %}{{ value(v, '#recipe') }}{% endfor %}</details>{{ gives(numbers) }}
 <h3>What the engine checked</h3>{% for f in findings %}{{ finding(f) }}{% endfor %}
 <h3>Planned by the clock</h3><table class="plan"><tr><td>17:30</td><td>Your hands are needed</td></tr><tr class="wait"><td>17:45</td><td>Waiting</td></tr></table></div>
 

@@ -147,7 +147,7 @@ def add(app, c):
             nudge['picture'] = next(iter(c.faces(nudge['link'].removeprefix('/recipe/'), 1)), None)
         passed = [i for i, x in stock.items() if x.date_kind == 'use_by' and x.days(today) is not None and x.days(today) < 0]
         listed = {x['ingredient'] for x in kitchen.shopping()}
-        return c.show(request, 'kitchen', mix=mix_of_today(), long_frozen=[i for i, day in kitchen.frozen_since().items() if (today - day).days > FROZEN_DAYS], frozen_source=FROZEN_SOURCE, tonight=tonight, meant=meant, left=left_over(), cooked_today=any(m['day'] == today.isoformat() for m in kitchen.meals(1)), parts=parts(), look=look(), shows=SHOW, sorts=SORT, chosen=chosen if (chosen := request.query_params.get('in')) in PARTS else '', stock=stock, nudge=nudge, passed=passed, start=START,
+        return c.show(request, 'kitchen', going=c.going(), mix=mix_of_today(), long_frozen=[i for i, day in kitchen.frozen_since().items() if (today - day).days > FROZEN_DAYS], frozen_source=FROZEN_SOURCE, tonight=tonight, meant=meant, left=left_over(), cooked_today=any(m['day'] == today.isoformat() for m in kitchen.meals(1)), parts=parts(), look=look(), shows=SHOW, sorts=SORT, chosen=chosen if (chosen := request.query_params.get('in')) in PARTS else '', stock=stock, nudge=nudge, passed=passed, start=START,
                       low=[i for i, x in stock.items() if x.level == 'low' and i not in listed])
 
     @app.post('/stock')

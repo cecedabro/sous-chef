@@ -12,7 +12,7 @@ from fastapi.staticfiles import StaticFiles
 from starlette.middleware.gzip import GZipMiddleware
 
 from .context import HERE, Context
-from .pages import cook, elements, kitchen as kitchen_page, learn, settings, shopping, sources, week
+from .pages import cook, elements, kitchen as kitchen_page, learn, recipe, settings, shopping, sources, week
 
 HOSTS = {'127.0.0.1', 'localhost'} | set(os.environ.get('SOUS_CHEF_HOSTS', '').split())          # the names this app answers to
 MOST = 100_000                                                             # bytes of one form; nothing here is ever that long
@@ -66,7 +66,7 @@ def create(kitchen=None, send=None):
 
     app.add_middleware(Smaller, minimum_size=1000, compresslevel=5)
 
-    for page in (kitchen_page, cook, shopping, learn, week, sources, settings, elements):
+    for page in (kitchen_page, recipe, cook, shopping, learn, week, sources, settings, elements):
         page.add(app, c)
 
     @app.exception_handler(RequestValidationError)                         # ?page=abc

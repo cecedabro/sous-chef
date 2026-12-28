@@ -135,3 +135,10 @@ No mock-up but the app itself, with pretend food. The bar stays and the rest fad
 ![From Kitchen to Cook, on a slow line](16-smooth-and-back/to-another-page.png)
 ![Phone](16-smooth-and-back/after-phone.png)
 ![Laptop](16-smooth-and-back/after-laptop.png)
+
+## 17. The recipe page (28 December 2026)
+
+The app itself, with pretend food. Four numbers at once, vitamins and minerals behind one tap, and each number shows which ingredient gives how much and how we know it. Saving, and going on where you were.
+
+![Phone](17-the-recipe-page/phone.png)
+![Laptop](17-the-recipe-page/laptop.png)

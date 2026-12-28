@@ -1,0 +1,7 @@
+{% extends 'base.html' %}{% from 'parts.html' import dish, icon with context %}{% block title %}Saved{% endblock %}
+{% block main %}
+<h1>Saved recipes</h1>
+{% if dishes %}<p class="soft">{{ dishes|length }}, the newest first. Take one off with the same button on its page.</p>
+<div class="dishes">{% for x in dishes %}{% call dish(x.recipe, x.title) %}{% if cuisines_of[x.recipe] or times[x.recipe] %}<p class="soft">{{ [cuisines_of[x.recipe]|map('title')|join(', '), times[x.recipe]|round|int ~ ' min' if times[x.recipe] else '']|select|join(' · ') }}</p>{% endif %}{% endcall %}{% endfor %}</div>
+{% else %}<p>Nothing yet. Open a dish and press {{ icon('keep') }}Save.</p><p><a class="btn main" href="/cook">Find a dish</a></p>{% endif %}
+{% endblock %}

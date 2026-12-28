@@ -8,7 +8,7 @@
 </head>
 <body>
 <a class="skip" href="#main">To the page</a>
-{% set part = 'cook' if here.startswith(('/cook', '/recipe', '/exact', '/idea', '/surprise')) else 'learn' if here.startswith(('/learn', '/read', '/sources')) else here.strip('/') %}
+{% set part = 'cook' if here.startswith(('/cook', '/recipe', '/exact', '/idea', '/surprise', '/saved')) else 'learn' if here.startswith(('/learn', '/read', '/sources')) else here.strip('/') %}
 <header class="bar-top"><div>
 {% if up %}{{ back(up) }}{% endif %}<a class="brand" href="/">Sous-chef</a>
 <nav class="tabs" aria-label="Parts of the app">

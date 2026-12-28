@@ -1,0 +1,86 @@
+"""The recipe page: the numbers with where they come from, saving, and going on where you were."""
+import re
+import unittest
+from html import unescape
+
+from app.logic.kitchen import Kitchen
+from app.web import create
+from fastapi.testclient import TestClient
+
+
+class Recipe(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.kitchen = Kitchen(':memory:')
+        cls.app = create(cls.kitchen)
+        cls.web = TestClient(cls.app, base_url='http://localhost', headers={'origin': 'http://localhost'})
+        cls.k = cls.app.state.k
+        per = lambda what: next(r for r, s in cls.k.recipe_servings.items() if s.per == what)
+        cls.person, cls.dish, cls.none = per('serving'), per('dish'), per('')
+
+    def page(self, r, query=''):
+        got = self.web.get(f'/recipe/{r}{query}')
+        self.assertEqual(got.status_code, 200)
+        return unescape(got.text)
+
+    @staticmethod
+    def energy(page):
+        return float(re.search(r'data-key="energy-kcal".*?<b>(?:≥ )?([\d,.]+) kcal', page, re.S)[1].replace(',', ''))
+
+    def test_numbers_always_stand_with_the_disclaimer(self):
+        for r in (self.person, self.dish):
+            self.assertIn('Not measured, and not medical advice', self.page(r))
+        self.assertIn('No numbers: ' + self.k.recipe_servings[self.none].why, self.page(self.none))
+
+    def test_more_people_is_the_same_for_one_person_and_more_for_the_dish(self):
+        self.assertEqual(self.energy(self.page(self.person, '?x=1')), self.energy(self.page(self.person, '?x=2')))
+        self.assertAlmostEqual(self.energy(self.page(self.dish, '?x=2')) / self.energy(self.page(self.dish, '?x=1')), 2, delta=.05)
+
+    def test_a_whole_dish_never_stands_next_to_a_day(self):
+        for query in ('', '?value=iron', '?value=protein'):
+            page = self.page(self.dish, query)
+            self.assertIn('of the whole dish', page)
+            self.assertNotIn('of a day', page)
+            self.assertNotIn('share of a day', page)
+
+    def test_a_number_shows_where_it_comes_from(self):
+        self.assertNotIn('class="gives"', self.page(self.person))
+        page = self.page(self.person, '?value=protein')
+        part = page[page.index('class="gives"'):]
+        for words in ('/learn/ingredients/', 'The recipe:', 'The table:', 'Cooking:'):
+            self.assertIn(words, part)
+
+    def test_the_parts_make_the_total(self):
+        page = self.page(self.person, '?value=protein')
+        shares = [int(x) for x in re.findall(r'aria-label="(\d+)% of the Protein"', page)]
+        self.assertTrue(90 <= sum(shares) <= 102, shares)
+
+    def test_an_unknown_value_just_shows_the_page(self):
+        self.assertNotIn('class="gives"', self.page(self.person, '?value=nonsense'))
+        self.assertNotIn('class="gives"', self.page(self.none, '?value=iron'))
+
+    def test_save_and_take_off(self):
+        self.web.post('/save', data={'recipe': self.person, 'back': '/cook'})
+        self.assertIn('/recipe/' + self.person, self.web.get('/saved').text)
+        self.assertIn('href="/saved"', self.web.get('/cook').text)
+        self.web.post('/save', data={'recipe': self.person, 'off': '1'})
+        self.assertNotIn('/recipe/' + self.person, self.web.get('/saved').text)
+        self.assertEqual(self.web.post('/save', data={'recipe': 'no/such'}).status_code, 404)
+
+    def test_go_on_where_you_were(self):
+        tick = lambda step, on='1', x=2: self.web.post('/cooking/tick', data={'recipe': self.person, 'step': step, 'on': on, 'x': x})
+        self.assertEqual(tick(1).json(), {'done': [1]})
+        for url in ('/', '/cook'):
+            self.assertIn(f'href="/recipe/{self.person}?x=2#step-2"', self.web.get(url).text)
+        page = self.page(self.person)
+        self.assertRegex(page, r'id="step-1" class="past"')
+        self.assertIn('data-x="2.0"', page)
+        self.assertEqual(tick(1, on='').json(), {'done': []})
+        tick(1)
+        self.web.post('/cooking/stop', data={'recipe': self.person})
+        self.assertNotIn('class="go-on"', self.web.get('/').text)
+        self.assertEqual((tick(0).status_code, tick(999).status_code, tick(1, x=99).status_code), (400, 400, 400))
+
+
+if __name__ == '__main__':
+    unittest.main()
