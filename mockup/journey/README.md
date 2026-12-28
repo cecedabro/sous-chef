@@ -181,3 +181,10 @@ The app itself, with made-up people and food. Different from round 21: invites s
 
 ![Phone](22-accounts-in-the-app/phone.png)
 ![Laptop](22-accounts-in-the-app/laptop.png)
+
+## 23. Ideas for the filter and the recipe page (28 December 2026)
+
+Cédric: "the filters and recipe pages still need work". Five ideas for each, with invented numbers, so he can react. Nothing of it is built.
+
+![Filter](23-filter-and-recipe-ideas/filter.png)
+![Recipe page](23-filter-and-recipe-ideas/recipe.png)
