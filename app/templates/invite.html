@@ -1,7 +1,8 @@
 {% extends 'base.html' %}{% block title %}Invite{% endblock %}
 {% block main %}
-<h1>Your invite link</h1>
-<p>{{ link }}</p>
-<p class="soft">For {{ invite.people }} {{ 'person' if invite.people == 1 else 'people' }}, until {{ invite.until }}. Copy it now: we do not keep it, so we cannot show it again.</p>
-<p class="row"><a class="btn main" href="/me">To Me</a></p>
+<h1>Your link is ready</h1>
+<div class="card made"><p class="web" id="invite-link">{{ link }}</p><div class="row"><button type="button" class="main" data-copy="invite-link" hidden>Copy the link</button><button type="button" data-share="invite-link" hidden>Share</button></div>
+<p class="soft">Copy it now. We keep no copy, so you cannot see it again.</p></div>
+<p>For {{ invite.people }} {{ 'person' if invite.people == 1 else 'people' }}, until {{ invite.until.day }} {{ invite.until.strftime('%B') }}.{% if invite.note %} Your note: {{ invite.note }}.{% endif %} Anybody with this link can come in, so send it only to the people you mean.</p>
+<p class="gap"><a class="btn" href="/me#account">Back to Me</a></p>
 {% endblock %}

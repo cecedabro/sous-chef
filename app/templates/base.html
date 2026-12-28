@@ -1,4 +1,4 @@
-{% from 'parts.html' import back with context %}<!doctype html>
+{% from 'parts.html' import back with context %}{% set door = here in ('/start', '/sign-in', '/join') %}<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -9,6 +9,7 @@
 <body>
 <a class="skip" href="#main">To the page</a>
 {% set part = 'cook' if here.startswith(('/cook', '/recipe', '/exact', '/idea', '/surprise', '/saved')) else 'learn' if here.startswith(('/learn', '/read', '/sources')) else here.strip('/') %}
+{% if not door %}
 <header class="bar-top"><div>
 {% if up %}{{ back(up) }}{% endif %}<a class="brand" href="/">Sous-chef</a>
 <nav class="tabs" aria-label="Parts of the app">
@@ -17,19 +18,24 @@
   ('cook', 'Cook', 'M4 11h16v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM2 11h20M9 7c0-2 2-2 2-4M14 7c0-2 2-2 2-4'),
   ('shopping', 'Shop', 'M5 9h14l-1.5 11h-11zM9 9l2-5M15 9l-2-5'),
   ('learn', 'Learn', 'M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v14'),
-  ('week', 'Week', 'M4 6h16v14H4zM4 11h16M8 3v5M16 3v5')) %}
+  ('week', 'Week', 'M4 6h16v14H4zM4 11h16M8 3v5M16 3v5')) if not me.guest or id in ('cook', 'learn') %}
 <a href="/{{ id }}"{% if part == id %} class="on" aria-current="page" data-here{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ icon }}"/></svg>{{ name }}{% if id == 'shopping' and to_buy %}<span class="count" aria-label="{{ to_buy }} things to buy">{{ to_buy }}</span>{% endif %}</a>
 {% endfor %}
 </nav>
-<a class="me{{ ' on' if part == 'me' }}" href="/me" aria-label="Me"{{ ' data-here' if part == 'me' }}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg><span>Me</span></a>
+{% if me.guest %}<a class="btn small" href="/start?back={{ here|urlencode }}">Sign in</a>{% else %}<a class="me{{ ' on' if part == 'me' }}" href="/me" aria-label="Me"{{ ' data-here' if part == 'me' }}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg><span>Me</span></a>{% endif %}
+
 </div></header>
-<main id="main">
+{% endif %}
+<main id="main"{% if door %} class="door"{% endif %}>
 {% if said %}
 <div class="said" role="status"><span>{{ said }}</span>{% if undo and undo.isdigit() %}<form method="post" action="/undo"><input type="hidden" name="batch" value="{{ undo }}"><input type="hidden" name="back" value="{{ here }}"><button class="plain">Undo</button></form>{% endif %}</div>
 {% endif %}
+{% if me.guest and not door %}<p class="guest"><b>You are a guest.</b> Nothing is saved, and we do not know your allergies: check every ingredient yourself.</p>{% endif %}
 {% block main %}{% endblock %}
 </main>
-<footer>Everything here has a source. <a href="/sources">See where it comes from</a></footer>
+{% if not door %}<footer>Everything here has a source. <a href="/sources">See where it comes from</a></footer>{% endif %}
+{% if door or here == '/me' %}<script src="/static/passkeys.js"></script>{% endif %}
+
 <script src="/static/app.js?v={{ version }}"></script>
 </body>
 </html>

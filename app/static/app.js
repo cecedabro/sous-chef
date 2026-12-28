@@ -103,9 +103,10 @@ const cards = () => new Map($$('.dish[data-key], .food[data-key], .hit[data-key]
 async function visit(url, options, from) { const n = ++turn, sent = options?.method === 'POST'; clearTimeout(wait); waits(true);
   try { const r = await fetch(url, {cache: 'no-store', ...options}); if (sent) changed(); if (n !== turn) return; const to = once(r.url); if (r.ok && to.pathname !== location.pathname) return location.href = r.url
     const page = new DOMParser().parseFromString(await r.text(), 'text/html'); if (n !== turn) return;
-    if (!r.ok) { if (!sent) throw 0; return say($('h1', page)?.textContent + '. Nothing was changed.') }
+    const wrong = !r.ok && $('main [role=alert]', page);   // the same page again, with what was wrong: a password, an invite
+    if (!r.ok && !wrong) { if (!sent) throw 0; return say($('h1', page)?.textContent + '. Nothing was changed.') }
     const was = cards(), at = from?.getBoundingClientRect().top; if (sent) $$('dialog[open]:not(#filter)').forEach(d => d.close());
-    patch($('main'), $('main', page)); patch($('.tabs'), $('.tabs', page)); document.title = page.title; address(to); suggest(); settle(); tick();
+    patch($('main'), $('main', page)); if ($('.tabs')) patch($('.tabs'), $('.tabs', page)); document.title = page.title; if (!wrong) address(to); door(); suggest(); settle(); tick();
     if ((sent || from?.matches('.value')) && at && from.isConnected && scrollY > 80) scrollBy(0, from.getBoundingClientRect().top - at); const add = $('[name=add]'); if (add && String(url).includes('add=')) add.value = '';
     const here = $('#choose')?.dataset.here; if (here && !to.searchParams.has('page')) address(here);
     $$('.dish[data-key], .food[data-key], .hit[data-key]').forEach(e => { const a = was.get(e.dataset.key), b = e.getBoundingClientRect(); if (b.top > innerHeight + 200 || b.bottom < -200) return;
@@ -133,6 +134,7 @@ document.addEventListener('click', e => { const timer = e.target.closest('[data-
   if (a.matches('.tabs a, .me')) $$('.tabs a, .me').forEach(x => x.classList.toggle('on', x === a));   // you see at once that it heard you
   waits(true) });
 document.addEventListener('submit', e => { const f = e.target, b = e.submitter; if (e.defaultPrevented || f.method === 'dialog') return;
+  if (f.hasAttribute('data-plain')) return waits(true);   // its answer is shown once: do not ask for it twice
   if (f.method === 'get') { if (!f.matches('[data-swap]')) return waits(true); e.preventDefault(); document.activeElement?.blur(); return visit(f.action.split('?')[0] + '?' + new URLSearchParams(new FormData(f))) }
   e.preventDefault(); const d = new URLSearchParams(new FormData(f)), back = d.get('back'); if (b?.name) d.append(b.name, b.value); if (back === location.pathname) d.set('back', back + location.search);
   if (f.hasAttribute('data-sent')) return; f.setAttribute('data-sent', ''); document.activeElement?.blur();   // two quick taps are one
@@ -191,6 +193,20 @@ if (box) { const button = $('[data-unfold=look]');
   box.addEventListener('click', e => { const b = e.target.closest('button[data-section]'); if (b) section(b.dataset.section, box) });
   box.addEventListener('change', () => { const f = $('form', box); $('#places').dataset.hide = $$('[name=show]', f).filter(i => !i.checked).map(i => i.value).join(' ');
     visit(f.action, {method: 'POST', body: new URLSearchParams(new FormData(f))}) }) }
+
+// ---- the start page, an invite and your account. The code of an invite is behind the # of its link: it goes in the form, and out of the address
+function door() { const code = $('main.door [name=token]'), keys = window.passkeys; if (code && location.hash.length > 1) { code.value = location.hash.slice(1); history.replaceState(history.state, '', location.pathname) }
+  if (code) code.closest('label').hidden = !!code.value && !$('main [role=alert]');
+  $$('[data-passkey]').forEach(b => b.hidden = !keys?.supported); $$('[data-copy]').forEach(b => b.hidden = !navigator.clipboard); $$('[data-share]').forEach(b => b.hidden = !navigator.share) }
+door(); addEventListener('hashchange', door);
+document.addEventListener('change', e => { if (e.target.matches('main.door [name=token]')) e.target.value = e.target.value.trim().split('#').pop() });
+const device = () => /iPhone|iPad|Android|Mac|Windows/.exec(navigator.userAgent)?.[0] || 'This device';
+document.addEventListener('click', async e => { const b = e.target.closest('[data-passkey], [data-copy], [data-share]'); if (!b) return; const link = $('#' + (b.dataset.copy || b.dataset.share || 'main')).textContent;
+  if (b.dataset.copy) return navigator.clipboard.writeText(link).then(() => { b.textContent = 'Copied' }, () => say('Copying did not work. Select the link yourself.'));
+  if (b.dataset.share) return navigator.share({url: link}).catch(() => {});
+  b.disabled = true; const adding = b.dataset.passkey === 'add', r = await (adding ? passkeys.add(device()) : passkeys.signIn()); b.disabled = false;
+  if (!r.ok) return r.error && say(r.error); changed(); if (adding) { await visit(location.href); return say('Done. Next time you can sign in here with Face ID or fingerprint.') }
+  const to = new URL($('[name=back]')?.value || '/', location.origin); location.href = to.origin === location.origin ? to.href : '/' });
 
 // the AI
 const form = $('#ask'); if (form) form.addEventListener('submit', async e => { e.preventDefault(); const out = $('#answer'), b = $('button', form); b.disabled = true; out.hidden = false; out.replaceChildren(make('p', 'Looking in your kitchen and the recipes. This can take a minute.', 'soft'));

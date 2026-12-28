@@ -174,3 +174,10 @@ A mock-up, with an invented name and invites. The start page, an invite, what a 
 ![Guest](21-share-with-friends/08-guest-phone.png)
 ![Account](21-share-with-friends/09-account-phone.png)
 ![Invites](21-share-with-friends/11-invites-phone.png)
+
+## 22. Accounts in the app (28 December 2026)
+
+The app itself, with made-up people and food. Different from round 21: the invite page does not show the note and the places left, there is no page for Face ID after joining (it is on Me), and invites stand on Me.
+
+![Phone](22-accounts-in-the-app/phone.png)
+![Laptop](22-accounts-in-the-app/laptop.png)

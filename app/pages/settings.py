@@ -11,7 +11,7 @@ def add(app, c):
     @app.get('/me')
     def me(request: Request):
         return c.show(request, 'me', allergens=c.all_allergens, mine=c.mine, weak=kitchen.get('vulnerable', False), no_meat=kitchen.get('no_meat', False), people=kitchen.get('people', 0), learned=[(LESSONS[x], *kept) for x, kept in kitchen.learned().items() if x in LESSONS], lessons=len(LESSONS), no=kitchen.get('not_for_me', {}), kinds=nudges.KINDS,
-                      references=goals.REFERENCES, reference=kitchen.get('reference', 'label'))
+                      references=goals.REFERENCES, reference=kitchen.get('reference', 'label'), account=c.account())
 
     @app.post('/me')
     async def save(request: Request):
