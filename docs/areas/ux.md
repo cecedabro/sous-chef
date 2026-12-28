@@ -47,6 +47,42 @@ The one place for what this chat still has to do. Numbers in brackets are the po
 | 12 | Share with friends, wave 4: start page, invite, guest, account, invites of the owner | Built like [mock-up 21](../../mockup/journey/21-share-with-friends/index.html), which still waits for his yes: [phone](../../mockup/journey/22-accounts-in-the-app/phone.png), [laptop](../../mockup/journey/22-accounts-in-the-app/laptop.png). Not tried on a real iPhone or with real Face ID |
 | 13 | The filter and the recipe page "still need work" (Cédric, 28 December). Filter: quick picks on Cook itself; four parts on top instead of eight at the side; what is on stands at the top; a number behind every choice; no empty sliders. Recipe: time, work, people and tools in one line; what you still need first; ingredients, steps and nutrition one tap away; cook one step at a time; safety with the step where it matters | [Mock-up 23](../../mockup/journey/23-filter-and-recipe-ideas/index.html), he said yes to all of it (28 December, through the main chat: "put it all live and I trust your judgement"). In this order: 1. one step at a time, built: [phone](../../mockup/journey/26-cook-step-by-step/phone.png), [laptop](../../mockup/journey/26-cook-step-by-step/laptop.png). 2. the recipe page, built: [phone](../../mockup/journey/27-the-recipe-page-in-parts/phone.png), [laptop](../../mockup/journey/27-the-recipe-page-in-parts/laptop.png). 3. the filter, built: [phone](../../mockup/journey/28-the-filter-with-four-parts/phone.png), [laptop](../../mockup/journey/28-the-filter-with-four-parts/laptop.png) |
 
+## The design round
+
+Cédric is not happy with the design of the pages yet (28 December 2026). He goes through this list, says what to rework, keep or drop, and then we do them one by one. **He has not answered yet: build nothing from it.**
+
+| # | What | Where it stands |
+|---|---|---|
+| 1 | Learn: a better order | Mock-up 14, waits for his answer |
+| 2 | Me: allergies without the long list, no save button, sex and age | Mock-up 14, waits for his answer |
+| 3 | Idea page: the "why" without the wall of text | Mock-up 14, waits for his answer |
+| 4 | Overall look: letters, colours, spacing, cards, buttons | Built |
+| 5 | Kitchen: places, food cards, the "Show, sort" box | Built |
+| 6 | Cook: quick picks, dish cards, "Tonight" | Built |
+| 7 | Filter on Cook: four parts, numbers behind every choice | Built, new in 0.14.0 |
+| 8 | Recipe page: the calmer version | Built, new in 0.14.0 |
+| 9 | Cooking step by step | Built, new in 0.14.0 |
+| 10 | Filter in Learn: still has the names on the left | Built |
+| 11 | Login, invites and account | Built. The login pages: "that side looks great" |
+| 12 | Shop | No design round of its own yet |
+| 13 | Week | No design round of its own yet |
+| 14 | Smaller pages: ingredient, nutrient, saved, surprise, taste, sources | No design round of their own yet |
+| 15 | Weekly goals that fill themselves in, and a recipe's share of your week | Later, needs engine |
+| 16 | A real map for cuisines | Later |
+| 17 | "Mediterranean" as a quick pick | Later, waits for D18 |
+| 18 | Choosing which pasta a recipe uses | Later, needs engine |
+| 19 | A test on a real iPhone: smoothness, Face ID, the screen staying on | Later, by Cédric |
+
+Proposed order: 4, 6, 8, 5, 1, 2, 3, then 12 and 13.
+
+How we do one page, to save tokens (proposed):
+
+1. Cédric sends one iPhone screenshot with 3 to 5 remarks: what annoys, what must stay, what he wants to do first there. An example of an app he likes helps.
+2. A proposal in words, about 10 lines. No code yet.
+3. One mock-up, phone size only, two versions next to each other.
+4. One round of corrections, all remarks in one message.
+5. Build it, with one full check and one set of pictures at the end.
+
 ## How going from page to page works
 
 Every page is a plain link and every button a plain form. Without the script, or in an older browser, all of it still works, only less softly.
