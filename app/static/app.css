@@ -1713,6 +1713,18 @@ button.side {
   font-weight: 400;
   color: var(--soft);
 }
+.portion {
+  margin: 12px 0;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+.portion p {
+  margin: 0;
+}
+.portion .n {
+  white-space: nowrap;
+}
 .micros {
   margin-top: 8px;
 }

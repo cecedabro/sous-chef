@@ -39,7 +39,7 @@ def add(app, c):
         share = lambda percent, limit=False: Pretend(percent_day=percent, percent_week=percent // 7, limit=limit, day=14, url='https://www.efsa.europa.eu/', because='where the amount for a day comes from')
         number = lambda i, name, amount, unit, complete=True, share=None: Pretend(id=i, name=name, amount=amount, unit=unit, complete=complete, share=share)
         iron = number('iron', 'Iron', 4.1, 'mg', False, share(29))
-        numbers = Pretend(whole=False, chosen=iron, without=['rice'], hardly=['onion'], first=[number('energy-kcal', 'Energy', 640, 'kcal'), number('protein', 'Protein', 31, 'g'), number('carbohydrate', 'Carbohydrate', 58, 'g'), number('fat', 'Fat', 22, 'g', False)],
+        numbers = Pretend(portion=Pretend(words='a bowl of soup', grams=350, says='The recipe does not say how big a portion is.', url='https://www.matvaretabellen.no/en/'), portion_first=[('Energy', 310, 'kcal', True), ('Protein', 14, 'g', False)], whole=False, chosen=iron, without=['rice'], hardly=['onion'], first=[number('energy-kcal', 'Energy', 640, 'kcal'), number('protein', 'Protein', 31, 'g'), number('carbohydrate', 'Carbohydrate', 58, 'g'), number('fat', 'Fat', 22, 'g', False)],
                           more={'Minerals': [iron, number('zinc', 'Zinc', 11, 'mg', True, share(110)), number('salt', 'Salt', 7, 'g', True, share(117, True))]},
                           gives=[Pretend(ingredient='lentil', name='lentil', line='300 g lentils', grams=75, amount=2.9, share=71, food='Lentils, dried', state='dried', source='ciqual', url='', close=False, cooked='boiled', change=-10, why='boiled: about 90% is left', factor='', factor_row='')])
         return c.show(
