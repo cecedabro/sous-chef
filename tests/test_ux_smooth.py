@@ -38,7 +38,7 @@ class Smooth(unittest.TestCase):
     def test_pages_are_small_on_the_line_and_never_old(self):
         r = self.web.get('/', headers={'accept-encoding': 'gzip'})
         self.assertEqual(r.headers['content-encoding'], 'gzip')
-        self.assertEqual(r.headers['cache-control'], 'no-cache')
+        self.assertEqual(r.headers['cache-control'], 'private, no-cache')
 
     def test_the_browser_keeps_the_look_until_it_changes(self):
         page = self.web.get('/').text

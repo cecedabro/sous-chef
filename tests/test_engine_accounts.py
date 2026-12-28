@@ -1,4 +1,5 @@
 """Accounts: one person never sees or changes the kitchen of another. Only made-up people and kitchens."""
+import asyncio
 import base64
 import concurrent.futures as cf
 import datetime as dt
@@ -204,6 +205,81 @@ class Guests(House):
         self.assertEqual(len(self.c.accounts.invites()), 1)
         for work in (lambda me: self.c.accounts.invite(me, 1, 1), lambda me: self.c.accounts.drop_invite(me, 1), lambda me: self.c.accounts.drop_member(me, self.c.accounts.id_of('ben'), 'ben')):
             self.assertRaises(Refused, work, Person(self.c.accounts.id_of('anna'), 'Anna', 'member'))
+
+
+class RawRequests(House):
+    """Straight to the app, without a client that cleans the address or the Host first"""
+    def ask(self, path, host='localhost', who=None, method='GET', query='', body=b'', hosts=None, **headers):
+        """-> (status, headers, text)"""
+        some = [(b'host', h.encode('latin-1')) for h in (hosts or [host])] + [(k.encode(), v.encode('latin-1')) for k, v in headers.items()]
+        if who:
+            some.append((b'cookie', f"sous-chef={who.cookies['sous-chef']}; __Host-sous-chef={who.cookies['sous-chef']}".encode()))
+        if method == 'POST':
+            some += [(b'content-length', str(len(body)).encode()), (b'content-type', b'application/x-www-form-urlencoded')]
+        out = []
+        async def receive(): return {'type': 'http.request', 'body': body, 'more_body': False}
+        async def send(message): out.append(message)
+        scope = {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': method, 'scheme': 'http', 'path': path, 'raw_path': path.encode(), 'root_path': '', 'query_string': query.encode(), 'headers': some, 'client': ('10.0.0.9', 1), 'server': ('localhost', 80)}
+        asyncio.run(self.app(scope, receive, send))
+        return out[0]['status'], {k.decode(): v.decode('latin-1') for k, v in out[0]['headers']}, b''.join(m.get('body', b'') for m in out[1:]).decode()
+
+    def test_a_forged_host_opens_nothing(self):
+        bad = ['localhost/cook?', 'localhost/cook#', 'localhost/static/', 'localhost?x=', 'localhost#', 'user@localhost', 'localhost@evil.example', 'localhost:80/cook?', 'localhost:', 'localhost:80x', 'localhost:x', 'localhost:123456', 'localhost ', ' localhost', 'local host', 'localhost\t', 'localhost\n', 'localhost\\cook',
+               'localhost,evil.example', 'localhost.', '[localhost]', '[::1]', 'evil.example', '', '\xb2', 'localhost:\xb2']
+        for host in bad:
+            for path, who in (('/me', None), ('/elements', self.anna), ('/idea/1', self.anna), ('/week', self.olga)):
+                self.assertEqual(self.ask(path, host, who)[0], 403, (host, path))
+            self.assertEqual(self.ask('/shopping', host, self.anna, 'POST', body=b'name=soap', origin='http://' + host)[0], 403, host)
+        self.assertEqual(self.ask('/cook', hosts=['localhost', 'evil.example'])[0], 403)
+        self.assertEqual(self.ask('/cook', hosts=['localhost', 'localhost/cook?'])[0], 403)
+        for host in ('localhost', 'localhost:8017', 'LOCALHOST', '127.0.0.1:80'):
+            self.assertEqual([self.ask('/cook', host)[0], self.ask('/me', host)[0], self.ask('/me', host, self.anna)[0], self.ask('/elements', host, self.anna)[0]], [200, 303, 200, 403], host)
+
+    def test_the_door_and_the_routes_read_the_same_address(self):
+        """Also when the Host check would one day let something through"""
+        with mock.patch.object(web, 'known_host', lambda request: True):
+            for path, who, status in (('/me', None, 303), ('/week', None, 303), ('/elements', self.anna, 403), ('/idea/1', self.anna, 403)):
+                for host in ('localhost/cook?', 'localhost/static/x?'):
+                    self.assertEqual(self.ask(path, host, who)[0], status, (path, host))
+            self.assertNotIn('max-age', self.ask('/cook', 'localhost/static/art/x?')[1]['cache-control'])
+
+    def test_a_file_that_does_not_exist(self):
+        for path in ('/static/../me', '/static/nothing.js', '/static/', '/static/../../private/accounts.db', '/static/art/none.jpg', '/static/%2e%2e/me'):
+            for who in (None, self.anna):
+                status, headers, text = self.ask(path, who=who)
+                self.assertEqual((status, text), (404, 'Not here.'), path)
+                self.assertNotIn('max-age', headers['cache-control'])
+
+    def test_our_notes_are_for_the_owner(self):
+        notes = ('docs/decisions.md', 'docs/use-case.md', 'docs/areas/engine.md', 'docs/./decisions.md', 'docs//decisions.md', 'docs/../docs/decisions.md', 'catalogue/../docs/decisions.md', 'docs/areas/../decisions.md', '/docs/decisions.md', 'knowledge/CLAUDE.md', 'safety/../safety/CLAUDE.md', str(web.HERE.parent/'docs/decisions.md'),
+                 *(str(f.relative_to(web.HERE.parent)) for f in (web.HERE.parent/'docs/feedback').glob('*.md')))
+        for f in notes:
+            for who in (None, self.anna):
+                self.assertEqual(self.ask(f'/read/{f}', who=who)[0], 404, f)
+        self.assertEqual({self.ask(f'/read/{f}', who=self.olga)[0] for f in ('docs/decisions.md', 'docs/areas/../decisions.md', 'knowledge/CLAUDE.md')}, {200})
+        for f in ('docs/01-what-makes-a-great-cook.md', 'docs/06-engine.md', 'docs/../docs/06-engine.md', 'catalogue/safety.md', 'safety/README.md'):
+            self.assertEqual({self.ask(f'/read/{f}', who=who)[0] for who in (None, self.anna, self.olga)}, {200}, f)
+        self.assertEqual({self.ask(f'/read/{f}', who=self.olga)[0] for f in ('app/web.py', '../../etc/hosts.md', 'docs/\0.md', 'private/x.md')}, {404})
+
+    def test_notes_that_are_open_are_linked(self):
+        """The two on the list are there because a page of the app leads to them"""
+        pages = ''.join(self.anna.get(x).text for x in ('/sources', '/learn/taste'))
+        for f in door.OPEN_NOTES:
+            self.assertIn(f'/read/{f}"', pages)
+
+    def test_no_proxy_keeps_a_page(self):
+        for path, who in (('/me', self.anna), ('/cook', None), ('/cook', self.anna), ('/me', None), ('/start', None), ('/nothing', self.anna), ('/elements', self.anna), ('/suggest', None)):
+            self.assertEqual(self.ask(path, who=who)[1]['cache-control'], 'private, no-cache', path)
+        self.assertEqual(self.ask('/shopping', who=self.anna, method='POST', body=b'name=soap', origin='http://localhost')[1]['cache-control'], 'private, no-cache')
+        self.assertEqual(self.ask('/static/app.css')[1]['cache-control'], 'no-cache')
+        self.assertIn('immutable', self.ask('/static/app.css', query='v=' + self.c.version)[1]['cache-control'])
+
+    def test_broken_headers_are_no_error(self):
+        for x in ('http://[x', '\xff', 'null', 'http://localhost.evil.example', 'http://evil.example/localhost', 'http://localhost/', 'ftp://localhost'):
+            self.assertEqual(self.ask('/shopping', who=self.anna, method='POST', body=b'name=soap', origin=x)[0], 403, x)
+        for x in ('http://[x', '\xff', 'x'):
+            status, headers, _ = self.ask('/shopping', method='POST', body=b'name=soap', origin='http://localhost', referer=x)
+            self.assertEqual((status, headers['location']), (303, '/start?back=%2F&why=save'))
 
 
 class ComingIn(House):

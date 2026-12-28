@@ -3,8 +3,8 @@
 Each part of the app has its own file in app/pages/. What they share is in app/context.py.
 """
 import os
+import re
 import sqlite3
-from urllib.parse import urlsplit
 
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
@@ -23,6 +23,13 @@ HEADERS = {
     'X-Content-Type-Options': 'nosniff',
     'Referrer-Policy': 'same-origin',
 }
+
+
+def known_host(request):
+    """Exactly one of our names, and maybe a port. Nothing else: from a Host such as "localhost/cook?" the framework would make another address than the one that opens"""
+    said = request.headers.getlist('host')
+    name = len(said) == 1 and re.fullmatch(r'([a-z0-9.-]+)(?::[0-9]{1,5})?', said[0].lower())
+    return bool(name) and name[1] in HOSTS
 
 
 class Smaller(GZipMiddleware):
@@ -44,14 +51,10 @@ def create(kitchen=None, send=None, private=None):
         """No other website may read or change your kitchen through your browser"""
         if request.scope['path'] == '/healthz':                                 # for the server; says nothing about you
             return PlainTextResponse('ok')
-        try:
-            host = urlsplit('//' + request.headers.get('host', '')).hostname
-        except ValueError:
-            host = None
-        if host not in HOSTS:
+        if not known_host(request):
             return PlainTextResponse('Not under this name.', 403)
-        origin = request.headers.get('origin') or ''
-        if request.method != 'GET' and urlsplit(origin).netloc != request.headers['host']:
+        path = request.scope['path']                                       # what the routes use. Never request.url: that is made with the Host that somebody sent
+        if request.method != 'GET' and request.headers.get('origin') not in [f'{x}://{request.headers["host"]}' for x in ('http', 'https')]:
             return PlainTextResponse('This did not come from the app itself.', 403)
         if request.method != 'GET':
             size = request.headers.get('content-length', '')
@@ -59,12 +62,13 @@ def create(kitchen=None, send=None, private=None):
                 return PlainTextResponse('Too much at once.', 413)
         response = await door.answer(request, call_next)
         response.headers.update(HEADERS)
-        if request.url.path.startswith('/static/art/'):
+        static = path.startswith('/static/') and response.status_code < 400
+        if static and path.startswith('/static/art/'):
             response.headers['Cache-Control'] = 'max-age=604800'           # a week: pictures hardly change
-        elif request.url.path.startswith('/static/') and request.url.query == 'v=' + c.version:
+        elif static and request.scope['query_string'] == b'v=' + c.version.encode():
             response.headers['Cache-Control'] = 'max-age=31536000, immutable'                 # a change gives it a new address
         else:
-            response.headers.setdefault('Cache-Control', 'no-cache')       # always ask: your kitchen may have changed
+            response.headers['Cache-Control'] = 'no-cache' if static else 'private, no-cache'      # always ask: your kitchen may have changed. private: no server in between may keep it
         return response
 
     app.add_middleware(Smaller, minimum_size=1000, compresslevel=5)
@@ -76,6 +80,8 @@ def create(kitchen=None, send=None, private=None):
     @app.exception_handler(OverflowError)                                  # a number of thirty digits
     @app.exception_handler(404)
     def lost(request: Request, _):
+        if request.scope['path'].startswith('/static/'):                   # a file, for which nobody asks who you are
+            return PlainTextResponse('Not here.', 404)
         return c.show(request, 'lost', 404)
 
     @app.exception_handler(sqlite3.OperationalError)
