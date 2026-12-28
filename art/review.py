@@ -25,6 +25,22 @@ def tries(dish):
     return sorted(found, key=lambda x: (-int(x.split('-')[0]), int(x.split('-')[1])))
 
 
+def recipe(path):
+    """{'ingredients': [line], 'steps': [line]} of our recipe, as it is written. A line that starts with # is a heading"""
+    out, part = {'ingredients': [], 'steps': []}, None
+    for line in (d.ROOT/path).read_text(encoding='utf-8').splitlines() if path else ():
+        line = re.sub(r'!?\[([^\]]*)\]\([^)]*\)', r'\1', line).replace('**', '').strip()
+        if re.match(r'## ', line):
+            part = 'ingredients' if 'ngredient' in line else 'steps' if re.search(r'rocedure|teps|ereiding|irections|ethod|erkwijze', line) else None
+        elif part and line and not re.match(r'\|[-| :]+$', line):
+            if line.startswith('|'):                             # a table: the cells that are filled
+                line = ' · '.join(x.strip() for x in line.strip('|').split('|') if x.strip())
+                if re.match(r'(Ingredient|Total)\b', line):
+                    continue
+            out[part].append(re.sub(r'^#+\s*', '# ', re.sub(r'^([-*]|\d+\.)\s+', '', line)))
+    return out
+
+
 def item(dish):
     x, r, all_ = d.read(dish/'dish.json'), d.read(dish/'review.json'), tries(dish)
     checks = {n: c for n in d.ROUNDS if (c := d.read(dish/f'check-{n}.json'))}
@@ -38,7 +54,7 @@ def item(dish):
             state = 'sent'                                       # described again, not painted yet
         first = all_[0] if state == 'back' and all_ else r['painting']
     look = d.read(dish/'look-1.json') or {}
-    return {'name': dish.name, 'title': x['title'], 'state': state, 'show': first if first in all_ else (all_ or [None])[0], 'tries': all_, 'said': r['said'] if r else [],
+    return {**recipe(x.get('recipe')), 'name': dish.name, 'title': x['title'], 'state': state, 'show': first if first in all_ else (all_ or [None])[0], 'tries': all_, 'said': r['said'] if r else [],
             'photo': look.get('photo') or (x['photos'][0]['file'] if x['photos'] else None),
             'checker': 'The checker approved this.' if best else 'The checker refused this: ' + '; '.join(seen.get(first) or ['the photo was not this dish']) if 'photos' in look else ''}
 
@@ -84,11 +100,12 @@ class Painter:
 
 
 PAGE = r"""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Look at the paintings</title><style>
-body{background:#1a1612;color:#efe4d0;font:17px system-ui;margin:0 auto;max-width:1180px;padding:14px}button,select,textarea{font:inherit;color:inherit;background:#2b241d;border:1px solid #6b5a45;border-radius:8px;padding:9px 14px}
+body{background:#1a1612;color:#efe4d0;font:17px system-ui;margin:0 auto;max-width:1440px;padding:14px}button,select,textarea{font:inherit;color:inherit;background:#2b241d;border:1px solid #6b5a45;border-radius:8px;padding:9px 14px}
 button{cursor:pointer}button:disabled{opacity:.45}button:focus-visible,textarea:focus-visible{outline:3px solid #d9a85c}.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:10px 0}.grow{flex:1}
-.big{display:grid;grid-template-columns:1fr 1fr;gap:12px}.big figure{margin:0}.big img{width:100%;height:min(46vh,560px);object-fit:contain;background:#100d0a;border-radius:8px}figcaption,small{color:#c9b796;font-size:14px}
+.big{display:grid;grid-template-columns:1fr 1fr;gap:12px}.big.three{grid-template-columns:1fr 1fr minmax(250px,.72fr)}.list{max-height:min(46vh,560px);overflow:auto;background:#2b241d;border-radius:8px;padding:4px 14px}.list h2{font-size:17px;margin:8px 0 4px}.list h3{font-size:14px;margin:8px 0 2px;color:#d9a85c}.list ul,.list ol{margin:0;padding-left:18px;font-size:15px;line-height:1.4}.list summary{cursor:pointer;margin:10px 0 6px}.big figure{margin:0}.big img{width:100%;height:min(46vh,560px);object-fit:contain;background:#100d0a;border-radius:8px}figcaption,small{color:#c9b796;font-size:14px}
 .chips button{font-size:14px;padding:5px 10px}.tries img{width:64px;height:64px;object-fit:cover;border-radius:6px;display:block}.tries button{padding:3px}.on{outline:3px solid #d9a85c}textarea{width:100%;box-sizing:border-box;min-height:48px}.yes{background:#2f5a33}.go{background:#7a5420}h1{font-size:24px;margin:4px 0}
-@media(max-width:640px){.big{grid-template-columns:1fr}.big img{height:auto;max-height:44vh}}</style>
+@media(max-width:900px){.big.three{grid-template-columns:1fr 1fr}.big.three .list{grid-column:1/-1;max-height:none}}
+@media(max-width:640px){.big,.big.three{grid-template-columns:1fr}.big img{height:auto;max-height:44vh}}</style>
 <div class="row"><select id="folder" aria-label="Which pictures"></select><select id="which" aria-label="Which to show"><option value="todo">To look at</option><option value="sent">Waiting for the painter</option><option value="yes">Approved</option><option value="no">No picture</option><option value="all">All</option></select><span id="count" class="grow"></span><button id="paint" class="go"></button></div><div id="line" role="status"></div>
 <main id="main"></main>
 <script>
@@ -108,7 +125,9 @@ function draw(){const items=all[folder].items;$('count').textContent=`${items.fi
  box.onkeydown=e=>{if(e.key=='Enter'&&!e.shiftKey){e.preventDefault();say('again')}};
  m.append(el('h1',{textContent:x.title}),el('small',{textContent:({back:'New painting after your feedback. ',yes:'You approved this. ',no:'You chose no picture. ',sent:'Waiting for the painter. '}[x.state]||'')+x.checker}));
  const fig=(p,t)=>el('figure',{},p?el('img',{src:url(x,p),alt:t}):el('p',{textContent:'No '+t.toLowerCase()+' yet'}),el('figcaption',{textContent:t}));
- m.append(el('div',{className:'big'},...(x.photo?[fig('photo','Photo')]:[]),fig(show,'Painting')));
+ const lines=(all,tag)=>{const out=[];let box=null;all.forEach(t=>{if(t[0]=='#'){out.push(el('h3',{textContent:t.slice(2)}));box=null;return}if(!box)out.push(box=el(tag));box.append(el('li',{textContent:t}))});return out};
+ const list=x.ingredients.length?[el('div',{className:'list',tabIndex:0},el('h2',{textContent:'In our recipe'}),...lines(x.ingredients,'ul'),...(x.steps.length?[el('details',{},el('summary',{textContent:'The steps'}),...lines(x.steps,'ol'))]:[]))]:[];
+ m.append(el('div',{className:'big'+(x.photo&&list.length?' three':'')},...(x.photo?[fig('photo','Photo')]:[]),fig(show,'Painting'),...list));
  x.said.forEach(s=>m.append(el('div',{},el('small',{textContent:'You said: '+s.text}))));
  m.append(box,el('div',{className:'row'},el('button',{textContent:'← Back',onclick:()=>go(-1)}),el('button',{className:'yes',textContent:'Approve (A)',disabled:!show,onclick:()=>say('yes')}),el('button',{className:'go',textContent:'Send back with my words (Enter)',onclick:()=>say('again')}),el('button',{textContent:'No picture',onclick:()=>say('no')}),el('button',{textContent:'Later →',onclick:()=>go(1)})),el('div',{id:'oops',role:'alert'}),el('div',{className:'row chips'},...chips.map(c=>el('button',{textContent:c.replace(': ','…'),onclick:()=>{box.value+=(box.value.trim()?'. ':'')+c;box.focus()}}))));
  if(x.tries.length>1)m.append(el('div',{className:'row tries'},el('small',{textContent:'Other tries:'}),...x.tries.map(t=>{const b=el('button',{className:t==show?'on':'',onclick:()=>{const v=box.value;show=t;draw();$('text').value=v}},el('img',{src:url(x,t),alt:'Try '+t,loading:'lazy'}));return b})));}
