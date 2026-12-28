@@ -9,13 +9,12 @@
 
 ## Goes with
 
-- **[ground beef](../ingredients/ground-beef.md)**: 5 of our 33 recipes with mixed herbs have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[mustard](../ingredients/mustard.md)**: 4 of our 33 recipes with mixed herbs have it, 9.3 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 5 of our 33 recipes with mixed herbs have it, 6.8 times as often as by chance
-- **[crème fraîche](../ingredients/creme-fraiche.md)**: 3 of our 33 recipes with mixed herbs have it, 14.3 times as often as by chance
-- **[ham](../ingredients/ham.md)**: 3 of our 33 recipes with mixed herbs have it, 9.2 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 33 recipes with mixed herbs have it, 5.8 times as often as by chance
-- **[bacon](../ingredients/bacon.md)**: 4 of our 33 recipes with mixed herbs have it, 5.1 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 5 of our 37 recipes with mixed herbs have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[cheese](../ingredients/cheese.md)**: 6 of our 37 recipes with mixed herbs have it, 7.2 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 5 of our 37 recipes with mixed herbs have it, 6.0 times as often as by chance
+- **[crème fraîche](../ingredients/creme-fraiche.md)**: 3 of our 37 recipes with mixed herbs have it, 12.8 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 4 of our 37 recipes with mixed herbs have it, 8.1 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 3 of our 37 recipes with mixed herbs have it, 8.2 times as often as by chance
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[breakfast sausage](../ingredients/breakfast-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[tomato purée](../ingredients/tomato-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -59,16 +58,16 @@ Herbs, fresh (average) (raw; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11080. A nutrient that is not listed is not known.
 
-## Recipes (33)
+## Recipes (37)
 
 - [Victorian Butter](../../catalogue/recipes/v/victorian-butter.md)
+- [Gyuveche (Bulgarian Casserole) II](../../catalogue/recipes/g/gyuveche-bulgarian-casserole-ii.md)
 - [Tomatensalade](../../catalogue/recipes/nl/tomatensalade.md)
+- [Rissoles](../../catalogue/recipes/r/rissoles.md)
 - [Double Hamburgers](../../catalogue/recipes/d/double-hamburgers.md)
 - [Hamburger](../../catalogue/recipes/h/hamburger.md)
 - [Barreado](../../catalogue/recipes/nl/barreado.md)
-- [Popcorn](../../catalogue/recipes/p/popcorn.md)
 - [Homemade Corned Beef](../../catalogue/recipes/h/homemade-corned-beef.md)
-- [Bacon and Egg Pie](../../catalogue/recipes/b/bacon-and-egg-pie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -20,13 +20,13 @@ decilitre: about 85.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[egg](../ingredients/egg.md)**: 163 of our 270 recipes with vanilla extract have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[baking soda](../ingredients/baking-soda.md)**: 59 of our 270 recipes with vanilla extract have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[baking powder](../ingredients/baking-powder.md)**: 75 of our 270 recipes with vanilla extract have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[flour](../ingredients/flour.md)**: 135 of our 270 recipes with vanilla extract have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[flour](../ingredients/flour.md)**: 136 of our 270 recipes with vanilla extract have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 49 of our 270 recipes with vanilla extract have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 25 of our 270 recipes with vanilla extract have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 25 of our 270 recipes with vanilla extract have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[brown sugar](../ingredients/brown-sugar.md)**: 55 of our 270 recipes with vanilla extract have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[mixed nuts](../ingredients/mixed-nuts.md)**: 18 of our 270 recipes with vanilla extract have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 22 of our 270 recipes with vanilla extract have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[milk](../ingredients/milk.md)**: 82 of our 270 recipes with vanilla extract have it, 2.7 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 23 of our 270 recipes with vanilla extract have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[milk](../ingredients/milk.md)**: 83 of our 270 recipes with vanilla extract have it, 2.7 times as often as by chance
 - **[caster sugar](../ingredients/caster-sugar.md)**: 20 of our 270 recipes with vanilla extract have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[self rising flour](../ingredients/self-rising-flour.md)**: 17 of our 270 recipes with vanilla extract have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[custard powder](../ingredients/custard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
@@ -39,8 +39,8 @@ decilitre: about 85.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## In threes
 
-- [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md) + [vanilla extract](../ingredients/vanilla-extract.md): 13 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [raisin](../ingredients/raisin.md) + [vanilla extract](../ingredients/vanilla-extract.md): 10 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md) + [vanilla extract](../ingredients/vanilla-extract.md): 14 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [raisin](../ingredients/raisin.md) + [vanilla extract](../ingredients/vanilla-extract.md): 11 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [vanilla extract](../ingredients/vanilla-extract.md): 7 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [mixed nuts](../ingredients/mixed-nuts.md) + [vanilla extract](../ingredients/vanilla-extract.md): 6 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [vanilla extract](../ingredients/vanilla-extract.md) + [walnut](../ingredients/walnut.md): 5 recipes

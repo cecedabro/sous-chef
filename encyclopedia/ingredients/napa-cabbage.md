@@ -17,7 +17,7 @@ piece: about 735 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 8 recipes with napa cabbage have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 8 recipes with napa cabbage have it, 14.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[shimeji](../ingredients/shimeji.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[enoki](../ingredients/enoki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

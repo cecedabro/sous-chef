@@ -14,14 +14,14 @@ One of the most famous varieties of huangjiu, or traditional Chinese wines. [Wik
 
 ## Goes with
 
-- **[ginger](../ingredients/ginger.md)**: 3 of our 5 recipes with shaoxing wine have it, 13.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[ginger](../ingredients/ginger.md)**: 3 of our 5 recipes with shaoxing wine have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[fermented black bean](../ingredients/fermented-black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[black vinegar](../ingredients/black-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[wood ear](../ingredients/wood-ear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
-- **[soy sauce](../ingredients/soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
+- **[soy sauce](../ingredients/soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[light soy sauce](../ingredients/light-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[chili sauce](../ingredients/chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[thai chili](../ingredients/thai-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

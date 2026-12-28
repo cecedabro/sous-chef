@@ -14,7 +14,7 @@ Spice mix, used in Pakistani and Indian Cuisine. [Wikipedia](https://en.wikipedi
 
 ## Goes with
 
-- **[potato](../ingredients/potato.md)**: 3 of our 4 recipes with chaat masala have it, 11.1 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 3 of our 4 recipes with chaat masala have it, 10.8 times as often as by chance
 
 ## Choosing and keeping
 

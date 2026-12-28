@@ -13,10 +13,10 @@ Latin: *Amomum subulatum*. [Wikipedia](https://en.wikipedia.org/wiki/Black_carda
 
 ## Goes with
 
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 5 recipes with black cardamom have it, 33.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
-- **[cumin](../ingredients/cumin.md)**: 4 of our 5 recipes with black cardamom have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 5 recipes with black cardamom have it, 33.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
+- **[cumin](../ingredients/cumin.md)**: 4 of our 5 recipes with black cardamom have it, 12.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[cloves](../ingredients/cloves.md)**: 3 of our 5 recipes with black cardamom have it, 19.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 5 recipes with black cardamom have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 5 recipes with black cardamom have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[cassia](../ingredients/cassia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes

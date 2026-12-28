@@ -22,13 +22,13 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 9 of our 36 recipes with peanut oil have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[ginger](../ingredients/ginger.md)**: 8 of our 36 recipes with peanut oil have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cornmeal](../ingredients/cornmeal.md)**: 4 of our 36 recipes with peanut oil have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 36 recipes with peanut oil have it, 13.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 9 of our 36 recipes with peanut oil have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ginger](../ingredients/ginger.md)**: 8 of our 36 recipes with peanut oil have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cornmeal](../ingredients/cornmeal.md)**: 4 of our 36 recipes with peanut oil have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 36 recipes with peanut oil have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 36 recipes with peanut oil have it, 11.8 times as often as by chance
-- **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 36 recipes with peanut oil have it, 10.4 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 4 of our 36 recipes with peanut oil have it, 5.7 times as often as by chance
+- **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 36 recipes with peanut oil have it, 10.1 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 4 of our 36 recipes with peanut oil have it, 5.2 times as often as by chance
 - **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[doubanjiang](../ingredients/doubanjiang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -44,7 +44,7 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 7 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 7 of 153 recipes
 
 ## Nutrition per 100 g
 

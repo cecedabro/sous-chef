@@ -16,7 +16,7 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[basil](../ingredients/basil.md)**: 3 of our 3 recipes with bocconcini have it, 37.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[basil](../ingredients/basil.md)**: 3 of our 3 recipes with bocconcini have it, 37.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[olive oil](../ingredients/olive-oil.md)**: 3 of our 3 recipes with bocconcini have it, 6.7 times as often as by chance
 - **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[cherry tomato](../ingredients/cherry-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

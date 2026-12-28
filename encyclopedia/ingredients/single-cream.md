@@ -22,7 +22,7 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Goes with
 
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## Cuisines that use it most

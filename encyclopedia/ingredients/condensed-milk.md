@@ -30,10 +30,10 @@ decilitre: about 129 g ([Swiss Food Composition Database 7.1](../../data/sources
 ## Goes with
 
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 32 recipes with condensed milk have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 3 of our 32 recipes with condensed milk have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[caster sugar](../ingredients/caster-sugar.md)**: 5 of our 32 recipes with condensed milk have it, 9.0 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 6 of our 32 recipes with condensed milk have it, 10.6 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 3 of our 32 recipes with condensed milk have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[egg yolk](../ingredients/egg-yolk.md)**: 5 of our 32 recipes with condensed milk have it, 5.4 times as often as by chance
-- **[egg white](../ingredients/egg-white.md)**: 4 of our 32 recipes with condensed milk have it, 7.1 times as often as by chance
+- **[egg white](../ingredients/egg-white.md)**: 4 of our 32 recipes with condensed milk have it, 7.0 times as often as by chance
 - **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[graham cracker](../ingredients/graham-cracker.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes

@@ -17,9 +17,9 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[white wine](../ingredients/white-wine.md)**: 6 of our 10 recipes with risotto rice have it, 32.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[parmesan](../ingredients/parmesan.md)**: 5 of our 10 recipes with risotto rice have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[chicken stock](../ingredients/chicken-stock.md)**: 5 of our 10 recipes with risotto rice have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[white wine](../ingredients/white-wine.md)**: 6 of our 10 recipes with risotto rice have it, 32.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[parmesan](../ingredients/parmesan.md)**: 5 of our 10 recipes with risotto rice have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[chicken stock](../ingredients/chicken-stock.md)**: 5 of our 10 recipes with risotto rice have it, 14.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[stock](../ingredients/stock.md)**: 3 of our 10 recipes with risotto rice have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[olive oil](../ingredients/olive-oil.md)**: 5 of our 10 recipes with risotto rice have it, 3.3 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
@@ -78,8 +78,8 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 - [Risotto II](../../catalogue/recipes/r/risotto-ii.md)
 - [Italian Rice Pudding](../../catalogue/recipes/i/italian-rice-pudding.md)
 - [Italian Rice with Wild Mushrooms](../../catalogue/recipes/i/italian-rice-with-wild-mushrooms.md)
-- [Pumpkin Risotto](../../catalogue/recipes/p/pumpkin-risotto.md)
 - [Risotto alla Milanese](../../catalogue/recipes/r/risotto-alla-milanese.md)
+- [Pumpkin Risotto](../../catalogue/recipes/p/pumpkin-risotto.md)
 - [Arancini (Italian Fried Rice Balls)](../../catalogue/recipes/a/arancini-italian-fried-rice-balls.md)
 
 ---

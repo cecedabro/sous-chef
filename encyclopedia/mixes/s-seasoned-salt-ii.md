@@ -6,9 +6,9 @@ Source: [Seasoned Salt II](../../catalogue/recipes/s/seasoned-salt-ii.md).
 
 ## Looks like
 
-- [Tandoori Masala](../mixes/t-tandoori-masala.md): shares salt, paprika, cumin, curry powder, coriander seed
 - [Chili Powder II](../mixes/c-chili-powder-ii.md): shares paprika, oregano, cumin, coriander seed
 - [Seafood Seasoning](../mixes/s-seafood-seasoning.md): shares paprika, oregano, celery seed, thyme
+- [Tandoori Masala](../mixes/t-tandoori-masala.md): shares salt, paprika, cumin, curry powder, coriander seed
 - [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md): shares salt, cumin, white pepper, curry powder, coriander seed
 - [Italian seasoning](../mixes/w-italian-seasoning.md): shares black pepper, oregano, parsley, thyme, marjoram
 

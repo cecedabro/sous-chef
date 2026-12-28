@@ -8,9 +8,9 @@ Unfiltered and unsweetened apple juice. [Wikipedia](https://en.wikipedia.org/wik
 
 ## Goes with
 
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 6 of our 10 recipes with apple cider have it, 31.4 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 10 recipes with apple cider have it, 15.3 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 3 of our 10 recipes with apple cider have it, 8.9 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 6 of our 10 recipes with apple cider have it, 31.1 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 10 recipes with apple cider have it, 15.4 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 3 of our 10 recipes with apple cider have it, 8.8 times as often as by chance
 - **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[cinnamon](../ingredients/cinnamon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[cloves](../ingredients/cloves.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

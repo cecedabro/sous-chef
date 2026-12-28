@@ -32,7 +32,7 @@ Dehydrated milk. [Wikipedia](https://en.wikipedia.org/wiki/Powdered_milk) · [Ne
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 3 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 3 of 153 recipes
 
 ## Nutrition per 100 g
 

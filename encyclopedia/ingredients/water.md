@@ -21,21 +21,21 @@ Chemical compound whose molecules are formed by two hydrogen atoms and one oxyge
 
 ## Goes with
 
-- **[dry yeast](../ingredients/dry-yeast.md)**: 64 of our 1022 recipes with water have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
-- **[yeast](../ingredients/yeast.md)**: 29 of our 1022 recipes with water have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[bread flour](../ingredients/bread-flour.md)**: 11 of our 1022 recipes with water have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[flour](../ingredients/flour.md)**: 241 of our 1022 recipes with water have it, 1.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[ghee](../ingredients/ghee.md)**: 33 of our 1022 recipes with water have it, 2.1 times as often as by chance
-- **[wheat gluten](../ingredients/wheat-gluten.md)**: 3 of our 1022 recipes with water have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[sparkling water](../ingredients/sparkling-water.md)**: 16 of our 1022 recipes with water have it, 2.6 times as often as by chance
-- **[barley](../ingredients/barley.md)**: 5 of our 1022 recipes with water have it, 4.1 times as often as by chance
-- **[milk powder](../ingredients/milk-powder.md)**: 5 of our 1022 recipes with water have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[cassava flour](../ingredients/cassava-flour.md)**: 8 of our 1022 recipes with water have it, 3.3 times as often as by chance
-- **[citric acid](../ingredients/citric-acid.md)**: 8 of our 1022 recipes with water have it, 3.3 times as often as by chance
-- **[sourdough starter](../ingredients/sourdough-starter.md)**: 4 of our 1022 recipes with water have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[dry yeast](../ingredients/dry-yeast.md)**: 64 of our 1025 recipes with water have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
+- **[yeast](../ingredients/yeast.md)**: 30 of our 1025 recipes with water have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[bread flour](../ingredients/bread-flour.md)**: 11 of our 1025 recipes with water have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[flour](../ingredients/flour.md)**: 241 of our 1025 recipes with water have it, 1.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[ghee](../ingredients/ghee.md)**: 33 of our 1025 recipes with water have it, 2.1 times as often as by chance
+- **[wheat gluten](../ingredients/wheat-gluten.md)**: 3 of our 1025 recipes with water have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[chickpea flour](../ingredients/chickpea-flour.md)**: 15 of our 1025 recipes with water have it, 2.5 times as often as by chance
+- **[barley](../ingredients/barley.md)**: 5 of our 1025 recipes with water have it, 4.1 times as often as by chance
+- **[sparkling water](../ingredients/sparkling-water.md)**: 16 of our 1025 recipes with water have it, 2.4 times as often as by chance
+- **[milk powder](../ingredients/milk-powder.md)**: 5 of our 1025 recipes with water have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[citric acid](../ingredients/citric-acid.md)**: 8 of our 1025 recipes with water have it, 3.3 times as often as by chance
+- **[sourdough starter](../ingredients/sourdough-starter.md)**: 4 of our 1025 recipes with water have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[jelly powder](../ingredients/jelly-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
-- **[tea](../ingredients/tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[tea](../ingredients/tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 3 of our own recipes
 - **[malt extract](../ingredients/malt-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[wheat starch](../ingredients/wheat-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[textured vegetable protein](../ingredients/textured-vegetable-protein.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
@@ -45,7 +45,7 @@ Chemical compound whose molecules are formed by two hydrogen atoms and one oxyge
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 79 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 80 of 153 recipes
 - [japanese](../cuisines/japanese.md): in 19 of 40 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 16 of 39 recipes
 
@@ -89,16 +89,16 @@ That table has no number for these, so they come from another one: Folate (vitam
 
 [Britannica science/water](https://www.britannica.com/science/water)
 
-## Recipes (1022)
+## Recipes (1025)
 
 - [Amala (Yoruba Yam Swallow)](../../catalogue/recipes/a/amala-yoruba-yam-swallow.md)
 - [Eba (Cassava Flake Swallow)](../../catalogue/recipes/e/eba-cassava-flake-swallow.md)
-- [Hlib Tmer (Algerian Date Milk)](../../catalogue/recipes/h/hlib-tmer-algerian-date-milk.md)
 - [Homemade Seitan](../../catalogue/recipes/h/homemade-seitan.md)
 - [Indian Ice Cream](../../catalogue/recipes/i/indian-ice-cream.md)
 - [Liberian Fufu](../../catalogue/recipes/l/liberian-fufu.md)
 - [Mint Tea](../../catalogue/recipes/m/mint-tea.md)
 - [Nigerian Boiled Plantain](../../catalogue/recipes/n/nigerian-boiled-plantain.md)
+- [Koffie](../../catalogue/recipes/nl/koffie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

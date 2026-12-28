@@ -23,7 +23,6 @@ decilitre: about 106.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 10 of our 31 recipes with evaporated milk have it, 5.1 times as often as by chance
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 31 recipes with evaporated milk have it, 9.3 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 3 of our 31 recipes with evaporated milk have it, 7.1 times as often as by chance
 - **[caramel](../ingredients/caramel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[whole wheat pasta](../ingredients/whole-wheat-pasta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -33,7 +32,7 @@ decilitre: about 106.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 3 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 3 of 153 recipes
 
 ## Nutrition per 100 g
 

@@ -13,11 +13,11 @@ Starchy tropical root vegetable. [Wikipedia](https://en.wikipedia.org/wiki/Cocoy
 
 ## Goes with
 
-- **[crayfish](../ingredients/crayfish.md)**: 3 of our 7 recipes with cocoyam have it, 227.1 times as often as by chance
+- **[crayfish](../ingredients/crayfish.md)**: 3 of our 8 recipes with cocoyam have it, 199.1 times as often as by chance
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 4 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 5 of 153 recipes
 
 ## Nutrition per 100 g
 
@@ -46,12 +46,13 @@ Tannia, raw (raw; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-375. A nutrient that is not listed is not known.
 
-## Recipes (7)
+## Recipes (8)
 
 - [Boiled Cocoyam](../../catalogue/recipes/b/boiled-cocoyam.md)
 - [Cocoyam Fufu](../../catalogue/recipes/c/cocoyam-fufu.md)
 - [Nigerian Cocoyam Chips](../../catalogue/recipes/n/nigerian-cocoyam-chips.md)
 - [Nni Ede (Nigerian Pounded Cocoyam)](../../catalogue/recipes/n/nni-ede-nigerian-pounded-cocoyam.md)
+- [Ebiripo (Nigerian Mashed Taro)](../../catalogue/recipes/e/ebiripo-nigerian-mashed-taro.md)
 - [Kwacoco (Cameroonian Steamed Taro Bundles)](../../catalogue/recipes/k/kwacoco-cameroonian-steamed-taro-bundles.md)
 - [Ekpang Nkukwo](../../catalogue/recipes/e/ekpang-nkukwo.md)
 - [Ekwang (Cameroonian Taro Leaf Stew)](../../catalogue/recipes/e/ekwang-cameroonian-taro-leaf-stew.md)

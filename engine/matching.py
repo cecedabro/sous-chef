@@ -18,6 +18,9 @@ SKIP = set('''cup c tablespoon tbsp tbs tb teaspoon tsp ounce oz fl fluid pound 
  more less as needed for garnish serving taste with your favorite favourite prepared store bought homemade leftover standard
  reduced low sodium free instant smooth crumbled pure natural mixed assorted generous scant several one two three four five six
  half quarter dozen torn separated divided room temperature chilled young tender firm soft blanched steamed boiled lightly well full
+ stale julienned shelled unbaked metric regular desired crusty pasteurized pasteurised seedless punnet rasher portion serving couple sprinkle grind refrigerated loosely tightly thumb broken
+ cleaned bundle snipped squirt teacup shaved deveined link mini overripe unripe wide any various edible tbl stewing imperial deciliter decilitre cool volume least amount fine coarse coarsely square chunk
+ pureed mashed waxy starchy live pre rack slab tuber active refined stoned loose round quick valencian heinz
  lbs sprig stalk branch blade splash firmly jumbo average overly day old additional little few bulb light strained unsprayed unbleached bleached leaf leave filet wild'''.split())
 # These turn a food into another food. If one is left over, the match is not sure.
 CUT = re.compile(r'[,;:]| for | to taste| as (?:needed|required)| - | – |\bsuch as\b|\bcut (?:into|in)\b|\bpreferably\b|\bi\.e\.|\be\.g\.')
@@ -110,6 +113,7 @@ class Matcher:
         m = re.search(r'\b(juice|zest|rind|peel) (?:of|from)\b.*?\b(lemon|lime|orange|grapefruit)', t, re.I)
         if m: t = f'{m[2]} {m[1]}'
         t = re.sub(r'(?i)\b(?:low|non|reduced|full)[- ]?fat\b|\bfat[- ]free\b|\bor (?:more|less)\b|\bor (?:to taste|as needed)\b.*|\baccording to\b.*|\bsee (?:note|recipe).*', ' ', t)
+        t = re.sub(r'(?i)\bbone[- ]in\b|\bfree[- ]range\b|\bcut[- ]up\b|\bhigh[- ]quality\b|^\s*up to\b|\bat least\b|\bsuitable for\b.*|\bking arthur\b|\b(?:a )?(?:little )?bit of\b', ' ', t)
         t = re.sub(r'(?i)\bskin[- ]on\b(?: one side)?|\bwith (?:the )?skin(?: on)?(?: one side)?\b|\bcent(?:er|re)[- ]cut\b', ' ', t)      # not "chicken skin"
         t = re.sub(r'(?i)\bcloves?\b(?=.*\bgarlic\b)|(?<=garlic) cloves?\b', ' ', t)
         parts = [p for p in CUT.split(re.sub(r'\d+[.,]\d+|\d+:\d+', ' ', t).strip(' ,;:-')) if words(p)]

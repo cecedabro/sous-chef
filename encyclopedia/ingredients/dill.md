@@ -17,16 +17,15 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[sour cream](../ingredients/sour-cream.md)**: 9 of our 53 recipes with dill have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cucumber](../ingredients/cucumber.md)**: 6 of our 53 recipes with dill have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[parsley](../ingredients/parsley.md)**: 13 of our 53 recipes with dill have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[yogurt](../ingredients/yogurt.md)**: 9 of our 53 recipes with dill have it, 7.7 times as often as by chance
-- **[mint](../ingredients/mint.md)**: 7 of our 53 recipes with dill have it, 7.7 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 4 of our 53 recipes with dill have it, 12.8 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 6 of our 53 recipes with dill have it, 3.9 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 8 of our 53 recipes with dill have it, 2.8 times as often as by chance
-- **[lemon](../ingredients/lemon.md)**: 5 of our 53 recipes with dill have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[potato](../ingredients/potato.md)**: 6 of our 53 recipes with dill have it, 1.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[sour cream](../ingredients/sour-cream.md)**: 9 of our 54 recipes with dill have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cucumber](../ingredients/cucumber.md)**: 7 of our 54 recipes with dill have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[yogurt](../ingredients/yogurt.md)**: 10 of our 54 recipes with dill have it, 8.2 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 13 of our 54 recipes with dill have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[mint](../ingredients/mint.md)**: 7 of our 54 recipes with dill have it, 7.5 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 4 of our 54 recipes with dill have it, 12.6 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 6 of our 54 recipes with dill have it, 3.9 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 5 of our 54 recipes with dill have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[potato](../ingredients/potato.md)**: 6 of our 54 recipes with dill have it, 1.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[smoked salmon](../ingredients/smoked-salmon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -111,7 +110,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/dill](https://www.britannica.com/plant/dill) · [GBIF 3034646](https://www.gbif.org/species/3034646) · [NCBI taxonomy 40922](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=40922) · [Plants For A Future Anethum graveolens](https://pfaf.org/user/Plant.aspx?LatinName=Anethum%20graveolens) · [World Flora Online wfo-0000536042](https://www.worldfloraonline.org/taxon/wfo-0000536042)
 
-## Recipes (53)
+## Recipes (54)
 
 - [Dillesaus](../../catalogue/recipes/nl/dillesaus.md)
 - [Koolrabi](../../catalogue/recipes/nl/koolrabi.md)

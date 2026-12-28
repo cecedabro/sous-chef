@@ -25,16 +25,16 @@ decilitre chopped: about 63 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[tomato](../ingredients/tomato.md)**: 45 of our 115 recipes with green bell pepper have it, 4.5 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 46 of our 115 recipes with green bell pepper have it, 4.5 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 23 of our 115 recipes with green bell pepper have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[paprika](../ingredients/paprika.md)**: 29 of our 115 recipes with green bell pepper have it, 4.7 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 25 of our 115 recipes with green bell pepper have it, 3.6 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 37 of our 115 recipes with green bell pepper have it, 2.2 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 22 of our 115 recipes with green bell pepper have it, 2.9 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 22 of our 115 recipes with green bell pepper have it, 3.0 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 14 of our 115 recipes with green bell pepper have it, 4.2 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 24 of our 115 recipes with green bell pepper have it, 2.5 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 25 of our 115 recipes with green bell pepper have it, 2.6 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 15 of our 115 recipes with green bell pepper have it, 3.5 times as often as by chance
-- **[chili powder](../ingredients/chili-powder.md)**: 8 of our 115 recipes with green bell pepper have it, 6.1 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 8 of our 115 recipes with green bell pepper have it, 6.2 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 15 of our 115 recipes with green bell pepper have it, 3.3 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 14 of our 115 recipes with green bell pepper have it, 3.5 times as often as by chance
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
@@ -47,12 +47,12 @@ decilitre chopped: about 63 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## In threes
 
-- [green bell pepper](../ingredients/green-bell-pepper.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 16 recipes
-- [green bell pepper](../ingredients/green-bell-pepper.md) + [paprika](../ingredients/paprika.md) + [tomato](../ingredients/tomato.md): 15 recipes
+- [green bell pepper](../ingredients/green-bell-pepper.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 17 recipes
+- [green bell pepper](../ingredients/green-bell-pepper.md) + [paprika](../ingredients/paprika.md) + [tomato](../ingredients/tomato.md): 16 recipes
 - [carrot](../ingredients/carrot.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [tomato](../ingredients/tomato.md): 13 recipes
 - [cilantro](../ingredients/cilantro.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [tomato](../ingredients/tomato.md): 13 recipes
-- [cilantro](../ingredients/cilantro.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [parsley](../ingredients/parsley.md): 11 recipes
-- [cumin](../ingredients/cumin.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [tomato](../ingredients/tomato.md): 11 recipes
+- [green bell pepper](../ingredients/green-bell-pepper.md) + [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md): 12 recipes
+- [carrot](../ingredients/carrot.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [potato](../ingredients/potato.md): 11 recipes
 
 ## In spice mixes and flavour bases
 

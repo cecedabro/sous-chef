@@ -21,7 +21,7 @@
 
 ## Goes with
 
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 8 recipes with raw meat have it, 16.6 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 8 recipes with raw meat have it, 16.4 times as often as by chance
 
 ## Nutrition per 100 g
 

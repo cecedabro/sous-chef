@@ -13,7 +13,7 @@ Species of plant, Tamarind. Latin: *Tamarindus indica*. [Wikipedia](https://en.w
 
 ## Goes with
 
-- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 11 recipes with tamarind have it, 35.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 11 recipes with tamarind have it, 35.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[turmeric](../ingredients/turmeric.md)**: 3 of our 11 recipes with tamarind have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 11 recipes with tamarind have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[chile powder](../ingredients/chile-powder.md)**: 3 of our 11 recipes with tamarind have it, 14.1 times as often as by chance

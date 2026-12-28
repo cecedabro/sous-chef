@@ -8,9 +8,9 @@ Source: [Húng lìu](../../catalogue/mixes/hung-liu.md). A script picked the nam
 
 - [Homemade Five-Spice Powder](../mixes/h-homemade-five-spice-powder.md): shares cinnamon, star anise, cloves
 - [Five-spice powder](../mixes/w-five-spice-powder.md): shares cassia, star anise, cloves
+- [Mulling Spice with Anise](../mixes/m-mulling-spice-with-anise.md): shares cinnamon, star anise, cloves
 - [Garam masala](../mixes/w-garam-masala.md): shares cinnamon, star anise, cloves, black pepper
 - [Mulling spices](../mixes/w-mulling-spices.md): shares cinnamon, star anise, cloves, black pepper
-- [Curry paste](../mixes/w-curry-paste.md): shares cassia, cinnamon, star anise, cloves
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

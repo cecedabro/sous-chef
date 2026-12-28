@@ -20,8 +20,8 @@ Common name for freshwater crustaceans members of the superfamilies Astacoidea a
 
 ## Goes with
 
-- **[cocoyam](../ingredients/cocoyam.md)**: 3 of our 8 recipes with crayfish have it, 227.1 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 8 recipes with crayfish have it, 29.4 times as often as by chance
+- **[cocoyam](../ingredients/cocoyam.md)**: 3 of our 8 recipes with crayfish have it, 199.1 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 8 recipes with crayfish have it, 29.5 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 4 of our 8 recipes with crayfish have it, 21.0 times as often as by chance
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
@@ -43,7 +43,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Crawfish), 
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 3 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 3 of 153 recipes
 
 ## Nutrition per 100 g
 

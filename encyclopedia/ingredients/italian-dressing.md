@@ -58,8 +58,8 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 ## Recipes (7)
 
-- [Crispy Chicken](../../catalogue/recipes/c/crispy-chicken.md)
 - [Couscoussalade](../../catalogue/recipes/nl/couscoussalade.md)
+- [Crispy Chicken](../../catalogue/recipes/c/crispy-chicken.md)
 - [Andijviesalade](../../catalogue/recipes/nl/andijviesalade.md)
 - [Tomatensalade](../../catalogue/recipes/nl/tomatensalade.md)
 - [Pepperoni Pasta Salad](../../catalogue/recipes/p/pepperoni-pasta-salad.md)

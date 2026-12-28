@@ -17,28 +17,27 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[cinnamon](../ingredients/cinnamon.md)**: 60 of our 172 recipes with nutmeg have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[cloves](../ingredients/cloves.md)**: 31 of our 172 recipes with nutmeg have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[allspice](../ingredients/allspice.md)**: 16 of our 172 recipes with nutmeg have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 5 of our 172 recipes with nutmeg have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[egg](../ingredients/egg.md)**: 65 of our 172 recipes with nutmeg have it, 1.9 times as often as by chance
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 7 of our 172 recipes with nutmeg have it, 12.3 times as often as by chance
-- **[ground ginger](../ingredients/ground-ginger.md)**: 10 of our 172 recipes with nutmeg have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[orange zest](../ingredients/orange-zest.md)**: 8 of our 172 recipes with nutmeg have it, 7.9 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 10 of our 172 recipes with nutmeg have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[flour](../ingredients/flour.md)**: 58 of our 172 recipes with nutmeg have it, 1.7 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 5 of our 172 recipes with nutmeg have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[gruyère](../ingredients/gruyere.md)**: 5 of our 172 recipes with nutmeg have it, 11.2 times as often as by chance
-- **[pumpkin](../ingredients/pumpkin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
+- **[cinnamon](../ingredients/cinnamon.md)**: 62 of our 174 recipes with nutmeg have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[cloves](../ingredients/cloves.md)**: 32 of our 174 recipes with nutmeg have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[allspice](../ingredients/allspice.md)**: 16 of our 174 recipes with nutmeg have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 5 of our 174 recipes with nutmeg have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[egg](../ingredients/egg.md)**: 66 of our 174 recipes with nutmeg have it, 2.0 times as often as by chance
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 9 of our 174 recipes with nutmeg have it, 11.0 times as often as by chance
+- **[ground ginger](../ingredients/ground-ginger.md)**: 10 of our 174 recipes with nutmeg have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[gruyère](../ingredients/gruyere.md)**: 6 of our 174 recipes with nutmeg have it, 12.2 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 5 of our 174 recipes with nutmeg have it, 15.3 times as often as by chance
+- **[orange zest](../ingredients/orange-zest.md)**: 8 of our 174 recipes with nutmeg have it, 7.8 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 10 of our 174 recipes with nutmeg have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[mace](../ingredients/mace.md)**: 5 of our 174 recipes with nutmeg have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[bay leaf](../ingredients/bay-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 9 of our own recipes
 - **[apple cider](../ingredients/apple-cider.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[cake flour](../ingredients/cake-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
 
-- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [nutmeg](../ingredients/nutmeg.md): 21 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [nutmeg](../ingredients/nutmeg.md): 22 recipes
 - [allspice](../ingredients/allspice.md) + [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md): 15 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md) + [vanilla extract](../ingredients/vanilla-extract.md): 13 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md) + [vanilla extract](../ingredients/vanilla-extract.md): 14 recipes
 - [allspice](../ingredients/allspice.md) + [cloves](../ingredients/cloves.md) + [nutmeg](../ingredients/nutmeg.md): 9 recipes
 - [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md): 9 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [ground ginger](../ingredients/ground-ginger.md) + [nutmeg](../ingredients/nutmeg.md): 7 recipes
@@ -98,7 +97,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_23169](http://aims.fao.org/aos/agrovoc/c_23169) · [Britannica topic/nutmeg](https://www.britannica.com/topic/nutmeg)
 
-## Recipes (172)
+## Recipes (174)
 
 - [Eggnog Milkshake (Vegan)](../../catalogue/recipes/e/eggnog-milkshake-vegan.md)
 - [Cream of Duck and Mushroom Soup](../../catalogue/recipes/c/cream-of-duck-and-mushroom-soup.md)
@@ -106,8 +105,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Gekookte broccoli](../../catalogue/recipes/nl/gekookte-broccoli.md)
 - [Gekookte spruitjes](../../catalogue/recipes/nl/gekookte-spruitjes.md)
 - [Soepbal](../../catalogue/recipes/nl/soepbal.md)
-- [Mashed Potatoes](../../catalogue/recipes/m/mashed-potatoes.md)
 - [Andijvierolletjes met rookspek](../../catalogue/recipes/nl/andijvierolletjes-met-rookspek.md)
+- [Stamppot rauwe andijvie](../../catalogue/recipes/nl/stamppot-rauwe-andijvie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

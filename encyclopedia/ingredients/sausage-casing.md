@@ -32,9 +32,10 @@ Not known: no clear match in our nutrition tables.
 
 [Britannica topic/casing-sausage](https://www.britannica.com/topic/casing-sausage)
 
-## Recipes (1)
+## Recipes (2)
 
 - [Wiejska (Polish Pork and Veal Sausage)](../../catalogue/recipes/w/wiejska-polish-pork-and-veal-sausage.md)
+- [Boerewors (South African Sausage)](../../catalogue/recipes/b/boerewors-south-african-sausage.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

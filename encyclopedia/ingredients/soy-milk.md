@@ -17,7 +17,7 @@ decilitre: about 102.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 ## Goes with
 
 - **[baking powder](../ingredients/baking-powder.md)**: 8 of our 13 recipes with soy milk have it, 11.5 times as often as by chance
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 3 of our 13 recipes with soy milk have it, 15.8 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 3 of our 13 recipes with soy milk have it, 15.6 times as often as by chance
 - **[margarine](../ingredients/margarine.md)**: 3 of our 13 recipes with soy milk have it, 6.5 times as often as by chance
 - **[sweetener](../ingredients/sweetener.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[okara](../ingredients/okara.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

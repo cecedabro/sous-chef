@@ -19,7 +19,8 @@ Type of soup. [Wikipedia](https://en.wikipedia.org/wiki/Cream_of_mushroom_soup) 
 
 ## Goes with
 
-- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 10 recipes with cream of mushroom soup have it, 15.1 times as often as by chance
+- **[egg noodle](../ingredients/egg-noodle.md)**: 3 of our 10 recipes with cream of mushroom soup have it, 212.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 10 recipes with cream of mushroom soup have it, 15.2 times as often as by chance
 - **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.69); in 1 of our own recipes
 - **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[cream of celery soup](../ingredients/cream-of-celery-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
@@ -27,11 +28,11 @@ Type of soup. [Wikipedia](https://en.wikipedia.org/wiki/Cream_of_mushroom_soup) 
 - **[onion soup mix](../ingredients/onion-soup-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[mixed vegetables](../ingredients/mixed-vegetables.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[carrot](../ingredients/carrot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
-- **[egg noodle](../ingredients/egg-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[mushroom](../ingredients/mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[noodle](../ingredients/noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[tuna](../ingredients/tuna.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[tomato soup](../ingredients/tomato-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Cuisines that use it most
 

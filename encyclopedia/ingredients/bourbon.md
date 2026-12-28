@@ -12,7 +12,8 @@ decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 
 ## Goes with
 
-- **[pecan](../ingredients/pecan.md)**: 4 of our 6 recipes with bourbon have it, 104.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[pecan](../ingredients/pecan.md)**: 4 of our 6 recipes with bourbon have it, 104.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 6 recipes with bourbon have it, 9.7 times as often as by chance
 - **[bitters](../ingredients/bitters.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[corn syrup](../ingredients/corn-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[baguette](../ingredients/baguette.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -59,8 +60,8 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 ## Recipes (6)
 
-- [Chocolate Bourbon Pecan Pie](../../catalogue/recipes/c/chocolate-bourbon-pecan-pie.md)
 - [Honey Bourbon Marinade](../../catalogue/recipes/h/honey-bourbon-marinade.md)
+- [Chocolate Bourbon Pecan Pie](../../catalogue/recipes/c/chocolate-bourbon-pecan-pie.md)
 - [Bourbon Apples](../../catalogue/recipes/b/bourbon-apples.md)
 - [Pecan Pie](../../catalogue/recipes/p/pecan-pie.md)
 - [Yam Casserole](../../catalogue/recipes/y/yam-casserole.md)

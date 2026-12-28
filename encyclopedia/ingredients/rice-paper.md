@@ -13,13 +13,13 @@ Thin paper made in Asia from several plants, but rarely rice, known under variou
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[mint](../ingredients/mint.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[vermicelli](../ingredients/vermicelli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[mint](../ingredients/mint.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[butterhead lettuce](../ingredients/butterhead-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[daikon](../ingredients/daikon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -59,9 +59,10 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica technology/rice-paper](https://www.britannica.com/technology/rice-paper)
 
-## Recipes (1)
+## Recipes (2)
 
 - [Maltese Almond Cookies (Biskuttini tal-Lewz)](../../catalogue/recipes/m/maltese-almond-cookies-biskuttini-tal-lewz.md)
+- [Bò bía](../../catalogue/recipes/b/bo-bia.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

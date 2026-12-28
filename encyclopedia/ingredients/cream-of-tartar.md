@@ -12,9 +12,9 @@ decilitre: about 60.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[egg white](../ingredients/egg-white.md)**: 7 of our 27 recipes with cream of tartar have it, 14.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[egg white](../ingredients/egg-white.md)**: 7 of our 27 recipes with cream of tartar have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[baking soda](../ingredients/baking-soda.md)**: 10 of our 27 recipes with cream of tartar have it, 12.0 times as often as by chance
-- **[shortening](../ingredients/shortening.md)**: 6 of our 27 recipes with cream of tartar have it, 15.4 times as often as by chance
+- **[shortening](../ingredients/shortening.md)**: 6 of our 27 recipes with cream of tartar have it, 15.5 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 16 of our 27 recipes with cream of tartar have it, 3.0 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 15 of our 27 recipes with cream of tartar have it, 2.9 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 8 of our 27 recipes with cream of tartar have it, 3.6 times as often as by chance
@@ -77,7 +77,7 @@ That table has no number for these, so they come from another one: Fibre: Leaven
 - [Meringues with Roasted Raspberries and Hazelnut Creme Anglaise](../../catalogue/recipes/m/meringues-with-roasted-raspberries-and-hazelnut-creme-anglaise.md)
 - [Molasses Taffy](../../catalogue/recipes/m/molasses-taffy.md)
 - [Sunshine Cake](../../catalogue/recipes/s/sunshine-cake.md)
-- [Fruit Whip](../../catalogue/recipes/f/fruit-whip.md)
+- [Rich Biscuits](../../catalogue/recipes/r/rich-biscuits.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

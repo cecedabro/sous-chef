@@ -22,12 +22,12 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[cider](../ingredients/cider.md)**: 3 of our 9 recipes with wine have it, 201.9 times as often as by chance
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 9 recipes with wine have it, 100.9 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 3 of our 9 recipes with wine have it, 64.2 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 9 recipes with wine have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 9 recipes with wine have it, 9.7 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 9 recipes with wine have it, 8.2 times as often as by chance
+- **[cider](../ingredients/cider.md)**: 3 of our 9 recipes with wine have it, 202.2 times as often as by chance
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 9 recipes with wine have it, 70.8 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 3 of our 9 recipes with wine have it, 64.3 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 9 recipes with wine have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 9 recipes with wine have it, 9.6 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 9 recipes with wine have it, 8.1 times as often as by chance
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[sambal](../ingredients/sambal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -73,8 +73,8 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 ## Recipes (9)
 
 - [Egg Noodles I](../../catalogue/recipes/e/egg-noodles-i.md)
-- [Soy Sauce Chicken](../../catalogue/recipes/s/soy-sauce-chicken.md)
 - [Mince Pie with Meat I](../../catalogue/recipes/m/mince-pie-with-meat-i.md)
+- [Soy Sauce Chicken](../../catalogue/recipes/s/soy-sauce-chicken.md)
 - [Vegetarische lasagne](../../catalogue/recipes/nl/vegetarische-lasagne.md)
 - [Classic Mince Pies](../../catalogue/recipes/c/classic-mince-pies.md)
 - [Zürcher geschnetzeltes](../../catalogue/recipes/nl/zurcher-geschnetzeltes.md)

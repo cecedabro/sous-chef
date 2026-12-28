@@ -12,7 +12,7 @@ decilitre: about 66.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[coconut milk](../ingredients/coconut-milk.md)**: 3 of our 9 recipes with glutinous rice flour have it, 23.9 times as often as by chance
+- **[coconut milk](../ingredients/coconut-milk.md)**: 3 of our 9 recipes with glutinous rice flour have it, 23.6 times as often as by chance
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); in 2 of our own recipes
 - **[guar gum](../ingredients/guar-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[tapioca starch](../ingredients/tapioca-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 1 of our own recipes
@@ -66,9 +66,9 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 - [Daifuku (Sweet Filled Mochi)](../../catalogue/recipes/d/daifuku-sweet-filled-mochi.md)
 - [Klepon (Indonesian Sweet Boiled Rice Cake)](../../catalogue/recipes/k/klepon-indonesian-sweet-boiled-rice-cake.md)
 - [Buah Melaka (Malaysian Palm Sugar Dumplings)](../../catalogue/recipes/b/buah-melaka-malaysian-palm-sugar-dumplings.md)
-- [Khanom Tian (Thai Coconut Rice Dumplings)](../../catalogue/recipes/k/khanom-tian-thai-coconut-rice-dumplings.md)
 - [Thai Rice Balls in Coconut Milk (Bua Loi)](../../catalogue/recipes/t/thai-rice-balls-in-coconut-milk-bua-loi.md)
 - [Bubur Candil (Sweet Glutinous Rice Balls in Coconut Sauce)](../../catalogue/recipes/b/bubur-candil-sweet-glutinous-rice-balls-in-coconut-sauce.md)
+- [Khanom Tian (Thai Coconut Rice Dumplings)](../../catalogue/recipes/k/khanom-tian-thai-coconut-rice-dumplings.md)
 - [Yubeshi (Japanese Walnut Mochi Confection)](../../catalogue/recipes/y/yubeshi-japanese-walnut-mochi-confection.md)
 
 ---

@@ -89,8 +89,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Manx Smoked Salmon](../../catalogue/recipes/m/manx-smoked-salmon.md)
 - [Asperges met zalm](../../catalogue/recipes/nl/asperges-met-zalm.md)
 - [Smoked Salmon Dip](../../catalogue/recipes/s/smoked-salmon-dip.md)
-- [Basic Omelet](../../catalogue/recipes/b/basic-omelet.md)
 - [Smoked Salmon Ravioli Filling](../../catalogue/recipes/s/smoked-salmon-ravioli-filling.md)
+- [Basic Omelet](../../catalogue/recipes/b/basic-omelet.md)
 - [Smoked Salmon Chowder](../../catalogue/recipes/s/smoked-salmon-chowder.md)
 - [Bánh Mì](../../catalogue/recipes/b/banh-mi.md)
 

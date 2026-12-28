@@ -19,16 +19,16 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 - **[cloves](../ingredients/cloves.md)**: 29 of our 77 recipes with cardamom have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[cinnamon](../ingredients/cinnamon.md)**: 40 of our 77 recipes with cardamom have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[ghee](../ingredients/ghee.md)**: 22 of our 77 recipes with cardamom have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[cashew](../ingredients/cashew.md)**: 11 of our 77 recipes with cardamom have it, 25.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[ghee](../ingredients/ghee.md)**: 22 of our 77 recipes with cardamom have it, 18.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[cashew](../ingredients/cashew.md)**: 12 of our 77 recipes with cardamom have it, 26.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[cumin](../ingredients/cumin.md)**: 23 of our 77 recipes with cardamom have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 18 of our 77 recipes with cardamom have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[turmeric](../ingredients/turmeric.md)**: 17 of our 77 recipes with cardamom have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[jaggery](../ingredients/jaggery.md)**: 6 of our 77 recipes with cardamom have it, 33.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[jaggery](../ingredients/jaggery.md)**: 6 of our 77 recipes with cardamom have it, 33.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
 - **[garam masala](../ingredients/garam-masala.md)**: 8 of our 77 recipes with cardamom have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[saffron](../ingredients/saffron.md)**: 7 of our 77 recipes with cardamom have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 5 of our 77 recipes with cardamom have it, 19.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[ground ginger](../ingredients/ground-ginger.md)**: 9 of our 77 recipes with cardamom have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[rosewater](../ingredients/rosewater.md)**: 5 of our 77 recipes with cardamom have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[khoya](../ingredients/khoya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.66); in 1 of our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); not in our own recipes
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
@@ -110,13 +110,13 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## Recipes (77)
 
 - [Pakistani Chai](../../catalogue/recipes/p/pakistani-chai.md)
-- [Ashoka Halwa (Mung Bean Pudding)](../../catalogue/recipes/a/ashoka-halwa-mung-bean-pudding.md)
 - [Chickpea Flour Dessert (Mysore Pak)](../../catalogue/recipes/c/chickpea-flour-dessert-mysore-pak.md)
 - [Coconut Barfi](../../catalogue/recipes/c/coconut-barfi.md)
 - [Dharwad Pedha (Sweetened Paneer Cheese)](../../catalogue/recipes/d/dharwad-pedha-sweetened-paneer-cheese.md)
 - [Gulab Jamun (Fried Milk Balls in Syrup)](../../catalogue/recipes/g/gulab-jamun-fried-milk-balls-in-syrup.md)
 - [Kulfi (South Asian Frozen Custard)](../../catalogue/recipes/k/kulfi-south-asian-frozen-custard.md)
-- [Rasmalai (Indian Cheese and Milk Dessert)](../../catalogue/recipes/r/rasmalai-indian-cheese-and-milk-dessert.md)
+- [Ashoka Halwa (Mung Bean Pudding)](../../catalogue/recipes/a/ashoka-halwa-mung-bean-pudding.md)
+- [Basic Chai](../../catalogue/recipes/b/basic-chai.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

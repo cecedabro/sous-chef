@@ -12,7 +12,7 @@ Counted in our own 40 open recipes, so this shows what those cooks do, not a who
 - [sushi rice](../ingredients/sushi-rice.md): in 4 recipes, 85 times as often as in all recipes
 - [bonito flakes](../ingredients/bonito-flakes.md): in 4 recipes, 85 times as often as in all recipes
 - [nori](../ingredients/nori.md): in 5 recipes, 76 times as often as in all recipes
-- [sake](../ingredients/sake.md): in 5 recipes, 66 times as often as in all recipes
+- [sake](../ingredients/sake.md): in 6 recipes, 71 times as often as in all recipes
 - [miso](../ingredients/miso.md): in 4 recipes, 61 times as often as in all recipes
 - [mirin](../ingredients/mirin.md): in 6 recipes, 58 times as often as in all recipes
 - [potato starch](../ingredients/potato-starch.md): in 3 recipes, 35 times as often as in all recipes
@@ -23,7 +23,7 @@ Counted in our own 40 open recipes, so this shows what those cooks do, not a who
 
 ## Methods
 
-- [boil](../methods/boil.md): 40% of the recipes (35% overall)
+- [boil](../methods/boil.md): 40% of the recipes (34% overall)
 - [fry](../methods/fry.md): 35% of the recipes (32% overall)
 - [simmer](../methods/simmer.md): 22% of the recipes (19% overall)
 - [bake](../methods/bake.md): 10% of the recipes (29% overall)

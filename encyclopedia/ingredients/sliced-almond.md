@@ -19,7 +19,7 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 - **[cardamom](../ingredients/cardamom.md)**: 3 of our 15 recipes with sliced almond have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[currant](../ingredients/currant.md)**: 3 of our 15 recipes with sliced almond have it, 36.9 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 3 of our 15 recipes with sliced almond have it, 8.0 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 4 of our 15 recipes with sliced almond have it, 10.2 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 3 of our 15 recipes with sliced almond have it, 7.6 times as often as by chance
 - **[amaretto](../ingredients/amaretto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -66,8 +66,8 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 ## Recipes (15)
 
 - [Pralin](../../catalogue/recipes/p/pralin.md)
-- [Roman Sauce I](../../catalogue/recipes/r/roman-sauce-i.md)
 - [Brown Rice Casserole](../../catalogue/recipes/b/brown-rice-casserole.md)
+- [Roman Sauce I](../../catalogue/recipes/r/roman-sauce-i.md)
 - [Bean and Bacon Bake](../../catalogue/recipes/b/bean-and-bacon-bake.md)
 - [Nutty Buddy Chocolate Cookie Bars](../../catalogue/recipes/n/nutty-buddy-chocolate-cookie-bars.md)
 - [Sweet Rice II](../../catalogue/recipes/s/sweet-rice-ii.md)

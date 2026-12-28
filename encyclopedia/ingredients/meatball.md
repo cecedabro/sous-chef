@@ -23,10 +23,10 @@ Dish made from ground meat rolled into a small ball-like form. [Wikipedia](https
 ## Goes with
 
 - **[sweet and sour sauce](../ingredients/sweet-and-sour-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[chili sauce](../ingredients/chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[marinara sauce](../ingredients/marinara-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[spaghetti](../ingredients/spaghetti.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[chili sauce](../ingredients/chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 

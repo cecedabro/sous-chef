@@ -13,7 +13,7 @@ Rendered animal fat, particularly from cows and sheep, generally processed from 
 
 ## Goes with
 
-- **[potato](../ingredients/potato.md)**: 3 of our 3 recipes with beef tallow have it, 14.8 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 3 of our 3 recipes with beef tallow have it, 14.4 times as often as by chance
 - **[puff pastry](../ingredients/puff-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
 ## Nutrition per 100 g

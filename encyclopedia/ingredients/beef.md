@@ -18,18 +18,18 @@ Meat from cattle. [Wikipedia](https://en.wikipedia.org/wiki/Beef) · [Nederlands
 
 ## Goes with
 
-- **[beef stock](../ingredients/beef-stock.md)**: 14 of our 83 recipes with beef have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[tomato paste](../ingredients/tomato-paste.md)**: 16 of our 83 recipes with beef have it, 5.2 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 12 of our 83 recipes with beef have it, 7.0 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 18 of our 83 recipes with beef have it, 4.0 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 23 of our 83 recipes with beef have it, 3.2 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 10 of our 83 recipes with beef have it, 7.1 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 19 of our 83 recipes with beef have it, 3.4 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 11 of our 83 recipes with beef have it, 5.6 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 20 of our 83 recipes with beef have it, 2.9 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 16 of our 83 recipes with beef have it, 3.2 times as often as by chance
-- **[mutton](../ingredients/mutton.md)**: 3 of our 83 recipes with beef have it, 30.6 times as often as by chance
-- **[berbere](../ingredients/berbere.md)**: 5 of our 83 recipes with beef have it, 11.6 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 15 of our 90 recipes with beef have it, 12.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[tomato paste](../ingredients/tomato-paste.md)**: 17 of our 90 recipes with beef have it, 5.1 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 12 of our 90 recipes with beef have it, 6.4 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 21 of our 90 recipes with beef have it, 3.4 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 18 of our 90 recipes with beef have it, 3.7 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 10 of our 90 recipes with beef have it, 6.6 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 23 of our 90 recipes with beef have it, 2.9 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 22 of our 90 recipes with beef have it, 3.0 times as often as by chance
+- **[berbere](../ingredients/berbere.md)**: 6 of our 90 recipes with beef have it, 12.9 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 18 of our 90 recipes with beef have it, 3.3 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 11 of our 90 recipes with beef have it, 5.1 times as often as by chance
+- **[okra](../ingredients/okra.md)**: 6 of our 90 recipes with beef have it, 10.5 times as often as by chance
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[pork](../ingredients/pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[madeira](../ingredients/madeira.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -46,11 +46,11 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Beef), CC B
 
 ## Cuisines that use it most
 
-- [ethiopian](../cuisines/ethiopian.md): in 5 of 39 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 6 of 39 recipes
 - [dutch](../cuisines/dutch.md): in 5 of 50 recipes
 - [austrian](../cuisines/austrian.md): in 3 of 35 recipes
 - [japanese](../cuisines/japanese.md): in 3 of 40 recipes
-- [nigerian](../cuisines/nigerian.md): in 7 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 7 of 153 recipes
 
 ## Nutrition per 100 g
 
@@ -96,7 +96,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_861](http://aims.fao.org/aos/agrovoc/c_861) · [Britannica topic/beef](https://www.britannica.com/topic/beef)
 
-## Recipes (83)
+## Recipes (90)
 
 - [Tartaartje](../../catalogue/recipes/nl/tartaartje.md)
 - [Confederate Cush](../../catalogue/recipes/c/confederate-cush.md)

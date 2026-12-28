@@ -21,7 +21,7 @@ decilitre: about 65 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[celery](../ingredients/celery.md)**: 3 of our 5 recipes with lima bean have it, 17.2 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 6 recipes with lima bean have it, 14.3 times as often as by chance
 - **[wax bean](../ingredients/wax-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[baked beans](../ingredients/baked-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
@@ -71,8 +71,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica plant/sieva-bean](https://www.britannica.com/plant/sieva-bean) · [GBIF 5350438](https://www.gbif.org/species/5350438) · [NCBI taxonomy 3884](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3884) · [World Flora Online wfo-0000183263](https://www.worldfloraonline.org/taxon/wfo-0000183263)
 
-## Recipes (5)
+## Recipes (6)
 
+- [Succotash](../../catalogue/recipes/s/succotash.md)
 - [Veal with Lima Beans](../../catalogue/recipes/v/veal-with-lima-beans.md)
 - [Turkey and Lima Beans](../../catalogue/recipes/t/turkey-and-lima-beans.md)
 - [Dutch Oven Beans](../../catalogue/recipes/d/dutch-oven-beans.md)

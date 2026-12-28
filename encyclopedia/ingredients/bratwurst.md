@@ -34,6 +34,7 @@ Type of sausage. [Wikipedia](https://en.wikipedia.org/wiki/Bratwurst) · [Nederl
 - **[lager](../ingredients/lager.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[cabbage](../ingredients/cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[ham hock](../ingredients/ham-hock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 

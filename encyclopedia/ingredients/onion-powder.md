@@ -17,11 +17,11 @@ decilitre: about 48.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[garlic powder](../ingredients/garlic-powder.md)**: 19 of our 26 recipes with onion powder have it, 27.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.74)
+- **[garlic powder](../ingredients/garlic-powder.md)**: 19 of our 26 recipes with onion powder have it, 27.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.74)
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 8 of our 26 recipes with onion powder have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[paprika](../ingredients/paprika.md)**: 8 of our 26 recipes with onion powder have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[thyme](../ingredients/thyme.md)**: 6 of our 26 recipes with onion powder have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[seasoned salt](../ingredients/seasoned-salt.md)**: 3 of our 26 recipes with onion powder have it, 19.6 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 6 of our 26 recipes with onion powder have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[seasoned salt](../ingredients/seasoned-salt.md)**: 3 of our 26 recipes with onion powder have it, 18.8 times as often as by chance
 - **[allspice](../ingredients/allspice.md)**: 3 of our 26 recipes with onion powder have it, 9.8 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[liquid smoke](../ingredients/liquid-smoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

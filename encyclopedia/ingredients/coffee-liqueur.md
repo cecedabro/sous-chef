@@ -21,7 +21,7 @@ decilitre: about 117.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 7 recipes with coffee liqueur have it, 12.5 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 7 recipes with coffee liqueur have it, 12.4 times as often as by chance
 - **[cream liqueur](../ingredients/cream-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[ladyfinger](../ingredients/ladyfinger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[coffee extract](../ingredients/coffee-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

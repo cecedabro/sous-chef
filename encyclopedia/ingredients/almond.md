@@ -21,15 +21,15 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cashew](../ingredients/cashew.md)**: 7 of our 57 recipes with almond have it, 21.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[date](../ingredients/date.md)**: 5 of our 57 recipes with almond have it, 19.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[pistachio](../ingredients/pistachio.md)**: 7 of our 57 recipes with almond have it, 27.4 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 12 of our 57 recipes with almond have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cashew](../ingredients/cashew.md)**: 7 of our 57 recipes with almond have it, 20.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[date](../ingredients/date.md)**: 5 of our 57 recipes with almond have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[pistachio](../ingredients/pistachio.md)**: 7 of our 57 recipes with almond have it, 27.5 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: 7 of our 57 recipes with almond have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[raisin](../ingredients/raisin.md)**: 10 of our 57 recipes with almond have it, 7.0 times as often as by chance
-- **[rosewater](../ingredients/rosewater.md)**: 3 of our 57 recipes with almond have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[ghee](../ingredients/ghee.md)**: 8 of our 57 recipes with almond have it, 9.2 times as often as by chance
+- **[rosewater](../ingredients/rosewater.md)**: 3 of our 57 recipes with almond have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[currant](../ingredients/currant.md)**: 5 of our 57 recipes with almond have it, 16.2 times as often as by chance
-- **[sultana](../ingredients/sultana.md)**: 3 of our 57 recipes with almond have it, 37.2 times as often as by chance
+- **[sultana](../ingredients/sultana.md)**: 3 of our 57 recipes with almond have it, 31.9 times as often as by chance
 - **[saffron](../ingredients/saffron.md)**: 3 of our 57 recipes with almond have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[milk](../ingredients/milk.md)**: 16 of our 57 recipes with almond have it, 2.5 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 13 of our 57 recipes with almond have it, 2.8 times as often as by chance
@@ -120,10 +120,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## Recipes (57)
 
 - [Almond Milk II](../../catalogue/recipes/a/almond-milk-ii.md)
-- [Almond Gambols](../../catalogue/recipes/a/almond-gambols.md)
 - [Candied Almonds (Brända mandlar)](../../catalogue/recipes/c/candied-almonds-branda-mandlar.md)
 - [Marsepein](../../catalogue/recipes/nl/marsepein.md)
 - [Almond-Cowitch Matcha Smoothie](../../catalogue/recipes/a/almond-cowitch-matcha-smoothie.md)
+- [Almond Gambols](../../catalogue/recipes/a/almond-gambols.md)
 - [Almond Milk I](../../catalogue/recipes/a/almond-milk-i.md)
 - [Nutty Brownie Bars](../../catalogue/recipes/n/nutty-brownie-bars.md)
 - [Sharbat bil Loz](../../catalogue/recipes/s/sharbat-bil-loz.md)

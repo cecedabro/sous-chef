@@ -28,7 +28,7 @@ decilitre: about 45.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 6 recipes with panko have it, 4.5 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 7 recipes with panko have it, 3.8 times as often as by chance
 - **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
@@ -66,10 +66,11 @@ Breadcrumbs (as-sold; the closest food in the table).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7500. A nutrient that is not listed is not known.
 
-## Recipes (6)
+## Recipes (7)
 
 - [Crispy Salmon](../../catalogue/recipes/c/crispy-salmon.md)
 - [Crispy Breaded Burgers](../../catalogue/recipes/c/crispy-breaded-burgers.md)
+- [Fresh Tomato Galette](../../catalogue/recipes/f/fresh-tomato-galette.md)
 - [Salmon Cakes](../../catalogue/recipes/s/salmon-cakes.md)
 - [Tonkatsu](../../catalogue/recipes/t/tonkatsu.md)
 - [Grilled Mesquite Meatloaf](../../catalogue/recipes/g/grilled-mesquite-meatloaf.md)

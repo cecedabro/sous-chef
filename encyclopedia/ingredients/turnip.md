@@ -17,11 +17,11 @@ piece: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 9 of our 15 recipes with turnip have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[carrot](../ingredients/carrot.md)**: 10 of our 15 recipes with turnip have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[leek](../ingredients/leek.md)**: 4 of our 15 recipes with turnip have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[white cabbage](../ingredients/white-cabbage.md)**: 3 of our 15 recipes with turnip have it, 53.0 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 6 of our 15 recipes with turnip have it, 5.9 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 15 recipes with turnip have it, 8.6 times as often as by chance
+- **[white cabbage](../ingredients/white-cabbage.md)**: 3 of our 15 recipes with turnip have it, 53.1 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 6 of our 15 recipes with turnip have it, 5.8 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 15 recipes with turnip have it, 8.4 times as often as by chance
 - **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[celeriac](../ingredients/celeriac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

@@ -29,16 +29,16 @@ tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[ketchup](../ingredients/ketchup.md)**: 9 of our 55 recipes with mustard have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[vinegar](../ingredients/vinegar.md)**: 11 of our 55 recipes with mustard have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 13 of our 55 recipes with mustard have it, 11.3 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 5 of our 55 recipes with mustard have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 5 of our 55 recipes with mustard have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[lettuce](../ingredients/lettuce.md)**: 5 of our 55 recipes with mustard have it, 9.9 times as often as by chance
-- **[bread](../ingredients/bread.md)**: 5 of our 55 recipes with mustard have it, 8.2 times as often as by chance
-- **[mixed herbs](../ingredients/mixed-herbs.md)**: 4 of our 55 recipes with mustard have it, 9.3 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 4 of our 55 recipes with mustard have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
+- **[ketchup](../ingredients/ketchup.md)**: 9 of our 57 recipes with mustard have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[vinegar](../ingredients/vinegar.md)**: 11 of our 57 recipes with mustard have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 14 of our 57 recipes with mustard have it, 11.6 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 5 of our 57 recipes with mustard have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 6 of our 57 recipes with mustard have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[pickle](../ingredients/pickle.md)**: 3 of our 57 recipes with mustard have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[lettuce](../ingredients/lettuce.md)**: 5 of our 57 recipes with mustard have it, 9.6 times as often as by chance
+- **[bread](../ingredients/bread.md)**: 5 of our 57 recipes with mustard have it, 7.0 times as often as by chance
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 4 of our 57 recipes with mustard have it, 8.1 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 4 of our 57 recipes with mustard have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[relish](../ingredients/relish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[bread roll](../ingredients/bread-roll.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[hot dog](../ingredients/hot-dog.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
@@ -108,16 +108,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/mustard](https://www.britannica.com/topic/mustard)
 
-## Recipes (55)
+## Recipes (57)
 
 - [Christmas Ham](../../catalogue/recipes/c/christmas-ham.md)
+- [Cuban Sandwich II](../../catalogue/recipes/c/cuban-sandwich-ii.md)
 - [Aardappelsalade](../../catalogue/recipes/nl/aardappelsalade.md)
 - [Hotdog](../../catalogue/recipes/nl/hotdog.md)
 - [Brown Sauce (Hartshorne)](../../catalogue/recipes/b/brown-sauce-hartshorne.md)
 - [Eiersalade](../../catalogue/recipes/nl/eiersalade.md)
 - [Groninger mosterdsoep](../../catalogue/recipes/nl/groninger-mosterdsoep.md)
 - [Patatas bravas](../../catalogue/recipes/nl/patatas-bravas.md)
-- [Vinaigrette](../../catalogue/recipes/nl/vinaigrette.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

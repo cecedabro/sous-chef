@@ -29,18 +29,18 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 229 of our 476 recipes with milk have it, 2.5 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 217 of our 476 recipes with milk have it, 2.4 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 92 of our 476 recipes with milk have it, 3.6 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 82 of our 476 recipes with milk have it, 2.7 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 34 of our 476 recipes with milk have it, 2.9 times as often as by chance
-- **[yeast](../ingredients/yeast.md)**: 22 of our 476 recipes with milk have it, 3.8 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 33 of our 476 recipes with milk have it, 1.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[shortening](../ingredients/shortening.md)**: 22 of our 476 recipes with milk have it, 3.2 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 69 of our 476 recipes with milk have it, 1.8 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 21 of our 476 recipes with milk have it, 2.9 times as often as by chance
-- **[whipped topping](../ingredients/whipped-topping.md)**: 4 of our 476 recipes with milk have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[baking soda](../ingredients/baking-soda.md)**: 33 of our 476 recipes with milk have it, 2.2 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 232 of our 478 recipes with milk have it, 2.5 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 218 of our 478 recipes with milk have it, 2.4 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 92 of our 478 recipes with milk have it, 3.6 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 83 of our 478 recipes with milk have it, 2.7 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 23 of our 478 recipes with milk have it, 3.7 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 35 of our 478 recipes with milk have it, 2.8 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 33 of our 478 recipes with milk have it, 1.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[shortening](../ingredients/shortening.md)**: 22 of our 478 recipes with milk have it, 3.2 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 69 of our 478 recipes with milk have it, 1.8 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 34 of our 478 recipes with milk have it, 2.3 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 22 of our 478 recipes with milk have it, 2.8 times as often as by chance
+- **[whipped topping](../ingredients/whipped-topping.md)**: 4 of our 478 recipes with milk have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[waffle](../ingredients/waffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[wafer](../ingredients/wafer.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[shortbread](../ingredients/shortbread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -50,6 +50,7 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[half and half](../ingredients/half-and-half.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[cherry pie filling](../ingredients/cherry-pie-filling.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## Choosing and keeping
@@ -106,16 +107,16 @@ That table has no number for these, so they come from another one: Folate (vitam
 
 [Britannica topic/milk](https://www.britannica.com/topic/milk)
 
-## Recipes (476)
+## Recipes (478)
 
 - [Café au Lait](../../catalogue/recipes/c/cafe-au-lait.md)
 - [Cookies and Milk](../../catalogue/recipes/c/cookies-and-milk.md)
-- [Dud Patti (Milk Tea)](../../catalogue/recipes/d/dud-patti-milk-tea.md)
 - [Plain Kefir](../../catalogue/recipes/p/plain-kefir.md)
-- [Traditional British Brewed Tea](../../catalogue/recipes/t/traditional-british-brewed-tea.md)
+- [Dud Patti (Milk Tea)](../../catalogue/recipes/d/dud-patti-milk-tea.md)
 - [Egg Wash](../../catalogue/recipes/e/egg-wash.md)
 - [Figgie 'obbin (Cornish Raisin Pastry)](../../catalogue/recipes/f/figgie-obbin-cornish-raisin-pastry.md)
 - [Nigerian Coco Pops](../../catalogue/recipes/n/nigerian-coco-pops.md)
+- [No-Bake Chocolate Chip Cookie Pie](../../catalogue/recipes/n/no-bake-chocolate-chip-cookie-pie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -30,7 +30,7 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[bay leaf](../ingredients/bay-leaf.md)**: 17 of our 58 recipes with red wine have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 17 of our 58 recipes with red wine have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[tomato paste](../ingredients/tomato-paste.md)**: 15 of our 58 recipes with red wine have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[thyme](../ingredients/thyme.md)**: 14 of our 58 recipes with red wine have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[olive oil](../ingredients/olive-oil.md)**: 33 of our 58 recipes with red wine have it, 3.8 times as often as by chance
@@ -39,13 +39,13 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[carrot](../ingredients/carrot.md)**: 13 of our 58 recipes with red wine have it, 3.7 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 8 of our 58 recipes with red wine have it, 4.8 times as often as by chance
 - **[orange](../ingredients/orange.md)**: 5 of our 58 recipes with red wine have it, 8.5 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 7 of our 58 recipes with red wine have it, 4.7 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 7 of our 58 recipes with red wine have it, 4.6 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 6 of our 58 recipes with red wine have it, 5.3 times as often as by chance
 - **[sirloin](../ingredients/sirloin.md)**: 3 of our 58 recipes with red wine have it, 12.9 times as often as by chance
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[demi-glace](../ingredients/demi-glace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[lamb shank](../ingredients/lamb-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[beef short ribs](../ingredients/beef-short-ribs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[beef short ribs](../ingredients/beef-short-ribs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[beef cheek](../ingredients/beef-cheek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
@@ -113,10 +113,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 - [Stoofperen](../../catalogue/recipes/nl/stoofperen.md)
 - [Sangria](../../catalogue/recipes/nl/sangria.md)
-- [Wine Glazed Pork Chops](../../catalogue/recipes/w/wine-glazed-pork-chops.md)
-- [Hartshorne Sweet Sauce](../../catalogue/recipes/h/hartshorne-sweet-sauce.md)
 - [Bisschopswijn](../../catalogue/recipes/nl/bisschopswijn.md)
+- [Wine Glazed Pork Chops](../../catalogue/recipes/w/wine-glazed-pork-chops.md)
 - [Wine-Roasted Pork Roast](../../catalogue/recipes/w/wine-roasted-pork-roast.md)
+- [Hartshorne Sweet Sauce](../../catalogue/recipes/h/hartshorne-sweet-sauce.md)
 - [Pan-Seared Duck Breast with Cabernet Reduction](../../catalogue/recipes/p/pan-seared-duck-breast-with-cabernet-reduction.md)
 - [Pork Marinade](../../catalogue/recipes/p/pork-marinade.md)
 

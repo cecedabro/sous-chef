@@ -25,30 +25,30 @@ piece: about 325 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[tomato](../ingredients/tomato.md)**: 32 of our 67 recipes with cucumber have it, 5.5 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 32 of our 67 recipes with cucumber have it, 5.4 times as often as by chance
 - **[mint](../ingredients/mint.md)**: 10 of our 67 recipes with cucumber have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[dill](../ingredients/dill.md)**: 7 of our 67 recipes with cucumber have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 67 recipes with cucumber have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[lettuce](../ingredients/lettuce.md)**: 8 of our 67 recipes with cucumber have it, 13.0 times as often as by chance
-- **[dill](../ingredients/dill.md)**: 6 of our 67 recipes with cucumber have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[spring onion](../ingredients/spring-onion.md)**: 13 of our 67 recipes with cucumber have it, 5.6 times as often as by chance
 - **[pickle](../ingredients/pickle.md)**: 5 of our 67 recipes with cucumber have it, 12.7 times as often as by chance
-- **[romaine lettuce](../ingredients/romaine-lettuce.md)**: 3 of our 67 recipes with cucumber have it, 31.6 times as often as by chance
-- **[feta](../ingredients/feta.md)**: 3 of our 67 recipes with cucumber have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 67 recipes with cucumber have it, 10.9 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 8 of our 67 recipes with cucumber have it, 5.4 times as often as by chance
+- **[romaine lettuce](../ingredients/romaine-lettuce.md)**: 3 of our 67 recipes with cucumber have it, 31.7 times as often as by chance
+- **[feta](../ingredients/feta.md)**: 3 of our 67 recipes with cucumber have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[lemon juice](../ingredients/lemon-juice.md)**: 15 of our 67 recipes with cucumber have it, 3.0 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 6 of our 67 recipes with cucumber have it, 7.4 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 8 of our 67 recipes with cucumber have it, 5.3 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 6 of our 67 recipes with cucumber have it, 7.5 times as often as by chance
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[whole wheat bread](../ingredients/whole-wheat-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[radish](../ingredients/radish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[hummus](../ingredients/hummus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[sushi vinegar](../ingredients/sushi-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
+- **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[rice paper](../ingredients/rice-paper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[pickled ginger](../ingredients/pickled-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[tzatziki](../ingredients/tzatziki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[butterhead lettuce](../ingredients/butterhead-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[kalamata olive](../ingredients/kalamata-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[jicama](../ingredients/jicama.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## In threes
 

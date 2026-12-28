@@ -23,7 +23,9 @@ piece: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 3 of our 6 recipes with mussel have it, 8.2 times as often as by chance
+- **[scallop](../ingredients/scallop.md)**: 3 of our 7 recipes with mussel have it, 202.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 7 recipes with mussel have it, 9.7 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 7 recipes with mussel have it, 7.0 times as often as by chance
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
@@ -34,7 +36,7 @@ piece: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 - **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
+- **[bread](../ingredients/bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[monkfish](../ingredients/monkfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 
 ## Choosing and keeping
@@ -87,13 +89,14 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/mussel](https://www.britannica.com/animal/mussel)
 
-## Recipes (6)
+## Recipes (7)
 
 - [Gebakken mosselen](../../catalogue/recipes/nl/gebakken-mosselen.md)
 - [Mussels with Potatoes](../../catalogue/recipes/m/mussels-with-potatoes.md)
 - [Zeeuwse mosselen](../../catalogue/recipes/nl/zeeuwse-mosselen.md)
 - [Mosselen au gratin](../../catalogue/recipes/nl/mosselen-au-gratin.md)
 - [Fish Pie](../../catalogue/recipes/f/fish-pie.md)
+- [Paella Roja](../../catalogue/recipes/p/paella-roja.md)
 - [Cioppino (Italian Seafood Stew)](../../catalogue/recipes/c/cioppino-italian-seafood-stew.md)
 
 ---

@@ -28,7 +28,8 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[graham cracker](../ingredients/graham-cracker.md)**: 3 of our 17 recipes with marshmallow have it, 106.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[graham cracker](../ingredients/graham-cracker.md)**: 3 of our 17 recipes with marshmallow have it, 107.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[chocolate](../ingredients/chocolate.md)**: 3 of our 17 recipes with marshmallow have it, 21.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 17 recipes with marshmallow have it, 6.5 times as often as by chance
 - **[puffed rice](../ingredients/puffed-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[liquorice root](../ingredients/liquorice-root.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
@@ -38,10 +39,10 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[popcorn](../ingredients/popcorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[peanut](../ingredients/peanut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[chocolate sprinkles](../ingredients/chocolate-sprinkles.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[almond](../ingredients/almond.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[food coloring](../ingredients/food-coloring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[pineapple](../ingredients/pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 
 ## Choosing and keeping
 
@@ -95,9 +96,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## Recipes (17)
 
 - [Marshmallow Rice Squares I](../../catalogue/recipes/m/marshmallow-rice-squares-i.md)
-- [Campfire S'mores](../../catalogue/recipes/c/campfire-s-mores.md)
 - [S'mores](../../catalogue/recipes/s/s-mores.md)
 - [Campfire Banana Boat](../../catalogue/recipes/c/campfire-banana-boat.md)
+- [Campfire S'mores](../../catalogue/recipes/c/campfire-s-mores.md)
 - [Marshmallow Rice Squares II](../../catalogue/recipes/m/marshmallow-rice-squares-ii.md)
 - [Rocky Road Confectionery II](../../catalogue/recipes/r/rocky-road-confectionery-ii.md)
 - [Hot Chocolate with Cayenne](../../catalogue/recipes/h/hot-chocolate-with-cayenne.md)

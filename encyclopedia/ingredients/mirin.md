@@ -17,12 +17,13 @@ Essential condiment used in Japanese cuisine. [Wikipedia](https://en.wikipedia.o
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 8 of our 11 recipes with mirin have it, 23.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[sake](../ingredients/sake.md)**: 3 of our 11 recipes with mirin have it, 144.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 11 recipes with mirin have it, 44.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[ginger](../ingredients/ginger.md)**: 4 of our 11 recipes with mirin have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 11 recipes with mirin have it, 10.6 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 11 recipes with mirin have it, 11.3 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 8 of our 11 recipes with mirin have it, 23.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[sake](../ingredients/sake.md)**: 3 of our 11 recipes with mirin have it, 128.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 11 recipes with mirin have it, 42.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[ginger](../ingredients/ginger.md)**: 5 of our 11 recipes with mirin have it, 10.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 11 recipes with mirin have it, 10.5 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 3 of our 11 recipes with mirin have it, 12.9 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 11 recipes with mirin have it, 11.4 times as often as by chance
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
 - **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
@@ -59,9 +60,9 @@ Not known: no clear match in our nutrition tables.
 - [Honey Teriyaki Spareribs](../../catalogue/recipes/h/honey-teriyaki-spareribs.md)
 - [Meat and Potatoes in Broth (Niku Jaga)](../../catalogue/recipes/m/meat-and-potatoes-in-broth-niku-jaga.md)
 - [Seaweed Salad](../../catalogue/recipes/s/seaweed-salad.md)
-- [Bulgogi](../../catalogue/recipes/b/bulgogi.md)
 - [California Roll](../../catalogue/recipes/nl/california-roll.md)
 - [Agedashi Tofu](../../catalogue/recipes/a/agedashi-tofu.md)
+- [Bulgogi](../../catalogue/recipes/b/bulgogi.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

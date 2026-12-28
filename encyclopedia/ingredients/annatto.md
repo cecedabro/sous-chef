@@ -8,7 +8,7 @@ Orange-red condiment and food coloring derived from the seeds of the achiote tre
 
 ## Goes with
 
-- **[cumin](../ingredients/cumin.md)**: 3 of our 5 recipes with annatto have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cumin](../ingredients/cumin.md)**: 3 of our 5 recipes with annatto have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[banana leaf](../ingredients/banana-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[plantain](../ingredients/plantain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

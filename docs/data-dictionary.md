@@ -66,13 +66,13 @@ No row here means UNKNOWN, not safe. Only ingredient.status = 'checked' makes "n
 
 More than one row for a line means "or": butter OR margarine.
 
-38,009 rows. Columns: `recipe_id`, `pos`, `ingredient_id`.
+38,011 rows. Columns: `recipe_id`, `pos`, `ingredient_id`.
 
 ## pairing
 
 What goes together, with the evidence kept apart per source.
 
-38,003 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`, `record`.
+38,699 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`, `record`.
 
 ## recipe_method
 
@@ -102,13 +102,13 @@ The pans, trays and dishes of a size or kind that not every dish needs, see engi
 
 What is in one serving, counted before cooking by engine/portion.py. One row for every recipe; `why` says why there are no numbers, NULL = there are.
 
-4,267 rows. Columns: `recipe_id`, `servings`, `why`, `lines`, `left_out`.
+4,267 rows. Columns: `recipe_id`, `servings`, `pieces`, `piece`, `why`, `lines`, `left_out`.
 
 ## recipe_nutrition
 
 The numbers of the recipes that have them.
 
-41,040 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
+114,804 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
 
 ## taste_food
 
@@ -200,11 +200,11 @@ Vegan or vegetarian, by the source. No row = unknown.
 
 Spice mixtures, marinades and flavour bases. A share only when the source gives amounts we can compare; otherwise the source only names the ingredient.
 
-143 rows. Columns: `id`, `title`, `kind`, `file`, `source_id`.
+144 rows. Columns: `id`, `title`, `kind`, `file`, `source_id`.
 
 ## mix_ingredient
 
-1,098 rows. Columns: `mix_id`, `ingredient_id`, `share`.
+1,103 rows. Columns: `mix_id`, `ingredient_id`, `share`.
 
 ## footprint_food
 

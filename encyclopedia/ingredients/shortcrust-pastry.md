@@ -20,18 +20,31 @@ Base used for a tart, quiche or pie. [Wikipedia](https://en.wikipedia.org/wiki/S
 
 ## Goes with
 
-- **[nutmeg](../ingredients/nutmeg.md)**: 7 of our 14 recipes with shortcrust pastry have it, 12.3 times as often as by chance
-- **[cider](../ingredients/cider.md)**: 3 of our 14 recipes with shortcrust pastry have it, 129.8 times as often as by chance
-- **[wine](../ingredients/wine.md)**: 3 of our 14 recipes with shortcrust pastry have it, 100.9 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 3 of our 14 recipes with shortcrust pastry have it, 41.3 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 14 recipes with shortcrust pastry have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[apple](../ingredients/apple.md)**: 3 of our 14 recipes with shortcrust pastry have it, 11.5 times as often as by chance
-- **[single cream](../ingredients/single-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[nutmeg](../ingredients/nutmeg.md)**: 9 of our 20 recipes with shortcrust pastry have it, 11.0 times as often as by chance
+- **[pecan](../ingredients/pecan.md)**: 3 of our 20 recipes with shortcrust pastry have it, 23.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cider](../ingredients/cider.md)**: 3 of our 20 recipes with shortcrust pastry have it, 91.0 times as often as by chance
+- **[wine](../ingredients/wine.md)**: 3 of our 20 recipes with shortcrust pastry have it, 70.8 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 8 of our 20 recipes with shortcrust pastry have it, 4.9 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 3 of our 20 recipes with shortcrust pastry have it, 29.0 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 11 of our 20 recipes with shortcrust pastry have it, 2.8 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 20 recipes with shortcrust pastry have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[apple](../ingredients/apple.md)**: 3 of our 20 recipes with shortcrust pastry have it, 8.1 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 6 of our 20 recipes with shortcrust pastry have it, 1.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[corn syrup](../ingredients/corn-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
+- **[single cream](../ingredients/single-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[demerara sugar](../ingredients/demerara-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[cooking spray](../ingredients/cooking-spray.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[mixed vegetables](../ingredients/mixed-vegetables.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[meringue](../ingredients/meringue.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 3 of our own recipes
+- **[sweet potato](../ingredients/sweet-potato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[tapioca pearls](../ingredients/tapioca-pearls.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[pumpkin](../ingredients/pumpkin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
+
+## Cuisines that use it most
+
+- [american](../cuisines/american.md): in 6 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -67,16 +80,16 @@ Pastry, shortcrust, retail, uncooked (raw; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-851. A nutrient that is not listed is not known.
 
-## Recipes (14)
+## Recipes (20)
 
 - [Christmas Mince Pies (Meat-Free)](../../catalogue/recipes/c/christmas-mince-pies-meat-free.md)
 - [Chicken Pot Pie I](../../catalogue/recipes/c/chicken-pot-pie-i.md)
+- [Picante Peach Cobbler](../../catalogue/recipes/p/picante-peach-cobbler.md)
 - [Bacon and Egg Pie](../../catalogue/recipes/b/bacon-and-egg-pie.md)
 - [Sugar Pie](../../catalogue/recipes/s/sugar-pie.md)
+- [Layered Pecan Pie](../../catalogue/recipes/l/layered-pecan-pie.md)
 - [Mince Pie with Meat I](../../catalogue/recipes/m/mince-pie-with-meat-i.md)
 - [Shoofly Pie](../../catalogue/recipes/s/shoofly-pie.md)
-- [Simple Tarragon Quiche](../../catalogue/recipes/s/simple-tarragon-quiche.md)
-- [Chocolate Pecan Pie](../../catalogue/recipes/c/chocolate-pecan-pie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

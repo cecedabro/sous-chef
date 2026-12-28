@@ -14,11 +14,11 @@
 
 ## Goes with
 
-- **[red wine](../ingredients/red-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[red wine](../ingredients/red-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[stout](../ingredients/stout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[thyme](../ingredients/thyme.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[thyme](../ingredients/thyme.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Nutrition per 100 g
@@ -57,9 +57,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (1)
+## Recipes (2)
 
 - [Beef Stock](../../catalogue/recipes/b/beef-stock.md)
+- [Braised Beef Short Ribs](../../catalogue/recipes/b/braised-beef-short-ribs.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

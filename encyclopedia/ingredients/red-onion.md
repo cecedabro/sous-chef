@@ -19,7 +19,7 @@ piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 - **[olive oil](../ingredients/olive-oil.md)**: 26 of our 63 recipes with red onion have it, 2.8 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 17 of our 63 recipes with red onion have it, 3.1 times as often as by chance
-- **[mango](../ingredients/mango.md)**: 4 of our 63 recipes with red onion have it, 15.8 times as often as by chance
+- **[mango](../ingredients/mango.md)**: 4 of our 63 recipes with red onion have it, 15.0 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 12 of our 63 recipes with red onion have it, 3.4 times as often as by chance
 - **[avocado](../ingredients/avocado.md)**: 4 of our 63 recipes with red onion have it, 11.7 times as often as by chance
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: 7 of our 63 recipes with red onion have it, 5.2 times as often as by chance
@@ -37,8 +37,8 @@ piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 - [coriander seed](../ingredients/coriander-seed.md) + [red onion](../ingredients/red-onion.md) + [tomato](../ingredients/tomato.md): 6 recipes
 - [cilantro](../ingredients/cilantro.md) + [red onion](../ingredients/red-onion.md) + [tomato](../ingredients/tomato.md): 5 recipes
 - [cucumber](../ingredients/cucumber.md) + [red onion](../ingredients/red-onion.md) + [tomato](../ingredients/tomato.md): 5 recipes
+- [lemon juice](../ingredients/lemon-juice.md) + [red onion](../ingredients/red-onion.md) + [tomato](../ingredients/tomato.md): 5 recipes
 - [parsley](../ingredients/parsley.md) + [red onion](../ingredients/red-onion.md) + [tomato](../ingredients/tomato.md): 5 recipes
-- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [red onion](../ingredients/red-onion.md): 4 recipes
 
 ## In spice mixes and flavour bases
 
@@ -93,10 +93,10 @@ That table has no number for these, so they come from another one: Vitamin D: On
 - [Stevige kippensoep](../../catalogue/recipes/nl/stevige-kippensoep.md)
 - [Wine-Roasted Pork Roast](../../catalogue/recipes/w/wine-roasted-pork-roast.md)
 - [Southwestern Scramble](../../catalogue/recipes/s/southwestern-scramble.md)
-- [Acevichada Sauce](../../catalogue/recipes/a/acevichada-sauce.md)
 - [Guacamole (Chile-Free)](../../catalogue/recipes/g/guacamole-chile-free.md)
 - [Guacamole III](../../catalogue/recipes/g/guacamole-iii.md)
 - [Mango Avocado Salsa](../../catalogue/recipes/m/mango-avocado-salsa.md)
+- [Nigerian Turmeric Rice](../../catalogue/recipes/n/nigerian-turmeric-rice.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

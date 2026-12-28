@@ -21,12 +21,12 @@ tablespoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[ice cream](../ingredients/ice-cream.md)**: 4 of our 22 recipes with whipped cream have it, 51.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[chocolate syrup](../ingredients/chocolate-syrup.md)**: 3 of our 22 recipes with whipped cream have it, 72.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[strawberry](../ingredients/strawberry.md)**: 5 of our 22 recipes with whipped cream have it, 29.2 times as often as by chance
-- **[raspberry jam](../ingredients/raspberry-jam.md)**: 3 of our 22 recipes with whipped cream have it, 72.3 times as often as by chance
-- **[hazelnut](../ingredients/hazelnut.md)**: 3 of our 22 recipes with whipped cream have it, 48.2 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 4 of our 22 recipes with whipped cream have it, 11.9 times as often as by chance
+- **[ice cream](../ingredients/ice-cream.md)**: 4 of our 22 recipes with whipped cream have it, 51.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[chocolate syrup](../ingredients/chocolate-syrup.md)**: 3 of our 22 recipes with whipped cream have it, 72.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[strawberry](../ingredients/strawberry.md)**: 5 of our 22 recipes with whipped cream have it, 28.4 times as often as by chance
+- **[raspberry jam](../ingredients/raspberry-jam.md)**: 3 of our 22 recipes with whipped cream have it, 72.4 times as often as by chance
+- **[hazelnut](../ingredients/hazelnut.md)**: 3 of our 22 recipes with whipped cream have it, 44.5 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 4 of our 22 recipes with whipped cream have it, 11.2 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 22 recipes with whipped cream have it, 5.9 times as often as by chance
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[coffee](../ingredients/coffee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -93,10 +93,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Banana Split II](../../catalogue/recipes/b/banana-split-ii.md)
 - [Ultimate Kahlua Brownies](../../catalogue/recipes/u/ultimate-kahlua-brownies.md)
 - [Cannoli](../../catalogue/recipes/c/cannoli.md)
-- [Soft Boiled Meringues](../../catalogue/recipes/s/soft-boiled-meringues.md)
 - [Strawberry Milkshake](../../catalogue/recipes/s/strawberry-milkshake.md)
 - [Strawberry Pie](../../catalogue/recipes/s/strawberry-pie.md)
 - [Ambrosia Fruit Salad](../../catalogue/recipes/a/ambrosia-fruit-salad.md)
+- [Chocolate Pear Bake](../../catalogue/recipes/c/chocolate-pear-bake.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

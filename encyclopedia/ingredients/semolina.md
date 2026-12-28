@@ -21,7 +21,7 @@ decilitre: about 70.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[yeast](../ingredients/yeast.md)**: 3 of our 26 recipes with semolina have it, 9.4 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 3 of our 27 recipes with semolina have it, 8.6 times as often as by chance
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[ghee](../ingredients/ghee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
@@ -82,7 +82,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/semolina](https://www.britannica.com/topic/semolina)
 
-## Recipes (26)
+## Recipes (27)
 
 - [Semo (Nigerian Cooked Semolina)](../../catalogue/recipes/s/semo-nigerian-cooked-semolina.md)
 - [Ghee III](../../catalogue/recipes/g/ghee-iii.md)

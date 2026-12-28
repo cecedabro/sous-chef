@@ -17,15 +17,16 @@ decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[coconut](../ingredients/coconut.md)**: 5 of our 23 recipes with rice flour have it, 26.3 times as often as by chance
-- **[coconut cream](../ingredients/coconut-cream.md)**: 3 of our 23 recipes with rice flour have it, 69.1 times as often as by chance
-- **[jaggery](../ingredients/jaggery.md)**: 3 of our 23 recipes with rice flour have it, 55.3 times as often as by chance
-- **[coconut milk](../ingredients/coconut-milk.md)**: 5 of our 23 recipes with rice flour have it, 15.6 times as often as by chance
-- **[ghee](../ingredients/ghee.md)**: 4 of our 23 recipes with rice flour have it, 11.3 times as often as by chance
-- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: 3 of our 23 recipes with rice flour have it, 16.8 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 10 of our 23 recipes with rice flour have it, 2.4 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 23 recipes with rice flour have it, 7.2 times as often as by chance
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 23 recipes with rice flour have it, 6.7 times as often as by chance
+- **[chickpea flour](../ingredients/chickpea-flour.md)**: 3 of our 24 recipes with rice flour have it, 21.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[coconut](../ingredients/coconut.md)**: 5 of our 24 recipes with rice flour have it, 23.9 times as often as by chance
+- **[coconut cream](../ingredients/coconut-cream.md)**: 3 of our 24 recipes with rice flour have it, 66.4 times as often as by chance
+- **[jaggery](../ingredients/jaggery.md)**: 3 of our 24 recipes with rice flour have it, 53.1 times as often as by chance
+- **[coconut milk](../ingredients/coconut-milk.md)**: 5 of our 24 recipes with rice flour have it, 14.7 times as often as by chance
+- **[ghee](../ingredients/ghee.md)**: 4 of our 24 recipes with rice flour have it, 10.9 times as often as by chance
+- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: 3 of our 24 recipes with rice flour have it, 16.1 times as often as by chance
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 4 of our 24 recipes with rice flour have it, 8.5 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 24 recipes with rice flour have it, 2.5 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 24 recipes with rice flour have it, 6.9 times as often as by chance
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.64); not in our own recipes
 - **[tapioca starch](../ingredients/tapioca-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 1 of our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
@@ -36,12 +37,12 @@ decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[potato flour](../ingredients/potato-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[ascorbic acid](../ingredients/ascorbic-acid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[soy flour](../ingredients/soy-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[chickpea flour](../ingredients/chickpea-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[psyllium husk](../ingredients/psyllium-husk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[sparkling water](../ingredients/sparkling-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 9 of 186 recipes
+- [indian](../cuisines/indian.md): in 10 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -84,7 +85,7 @@ That table has no number for these, so they come from another one: Magnesium: Ri
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (23)
+## Recipes (24)
 
 - [Sylheti Handesh](../../catalogue/recipes/s/sylheti-handesh.md)
 - [Jhilinga (Nepalese Rice Fritters)](../../catalogue/recipes/j/jhilinga-nepalese-rice-fritters.md)

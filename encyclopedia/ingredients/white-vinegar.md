@@ -23,7 +23,7 @@ decilitre: about 100.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 ## Goes with
 
 - **[cucumber](../ingredients/cucumber.md)**: 5 of our 33 recipes with white vinegar have it, 9.6 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 4 of our 33 recipes with white vinegar have it, 8.6 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 4 of our 33 recipes with white vinegar have it, 8.3 times as often as by chance
 - **[pickling spice](../ingredients/pickling-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

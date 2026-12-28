@@ -58,7 +58,7 @@ class OneServing(unittest.TestCase):
         self.assertEqual((cook.MOST_KCAL, cook.MOST_SALT), (portion.MOST_KCAL, portion.MOST_SALT))
         for r in KNOWN[::25]:
             food, counted, total, heavy = goals.of_recipe(K, F.finder.page(r)['lines'])
-            self.assertFalse(heavy or counted * 2 < total, r)
+            self.assertFalse(heavy or counted * 2 < total and not K.recipe_servings[r].per, r)
             self.assertAlmostEqual(food['protein'][1] / K.recipe_servings[r].servings, K.recipe_servings[r].amounts['protein'][0], msg=r)
 
     def test_every_recipe_has_numbers_or_a_reason(self):

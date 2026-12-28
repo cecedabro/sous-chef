@@ -12,10 +12,11 @@ Edible oil delivered as an aerosol. [Wikipedia](https://en.wikipedia.org/wiki/Co
 
 ## Goes with
 
-- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 16 recipes with cooking spray have it, 13.9 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 16 recipes with cooking spray have it, 8.3 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 16 recipes with cooking spray have it, 7.2 times as often as by chance
+- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 16 recipes with cooking spray have it, 14.0 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 16 recipes with cooking spray have it, 8.2 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 16 recipes with cooking spray have it, 7.1 times as often as by chance
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[chicken stock](../ingredients/chicken-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -79,9 +80,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - [Monkey Bread II](../../catalogue/recipes/m/monkey-bread-ii.md)
 - [Brown Rice Casserole](../../catalogue/recipes/b/brown-rice-casserole.md)
 - [One-Hour Thanksgiving Dinner](../../catalogue/recipes/o/one-hour-thanksgiving-dinner.md)
-- [Cheese-Stuffed Crust Pizza](../../catalogue/recipes/c/cheese-stuffed-crust-pizza.md)
 - [Pizza-Flavored Omelet](../../catalogue/recipes/p/pizza-flavored-omelet.md)
 - [Quick Baked Beef-Pasta Dish](../../catalogue/recipes/q/quick-baked-beef-pasta-dish.md)
+- [Cheese-Stuffed Crust Pizza](../../catalogue/recipes/c/cheese-stuffed-crust-pizza.md)
 - [Gingerbread Pancakes II](../../catalogue/recipes/g/gingerbread-pancakes-ii.md)
 - [Peas Supreme](../../catalogue/recipes/p/peas-supreme.md)
 

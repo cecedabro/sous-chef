@@ -17,7 +17,7 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 9 recipes with poppy seed have it, 15.9 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 9 recipes with poppy seed have it, 15.7 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 9 recipes with poppy seed have it, 3.7 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 9 recipes with poppy seed have it, 10.8 times as often as by chance
 - **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes

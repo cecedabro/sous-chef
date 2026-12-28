@@ -24,15 +24,15 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[ham](../ingredients/ham.md)**: 9 of our 95 recipes with cheese have it, 9.6 times as often as by chance
 - **[macaroni](../ingredients/macaroni.md)**: 5 of our 95 recipes with cheese have it, 17.2 times as often as by chance
 - **[mushroom](../ingredients/mushroom.md)**: 11 of our 95 recipes with cheese have it, 5.1 times as often as by chance
-- **[endive](../ingredients/endive.md)**: 4 of our 95 recipes with cheese have it, 17.8 times as often as by chance
+- **[endive](../ingredients/endive.md)**: 4 of our 95 recipes with cheese have it, 17.9 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 10 of our 95 recipes with cheese have it, 4.7 times as often as by chance
 - **[caraway](../ingredients/caraway.md)**: 5 of our 95 recipes with cheese have it, 9.7 times as often as by chance
-- **[guacamole](../ingredients/guacamole.md)**: 3 of our 95 recipes with cheese have it, 22.3 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 9 of our 95 recipes with cheese have it, 4.6 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 19 of our 95 recipes with cheese have it, 2.3 times as often as by chance
-- **[mixed herbs](../ingredients/mixed-herbs.md)**: 5 of our 95 recipes with cheese have it, 6.8 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 9 of our 95 recipes with cheese have it, 3.6 times as often as by chance
+- **[guacamole](../ingredients/guacamole.md)**: 3 of our 95 recipes with cheese have it, 22.4 times as often as by chance
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 6 of our 95 recipes with cheese have it, 7.2 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 6 of our 95 recipes with cheese have it, 6.9 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 20 of our 95 recipes with cheese have it, 2.4 times as often as by chance
 - **[brown bean](../ingredients/brown-bean.md)**: 3 of our 95 recipes with cheese have it, 13.4 times as often as by chance
-- **[pasta](../ingredients/pasta.md)**: 5 of our 95 recipes with cheese have it, 5.9 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 9 of our 95 recipes with cheese have it, 3.6 times as often as by chance
 
 ## Choosing and keeping
 
@@ -95,12 +95,12 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 - [Cheese and Crackers](../../catalogue/recipes/c/cheese-and-crackers.md)
 - [Fruity Cheese Dogs](../../catalogue/recipes/f/fruity-cheese-dogs.md)
-- [Gyuveche (Bulgarian Casserole) II](../../catalogue/recipes/g/gyuveche-bulgarian-casserole-ii.md)
 - [Nigerian Cheesy Sausage Masa](../../catalogue/recipes/n/nigerian-cheesy-sausage-masa.md)
 - [Nuked Nachos](../../catalogue/recipes/n/nuked-nachos.md)
-- [Cornmeal Pancakes (Arepa)](../../catalogue/recipes/c/cornmeal-pancakes-arepa.md)
 - [Crab and Corn Salad](../../catalogue/recipes/c/crab-and-corn-salad.md)
 - [Eton Mess Easter Sharing Eggs](../../catalogue/recipes/e/eton-mess-easter-sharing-eggs.md)
+- [Gyuveche (Bulgarian Casserole) II](../../catalogue/recipes/g/gyuveche-bulgarian-casserole-ii.md)
+- [Pastasalade](../../catalogue/recipes/nl/pastasalade.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -17,10 +17,10 @@ decilitre: about 103.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[mozzarella](../ingredients/mozzarella.md)**: 5 of our 13 recipes with marinara sauce have it, 28.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[mozzarella](../ingredients/mozzarella.md)**: 5 of our 13 recipes with marinara sauce have it, 28.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
 - **[parmesan](../ingredients/parmesan.md)**: 6 of our 13 recipes with marinara sauce have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[spaghetti](../ingredients/spaghetti.md)**: 4 of our 13 recipes with marinara sauce have it, 46.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 13 recipes with marinara sauce have it, 11.1 times as often as by chance
+- **[spaghetti](../ingredients/spaghetti.md)**: 4 of our 13 recipes with marinara sauce have it, 46.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 13 recipes with marinara sauce have it, 10.3 times as often as by chance
 - **[cannelloni](../ingredients/cannelloni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[shell pasta](../ingredients/shell-pasta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes

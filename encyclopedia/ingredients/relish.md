@@ -28,6 +28,7 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 - **[tuna](../ingredients/tuna.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pastrami](../ingredients/pastrami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[chili sauce](../ingredients/chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Cuisines that use it most
 

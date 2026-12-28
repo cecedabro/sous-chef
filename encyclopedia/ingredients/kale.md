@@ -25,7 +25,7 @@ decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 12 recipes with kale have it, 14.3 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 12 recipes with kale have it, 14.0 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 12 recipes with kale have it, 3.3 times as often as by chance
 - **[chickpea](../ingredients/chickpea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -93,8 +93,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 - [Stamppot boerenkool](../../catalogue/recipes/nl/stamppot-boerenkool.md)
 - [Kale and Garlic Pasta](../../catalogue/recipes/k/kale-and-garlic-pasta.md)
-- [Fribourg Omelet](../../catalogue/recipes/f/fribourg-omelet.md)
 - [Black-Eyed Peas and Kale](../../catalogue/recipes/b/black-eyed-peas-and-kale.md)
+- [Fribourg Omelet](../../catalogue/recipes/f/fribourg-omelet.md)
 - [Sese Plaintains (Cameroonian Plantain Stew)](../../catalogue/recipes/s/sese-plaintains-cameroonian-plantain-stew.md)
 - [Zuppa Toscana](../../catalogue/recipes/z/zuppa-toscana.md)
 - [Brown Rice with Other Starches and Vegetables (Pandora's Feast)](../../catalogue/recipes/b/brown-rice-with-other-starches-and-vegetables-pandora-s-feast.md)

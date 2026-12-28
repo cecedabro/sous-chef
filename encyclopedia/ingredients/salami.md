@@ -30,7 +30,7 @@ slice: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 7 recipes with salami have it, 22.7 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 7 recipes with salami have it, 22.5 times as often as by chance
 - **[coppa](../ingredients/coppa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.69); not in our own recipes
 - **[mortadella](../ingredients/mortadella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.65); in 1 of our own recipes
 - **[provolone](../ingredients/provolone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); in 1 of our own recipes
@@ -94,8 +94,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 ## Recipes (7)
 
-- [Cuban Sandwich II](../../catalogue/recipes/c/cuban-sandwich-ii.md)
 - [Pizza Salami](../../catalogue/recipes/nl/pizza-salami.md)
+- [Cuban Sandwich II](../../catalogue/recipes/c/cuban-sandwich-ii.md)
 - [Muffuletta Sandwich](../../catalogue/recipes/m/muffuletta-sandwich.md)
 - [Hongaarse cocktail](../../catalogue/recipes/nl/hongaarse-cocktail.md)
 - [Witte bonenschotel](../../catalogue/recipes/nl/witte-bonenschotel.md)

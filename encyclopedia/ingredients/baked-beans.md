@@ -15,7 +15,7 @@ Dish containing cooked beans in sauce, usually tomato-flavoured. [Wikipedia](htt
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[frankfurter](../ingredients/frankfurter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[mustard](../ingredients/mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[ground beef](../ingredients/ground-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 

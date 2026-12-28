@@ -15,6 +15,7 @@ from engine.allergens import compared
 from engine.answer import NO, UNKNOWN, YES, Answer
 from engine.cuisines import inside
 from engine.effort import LEVELS, duration, effort
+from engine.portion import breakdown
 from . import goals, kitchen
 from .find import Recent
 
@@ -111,6 +112,19 @@ class Serving:
     because: tuple
     servings: int | None
     parts: dict                                         # nutrient -> Part
+
+
+@dataclass(frozen=True)
+class Breakdown:
+    """Where one number of a dish comes from. The amounts of `gives` add up to `total`"""
+    name: str
+    unit: str
+    total: float | None                                 # None: of none of its foods
+    per: str                                            # 'serving', or 'dish': the whole dish, because the recipe does not say for how many people it is
+    servings: int | None
+    complete: bool                                      # False: the real total is this or more
+    gives: tuple                                        # engine.portion.Gives, the most first
+    without: tuple                                      # the foods without a number, by name
 
 
 @dataclass(frozen=True)
@@ -301,6 +315,20 @@ class Filters:
                             goal.note if goal else '', goals.too_much(n, c.amounts, goal.amount) if goal else '')
         out = len(c.left_out)
         return Serving(True, (f'counted before cooking, for {c.servings} {"person" if c.servings == 1 else "people"}', *([f'{out} of its {c.lines} lines {"is" if out == 1 else "are"} not in it: {"; ".join(c.left_out)}'] if out else ())), c.servings, parts)
+
+    def whole_dish(self, recipe):
+        """{nutrient: Part} of the whole dish, only for a recipe that does not say for how many people it is; else {}. No goal and no percent: a pan of soup is not somebody's day"""
+        return {n: Part(self.k.nutrients[n][0], amount, self.k.nutrients[n][2], amount is not None and not missing, missing, None, None, '', '') for n, (amount, missing) in self.k.recipe_servings[recipe].whole.items()}
+
+    def breakdown(self, recipe, nutrient):
+        """Which food gives how much of this number. -> Breakdown, or None when the dish has no numbers"""
+        c = self.k.recipe_servings[recipe]
+        if not c.per:
+            return None
+        total, missing = (c.amounts or c.whole)[nutrient]
+        name, _, unit, _ = self.k.nutrients[nutrient]
+        gives = breakdown(self.k, self.finder.page(recipe)['lines'], nutrient, c.servings) if total is not None else ()
+        return Breakdown(name, unit, total, c.per, c.servings, total is not None and not missing, gives, missing)
 
     # ---- all together
     def on(self, wish):

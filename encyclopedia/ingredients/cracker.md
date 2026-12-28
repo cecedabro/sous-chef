@@ -19,6 +19,7 @@
 
 ## Goes with
 
+- **[brie](../ingredients/brie.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[mixed vegetables](../ingredients/mixed-vegetables.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[cocktail sauce](../ingredients/cocktail-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

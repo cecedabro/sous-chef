@@ -26,20 +26,20 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 25 of our 56 recipes with pea have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[corn](../ingredients/corn.md)**: 9 of our 56 recipes with pea have it, 12.9 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 25 of our 56 recipes with pea have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[corn](../ingredients/corn.md)**: 9 of our 56 recipes with pea have it, 12.6 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 11 of our 56 recipes with pea have it, 5.6 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 14 of our 56 recipes with pea have it, 3.7 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 9 of our 56 recipes with pea have it, 5.0 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 15 of our 56 recipes with pea have it, 3.9 times as often as by chance
 - **[chile powder](../ingredients/chile-powder.md)**: 5 of our 56 recipes with pea have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[tuna](../ingredients/tuna.md)**: 3 of our 56 recipes with pea have it, 22.7 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 8 of our 56 recipes with pea have it, 4.3 times as often as by chance
-- **[pasta](../ingredients/pasta.md)**: 4 of our 56 recipes with pea have it, 8.0 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 9 of our 56 recipes with pea have it, 4.9 times as often as by chance
+- **[tuna](../ingredients/tuna.md)**: 3 of our 56 recipes with pea have it, 22.8 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 8 of our 56 recipes with pea have it, 4.2 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 5 of our 56 recipes with pea have it, 6.1 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 4 of our 56 recipes with pea have it, 7.8 times as often as by chance
 - **[pickle](../ingredients/pickle.md)**: 3 of our 56 recipes with pea have it, 9.1 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 4 of our 56 recipes with pea have it, 5.8 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 6 of our 56 recipes with pea have it, 3.7 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 4 of our 56 recipes with pea have it, 5.6 times as often as by chance
+- **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
-- **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[risotto rice](../ingredients/risotto-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -53,12 +53,12 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## In threes
 
-- [carrot](../ingredients/carrot.md) + [pea](../ingredients/pea.md) + [potato](../ingredients/potato.md): 10 recipes
+- [carrot](../ingredients/carrot.md) + [pea](../ingredients/pea.md) + [potato](../ingredients/potato.md): 11 recipes
 - [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [pea](../ingredients/pea.md): 9 recipes
 - [carrot](../ingredients/carrot.md) + [corn](../ingredients/corn.md) + [pea](../ingredients/pea.md): 5 recipes
 - [carrot](../ingredients/carrot.md) + [pea](../ingredients/pea.md) + [tomato](../ingredients/tomato.md): 5 recipes
+- [celery](../ingredients/celery.md) + [pea](../ingredients/pea.md) + [potato](../ingredients/potato.md): 5 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [pea](../ingredients/pea.md): 4 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [celery](../ingredients/celery.md) + [pea](../ingredients/pea.md): 4 recipes
 
 ## In season in the Netherlands
 

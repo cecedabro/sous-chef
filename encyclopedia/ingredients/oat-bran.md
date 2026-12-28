@@ -26,9 +26,9 @@ decilitre: about 39.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[rice bran oil](../ingredients/rice-bran-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[sunflower seed](../ingredients/sunflower-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[sunflower seed](../ingredients/sunflower-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[rolled oats](../ingredients/rolled-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[rolled oats](../ingredients/rolled-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[silken tofu](../ingredients/silken-tofu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[rice syrup](../ingredients/rice-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -73,9 +73,10 @@ Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-tabl
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (1)
+## Recipes (2)
 
 - [Oat Bran Cereal](../../catalogue/recipes/o/oat-bran-cereal.md)
+- [Müsli](../../catalogue/recipes/m/musli.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

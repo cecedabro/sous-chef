@@ -12,7 +12,7 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 3 recipes with dried fig have it, 12.3 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 3 recipes with dried fig have it, 12.2 times as often as by chance
 - **[dried pear](../ingredients/dried-pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[date](../ingredients/date.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[prune](../ingredients/prune.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes

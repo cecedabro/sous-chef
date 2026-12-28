@@ -17,11 +17,11 @@ Soft Italian dairy product made by acid-heat coagulation of cream. [Wikipedia](h
 
 ## Goes with
 
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 7 of our 22 recipes with mascarpone have it, 21.8 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 9 of our 22 recipes with mascarpone have it, 12.0 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 8 of our 22 recipes with mascarpone have it, 12.5 times as often as by chance
-- **[chocolate](../ingredients/chocolate.md)**: 3 of our 22 recipes with mascarpone have it, 19.9 times as often as by chance
-- **[pasta](../ingredients/pasta.md)**: 3 of our 22 recipes with mascarpone have it, 15.2 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 7 of our 22 recipes with mascarpone have it, 21.4 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 9 of our 22 recipes with mascarpone have it, 11.8 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 8 of our 22 recipes with mascarpone have it, 12.6 times as often as by chance
+- **[chocolate](../ingredients/chocolate.md)**: 3 of our 22 recipes with mascarpone have it, 16.5 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 3 of our 22 recipes with mascarpone have it, 14.8 times as often as by chance
 - **[cream cheese](../ingredients/cream-cheese.md)**: 3 of our 22 recipes with mascarpone have it, 8.9 times as often as by chance
 - **[ladyfinger](../ingredients/ladyfinger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[espresso](../ingredients/espresso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes

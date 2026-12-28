@@ -23,9 +23,9 @@ Corm of Eleocharis dulcis used as a vegetable. [Wikidata Q104820889](https://www
 - **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[iceberg lettuce](../ingredients/iceberg-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[glutinous rice](../ingredients/glutinous-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[sourdough starter](../ingredients/sourdough-starter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[chinese sausage](../ingredients/chinese-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## Nutrition per 100 g
 

@@ -27,17 +27,17 @@ cube: about 4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda
 ## Goes with
 
 - **[palm oil](../ingredients/palm-oil.md)**: 38 of our 101 recipes with stock cube have it, 22.2 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 23 of our 101 recipes with stock cube have it, 24.1 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 14 of our 101 recipes with stock cube have it, 15.1 times as often as by chance
-- **[habanero](../ingredients/habanero.md)**: 12 of our 101 recipes with stock cube have it, 16.2 times as often as by chance
-- **[dried fish](../ingredients/dried-fish.md)**: 7 of our 101 recipes with stock cube have it, 32.6 times as often as by chance
-- **[locust bean](../ingredients/locust-bean.md)**: 7 of our 101 recipes with stock cube have it, 26.7 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 9 of our 101 recipes with stock cube have it, 15.7 times as often as by chance
-- **[potash](../ingredients/potash.md)**: 6 of our 101 recipes with stock cube have it, 28.0 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 23 of our 101 recipes with stock cube have it, 24.2 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 14 of our 101 recipes with stock cube have it, 14.7 times as often as by chance
+- **[habanero](../ingredients/habanero.md)**: 12 of our 101 recipes with stock cube have it, 16.3 times as often as by chance
+- **[dried fish](../ingredients/dried-fish.md)**: 7 of our 101 recipes with stock cube have it, 32.7 times as often as by chance
+- **[potash](../ingredients/potash.md)**: 7 of our 101 recipes with stock cube have it, 29.4 times as often as by chance
+- **[locust bean](../ingredients/locust-bean.md)**: 7 of our 101 recipes with stock cube have it, 26.8 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 9 of our 101 recipes with stock cube have it, 15.8 times as often as by chance
 - **[stockfish](../ingredients/stockfish.md)**: 5 of our 101 recipes with stock cube have it, 35.0 times as often as by chance
-- **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 101 recipes with stock cube have it, 23.3 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 25 of our 101 recipes with stock cube have it, 2.8 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 12 of our 101 recipes with stock cube have it, 5.1 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 27 of our 101 recipes with stock cube have it, 3.0 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 13 of our 101 recipes with stock cube have it, 5.5 times as often as by chance
+- **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 101 recipes with stock cube have it, 23.4 times as often as by chance
 - **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[beef bone](../ingredients/beef-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
@@ -45,12 +45,13 @@ cube: about 4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda
 - **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[barley](../ingredients/barley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[split pea](../ingredients/split-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[beef steak](../ingredients/beef-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 - **[egg noodle](../ingredients/egg-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[sausage](../ingredients/sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 49 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 49 of 153 recipes
 - [dutch](../cuisines/dutch.md): in 4 of 50 recipes
 
 ## Nutrition per 100 g
@@ -96,12 +97,12 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 - [Atyever Soup](../../catalogue/recipes/a/atyever-soup.md)
 - [Au Jus Sandwich](../../catalogue/recipes/a/au-jus-sandwich.md)
-- [Eba with Efo Gbure (Cassava Flake Swallow with Waterleaf Soup)](../../catalogue/recipes/e/eba-with-efo-gbure-cassava-flake-swallow-with-waterleaf-soup.md)
 - [Ivorian Grilled Chicken](../../catalogue/recipes/i/ivorian-grilled-chicken.md)
 - [Okersoep](../../catalogue/recipes/nl/okersoep.md)
 - [Okpa (Boiled Bambara Bean Pudding)](../../catalogue/recipes/o/okpa-boiled-bambara-bean-pudding.md)
 - [Ager Soup](../../catalogue/recipes/a/ager-soup.md)
 - [Asun (Goat in Pepper Sauce)](../../catalogue/recipes/a/asun-goat-in-pepper-sauce.md)
+- [Ata Ekuru (Ekuru Sauce)](../../catalogue/recipes/a/ata-ekuru-ekuru-sauce.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

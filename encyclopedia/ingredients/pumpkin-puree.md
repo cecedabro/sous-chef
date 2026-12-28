@@ -8,10 +8,10 @@ Purée made from cooked pumpkins. [Wikidata Q125130558](https://www.wikidata.org
 
 ## Goes with
 
-- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 8 recipes with pumpkin puree have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 8 recipes with pumpkin puree have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 8 recipes with pumpkin puree have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 8 recipes with pumpkin puree have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[baking soda](../ingredients/baking-soda.md)**: 6 of our 8 recipes with pumpkin puree have it, 24.3 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 3 of our 8 recipes with pumpkin puree have it, 12.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[cloves](../ingredients/cloves.md)**: 3 of our 8 recipes with pumpkin puree have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[egg](../ingredients/egg.md)**: 7 of our 8 recipes with pumpkin puree have it, 4.5 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 7 of our 8 recipes with pumpkin puree have it, 4.5 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 3 of our 8 recipes with pumpkin puree have it, 7.0 times as often as by chance

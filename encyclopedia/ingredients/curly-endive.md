@@ -21,10 +21,10 @@ Leafy vegetable plant. [Wikipedia](https://en.wikipedia.org/wiki/Endive) · [Wik
 - **[mizuna](../ingredients/mizuna.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[corn salad](../ingredients/corn-salad.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[watercress](../ingredients/watercress.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[salad dressing](../ingredients/salad-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[champagne vinegar](../ingredients/champagne-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## Nutrition per 100 g
 

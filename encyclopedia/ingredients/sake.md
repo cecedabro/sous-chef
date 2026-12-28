@@ -21,25 +21,26 @@ decilitre: about 98.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[mirin](../ingredients/mirin.md)**: 3 of our 8 recipes with sake have it, 144.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 5 of our 8 recipes with sake have it, 20.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 8 recipes with sake have it, 14.5 times as often as by chance
+- **[mirin](../ingredients/mirin.md)**: 3 of our 9 recipes with sake have it, 128.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 5 of our 9 recipes with sake have it, 18.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[ginger](../ingredients/ginger.md)**: 3 of our 9 recipes with sake have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 9 recipes with sake have it, 12.8 times as often as by chance
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); not in our own recipes
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); in 1 of our own recipes
 - **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[miso](../ingredients/miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
 - **[konjac](../ingredients/konjac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
-- **[daikon](../ingredients/daikon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[daikon](../ingredients/daikon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[gochujang](../ingredients/gochujang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[pork belly](../ingredients/pork-belly.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[shimeji](../ingredients/shimeji.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
-- **[kombu](../ingredients/kombu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[kombu](../ingredients/kombu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[shiso](../ingredients/shiso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 
 ## Cuisines that use it most
 
-- [japanese](../cuisines/japanese.md): in 5 of 40 recipes
+- [japanese](../cuisines/japanese.md): in 6 of 40 recipes
 
 ## Nutrition per 100 g
 
@@ -84,16 +85,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/sake](https://www.britannica.com/topic/sake)
 
-## Recipes (8)
+## Recipes (9)
 
 - [Asian Barbecue Ribs](../../catalogue/recipes/a/asian-barbecue-ribs.md)
+- [Sushi Rice](../../catalogue/recipes/s/sushi-rice.md)
 - [Inarizushi (Stuffed Sushi)](../../catalogue/recipes/i/inarizushi-stuffed-sushi.md)
-- [Stewed Vegan Maki](../../catalogue/recipes/s/stewed-vegan-maki.md)
 - [Sukiyaki](../../catalogue/recipes/s/sukiyaki.md)
+- [Stewed Vegan Maki](../../catalogue/recipes/s/stewed-vegan-maki.md)
 - [Barbecued Spare Ribs](../../catalogue/recipes/b/barbecued-spare-ribs.md)
 - [Gyudon (Japanese Beef and Rice Bowl)](../../catalogue/recipes/g/gyudon-japanese-beef-and-rice-bowl.md)
 - [Japanse fondue voor een persoon](../../catalogue/recipes/nl/japanse-fondue-voor-een-persoon.md)
-- [Tonkotsu Ramen](../../catalogue/recipes/t/tonkotsu-ramen.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

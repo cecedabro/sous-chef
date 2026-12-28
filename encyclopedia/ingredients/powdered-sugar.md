@@ -18,17 +18,17 @@ decilitre: about 50.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 49 of our 131 recipes with powdered sugar have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[flour](../ingredients/flour.md)**: 60 of our 131 recipes with powdered sugar have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 15 of our 131 recipes with powdered sugar have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[flour](../ingredients/flour.md)**: 61 of our 131 recipes with powdered sugar have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 15 of our 131 recipes with powdered sugar have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[egg](../ingredients/egg.md)**: 70 of our 131 recipes with powdered sugar have it, 2.8 times as often as by chance
 - **[almond flour](../ingredients/almond-flour.md)**: 9 of our 131 recipes with powdered sugar have it, 16.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[self rising flour](../ingredients/self-rising-flour.md)**: 13 of our 131 recipes with powdered sugar have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[caster sugar](../ingredients/caster-sugar.md)**: 14 of our 131 recipes with powdered sugar have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[heavy cream](../ingredients/heavy-cream.md)**: 18 of our 131 recipes with powdered sugar have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[heavy cream](../ingredients/heavy-cream.md)**: 19 of our 131 recipes with powdered sugar have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[cream cheese](../ingredients/cream-cheese.md)**: 11 of our 131 recipes with powdered sugar have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[baking powder](../ingredients/baking-powder.md)**: 24 of our 131 recipes with powdered sugar have it, 3.4 times as often as by chance
-- **[marzipan](../ingredients/marzipan.md)**: 3 of our 131 recipes with powdered sugar have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[egg white](../ingredients/egg-white.md)**: 12 of our 131 recipes with powdered sugar have it, 5.2 times as often as by chance
+- **[marzipan](../ingredients/marzipan.md)**: 3 of our 131 recipes with powdered sugar have it, 19.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[egg white](../ingredients/egg-white.md)**: 13 of our 131 recipes with powdered sugar have it, 5.5 times as often as by chance
 - **[custard powder](../ingredients/custard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
@@ -91,10 +91,10 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 ## Recipes (131)
 
 - [Chocolate Icing](../../catalogue/recipes/c/chocolate-icing.md)
-- [Chocolate Truffles](../../catalogue/recipes/c/chocolate-truffles.md)
 - [Christmas Mince Pies (Meat-Free)](../../catalogue/recipes/c/christmas-mince-pies-meat-free.md)
 - [Crème Chantilly](../../catalogue/recipes/c/creme-chantilly.md)
 - [Candied Almonds (Brända mandlar)](../../catalogue/recipes/c/candied-almonds-branda-mandlar.md)
+- [Chocolate Truffles](../../catalogue/recipes/c/chocolate-truffles.md)
 - [Cream Cheese Mints](../../catalogue/recipes/c/cream-cheese-mints.md)
 - [Marshmallow Rice Squares II](../../catalogue/recipes/m/marshmallow-rice-squares-ii.md)
 - [Meringata with Ginger and Cream](../../catalogue/recipes/m/meringata-with-ginger-and-cream.md)

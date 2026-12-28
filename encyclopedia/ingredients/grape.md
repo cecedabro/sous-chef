@@ -29,13 +29,13 @@ decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[cantaloupe](../ingredients/cantaloupe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[melon](../ingredients/melon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[honeydew](../ingredients/honeydew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[banana](../ingredients/banana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[banana](../ingredients/banana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[nectarine](../ingredients/nectarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[nectarine](../ingredients/nectarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[yogurt](../ingredients/yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[apple](../ingredients/apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Choosing and keeping
@@ -87,11 +87,12 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 That table has no number for these, so they come from another one: Folate (vitamin B11): Grapes, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
-## Recipes (4)
+## Recipes (5)
 
 - [Kalfslever met druiven](../../catalogue/recipes/nl/kalfslever-met-druiven.md)
 - [Ambrosia Fruit Salad](../../catalogue/recipes/a/ambrosia-fruit-salad.md)
 - [San Francisco Sourdough Bread](../../catalogue/recipes/s/san-francisco-sourdough-bread.md)
+- [Fruit Salad with Orange Soda (Ensalada de Fruta)](../../catalogue/recipes/f/fruit-salad-with-orange-soda-ensalada-de-fruta.md)
 - [Tuna Salad](../../catalogue/recipes/t/tuna-salad.md)
 
 ---

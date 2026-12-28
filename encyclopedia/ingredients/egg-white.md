@@ -22,17 +22,17 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[cream of tartar](../ingredients/cream-of-tartar.md)**: 7 of our 75 recipes with egg white have it, 14.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[caster sugar](../ingredients/caster-sugar.md)**: 14 of our 75 recipes with egg white have it, 10.7 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 12 of our 75 recipes with egg white have it, 5.2 times as often as by chance
-- **[almond flour](../ingredients/almond-flour.md)**: 5 of our 75 recipes with egg white have it, 15.7 times as often as by chance
-- **[mixed berries](../ingredients/mixed-berries.md)**: 3 of our 75 recipes with egg white have it, 33.9 times as often as by chance
-- **[gelatin](../ingredients/gelatin.md)**: 4 of our 75 recipes with egg white have it, 12.6 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 11 of our 75 recipes with egg white have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[hazelnut](../ingredients/hazelnut.md)**: 3 of our 75 recipes with egg white have it, 14.1 times as often as by chance
-- **[condensed milk](../ingredients/condensed-milk.md)**: 4 of our 75 recipes with egg white have it, 7.1 times as often as by chance
-- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 4 of our 75 recipes with egg white have it, 6.1 times as often as by chance
-- **[lemon zest](../ingredients/lemon-zest.md)**: 6 of our 75 recipes with egg white have it, 3.8 times as often as by chance
+- **[cream of tartar](../ingredients/cream-of-tartar.md)**: 7 of our 76 recipes with egg white have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[caster sugar](../ingredients/caster-sugar.md)**: 15 of our 76 recipes with egg white have it, 11.2 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 13 of our 76 recipes with egg white have it, 5.5 times as often as by chance
+- **[almond flour](../ingredients/almond-flour.md)**: 5 of our 76 recipes with egg white have it, 15.5 times as often as by chance
+- **[mixed berries](../ingredients/mixed-berries.md)**: 3 of our 76 recipes with egg white have it, 33.5 times as often as by chance
+- **[gelatin](../ingredients/gelatin.md)**: 4 of our 76 recipes with egg white have it, 12.4 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 11 of our 76 recipes with egg white have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[hazelnut](../ingredients/hazelnut.md)**: 3 of our 76 recipes with egg white have it, 12.9 times as often as by chance
+- **[condensed milk](../ingredients/condensed-milk.md)**: 4 of our 76 recipes with egg white have it, 7.0 times as often as by chance
+- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 4 of our 76 recipes with egg white have it, 6.0 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 6 of our 76 recipes with egg white have it, 3.7 times as often as by chance
 - **[food coloring](../ingredients/food-coloring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[cake flour](../ingredients/cake-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[almond paste](../ingredients/almond-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -87,7 +87,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_10549](http://aims.fao.org/aos/agrovoc/c_10549) · [Britannica topic/egg-white](https://www.britannica.com/topic/egg-white) · [FoodOn 02020001](http://purl.obolibrary.org/obo/FOODON_02020001)
 
-## Recipes (75)
+## Recipes (76)
 
 - [Acorn Crusted Salmon](../../catalogue/recipes/a/acorn-crusted-salmon.md)
 - [Swiss Meringue](../../catalogue/recipes/s/swiss-meringue.md)

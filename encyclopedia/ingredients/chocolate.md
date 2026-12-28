@@ -21,19 +21,22 @@ Nutritionally dense or sweet food product from the seed of Theobroma cacao - coc
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 29 recipes with chocolate have it, 4.9 times as often as by chance
-- **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 29 recipes with chocolate have it, 11.2 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 6 of our 29 recipes with chocolate have it, 7.1 times as often as by chance
-- **[mascarpone](../ingredients/mascarpone.md)**: 3 of our 29 recipes with chocolate have it, 19.9 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 29 recipes with chocolate have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 29 recipes with chocolate have it, 7.9 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 5 of our 29 recipes with chocolate have it, 5.6 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 29 recipes with chocolate have it, 7.8 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 13 of our 35 recipes with chocolate have it, 5.8 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 7 of our 35 recipes with chocolate have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[marshmallow](../ingredients/marshmallow.md)**: 3 of our 35 recipes with chocolate have it, 21.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[egg yolk](../ingredients/egg-yolk.md)**: 8 of our 35 recipes with chocolate have it, 7.9 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 4 of our 35 recipes with chocolate have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 35 recipes with chocolate have it, 9.3 times as often as by chance
+- **[mascarpone](../ingredients/mascarpone.md)**: 3 of our 35 recipes with chocolate have it, 16.5 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 35 recipes with chocolate have it, 5.6 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 35 recipes with chocolate have it, 6.5 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 14 of our 35 recipes with chocolate have it, 2.1 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 4 of our 35 recipes with chocolate have it, 5.7 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 35 recipes with chocolate have it, 3.3 times as often as by chance
 - **[cocoa mass](../ingredients/cocoa-mass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[glucose syrup](../ingredients/glucose-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[coffee extract](../ingredients/coffee-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[hazelnut paste](../ingredients/hazelnut-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[coffee liqueur](../ingredients/coffee-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[corn syrup](../ingredients/corn-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
@@ -41,12 +44,17 @@ Nutritionally dense or sweet food product from the seed of Theobroma cacao - coc
 - **[amaretti](../ingredients/amaretti.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[espresso](../ingredients/espresso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[instant coffee](../ingredients/instant-coffee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[graham cracker](../ingredients/graham-cracker.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Choosing and keeping
 
 To evaluate the general quality of chocolate, you can judge it by a few factors. Higher quality chocolates are generally snappy in texture, even in melt, and smooth and shiny with no discoloration. As a general rule, elite cocoa makers (e.g. Hershey, Nestle) make good-but-not-excellent chocolate, and elite chocolate makers (e.g. Scharffen Berger, Ghiradelli) make good-but-not-excellent cocoa. You'll also want to make sure the characteristics of the chocolate (e.g. cacao, fat, milk, sugar contents) match your application—differences exist between brands.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chocolate), CC BY-SA 4.0.
+
+## Cuisines that use it most
+
+- [german](../cuisines/german.md): in 3 of 26 recipes
 
 ## Nutrition per 100 g
 
@@ -95,7 +103,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_1582](http://aims.fao.org/aos/agrovoc/c_1582) · [Britannica topic/chocolate](https://www.britannica.com/topic/chocolate) · [FoodOn 03307240](http://purl.obolibrary.org/obo/FOODON_03307240)
 
-## Recipes (29)
+## Recipes (35)
 
 - [Tofu Chocolate Mousse](../../catalogue/recipes/t/tofu-chocolate-mousse.md)
 - [Chocolate Milk](../../catalogue/recipes/c/chocolate-milk.md)

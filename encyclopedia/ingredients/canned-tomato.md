@@ -17,18 +17,18 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[black bean](../ingredients/black-bean.md)**: 8 of our 99 recipes with canned tomato have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[oregano](../ingredients/oregano.md)**: 15 of our 99 recipes with canned tomato have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[ground beef](../ingredients/ground-beef.md)**: 14 of our 99 recipes with canned tomato have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[chili powder](../ingredients/chili-powder.md)**: 9 of our 99 recipes with canned tomato have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[basil](../ingredients/basil.md)**: 13 of our 99 recipes with canned tomato have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[italian sausage](../ingredients/italian-sausage.md)**: 4 of our 99 recipes with canned tomato have it, 21.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cumin](../ingredients/cumin.md)**: 24 of our 99 recipes with canned tomato have it, 3.7 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 17 of our 99 recipes with canned tomato have it, 4.9 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 21 of our 99 recipes with canned tomato have it, 3.5 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 5 of our 99 recipes with canned tomato have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 13 of our 99 recipes with canned tomato have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[olive oil](../ingredients/olive-oil.md)**: 34 of our 99 recipes with canned tomato have it, 2.3 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 15 of our 101 recipes with canned tomato have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[black bean](../ingredients/black-bean.md)**: 8 of our 101 recipes with canned tomato have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[chili powder](../ingredients/chili-powder.md)**: 10 of our 101 recipes with canned tomato have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[oregano](../ingredients/oregano.md)**: 15 of our 101 recipes with canned tomato have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[basil](../ingredients/basil.md)**: 13 of our 101 recipes with canned tomato have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[italian sausage](../ingredients/italian-sausage.md)**: 4 of our 101 recipes with canned tomato have it, 18.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cumin](../ingredients/cumin.md)**: 24 of our 101 recipes with canned tomato have it, 3.7 times as often as by chance
+- **[kidney bean](../ingredients/kidney-bean.md)**: 5 of our 101 recipes with canned tomato have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[celery](../ingredients/celery.md)**: 17 of our 101 recipes with canned tomato have it, 4.8 times as often as by chance
+- **[okra](../ingredients/okra.md)**: 5 of our 101 recipes with canned tomato have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[carrot](../ingredients/carrot.md)**: 21 of our 101 recipes with canned tomato have it, 3.4 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 35 of our 101 recipes with canned tomato have it, 2.3 times as often as by chance
 - **[buffalo mozzarella](../ingredients/buffalo-mozzarella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[taco shell](../ingredients/taco-shell.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -55,7 +55,7 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - [mexican](../cuisines/mexican.md): in 7 of 68 recipes
 - [greek](../cuisines/greek.md): in 3 of 30 recipes
 - [italian](../cuisines/italian.md): in 11 of 163 recipes
-- [american](../cuisines/american.md): in 26 of 473 recipes
+- [american](../cuisines/american.md): in 27 of 473 recipes
 
 ## Nutrition per 100 g
 
@@ -91,16 +91,16 @@ Tomato, canned (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.070. A nutrient that is not listed is not known.
 
-## Recipes (99)
+## Recipes (101)
 
 - [Easy Chili](../../catalogue/recipes/e/easy-chili.md)
 - [Four Cheese Pizza](../../catalogue/recipes/f/four-cheese-pizza.md)
 - [Pepperoni Pasta Salad](../../catalogue/recipes/p/pepperoni-pasta-salad.md)
-- [Albanian Mixed Vegetables](../../catalogue/recipes/a/albanian-mixed-vegetables.md)
 - [Italian Marinated Chicken](../../catalogue/recipes/i/italian-marinated-chicken.md)
 - [Rice and Turnip Minestrone](../../catalogue/recipes/r/rice-and-turnip-minestrone.md)
 - [Salsa (recipe)](../../catalogue/recipes/s/salsa-recipe.md)
 - [Sausage and Tortellini Soup](../../catalogue/recipes/s/sausage-and-tortellini-soup.md)
+- [Sindhi Raitha](../../catalogue/recipes/s/sindhi-raitha.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

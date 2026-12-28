@@ -12,7 +12,7 @@ decilitre cubes: about 49 g ([USDA FoodData Central, SR Legacy 2018](../../data/
 
 ## Goes with
 
-- **[stock](../ingredients/stock.md)**: 4 of our 7 recipes with squash have it, 21.6 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 4 of our 7 recipes with squash have it, 21.7 times as often as by chance
 - **[eggplant](../ingredients/eggplant.md)**: 3 of our 7 recipes with squash have it, 43.3 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 7 recipes with squash have it, 11.6 times as often as by chance
 - **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -57,8 +57,8 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 ## Recipes (7)
 
-- [Pumpkin Risotto](../../catalogue/recipes/p/pumpkin-risotto.md)
 - [Brown Rice with Other Starches and Vegetables (Pandora's Feast)](../../catalogue/recipes/b/brown-rice-with-other-starches-and-vegetables-pandora-s-feast.md)
+- [Pumpkin Risotto](../../catalogue/recipes/p/pumpkin-risotto.md)
 - [Stuffed Squash](../../catalogue/recipes/s/stuffed-squash.md)
 - [Gambian Superkanja Soup](../../catalogue/recipes/g/gambian-superkanja-soup.md)
 - [Dolma (Stuffed Grape Leaves)](../../catalogue/recipes/d/dolma-stuffed-grape-leaves.md)

@@ -74,8 +74,8 @@ That table has no number for these, so they come from another one: Vitamin A: Pa
 - [Pasta in Gorgonzola Cheese Sauce (Pasta Alla Gorgonzola)](../../catalogue/recipes/p/pasta-in-gorgonzola-cheese-sauce-pasta-alla-gorgonzola.md)
 - [Baked Penne](../../catalogue/recipes/b/baked-penne.md)
 - [Pasta and Bean Soup](../../catalogue/recipes/p/pasta-and-bean-soup.md)
-- [Venison Bolognese Sauce](../../catalogue/recipes/v/venison-bolognese-sauce.md)
 - [Rosto](../../catalogue/recipes/r/rosto.md)
+- [Venison Bolognese Sauce](../../catalogue/recipes/v/venison-bolognese-sauce.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -17,9 +17,10 @@ piece: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 10 recipes with rhubarb have it, 7.8 times as often as by chance
-- **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[tapioca pearls](../ingredients/tapioca-pearls.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 11 recipes with rhubarb have it, 7.1 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 11 recipes with rhubarb have it, 11.4 times as often as by chance
+- **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
+- **[tapioca pearls](../ingredients/tapioca-pearls.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[food coloring](../ingredients/food-coloring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Choosing and keeping
@@ -73,7 +74,7 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [GBIF 2888867](https://www.gbif.org/species/2888867) · [NCBI taxonomy 3621](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3621) · [World Flora Online wfo-0000404478](https://www.worldfloraonline.org/taxon/wfo-0000404478)
 
-## Recipes (10)
+## Recipes (11)
 
 - [Rabarbermoes](../../catalogue/recipes/nl/rabarbermoes.md)
 - [Rhubarb Juice](../../catalogue/recipes/r/rhubarb-juice.md)
@@ -81,8 +82,8 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 - [Rhubarb Marmalade](../../catalogue/recipes/r/rhubarb-marmalade.md)
 - [Rhubarb Pie](../../catalogue/recipes/r/rhubarb-pie.md)
 - [Rhubarb Crumble III](../../catalogue/recipes/r/rhubarb-crumble-iii.md)
+- [Strawberry Rhubarb Pie](../../catalogue/recipes/s/strawberry-rhubarb-pie.md)
 - [Rhubarb Crumble I](../../catalogue/recipes/r/rhubarb-crumble-i.md)
-- [Rhubarb and Custard Bread Pudding](../../catalogue/recipes/r/rhubarb-and-custard-bread-pudding.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

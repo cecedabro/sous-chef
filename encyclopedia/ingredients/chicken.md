@@ -22,21 +22,22 @@ piece: about 990 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[chicken stock](../ingredients/chicken-stock.md)**: 28 of our 136 recipes with chicken have it, 6.1 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 24 of our 136 recipes with chicken have it, 4.2 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 16 of our 136 recipes with chicken have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cilantro](../ingredients/cilantro.md)**: 21 of our 136 recipes with chicken have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[celery](../ingredients/celery.md)**: 19 of our 136 recipes with chicken have it, 4.0 times as often as by chance
-- **[chile powder](../ingredients/chile-powder.md)**: 10 of our 136 recipes with chicken have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 10 of our 136 recipes with chicken have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 21 of our 136 recipes with chicken have it, 3.5 times as often as by chance
-- **[garam masala](../ingredients/garam-masala.md)**: 6 of our 136 recipes with chicken have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 136 recipes with chicken have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[garlic paste](../ingredients/garlic-paste.md)**: 4 of our 136 recipes with chicken have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 4 of our 136 recipes with chicken have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[chicken stock](../ingredients/chicken-stock.md)**: 29 of our 140 recipes with chicken have it, 6.2 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 22 of our 140 recipes with chicken have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[rice](../ingredients/rice.md)**: 25 of our 140 recipes with chicken have it, 4.1 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 16 of our 140 recipes with chicken have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 11 of our 140 recipes with chicken have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 22 of our 140 recipes with chicken have it, 3.6 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 19 of our 140 recipes with chicken have it, 3.9 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 10 of our 140 recipes with chicken have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[garam masala](../ingredients/garam-masala.md)**: 6 of our 140 recipes with chicken have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 140 recipes with chicken have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[garlic paste](../ingredients/garlic-paste.md)**: 4 of our 140 recipes with chicken have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 4 of our 140 recipes with chicken have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
+- **[veal](../ingredients/veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[mixed vegetables](../ingredients/mixed-vegetables.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Choosing and keeping
@@ -100,7 +101,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_1540](http://aims.fao.org/aos/agrovoc/c_1540) · [Britannica animal/chicken](https://www.britannica.com/animal/chicken) · [GBIF 9457155](https://www.gbif.org/species/9457155)
 
-## Recipes (136)
+## Recipes (140)
 
 - [Brodo](../../catalogue/recipes/nl/brodo.md)
 - [Slow-Cooked Chicken in Cream Sauce](../../catalogue/recipes/s/slow-cooked-chicken-in-cream-sauce.md)

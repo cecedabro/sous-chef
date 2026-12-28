@@ -26,9 +26,9 @@ Not known: no clear match in our nutrition tables.
 
 ## Recipes (8)
 
+- [Cameroon Koki Corn](../../catalogue/recipes/c/cameroon-koki-corn.md)
 - [Ibiwungu (Rwandan Banana Beer)](../../catalogue/recipes/i/ibiwungu-rwandan-banana-beer.md)
 - [Khanom Tian (Thai Coconut Rice Dumplings)](../../catalogue/recipes/k/khanom-tian-thai-coconut-rice-dumplings.md)
-- [Cameroon Koki Corn](../../catalogue/recipes/c/cameroon-koki-corn.md)
 - [Abuk-abuk (Sweet Steamed Sago Dumplings)](../../catalogue/recipes/a/abuk-abuk-sweet-steamed-sago-dumplings.md)
 - [Bánh Chưng](../../catalogue/recipes/b/banh-chung.md)
 - [Arroz con Gandules (Puerto Rican Rice and Pigeon Peas)](../../catalogue/recipes/a/arroz-con-gandules-puerto-rican-rice-and-pigeon-peas.md)

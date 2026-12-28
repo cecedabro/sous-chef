@@ -29,7 +29,7 @@ decilitre: about 114.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 - **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[konjac](../ingredients/konjac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[gochujang](../ingredients/gochujang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
-- **[daikon](../ingredients/daikon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[daikon](../ingredients/daikon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[shimeji](../ingredients/shimeji.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[yuzu](../ingredients/yuzu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[tofu](../ingredients/tofu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes

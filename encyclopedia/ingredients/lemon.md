@@ -18,14 +18,14 @@ piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 ## Goes with
 
 - **[orange](../ingredients/orange.md)**: 21 of our 167 recipes with lemon have it, 12.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
-- **[sparkling water](../ingredients/sparkling-water.md)**: 7 of our 167 recipes with lemon have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[sparkling water](../ingredients/sparkling-water.md)**: 7 of our 167 recipes with lemon have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[parsley](../ingredients/parsley.md)**: 26 of our 167 recipes with lemon have it, 1.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[white wine](../ingredients/white-wine.md)**: 13 of our 167 recipes with lemon have it, 4.2 times as often as by chance
 - **[salmon](../ingredients/salmon.md)**: 5 of our 167 recipes with lemon have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[mint](../ingredients/mint.md)**: 8 of our 167 recipes with lemon have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[cloves](../ingredients/cloves.md)**: 14 of our 167 recipes with lemon have it, 2.7 times as often as by chance
 - **[orange liqueur](../ingredients/orange-liqueur.md)**: 3 of our 167 recipes with lemon have it, 12.7 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 16 of our 167 recipes with lemon have it, 2.4 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 16 of our 167 recipes with lemon have it, 2.5 times as often as by chance
 - **[lime](../ingredients/lime.md)**: 6 of our 167 recipes with lemon have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[tomato purée](../ingredients/tomato-puree.md)**: 5 of our 167 recipes with lemon have it, 4.9 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 39 of our 167 recipes with lemon have it, 1.6 times as often as by chance
@@ -35,12 +35,12 @@ piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 - **[tea](../ingredients/tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[limoncello](../ingredients/limoncello.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[catfish](../ingredients/catfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[trout](../ingredients/trout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[trout](../ingredients/trout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[artichoke](../ingredients/artichoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[sole](../ingredients/sole.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## In threes
 
@@ -116,13 +116,13 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## Recipes (167)
 
 - [Pear and Almond Smoothie (Vegan)](../../catalogue/recipes/p/pear-and-almond-smoothie-vegan.md)
-- [Pan-Fried White Brined Cheese (Saganaki)](../../catalogue/recipes/p/pan-fried-white-brined-cheese-saganaki.md)
 - [Preserved Lemon](../../catalogue/recipes/p/preserved-lemon.md)
 - [Limoncello](../../catalogue/recipes/l/limoncello.md)
 - [Meringata with Ginger and Cream](../../catalogue/recipes/m/meringata-with-ginger-and-cream.md)
 - [Citroenjenever](../../catalogue/recipes/nl/citroenjenever.md)
-- [Quick Finnish Lemon Mead (Sima)](../../catalogue/recipes/q/quick-finnish-lemon-mead-sima.md)
+- [Pan-Fried White Brined Cheese (Saganaki)](../../catalogue/recipes/p/pan-fried-white-brined-cheese-saganaki.md)
 - [Adoyo (Nigerian Ogi Beverage)](../../catalogue/recipes/a/adoyo-nigerian-ogi-beverage.md)
+- [Beef Carpaccio II](../../catalogue/recipes/b/beef-carpaccio-ii.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

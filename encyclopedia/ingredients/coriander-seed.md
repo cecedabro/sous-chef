@@ -27,7 +27,7 @@ teaspoon: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 40 of our 166 recipes with coriander seed have it, 4.5 times as often as by chance
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 8 of our 166 recipes with coriander seed have it, 14.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
 - **[mustard seed](../ingredients/mustard-seed.md)**: 13 of our 166 recipes with coriander seed have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[ginger](../ingredients/ginger.md)**: 24 of our 166 recipes with coriander seed have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[ginger](../ingredients/ginger.md)**: 26 of our 166 recipes with coriander seed have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[curry leaf](../ingredients/curry-leaf.md)**: 10 of our 166 recipes with coriander seed have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
@@ -47,7 +47,7 @@ teaspoon: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - [cilantro](../ingredients/cilantro.md) + [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md): 41 recipes
 - [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [paprika](../ingredients/paprika.md): 40 recipes
 - [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 40 recipes
-- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [tomato](../ingredients/tomato.md): 34 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [tomato](../ingredients/tomato.md): 35 recipes
 - [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [parsley](../ingredients/parsley.md): 31 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md): 28 recipes
 
@@ -114,11 +114,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Burple Nurples](../../catalogue/recipes/b/burple-nurples.md)
 - [Maple Planked Chicken Breasts](../../catalogue/recipes/m/maple-planked-chicken-breasts.md)
 - [Aloo Tikki (Spiced Potato Patties)](../../catalogue/recipes/a/aloo-tikki-spiced-potato-patties.md)
-- [Grilled Ribeye Steak](../../catalogue/recipes/g/grilled-ribeye-steak.md)
 - [Prime Rib Seasoning](../../catalogue/recipes/p/prime-rib-seasoning.md)
 - [Seasoned Pepper](../../catalogue/recipes/s/seasoned-pepper.md)
 - [Sindhi Fried Potatoes](../../catalogue/recipes/s/sindhi-fried-potatoes.md)
 - [Spiced Kefir](../../catalogue/recipes/s/spiced-kefir.md)
+- [Steak Rub](../../catalogue/recipes/s/steak-rub.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -29,9 +29,9 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 27 recipes with crème fraîche have it, 14.3 times as often as by chance
-- **[white wine](../ingredients/white-wine.md)**: 4 of our 27 recipes with crème fraîche have it, 7.9 times as often as by chance
-- **[chicken breast](../ingredients/chicken-breast.md)**: 4 of our 27 recipes with crème fraîche have it, 6.8 times as often as by chance
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 27 recipes with crème fraîche have it, 12.8 times as often as by chance
+- **[white wine](../ingredients/white-wine.md)**: 4 of our 27 recipes with crème fraîche have it, 8.0 times as often as by chance
+- **[chicken breast](../ingredients/chicken-breast.md)**: 4 of our 27 recipes with crème fraîche have it, 6.7 times as often as by chance
 - **[leek](../ingredients/leek.md)**: 3 of our 27 recipes with crème fraîche have it, 7.0 times as often as by chance
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

@@ -17,13 +17,13 @@ decilitre cubes: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[palm oil](../ingredients/palm-oil.md)**: 5 of our 13 recipes with yam have it, 22.6 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 13 recipes with yam have it, 24.5 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 13 recipes with yam have it, 9.7 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 5 of our 14 recipes with yam have it, 21.1 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 14 recipes with yam have it, 22.8 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 14 recipes with yam have it, 9.0 times as often as by chance
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 10 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 11 of 153 recipes
 
 ## Nutrition per 100 g
 
@@ -70,8 +70,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/yam](https://www.britannica.com/plant/yam)
 
-## Recipes (13)
+## Recipes (14)
 
+- [Pounded Yam](../../catalogue/recipes/p/pounded-yam.md)
 - [Nigerian Fried Yam](../../catalogue/recipes/n/nigerian-fried-yam.md)
 - [Nigerian Roasted Yam](../../catalogue/recipes/n/nigerian-roasted-yam.md)
 - [Camotes Enmielados (Mexican Sweet Yams)](../../catalogue/recipes/c/camotes-enmielados-mexican-sweet-yams.md)
@@ -79,7 +80,6 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Ove (Nigerian Yam Moi Moi)](../../catalogue/recipes/o/ove-nigerian-yam-moi-moi.md)
 - [Nigerian Palm Oil Boiled Yam (Ji Mmanu)](../../catalogue/recipes/n/nigerian-palm-oil-boiled-yam-ji-mmanu.md)
 - [Yam and Egg Sauce](../../catalogue/recipes/y/yam-and-egg-sauce.md)
-- [Yam and Spicy Egg Sauce](../../catalogue/recipes/y/yam-and-spicy-egg-sauce.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

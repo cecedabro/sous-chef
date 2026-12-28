@@ -119,13 +119,14 @@ CREATE TABLE recipe_vessel (
 CREATE TABLE recipe_serving (
   recipe_id TEXT PRIMARY KEY REFERENCES recipe(id),
   servings INTEGER CHECK (servings > 0),    -- NULL: the recipe does not say for how many people it is
+  pieces INTEGER CHECK (pieces > 0), piece TEXT,          -- "makes 12 muffins" (data/fill/servings.csv). NULL: it does not say that either
   why TEXT, lines INTEGER NOT NULL,
   left_out TEXT NOT NULL,                   -- JSON: the lines that are not in the numbers
   CHECK (why IS NOT NULL OR servings IS NOT NULL));
 -- The numbers of the recipes that have them.
 CREATE TABLE recipe_nutrition (
   recipe_id TEXT NOT NULL REFERENCES recipe_serving(recipe_id), nutrient TEXT NOT NULL REFERENCES nutrient(id),
-  amount REAL,                              -- in one serving. NULL: of none of its foods. Never zero because we do not know
+  amount REAL,                              -- in one serving, or in the WHOLE dish when recipe_serving.servings is NULL. NULL: of none of its foods. Never zero because we do not know
   missing TEXT NOT NULL,                    -- JSON: the foods without a number. Not empty = the real amount is this or MORE
   PRIMARY KEY (recipe_id, nutrient));
 

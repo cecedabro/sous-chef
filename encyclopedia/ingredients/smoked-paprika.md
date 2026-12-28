@@ -15,15 +15,15 @@ decilitre: about 46.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 33 of our 49 recipes with smoked paprika have it, 12.5 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 18 of our 49 recipes with smoked paprika have it, 14.3 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 18 of our 49 recipes with smoked paprika have it, 13.8 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 11 of our 49 recipes with smoked paprika have it, 11.7 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 12 of our 49 recipes with smoked paprika have it, 6.0 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 5 of our 49 recipes with smoked paprika have it, 25.4 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 8 of our 49 recipes with smoked paprika have it, 8.3 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 12 of our 49 recipes with smoked paprika have it, 4.8 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 18 of our 49 recipes with smoked paprika have it, 13.7 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 11 of our 49 recipes with smoked paprika have it, 11.6 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 12 of our 49 recipes with smoked paprika have it, 5.9 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 5 of our 49 recipes with smoked paprika have it, 25.5 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 8 of our 49 recipes with smoked paprika have it, 8.4 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 12 of our 49 recipes with smoked paprika have it, 4.7 times as often as by chance
 - **[dijon mustard](../ingredients/dijon-mustard.md)**: 6 of our 49 recipes with smoked paprika have it, 10.6 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 9 of our 49 recipes with smoked paprika have it, 5.4 times as often as by chance
-- **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 49 recipes with smoked paprika have it, 26.0 times as often as by chance
+- **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 49 recipes with smoked paprika have it, 21.7 times as often as by chance
 - **[bacon fat](../ingredients/bacon-fat.md)**: 3 of our 49 recipes with smoked paprika have it, 20.0 times as often as by chance
 - **[chipotle powder](../ingredients/chipotle-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[manchego](../ingredients/manchego.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -76,12 +76,12 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 ## Recipes (49)
 
 - [Sweet Potatoes Sautéed with Honey](../../catalogue/recipes/s/sweet-potatoes-sauteed-with-honey.md)
-- [Grilled Ribeye Steak](../../catalogue/recipes/g/grilled-ribeye-steak.md)
 - [Honey Apple Marinade](../../catalogue/recipes/h/honey-apple-marinade.md)
 - [Pepper Crusted Flank Steak](../../catalogue/recipes/p/pepper-crusted-flank-steak.md)
 - [Steak Rub](../../catalogue/recipes/s/steak-rub.md)
 - [Fish Sticks](../../catalogue/recipes/f/fish-sticks.md)
 - [Fry Seasoning for Chicken](../../catalogue/recipes/f/fry-seasoning-for-chicken.md)
+- [Grilled Ribeye Steak](../../catalogue/recipes/g/grilled-ribeye-steak.md)
 - [Char-Grilled Strip Steak](../../catalogue/recipes/c/char-grilled-strip-steak.md)
 
 ---

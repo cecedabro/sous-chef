@@ -83,8 +83,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Creamy Cornstarch Scrambled Eggs](../../catalogue/recipes/c/creamy-cornstarch-scrambled-eggs.md)
 - [Yubeshi (Japanese Walnut Mochi Confection)](../../catalogue/recipes/y/yubeshi-japanese-walnut-mochi-confection.md)
 - [Agedashi Tofu](../../catalogue/recipes/a/agedashi-tofu.md)
-- [Mango Atchar](../../catalogue/recipes/m/mango-atchar.md)
 - [Lemon Meringue Pie (Vegan)](../../catalogue/recipes/l/lemon-meringue-pie-vegan.md)
+- [Mango Atchar](../../catalogue/recipes/m/mango-atchar.md)
 - [Kip in de hoed (prei en rijst)](../../catalogue/recipes/nl/kip-in-de-hoed-prei-en-rijst.md)
 
 ---

@@ -8,9 +8,9 @@ Source: [Five-spice powder](../../catalogue/mixes/five-spice-powder.md). A scrip
 
 - [Homemade Five-Spice Powder](../mixes/h-homemade-five-spice-powder.md): shares star anise, cloves, fennel seed
 - [Húng lìu](../mixes/w-hung-liu.md): shares star anise, cloves, cassia
+- [Mulling Spice with Anise](../mixes/m-mulling-spice-with-anise.md): shares star anise, cloves
 - [Garam masala](../mixes/w-garam-masala.md): shares star anise, cloves
 - [Curry paste](../mixes/w-curry-paste.md): shares star anise, cloves, cassia
-- [Mulling spices](../mixes/w-mulling-spices.md): shares star anise, cloves
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

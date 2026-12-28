@@ -16,8 +16,8 @@ Species of plant, vegetable. Latin: *Vicia faba*. [Wikipedia](https://en.wikiped
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 7 recipes with broad bean have it, 5.7 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 4 of our 7 recipes with broad bean have it, 6.5 times as often as by chance
 - **[chickpea](../ingredients/chickpea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
+- **[pea](../ingredients/pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[pea](../ingredients/pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[parsley](../ingredients/parsley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes

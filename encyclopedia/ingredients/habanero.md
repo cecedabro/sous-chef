@@ -17,15 +17,14 @@ decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Goes with
 
-- **[stock cube](../ingredients/stock-cube.md)**: 12 of our 31 recipes with habanero have it, 16.2 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 12 of our 31 recipes with habanero have it, 16.3 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 9 of our 31 recipes with habanero have it, 17.1 times as often as by chance
-- **[tequila](../ingredients/tequila.md)**: 4 of our 31 recipes with habanero have it, 49.7 times as often as by chance
-- **[scent leaf](../ingredients/scent-leaf.md)**: 3 of our 31 recipes with habanero have it, 82.0 times as often as by chance
+- **[tequila](../ingredients/tequila.md)**: 4 of our 31 recipes with habanero have it, 49.8 times as often as by chance
+- **[scent leaf](../ingredients/scent-leaf.md)**: 3 of our 31 recipes with habanero have it, 82.2 times as often as by chance
 - **[ground crayfish](../ingredients/ground-crayfish.md)**: 5 of our 31 recipes with habanero have it, 17.1 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 4 of our 31 recipes with habanero have it, 10.5 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 8 of our 31 recipes with habanero have it, 3.0 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 4 of our 31 recipes with habanero have it, 10.1 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 8 of our 31 recipes with habanero have it, 2.9 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 31 recipes with habanero have it, 6.8 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 5 of our 31 recipes with habanero have it, 3.9 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 3 of our 31 recipes with habanero have it, 1.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[pectin](../ingredients/pectin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -48,7 +47,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Habanero), 
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 5 of 68 recipes
-- [nigerian](../cuisines/nigerian.md): in 9 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 9 of 153 recipes
 
 ## Nutrition per 100 g
 
@@ -87,13 +86,13 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 ## Recipes (31)
 
 - [Hot Pepper Sauce](../../catalogue/recipes/h/hot-pepper-sauce.md)
-- [Hot Sauce (Homemade)](../../catalogue/recipes/h/hot-sauce-homemade.md)
 - [Mexican Habanero Hot Sauce](../../catalogue/recipes/m/mexican-habanero-hot-sauce.md)
 - [Mexican Tequila Marinade](../../catalogue/recipes/m/mexican-tequila-marinade.md)
 - [Okpa (Boiled Bambara Bean Pudding)](../../catalogue/recipes/o/okpa-boiled-bambara-bean-pudding.md)
 - [Asun (Goat in Pepper Sauce)](../../catalogue/recipes/a/asun-goat-in-pepper-sauce.md)
+- [Hot Sauce (Homemade)](../../catalogue/recipes/h/hot-sauce-homemade.md)
 - [Banga Rice](../../catalogue/recipes/b/banga-rice.md)
-- [Dumboy and Pepper Soup](../../catalogue/recipes/d/dumboy-and-pepper-soup.md)
+- [Maple Barbecue Sauce](../../catalogue/recipes/m/maple-barbecue-sauce.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -17,24 +17,22 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 22 of our 62 recipes with cocoa powder have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 15 of our 62 recipes with cocoa powder have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[dark chocolate](../ingredients/dark-chocolate.md)**: 5 of our 62 recipes with cocoa powder have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[mascarpone](../ingredients/mascarpone.md)**: 7 of our 62 recipes with cocoa powder have it, 21.8 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 62 recipes with cocoa powder have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[margarine](../ingredients/margarine.md)**: 11 of our 62 recipes with cocoa powder have it, 5.0 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 10 of our 62 recipes with cocoa powder have it, 4.7 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 26 of our 62 recipes with cocoa powder have it, 2.2 times as often as by chance
-- **[kirsch](../ingredients/kirsch.md)**: 3 of our 62 recipes with cocoa powder have it, 29.3 times as often as by chance
-- **[soy milk](../ingredients/soy-milk.md)**: 3 of our 62 recipes with cocoa powder have it, 15.8 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 23 of our 62 recipes with cocoa powder have it, 1.9 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 15 of our 62 recipes with cocoa powder have it, 2.2 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 23 of our 63 recipes with cocoa powder have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 15 of our 63 recipes with cocoa powder have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[dark chocolate](../ingredients/dark-chocolate.md)**: 5 of our 63 recipes with cocoa powder have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[mascarpone](../ingredients/mascarpone.md)**: 7 of our 63 recipes with cocoa powder have it, 21.4 times as often as by chance
+- **[coffee](../ingredients/coffee.md)**: 3 of our 63 recipes with cocoa powder have it, 28.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 63 recipes with cocoa powder have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[heavy cream](../ingredients/heavy-cream.md)**: 11 of our 63 recipes with cocoa powder have it, 5.0 times as often as by chance
+- **[chocolate](../ingredients/chocolate.md)**: 4 of our 63 recipes with cocoa powder have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[margarine](../ingredients/margarine.md)**: 11 of our 63 recipes with cocoa powder have it, 4.9 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 27 of our 63 recipes with cocoa powder have it, 2.2 times as often as by chance
+- **[kirsch](../ingredients/kirsch.md)**: 3 of our 63 recipes with cocoa powder have it, 28.9 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 24 of our 63 recipes with cocoa powder have it, 1.9 times as often as by chance
 - **[crème de menthe](../ingredients/creme-de-menthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[coffee extract](../ingredients/coffee-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[cream liqueur](../ingredients/cream-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[whipped cream](../ingredients/whipped-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[coffee](../ingredients/coffee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
-- **[chocolate](../ingredients/chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[coffee liqueur](../ingredients/coffee-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[cocoa mass](../ingredients/cocoa-mass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[instant coffee](../ingredients/instant-coffee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
@@ -86,12 +84,12 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_33967](http://aims.fao.org/aos/agrovoc/c_33967) · [Britannica topic/cocoa-food](https://www.britannica.com/topic/cocoa-food)
 
-## Recipes (62)
+## Recipes (63)
 
-- [Chocolate Truffles](../../catalogue/recipes/c/chocolate-truffles.md)
 - [Hot Cocoa](../../catalogue/recipes/h/hot-cocoa.md)
 - [Chocolate Mousse (Vegan)](../../catalogue/recipes/c/chocolate-mousse-vegan.md)
 - [Chocolate Sandesh](../../catalogue/recipes/c/chocolate-sandesh.md)
+- [Chocolate Truffles](../../catalogue/recipes/c/chocolate-truffles.md)
 - [Simple Chocolate Cheese Pie](../../catalogue/recipes/s/simple-chocolate-cheese-pie.md)
 - [Brigadeiro (Brazilian Chocolate Fudge)](../../catalogue/recipes/b/brigadeiro-brazilian-chocolate-fudge.md)
 - [Chocolate-Jalapeno Truffles](../../catalogue/recipes/c/chocolate-jalapeno-truffles.md)

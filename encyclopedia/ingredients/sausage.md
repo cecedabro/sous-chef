@@ -33,7 +33,7 @@ Food usually made from ground meat with a skin around it. [Wikipedia](https://en
 
 ## Goes with
 
-- **[bacon](../ingredients/bacon.md)**: 3 of our 11 recipes with sausage have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[bacon](../ingredients/bacon.md)**: 4 of our 13 recipes with sausage have it, 12.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[black pudding](../ingredients/black-pudding.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[pepperoni](../ingredients/pepperoni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
@@ -83,16 +83,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_6824](http://aims.fao.org/aos/agrovoc/c_6824) · [Britannica topic/sausage](https://www.britannica.com/topic/sausage)
 
-## Recipes (11)
+## Recipes (13)
 
 - [Killer Queso Dip](../../catalogue/recipes/k/killer-queso-dip.md)
 - [Nigerian Cheesy Sausage Masa](../../catalogue/recipes/n/nigerian-cheesy-sausage-masa.md)
+- [Toad in the Hole](../../catalogue/recipes/t/toad-in-the-hole.md)
 - [Quick Tomato Noodle Soup](../../catalogue/recipes/q/quick-tomato-noodle-soup.md)
 - [Scrambled Eggs with Sausage](../../catalogue/recipes/s/scrambled-eggs-with-sausage.md)
 - [Pasta with Sausage](../../catalogue/recipes/p/pasta-with-sausage.md)
 - [Bigos (Polish Cabbage Meat Stew)](../../catalogue/recipes/b/bigos-polish-cabbage-meat-stew.md)
 - [Coddle](../../catalogue/recipes/c/coddle.md)
-- [Choucroute (Sauerkraut with Meat and Potatoes)](../../catalogue/recipes/c/choucroute-sauerkraut-with-meat-and-potatoes.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

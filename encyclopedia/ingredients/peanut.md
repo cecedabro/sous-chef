@@ -29,17 +29,18 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[rice](../ingredients/rice.md)**: 8 of our 32 recipes with peanut have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[asafoetida](../ingredients/asafoetida.md)**: 6 of our 32 recipes with peanut have it, 29.4 times as often as by chance
-- **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 32 recipes with peanut have it, 16.6 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 32 recipes with peanut have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 15 of our 32 recipes with peanut have it, 2.6 times as often as by chance
-- **[sesame seed](../ingredients/sesame-seed.md)**: 3 of our 32 recipes with peanut have it, 9.7 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 32 recipes with peanut have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 32 recipes with peanut have it, 8.8 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 5 of our 32 recipes with peanut have it, 4.5 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 32 recipes with peanut have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cilantro](../ingredients/cilantro.md)**: 4 of our 32 recipes with peanut have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[asafoetida](../ingredients/asafoetida.md)**: 6 of our 38 recipes with peanut have it, 24.8 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 8 of our 38 recipes with peanut have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[corn syrup](../ingredients/corn-syrup.md)**: 3 of our 38 recipes with peanut have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 20 of our 38 recipes with peanut have it, 2.9 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 38 recipes with peanut have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 38 recipes with peanut have it, 14.0 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 6 of our 38 recipes with peanut have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 38 recipes with peanut have it, 12.4 times as often as by chance
+- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 38 recipes with peanut have it, 10.2 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 38 recipes with peanut have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[sesame seed](../ingredients/sesame-seed.md)**: 3 of our 38 recipes with peanut have it, 8.2 times as often as by chance
+- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 38 recipes with peanut have it, 7.5 times as often as by chance
 - **[thai chili](../ingredients/thai-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
@@ -56,10 +57,11 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## In threes
 
 - [asafoetida](../ingredients/asafoetida.md) + [curry leaf](../ingredients/curry-leaf.md) + [peanut](../ingredients/peanut.md): 4 recipes
+- [paprika](../ingredients/paprika.md) + [peanut](../ingredients/peanut.md) + [tomato](../ingredients/tomato.md): 4 recipes
 - [asafoetida](../ingredients/asafoetida.md) + [mustard seed](../ingredients/mustard-seed.md) + [peanut](../ingredients/peanut.md): 3 recipes
 - [asafoetida](../ingredients/asafoetida.md) + [peanut](../ingredients/peanut.md) + [turmeric](../ingredients/turmeric.md): 3 recipes
-- [curry leaf](../ingredients/curry-leaf.md) + [mustard seed](../ingredients/mustard-seed.md) + [peanut](../ingredients/peanut.md): 3 recipes
-- [curry leaf](../ingredients/curry-leaf.md) + [peanut](../ingredients/peanut.md) + [turmeric](../ingredients/turmeric.md): 3 recipes
+- [bell pepper](../ingredients/bell-pepper.md) + [paprika](../ingredients/paprika.md) + [peanut](../ingredients/peanut.md): 3 recipes
+- [bell pepper](../ingredients/bell-pepper.md) + [peanut](../ingredients/peanut.md) + [tomato](../ingredients/tomato.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -68,7 +70,7 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Cuisines that use it most
 
 - [indian](../cuisines/indian.md): in 5 of 186 recipes
-- [nigerian](../cuisines/nigerian.md): in 4 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 4 of 153 recipes
 
 ## Nutrition per 100 g
 
@@ -115,16 +117,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/peanut](https://www.britannica.com/plant/peanut) · [GBIF 5353770](https://www.gbif.org/species/5353770) · [NCBI taxonomy 3818](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3818) · [Plants For A Future Arachis hypogaea](https://pfaf.org/user/Plant.aspx?LatinName=Arachis%20hypogaea) · [World Flora Online wfo-0000174378](https://www.worldfloraonline.org/taxon/wfo-0000174378)
 
-## Recipes (32)
+## Recipes (38)
 
 - [Nigerian Toasted Groundnuts](../../catalogue/recipes/n/nigerian-toasted-groundnuts.md)
+- [Peanut Milk](../../catalogue/recipes/p/peanut-milk.md)
 - [Abacha Mmiri (Soaked Cassava Flakes)](../../catalogue/recipes/a/abacha-mmiri-soaked-cassava-flakes.md)
 - [Kunun Gyada (Groundnut and Rice Gruel)](../../catalogue/recipes/k/kunun-gyada-groundnut-and-rice-gruel.md)
-- [Peanut Milk](../../catalogue/recipes/p/peanut-milk.md)
+- [Homemade Peanut Butter](../../catalogue/recipes/h/homemade-peanut-butter.md)
 - [Microwave Peanut Brittle](../../catalogue/recipes/m/microwave-peanut-brittle.md)
 - [Thobwa la Mtedza (Malawian Sesame Seed Drink)](../../catalogue/recipes/t/thobwa-la-mtedza-malawian-sesame-seed-drink.md)
 - [Peanut Curry Sauce](../../catalogue/recipes/p/peanut-curry-sauce.md)
-- [Kuli-kuli](../../catalogue/recipes/k/kuli-kuli.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

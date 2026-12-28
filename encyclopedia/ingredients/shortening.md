@@ -26,11 +26,11 @@ decilitre: about 86.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[egg](../ingredients/egg.md)**: 35 of our 61 recipes with shortening have it, 3.0 times as often as by chance
 - **[baking soda](../ingredients/baking-soda.md)**: 9 of our 61 recipes with shortening have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[milk](../ingredients/milk.md)**: 22 of our 61 recipes with shortening have it, 3.2 times as often as by chance
-- **[cream of tartar](../ingredients/cream-of-tartar.md)**: 6 of our 61 recipes with shortening have it, 15.4 times as often as by chance
+- **[cream of tartar](../ingredients/cream-of-tartar.md)**: 6 of our 61 recipes with shortening have it, 15.5 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 14 of our 61 recipes with shortening have it, 3.6 times as often as by chance
-- **[cornmeal](../ingredients/cornmeal.md)**: 5 of our 61 recipes with shortening have it, 6.7 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 12 of our 61 recipes with shortening have it, 2.4 times as often as by chance
-- **[orange zest](../ingredients/orange-zest.md)**: 3 of our 61 recipes with shortening have it, 8.3 times as often as by chance
+- **[cornmeal](../ingredients/cornmeal.md)**: 5 of our 61 recipes with shortening have it, 6.6 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 13 of our 61 recipes with shortening have it, 2.6 times as often as by chance
+- **[orange zest](../ingredients/orange-zest.md)**: 3 of our 61 recipes with shortening have it, 8.4 times as often as by chance
 - **[duck confit](../ingredients/duck-confit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[pheasant](../ingredients/pheasant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
@@ -87,8 +87,8 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 ## Recipes (61)
 
 - [Cake Pan Goop](../../catalogue/recipes/c/cake-pan-goop.md)
-- [Bubble and Squeak](../../catalogue/recipes/b/bubble-and-squeak.md)
 - [Biscuit Mix for Backpacking](../../catalogue/recipes/b/biscuit-mix-for-backpacking.md)
+- [Bubble and Squeak](../../catalogue/recipes/b/bubble-and-squeak.md)
 - [Fusion Spice Cookie (Gluten-Free)](../../catalogue/recipes/f/fusion-spice-cookie-gluten-free.md)
 - [Homemade Pie Crust](../../catalogue/recipes/h/homemade-pie-crust.md)
 - [Fry Bread I](../../catalogue/recipes/f/fry-bread-i.md)

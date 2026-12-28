@@ -21,12 +21,12 @@ Brewed beverage made from seeds of Coffea genus. [Wikipedia](https://en.wikipedi
 
 ## Goes with
 
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 6 recipes with coffee have it, 12.3 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 6 recipes with coffee have it, 6.1 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 3 of our 7 recipes with coffee have it, 28.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[nutmeg](../ingredients/nutmeg.md)**: 4 of our 7 recipes with coffee have it, 13.9 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 7 recipes with coffee have it, 7.0 times as often as by chance
 - **[cream liqueur](../ingredients/cream-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[whipped cream](../ingredients/whipped-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[coffee liqueur](../ingredients/coffee-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[ladyfinger](../ingredients/ladyfinger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[chocolate syrup](../ingredients/chocolate-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[hot chocolate mix](../ingredients/hot-chocolate-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -87,7 +87,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/coffee](https://www.britannica.com/topic/coffee)
 
-## Recipes (6)
+## Recipes (7)
 
 - [Cola de Mono](../../catalogue/recipes/c/cola-de-mono.md)
 - [Gingerbread Pancakes II](../../catalogue/recipes/g/gingerbread-pancakes-ii.md)
@@ -95,6 +95,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Chokladboll (Swedish Chocolate Balls)](../../catalogue/recipes/c/chokladboll-swedish-chocolate-balls.md)
 - [Fred Steak Marinade](../../catalogue/recipes/f/fred-steak-marinade.md)
 - [Mincemeat](../../catalogue/recipes/m/mincemeat.md)
+- [Soft Spice Cookie](../../catalogue/recipes/s/soft-spice-cookie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

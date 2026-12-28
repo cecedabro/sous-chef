@@ -25,8 +25,8 @@ decilitre: about 104 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Goes with
 
-- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 29 recipes with orange juice have it, 12.9 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 29 recipes with orange juice have it, 1.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 29 recipes with orange juice have it, 12.2 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 29 recipes with orange juice have it, 1.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.80); not in our own recipes
 - **[ginger ale](../ingredients/ginger-ale.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes

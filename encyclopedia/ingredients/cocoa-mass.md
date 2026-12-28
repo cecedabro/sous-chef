@@ -13,11 +13,12 @@ Pure cocoa mass in liquid, semi-liquid, solid or semi-solid form. [Wikipedia](ht
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 8 recipes with cocoa mass have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 8 recipes with cocoa mass have it, 48.2 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 7 of our 8 recipes with cocoa mass have it, 4.5 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 4 of our 8 recipes with cocoa mass have it, 14.0 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 8 recipes with cocoa mass have it, 7.0 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 6 of our 9 recipes with cocoa mass have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[egg](../ingredients/egg.md)**: 8 of our 9 recipes with cocoa mass have it, 4.6 times as often as by chance
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 9 recipes with cocoa mass have it, 42.9 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 4 of our 9 recipes with cocoa mass have it, 12.5 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 4 of our 9 recipes with cocoa mass have it, 8.3 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 9 recipes with cocoa mass have it, 10.8 times as often as by chance
 - **[chocolate](../ingredients/chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[coffee extract](../ingredients/coffee-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
@@ -69,16 +70,16 @@ That table has no number for these, so they come from another one: Selenium: Bak
 
 [Britannica topic/chocolate-liquor](https://www.britannica.com/topic/chocolate-liquor)
 
-## Recipes (8)
+## Recipes (9)
 
 - [Fudge Frosting](../../catalogue/recipes/f/fudge-frosting.md)
 - [Bête Noire (Flourless Chocolate Cake)](../../catalogue/recipes/b/bete-noire-flourless-chocolate-cake.md)
 - [Brown Sugar Brownies](../../catalogue/recipes/b/brown-sugar-brownies.md)
 - [Rich Brownies](../../catalogue/recipes/r/rich-brownies.md)
+- [Chocolate Crinkles](../../catalogue/recipes/c/chocolate-crinkles.md)
 - [Saucepan Fudge Crackle Cookies](../../catalogue/recipes/s/saucepan-fudge-crackle-cookies.md)
 - [Mexican Chocolate Cake with Mocha Buttercream](../../catalogue/recipes/m/mexican-chocolate-cake-with-mocha-buttercream.md)
 - [Whole-Wheat Chocolate Cake with Nuts](../../catalogue/recipes/w/whole-wheat-chocolate-cake-with-nuts.md)
-- [Indulgent Chocolate Torte](../../catalogue/recipes/i/indulgent-chocolate-torte.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -18,9 +18,9 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Goes with
 
 - **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 44 recipes with white pepper have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[shallot](../ingredients/shallot.md)**: 5 of our 44 recipes with white pepper have it, 5.9 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 5 of our 44 recipes with white pepper have it, 5.1 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 6 of our 44 recipes with white pepper have it, 4.0 times as often as by chance
+- **[shallot](../ingredients/shallot.md)**: 5 of our 44 recipes with white pepper have it, 6.0 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 5 of our 44 recipes with white pepper have it, 5.0 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 6 of our 44 recipes with white pepper have it, 3.9 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 5 of our 44 recipes with white pepper have it, 2.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[cumin](../ingredients/cumin.md)**: 4 of our 44 recipes with white pepper have it, 1.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[green peppercorn](../ingredients/green-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes

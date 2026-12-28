@@ -12,10 +12,10 @@ decilitre: about 95.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[gochujang](../ingredients/gochujang.md)**: 3 of our 17 recipes with tabasco have it, 149.6 times as often as by chance
+- **[gochujang](../ingredients/gochujang.md)**: 3 of our 17 recipes with tabasco have it, 149.9 times as often as by chance
 - **[cabbage](../ingredients/cabbage.md)**: 3 of our 17 recipes with tabasco have it, 16.3 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 4 of our 17 recipes with tabasco have it, 8.2 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 3 of our 17 recipes with tabasco have it, 12.5 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 3 of our 17 recipes with tabasco have it, 12.1 times as often as by chance
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[tomato juice](../ingredients/tomato-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[horseradish](../ingredients/horseradish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
@@ -66,8 +66,8 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 - [Grand Union Bacon](../../catalogue/recipes/g/grand-union-bacon.md)
 - [Patatas bravas](../../catalogue/recipes/nl/patatas-bravas.md)
-- [Seafood Cocktail Sauce](../../catalogue/recipes/s/seafood-cocktail-sauce.md)
 - [Original Texas-Style Chili](../../catalogue/recipes/o/original-texas-style-chili.md)
+- [Seafood Cocktail Sauce](../../catalogue/recipes/s/seafood-cocktail-sauce.md)
 - [Beer Marinated Shrimp](../../catalogue/recipes/b/beer-marinated-shrimp.md)
 - [Egg with Cabbage and Turkish Sausage](../../catalogue/recipes/e/egg-with-cabbage-and-turkish-sausage.md)
 - [Pasta with Red Pepper and Goat Cheese](../../catalogue/recipes/p/pasta-with-red-pepper-and-goat-cheese.md)

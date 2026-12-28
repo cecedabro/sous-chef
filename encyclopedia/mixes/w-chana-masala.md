@@ -9,8 +9,8 @@ Source: [Chana masala](../../catalogue/mixes/chana-masala.md). A script picked t
 - [Curry powder](../mixes/w-curry-powder.md): shares ginger, chili pepper, coriander seed, cumin, turmeric
 - [Bafat](../mixes/w-bafat.md): shares chili pepper, coriander seed, cumin, turmeric
 - [Meat Masala](../mixes/m-meat-masala.md): shares chili pepper, coriander seed, cumin, turmeric
+- [Tandoori Masala](../mixes/t-tandoori-masala.md): shares garlic, ginger, coriander seed, cumin, cilantro
 - [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md): shares ginger, coriander seed, cumin, cilantro
-- [Advieh](../mixes/w-advieh.md): shares ginger, coriander seed, cumin, turmeric
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

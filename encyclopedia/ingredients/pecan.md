@@ -21,15 +21,17 @@ decilitre: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[bourbon](../ingredients/bourbon.md)**: 4 of our 27 recipes with pecan have it, 104.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[corn syrup](../ingredients/corn-syrup.md)**: 5 of our 27 recipes with pecan have it, 39.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[bourbon](../ingredients/bourbon.md)**: 4 of our 27 recipes with pecan have it, 104.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[corn syrup](../ingredients/corn-syrup.md)**: 5 of our 27 recipes with pecan have it, 39.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[sweet potato](../ingredients/sweet-potato.md)**: 4 of our 27 recipes with pecan have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 11 of our 27 recipes with pecan have it, 7.9 times as often as by chance
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 27 recipes with pecan have it, 23.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 11 of our 27 recipes with pecan have it, 6.4 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 10 of our 27 recipes with pecan have it, 7.2 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 27 recipes with pecan have it, 19.6 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 27 recipes with pecan have it, 19.2 times as often as by chance
 - **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 27 recipes with pecan have it, 12.1 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 14 of our 27 recipes with pecan have it, 2.7 times as often as by chance
 - **[margarine](../ingredients/margarine.md)**: 5 of our 27 recipes with pecan have it, 5.2 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 6 of our 27 recipes with pecan have it, 4.1 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 6 of our 27 recipes with pecan have it, 4.2 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 12 of our 27 recipes with pecan have it, 2.3 times as often as by chance
 - **[mace](../ingredients/mace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[caramel](../ingredients/caramel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -90,12 +92,12 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 - [Dump Cake](../../catalogue/recipes/d/dump-cake.md)
 - [Glazed Sweet Potatoes](../../catalogue/recipes/g/glazed-sweet-potatoes.md)
-- [Chocolate Bourbon Pecan Pie](../../catalogue/recipes/c/chocolate-bourbon-pecan-pie.md)
 - [Nutty Buddy Chocolate Cookie Bars](../../catalogue/recipes/n/nutty-buddy-chocolate-cookie-bars.md)
+- [Chocolate Bourbon Pecan Pie](../../catalogue/recipes/c/chocolate-bourbon-pecan-pie.md)
 - [Denver Crunch](../../catalogue/recipes/d/denver-crunch.md)
-- [Layered Pecan Pie](../../catalogue/recipes/l/layered-pecan-pie.md)
 - [Quick and Delicious Pineapple Upside-Down Cake](../../catalogue/recipes/q/quick-and-delicious-pineapple-upside-down-cake.md)
 - [Toasted Baguette Slices with Pecan Butter, Brie and Apples](../../catalogue/recipes/t/toasted-baguette-slices-with-pecan-butter-brie-and-apples.md)
+- [Layered Pecan Pie](../../catalogue/recipes/l/layered-pecan-pie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

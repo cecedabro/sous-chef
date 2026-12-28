@@ -30,13 +30,14 @@ Genus of fishes. Latin: *Thunnus*. [Wikipedia](https://en.wikipedia.org/wiki/Thu
 
 ## Goes with
 
-- **[pea](../ingredients/pea.md)**: 3 of our 10 recipes with tuna have it, 22.7 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 10 recipes with tuna have it, 14.3 times as often as by chance
+- **[pea](../ingredients/pea.md)**: 3 of our 10 recipes with tuna have it, 22.8 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 10 recipes with tuna have it, 14.2 times as often as by chance
 - **[wasabi](../ingredients/wasabi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[relish](../ingredients/relish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[noodle](../ingredients/noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[egg noodle](../ingredients/egg-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[potato chips](../ingredients/potato-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pimiento](../ingredients/pimiento.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

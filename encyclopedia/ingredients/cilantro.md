@@ -17,18 +17,19 @@ decilitre: about 6.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sourc
 
 ## Goes with
 
-- **[cumin](../ingredients/cumin.md)**: 98 of our 239 recipes with cilantro have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[turmeric](../ingredients/turmeric.md)**: 57 of our 239 recipes with cilantro have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 50 of our 239 recipes with cilantro have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 36 of our 239 recipes with cilantro have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[chile powder](../ingredients/chile-powder.md)**: 29 of our 239 recipes with cilantro have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[ginger](../ingredients/ginger.md)**: 42 of our 239 recipes with cilantro have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[tomato](../ingredients/tomato.md)**: 76 of our 239 recipes with cilantro have it, 3.6 times as often as by chance
-- **[lime](../ingredients/lime.md)**: 20 of our 239 recipes with cilantro have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[garam masala](../ingredients/garam-masala.md)**: 16 of our 239 recipes with cilantro have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[berbere](../ingredients/berbere.md)**: 19 of our 239 recipes with cilantro have it, 15.3 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 53 of our 239 recipes with cilantro have it, 4.1 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 95 of our 239 recipes with cilantro have it, 2.2 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 98 of our 240 recipes with cilantro have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[turmeric](../ingredients/turmeric.md)**: 57 of our 240 recipes with cilantro have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 50 of our 240 recipes with cilantro have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 36 of our 240 recipes with cilantro have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[ginger](../ingredients/ginger.md)**: 44 of our 240 recipes with cilantro have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[chile powder](../ingredients/chile-powder.md)**: 29 of our 240 recipes with cilantro have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[tomato](../ingredients/tomato.md)**: 76 of our 240 recipes with cilantro have it, 3.6 times as often as by chance
+- **[lime](../ingredients/lime.md)**: 20 of our 240 recipes with cilantro have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[garam masala](../ingredients/garam-masala.md)**: 16 of our 240 recipes with cilantro have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[berbere](../ingredients/berbere.md)**: 19 of our 240 recipes with cilantro have it, 15.3 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 53 of our 240 recipes with cilantro have it, 4.1 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 99 of our 240 recipes with cilantro have it, 2.3 times as often as by chance
+- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 10 of our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
@@ -40,7 +41,6 @@ decilitre: about 6.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sourc
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[curry paste](../ingredients/curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[moong dal](../ingredients/moong-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[jaggery](../ingredients/jaggery.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 
 ## In threes
 
@@ -119,16 +119,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_10097](http://aims.fao.org/aos/agrovoc/c_10097) · [Britannica plant/coriander](https://www.britannica.com/plant/coriander) · [GBIF 3034871](https://www.gbif.org/species/3034871) · [NCBI taxonomy 4047](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4047) · [World Flora Online wfo-0000621274](https://www.worldfloraonline.org/taxon/wfo-0000621274)
 
-## Recipes (239)
+## Recipes (240)
 
 - [Salsa Fresca](../../catalogue/recipes/s/salsa-fresca.md)
 - [Black Bean Soup and Salsa Verde](../../catalogue/recipes/b/black-bean-soup-and-salsa-verde.md)
 - [Farofa](../../catalogue/recipes/f/farofa.md)
 - [Puerto Rican Sofrito](../../catalogue/recipes/p/puerto-rican-sofrito.md)
-- [Chuu Chee Fish](../../catalogue/recipes/c/chuu-chee-fish.md)
 - [Coconut Chutney (North Indian)](../../catalogue/recipes/c/coconut-chutney-north-indian.md)
 - [Coriander Chutney](../../catalogue/recipes/c/coriander-chutney.md)
 - [Corom Chatni (Mango Chutney with Hot Chillies)](../../catalogue/recipes/c/corom-chatni-mango-chutney-with-hot-chillies.md)
+- [Recaíto (Puerto Rican Culantro Sauce)](../../catalogue/recipes/r/recaito-puerto-rican-culantro-sauce.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

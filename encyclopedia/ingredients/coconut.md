@@ -17,15 +17,16 @@ piece: about 270 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[jaggery](../ingredients/jaggery.md)**: 3 of our 35 recipes with coconut have it, 36.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[rice flour](../ingredients/rice-flour.md)**: 5 of our 35 recipes with coconut have it, 26.3 times as often as by chance
-- **[tamarind paste](../ingredients/tamarind-paste.md)**: 3 of our 35 recipes with coconut have it, 51.9 times as often as by chance
-- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 35 recipes with coconut have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 35 recipes with coconut have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 3 of our 35 recipes with coconut have it, 22.7 times as often as by chance
-- **[ghee](../ingredients/ghee.md)**: 3 of our 35 recipes with coconut have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 35 recipes with coconut have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[cilantro](../ingredients/cilantro.md)**: 5 of our 35 recipes with coconut have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[jaggery](../ingredients/jaggery.md)**: 3 of our 37 recipes with coconut have it, 34.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[rice flour](../ingredients/rice-flour.md)**: 5 of our 37 recipes with coconut have it, 23.9 times as often as by chance
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: 3 of our 37 recipes with coconut have it, 49.2 times as often as by chance
+- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 37 recipes with coconut have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[cassava](../ingredients/cassava.md)**: 3 of our 37 recipes with coconut have it, 26.5 times as often as by chance
+- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 37 recipes with coconut have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 3 of our 37 recipes with coconut have it, 21.5 times as often as by chance
+- **[ghee](../ingredients/ghee.md)**: 3 of our 37 recipes with coconut have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 37 recipes with coconut have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cilantro](../ingredients/cilantro.md)**: 5 of our 37 recipes with coconut have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
 - **[agave syrup](../ingredients/agave-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[coconut oil](../ingredients/coconut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -36,8 +37,8 @@ piece: about 270 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[sunflower seed](../ingredients/sunflower-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[puffed rice](../ingredients/puffed-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[puffed rice](../ingredients/puffed-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
 ## In threes
 
@@ -61,9 +62,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Coconut), C
 
 ## Cuisines that use it most
 
-- [thai](../cuisines/thai.md): in 3 of 40 recipes
+- [thai](../cuisines/thai.md): in 4 of 40 recipes
 - [indian](../cuisines/indian.md): in 13 of 186 recipes
-- [nigerian](../cuisines/nigerian.md): in 4 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 4 of 153 recipes
 
 ## Nutrition per 100 g
 
@@ -112,15 +113,15 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_25470](http://aims.fao.org/aos/agrovoc/c_25470) · [Britannica topic/coconut](https://www.britannica.com/topic/coconut)
 
-## Recipes (35)
+## Recipes (37)
 
 - [Homemade Coconut Milk](../../catalogue/recipes/h/homemade-coconut-milk.md)
-- [Abacha Mmiri (Soaked Cassava Flakes)](../../catalogue/recipes/a/abacha-mmiri-soaked-cassava-flakes.md)
 - [Gurudi (Nigerian Coconut Biscuit)](../../catalogue/recipes/g/gurudi-nigerian-coconut-biscuit.md)
 - [Misro (Indonesian Palm Sugar Cassava Fritters)](../../catalogue/recipes/m/misro-indonesian-palm-sugar-cassava-fritters.md)
 - [Nigerian Caramelized Coconut](../../catalogue/recipes/n/nigerian-caramelized-coconut.md)
 - [Puttu (Steamed Rice Flour and Coconut)](../../catalogue/recipes/p/puttu-steamed-rice-flour-and-coconut.md)
 - [Toasted Coconut Flakes](../../catalogue/recipes/t/toasted-coconut-flakes.md)
+- [Abacha Mmiri (Soaked Cassava Flakes)](../../catalogue/recipes/a/abacha-mmiri-soaked-cassava-flakes.md)
 - [Coconut Cream and Pound Cake with Moscatel (Bienmesabe)](../../catalogue/recipes/c/coconut-cream-and-pound-cake-with-moscatel-bienmesabe.md)
 
 ---

@@ -27,10 +27,10 @@ teaspoon: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[baking soda](../ingredients/baking-soda.md)**: 45 of our 227 recipes with baking powder have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[shortening](../ingredients/shortening.md)**: 26 of our 227 recipes with baking powder have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[milk](../ingredients/milk.md)**: 92 of our 227 recipes with baking powder have it, 3.6 times as often as by chance
-- **[buttermilk](../ingredients/buttermilk.md)**: 16 of our 227 recipes with baking powder have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[buttermilk](../ingredients/buttermilk.md)**: 16 of our 227 recipes with baking powder have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[cake flour](../ingredients/cake-flour.md)**: 7 of our 227 recipes with baking powder have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 9 of our 227 recipes with baking powder have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[cornmeal](../ingredients/cornmeal.md)**: 12 of our 227 recipes with baking powder have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cornmeal](../ingredients/cornmeal.md)**: 12 of our 227 recipes with baking powder have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 78 of our 227 recipes with baking powder have it, 1.9 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 35 of our 227 recipes with baking powder have it, 3.0 times as often as by chance
 

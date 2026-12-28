@@ -14,9 +14,10 @@ Counted in our own 94 open recipes, so this shows what those cooks do, not a who
 
 ## Other ingredients that stand out
 
-- [gruyère](../ingredients/gruyere.md): in 5 recipes, 20 times as often as in all recipes
+- [gruyère](../ingredients/gruyere.md): in 5 recipes, 19 times as often as in all recipes
 - [shallot](../ingredients/shallot.md): in 14 recipes, 8 times as often as in all recipes
 - [sherry](../ingredients/sherry.md): in 3 recipes, 7 times as often as in all recipes
+- [baguette](../ingredients/baguette.md): in 3 recipes, 7 times as often as in all recipes
 - [white wine](../ingredients/white-wine.md): in 11 recipes, 6 times as often as in all recipes
 - [puff pastry](../ingredients/puff-pastry.md): in 3 recipes, 5 times as often as in all recipes
 - [red wine](../ingredients/red-wine.md): in 6 recipes, 5 times as often as in all recipes
@@ -24,8 +25,7 @@ Counted in our own 94 open recipes, so this shows what those cooks do, not a who
 - [whole milk](../ingredients/whole-milk.md): in 3 recipes, 4 times as often as in all recipes
 - [heavy cream](../ingredients/heavy-cream.md): in 11 recipes, 3 times as often as in all recipes
 - [mushroom](../ingredients/mushroom.md): in 7 recipes, 3 times as often as in all recipes
-- [leek](../ingredients/leek.md): in 4 recipes, 2.7 times as often as in all recipes
-- [cream](../ingredients/cream.md): in 5 recipes, 2.7 times as often as in all recipes
+- [bacon](../ingredients/bacon.md): in 7 recipes, 2.9 times as often as in all recipes
 
 ## Flavours that return in threes
 
@@ -40,7 +40,7 @@ Counted in our own 94 open recipes, so this shows what those cooks do, not a who
 
 ## Methods
 
-- [boil](../methods/boil.md): 37% of the recipes (35% overall)
+- [boil](../methods/boil.md): 37% of the recipes (34% overall)
 - [bake](../methods/bake.md): 35% of the recipes (29% overall)
 - [fry](../methods/fry.md): 33% of the recipes (32% overall)
 - [simmer](../methods/simmer.md): 27% of the recipes (19% overall)

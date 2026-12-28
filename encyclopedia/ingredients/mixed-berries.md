@@ -9,8 +9,8 @@
 
 ## Goes with
 
-- **[egg white](../ingredients/egg-white.md)**: 3 of our 5 recipes with mixed berries have it, 33.9 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 5 recipes with mixed berries have it, 17.5 times as often as by chance
+- **[egg white](../ingredients/egg-white.md)**: 3 of our 5 recipes with mixed berries have it, 33.5 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 5 recipes with mixed berries have it, 17.3 times as often as by chance
 
 ## Nutrition per 100 g
 

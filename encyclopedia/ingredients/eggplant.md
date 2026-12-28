@@ -17,21 +17,21 @@ decilitre cubes: about 34.7 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[zucchini](../ingredients/zucchini.md)**: 6 of our 42 recipes with eggplant have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[zucchini](../ingredients/zucchini.md)**: 6 of our 42 recipes with eggplant have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[tomato](../ingredients/tomato.md)**: 17 of our 42 recipes with eggplant have it, 4.6 times as often as by chance
 - **[tahini](../ingredients/tahini.md)**: 3 of our 42 recipes with eggplant have it, 23.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[okra](../ingredients/okra.md)**: 6 of our 42 recipes with eggplant have it, 22.4 times as often as by chance
+- **[okra](../ingredients/okra.md)**: 6 of our 42 recipes with eggplant have it, 22.5 times as often as by chance
 - **[squash](../ingredients/squash.md)**: 3 of our 42 recipes with eggplant have it, 43.3 times as often as by chance
 - **[chile powder](../ingredients/chile-powder.md)**: 4 of our 42 recipes with eggplant have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[turmeric](../ingredients/turmeric.md)**: 5 of our 42 recipes with eggplant have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[turmeric](../ingredients/turmeric.md)**: 5 of our 42 recipes with eggplant have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[basil](../ingredients/basil.md)**: 6 of our 42 recipes with eggplant have it, 5.4 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 15 of our 42 recipes with eggplant have it, 2.4 times as often as by chance
-- **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 42 recipes with eggplant have it, 13.2 times as often as by chance
+- **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 42 recipes with eggplant have it, 12.1 times as often as by chance
 - **[bell pepper](../ingredients/bell-pepper.md)**: 5 of our 42 recipes with eggplant have it, 5.7 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 16 of our 42 recipes with eggplant have it, 2.1 times as often as by chance
 - **[curry leaf](../ingredients/curry-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[ghee](../ingredients/ghee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[yellow squash](../ingredients/yellow-squash.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[marinara sauce](../ingredients/marinara-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[ricotta salata](../ingredients/ricotta-salata.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes

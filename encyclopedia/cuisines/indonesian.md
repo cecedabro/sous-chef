@@ -4,9 +4,9 @@ Counted in our own 36 open recipes, so this shows what those cooks do, not a who
 
 ## Spices and herbs that stand out
 
+- [salam leaf](../ingredients/salam-leaf.md): in 3 recipes, and in no other cuisine we have
 - [fresh turmeric](../ingredients/fresh-turmeric.md): in 4 recipes, and in no other cuisine we have
 - [candlenut](../ingredients/candlenut.md): in 4 recipes, and in no other cuisine we have
-- [salam leaf](../ingredients/salam-leaf.md): in 3 recipes, and in no other cuisine we have
 - [turmeric](../ingredients/turmeric.md): in 5 recipes, 4 times as often as in all recipes
 - [coriander seed](../ingredients/coriander-seed.md): in 4 recipes, 2.8 times as often as in all recipes
 
@@ -40,7 +40,7 @@ Counted in our own 36 open recipes, so this shows what those cooks do, not a who
 
 ## Methods
 
-- [boil](../methods/boil.md): 56% of the recipes (35% overall)
+- [boil](../methods/boil.md): 56% of the recipes (34% overall)
 - [fry](../methods/fry.md): 50% of the recipes (32% overall)
 - [simmer](../methods/simmer.md): 14% of the recipes (19% overall)
 - [bake](../methods/bake.md): 11% of the recipes (29% overall)

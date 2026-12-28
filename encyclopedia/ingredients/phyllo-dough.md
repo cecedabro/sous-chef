@@ -77,8 +77,8 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 - [Baklava I](../../catalogue/recipes/b/baklava-i.md)
 - [Baklava II](../../catalogue/recipes/b/baklava-ii.md)
 - [Baklava with Pistachio Nuts](../../catalogue/recipes/b/baklava-with-pistachio-nuts.md)
-- [Radish Pie](../../catalogue/recipes/r/radish-pie.md)
 - [Galaktoboureko (Greek Semolina Custard Pastry)](../../catalogue/recipes/g/galaktoboureko-greek-semolina-custard-pastry.md)
+- [Radish Pie](../../catalogue/recipes/r/radish-pie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -13,10 +13,10 @@ Sugar extracted from the sap of palm trees. [Wikipedia](https://en.wikipedia.org
 
 ## Goes with
 
-- **[coconut milk](../ingredients/coconut-milk.md)**: 5 of our 14 recipes with palm sugar have it, 25.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 14 recipes with palm sugar have it, 90.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
-- **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 14 recipes with palm sugar have it, 53.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 14 recipes with palm sugar have it, 27.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[coconut milk](../ingredients/coconut-milk.md)**: 5 of our 14 recipes with palm sugar have it, 25.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 14 recipes with palm sugar have it, 91.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 14 recipes with palm sugar have it, 53.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 14 recipes with palm sugar have it, 27.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[shallot](../ingredients/shallot.md)**: 3 of our 14 recipes with palm sugar have it, 11.2 times as often as by chance
 - **[tamarind](../ingredients/tamarind.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 2 of our own recipes
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
@@ -79,8 +79,8 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - [Kleefrijst met klapper en gula djawa](../../catalogue/recipes/nl/kleefrijst-met-klapper-en-gula-djawa.md)
 - [Klepon (Indonesian Sweet Boiled Rice Cake)](../../catalogue/recipes/k/klepon-indonesian-sweet-boiled-rice-cake.md)
 - [Awug](../../catalogue/recipes/a/awug.md)
-- [Khanom Tian (Thai Coconut Rice Dumplings)](../../catalogue/recipes/k/khanom-tian-thai-coconut-rice-dumplings.md)
 - [Bubur Ketan Hitam (Sweet Black Rice with Coconut Milk)](../../catalogue/recipes/b/bubur-ketan-hitam-sweet-black-rice-with-coconut-milk.md)
+- [Khanom Tian (Thai Coconut Rice Dumplings)](../../catalogue/recipes/k/khanom-tian-thai-coconut-rice-dumplings.md)
 - [Pineapple Curry](../../catalogue/recipes/p/pineapple-curry.md)
 - [Rujak Cingur (Indonesian Cow Snout Salad)](../../catalogue/recipes/r/rujak-cingur-indonesian-cow-snout-salad.md)
 - [Sweet Pork Condiment](../../catalogue/recipes/s/sweet-pork-condiment.md)

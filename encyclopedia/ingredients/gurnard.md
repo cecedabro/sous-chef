@@ -43,5 +43,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/sea-robin](https://www.britannica.com/animal/sea-robin) · [GBIF 8635](https://www.gbif.org/species/8635) · [NCBI taxonomy 27774](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=27774)
 
+## Recipes (1)
+
+- [Bouillabaisse](../../catalogue/recipes/b/bouillabaisse.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

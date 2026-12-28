@@ -22,10 +22,10 @@ decilitre: about 103.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[pepperoni](../ingredients/pepperoni.md)**: 3 of our 5 recipes with pizza sauce have it, 363.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
-- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 5 recipes with pizza sauce have it, 59.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[parmesan](../ingredients/parmesan.md)**: 3 of our 5 recipes with pizza sauce have it, 22.7 times as often as by chance
-- **[pizza base](../ingredients/pizza-base.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
+- **[pepperoni](../ingredients/pepperoni.md)**: 3 of our 5 recipes with pizza sauce have it, 364.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
+- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 5 recipes with pizza sauce have it, 59.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[parmesan](../ingredients/parmesan.md)**: 3 of our 5 recipes with pizza sauce have it, 22.8 times as often as by chance
+- **[pizza base](../ingredients/pizza-base.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[pizza dough](../ingredients/pizza-dough.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[italian sausage](../ingredients/italian-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -79,8 +79,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 - [Mini English Muffin Pizzas](../../catalogue/recipes/m/mini-english-muffin-pizzas.md)
 - [Pizza Hot Dogs](../../catalogue/recipes/p/pizza-hot-dogs.md)
-- [Cheese-Stuffed Crust Pizza](../../catalogue/recipes/c/cheese-stuffed-crust-pizza.md)
 - [Mini Three-Cheese English Muffin Pizzas](../../catalogue/recipes/m/mini-three-cheese-english-muffin-pizzas.md)
+- [Cheese-Stuffed Crust Pizza](../../catalogue/recipes/c/cheese-stuffed-crust-pizza.md)
 - [Four in One Pizza](../../catalogue/recipes/f/four-in-one-pizza.md)
 
 ---
