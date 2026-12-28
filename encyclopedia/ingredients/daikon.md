@@ -13,15 +13,17 @@ Subspecies of plant. Latin: *Raphanus sativus subsp. acanthiformis*. [Wikipedia]
 
 ## Goes with
 
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 5 recipes with daikon have it, 17.3 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 5 recipes with daikon have it, 9.8 times as often as by chance
 - **[konjac](../ingredients/konjac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[ponzu](../ingredients/ponzu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
-- **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[yuzu](../ingredients/yuzu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[kombu](../ingredients/kombu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
-- **[miso](../ingredients/miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[miso](../ingredients/miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[taro](../ingredients/taro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[pork belly](../ingredients/pork-belly.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[shiso](../ingredients/shiso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -75,11 +77,13 @@ That table has no number for these, so they come from another one: Fibre: White 
 
 [GBIF 3687763](https://www.gbif.org/species/3687763) · [World Flora Online wfo-0001365557](https://www.worldfloraonline.org/taxon/wfo-0001365557)
 
-## Recipes (3)
+## Recipes (5)
 
 - [Miso Soup (Traditional)](../../catalogue/recipes/m/miso-soup-traditional.md)
 - [Agedashi Tofu](../../catalogue/recipes/a/agedashi-tofu.md)
+- [Stewed Vegan Maki](../../catalogue/recipes/s/stewed-vegan-maki.md)
 - [Sambar III](../../catalogue/recipes/s/sambar-iii.md)
+- [Bánh Mì](../../catalogue/recipes/b/banh-mi.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

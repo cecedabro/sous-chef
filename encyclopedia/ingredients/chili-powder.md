@@ -18,16 +18,16 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Goes with
 
 - **[cumin](../ingredients/cumin.md)**: 19 of our 48 recipes with chili powder have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[ground beef](../ingredients/ground-beef.md)**: 12 of our 48 recipes with chili powder have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[canned tomato](../ingredients/canned-tomato.md)**: 9 of our 48 recipes with chili powder have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ground beef](../ingredients/ground-beef.md)**: 13 of our 48 recipes with chili powder have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[canned tomato](../ingredients/canned-tomato.md)**: 10 of our 48 recipes with chili powder have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[kidney bean](../ingredients/kidney-bean.md)**: 5 of our 48 recipes with chili powder have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[black bean](../ingredients/black-bean.md)**: 5 of our 48 recipes with chili powder have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[black bean](../ingredients/black-bean.md)**: 5 of our 48 recipes with chili powder have it, 17.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 14 of our 48 recipes with chili powder have it, 5.4 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 10 of our 48 recipes with chili powder have it, 7.8 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 10 of our 48 recipes with chili powder have it, 7.2 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 10 of our 48 recipes with chili powder have it, 7.3 times as often as by chance
 - **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 4 of our 48 recipes with chili powder have it, 22.1 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 8 of our 48 recipes with chili powder have it, 6.1 times as often as by chance
-- **[cheddar](../ingredients/cheddar.md)**: 6 of our 48 recipes with chili powder have it, 9.1 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 8 of our 48 recipes with chili powder have it, 6.2 times as often as by chance
+- **[cheddar](../ingredients/cheddar.md)**: 6 of our 48 recipes with chili powder have it, 9.2 times as often as by chance
 - **[molasses](../ingredients/molasses.md)**: 5 of our 48 recipes with chili powder have it, 9.8 times as often as by chance
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
@@ -99,9 +99,9 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 - [Easy Chili](../../catalogue/recipes/e/easy-chili.md)
 - [Falafel Seitan Bratwurst](../../catalogue/recipes/f/falafel-seitan-bratwurst.md)
-- [Jailhouse Chili](../../catalogue/recipes/j/jailhouse-chili.md)
 - [South Texan Pinto Beans](../../catalogue/recipes/s/south-texan-pinto-beans.md)
 - [Barbecue Chicken Rub](../../catalogue/recipes/b/barbecue-chicken-rub.md)
+- [Jailhouse Chili](../../catalogue/recipes/j/jailhouse-chili.md)
 - [Steak Rub](../../catalogue/recipes/s/steak-rub.md)
 - [Taco Casserole](../../catalogue/recipes/t/taco-casserole.md)
 - [Cheese Enchilada](../../catalogue/recipes/c/cheese-enchilada.md)

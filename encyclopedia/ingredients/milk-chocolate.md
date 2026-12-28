@@ -81,8 +81,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/milk-chocolate](https://www.britannica.com/topic/milk-chocolate)
 
-## Recipes (6)
+## Recipes (7)
 
+- [Campfire S'mores](../../catalogue/recipes/c/campfire-s-mores.md)
 - [Chocoladeletter](../../catalogue/recipes/nl/chocoladeletter.md)
 - [Rocky Road Confectionery II](../../catalogue/recipes/r/rocky-road-confectionery-ii.md)
 - [Modeling Chocolate](../../catalogue/recipes/m/modeling-chocolate.md)

@@ -21,7 +21,7 @@ Edible kelp. [Wikipedia](https://en.wikipedia.org/wiki/Kombu) · [Nederlands](ht
 - **[dried shiitake](../ingredients/dried-shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[white miso](../ingredients/white-miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[konjac](../ingredients/konjac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
-- **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
+- **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[daikon](../ingredients/daikon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[nori](../ingredients/nori.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes

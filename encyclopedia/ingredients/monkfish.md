@@ -22,7 +22,7 @@ Species of anglerfish. Latin: *Lophius piscatorius*. [Wikipedia](https://en.wiki
 
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
@@ -72,9 +72,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 2415075](https://www.gbif.org/species/2415075) · [NCBI taxonomy 8074](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8074)
 
-## Recipes (1)
+## Recipes (2)
 
 - [Fish and Chips](../../catalogue/recipes/f/fish-and-chips.md)
+- [Bouillabaisse](../../catalogue/recipes/b/bouillabaisse.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

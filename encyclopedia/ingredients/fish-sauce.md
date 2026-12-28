@@ -21,16 +21,16 @@ decilitre: about 121.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[spring onion](../ingredients/spring-onion.md)**: 11 of our 33 recipes with fish sauce have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[spring onion](../ingredients/spring-onion.md)**: 12 of our 33 recipes with fish sauce have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[bean sprout](../ingredients/bean-sprout.md)**: 6 of our 33 recipes with fish sauce have it, 26.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[lemongrass](../ingredients/lemongrass.md)**: 4 of our 33 recipes with fish sauce have it, 30.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 33 recipes with fish sauce have it, 38.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[coconut milk](../ingredients/coconut-milk.md)**: 6 of our 33 recipes with fish sauce have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[lemongrass](../ingredients/lemongrass.md)**: 4 of our 33 recipes with fish sauce have it, 30.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 33 recipes with fish sauce have it, 38.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 5 of our 33 recipes with fish sauce have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[tamarind](../ingredients/tamarind.md)**: 3 of our 33 recipes with fish sauce have it, 35.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[tamarind](../ingredients/tamarind.md)**: 3 of our 33 recipes with fish sauce have it, 35.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[cilantro](../ingredients/cilantro.md)**: 9 of our 33 recipes with fish sauce have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[coconut milk](../ingredients/coconut-milk.md)**: 5 of our 33 recipes with fish sauce have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[chili pepper](../ingredients/chili-pepper.md)**: 6 of our 33 recipes with fish sauce have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[palm sugar](../ingredients/palm-sugar.md)**: 3 of our 33 recipes with fish sauce have it, 27.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[chili pepper](../ingredients/chili-pepper.md)**: 6 of our 33 recipes with fish sauce have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[palm sugar](../ingredients/palm-sugar.md)**: 3 of our 33 recipes with fish sauce have it, 27.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[lime](../ingredients/lime.md)**: 4 of our 33 recipes with fish sauce have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[soy sauce](../ingredients/soy-sauce.md)**: 5 of our 33 recipes with fish sauce have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
@@ -99,12 +99,12 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## Recipes (33)
 
 - [Vietnamese Caramel Sauce (Nước Maøu)](../../catalogue/recipes/v/vietnamese-caramel-sauce-nuoc-mau.md)
-- [Chuu Chee Fish](../../catalogue/recipes/c/chuu-chee-fish.md)
 - [Vietnamese Fish Dipping Sauce (Nước mắm pha)](../../catalogue/recipes/v/vietnamese-fish-dipping-sauce-nuoc-mam-pha.md)
 - [Peanut Curry Sauce](../../catalogue/recipes/p/peanut-curry-sauce.md)
 - [Pineapple Curry](../../catalogue/recipes/p/pineapple-curry.md)
 - [Sweet Pork Condiment](../../catalogue/recipes/s/sweet-pork-condiment.md)
 - [Canh Chua (Vietnamese Hot and Sour Soup)](../../catalogue/recipes/c/canh-chua-vietnamese-hot-and-sour-soup.md)
+- [Chuu Chee Fish](../../catalogue/recipes/c/chuu-chee-fish.md)
 - [Tom kha kai](../../catalogue/recipes/nl/tom-kha-kai.md)
 
 ---

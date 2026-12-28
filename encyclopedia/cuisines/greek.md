@@ -9,7 +9,7 @@ Counted in our own 30 open recipes, so this shows what those cooks do, not a who
 - [mint](../ingredients/mint.md): in 3 recipes, 6 times as often as in all recipes
 - [rosemary](../ingredients/rosemary.md): in 3 recipes, 4 times as often as in all recipes
 - [cinnamon](../ingredients/cinnamon.md): in 8 recipes, 3 times as often as in all recipes
-- [thyme](../ingredients/thyme.md): in 3 recipes, 2.5 times as often as in all recipes
+- [thyme](../ingredients/thyme.md): in 3 recipes, 2.4 times as often as in all recipes
 - [parsley](../ingredients/parsley.md): in 6 recipes, 2.4 times as often as in all recipes
 - [bay leaf](../ingredients/bay-leaf.md): in 3 recipes, 2.3 times as often as in all recipes
 - [vanilla extract](../ingredients/vanilla-extract.md): in 3 recipes, 1.6 times as often as in all recipes
@@ -18,7 +18,7 @@ Counted in our own 30 open recipes, so this shows what those cooks do, not a who
 
 - [phyllo dough](../ingredients/phyllo-dough.md): in 3 recipes, 53 times as often as in all recipes
 - [feta](../ingredients/feta.md): in 6 recipes, 40 times as often as in all recipes
-- [olive](../ingredients/olive.md): in 3 recipes, 33 times as often as in all recipes
+- [olive](../ingredients/olive.md): in 3 recipes, 30 times as often as in all recipes
 - [walnut](../ingredients/walnut.md): in 3 recipes, 7 times as often as in all recipes
 - [cucumber](../ingredients/cucumber.md): in 3 recipes, 6 times as often as in all recipes
 - [olive oil](../ingredients/olive-oil.md): in 21 recipes, 5 times as often as in all recipes
@@ -32,7 +32,7 @@ Counted in our own 30 open recipes, so this shows what those cooks do, not a who
 
 - [bake](../methods/bake.md): 47% of the recipes (29% overall)
 - [fry](../methods/fry.md): 40% of the recipes (32% overall)
-- [boil](../methods/boil.md): 33% of the recipes (35% overall)
+- [boil](../methods/boil.md): 33% of the recipes (34% overall)
 - [melt](../methods/melt.md): 23% of the recipes (14% overall)
 - [simmer](../methods/simmer.md): 20% of the recipes (19% overall)
 - [reduce](../methods/reduce.md): 13% of the recipes (15% overall)

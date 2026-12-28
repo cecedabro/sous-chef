@@ -20,7 +20,7 @@ Source: [Indian Curry Marinade](../../catalogue/recipes/i/indian-curry-marinade.
 
 ## Looks like
 
-- [Tandoori Masala](../mixes/t-tandoori-masala.md): shares coriander seed, cumin, yogurt, curry powder, salt, cilantro
+- [Tandoori Masala](../mixes/t-tandoori-masala.md): shares coriander seed, cumin, yogurt, curry powder, salt, ginger, cilantro
 - [Chana masala](../mixes/w-chana-masala.md): shares coriander seed, cumin, ginger, cilantro
 - [Awaze](../mixes/w-awaze.md): shares coriander seed, cumin, ginger
 - [Seasoned Salt II](../mixes/s-seasoned-salt-ii.md): shares coriander seed, cumin, curry powder, salt, white pepper

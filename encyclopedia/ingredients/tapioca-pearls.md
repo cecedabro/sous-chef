@@ -18,7 +18,7 @@ decilitre: about 64.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[taro](../ingredients/taro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[rhubarb](../ingredients/rhubarb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[rhubarb](../ingredients/rhubarb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 

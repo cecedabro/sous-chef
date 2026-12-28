@@ -27,18 +27,18 @@ piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[celery](../ingredients/celery.md)**: 78 of our 257 recipes with carrot have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[potato](../ingredients/potato.md)**: 73 of our 257 recipes with carrot have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 50 of our 257 recipes with carrot have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[pea](../ingredients/pea.md)**: 25 of our 257 recipes with carrot have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[cabbage](../ingredients/cabbage.md)**: 21 of our 257 recipes with carrot have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[leek](../ingredients/leek.md)**: 29 of our 257 recipes with carrot have it, 7.1 times as often as by chance
-- **[cauliflower](../ingredients/cauliflower.md)**: 12 of our 257 recipes with carrot have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[turnip](../ingredients/turnip.md)**: 9 of our 257 recipes with carrot have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[green bean](../ingredients/green-bean.md)**: 12 of our 257 recipes with carrot have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[parsley](../ingredients/parsley.md)**: 55 of our 257 recipes with carrot have it, 2.6 times as often as by chance
-- **[parsnip](../ingredients/parsnip.md)**: 6 of our 257 recipes with carrot have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[beef stock](../ingredients/beef-stock.md)**: 19 of our 257 recipes with carrot have it, 5.4 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 78 of our 259 recipes with carrot have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[potato](../ingredients/potato.md)**: 76 of our 259 recipes with carrot have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 50 of our 259 recipes with carrot have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[pea](../ingredients/pea.md)**: 25 of our 259 recipes with carrot have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[cabbage](../ingredients/cabbage.md)**: 22 of our 259 recipes with carrot have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[leek](../ingredients/leek.md)**: 29 of our 259 recipes with carrot have it, 7.1 times as often as by chance
+- **[turnip](../ingredients/turnip.md)**: 10 of our 259 recipes with carrot have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[cauliflower](../ingredients/cauliflower.md)**: 12 of our 259 recipes with carrot have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[green bean](../ingredients/green-bean.md)**: 12 of our 259 recipes with carrot have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[parsley](../ingredients/parsley.md)**: 55 of our 259 recipes with carrot have it, 2.6 times as often as by chance
+- **[parsnip](../ingredients/parsnip.md)**: 6 of our 259 recipes with carrot have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[beef stock](../ingredients/beef-stock.md)**: 19 of our 259 recipes with carrot have it, 5.4 times as often as by chance
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[pattypan squash](../ingredients/pattypan-squash.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -55,10 +55,10 @@ piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 - [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md): 27 recipes
 - [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [parsley](../ingredients/parsley.md): 25 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [potato](../ingredients/potato.md): 22 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [thyme](../ingredients/thyme.md): 20 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [potato](../ingredients/potato.md): 20 recipes
 - [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [thyme](../ingredients/thyme.md): 19 recipes
-- [carrot](../ingredients/carrot.md) + [parsley](../ingredients/parsley.md) + [potato](../ingredients/potato.md): 18 recipes
+- [carrot](../ingredients/carrot.md) + [cumin](../ingredients/cumin.md) + [potato](../ingredients/potato.md): 19 recipes
 
 ## In spice mixes and flavour bases
 
@@ -133,16 +133,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/carrot](https://www.britannica.com/plant/carrot) · [FoodOn 00003408](http://purl.obolibrary.org/obo/FOODON_00003408)
 
-## Recipes (257)
+## Recipes (259)
 
 - [Carrots Cooked Kinpira Style](../../catalogue/recipes/c/carrots-cooked-kinpira-style.md)
+- [Asian-Inspired Chicken Salad](../../catalogue/recipes/a/asian-inspired-chicken-salad.md)
 - [Chicken Broth II](../../catalogue/recipes/c/chicken-broth-ii.md)
 - [Nigerian Coleslaw](../../catalogue/recipes/n/nigerian-coleslaw.md)
 - [Pumpkin Substitute](../../catalogue/recipes/p/pumpkin-substitute.md)
 - [Sweet Carrot Juice](../../catalogue/recipes/s/sweet-carrot-juice.md)
 - [Carrot Fufu](../../catalogue/recipes/c/carrot-fufu.md)
 - [Carrot Jam](../../catalogue/recipes/c/carrot-jam.md)
-- [Hutspot (Dutch Mashed Vegetables)](../../catalogue/recipes/h/hutspot-dutch-mashed-vegetables.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

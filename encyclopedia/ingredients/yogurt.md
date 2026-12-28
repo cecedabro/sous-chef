@@ -29,18 +29,18 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[mint](../ingredients/mint.md)**: 13 of our 94 recipes with yogurt have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 13 of our 94 recipes with yogurt have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[cumin](../ingredients/cumin.md)**: 21 of our 94 recipes with yogurt have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 94 recipes with yogurt have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 12 of our 94 recipes with yogurt have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[dill](../ingredients/dill.md)**: 9 of our 94 recipes with yogurt have it, 7.7 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 14 of our 94 recipes with yogurt have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[turmeric](../ingredients/turmeric.md)**: 10 of our 94 recipes with yogurt have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[chile powder](../ingredients/chile-powder.md)**: 7 of our 94 recipes with yogurt have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 3 of our 94 recipes with yogurt have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[lemon juice](../ingredients/lemon-juice.md)**: 19 of our 94 recipes with yogurt have it, 2.7 times as often as by chance
-- **[ginger paste](../ingredients/ginger-paste.md)**: 3 of our 94 recipes with yogurt have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[mint](../ingredients/mint.md)**: 14 of our 96 recipes with yogurt have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 14 of our 96 recipes with yogurt have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[cumin](../ingredients/cumin.md)**: 22 of our 96 recipes with yogurt have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 96 recipes with yogurt have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[dill](../ingredients/dill.md)**: 10 of our 96 recipes with yogurt have it, 8.2 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 15 of our 96 recipes with yogurt have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 12 of our 96 recipes with yogurt have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[turmeric](../ingredients/turmeric.md)**: 10 of our 96 recipes with yogurt have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[chile powder](../ingredients/chile-powder.md)**: 7 of our 96 recipes with yogurt have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 3 of our 96 recipes with yogurt have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 3 of our 96 recipes with yogurt have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[chicken](../ingredients/chicken.md)**: 9 of our 96 recipes with yogurt have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[tikka masala paste](../ingredients/tikka-masala-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[thousand island dressing](../ingredients/thousand-island-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
@@ -60,7 +60,7 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 28 of 186 recipes
+- [indian](../cuisines/indian.md): in 29 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -109,7 +109,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/yogurt](https://www.britannica.com/topic/yogurt)
 
-## Recipes (94)
+## Recipes (96)
 
 - [Cucumber Bits in Yogurt](../../catalogue/recipes/c/cucumber-bits-in-yogurt.md)
 - [Plain Lassi](../../catalogue/recipes/p/plain-lassi.md)

@@ -14,15 +14,15 @@ decilitre: about 14.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 - **[cardamom](../ingredients/cardamom.md)**: 7 of our 29 recipes with saffron have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[ghee](../ingredients/ghee.md)**: 6 of our 29 recipes with saffron have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[rice](../ingredients/rice.md)**: 7 of our 29 recipes with saffron have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[rice](../ingredients/rice.md)**: 8 of our 29 recipes with saffron have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 29 recipes with saffron have it, 23.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[cashew](../ingredients/cashew.md)**: 4 of our 29 recipes with saffron have it, 24.4 times as often as by chance
+- **[cashew](../ingredients/cashew.md)**: 4 of our 29 recipes with saffron have it, 23.4 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 7 of our 29 recipes with saffron have it, 7.9 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 5 of our 29 recipes with saffron have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[almond](../ingredients/almond.md)**: 3 of our 29 recipes with saffron have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[chicken](../ingredients/chicken.md)**: 6 of our 29 recipes with saffron have it, 6.4 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 6 of our 29 recipes with saffron have it, 6.3 times as often as by chance
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 4 of our 29 recipes with saffron have it, 7.1 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 4 of our 29 recipes with saffron have it, 5.5 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 4 of our 29 recipes with saffron have it, 5.3 times as often as by chance
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[khoya](../ingredients/khoya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
@@ -32,7 +32,7 @@ decilitre: about 14.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[risotto rice](../ingredients/risotto-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[dried lime](../ingredients/dried-lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[cockle](../ingredients/cockle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[monkfish](../ingredients/monkfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[monkfish](../ingredients/monkfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[short grain rice](../ingredients/short-grain-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[lamb shoulder](../ingredients/lamb-shoulder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 

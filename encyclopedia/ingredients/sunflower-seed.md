@@ -32,7 +32,7 @@ tablespoon: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[ramen noodle](../ingredients/ramen-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[millet](../ingredients/millet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[oat bran](../ingredients/oat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[oat bran](../ingredients/oat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[wheat bran](../ingredients/wheat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[mixed fruit](../ingredients/mixed-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

@@ -23,16 +23,16 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 4 of our 15 recipes with hoisin sauce have it, 113.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 4 of our 15 recipes with hoisin sauce have it, 113.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 15 recipes with hoisin sauce have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 3 of our 15 recipes with hoisin sauce have it, 84.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 15 recipes with hoisin sauce have it, 49.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[ginger](../ingredients/ginger.md)**: 5 of our 15 recipes with hoisin sauce have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 15 recipes with hoisin sauce have it, 9.7 times as often as by chance
+- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 3 of our 15 recipes with hoisin sauce have it, 84.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 15 recipes with hoisin sauce have it, 50.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[ginger](../ingredients/ginger.md)**: 5 of our 15 recipes with hoisin sauce have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 15 recipes with hoisin sauce have it, 9.6 times as often as by chance
 - **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 15 recipes with hoisin sauce have it, 25.7 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 3 of our 15 recipes with hoisin sauce have it, 16.3 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 4 of our 15 recipes with hoisin sauce have it, 7.9 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 15 recipes with hoisin sauce have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[shrimp](../ingredients/shrimp.md)**: 3 of our 15 recipes with hoisin sauce have it, 15.7 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 4 of our 15 recipes with hoisin sauce have it, 7.8 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 3 of our 15 recipes with hoisin sauce have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[cloves](../ingredients/cloves.md)**: 3 of our 15 recipes with hoisin sauce have it, 6.5 times as often as by chance
 - **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[plum sauce](../ingredients/plum-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
@@ -42,7 +42,7 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
-- **[rice paper](../ingredients/rice-paper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[rice paper](../ingredients/rice-paper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[yellow bean sauce](../ingredients/yellow-bean-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[sambal](../ingredients/sambal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
@@ -107,8 +107,8 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 - [Char Siu (Chinese BBQ pork)](../../catalogue/recipes/c/char-siu-chinese-bbq-pork.md)
 - [Cheesy Chicken Pasta](../../catalogue/recipes/c/cheesy-chicken-pasta.md)
 - [Cantonese Roast Duck](../../catalogue/recipes/c/cantonese-roast-duck.md)
-- [Bò bía](../../catalogue/recipes/b/bo-bia.md)
 - [Chicken Wings Asian Style](../../catalogue/recipes/c/chicken-wings-asian-style.md)
+- [Bò bía](../../catalogue/recipes/b/bo-bia.md)
 - [Sweet and Spicy Shrimp](../../catalogue/recipes/s/sweet-and-spicy-shrimp.md)
 
 ---

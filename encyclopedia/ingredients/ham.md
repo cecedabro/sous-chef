@@ -31,24 +31,26 @@ slice: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 ## Goes with
 
 - **[cheese](../ingredients/cheese.md)**: 9 of our 42 recipes with ham have it, 9.6 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 7 of our 42 recipes with ham have it, 10.5 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 7 of our 42 recipes with ham have it, 10.6 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 8 of our 42 recipes with ham have it, 7.2 times as often as by chance
 - **[endive](../ingredients/endive.md)**: 3 of our 42 recipes with ham have it, 30.3 times as often as by chance
 - **[mushroom](../ingredients/mushroom.md)**: 6 of our 42 recipes with ham have it, 6.3 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 42 recipes with ham have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[celery](../ingredients/celery.md)**: 7 of our 42 recipes with ham have it, 4.8 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 42 recipes with ham have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 42 recipes with ham have it, 10.8 times as often as by chance
 - **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 42 recipes with ham have it, 10.8 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 4 of our 42 recipes with ham have it, 6.7 times as often as by chance
-- **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 42 recipes with ham have it, 9.2 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 4 of our 42 recipes with ham have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[ketchup](../ingredients/ketchup.md)**: 4 of our 42 recipes with ham have it, 6.5 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 4 of our 42 recipes with ham have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 42 recipes with ham have it, 8.2 times as often as by chance
 - **[emmental](../ingredients/emmental.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[tomato soup](../ingredients/tomato-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[mustard powder](../ingredients/mustard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[marmalade](../ingredients/marmalade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[mortadella](../ingredients/mortadella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[vinegar](../ingredients/vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[apricot jam](../ingredients/apricot-jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Choosing and keeping

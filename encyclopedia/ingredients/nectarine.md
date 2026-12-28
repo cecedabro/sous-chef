@@ -18,7 +18,7 @@ piece: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 ## Goes with
 
 - **[plum](../ingredients/plum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
-- **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[blackberry](../ingredients/blackberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[apricot](../ingredients/apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes

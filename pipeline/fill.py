@@ -40,6 +40,17 @@ def check(ingredients, foods, folder=FOLDER):
     return out
 
 
+def servings(folder=FOLDER):
+    """{(recipe, 'people' or 'pieces'): (number, what one is called)}, for recipes where we could not read it"""
+    return {(r['recipe'], r['kind']): (r['number'], r['thing']) for r in link.read(folder/'servings.csv')}
+
+
+def check_servings(recipes, folder=FOLDER):
+    """-> every mistake, like check"""
+    return [f'data/fill/servings.csv: {what}: {r["recipe"]}' for r in link.read(folder/'servings.csv')
+            for what, wrong in (('unknown recipe', r['recipe'] not in recipes), ('must be people or pieces', r['kind'] not in ('people', 'pieces')), ('not a number above 0', not (r['number'].isdecimal() and int(r['number'])))) if wrong]
+
+
 def add(db):
     """After our own links and weights: what is there already always stays"""
     db.executemany('INSERT INTO nutrition_fill VALUES (?,?,?,?,?)', [(r['ingredient'], r['state'], r['nutrient'], PREFIX[r['table']] + r['food_code'], r['match']) for r in link.read(FOLDER/'fill.csv')])

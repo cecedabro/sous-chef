@@ -20,13 +20,13 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[egg](../ingredients/egg.md)**: 22 of our 37 recipes with vanilla sugar have it, 3.1 times as often as by chance
 - **[egg yolk](../ingredients/egg-yolk.md)**: 9 of our 37 recipes with vanilla sugar have it, 8.4 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 19 of our 37 recipes with vanilla sugar have it, 2.6 times as often as by chance
-- **[strawberry](../ingredients/strawberry.md)**: 4 of our 37 recipes with vanilla sugar have it, 13.9 times as often as by chance
+- **[strawberry](../ingredients/strawberry.md)**: 4 of our 37 recipes with vanilla sugar have it, 13.5 times as often as by chance
 - **[gelatin](../ingredients/gelatin.md)**: 3 of our 37 recipes with vanilla sugar have it, 19.1 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 37 recipes with vanilla sugar have it, 5.2 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 37 recipes with vanilla sugar have it, 5.3 times as often as by chance
 - **[lemon zest](../ingredients/lemon-zest.md)**: 5 of our 37 recipes with vanilla sugar have it, 6.4 times as often as by chance
 - **[self rising flour](../ingredients/self-rising-flour.md)**: 4 of our 37 recipes with vanilla sugar have it, 8.2 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 6 of our 37 recipes with vanilla sugar have it, 4.7 times as often as by chance
-- **[egg white](../ingredients/egg-white.md)**: 4 of our 37 recipes with vanilla sugar have it, 6.1 times as often as by chance
+- **[egg white](../ingredients/egg-white.md)**: 4 of our 37 recipes with vanilla sugar have it, 6.0 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 10 of our 37 recipes with vanilla sugar have it, 2.4 times as often as by chance
 - **[quark](../ingredients/quark.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes

@@ -23,7 +23,7 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 - **[chickpea](../ingredients/chickpea.md)**: 4 of our 13 recipes with tahini have it, 38.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[eggplant](../ingredients/eggplant.md)**: 3 of our 13 recipes with tahini have it, 23.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[lemon juice](../ingredients/lemon-juice.md)**: 5 of our 13 recipes with tahini have it, 5.2 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 5 of our 13 recipes with tahini have it, 5.1 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 13 recipes with tahini have it, 7.5 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with tahini have it, 3.1 times as often as by chance
 - **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes

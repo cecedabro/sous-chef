@@ -22,12 +22,12 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[bay leaf](../ingredients/bay-leaf.md)**: 25 of our 157 recipes with tomato paste have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[oregano](../ingredients/oregano.md)**: 17 of our 157 recipes with tomato paste have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: 4 of our 157 recipes with tomato paste have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[carrot](../ingredients/carrot.md)**: 32 of our 157 recipes with tomato paste have it, 3.4 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 32 of our 157 recipes with tomato paste have it, 3.3 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 37 of our 157 recipes with tomato paste have it, 2.9 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 29 of our 157 recipes with tomato paste have it, 3.4 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 16 of our 157 recipes with tomato paste have it, 5.2 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 17 of our 157 recipes with tomato paste have it, 5.1 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 27 of our 157 recipes with tomato paste have it, 3.2 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 17 of our 157 recipes with tomato paste have it, 4.1 times as often as by chance
+- **[lamb](../ingredients/lamb.md)**: 8 of our 157 recipes with tomato paste have it, 10.3 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 26 of our 157 recipes with tomato paste have it, 2.9 times as often as by chance
 - **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 

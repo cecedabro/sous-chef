@@ -29,10 +29,11 @@ decilitre sliced: about 60.9 g ([USDA FoodData Central, SR Legacy 2018](../../da
 
 ## Goes with
 
+- **[cracker](../ingredients/cracker.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
+- **[puff pastry](../ingredients/puff-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[cranberry sauce](../ingredients/cranberry-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[fig jam](../ingredients/fig-jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[baguette](../ingredients/baguette.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[puff pastry](../ingredients/puff-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
 ## Choosing and keeping
 

@@ -13,7 +13,8 @@ Type of deactivated yeast. [Wikipedia](https://en.wikipedia.org/wiki/Nutritional
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 6 recipes with nutritional yeast have it, 16.3 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 6 recipes with nutritional yeast have it, 16.2 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 3 of our 6 recipes with nutritional yeast have it, 14.4 times as often as by chance
 - **[cashew](../ingredients/cashew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[tamari](../ingredients/tamari.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes

@@ -29,12 +29,12 @@ piece small: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[almond](../ingredients/almond.md)**: 5 of our 19 recipes with date have it, 19.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[walnut](../ingredients/walnut.md)**: 3 of our 19 recipes with date have it, 11.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[baking soda](../ingredients/baking-soda.md)**: 3 of our 19 recipes with date have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[ghee](../ingredients/ghee.md)**: 3 of our 19 recipes with date have it, 10.3 times as often as by chance
-- **[cream](../ingredients/cream.md)**: 3 of our 19 recipes with date have it, 7.9 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 19 recipes with date have it, 4.1 times as often as by chance
+- **[almond](../ingredients/almond.md)**: 5 of our 20 recipes with date have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[walnut](../ingredients/walnut.md)**: 3 of our 20 recipes with date have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[baking soda](../ingredients/baking-soda.md)**: 4 of our 20 recipes with date have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[ghee](../ingredients/ghee.md)**: 3 of our 20 recipes with date have it, 9.8 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 3 of our 20 recipes with date have it, 7.5 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 20 recipes with date have it, 3.9 times as often as by chance
 - **[dried fig](../ingredients/dried-fig.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[brazil nut](../ingredients/brazil-nut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
@@ -102,7 +102,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/date-fruit](https://www.britannica.com/plant/date-fruit)
 
-## Recipes (19)
+## Recipes (20)
 
 - [Almond Milk II](../../catalogue/recipes/a/almond-milk-ii.md)
 - [Date Syrup](../../catalogue/recipes/d/date-syrup.md)

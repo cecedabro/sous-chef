@@ -17,18 +17,18 @@ decilitre: about 46.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 79 of our 229 recipes with paprika have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[cumin](../ingredients/cumin.md)**: 75 of our 229 recipes with paprika have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 46 of our 229 recipes with paprika have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[parsley](../ingredients/parsley.md)**: 70 of our 229 recipes with paprika have it, 3.7 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 32 of our 229 recipes with paprika have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cilantro](../ingredients/cilantro.md)**: 53 of our 229 recipes with paprika have it, 4.1 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 26 of our 229 recipes with paprika have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[tomato](../ingredients/tomato.md)**: 59 of our 229 recipes with paprika have it, 3.0 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 29 of our 229 recipes with paprika have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[berbere](../ingredients/berbere.md)**: 14 of our 229 recipes with paprika have it, 11.8 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 29 of our 229 recipes with paprika have it, 4.7 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 29 of our 229 recipes with paprika have it, 3.4 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 79 of our 230 recipes with paprika have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[cumin](../ingredients/cumin.md)**: 75 of our 230 recipes with paprika have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 46 of our 230 recipes with paprika have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[parsley](../ingredients/parsley.md)**: 71 of our 230 recipes with paprika have it, 3.7 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 32 of our 230 recipes with paprika have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cilantro](../ingredients/cilantro.md)**: 53 of our 230 recipes with paprika have it, 4.1 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 26 of our 230 recipes with paprika have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[thyme](../ingredients/thyme.md)**: 30 of our 230 recipes with paprika have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[tomato](../ingredients/tomato.md)**: 60 of our 230 recipes with paprika have it, 3.0 times as often as by chance
+- **[berbere](../ingredients/berbere.md)**: 14 of our 230 recipes with paprika have it, 11.8 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 29 of our 230 recipes with paprika have it, 4.7 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 29 of our 230 recipes with paprika have it, 3.4 times as often as by chance
 - **[pork shoulder](../ingredients/pork-shoulder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[beef shank](../ingredients/beef-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -100,7 +100,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/paprika](https://www.britannica.com/topic/paprika)
 
-## Recipes (229)
+## Recipes (230)
 
 - [Andijviesalade](../../catalogue/recipes/nl/andijviesalade.md)
 - [Romanian Grilled Sausages (Mititei)](../../catalogue/recipes/r/romanian-grilled-sausages-mititei.md)
@@ -108,8 +108,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Chicken with Paprika and Cream](../../catalogue/recipes/c/chicken-with-paprika-and-cream.md)
 - [Chili Oil](../../catalogue/recipes/c/chili-oil.md)
 - [French Onioned Chicken](../../catalogue/recipes/f/french-onioned-chicken.md)
-- [Jailhouse Chili](../../catalogue/recipes/j/jailhouse-chili.md)
 - [Meatballs (Vegetarian)](../../catalogue/recipes/m/meatballs-vegetarian.md)
+- [Poultry Shake](../../catalogue/recipes/p/poultry-shake.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

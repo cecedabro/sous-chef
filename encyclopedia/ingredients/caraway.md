@@ -17,12 +17,12 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[potato](../ingredients/potato.md)**: 10 of our 23 recipes with caraway have it, 6.4 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 6 of our 23 recipes with caraway have it, 13.8 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 10 of our 23 recipes with caraway have it, 6.3 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 6 of our 23 recipes with caraway have it, 13.7 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 6 of our 23 recipes with caraway have it, 9.9 times as often as by chance
 - **[cheese](../ingredients/cheese.md)**: 5 of our 23 recipes with caraway have it, 9.7 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 5 of our 23 recipes with caraway have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 23 recipes with caraway have it, 2.7 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 23 recipes with caraway have it, 2.6 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 23 recipes with caraway have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[sauerkraut](../ingredients/sauerkraut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); not in our own recipes

@@ -22,18 +22,18 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[heavy cream](../ingredients/heavy-cream.md)**: 27 of our 123 recipes with egg yolk have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[heavy cream](../ingredients/heavy-cream.md)**: 27 of our 123 recipes with egg yolk have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: 6 of our 123 recipes with egg yolk have it, 12.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[mascarpone](../ingredients/mascarpone.md)**: 8 of our 123 recipes with egg yolk have it, 12.5 times as often as by chance
+- **[mascarpone](../ingredients/mascarpone.md)**: 8 of our 123 recipes with egg yolk have it, 12.6 times as often as by chance
 - **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 9 of our 123 recipes with egg yolk have it, 8.4 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 15 of our 123 recipes with egg yolk have it, 3.9 times as often as by chance
+- **[chocolate](../ingredients/chocolate.md)**: 8 of our 123 recipes with egg yolk have it, 7.9 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 15 of our 123 recipes with egg yolk have it, 4.0 times as often as by chance
 - **[cream](../ingredients/cream.md)**: 12 of our 123 recipes with egg yolk have it, 4.9 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 31 of our 123 recipes with egg yolk have it, 2.2 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 44 of our 123 recipes with egg yolk have it, 1.8 times as often as by chance
 - **[cornstarch](../ingredients/cornstarch.md)**: 12 of our 123 recipes with egg yolk have it, 4.1 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 10 of our 123 recipes with egg yolk have it, 4.6 times as often as by chance
 - **[cornbread](../ingredients/cornbread.md)**: 4 of our 123 recipes with egg yolk have it, 13.8 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 20 of our 123 recipes with egg yolk have it, 2.6 times as often as by chance
-- **[vanilla powder](../ingredients/vanilla-powder.md)**: 3 of our 123 recipes with egg yolk have it, 20.7 times as often as by chance
 - **[whole milk](../ingredients/whole-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[cake flour](../ingredients/cake-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
@@ -95,11 +95,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Crème Anglaise](../../catalogue/recipes/c/creme-anglaise.md)
 - [Crème Brûlée III](../../catalogue/recipes/c/creme-brulee-iii.md)
 - [Sabayon](../../catalogue/recipes/nl/sabayon.md)
-- [Albanian Meat with Walnuts](../../catalogue/recipes/a/albanian-meat-with-walnuts.md)
 - [Coconut Cream and Pound Cake with Moscatel (Bienmesabe)](../../catalogue/recipes/c/coconut-cream-and-pound-cake-with-moscatel-bienmesabe.md)
 - [Crème Brûlée I](../../catalogue/recipes/c/creme-brulee-i.md)
 - [Egg Soda](../../catalogue/recipes/e/egg-soda.md)
 - [Key Lime Meringue Pie](../../catalogue/recipes/k/key-lime-meringue-pie.md)
+- [Lemon Icing](../../catalogue/recipes/l/lemon-icing.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

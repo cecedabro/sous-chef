@@ -21,18 +21,18 @@ tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[pork loin](../ingredients/pork-loin.md)**: 5 of our 49 recipes with dijon mustard have it, 24.0 times as often as by chance
-- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 3 of our 49 recipes with dijon mustard have it, 16.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[pork loin](../ingredients/pork-loin.md)**: 5 of our 49 recipes with dijon mustard have it, 24.1 times as often as by chance
+- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 3 of our 49 recipes with dijon mustard have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 6 of our 49 recipes with dijon mustard have it, 10.6 times as often as by chance
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 6 of our 49 recipes with dijon mustard have it, 6.3 times as often as by chance
 - **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 49 recipes with dijon mustard have it, 13.7 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 9 of our 49 recipes with dijon mustard have it, 3.4 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 4 of our 49 recipes with dijon mustard have it, 8.2 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 4 of our 49 recipes with dijon mustard have it, 8.3 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 7 of our 49 recipes with dijon mustard have it, 4.2 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 11 of our 49 recipes with dijon mustard have it, 2.7 times as often as by chance
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 5 of our 49 recipes with dijon mustard have it, 5.3 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 10 of our 49 recipes with dijon mustard have it, 2.7 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 5 of our 49 recipes with dijon mustard have it, 4.9 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 5 of our 49 recipes with dijon mustard have it, 4.8 times as often as by chance
 - **[white wine vinegar](../ingredients/white-wine-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 

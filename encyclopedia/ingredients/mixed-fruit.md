@@ -13,7 +13,7 @@ Dish consisting of various kinds of fruit, sometimes served in a liquid, either 
 
 ## Goes with
 
-- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 11 recipes with mixed fruit have it, 88.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 11 recipes with mixed fruit have it, 89.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 11 recipes with mixed fruit have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[pectin](../ingredients/pectin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes

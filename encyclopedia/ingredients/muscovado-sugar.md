@@ -18,6 +18,7 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Goes with
 
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
+- **[egg](../ingredients/egg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[baking soda](../ingredients/baking-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
@@ -28,7 +29,6 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[sunflower oil](../ingredients/sunflower-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 

@@ -30,7 +30,7 @@ Common names used to refer to various small, oily forage fish within the herring
 - **[fennel](../ingredients/fennel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[pine nut](../ingredients/pine-nut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[daikon](../ingredients/daikon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[daikon](../ingredients/daikon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g

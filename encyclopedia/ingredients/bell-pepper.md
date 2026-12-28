@@ -17,17 +17,17 @@ decilitre: about 62.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[tomato](../ingredients/tomato.md)**: 36 of our 88 recipes with bell pepper have it, 4.7 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 25 of our 88 recipes with bell pepper have it, 3.5 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 12 of our 88 recipes with bell pepper have it, 7.0 times as often as by chance
-- **[zucchini](../ingredients/zucchini.md)**: 8 of our 88 recipes with bell pepper have it, 12.0 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 36 of our 88 recipes with bell pepper have it, 4.6 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 25 of our 88 recipes with bell pepper have it, 3.4 times as often as by chance
+- **[zucchini](../ingredients/zucchini.md)**: 8 of our 88 recipes with bell pepper have it, 12.1 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 12 of our 88 recipes with bell pepper have it, 6.4 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 18 of our 88 recipes with bell pepper have it, 3.8 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 19 of our 88 recipes with bell pepper have it, 3.6 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 19 of our 88 recipes with bell pepper have it, 3.5 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 34 of our 88 recipes with bell pepper have it, 2.1 times as often as by chance
 - **[leek](../ingredients/leek.md)**: 9 of our 88 recipes with bell pepper have it, 6.5 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 13 of our 88 recipes with bell pepper have it, 4.2 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 13 of our 88 recipes with bell pepper have it, 4.0 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 13 of our 88 recipes with bell pepper have it, 3.5 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 13 of our 88 recipes with bell pepper have it, 3.4 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 16 of our 88 recipes with bell pepper have it, 2.8 times as often as by chance
 - **[provolone](../ingredients/provolone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -67,7 +67,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bell_Pepper
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 7 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 7 of 153 recipes
 - [french](../cuisines/french.md): in 3 of 94 recipes
 
 ## Nutrition per 100 g

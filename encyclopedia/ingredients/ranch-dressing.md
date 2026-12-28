@@ -23,6 +23,7 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
+- **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[cheddar](../ingredients/cheddar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[buffalo sauce](../ingredients/buffalo-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
@@ -30,11 +31,10 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[mixed salad greens](../ingredients/mixed-salad-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[chicken](../ingredients/chicken.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[jicama](../ingredients/jicama.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Nutrition per 100 g
 

@@ -22,12 +22,12 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[baking powder](../ingredients/baking-powder.md)**: 9 of our 26 recipes with whole wheat flour have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[rolled oats](../ingredients/rolled-oats.md)**: 4 of our 26 recipes with whole wheat flour have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[baking soda](../ingredients/baking-soda.md)**: 5 of our 26 recipes with whole wheat flour have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[buttermilk](../ingredients/buttermilk.md)**: 3 of our 26 recipes with whole wheat flour have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[rolled oats](../ingredients/rolled-oats.md)**: 3 of our 26 recipes with whole wheat flour have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[yeast](../ingredients/yeast.md)**: 3 of our 26 recipes with whole wheat flour have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[buttermilk](../ingredients/buttermilk.md)**: 3 of our 26 recipes with whole wheat flour have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[yeast](../ingredients/yeast.md)**: 3 of our 26 recipes with whole wheat flour have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[milk](../ingredients/milk.md)**: 10 of our 26 recipes with whole wheat flour have it, 3.4 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 26 recipes with whole wheat flour have it, 2.4 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 26 recipes with whole wheat flour have it, 2.3 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 7 of our 26 recipes with whole wheat flour have it, 1.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[wheat bran](../ingredients/wheat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
@@ -85,10 +85,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Tuwo Alkama (Wheat Swallow)](../../catalogue/recipes/t/tuwo-alkama-wheat-swallow.md)
 - [Chapati](../../catalogue/recipes/c/chapati.md)
 - [Prepared White Mustard](../../catalogue/recipes/p/prepared-white-mustard.md)
-- [North Staffordshire Oatcakes](../../catalogue/recipes/n/north-staffordshire-oatcakes.md)
 - [Puri (Indian Fried Flatbread)](../../catalogue/recipes/p/puri-indian-fried-flatbread.md)
 - [Taboon Bread](../../catalogue/recipes/t/taboon-bread.md)
 - [Deep Fried Wheat and Chickpea Flour Dough Balls (Muthiya)](../../catalogue/recipes/d/deep-fried-wheat-and-chickpea-flour-dough-balls-muthiya.md)
+- [North Staffordshire Oatcakes](../../catalogue/recipes/n/north-staffordshire-oatcakes.md)
 - [Volkorenbrood](../../catalogue/recipes/nl/volkorenbrood.md)
 
 ---

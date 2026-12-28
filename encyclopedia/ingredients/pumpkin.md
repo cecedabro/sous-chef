@@ -25,14 +25,15 @@ decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[ground ginger](../ingredients/ground-ginger.md)**: 5 of our 23 recipes with pumpkin have it, 13.0 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 5 of our 23 recipes with pumpkin have it, 8.2 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 4 of our 23 recipes with pumpkin have it, 9.2 times as often as by chance
-- **[eggplant](../ingredients/eggplant.md)**: 3 of our 23 recipes with pumpkin have it, 13.2 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 3 of our 23 recipes with pumpkin have it, 7.7 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 23 recipes with pumpkin have it, 1.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ground ginger](../ingredients/ground-ginger.md)**: 5 of our 25 recipes with pumpkin have it, 11.8 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 5 of our 25 recipes with pumpkin have it, 7.6 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 4 of our 25 recipes with pumpkin have it, 8.4 times as often as by chance
+- **[eggplant](../ingredients/eggplant.md)**: 3 of our 25 recipes with pumpkin have it, 12.1 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 3 of our 25 recipes with pumpkin have it, 7.1 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 25 recipes with pumpkin have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 25 recipes with pumpkin have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[pumpkin pie spice](../ingredients/pumpkin-pie-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
-- **[nutmeg](../ingredients/nutmeg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 - **[evaporated milk](../ingredients/evaporated-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 - **[cloves](../ingredients/cloves.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
@@ -90,7 +91,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/pumpkin](https://www.britannica.com/plant/pumpkin) · [FoodOn 00003486](http://purl.obolibrary.org/obo/FOODON_00003486)
 
-## Recipes (23)
+## Recipes (25)
 
 - [Pompoenpuree](../../catalogue/recipes/nl/pompoenpuree.md)
 - [Mashed Pumpkin](../../catalogue/recipes/m/mashed-pumpkin.md)
@@ -98,8 +99,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Pumpkin Chips](../../catalogue/recipes/p/pumpkin-chips.md)
 - [Volkoren pompoenbrood](../../catalogue/recipes/nl/volkoren-pompoenbrood.md)
 - [Pumpkin Soup](../../catalogue/recipes/p/pumpkin-soup.md)
-- [Ator mboro](../../catalogue/recipes/a/ator-mboro.md)
 - [Isombe na Kariyo (Cassava Leaves with Pumpkin)](../../catalogue/recipes/i/isombe-na-kariyo-cassava-leaves-with-pumpkin.md)
+- [Pastinaak gestoofd in pompoen](../../catalogue/recipes/nl/pastinaak-gestoofd-in-pompoen.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

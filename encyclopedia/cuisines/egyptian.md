@@ -17,12 +17,12 @@ Counted in our own 26 open recipes, so this shows what those cooks do, not a who
 
 ## Other ingredients that stand out
 
-- [lamb](../ingredients/lamb.md): in 5 recipes, 41 times as often as in all recipes
+- [lamb](../ingredients/lamb.md): in 5 recipes, 39 times as often as in all recipes
 - [pistachio](../ingredients/pistachio.md): in 4 recipes, 34 times as often as in all recipes
 - [vegetable stock](../ingredients/vegetable-stock.md): in 5 recipes, 14 times as often as in all recipes
 - [almond](../ingredients/almond.md): in 4 recipes, 11 times as often as in all recipes
 - [rice](../ingredients/rice.md): in 9 recipes, 8 times as often as in all recipes
-- [canned tomato](../ingredients/canned-tomato.md): in 4 recipes, 7 times as often as in all recipes
+- [canned tomato](../ingredients/canned-tomato.md): in 4 recipes, 6 times as often as in all recipes
 - [ground beef](../ingredients/ground-beef.md): in 4 recipes, 6 times as often as in all recipes
 - [lemon juice](../ingredients/lemon-juice.md): in 11 recipes, 6 times as often as in all recipes
 - [tomato paste](../ingredients/tomato-paste.md): in 4 recipes, 4 times as often as in all recipes
@@ -46,7 +46,7 @@ Counted in our own 26 open recipes, so this shows what those cooks do, not a who
 ## Methods
 
 - [simmer](../methods/simmer.md): 58% of the recipes (19% overall)
-- [boil](../methods/boil.md): 46% of the recipes (35% overall)
+- [boil](../methods/boil.md): 46% of the recipes (34% overall)
 - [reduce](../methods/reduce.md): 46% of the recipes (15% overall)
 - [bake](../methods/bake.md): 35% of the recipes (29% overall)
 - [fry](../methods/fry.md): 31% of the recipes (32% overall)

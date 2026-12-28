@@ -75,7 +75,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Pasta and Bean Soup (Pasta e Fagioli)](../../catalogue/recipes/p/pasta-and-bean-soup-pasta-e-fagioli.md)
 - [White Bean Soup (Bob Chorba)](../../catalogue/recipes/w/white-bean-soup-bob-chorba.md)
 - [Bean Jahni Soup](../../catalogue/recipes/b/bean-jahni-soup.md)
-- [Fabes con Almejas (Spanish Beans with Clams)](../../catalogue/recipes/f/fabes-con-almejas-spanish-beans-with-clams.md)
+- [Naakte kindertjes in het gras](../../catalogue/recipes/nl/naakte-kindertjes-in-het-gras.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

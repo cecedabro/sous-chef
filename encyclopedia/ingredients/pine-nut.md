@@ -26,9 +26,9 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[basil](../ingredients/basil.md)**: 4 of our 18 recipes with pine nut have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[olive oil](../ingredients/olive-oil.md)**: 9 of our 18 recipes with pine nut have it, 3.3 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 5 of our 18 recipes with pine nut have it, 10.6 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 10 of our 18 recipes with pine nut have it, 3.7 times as often as by chance
 - **[mint](../ingredients/mint.md)**: 3 of our 18 recipes with pine nut have it, 9.7 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 3 of our 18 recipes with pine nut have it, 6.7 times as often as by chance
 - **[grape leaf](../ingredients/grape-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[currant](../ingredients/currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[sardine](../ingredients/sardine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -91,14 +91,14 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 ## Recipes (18)
 
-- [Pesto II](../../catalogue/recipes/p/pesto-ii.md)
 - [Potato Gnocchi with Basil and Sun-dried Tomatoes](../../catalogue/recipes/p/potato-gnocchi-with-basil-and-sun-dried-tomatoes.md)
+- [Pesto II](../../catalogue/recipes/p/pesto-ii.md)
 - [Roman Sauce I](../../catalogue/recipes/r/roman-sauce-i.md)
 - [Carrot Salad](../../catalogue/recipes/c/carrot-salad.md)
 - [Groene pesto](../../catalogue/recipes/nl/groene-pesto.md)
 - [Shrimp Scampi Angel Hair Pasta with Lemon and Pine Nuts](../../catalogue/recipes/s/shrimp-scampi-angel-hair-pasta-with-lemon-and-pine-nuts.md)
 - [Zevenbladtapenade](../../catalogue/recipes/nl/zevenbladtapenade.md)
-- [Roman Sauce II](../../catalogue/recipes/r/roman-sauce-ii.md)
+- [Fiddlehead-Portobello Linguine](../../catalogue/recipes/f/fiddlehead-portobello-linguine.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

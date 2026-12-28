@@ -18,7 +18,7 @@ decilitre: about 62.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[flour](../ingredients/flour.md)**: 5 of our 6 recipes with blueberry have it, 4.3 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 6 recipes with blueberry have it, 7.8 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 6 recipes with blueberry have it, 7.9 times as often as by chance
 - **[raspberry](../ingredients/raspberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 1 of our own recipes
 - **[blackberry](../ingredients/blackberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
 - **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
@@ -29,8 +29,8 @@ decilitre: about 62.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[peach](../ingredients/peach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[rolled oats](../ingredients/rolled-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[whey powder](../ingredients/whey-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## Choosing and keeping
 
@@ -93,8 +93,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 ## Recipes (6)
 
-- [Blueberry Cream Pie](../../catalogue/recipes/b/blueberry-cream-pie.md)
 - [Blueberry Muffin](../../catalogue/recipes/b/blueberry-muffin.md)
+- [Blueberry Cream Pie](../../catalogue/recipes/b/blueberry-cream-pie.md)
 - [Granola](../../catalogue/recipes/g/granola.md)
 - [Cherry-Berry Jumble Fruit Pie](../../catalogue/recipes/c/cherry-berry-jumble-fruit-pie.md)
 - [Blueberry Pancakes](../../catalogue/recipes/b/blueberry-pancakes.md)

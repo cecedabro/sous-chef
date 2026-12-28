@@ -17,17 +17,17 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[anchovy](../ingredients/anchovy.md)**: 5 of our 27 recipes with capers have it, 60.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[anchovy](../ingredients/anchovy.md)**: 5 of our 27 recipes with capers have it, 60.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[olive](../ingredients/olive.md)**: 4 of our 27 recipes with capers have it, 44.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[olive oil](../ingredients/olive-oil.md)**: 19 of our 27 recipes with capers have it, 4.7 times as often as by chance
-- **[olive](../ingredients/olive.md)**: 3 of our 27 recipes with capers have it, 36.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[black olive](../ingredients/black-olive.md)**: 3 of our 27 recipes with capers have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[black olive](../ingredients/black-olive.md)**: 3 of our 27 recipes with capers have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[basil](../ingredients/basil.md)**: 7 of our 27 recipes with capers have it, 9.8 times as often as by chance
-- **[white onion](../ingredients/white-onion.md)**: 3 of our 27 recipes with capers have it, 18.8 times as often as by chance
-- **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 27 recipes with capers have it, 16.8 times as often as by chance
+- **[white onion](../ingredients/white-onion.md)**: 3 of our 27 recipes with capers have it, 18.9 times as often as by chance
+- **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 27 recipes with capers have it, 16.9 times as often as by chance
 - **[green bean](../ingredients/green-bean.md)**: 3 of our 27 recipes with capers have it, 14.3 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 6 of our 27 recipes with capers have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[red onion](../ingredients/red-onion.md)**: 3 of our 27 recipes with capers have it, 7.5 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 4 of our 27 recipes with capers have it, 5.1 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 5 of our 27 recipes with capers have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[oregano](../ingredients/oregano.md)**: 4 of our 27 recipes with capers have it, 5.2 times as often as by chance
 - **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[kalamata olive](../ingredients/kalamata-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[green olive](../ingredients/green-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
@@ -41,6 +41,8 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## In threes
 
 - [basil](../ingredients/basil.md) + [capers](../ingredients/capers.md) + [tomato](../ingredients/tomato.md): 4 recipes
+- [basil](../ingredients/basil.md) + [capers](../ingredients/capers.md) + [olive](../ingredients/olive.md): 3 recipes
+- [capers](../ingredients/capers.md) + [olive](../ingredients/olive.md) + [tomato](../ingredients/tomato.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -99,11 +101,11 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 - [Tapenade](../../catalogue/recipes/t/tapenade.md)
 - [Poestasaus](../../catalogue/recipes/nl/poestasaus.md)
 - [Arjoli (Maltese Herbed Bread Dip)](../../catalogue/recipes/a/arjoli-maltese-herbed-bread-dip.md)
-- [Chargrilled Asparagus Salad](../../catalogue/recipes/c/chargrilled-asparagus-salad.md)
 - [Italian Dressing I](../../catalogue/recipes/i/italian-dressing-i.md)
 - [Red and White Onion Tapenade](../../catalogue/recipes/r/red-and-white-onion-tapenade.md)
-- [Spaghetti a la Monegasque](../../catalogue/recipes/s/spaghetti-a-la-monegasque.md)
-- [Venison Italian Style](../../catalogue/recipes/v/venison-italian-style.md)
+- [Chargrilled Asparagus Salad](../../catalogue/recipes/c/chargrilled-asparagus-salad.md)
+- [Eolische salade](../../catalogue/recipes/nl/eolische-salade.md)
+- [Pasta met tonijn en appel](../../catalogue/recipes/nl/pasta-met-tonijn-en-appel.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

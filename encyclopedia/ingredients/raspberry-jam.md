@@ -17,9 +17,11 @@ tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 8 recipes with raspberry jam have it, 72.3 times as often as by chance
+- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 8 recipes with raspberry jam have it, 72.4 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 5 of our 8 recipes with raspberry jam have it, 3.2 times as often as by chance
-- **[almond paste](../ingredients/almond-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[raspberry vinegar](../ingredients/raspberry-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[almond paste](../ingredients/almond-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[lemon curd](../ingredients/lemon-curd.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 

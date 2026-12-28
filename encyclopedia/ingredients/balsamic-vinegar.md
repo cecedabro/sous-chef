@@ -88,8 +88,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Meloen met ham](../../catalogue/recipes/nl/meloen-met-ham.md)
 - [Peersalade met blauwschimmelkaas](../../catalogue/recipes/nl/peersalade-met-blauwschimmelkaas.md)
 - [Balsamic Marinade](../../catalogue/recipes/b/balsamic-marinade.md)
-- [Caramelized Sweet and Sour Onion Marmalade](../../catalogue/recipes/c/caramelized-sweet-and-sour-onion-marmalade.md)
 - [Balsamic Steak and Brie Paninis](../../catalogue/recipes/b/balsamic-steak-and-brie-paninis.md)
+- [Caramelized Sweet and Sour Onion Marmalade](../../catalogue/recipes/c/caramelized-sweet-and-sour-onion-marmalade.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

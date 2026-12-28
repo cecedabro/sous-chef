@@ -13,7 +13,7 @@ The dried and split seed of Pisum sativum. [Wikipedia](https://en.wikipedia.org/
 
 ## Goes with
 
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 7 recipes with split pea have it, 16.6 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 7 recipes with split pea have it, 16.5 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 3 of our 7 recipes with split pea have it, 12.3 times as often as by chance
 - **[ham hock](../ingredients/ham-hock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[lentil](../ingredients/lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

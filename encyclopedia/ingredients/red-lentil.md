@@ -18,7 +18,7 @@ decilitre: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[cumin](../ingredients/cumin.md)**: 5 of our 9 recipes with red lentil have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 9 recipes with red lentil have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 9 recipes with red lentil have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[olive oil](../ingredients/olive-oil.md)**: 7 of our 9 recipes with red lentil have it, 5.2 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 9 recipes with red lentil have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[berbere](../ingredients/berbere.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes

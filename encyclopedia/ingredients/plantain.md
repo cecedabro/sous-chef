@@ -13,11 +13,11 @@ Banana cultivars commonly used in cooking. [Wikipedia](https://en.wikipedia.org/
 
 ## Goes with
 
-- **[culantro](../ingredients/culantro.md)**: 3 of our 24 recipes with plantain have it, 132.5 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 5 of our 24 recipes with plantain have it, 12.3 times as often as by chance
-- **[fish](../ingredients/fish.md)**: 3 of our 24 recipes with plantain have it, 12.3 times as often as by chance
-- **[rapeseed oil](../ingredients/rapeseed-oil.md)**: 3 of our 24 recipes with plantain have it, 11.3 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 10 of our 24 recipes with plantain have it, 2.3 times as often as by chance
+- **[culantro](../ingredients/culantro.md)**: 3 of our 26 recipes with plantain have it, 122.5 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 6 of our 26 recipes with plantain have it, 13.6 times as often as by chance
+- **[fish](../ingredients/fish.md)**: 3 of our 26 recipes with plantain have it, 11.4 times as often as by chance
+- **[rapeseed oil](../ingredients/rapeseed-oil.md)**: 3 of our 26 recipes with plantain have it, 10.4 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 26 recipes with plantain have it, 2.3 times as often as by chance
 - **[annatto](../ingredients/annatto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[corn](../ingredients/corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[ancho chile](../ingredients/ancho-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -28,7 +28,7 @@ Banana cultivars commonly used in cooking. [Wikipedia](https://en.wikipedia.org/
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 5 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 7 of 153 recipes
 
 ## Nutrition per 100 g
 
@@ -73,7 +73,7 @@ That table has no number for these, so they come from another one: Sugars: Plant
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (24)
+## Recipes (26)
 
 - [Nigerian Roasted Plantain](../../catalogue/recipes/n/nigerian-roasted-plantain.md)
 - [Tostones (Fried Plantains)](../../catalogue/recipes/t/tostones-fried-plantains.md)

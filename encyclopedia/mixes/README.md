@@ -1,12 +1,12 @@
-# Spice mixes, marinades and flavour bases (143)
+# Spice mixes, marinades and flavour bases (144)
 
 ## What returns most
 
-Spices and herbs: [cinnamon](../ingredients/cinnamon.md) (43), [coriander seed](../ingredients/coriander-seed.md) (40), [cumin](../ingredients/cumin.md) (38), [cloves](../ingredients/cloves.md) (36), [paprika](../ingredients/paprika.md) (26), [cardamom](../ingredients/cardamom.md) (24), [cayenne pepper](../ingredients/cayenne-pepper.md) (23), [garlic powder](../ingredients/garlic-powder.md) (21), [nutmeg](../ingredients/nutmeg.md) (20), [rosemary](../ingredients/rosemary.md) (20), [parsley](../ingredients/parsley.md) (19), [turmeric](../ingredients/turmeric.md) (19), [thyme](../ingredients/thyme.md) (18), [allspice](../ingredients/allspice.md) (17), [oregano](../ingredients/oregano.md) (15), [basil](../ingredients/basil.md) (12), [bay leaf](../ingredients/bay-leaf.md) (9), [chile flakes](../ingredients/chile-flakes.md) (9), [fenugreek](../ingredients/fenugreek.md) (9), [celery seed](../ingredients/celery-seed.md) (8).
+Spices and herbs: [cinnamon](../ingredients/cinnamon.md) (44), [coriander seed](../ingredients/coriander-seed.md) (40), [cumin](../ingredients/cumin.md) (38), [cloves](../ingredients/cloves.md) (36), [paprika](../ingredients/paprika.md) (26), [cardamom](../ingredients/cardamom.md) (24), [cayenne pepper](../ingredients/cayenne-pepper.md) (23), [garlic powder](../ingredients/garlic-powder.md) (22), [nutmeg](../ingredients/nutmeg.md) (20), [rosemary](../ingredients/rosemary.md) (20), [parsley](../ingredients/parsley.md) (19), [turmeric](../ingredients/turmeric.md) (19), [thyme](../ingredients/thyme.md) (18), [allspice](../ingredients/allspice.md) (17), [oregano](../ingredients/oregano.md) (15), [basil](../ingredients/basil.md) (12), [bay leaf](../ingredients/bay-leaf.md) (9), [chile flakes](../ingredients/chile-flakes.md) (9), [fenugreek](../ingredients/fenugreek.md) (9), [celery seed](../ingredients/celery-seed.md) (8).
 
 Salt and black pepper are in most of them and are left out here. Pairs that sit together in the most mixes:
 
-- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 30 mixes
+- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 31 mixes
 - [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md): 26 mixes
 - [cinnamon](../ingredients/cinnamon.md) + [cumin](../ingredients/cumin.md): 22 mixes
 - [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md): 21 mixes
@@ -18,8 +18,8 @@ Salt and black pepper are in most of them and are left out here. Pairs that sit 
 - [allspice](../ingredients/allspice.md) + [cloves](../ingredients/cloves.md): 15 mixes
 - [cardamom](../ingredients/cardamom.md) + [coriander seed](../ingredients/coriander-seed.md): 15 mixes
 - [cloves](../ingredients/cloves.md) + [coriander seed](../ingredients/coriander-seed.md): 15 mixes
+- [allspice](../ingredients/allspice.md) + [cinnamon](../ingredients/cinnamon.md): 14 mixes
 - [cardamom](../ingredients/cardamom.md) + [cumin](../ingredients/cumin.md): 14 mixes
-- [allspice](../ingredients/allspice.md) + [cinnamon](../ingredients/cinnamon.md): 13 mixes
 - [allspice](../ingredients/allspice.md) + [nutmeg](../ingredients/nutmeg.md): 12 mixes
 - [cardamom](../ingredients/cardamom.md) + [nutmeg](../ingredients/nutmeg.md): 12 mixes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md): 12 mixes
@@ -82,6 +82,7 @@ Salt and black pepper are in most of them and are left out here. Pairs that sit 
 | [Fry Seasoning for Chicken](f-fry-seasoning-for-chicken.md) | names | smoked paprika, salt, garlic powder, lemon pepper, cayenne pepper, chile flakes, old bay seasoning |
 | [Garam masala](w-garam-masala.md) | names | cardamom, cinnamon, cumin, cloves, bay leaf, star anise, black pepper |
 | [Garlic Lemon Marinade](g-garlic-lemon-marinade.md) | names | lemon juice, garlic, salt, black pepper, lemon, vegetable oil |
+| [Garlic Salt](g-garlic-salt.md) | names | garlic powder, salt |
 | [Garlic salt](w-garlic-salt.md) | names | salt, garlic powder |
 | [Gochujang](w-gochujang.md) | names | red chili pepper, gochugaru, chile powder, salt |
 | [Gremolata](w-gremolata.md) | names | parsley, lemon zest, garlic |
@@ -122,7 +123,7 @@ Salt and black pepper are in most of them and are left out here. Pairs that sit 
 | [Montreal Steak Seasoning](m-montreal-steak-seasoning.md) | with amounts | garlic powder, coriander seed, salt, dill, paprika, chile flakes, black pepper |
 | [Montreal steak seasoning](w-montreal-steak-seasoning.md) | names | garlic, coriander seed, black pepper, cayenne pepper, dill seed, salt |
 | [Mrs. Dash](w-mrs-dash.md) | names | tomato, basil, garlic, onion, lime, jalapeño |
-| [Mulling Spice with Anise](m-mulling-spice-with-anise.md) | names | orange zest, allspice, cloves |
+| [Mulling Spice with Anise](m-mulling-spice-with-anise.md) | with amounts | orange zest, cinnamon, allspice, cloves, star anise |
 | [Mulling spices](w-mulling-spices.md) | names | cinnamon, cloves, allspice, nutmeg, star anise, black pepper, cardamom, raisin, orange zest |
 | [Nam phrik](w-nam-phrik.md) | names | chili pepper, garlic, shallot, lime juice, shrimp paste, salt, fish sauce |
 | [Niter kibbeh](nl-niter-kibbeh.md) | names | butter, garlic, ginger, turmeric, cardamom, cinnamon, cloves, nutmeg |
@@ -166,7 +167,7 @@ Salt and black pepper are in most of them and are left out here. Pairs that sit 
 | [Sweetened Mulling Spice Mix](s-sweetened-mulling-spice-mix.md) | with amounts | sugar, cinnamon, cloves, allspice, mace, nutmeg |
 | [Tajín seasoning](w-tajin-seasoning.md) | names | lime, chili pepper, salt |
 | [Tamil Spice Mix (Milagai Podi)](t-tamil-spice-mix-milagai-podi.md) | with amounts | chile powder, salt, turmeric, garlic, ghee |
-| [Tandoori Masala](t-tandoori-masala.md) | names | salt, curry powder, coriander seed, cumin, paprika, garlic, vegetable oil, jalapeño, cilantro ... |
+| [Tandoori Masala](t-tandoori-masala.md) | names | salt, curry powder, coriander seed, cumin, paprika, garlic, vegetable oil, ginger, jalapeño ... |
 | [Tandoori masala](w-tandoori-masala.md) | names | garlic, ginger, onion, cayenne pepper |
 | [Tatbila](w-tatbila.md) | names | green chili pepper, lemon juice, serrano chili, garlic, parsley, cilantro, cumin, paprika |
 | [Teriyaki](w-teriyaki.md) | names | soy sauce, ginger, spring onion |

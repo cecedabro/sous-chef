@@ -20,8 +20,8 @@ Not known: no clear match in our nutrition tables.
 
 - [Sunglow Motel-Cafe Pickle Pie](../../catalogue/recipes/s/sunglow-motel-cafe-pickle-pie.md)
 - [Fairy Cakes](../../catalogue/recipes/f/fairy-cakes.md)
-- [Soft Spice Cookie](../../catalogue/recipes/s/soft-spice-cookie.md)
 - [Lemon Poppy Seed Muffins (Glazed)](../../catalogue/recipes/l/lemon-poppy-seed-muffins-glazed.md)
+- [Soft Spice Cookie](../../catalogue/recipes/s/soft-spice-cookie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

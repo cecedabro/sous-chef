@@ -13,10 +13,11 @@ Culinary liquid made from condensed wood smoke. [Wikipedia](https://en.wikipedia
 
 ## Goes with
 
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 5 recipes with liquid smoke have it, 30.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 5 recipes with liquid smoke have it, 30.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[curing salt](../ingredients/curing-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[beef brisket](../ingredients/beef-brisket.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[pork ribs](../ingredients/pork-ribs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[pork shoulder](../ingredients/pork-shoulder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[barbecue rub](../ingredients/barbecue-rub.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
@@ -25,7 +26,6 @@ Culinary liquid made from condensed wood smoke. [Wikipedia](https://en.wikipedia
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[barbecue sauce](../ingredients/barbecue-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[celery salt](../ingredients/celery-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[textured vegetable protein](../ingredients/textured-vegetable-protein.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Choosing and keeping
 

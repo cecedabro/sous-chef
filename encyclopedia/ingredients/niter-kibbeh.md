@@ -18,9 +18,21 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 - allergen: contains milk
 
+## Goes with
+
+- **[berbere](../ingredients/berbere.md)**: 5 of our 7 recipes with niter kibbeh have it, 137.9 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 7 of our 7 recipes with niter kibbeh have it, 17.7 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 7 of our 7 recipes with niter kibbeh have it, 12.1 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 5 of our 7 recipes with niter kibbeh have it, 13.2 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 5 of our 7 recipes with niter kibbeh have it, 11.0 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 7 recipes with niter kibbeh have it, 16.5 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 4 of our 7 recipes with niter kibbeh have it, 12.7 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 7 recipes with niter kibbeh have it, 23.6 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 7 recipes with niter kibbeh have it, 8.0 times as often as by chance
+
 ## Cuisines that use it most
 
-- [ethiopian](../cuisines/ethiopian.md): in 3 of 39 recipes
+- [ethiopian](../cuisines/ethiopian.md): in 7 of 39 recipes
 
 ## Nutrition per 100 g
 
@@ -60,10 +72,14 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/niter-kebbeh](https://www.britannica.com/topic/niter-kebbeh)
 
-## Recipes (3)
+## Recipes (7)
 
-- [Genfo (Ethiopian Porridge)](../../catalogue/recipes/g/genfo-ethiopian-porridge.md)
+- [Fit-fit (Ethiopian Bread Salad)](../../catalogue/recipes/f/fit-fit-ethiopian-bread-salad.md)
 - [Gored Gored (Ethiopian Raw Beef)](../../catalogue/recipes/g/gored-gored-ethiopian-raw-beef.md)
+- [Kik Alicha (Yellow Split Pea Stew)](../../catalogue/recipes/k/kik-alicha-yellow-split-pea-stew.md)
+- [Zilzil Tibs (Spicy Ethiopian Beef Strips)](../../catalogue/recipes/z/zilzil-tibs-spicy-ethiopian-beef-strips.md)
+- [Key Wat (Ethiopian Red Stew)](../../catalogue/recipes/k/key-wat-ethiopian-red-stew.md)
+- [Yataklete Kilkil (Ethiopian Vegetable Stew)](../../catalogue/recipes/y/yataklete-kilkil-ethiopian-vegetable-stew.md)
 - [Doro Dabo (Ethiopian Chicken with Spiced Bread)](../../catalogue/recipes/d/doro-dabo-ethiopian-chicken-with-spiced-bread.md)
 
 ---

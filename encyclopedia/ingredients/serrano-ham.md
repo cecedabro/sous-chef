@@ -19,6 +19,7 @@ Type of dry-cured Spanish ham. [Nederlands](https://nl.wikipedia.org/wiki/Serran
 
 - **[manchego](../ingredients/manchego.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[piquillo pepper](../ingredients/piquillo-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
+- **[bread](../ingredients/bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 
 ## Nutrition per 100 g
 

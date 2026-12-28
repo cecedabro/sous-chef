@@ -17,7 +17,7 @@ piece: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 7 recipes with shiitake have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 7 recipes with shiitake have it, 18.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 7 recipes with shiitake have it, 12.4 times as often as by chance
 - **[oyster mushroom](../ingredients/oyster-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes

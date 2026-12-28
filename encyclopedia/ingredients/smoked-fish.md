@@ -18,15 +18,15 @@ Fish preserved by smoking. [Wikipedia](https://en.wikipedia.org/wiki/Smoked_fish
 
 ## Goes with
 
-- **[palm oil](../ingredients/palm-oil.md)**: 6 of our 9 recipes with smoked fish have it, 39.2 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 9 recipes with smoked fish have it, 60.4 times as often as by chance
-- **[periwinkle](../ingredients/periwinkle.md)**: 3 of our 9 recipes with smoked fish have it, 353.2 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 9 recipes with smoked fish have it, 47.1 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 5 of our 9 recipes with smoked fish have it, 23.3 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 6 of our 9 recipes with smoked fish have it, 39.3 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 9 recipes with smoked fish have it, 59.0 times as often as by chance
+- **[periwinkle](../ingredients/periwinkle.md)**: 3 of our 9 recipes with smoked fish have it, 353.9 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 5 of our 9 recipes with smoked fish have it, 23.4 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 9 recipes with smoked fish have it, 47.2 times as often as by chance
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 5 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 5 of 153 recipes
 
 ## Nutrition per 100 g
 

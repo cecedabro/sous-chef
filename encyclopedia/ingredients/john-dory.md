@@ -59,5 +59,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/John-Dory](https://www.britannica.com/animal/John-Dory) · [GBIF 7744449](https://www.gbif.org/species/7744449) · [NCBI taxonomy 64108](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=64108)
 
+## Recipes (1)
+
+- [Bouillabaisse](../../catalogue/recipes/b/bouillabaisse.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -23,11 +23,11 @@
 | recipes with steps we can read | 4,260 |  |
 | recipes that name a kitchen tool | 2,332 |  |
 | recipes that name a pan or tray that matters | 1,390 |  |
-| recipes with nutrition in one serving | 760 |  |
+| recipes with nutrition in one serving | 819 |  |
 | cuisines on the map | 132 |  |
 | claims with a source | 13,421 |  |
 
-Of the 36,922 ingredient lines in the recipes we understand 87% with confidence.
+Of the 36,922 ingredient lines in the recipes we understand 88% with confidence.
 
 ## Where the nutrition comes from
 

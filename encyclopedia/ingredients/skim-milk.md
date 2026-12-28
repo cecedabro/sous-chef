@@ -84,8 +84,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Super Foamy Milkshake](../../catalogue/recipes/s/super-foamy-milkshake.md)
 - [Chicken and Broccoli Casserole](../../catalogue/recipes/c/chicken-and-broccoli-casserole.md)
 - [Easy Orange Smoothie](../../catalogue/recipes/e/easy-orange-smoothie.md)
-- [20-Minute Beef Stroganoff](../../catalogue/recipes/2/20-minute-beef-stroganoff.md)
 - [Cheddar and Broccoli Bread Roll](../../catalogue/recipes/c/cheddar-and-broccoli-bread-roll.md)
+- [20-Minute Beef Stroganoff](../../catalogue/recipes/2/20-minute-beef-stroganoff.md)
 - [Herb Biscuits](../../catalogue/recipes/h/herb-biscuits.md)
 
 ---

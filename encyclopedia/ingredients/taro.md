@@ -79,8 +79,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/taro-plant](https://www.britannica.com/plant/taro-plant) · [GBIF 5330776](https://www.gbif.org/species/5330776) · [NCBI taxonomy 4460](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4460) · [Plants For A Future Colocasia esculenta](https://pfaf.org/user/Plant.aspx?LatinName=Colocasia%20esculenta) · [World Flora Online wfo-0000917419](https://www.worldfloraonline.org/taxon/wfo-0000917419)
 
-## Recipes (2)
+## Recipes (3)
 
+- [Bua Loi (Rice Balls in Sweet Coconut Milk)](../../catalogue/recipes/b/bua-loi-rice-balls-in-sweet-coconut-milk.md)
 - [Taro Fish](../../catalogue/recipes/t/taro-fish.md)
 - [Sinigang (Philippine Sour Soup)](../../catalogue/recipes/s/sinigang-philippine-sour-soup.md)
 

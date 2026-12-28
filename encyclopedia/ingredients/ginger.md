@@ -17,22 +17,21 @@ tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[turmeric](../ingredients/turmeric.md)**: 39 of our 186 recipes with ginger have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cilantro](../ingredients/cilantro.md)**: 42 of our 186 recipes with ginger have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 30 of our 186 recipes with ginger have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 22 of our 186 recipes with ginger have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[lemongrass](../ingredients/lemongrass.md)**: 10 of our 186 recipes with ginger have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[sesame oil](../ingredients/sesame-oil.md)**: 12 of our 186 recipes with ginger have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[spring onion](../ingredients/spring-onion.md)**: 23 of our 186 recipes with ginger have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 24 of our 186 recipes with ginger have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 7 of our 186 recipes with ginger have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 8 of our 186 recipes with ginger have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 11 of our 186 recipes with ginger have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 5 of our 186 recipes with ginger have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[turmeric](../ingredients/turmeric.md)**: 40 of our 191 recipes with ginger have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cilantro](../ingredients/cilantro.md)**: 44 of our 191 recipes with ginger have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 31 of our 191 recipes with ginger have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 22 of our 191 recipes with ginger have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[lemongrass](../ingredients/lemongrass.md)**: 10 of our 191 recipes with ginger have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[sesame oil](../ingredients/sesame-oil.md)**: 13 of our 191 recipes with ginger have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 26 of our 191 recipes with ginger have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[spring onion](../ingredients/spring-onion.md)**: 24 of our 191 recipes with ginger have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 7 of our 191 recipes with ginger have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 11 of our 191 recipes with ginger have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 8 of our 191 recipes with ginger have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 5 of our 191 recipes with ginger have it, 11.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[fermented black bean](../ingredients/fermented-black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[black vinegar](../ingredients/black-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[wood ear](../ingredients/wood-ear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -41,19 +40,20 @@ tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[chili oil](../ingredients/chili-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 
 ## In threes
 
+- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [ginger](../ingredients/ginger.md): 20 recipes
 - [cumin](../ingredients/cumin.md) + [ginger](../ingredients/ginger.md) + [turmeric](../ingredients/turmeric.md): 20 recipes
-- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [ginger](../ingredients/ginger.md): 19 recipes
 - [cilantro](../ingredients/cilantro.md) + [ginger](../ingredients/ginger.md) + [turmeric](../ingredients/turmeric.md): 18 recipes
 - [cilantro](../ingredients/cilantro.md) + [ginger](../ingredients/ginger.md) + [parsley](../ingredients/parsley.md): 15 recipes
-- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [ginger](../ingredients/ginger.md): 14 recipes
-- [coriander seed](../ingredients/coriander-seed.md) + [ginger](../ingredients/ginger.md) + [turmeric](../ingredients/turmeric.md): 14 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [ginger](../ingredients/ginger.md): 15 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [ginger](../ingredients/ginger.md) + [turmeric](../ingredients/turmeric.md): 15 recipes
 
 ## In spice mixes and flavour bases
 
-[Advieh](../mixes/w-advieh.md), [Awaze](../mixes/w-awaze.md), [Baharat](../mixes/w-baharat.md), [Berbere](../mixes/nl-berbere.md), [Berbere](../mixes/w-berbere.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Chana masala](../mixes/w-chana-masala.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Hawaij](../mixes/w-hawaij.md), [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md), [Mitmita](../mixes/w-mitmita.md), [Mixed spice](../mixes/w-mixed-spice.md), [Niter kibbeh](../mixes/nl-niter-kibbeh.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md), [Powder-douce](../mixes/w-powder-douce.md), [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md), [Quatre épices](../mixes/w-quatre-epices.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Sambal](../mixes/w-sambal.md), [Sesame Ginger Marinade](../mixes/s-sesame-ginger-marinade.md), [Tandoori masala](../mixes/w-tandoori-masala.md), [Teriyaki](../mixes/w-teriyaki.md), [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md)
+[Advieh](../mixes/w-advieh.md), [Awaze](../mixes/w-awaze.md), [Baharat](../mixes/w-baharat.md), [Berbere](../mixes/nl-berbere.md), [Berbere](../mixes/w-berbere.md), [Bumbu (seasoning)](../mixes/w-bumbu-seasoning.md), [Chana masala](../mixes/w-chana-masala.md), [Curry paste](../mixes/w-curry-paste.md), [Curry powder](../mixes/w-curry-powder.md), [Hawaij](../mixes/w-hawaij.md), [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md), [Mitmita](../mixes/w-mitmita.md), [Mixed spice](../mixes/w-mixed-spice.md), [Niter kibbeh](../mixes/nl-niter-kibbeh.md), [Old Bay Seasoning](../mixes/w-old-bay-seasoning.md), [Powder-douce](../mixes/w-powder-douce.md), [Pumpkin pie spice](../mixes/w-pumpkin-pie-spice.md), [Quatre épices](../mixes/w-quatre-epices.md), [Ras el hanout](../mixes/w-ras-el-hanout.md), [Sambal](../mixes/w-sambal.md), [Sesame Ginger Marinade](../mixes/s-sesame-ginger-marinade.md), [Tandoori Masala](../mixes/t-tandoori-masala.md), [Tandoori masala](../mixes/w-tandoori-masala.md), [Teriyaki](../mixes/w-teriyaki.md), [Yaji (spice blend)](../mixes/w-yaji-spice-blend.md)
 
 ## Choosing and keeping
 
@@ -65,9 +65,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Ginger), CC
 
 - [chinese](../cuisines/chinese.md): in 14 of 35 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 15 of 39 recipes
+- [japanese](../cuisines/japanese.md): in 10 of 40 recipes
 - [indonesian](../cuisines/indonesian.md): in 9 of 36 recipes
-- [japanese](../cuisines/japanese.md): in 9 of 40 recipes
-- [indian](../cuisines/indian.md): in 32 of 186 recipes
+- [indian](../cuisines/indian.md): in 33 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -115,7 +115,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/ginger](https://www.britannica.com/plant/ginger) · [GBIF 2757280](https://www.gbif.org/species/2757280) · [NCBI taxonomy 94328](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=94328) · [Plants For A Future Zingiber officinale](https://pfaf.org/user/Plant.aspx?LatinName=Zingiber%20officinale) · [World Flora Online wfo-0000617397](https://www.worldfloraonline.org/taxon/wfo-0000617397)
 
-## Recipes (186)
+## Recipes (191)
 
 - [Pig's Trotters and Ginger Vinegar Stew](../../catalogue/recipes/p/pig-s-trotters-and-ginger-vinegar-stew.md)
 - [Coconut Rice (Indonesian)](../../catalogue/recipes/c/coconut-rice-indonesian.md)

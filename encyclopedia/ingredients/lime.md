@@ -19,14 +19,14 @@ slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 - **[cilantro](../ingredients/cilantro.md)**: 20 of our 53 recipes with lime have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[avocado](../ingredients/avocado.md)**: 4 of our 53 recipes with lime have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[bean sprout](../ingredients/bean-sprout.md)**: 4 of our 53 recipes with lime have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[bean sprout](../ingredients/bean-sprout.md)**: 4 of our 53 recipes with lime have it, 11.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[fish sauce](../ingredients/fish-sauce.md)**: 4 of our 53 recipes with lime have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 53 recipes with lime have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[jalapeño](../ingredients/jalapeno.md)**: 4 of our 53 recipes with lime have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[orange](../ingredients/orange.md)**: 4 of our 53 recipes with lime have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[sparkling water](../ingredients/sparkling-water.md)**: 3 of our 53 recipes with lime have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[jalapeño](../ingredients/jalapeno.md)**: 4 of our 53 recipes with lime have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[orange](../ingredients/orange.md)**: 4 of our 53 recipes with lime have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[sparkling water](../ingredients/sparkling-water.md)**: 3 of our 53 recipes with lime have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[mint](../ingredients/mint.md)**: 6 of our 53 recipes with lime have it, 6.6 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 9 of our 53 recipes with lime have it, 3.9 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 9 of our 53 recipes with lime have it, 3.8 times as often as by chance
 - **[lemon](../ingredients/lemon.md)**: 6 of our 53 recipes with lime have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[ice](../ingredients/ice.md)**: 3 of our 53 recipes with lime have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[tequila](../ingredients/tequila.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
@@ -114,7 +114,6 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 ## Recipes (53)
 
-- [Summer Pudding](../../catalogue/recipes/s/summer-pudding.md)
 - [Fruity White Sangria](../../catalogue/recipes/f/fruity-white-sangria.md)
 - [Herbal Iced Tea](../../catalogue/recipes/h/herbal-iced-tea.md)
 - [Cosmopolitan](../../catalogue/recipes/nl/cosmopolitan.md)
@@ -122,6 +121,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Mojito](../../catalogue/recipes/nl/mojito.md)
 - [Quick Guacamole II](../../catalogue/recipes/q/quick-guacamole-ii.md)
 - [Citrus Energy Drink](../../catalogue/recipes/c/citrus-energy-drink.md)
+- [Guacamole II](../../catalogue/recipes/g/guacamole-ii.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

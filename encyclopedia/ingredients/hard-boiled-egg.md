@@ -29,22 +29,23 @@ piece: about 56 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[black olive](../ingredients/black-olive.md)**: 8 of our 44 recipes with hard boiled egg have it, 27.5 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 7 of our 44 recipes with hard boiled egg have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[potato](../ingredients/potato.md)**: 15 of our 44 recipes with hard boiled egg have it, 5.0 times as often as by chance
-- **[mustard](../ingredients/mustard.md)**: 5 of our 44 recipes with hard boiled egg have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[black olive](../ingredients/black-olive.md)**: 8 of our 44 recipes with hard boiled egg have it, 27.6 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 7 of our 44 recipes with hard boiled egg have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[potato](../ingredients/potato.md)**: 15 of our 44 recipes with hard boiled egg have it, 4.9 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 5 of our 44 recipes with hard boiled egg have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[lettuce](../ingredients/lettuce.md)**: 4 of our 44 recipes with hard boiled egg have it, 9.9 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 3 of our 44 recipes with hard boiled egg have it, 13.1 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 11 of our 44 recipes with hard boiled egg have it, 2.9 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 3 of our 44 recipes with hard boiled egg have it, 13.2 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 11 of our 44 recipes with hard boiled egg have it, 2.8 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 8 of our 44 recipes with hard boiled egg have it, 3.4 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 4 of our 44 recipes with hard boiled egg have it, 6.4 times as often as by chance
 - **[evaporated milk](../ingredients/evaporated-milk.md)**: 3 of our 44 recipes with hard boiled egg have it, 9.3 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 4 of our 44 recipes with hard boiled egg have it, 6.2 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 4 of our 44 recipes with hard boiled egg have it, 5.8 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 3 of our 44 recipes with hard boiled egg have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[relish](../ingredients/relish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[pickle juice](../ingredients/pickle-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[smoked haddock](../ingredients/smoked-haddock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
-- **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[tuna](../ingredients/tuna.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[butterhead lettuce](../ingredients/butterhead-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Cuisines that use it most
@@ -104,8 +105,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Jahnun (Yemenite Layered Pastry)](../../catalogue/recipes/j/jahnun-yemenite-layered-pastry.md)
 - [Potatoes with Green Sauce](../../catalogue/recipes/p/potatoes-with-green-sauce.md)
 - [Scalloped Oysters](../../catalogue/recipes/s/scalloped-oysters.md)
-- [Sydney Smith's Salad Dressing](../../catalogue/recipes/s/sydney-smith-s-salad-dressing.md)
 - [Deviled Eggs](../../catalogue/recipes/d/deviled-eggs.md)
+- [Nonpareil Sauce (Hartshorne)](../../catalogue/recipes/n/nonpareil-sauce-hartshorne.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

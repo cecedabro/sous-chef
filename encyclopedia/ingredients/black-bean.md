@@ -21,17 +21,18 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[canned tomato](../ingredients/canned-tomato.md)**: 8 of our 24 recipes with black bean have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[kidney bean](../ingredients/kidney-bean.md)**: 5 of our 24 recipes with black bean have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[cumin](../ingredients/cumin.md)**: 11 of our 24 recipes with black bean have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[chili powder](../ingredients/chili-powder.md)**: 5 of our 24 recipes with black bean have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[salsa](../ingredients/salsa.md)**: 3 of our 24 recipes with black bean have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[corn](../ingredients/corn.md)**: 3 of our 24 recipes with black bean have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[cilantro](../ingredients/cilantro.md)**: 5 of our 24 recipes with black bean have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 24 recipes with black bean have it, 7.7 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 4 of our 24 recipes with black bean have it, 8.4 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 4 of our 24 recipes with black bean have it, 5.8 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 24 recipes with black bean have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[kidney bean](../ingredients/kidney-bean.md)**: 5 of our 25 recipes with black bean have it, 42.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[canned tomato](../ingredients/canned-tomato.md)**: 8 of our 25 recipes with black bean have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[cumin](../ingredients/cumin.md)**: 11 of our 25 recipes with black bean have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[chili powder](../ingredients/chili-powder.md)**: 5 of our 25 recipes with black bean have it, 17.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[salsa](../ingredients/salsa.md)**: 3 of our 25 recipes with black bean have it, 42.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[cilantro](../ingredients/cilantro.md)**: 6 of our 25 recipes with black bean have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[corn](../ingredients/corn.md)**: 3 of our 25 recipes with black bean have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 25 recipes with black bean have it, 7.4 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 4 of our 25 recipes with black bean have it, 8.1 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 5 of our 25 recipes with black bean have it, 4.6 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 4 of our 25 recipes with black bean have it, 5.6 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 9 of our 25 recipes with black bean have it, 2.4 times as often as by chance
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 2 of our own recipes
 - **[great northern bean](../ingredients/great-northern-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[ham hock](../ingredients/ham-hock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -84,7 +85,7 @@ Beans, black, canned (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.132. A nutrient that is not listed is not known.
 
-## Recipes (24)
+## Recipes (25)
 
 - [Refried Beans](../../catalogue/recipes/r/refried-beans.md)
 - [Black Bean Soup and Salsa Verde](../../catalogue/recipes/b/black-bean-soup-and-salsa-verde.md)

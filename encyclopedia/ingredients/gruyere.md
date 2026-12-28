@@ -21,9 +21,9 @@ decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[baguette](../ingredients/baguette.md)**: 3 of our 11 recipes with gruyère have it, 64.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 11 recipes with gruyère have it, 11.2 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 11 recipes with gruyère have it, 8.0 times as often as by chance
+- **[baguette](../ingredients/baguette.md)**: 4 of our 12 recipes with gruyère have it, 70.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[nutmeg](../ingredients/nutmeg.md)**: 6 of our 12 recipes with gruyère have it, 12.2 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 12 recipes with gruyère have it, 7.2 times as often as by chance
 - **[kirsch](../ingredients/kirsch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[chard](../ingredients/chard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -83,7 +83,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/Gruyere](https://www.britannica.com/topic/Gruyere)
 
-## Recipes (11)
+## Recipes (12)
 
 - [Sauce Mornay](../../catalogue/recipes/s/sauce-mornay.md)
 - [Cheese Spaetzle](../../catalogue/recipes/c/cheese-spaetzle.md)
@@ -91,8 +91,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Steak, Bacon, and Gruyere Paninis](../../catalogue/recipes/s/steak-bacon-and-gruyere-paninis.md)
 - [Aardappelgratin](../../catalogue/recipes/nl/aardappelgratin.md)
 - [Fondue Neuchateloise](../../catalogue/recipes/f/fondue-neuchateloise.md)
-- [French Onion Soup](../../catalogue/recipes/f/french-onion-soup.md)
 - [Kaasfondue](../../catalogue/recipes/nl/kaasfondue.md)
+- [French Onion Soup](../../catalogue/recipes/f/french-onion-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

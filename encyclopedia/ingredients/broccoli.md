@@ -26,17 +26,17 @@ floret: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 23 recipes with broccoli have it, 24.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[green bean](../ingredients/green-bean.md)**: 4 of our 23 recipes with broccoli have it, 22.3 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 5 of our 23 recipes with broccoli have it, 9.6 times as often as by chance
+- **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 23 recipes with broccoli have it, 24.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[green bean](../ingredients/green-bean.md)**: 4 of our 23 recipes with broccoli have it, 22.4 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 5 of our 23 recipes with broccoli have it, 9.5 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 7 of our 23 recipes with broccoli have it, 5.0 times as often as by chance
 - **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 23 recipes with broccoli have it, 19.1 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 23 recipes with broccoli have it, 8.3 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 23 recipes with broccoli have it, 8.2 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 23 recipes with broccoli have it, 9.2 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 3 of our 23 recipes with broccoli have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[red onion](../ingredients/red-onion.md)**: 3 of our 23 recipes with broccoli have it, 8.8 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 3 of our 23 recipes with broccoli have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[turmeric](../ingredients/turmeric.md)**: 4 of our 23 recipes with broccoli have it, 5.0 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 23 recipes with broccoli have it, 6.9 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 23 recipes with broccoli have it, 6.8 times as often as by chance
 - **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 

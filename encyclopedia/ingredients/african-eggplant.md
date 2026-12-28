@@ -22,8 +22,8 @@ Not known: no clear match in our nutrition tables.
 
 ## Recipes (3)
 
-- [African Salad II](../../catalogue/recipes/a/african-salad-ii.md)
 - [Garden Egg Stew](../../catalogue/recipes/g/garden-egg-stew.md)
+- [African Salad II](../../catalogue/recipes/a/african-salad-ii.md)
 - [Maffé (West African Peanut Stew) II](../../catalogue/recipes/m/maffe-west-african-peanut-stew-ii.md)
 
 ---

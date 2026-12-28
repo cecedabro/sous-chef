@@ -7,7 +7,7 @@ from . import dutch
 from .mixes import FRACTIONS, GRAMS
 
 # How many decilitres. American cup and spoons, as in our open recipes.
-VOLUME = {'cup': 2.366, 'tablespoon': .148, 'tbsp': .148, 'teaspoon': .0493, 'tsp': .0493, 'ml': .01, 'cl': .1, 'dl': 1, 'l': 10, 'liter': 10, 'litre': 10, 'pint': 4.73, 'quart': 9.46}
+VOLUME = {'cup': 2.366, 'tablespoon': .148, 'tbsp': .148, 'teaspoon': .0493, 'tsp': .0493, 'ml': .01, 'cl': .1, 'dl': 1, 'l': 10, 'liter': 10, 'ltr': 10, 'litre': 10, 'pint': 4.73, 'pt': 4.73, 'quart': 9.46, 'qt': 9.46, 'deciliter': 1, 'decilitre': 1}
 ONES = ('stick', 'head', 'cube', 'sprig')                       # "1 stick of butter": only where a table weighs one
 THINGS = {'clove': 'clove', 'slice': 'slice', 'stalk': 'stalk', 'fillet': 'fillet', 'leaf': 'leaf'}
 NUMBER = r'(?:(\d+)\s+(\d)\s*/\s*(\d)|(\d+)\s*/\s*(\d+)|(\d+(?:[.,]\d+)?)?\s*([½¼¾⅓⅔⅛])|(\d+(?:[.,]\d+)?))'
@@ -29,6 +29,8 @@ def number(m):
 
 def tidy(line):
     """The same number in one way of writing: "1,000 g" -> "1000 g", "1-1/2 cups" -> "1 1/2 cups", "2 dozen eggs" -> 24 eggs"""
+    line = re.sub(r'(?i)^\s*(?:at least|up to|about|approximately)\s+(?=[\d½¼¾⅓⅔⅛])', '', line)
+    line = re.sub(r'(?i)(?<=\s)metric (?=cup|tablespoon|teaspoon|tbsp|tsp)', '', line)
     line = re.sub(r'(?<![\d.,])([1-9]\d{0,2}),(\d{3})(?![\d,])', r'\1\2', line)
     line = re.sub(r'(?<!\d)(\d+)-(\d/\d)', r'\1 \2', line)
     return re.sub(r'(?i)^\s*(\d+|a|one|half a)? ?dozen\b', lambda m: str({'a': 12, 'one': 12, 'half a': 6, '': 12}.get((m[1] or '').lower()) or int(m[1]) * 12), line)
@@ -39,7 +41,8 @@ MOST = 50                                                     # "400 kipfilet" i
 OWN_SIZE = {'pearl-onion', 'baby-potato'}                                    # weighs nothing like the onion it is a kind of
 CUT = r'chopped|sliced|diced|grated|shredded|crumbled|mashed|ground|cubes|halves|packed'
 PART = r'\b(cloves?|slices?|stalks?|fillets?|lea(?:f|ves)|wedges?|florets?|ribs?|halves|half|pieces?|segments?|strips?|cubes?|juiced|juice|zest|peel|rind)\b'
-NOT_ONE = re.compile(r'(?:can|tin|pack|package|packet|bag|box|jar|bottle|bunch|handful|head|stick|pinch|dash|sprig|piece|inch|cm|strip|cube|part|drop|glass|bowl|scoop|block|sheet|bulb|knob|spoon|ladle|envelope|container|carton|cup)')
+NOT_ONE = re.compile(r'(?:punnet|portion|serving|bundle|slab|rack|volume|square|chunk|round|squirt|grind|sprinkle|couple|teacup|shot|tuber|link|rasher|can|tin|pack|package|packet|bag|box|jar|bottle|bunch|handful|head|stick|pinch|dash|sprig|piece|inch|cm|strip|cube|part|drop|glass|bowl|scoop|block|sheet|bulb|knob|spoon|ladle|envelope|container|carton|cup)')
+EACH_PERSON = re.compile(r'(?i)\b(?:per person|per persoon|for each person|p\.p\.)')
 BIRDS = {'chicken', 'turkey', 'duck', 'goose'}
 PARTS = r'(?i)\b(?:breasts?|thighs?|legs?|wings?|drumsticks?|borst\w*|dij\w*|poten|bouten|vleugels?)\b'
 DUTCH_CAN = re.compile(r'(?i)\bblik')
@@ -51,6 +54,7 @@ UNSURE = object()                                              # "2 cans (400 g)
 def grams(k, ingredient, line):
     """-> Weight, or None when we do not know. Of "2-3 onions" it takes the 2. A weight in the recipe always wins."""
     written, line = line, dutch.amount(tidy(line))
+    if EACH_PERSON.search(re.sub(r'\([^)]*\)', '', line)): return None                                     # "2 potatoes per person": for how many people?
     said = said_weight(line)
     if said: return None if said is UNSURE else said
     if ingredient == 'bacon':

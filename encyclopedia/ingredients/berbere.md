@@ -15,17 +15,17 @@ Spice mixture in Ethiopia and Eritrea. [Wikipedia](https://en.wikipedia.org/wiki
 ## Goes with
 
 - **[cilantro](../ingredients/cilantro.md)**: 19 of our 22 recipes with berbere have it, 15.3 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 17 of our 22 recipes with berbere have it, 9.4 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 13 of our 22 recipes with berbere have it, 17.2 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 17 of our 22 recipes with berbere have it, 9.3 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 13 of our 22 recipes with berbere have it, 17.1 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 15 of our 22 recipes with berbere have it, 10.5 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 14 of our 22 recipes with berbere have it, 11.8 times as often as by chance
-- **[injera](../ingredients/injera.md)**: 5 of our 22 recipes with berbere have it, 160.6 times as often as by chance
+- **[injera](../ingredients/injera.md)**: 5 of our 22 recipes with berbere have it, 160.9 times as often as by chance
+- **[niter kibbeh](../ingredients/niter-kibbeh.md)**: 5 of our 22 recipes with berbere have it, 137.9 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 11 of our 22 recipes with berbere have it, 9.3 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 15 of our 22 recipes with berbere have it, 4.6 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 7 of our 22 recipes with berbere have it, 7.3 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 5 of our 22 recipes with berbere have it, 11.6 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 6 of our 22 recipes with berbere have it, 12.9 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 7 of our 22 recipes with berbere have it, 7.1 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: 3 of our 22 recipes with berbere have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 22 recipes with berbere have it, 7.0 times as often as by chance
 - **[red lentil](../ingredients/red-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[red wine](../ingredients/red-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
@@ -52,8 +52,8 @@ Not known: no clear match in our nutrition tables.
 
 ## Recipes (22)
 
-- [Fit-fit (Ethiopian Bread Salad)](../../catalogue/recipes/f/fit-fit-ethiopian-bread-salad.md)
 - [Kitfo (Ethiopian Minced Raw Meat)](../../catalogue/recipes/k/kitfo-ethiopian-minced-raw-meat.md)
+- [Fit-fit (Ethiopian Bread Salad)](../../catalogue/recipes/f/fit-fit-ethiopian-bread-salad.md)
 - [Gored Gored (Ethiopian Raw Beef)](../../catalogue/recipes/g/gored-gored-ethiopian-raw-beef.md)
 - [Dabo Kolo (Ethiopian Spiced Bread Snacks)](../../catalogue/recipes/d/dabo-kolo-ethiopian-spiced-bread-snacks.md)
 - [Dorowot Fitfit (Ethiopian Chicken Stew Salad)](../../catalogue/recipes/d/dorowot-fitfit-ethiopian-chicken-stew-salad.md)

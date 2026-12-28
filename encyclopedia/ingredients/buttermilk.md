@@ -29,13 +29,13 @@ decilitre: about 102 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Goes with
 
-- **[baking soda](../ingredients/baking-soda.md)**: 24 of our 45 recipes with buttermilk have it, 17.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[baking powder](../ingredients/baking-powder.md)**: 16 of our 45 recipes with buttermilk have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[flour](../ingredients/flour.md)**: 32 of our 45 recipes with buttermilk have it, 3.7 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 13 of our 45 recipes with buttermilk have it, 4.5 times as often as by chance
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 3 of our 45 recipes with buttermilk have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[egg](../ingredients/egg.md)**: 20 of our 45 recipes with buttermilk have it, 2.3 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 13 of our 45 recipes with buttermilk have it, 2.6 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 24 of our 46 recipes with buttermilk have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[baking powder](../ingredients/baking-powder.md)**: 16 of our 46 recipes with buttermilk have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[flour](../ingredients/flour.md)**: 33 of our 46 recipes with buttermilk have it, 3.7 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 13 of our 46 recipes with buttermilk have it, 4.4 times as often as by chance
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 3 of our 46 recipes with buttermilk have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[egg](../ingredients/egg.md)**: 20 of our 46 recipes with buttermilk have it, 2.2 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 13 of our 46 recipes with buttermilk have it, 2.5 times as often as by chance
 - **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -54,7 +54,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Buttermilk)
 ## Cuisines that use it most
 
 - [american](../cuisines/american.md): in 18 of 473 recipes
-- [indian](../cuisines/indian.md): in 3 of 186 recipes
+- [indian](../cuisines/indian.md): in 4 of 186 recipes
 
 ## Nutrition per 100 g
 
@@ -100,11 +100,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/buttermilk](https://www.britannica.com/topic/buttermilk)
 
-## Recipes (45)
+## Recipes (46)
 
 - [Tvorog (Russian Farmer Cheese)](../../catalogue/recipes/t/tvorog-russian-farmer-cheese.md)
-- [Fried Chicken](../../catalogue/recipes/f/fried-chicken.md)
 - [Karnemelkse pap](../../catalogue/recipes/nl/karnemelkse-pap.md)
+- [Fried Chicken](../../catalogue/recipes/f/fried-chicken.md)
 - [Ayran](../../catalogue/recipes/nl/ayran.md)
 - [Fried Okra](../../catalogue/recipes/f/fried-okra.md)
 - [Southern Cornbread](../../catalogue/recipes/s/southern-cornbread.md)

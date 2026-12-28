@@ -14,13 +14,13 @@ Counted in our own 50 open recipes, so this shows what those cooks do, not a who
 
 - [smoked sausage](../ingredients/smoked-sausage.md): in 3 recipes, 28 times as often as in all recipes
 - [leek](../ingredients/leek.md): in 5 recipes, 6 times as often as in all recipes
-- [beef](../ingredients/beef.md): in 5 recipes, 5 times as often as in all recipes
 - [potato](../ingredients/potato.md): in 17 recipes, 5 times as often as in all recipes
+- [beef](../ingredients/beef.md): in 5 recipes, 5 times as often as in all recipes
 - [apple](../ingredients/apple.md): in 4 recipes, 4 times as often as in all recipes
-- [dry yeast](../ingredients/dry-yeast.md): in 3 recipes, 3 times as often as in all recipes
 - [stock cube](../ingredients/stock-cube.md): in 4 recipes, 3 times as often as in all recipes
+- [dry yeast](../ingredients/dry-yeast.md): in 3 recipes, 3 times as often as in all recipes
 - [carrot](../ingredients/carrot.md): in 8 recipes, 2.6 times as often as in all recipes
-- [bacon](../ingredients/bacon.md): in 3 recipes, 2.5 times as often as in all recipes
+- [bacon](../ingredients/bacon.md): in 3 recipes, 2.4 times as often as in all recipes
 - [ground beef](../ingredients/ground-beef.md): in 3 recipes, 2.3 times as often as in all recipes
 - [milk](../ingredients/milk.md): in 11 recipes, 2.0 times as often as in all recipes
 - [powdered sugar](../ingredients/powdered-sugar.md): in 3 recipes, 1.9 times as often as in all recipes
@@ -34,7 +34,7 @@ Counted in our own 50 open recipes, so this shows what those cooks do, not a who
 
 ## Methods
 
-- [boil](../methods/boil.md): 68% of the recipes (35% overall)
+- [boil](../methods/boil.md): 68% of the recipes (34% overall)
 - [fry](../methods/fry.md): 48% of the recipes (32% overall)
 - [melt](../methods/melt.md): 14% of the recipes (14% overall)
 - [simmer](../methods/simmer.md): 12% of the recipes (19% overall)

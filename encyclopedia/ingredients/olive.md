@@ -21,11 +21,12 @@ Fruit of the olive tree. [Wikipedia](https://en.wikipedia.org/wiki/Olive) · [Wi
 
 ## Goes with
 
-- **[capers](../ingredients/capers.md)**: 3 of our 13 recipes with olive have it, 36.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[oregano](../ingredients/oregano.md)**: 4 of our 13 recipes with olive have it, 10.7 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 5 of our 13 recipes with olive have it, 4.4 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 3 of our 13 recipes with olive have it, 8.7 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with olive have it, 3.1 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 4 of our 14 recipes with olive have it, 44.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[basil](../ingredients/basil.md)**: 4 of our 14 recipes with olive have it, 10.8 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 4 of our 14 recipes with olive have it, 9.9 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 6 of our 14 recipes with olive have it, 4.9 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 14 recipes with olive have it, 3.3 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 3 of our 14 recipes with olive have it, 9.6 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[cumin](../ingredients/cumin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[caper berry](../ingredients/caper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -33,6 +34,8 @@ Fruit of the olive tree. [Wikipedia](https://en.wikipedia.org/wiki/Olive) · [Wi
 
 ## In threes
 
+- [basil](../ingredients/basil.md) + [capers](../ingredients/capers.md) + [olive](../ingredients/olive.md): 3 recipes
+- [capers](../ingredients/capers.md) + [olive](../ingredients/olive.md) + [tomato](../ingredients/tomato.md): 3 recipes
 - [olive](../ingredients/olive.md) + [potato](../ingredients/potato.md) + [tomato](../ingredients/tomato.md): 3 recipes
 
 ## In spice mixes and flavour bases
@@ -87,7 +90,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_12926](http://aims.fao.org/aos/agrovoc/c_12926) · [Britannica plant/olive-fruit](https://www.britannica.com/plant/olive-fruit)
 
-## Recipes (13)
+## Recipes (14)
 
 - [Turkey and Bacon Salad](../../catalogue/recipes/t/turkey-and-bacon-salad.md)
 - [Couscous met bloemkool](../../catalogue/recipes/nl/couscous-met-bloemkool.md)

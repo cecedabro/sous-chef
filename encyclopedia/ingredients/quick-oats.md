@@ -13,7 +13,7 @@ tablespoon: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[honey](../ingredients/honey.md)**: 3 of our 5 recipes with quick oats have it, 17.8 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 3 of our 5 recipes with quick oats have it, 17.6 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 3 of our 5 recipes with quick oats have it, 5.3 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

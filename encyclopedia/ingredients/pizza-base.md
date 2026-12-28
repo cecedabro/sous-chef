@@ -14,11 +14,11 @@
 
 ## Goes with
 
-- **[pizza sauce](../ingredients/pizza-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
+- **[pizza sauce](../ingredients/pizza-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[mozzarella](../ingredients/mozzarella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[mozzarella](../ingredients/mozzarella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[alfredo sauce](../ingredients/alfredo-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[pepperoni](../ingredients/pepperoni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[pepperoni](../ingredients/pepperoni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -48,9 +48,11 @@ Pizza base, raw (raw; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-1016. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (3)
 
 - [Pizza Salami](../../catalogue/recipes/nl/pizza-salami.md)
+- [Cheese-Stuffed Crust Pizza](../../catalogue/recipes/c/cheese-stuffed-crust-pizza.md)
+- [Four in One Pizza](../../catalogue/recipes/f/four-in-one-pizza.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

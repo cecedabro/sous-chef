@@ -40,5 +40,9 @@ Tea, black, infusion (as-sold; borrowed from tea).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 13.010. A nutrient that is not listed is not known.
 
+## Recipes (1)
+
+- [Pakistani Chai](../../catalogue/recipes/p/pakistani-chai.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

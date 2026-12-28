@@ -22,7 +22,7 @@ Dehydrated mashed potatoes. [Wikipedia](https://en.wikipedia.org/wiki/Instant_ma
 - **[milk powder](../ingredients/milk-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[sourdough starter](../ingredients/sourdough-starter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[dry yeast](../ingredients/dry-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[mixed vegetables](../ingredients/mixed-vegetables.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[mixed vegetables](../ingredients/mixed-vegetables.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -66,9 +66,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/instant-potato](https://www.britannica.com/topic/instant-potato)
 
-## Recipes (1)
+## Recipes (2)
 
 - [One-Hour Thanksgiving Dinner](../../catalogue/recipes/o/one-hour-thanksgiving-dinner.md)
+- [California Curry Chicken](../../catalogue/recipes/c/california-curry-chicken.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -8,7 +8,7 @@ Counted in our own 473 open recipes, so this shows what those cooks do, not a wh
 - [cajun seasoning](../ingredients/cajun-seasoning.md): in 4 recipes, 6 times as often as in all recipes
 - [chili powder](../ingredients/chili-powder.md): in 30 recipes, 6 times as often as in all recipes
 - [hickory smoke powder](../ingredients/hickory-smoke-powder.md): in 3 recipes, 4 times as often as in all recipes
-- [garlic salt](../ingredients/garlic-salt.md): in 4 recipes, 3 times as often as in all recipes
+- [garlic salt](../ingredients/garlic-salt.md): in 5 recipes, 4 times as often as in all recipes
 - [celery seed](../ingredients/celery-seed.md): in 4 recipes, 3 times as often as in all recipes
 - [onion powder](../ingredients/onion-powder.md): in 9 recipes, 3 times as often as in all recipes
 - [mustard powder](../ingredients/mustard-powder.md): in 10 recipes, 2.9 times as often as in all recipes
@@ -48,7 +48,7 @@ Counted in our own 473 open recipes, so this shows what those cooks do, not a wh
 ## Methods
 
 - [bake](../methods/bake.md): 41% of the recipes (29% overall)
-- [boil](../methods/boil.md): 24% of the recipes (35% overall)
+- [boil](../methods/boil.md): 24% of the recipes (34% overall)
 - [fry](../methods/fry.md): 23% of the recipes (32% overall)
 - [simmer](../methods/simmer.md): 21% of the recipes (19% overall)
 - [reduce](../methods/reduce.md): 18% of the recipes (15% overall)

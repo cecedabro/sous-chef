@@ -14,18 +14,18 @@
 
 ## Goes with
 
-- **[cumin](../ingredients/cumin.md)**: 11 of our 20 recipes with lamb have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[paprika](../ingredients/paprika.md)**: 10 of our 20 recipes with lamb have it, 9.3 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 7 of our 20 recipes with lamb have it, 9.5 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 8 of our 20 recipes with lamb have it, 7.4 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 11 of our 20 recipes with lamb have it, 3.7 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 20 recipes with lamb have it, 7.7 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 8 of our 20 recipes with lamb have it, 4.9 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 4 of our 20 recipes with lamb have it, 9.6 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 6 of our 20 recipes with lamb have it, 5.3 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 7 of our 20 recipes with lamb have it, 4.0 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 6 of our 20 recipes with lamb have it, 4.4 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 20 recipes with lamb have it, 5.8 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 11 of our 21 recipes with lamb have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[paprika](../ingredients/paprika.md)**: 10 of our 21 recipes with lamb have it, 8.8 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 8 of our 21 recipes with lamb have it, 10.3 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 8 of our 21 recipes with lamb have it, 7.1 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 11 of our 21 recipes with lamb have it, 3.5 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 21 recipes with lamb have it, 7.3 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 8 of our 21 recipes with lamb have it, 4.6 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 4 of our 21 recipes with lamb have it, 9.2 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 6 of our 21 recipes with lamb have it, 5.1 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 7 of our 21 recipes with lamb have it, 3.8 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 6 of our 21 recipes with lamb have it, 4.1 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 21 recipes with lamb have it, 5.5 times as often as by chance
 - **[lamb stock](../ingredients/lamb-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
@@ -75,16 +75,16 @@ Lamb, lean only, raw, average (raw; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 18-475. A nutrient that is not listed is not known.
 
-## Recipes (20)
+## Recipes (21)
 
 - [Gestoofd lamsvlees](../../catalogue/recipes/nl/gestoofd-lamsvlees.md)
 - [Kabab Barg (Persian Grilled Meat)](../../catalogue/recipes/k/kabab-barg-persian-grilled-meat.md)
 - [Baked Lamb and Yogurt](../../catalogue/recipes/b/baked-lamb-and-yogurt.md)
+- [Lamb and Okra Stew (Khoresht Bamiye)](../../catalogue/recipes/l/lamb-and-okra-stew-khoresht-bamiye.md)
 - [Liver and Onions](../../catalogue/recipes/l/liver-and-onions.md)
 - [Stovies](../../catalogue/recipes/s/stovies.md)
 - [Shoarma](../../catalogue/recipes/nl/shoarma.md)
 - [Egyptian Meatballs (Kofta)](../../catalogue/recipes/e/egyptian-meatballs-kofta.md)
-- [Fattah (Egyptian Layered Bread Dish)](../../catalogue/recipes/f/fattah-egyptian-layered-bread-dish.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

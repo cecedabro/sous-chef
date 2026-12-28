@@ -13,7 +13,7 @@ Ingredient. [Wikidata Q57271754](https://www.wikidata.org/wiki/Q57271754)
 
 ## Goes with
 
-- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 6 recipes with tapioca starch have it, 6.7 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 7 recipes with tapioca starch have it, 5.7 times as often as by chance
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.73); not in our own recipes
 - **[sorghum flour](../ingredients/sorghum-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.67); not in our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.64); in 1 of our own recipes
@@ -68,10 +68,11 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (6)
+## Recipes (7)
 
 - [Tub Tim Krob (Thai Water Chestnuts in Coconut)](../../catalogue/recipes/t/tub-tim-krob-thai-water-chestnuts-in-coconut.md)
 - [Bubur Candil (Sweet Glutinous Rice Balls in Coconut Sauce)](../../catalogue/recipes/b/bubur-candil-sweet-glutinous-rice-balls-in-coconut-sauce.md)
+- [Cheese Puffs (Pão de Queijo)](../../catalogue/recipes/c/cheese-puffs-pao-de-queijo.md)
 - [Tempe Mendoan II](../../catalogue/recipes/t/tempe-mendoan-ii.md)
 - [Raspberry Almond Shortbread Bars](../../catalogue/recipes/r/raspberry-almond-shortbread-bars.md)
 - [Lemon Meringue Pie (Vegan)](../../catalogue/recipes/l/lemon-meringue-pie-vegan.md)

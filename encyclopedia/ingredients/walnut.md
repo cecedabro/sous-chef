@@ -29,18 +29,18 @@ decilitre: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[raisin](../ingredients/raisin.md)**: 8 of our 58 recipes with walnut have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cinnamon](../ingredients/cinnamon.md)**: 19 of our 58 recipes with walnut have it, 4.0 times as often as by chance
-- **[cornbread](../ingredients/cornbread.md)**: 4 of our 58 recipes with walnut have it, 29.2 times as often as by chance
-- **[dried apple](../ingredients/dried-apple.md)**: 4 of our 58 recipes with walnut have it, 29.2 times as often as by chance
-- **[date](../ingredients/date.md)**: 3 of our 58 recipes with walnut have it, 11.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[apple](../ingredients/apple.md)**: 7 of our 58 recipes with walnut have it, 6.5 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 12 of our 58 recipes with walnut have it, 3.2 times as often as by chance
-- **[baking soda](../ingredients/baking-soda.md)**: 6 of our 58 recipes with walnut have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 58 recipes with walnut have it, 7.3 times as often as by chance
-- **[jam](../ingredients/jam.md)**: 3 of our 58 recipes with walnut have it, 8.4 times as often as by chance
-- **[almond](../ingredients/almond.md)**: 4 of our 58 recipes with walnut have it, 5.1 times as often as by chance
-- **[evaporated milk](../ingredients/evaporated-milk.md)**: 3 of our 58 recipes with walnut have it, 7.1 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 9 of our 62 recipes with walnut have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[dried apple](../ingredients/dried-apple.md)**: 5 of our 62 recipes with walnut have it, 34.2 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 19 of our 62 recipes with walnut have it, 3.8 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: 4 of our 62 recipes with walnut have it, 27.4 times as often as by chance
+- **[date](../ingredients/date.md)**: 3 of our 62 recipes with walnut have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[apple](../ingredients/apple.md)**: 7 of our 62 recipes with walnut have it, 6.1 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 12 of our 62 recipes with walnut have it, 3.0 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 6 of our 62 recipes with walnut have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[egg yolk](../ingredients/egg-yolk.md)**: 7 of our 62 recipes with walnut have it, 3.9 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 62 recipes with walnut have it, 6.7 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 7 of our 62 recipes with walnut have it, 3.3 times as often as by chance
+- **[jam](../ingredients/jam.md)**: 3 of our 62 recipes with walnut have it, 7.9 times as often as by chance
 - **[walnut oil](../ingredients/walnut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[brazil nut](../ingredients/brazil-nut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
@@ -98,7 +98,7 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (58)
+## Recipes (62)
 
 - [Focaccia with Onion Marmalade, Blue Cheese, and Walnuts](../../catalogue/recipes/f/focaccia-with-onion-marmalade-blue-cheese-and-walnuts.md)
 - [Yoghurt met honing en walnoten](../../catalogue/recipes/nl/yoghurt-met-honing-en-walnoten.md)
@@ -107,7 +107,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Charoset (Iraqi)](../../catalogue/recipes/c/charoset-iraqi.md)
 - [Nutty Brownie Bars](../../catalogue/recipes/n/nutty-brownie-bars.md)
 - [Peersalade met blauwschimmelkaas](../../catalogue/recipes/nl/peersalade-met-blauwschimmelkaas.md)
-- [Pesto II](../../catalogue/recipes/p/pesto-ii.md)
+- [Albanian Meat with Walnuts](../../catalogue/recipes/a/albanian-meat-with-walnuts.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

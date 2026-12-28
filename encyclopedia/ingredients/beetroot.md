@@ -19,7 +19,7 @@ piece: about 120 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 - **[carrot](../ingredients/carrot.md)**: 6 of our 15 recipes with beetroot have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[cabbage](../ingredients/cabbage.md)**: 4 of our 15 recipes with beetroot have it, 24.6 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 7 of our 15 recipes with beetroot have it, 6.9 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 7 of our 15 recipes with beetroot have it, 6.7 times as often as by chance
 - **[gherkin](../ingredients/gherkin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[herring](../ingredients/herring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes

@@ -22,8 +22,8 @@ decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 ## Goes with
 
 - **[rosemary](../ingredients/rosemary.md)**: 4 of our 10 recipes with cognac have it, 15.6 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 10 recipes with cognac have it, 11.7 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 4 of our 10 recipes with cognac have it, 9.8 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 10 recipes with cognac have it, 11.6 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 4 of our 10 recipes with cognac have it, 9.7 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 10 recipes with cognac have it, 4.0 times as often as by chance
 - **[chicken liver](../ingredients/chicken-liver.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[benedictine](../ingredients/benedictine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -32,6 +32,7 @@ decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 - **[duck confit](../ingredients/duck-confit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[beef steak](../ingredients/beef-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[green peppercorn](../ingredients/green-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[foie gras](../ingredients/foie-gras.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[absinthe](../ingredients/absinthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

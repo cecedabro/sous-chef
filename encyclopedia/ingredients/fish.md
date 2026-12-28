@@ -24,9 +24,9 @@ Vertebrate animal that lives in water and (typically) has gills. Latin: *Pisces*
 - **[paprika](../ingredients/paprika.md)**: 10 of our 43 recipes with fish have it, 4.3 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 10 of our 43 recipes with fish have it, 4.1 times as often as by chance
 - **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 43 recipes with fish have it, 9.9 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 43 recipes with fish have it, 5.1 times as often as by chance
-- **[plantain](../ingredients/plantain.md)**: 3 of our 43 recipes with fish have it, 12.3 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 43 recipes with fish have it, 5.2 times as often as by chance
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 3 of our 43 recipes with fish have it, 12.3 times as often as by chance
+- **[plantain](../ingredients/plantain.md)**: 3 of our 43 recipes with fish have it, 11.4 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 5 of our 43 recipes with fish have it, 4.9 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 8 of our 43 recipes with fish have it, 2.9 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 43 recipes with fish have it, 3.6 times as often as by chance
@@ -45,7 +45,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fish), CC B
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 8 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 8 of 153 recipes
 
 ## Nutrition per 100 g
 

@@ -18,7 +18,7 @@ decilitre: about 86.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[flour](../ingredients/flour.md)**: 14 of our 21 recipes with lard have it, 3.4 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 4 of our 21 recipes with lard have it, 5.3 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 4 of our 21 recipes with lard have it, 5.4 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 7 of our 21 recipes with lard have it, 3.0 times as often as by chance
 - **[masa harina](../ingredients/masa-harina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[pasilla chile](../ingredients/pasilla-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

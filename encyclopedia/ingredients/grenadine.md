@@ -63,8 +63,9 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 [Britannica topic/grenadine-syrup](https://www.britannica.com/topic/grenadine-syrup)
 
-## Recipes (2)
+## Recipes (3)
 
+- [Grenadine Soda](../../catalogue/recipes/g/grenadine-soda.md)
 - [Tequila Sunrise](../../catalogue/recipes/nl/tequila-sunrise.md)
 - [Zombie](../../catalogue/recipes/nl/zombie.md)
 

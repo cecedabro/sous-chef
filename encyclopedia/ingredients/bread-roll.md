@@ -33,6 +33,7 @@ slice: about 29 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 - **[relish](../ingredients/relish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[mustard](../ingredients/mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[frankfurter](../ingredients/frankfurter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[sauerkraut](../ingredients/sauerkraut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
@@ -74,8 +75,9 @@ Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-tabl
 
 [Britannica topic/roll-food](https://www.britannica.com/topic/roll-food)
 
-## Recipes (4)
+## Recipes (5)
 
+- [Choripán (Argentine Chorizo Sandwich)](../../catalogue/recipes/c/choripan-argentine-chorizo-sandwich.md)
 - [Hotdog](../../catalogue/recipes/nl/hotdog.md)
 - [Pizza Hot Dogs](../../catalogue/recipes/p/pizza-hot-dogs.md)
 - [Broodje kip-kerrie](../../catalogue/recipes/nl/broodje-kip-kerrie.md)

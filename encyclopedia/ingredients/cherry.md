@@ -92,8 +92,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 - [Cherry Soda](../../catalogue/recipes/c/cherry-soda.md)
 - [Alhambra](../../catalogue/recipes/nl/alhambra.md)
-- [Fruit Salad with Orange Soda (Ensalada de Fruta)](../../catalogue/recipes/f/fruit-salad-with-orange-soda-ensalada-de-fruta.md)
 - [Yoghurttaart met kersen](../../catalogue/recipes/nl/yoghurttaart-met-kersen.md)
+- [Fruit Salad with Orange Soda (Ensalada de Fruta)](../../catalogue/recipes/f/fruit-salad-with-orange-soda-ensalada-de-fruta.md)
 - [Schwarzwälder Kirschtorte (Black Forest Cake) II](../../catalogue/recipes/s/schwarzwalder-kirschtorte-black-forest-cake-ii.md)
 - [Kip in de hoed (kerrie)](../../catalogue/recipes/nl/kip-in-de-hoed-kerrie.md)
 - [Pepper Soda](../../catalogue/recipes/p/pepper-soda.md)

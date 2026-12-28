@@ -18,9 +18,9 @@ Section of chicken leg. [Wikidata Q102354615](https://www.wikidata.org/wiki/Q102
 
 ## Goes with
 
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 10 recipes with chicken thigh have it, 26.0 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 3 of our 10 recipes with chicken thigh have it, 9.0 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 3 of our 10 recipes with chicken thigh have it, 8.9 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 12 recipes with chicken thigh have it, 21.7 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 3 of our 12 recipes with chicken thigh have it, 7.4 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 3 of our 12 recipes with chicken thigh have it, 7.3 times as often as by chance
 - **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -63,16 +63,16 @@ Chicken high leg, meat, raw (raw; the closest food in the table).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 36019. A nutrient that is not listed is not known.
 
-## Recipes (10)
+## Recipes (12)
 
+- [Crispy Chicken](../../catalogue/recipes/c/crispy-chicken.md)
 - [Chicken Soup I](../../catalogue/recipes/c/chicken-soup-i.md)
 - [Curry Chicken II](../../catalogue/recipes/c/curry-chicken-ii.md)
 - [Hickory BBQ Chicken](../../catalogue/recipes/h/hickory-bbq-chicken.md)
+- [Chicken Curry (Mediterranean-inspired)](../../catalogue/recipes/c/chicken-curry-mediterranean-inspired.md)
 - [Tangy Lemon Battered Fried Chicken](../../catalogue/recipes/t/tangy-lemon-battered-fried-chicken.md)
 - [Spicy Chicken Stew](../../catalogue/recipes/s/spicy-chicken-stew.md)
 - [Yassa Poulet (Senegalese Chicken)](../../catalogue/recipes/y/yassa-poulet-senegalese-chicken.md)
-- [Turmeric Chicken and Asparagus Stir-Fry](../../catalogue/recipes/t/turmeric-chicken-and-asparagus-stir-fry.md)
-- [Doro Tibs (Ethiopian Sauteed Chicken)](../../catalogue/recipes/d/doro-tibs-ethiopian-sauteed-chicken.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

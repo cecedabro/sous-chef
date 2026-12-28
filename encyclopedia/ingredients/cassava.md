@@ -21,8 +21,8 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[coconut milk](../ingredients/coconut-milk.md)**: 3 of our 10 recipes with cassava have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 10 recipes with cassava have it, 4.9 times as often as by chance
+- **[coconut milk](../ingredients/coconut-milk.md)**: 3 of our 13 recipes with cassava have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[coconut](../ingredients/coconut.md)**: 3 of our 13 recipes with cassava have it, 26.5 times as often as by chance
 
 ## In threes
 
@@ -38,6 +38,10 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cassava), C
 
 - **[cassava flour](../ingredients/cassava-flour.md)**: "Depending on the preparation, fresh cassava can be substituted with cassava flour, which is dried and ground, or tapioca starch, which is refined starch from the cassava tuber." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cassava))
 - **[tapioca starch](../ingredients/tapioca-starch.md)**: "Depending on the preparation, fresh cassava can be substituted with cassava flour, which is dried and ground, or tapioca starch, which is refined starch from the cassava tuber." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cassava))
+
+## Cuisines that use it most
+
+- [nigerian](../cuisines/nigerian.md): in 4 of 153 recipes
 
 ## Nutrition per 100 g
 
@@ -77,16 +81,16 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [AGROVOC c_9649](http://aims.fao.org/aos/agrovoc/c_9649) · [Britannica plant/cassava](https://www.britannica.com/plant/cassava) · [GBIF 3060998](https://www.gbif.org/species/3060998) · [NCBI taxonomy 3983](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3983) · [Plants For A Future Manihot esculenta](https://pfaf.org/user/Plant.aspx?LatinName=Manihot%20esculenta) · [World Flora Online wfo-0000235507](https://www.worldfloraonline.org/taxon/wfo-0000235507)
 
-## Recipes (10)
+## Recipes (13)
 
-- [Accra Cassava (Cameroonian Cassava Fritters)](../../catalogue/recipes/a/accra-cassava-cameroonian-cassava-fritters.md)
+- [Bobozi (Nigerian Soaked Cassava)](../../catalogue/recipes/b/bobozi-nigerian-soaked-cassava.md)
 - [Asa iwa](../../catalogue/recipes/a/asa-iwa.md)
 - [Misro (Indonesian Palm Sugar Cassava Fritters)](../../catalogue/recipes/m/misro-indonesian-palm-sugar-cassava-fritters.md)
+- [Abacha Mmiri (Soaked Cassava Flakes)](../../catalogue/recipes/a/abacha-mmiri-soaked-cassava-flakes.md)
+- [Accra Cassava (Cameroonian Cassava Fritters)](../../catalogue/recipes/a/accra-cassava-cameroonian-cassava-fritters.md)
 - [Kuwese U Logo (Nigerian Fried Cassava)](../../catalogue/recipes/k/kuwese-u-logo-nigerian-fried-cassava.md)
 - [Mbatata a Matenda (Malawian Cassava Fritters)](../../catalogue/recipes/m/mbatata-a-matenda-malawian-cassava-fritters.md)
-- [Cassava Pone](../../catalogue/recipes/c/cassava-pone.md)
-- [Chishimba (Zambian Cassava Cake)](../../catalogue/recipes/c/chishimba-zambian-cassava-cake.md)
-- [Sosso-Ngondi (Ground Cassava Porridge)](../../catalogue/recipes/s/sosso-ngondi-ground-cassava-porridge.md)
+- [Dumboy and Pepper Soup](../../catalogue/recipes/d/dumboy-and-pepper-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -13,12 +13,12 @@ Traditional non-centrifugal cane sugar consumed in Asia and Africa. [Wikipedia](
 
 ## Goes with
 
-- **[ghee](../ingredients/ghee.md)**: 6 of our 10 recipes with jaggery have it, 39.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[cardamom](../ingredients/cardamom.md)**: 6 of our 10 recipes with jaggery have it, 33.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[coconut](../ingredients/coconut.md)**: 3 of our 10 recipes with jaggery have it, 36.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[rice flour](../ingredients/rice-flour.md)**: 3 of our 10 recipes with jaggery have it, 55.3 times as often as by chance
-- **[cashew](../ingredients/cashew.md)**: 3 of our 10 recipes with jaggery have it, 53.0 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 3 of our 10 recipes with jaggery have it, 12.0 times as often as by chance
+- **[ghee](../ingredients/ghee.md)**: 6 of our 10 recipes with jaggery have it, 39.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[cardamom](../ingredients/cardamom.md)**: 6 of our 10 recipes with jaggery have it, 33.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[coconut](../ingredients/coconut.md)**: 3 of our 10 recipes with jaggery have it, 34.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[rice flour](../ingredients/rice-flour.md)**: 3 of our 10 recipes with jaggery have it, 53.1 times as often as by chance
+- **[cashew](../ingredients/cashew.md)**: 3 of our 10 recipes with jaggery have it, 51.0 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 3 of our 10 recipes with jaggery have it, 11.5 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 10 recipes with jaggery have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[tamarind paste](../ingredients/tamarind-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 1 of our own recipes
 - **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes

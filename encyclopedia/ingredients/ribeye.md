@@ -61,9 +61,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (2)
+## Recipes (3)
 
 - [Dry Rub Grilled Ribeye](../../catalogue/recipes/d/dry-rub-grilled-ribeye.md)
+- [Grilled Ribeye Steak](../../catalogue/recipes/g/grilled-ribeye-steak.md)
 - [Beef Stir-Fry](../../catalogue/recipes/b/beef-stir-fry.md)
 
 ---

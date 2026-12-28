@@ -26,9 +26,9 @@ piece: about 285 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[eggplant](../ingredients/eggplant.md)**: 6 of our 32 recipes with zucchini have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[bell pepper](../ingredients/bell-pepper.md)**: 8 of our 32 recipes with zucchini have it, 12.0 times as often as by chance
-- **[cherry tomato](../ingredients/cherry-tomato.md)**: 3 of our 32 recipes with zucchini have it, 39.7 times as often as by chance
+- **[eggplant](../ingredients/eggplant.md)**: 6 of our 32 recipes with zucchini have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[bell pepper](../ingredients/bell-pepper.md)**: 8 of our 32 recipes with zucchini have it, 12.1 times as often as by chance
+- **[cherry tomato](../ingredients/cherry-tomato.md)**: 3 of our 32 recipes with zucchini have it, 39.8 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 11 of our 32 recipes with zucchini have it, 3.9 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 8 of our 32 recipes with zucchini have it, 4.1 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 6 of our 32 recipes with zucchini have it, 5.4 times as often as by chance
@@ -37,7 +37,7 @@ piece: about 285 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 - **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 32 recipes with zucchini have it, 4.8 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 32 recipes with zucchini have it, 5.8 times as often as by chance
 - **[chickpea](../ingredients/chickpea.md)**: 3 of our 32 recipes with zucchini have it, 11.7 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 32 recipes with zucchini have it, 5.9 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 3 of our 32 recipes with zucchini have it, 10.2 times as often as by chance
 - **[yellow squash](../ingredients/yellow-squash.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 
 ## In threes
@@ -118,9 +118,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Zucchini Salad](../../catalogue/recipes/z/zucchini-salad.md)
 - [Vegetarische shoarma](../../catalogue/recipes/nl/vegetarische-shoarma.md)
 - [Pasta Soup for Kids](../../catalogue/recipes/p/pasta-soup-for-kids.md)
-- [Zucchini Pasta Bake](../../catalogue/recipes/z/zucchini-pasta-bake.md)
 - [Cornbread Stuffed Zucchini](../../catalogue/recipes/c/cornbread-stuffed-zucchini.md)
-- [Basic Omelet](../../catalogue/recipes/b/basic-omelet.md)
+- [Zucchini Pasta Bake](../../catalogue/recipes/z/zucchini-pasta-bake.md)
+- [Mushroom Barley Bean Soup](../../catalogue/recipes/m/mushroom-barley-bean-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

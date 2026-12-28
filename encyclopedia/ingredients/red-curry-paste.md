@@ -74,8 +74,8 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 ## Recipes (5)
 
 - [Peanut Curry Sauce](../../catalogue/recipes/p/peanut-curry-sauce.md)
-- [Shrimp Curry](../../catalogue/recipes/s/shrimp-curry.md)
 - [Tod Mun (Thai Fish Cakes)](../../catalogue/recipes/t/tod-mun-thai-fish-cakes.md)
+- [Shrimp Curry](../../catalogue/recipes/s/shrimp-curry.md)
 - [Indian Curry Marinade](../../catalogue/recipes/i/indian-curry-marinade.md)
 - [Spicy Chicken Stew](../../catalogue/recipes/s/spicy-chicken-stew.md)
 

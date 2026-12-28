@@ -17,7 +17,7 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[feta](../ingredients/feta.md)**: 3 of our 5 recipes with kalamata olive have it, 121.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[feta](../ingredients/feta.md)**: 3 of our 5 recipes with kalamata olive have it, 121.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[olive oil](../ingredients/olive-oil.md)**: 5 of our 5 recipes with kalamata olive have it, 6.7 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 3 of our 5 recipes with kalamata olive have it, 7.3 times as often as by chance
 - **[capers](../ingredients/capers.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
@@ -26,11 +26,11 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[sun dried tomato](../ingredients/sun-dried-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[cherry tomato](../ingredients/cherry-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[oregano](../ingredients/oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
+- **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[roasted red pepper](../ingredients/roasted-red-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[artichoke heart](../ingredients/artichoke-heart.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[tzatziki](../ingredients/tzatziki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[anchovy](../ingredients/anchovy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[caper berry](../ingredients/caper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g

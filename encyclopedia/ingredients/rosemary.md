@@ -17,13 +17,13 @@ teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[thyme](../ingredients/thyme.md)**: 51 of our 109 recipes with rosemary have it, 11.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[thyme](../ingredients/thyme.md)**: 51 of our 109 recipes with rosemary have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 18 of our 109 recipes with rosemary have it, 14.3 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 51 of our 109 recipes with rosemary have it, 3.1 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 16 of our 109 recipes with rosemary have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[sage](../ingredients/sage.md)**: 6 of our 109 recipes with rosemary have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[lemon zest](../ingredients/lemon-zest.md)**: 17 of our 109 recipes with rosemary have it, 7.4 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 26 of our 109 recipes with rosemary have it, 4.4 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 17 of our 109 recipes with rosemary have it, 7.4 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 18 of our 109 recipes with rosemary have it, 6.2 times as often as by chance
 - **[lemon pepper](../ingredients/lemon-pepper.md)**: 8 of our 109 recipes with rosemary have it, 18.3 times as often as by chance
 - **[chipotle powder](../ingredients/chipotle-powder.md)**: 7 of our 109 recipes with rosemary have it, 22.7 times as often as by chance
@@ -35,7 +35,7 @@ teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[rack of lamb](../ingredients/rack-of-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[lamb stock](../ingredients/lamb-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pork loin](../ingredients/pork-loin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
-- **[lamb chop](../ingredients/lamb-chop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[lamb chop](../ingredients/lamb-chop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In threes
 

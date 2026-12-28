@@ -13,6 +13,7 @@ Canned food. [Wikidata Q112875918](https://www.wikidata.org/wiki/Q112875918)
 
 ## Goes with
 
+- **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.67); not in our own recipes
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 2 of our own recipes
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); not in our own recipes
 - **[coconut water](../ingredients/coconut-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
@@ -20,11 +21,10 @@ Canned food. [Wikidata Q112875918](https://www.wikidata.org/wiki/Q112875918)
 - **[fruit cocktail](../ingredients/fruit-cocktail.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[maraschino cherry](../ingredients/maraschino-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[sweet and sour sauce](../ingredients/sweet-and-sour-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[marshmallow](../ingredients/marshmallow.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[apricot](../ingredients/apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[peach](../ingredients/peach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[coconut flakes](../ingredients/coconut-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[teriyaki sauce](../ingredients/teriyaki-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## Nutrition per 100 g
 

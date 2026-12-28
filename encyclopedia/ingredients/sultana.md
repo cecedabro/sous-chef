@@ -17,8 +17,9 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[currant](../ingredients/currant.md)**: 3 of our 6 recipes with sultana have it, 92.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[almond](../ingredients/almond.md)**: 3 of our 6 recipes with sultana have it, 37.2 times as often as by chance
+- **[currant](../ingredients/currant.md)**: 3 of our 7 recipes with sultana have it, 79.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[almond](../ingredients/almond.md)**: 3 of our 7 recipes with sultana have it, 31.9 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 3 of our 7 recipes with sultana have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 1 of our own recipes
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); in 1 of our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes
@@ -29,8 +30,8 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[muesli](../ingredients/muesli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[candied orange peel](../ingredients/candied-orange-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 
 ## In threes
 
@@ -66,12 +67,13 @@ Sultanas (as-sold; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-263. A nutrient that is not listed is not known.
 
-## Recipes (6)
+## Recipes (7)
 
 - [Kheer (Rice Pudding)](../../catalogue/recipes/k/kheer-rice-pudding.md)
 - [Irish Fruit Cake](../../catalogue/recipes/i/irish-fruit-cake.md)
-- [Müsli](../../catalogue/recipes/m/musli.md)
+- [Rugelach](../../catalogue/recipes/r/rugelach.md)
 - [Peach Chutney](../../catalogue/recipes/p/peach-chutney.md)
+- [Müsli](../../catalogue/recipes/m/musli.md)
 - [Christmas Pudding II](../../catalogue/recipes/c/christmas-pudding-ii.md)
 - [Christmas Cake](../../catalogue/recipes/c/christmas-cake.md)
 

@@ -70,10 +70,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 ## Recipes (5)
 
-- [Basic Omelet](../../catalogue/recipes/b/basic-omelet.md)
 - [Pancetta Fusilli with Herb Shallot Cream](../../catalogue/recipes/p/pancetta-fusilli-with-herb-shallot-cream.md)
 - [Pasta with Pancetta and Cauliflower](../../catalogue/recipes/p/pasta-with-pancetta-and-cauliflower.md)
 - [Spaghetti alla Carbonara](../../catalogue/recipes/s/spaghetti-alla-carbonara.md)
+- [Basic Omelet](../../catalogue/recipes/b/basic-omelet.md)
 - [Coq au Vin III](../../catalogue/recipes/c/coq-au-vin-iii.md)
 
 ---

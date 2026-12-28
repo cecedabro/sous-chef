@@ -18,15 +18,15 @@ decilitre: about 35.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[cloves](../ingredients/cloves.md)**: 12 of our 22 recipes with mace have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[cider](../ingredients/cider.md)**: 3 of our 22 recipes with mace have it, 82.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[oyster](../ingredients/oyster.md)**: 5 of our 22 recipes with mace have it, 96.3 times as often as by chance
+- **[cider](../ingredients/cider.md)**: 3 of our 22 recipes with mace have it, 82.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[oyster](../ingredients/oyster.md)**: 5 of our 22 recipes with mace have it, 80.4 times as often as by chance
 - **[allspice](../ingredients/allspice.md)**: 4 of our 22 recipes with mace have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[wine](../ingredients/wine.md)**: 3 of our 22 recipes with mace have it, 64.2 times as often as by chance
+- **[wine](../ingredients/wine.md)**: 3 of our 22 recipes with mace have it, 64.3 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 22 recipes with mace have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 22 recipes with mace have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 22 recipes with mace have it, 41.3 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 22 recipes with mace have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 22 recipes with mace have it, 29.0 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: 3 of our 22 recipes with mace have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 22 recipes with mace have it, 13.1 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 22 recipes with mace have it, 13.2 times as often as by chance
 - **[shallot](../ingredients/shallot.md)**: 3 of our 22 recipes with mace have it, 7.1 times as often as by chance
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
@@ -37,6 +37,7 @@ decilitre: about 35.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[anise](../ingredients/anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[candied orange peel](../ingredients/candied-orange-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[raisin](../ingredients/raisin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[ground ginger](../ingredients/ground-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[pecan](../ingredients/pecan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
@@ -86,8 +87,8 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 ## Recipes (22)
 
 - [Hartshorne Catsup for Sea-stores](../../catalogue/recipes/h/hartshorne-catsup-for-sea-stores.md)
-- [Pickled Oysters](../../catalogue/recipes/p/pickled-oysters.md)
 - [Stewed Oysters I](../../catalogue/recipes/s/stewed-oysters-i.md)
+- [Pickled Oysters](../../catalogue/recipes/p/pickled-oysters.md)
 - [Scalloped Oysters](../../catalogue/recipes/s/scalloped-oysters.md)
 - [Sweetened Mulling Spice Mix](../../catalogue/recipes/s/sweetened-mulling-spice-mix.md)
 - [Colcannon](../../catalogue/recipes/c/colcannon.md)

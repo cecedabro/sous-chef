@@ -17,17 +17,16 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 13 recipes with raspberry have it, 17.5 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 13 recipes with raspberry have it, 6.0 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 13 recipes with raspberry have it, 13.2 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 13 recipes with raspberry have it, 6.7 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 14 recipes with raspberry have it, 16.2 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 14 recipes with raspberry have it, 16.3 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 14 recipes with raspberry have it, 5.6 times as often as by chance
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 1 of our own recipes
 - **[blackberry](../ingredients/blackberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 2 of our own recipes
-- **[red currant](../ingredients/red-currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[red currant](../ingredients/red-currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
+- **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[raspberry vinegar](../ingredients/raspberry-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[blackcurrant](../ingredients/blackcurrant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[mint](../ingredients/mint.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[blackcurrant](../ingredients/blackcurrant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[mint](../ingredients/mint.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[lemon curd](../ingredients/lemon-curd.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[kiwi](../ingredients/kiwi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[champagne](../ingredients/champagne.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -86,16 +85,16 @@ That table has no number for these, so they come from another one: Selenium: Ras
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (13)
+## Recipes (14)
 
 - [Jam](../../catalogue/recipes/nl/jam.md)
 - [Raspberry Vinegar](../../catalogue/recipes/r/raspberry-vinegar.md)
 - [Meringues with Roasted Raspberries and Hazelnut Creme Anglaise](../../catalogue/recipes/m/meringues-with-roasted-raspberries-and-hazelnut-creme-anglaise.md)
 - [Bumbleberry Souffle](../../catalogue/recipes/b/bumbleberry-souffle.md)
 - [Raspberry Scones](../../catalogue/recipes/r/raspberry-scones.md)
+- [Summer Pudding](../../catalogue/recipes/s/summer-pudding.md)
 - [Caramelized Raspberry Sauce](../../catalogue/recipes/c/caramelized-raspberry-sauce.md)
 - [Raspberry Ripple Cake](../../catalogue/recipes/r/raspberry-ripple-cake.md)
-- [Microwave Lemon Puddings](../../catalogue/recipes/m/microwave-lemon-puddings.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

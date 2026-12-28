@@ -17,18 +17,18 @@ decilitre: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[rosemary](../ingredients/rosemary.md)**: 17 of our 89 recipes with lemon zest have it, 7.4 times as often as by chance
-- **[currant](../ingredients/currant.md)**: 7 of our 89 recipes with lemon zest have it, 14.5 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 23 of our 89 recipes with lemon zest have it, 3.2 times as often as by chance
-- **[brandy](../ingredients/brandy.md)**: 6 of our 89 recipes with lemon zest have it, 12.4 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 16 of our 89 recipes with lemon zest have it, 3.4 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 16 of our 89 recipes with lemon zest have it, 3.3 times as often as by chance
-- **[chipotle powder](../ingredients/chipotle-powder.md)**: 4 of our 89 recipes with lemon zest have it, 15.9 times as often as by chance
-- **[hickory smoke powder](../ingredients/hickory-smoke-powder.md)**: 3 of our 89 recipes with lemon zest have it, 23.8 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 10 of our 89 recipes with lemon zest have it, 3.9 times as often as by chance
-- **[suet](../ingredients/suet.md)**: 3 of our 89 recipes with lemon zest have it, 17.9 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 10 of our 89 recipes with lemon zest have it, 3.6 times as often as by chance
-- **[poppy seed](../ingredients/poppy-seed.md)**: 3 of our 89 recipes with lemon zest have it, 15.9 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 17 of our 90 recipes with lemon zest have it, 7.4 times as often as by chance
+- **[currant](../ingredients/currant.md)**: 7 of our 90 recipes with lemon zest have it, 14.4 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 23 of our 90 recipes with lemon zest have it, 3.1 times as often as by chance
+- **[brandy](../ingredients/brandy.md)**: 6 of our 90 recipes with lemon zest have it, 12.3 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 16 of our 90 recipes with lemon zest have it, 3.3 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 16 of our 90 recipes with lemon zest have it, 3.3 times as often as by chance
+- **[chipotle powder](../ingredients/chipotle-powder.md)**: 4 of our 90 recipes with lemon zest have it, 15.7 times as often as by chance
+- **[hickory smoke powder](../ingredients/hickory-smoke-powder.md)**: 3 of our 90 recipes with lemon zest have it, 23.6 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 10 of our 90 recipes with lemon zest have it, 3.8 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 3 of our 90 recipes with lemon zest have it, 17.7 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 10 of our 90 recipes with lemon zest have it, 3.6 times as often as by chance
+- **[poppy seed](../ingredients/poppy-seed.md)**: 3 of our 90 recipes with lemon zest have it, 15.7 times as often as by chance
 - **[orange zest](../ingredients/orange-zest.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
 - **[cooking spray](../ingredients/cooking-spray.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
@@ -38,8 +38,8 @@ decilitre: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - [lemon zest](../ingredients/lemon-zest.md) + [paprika](../ingredients/paprika.md) + [rosemary](../ingredients/rosemary.md): 9 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [lemon zest](../ingredients/lemon-zest.md) + [rosemary](../ingredients/rosemary.md): 7 recipes
 - [lemon zest](../ingredients/lemon-zest.md) + [rosemary](../ingredients/rosemary.md) + [thyme](../ingredients/thyme.md): 7 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [lemon zest](../ingredients/lemon-zest.md) + [nutmeg](../ingredients/nutmeg.md): 6 recipes
 - [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [lemon zest](../ingredients/lemon-zest.md): 5 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [lemon zest](../ingredients/lemon-zest.md): 5 recipes
 
 ## In spice mixes and flavour bases
 
@@ -90,8 +90,9 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (89)
+## Recipes (90)
 
+- [Almond Gambols](../../catalogue/recipes/a/almond-gambols.md)
 - [Baked Chicken Breasts](../../catalogue/recipes/b/baked-chicken-breasts.md)
 - [Garlic and Lemon Dressing](../../catalogue/recipes/g/garlic-and-lemon-dressing.md)
 - [Garlic Lemon Dressing](../../catalogue/recipes/g/garlic-lemon-dressing.md)
@@ -99,7 +100,6 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Shortcrust Pastry](../../catalogue/recipes/s/shortcrust-pastry.md)
 - [Carbonara Pasta](../../catalogue/recipes/c/carbonara-pasta.md)
 - [Grilled Summer Fruit](../../catalogue/recipes/g/grilled-summer-fruit.md)
-- [Lemon Curd](../../catalogue/recipes/l/lemon-curd.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -17,14 +17,14 @@ decilitre: about 50.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[asafoetida](../ingredients/asafoetida.md)**: 4 of our 7 recipes with tamarind paste have it, 89.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 7 recipes with tamarind paste have it, 75.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 7 recipes with tamarind paste have it, 53.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[cilantro](../ingredients/cilantro.md)**: 5 of our 7 recipes with tamarind paste have it, 12.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[asafoetida](../ingredients/asafoetida.md)**: 4 of our 7 recipes with tamarind paste have it, 89.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 7 recipes with tamarind paste have it, 75.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 7 recipes with tamarind paste have it, 53.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[cilantro](../ingredients/cilantro.md)**: 5 of our 7 recipes with tamarind paste have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 4 of our 7 recipes with tamarind paste have it, 14.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[turmeric](../ingredients/turmeric.md)**: 3 of our 7 recipes with tamarind paste have it, 12.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[coconut](../ingredients/coconut.md)**: 3 of our 7 recipes with tamarind paste have it, 51.9 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 7 recipes with tamarind paste have it, 4.8 times as often as by chance
+- **[coconut](../ingredients/coconut.md)**: 3 of our 7 recipes with tamarind paste have it, 49.2 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 7 recipes with tamarind paste have it, 4.7 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 3 of our 7 recipes with tamarind paste have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[jaggery](../ingredients/jaggery.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 1 of our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes

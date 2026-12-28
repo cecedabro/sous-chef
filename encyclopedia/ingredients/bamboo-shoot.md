@@ -17,11 +17,11 @@ Edible shoots of many bamboo species. [Wikipedia](https://en.wikipedia.org/wiki/
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 6 recipes with bamboo shoot have it, 21.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[pork](../ingredients/pork.md)**: 3 of our 6 recipes with bamboo shoot have it, 50.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 6 recipes with bamboo shoot have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[pork](../ingredients/pork.md)**: 3 of our 6 recipes with bamboo shoot have it, 49.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 6 recipes with bamboo shoot have it, 20.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 6 recipes with bamboo shoot have it, 19.9 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 6 recipes with bamboo shoot have it, 14.5 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 6 recipes with bamboo shoot have it, 19.8 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 6 recipes with bamboo shoot have it, 14.4 times as often as by chance
 - **[water chestnut](../ingredients/water-chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[ginkgo nut](../ingredients/ginkgo-nut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[wood ear](../ingredients/wood-ear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes

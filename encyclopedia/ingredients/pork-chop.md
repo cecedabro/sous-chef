@@ -26,9 +26,10 @@ Type of meat cut. [Wikipedia](https://en.wikipedia.org/wiki/Pork_chop) · [Wikid
 
 ## Goes with
 
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 4 of our 8 recipes with pork chop have it, 26.2 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 8 recipes with pork chop have it, 9.3 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 3 of our 8 recipes with pork chop have it, 11.1 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 7 of our 13 recipes with pork chop have it, 27.9 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 5 of our 13 recipes with pork chop have it, 38.9 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 4 of our 13 recipes with pork chop have it, 9.0 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 13 recipes with pork chop have it, 5.7 times as often as by chance
 
 ## Nutrition per 100 g
 
@@ -71,16 +72,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (8)
+## Recipes (13)
 
 - [Pashofa (Chickasaw Pork and Corn)](../../catalogue/recipes/p/pashofa-chickasaw-pork-and-corn.md)
+- [Apple Stuffed Pork Chops](../../catalogue/recipes/a/apple-stuffed-pork-chops.md)
+- [Pan-Seared Pork Chops](../../catalogue/recipes/p/pan-seared-pork-chops.md)
+- [Apple Glazed Pork Chops](../../catalogue/recipes/a/apple-glazed-pork-chops.md)
+- [Baked Pork Chops](../../catalogue/recipes/b/baked-pork-chops.md)
+- [Wine Glazed Pork Chops](../../catalogue/recipes/w/wine-glazed-pork-chops.md)
 - [Garlic Pork Chops with Black Mushrooms](../../catalogue/recipes/g/garlic-pork-chops-with-black-mushrooms.md)
 - [Pork Chops Cacciatore](../../catalogue/recipes/p/pork-chops-cacciatore.md)
-- [Slow Cooker Pork Chops](../../catalogue/recipes/s/slow-cooker-pork-chops.md)
-- [Hickory Smoked Pork Chops](../../catalogue/recipes/h/hickory-smoked-pork-chops.md)
-- [Molasses-Glazed Pork Chops](../../catalogue/recipes/m/molasses-glazed-pork-chops.md)
-- [Grilled Pork Chops](../../catalogue/recipes/g/grilled-pork-chops.md)
-- [Inyama y'Isugi (Rwandan Grilled Pork)](../../catalogue/recipes/i/inyama-y-isugi-rwandan-grilled-pork.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

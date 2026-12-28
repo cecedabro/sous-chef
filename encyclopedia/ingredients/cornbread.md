@@ -30,13 +30,13 @@ piece: about 65 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 
 ## Goes with
 
-- **[dried apple](../ingredients/dried-apple.md)**: 5 of our 10 recipes with cornbread have it, 211.9 times as often as by chance
-- **[dried cranberry](../ingredients/dried-cranberry.md)**: 3 of our 10 recipes with cornbread have it, 212.0 times as often as by chance
-- **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 10 recipes with cornbread have it, 70.7 times as often as by chance
-- **[jam](../ingredients/jam.md)**: 4 of our 10 recipes with cornbread have it, 65.2 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 4 of our 10 recipes with cornbread have it, 29.2 times as often as by chance
+- **[dried apple](../ingredients/dried-apple.md)**: 5 of our 10 recipes with cornbread have it, 212.3 times as often as by chance
+- **[dried cranberry](../ingredients/dried-cranberry.md)**: 3 of our 10 recipes with cornbread have it, 212.3 times as often as by chance
+- **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 10 recipes with cornbread have it, 70.8 times as often as by chance
+- **[jam](../ingredients/jam.md)**: 4 of our 10 recipes with cornbread have it, 65.3 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 4 of our 10 recipes with cornbread have it, 27.4 times as often as by chance
 - **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 10 recipes with cornbread have it, 13.8 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 3 of our 10 recipes with cornbread have it, 8.9 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 3 of our 10 recipes with cornbread have it, 8.8 times as often as by chance
 - **[poultry seasoning](../ingredients/poultry-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[turkey stock](../ingredients/turkey-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
@@ -87,8 +87,8 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 - [Cheesy Mascarpone Cornbread Stuffing](../../catalogue/recipes/c/cheesy-mascarpone-cornbread-stuffing.md)
 - [Cornbread Stuffed Zucchini](../../catalogue/recipes/c/cornbread-stuffed-zucchini.md)
 - [Apple Stuffing](../../catalogue/recipes/a/apple-stuffing.md)
-- [Breakfast Casserole](../../catalogue/recipes/b/breakfast-casserole.md)
 - [Holiday Stuffing](../../catalogue/recipes/h/holiday-stuffing.md)
+- [Breakfast Casserole](../../catalogue/recipes/b/breakfast-casserole.md)
 - [Cheese-Stuffed Chicken Breasts](../../catalogue/recipes/c/cheese-stuffed-chicken-breasts.md)
 - [Cornbread and Chicken Casserole](../../catalogue/recipes/c/cornbread-and-chicken-casserole.md)
 - [Stuffed Pork Roast](../../catalogue/recipes/s/stuffed-pork-roast.md)

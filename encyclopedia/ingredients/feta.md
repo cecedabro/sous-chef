@@ -21,10 +21,10 @@ decilitre crumbled: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../
 
 ## Goes with
 
-- **[kalamata olive](../ingredients/kalamata-olive.md)**: 3 of our 21 recipes with feta have it, 121.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[kalamata olive](../ingredients/kalamata-olive.md)**: 3 of our 21 recipes with feta have it, 121.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[oregano](../ingredients/oregano.md)**: 7 of our 21 recipes with feta have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[olive oil](../ingredients/olive-oil.md)**: 13 of our 21 recipes with feta have it, 4.1 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 3 of our 21 recipes with feta have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[cucumber](../ingredients/cucumber.md)**: 3 of our 21 recipes with feta have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[parsley](../ingredients/parsley.md)**: 8 of our 21 recipes with feta have it, 4.6 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 4 of our 21 recipes with feta have it, 7.2 times as often as by chance
 - **[hummus](../ingredients/hummus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -32,7 +32,7 @@ decilitre crumbled: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../
 - **[ground lamb](../ingredients/ground-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[aleppo pepper](../ingredients/aleppo-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[mixed salad greens](../ingredients/mixed-salad-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[spinach](../ingredients/spinach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[tzatziki](../ingredients/tzatziki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[black olive](../ingredients/black-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes

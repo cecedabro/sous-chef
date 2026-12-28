@@ -23,11 +23,11 @@ piece: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
+- **[mussel](../ingredients/mussel.md)**: 3 of our 9 recipes with scallop have it, 202.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[white wine](../ingredients/white-wine.md)**: 3 of our 9 recipes with scallop have it, 17.9 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 4 of our 9 recipes with scallop have it, 5.4 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 9 recipes with scallop have it, 7.6 times as often as by chance
 - **[shrimp](../ingredients/shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
-- **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
@@ -38,6 +38,7 @@ piece: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 - **[monkfish](../ingredients/monkfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[tiger prawn](../ingredients/tiger-prawn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -92,8 +93,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Gegratineerde Sint Jacobsschelp](../../catalogue/recipes/nl/gegratineerde-sint-jacobsschelp.md)
 - [Fish Pie](../../catalogue/recipes/f/fish-pie.md)
 - [Seafood Pizza](../../catalogue/recipes/s/seafood-pizza.md)
-- [Paella Roja](../../catalogue/recipes/p/paella-roja.md)
 - [Seafood Risotto](../../catalogue/recipes/s/seafood-risotto.md)
+- [Paella Roja](../../catalogue/recipes/p/paella-roja.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

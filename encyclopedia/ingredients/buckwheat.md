@@ -17,7 +17,7 @@ decilitre: about 71.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 3 recipes with buckwheat have it, 5.6 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 3 recipes with buckwheat have it, 5.5 times as often as by chance
 - **[millet](../ingredients/millet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[farfalle](../ingredients/farfalle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[chia seed](../ingredients/chia-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

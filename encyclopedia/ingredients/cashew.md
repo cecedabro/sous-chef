@@ -29,18 +29,18 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[ghee](../ingredients/ghee.md)**: 13 of our 24 recipes with cashew have it, 35.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[cardamom](../ingredients/cardamom.md)**: 11 of our 24 recipes with cashew have it, 25.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[almond](../ingredients/almond.md)**: 7 of our 24 recipes with cashew have it, 21.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[garam masala](../ingredients/garam-masala.md)**: 5 of our 24 recipes with cashew have it, 26.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[basmati rice](../ingredients/basmati-rice.md)**: 4 of our 24 recipes with cashew have it, 37.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[raisin](../ingredients/raisin.md)**: 10 of our 24 recipes with cashew have it, 16.7 times as often as by chance
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 3 of our 24 recipes with cashew have it, 37.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 8 of our 24 recipes with cashew have it, 17.2 times as often as by chance
-- **[chile powder](../ingredients/chile-powder.md)**: 6 of our 24 recipes with cashew have it, 12.9 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 5 of our 24 recipes with cashew have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[jaggery](../ingredients/jaggery.md)**: 3 of our 24 recipes with cashew have it, 53.0 times as often as by chance
-- **[saffron](../ingredients/saffron.md)**: 4 of our 24 recipes with cashew have it, 24.4 times as often as by chance
+- **[ghee](../ingredients/ghee.md)**: 14 of our 25 recipes with cashew have it, 36.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[cardamom](../ingredients/cardamom.md)**: 12 of our 25 recipes with cashew have it, 26.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[almond](../ingredients/almond.md)**: 7 of our 25 recipes with cashew have it, 20.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[garam masala](../ingredients/garam-masala.md)**: 5 of our 25 recipes with cashew have it, 25.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[basmati rice](../ingredients/basmati-rice.md)**: 4 of our 25 recipes with cashew have it, 35.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[raisin](../ingredients/raisin.md)**: 10 of our 25 recipes with cashew have it, 15.3 times as often as by chance
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 3 of our 25 recipes with cashew have it, 36.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 8 of our 25 recipes with cashew have it, 16.4 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 6 of our 25 recipes with cashew have it, 12.4 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 5 of our 25 recipes with cashew have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[jaggery](../ingredients/jaggery.md)**: 3 of our 25 recipes with cashew have it, 51.0 times as often as by chance
+- **[saffron](../ingredients/saffron.md)**: 4 of our 25 recipes with cashew have it, 23.4 times as often as by chance
 - **[nutritional yeast](../ingredients/nutritional-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[chow mein noodle](../ingredients/chow-mein-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[coconut oil](../ingredients/coconut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
@@ -116,16 +116,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/cashew](https://www.britannica.com/plant/cashew) · [GBIF 5421368](https://www.gbif.org/species/5421368) · [NCBI taxonomy 171929](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=171929) · [Plants For A Future Anacardium occidentale](https://pfaf.org/user/Plant.aspx?LatinName=Anacardium%20occidentale) · [World Flora Online wfo-0000533072](https://www.worldfloraonline.org/taxon/wfo-0000533072)
 
-## Recipes (24)
+## Recipes (25)
 
 - [Kele Ka Halwa (Fried Bananas in Milk)](../../catalogue/recipes/k/kele-ka-halwa-fried-bananas-in-milk.md)
+- [Ashoka Halwa (Mung Bean Pudding)](../../catalogue/recipes/a/ashoka-halwa-mung-bean-pudding.md)
 - [Indian Rice](../../catalogue/recipes/i/indian-rice.md)
 - [Sindhi Chickpea Confection](../../catalogue/recipes/s/sindhi-chickpea-confection.md)
 - [Watalappam (Sri Lankan Coconut Custard)](../../catalogue/recipes/w/watalappam-sri-lankan-coconut-custard.md)
 - [Soji (Indian Wheat Pudding)](../../catalogue/recipes/s/soji-indian-wheat-pudding.md)
 - [Chakarai Pongal (Sweet Rice and Black Gram Pudding)](../../catalogue/recipes/c/chakarai-pongal-sweet-rice-and-black-gram-pudding.md)
 - [Coconut Rice (Indian)](../../catalogue/recipes/c/coconut-rice-indian.md)
-- [Gajjar Halwa (Carrot Pudding)](../../catalogue/recipes/g/gajjar-halwa-carrot-pudding.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

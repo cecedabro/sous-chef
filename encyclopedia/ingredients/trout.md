@@ -22,6 +22,11 @@ fillet: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - allergen: contains fish
 - Trout, if you eat it raw or half raw: freeze it first, 24 hours at -20 °C or 15 hours at -35 °C, in every part of the fish ([European Union](https://eur-lex.europa.eu/eli/reg/2011/1276/oj/eng)) ([Voedingscentrum](https://www.voedingscentrum.nl/encyclopedie/haringworm.aspx))
 
+## Goes with
+
+- **[lemon](../ingredients/lemon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+
 ## Nutrition per 100 g
 
 Trout, farmed, raw (raw; same food).
@@ -66,6 +71,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## The same in other databases
 
 [Britannica animal/trout](https://www.britannica.com/animal/trout)
+
+## Recipes (1)
+
+- [Campfire Trout](../../catalogue/recipes/c/campfire-trout.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

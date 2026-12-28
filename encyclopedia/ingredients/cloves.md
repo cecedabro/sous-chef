@@ -17,17 +17,17 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[cinnamon](../ingredients/cinnamon.md)**: 76 of our 130 recipes with cloves have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.66)
+- **[cinnamon](../ingredients/cinnamon.md)**: 77 of our 130 recipes with cloves have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.66)
 - **[cardamom](../ingredients/cardamom.md)**: 29 of our 130 recipes with cloves have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[allspice](../ingredients/allspice.md)**: 22 of our 130 recipes with cloves have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
-- **[nutmeg](../ingredients/nutmeg.md)**: 31 of our 130 recipes with cloves have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[allspice](../ingredients/allspice.md)**: 22 of our 130 recipes with cloves have it, 14.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
+- **[nutmeg](../ingredients/nutmeg.md)**: 32 of our 130 recipes with cloves have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[bay leaf](../ingredients/bay-leaf.md)**: 29 of our 130 recipes with cloves have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[mace](../ingredients/mace.md)**: 12 of our 130 recipes with cloves have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 8 of our 130 recipes with cloves have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[ground ginger](../ingredients/ground-ginger.md)**: 15 of our 130 recipes with cloves have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[star anise](../ingredients/star-anise.md)**: 7 of our 130 recipes with cloves have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[star anise](../ingredients/star-anise.md)**: 8 of our 130 recipes with cloves have it, 20.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 8 of our 130 recipes with cloves have it, 18.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ground ginger](../ingredients/ground-ginger.md)**: 15 of our 130 recipes with cloves have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 18 of our 130 recipes with cloves have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[juniper berry](../ingredients/juniper-berry.md)**: 4 of our 130 recipes with cloves have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[juniper berry](../ingredients/juniper-berry.md)**: 4 of our 130 recipes with cloves have it, 18.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[cumin](../ingredients/cumin.md)**: 21 of our 130 recipes with cloves have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[candied orange peel](../ingredients/candied-orange-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[apple cider](../ingredients/apple-cider.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -45,11 +45,11 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## In threes
 
 - [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 27 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [nutmeg](../ingredients/nutmeg.md): 21 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [nutmeg](../ingredients/nutmeg.md): 22 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [cumin](../ingredients/cumin.md): 15 recipes
+- [allspice](../ingredients/allspice.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 13 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 13 recipes
 - [cardamom](../ingredients/cardamom.md) + [cloves](../ingredients/cloves.md) + [cumin](../ingredients/cumin.md): 13 recipes
-- [allspice](../ingredients/allspice.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 12 recipes
 
 ## In spice mixes and flavour bases
 
@@ -118,14 +118,14 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 ## Recipes (130)
 
-- [Mulling Spice with Anise](../../catalogue/recipes/m/mulling-spice-with-anise.md)
 - [Hartshorne Catsup for Sea-stores](../../catalogue/recipes/h/hartshorne-catsup-for-sea-stores.md)
 - [Homemade Five-Spice Powder](../../catalogue/recipes/h/homemade-five-spice-powder.md)
 - [Sweet Mole with Vanilla Bean Ice Cream](../../catalogue/recipes/s/sweet-mole-with-vanilla-bean-ice-cream.md)
 - [Basic Mulling Spice](../../catalogue/recipes/b/basic-mulling-spice.md)
 - [Homemade Corned Beef](../../catalogue/recipes/h/homemade-corned-beef.md)
+- [Mulling Spice with Anise](../../catalogue/recipes/m/mulling-spice-with-anise.md)
 - [Bisschopswijn](../../catalogue/recipes/nl/bisschopswijn.md)
-- [Pickled Oysters](../../catalogue/recipes/p/pickled-oysters.md)
+- [Brown Sugar Mulling Spice Mix](../../catalogue/recipes/b/brown-sugar-mulling-spice-mix.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

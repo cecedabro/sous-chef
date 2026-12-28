@@ -13,7 +13,7 @@ Food ingredient from cassava root. [Wikidata Q10261845](https://www.wikidata.org
 
 ## Cuisines that use it most
 
-- [nigerian](../cuisines/nigerian.md): in 5 of 152 recipes
+- [nigerian](../cuisines/nigerian.md): in 5 of 153 recipes
 
 ## Nutrition per 100 g
 
@@ -49,7 +49,7 @@ Flour, gari (cassava flour) (as-sold; the closest food in the table).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-899. A nutrient that is not listed is not known.
 
-## Recipes (10)
+## Recipes (11)
 
 - [Funje (Cassava Flour Pudding)](../../catalogue/recipes/f/funje-cassava-flour-pudding.md)
 - [Lafun (Nigerian Cassava Swallow)](../../catalogue/recipes/l/lafun-nigerian-cassava-swallow.md)

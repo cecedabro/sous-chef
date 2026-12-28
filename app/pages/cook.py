@@ -211,7 +211,7 @@ def add(app, c):
         things = {n[f] for i in ingredients for f in k.family(i) for n in (k.names, k.dutch)}
         steps = [(h, scale_step(t, x, things)) for h, t in page['steps']]
         food, counted, total, heavy = goals.of_recipe(k, page['lines'])
-        thin = counted * 2 < total
+        thin = counted * 2 < total and not k.recipe_servings[r].per          # the engine knows better: salt and pepper may miss their weight
         brine = bool('salt' in food and food['salt'][1] / (serves or 4) > MOST_SALT)
         absurd = bool(serves and 'energy-kcal' in food and food['energy-kcal'][1] / serves > MOST_KCAL)
         shown = [(x, food[x]) for x in ('energy-kcal', 'protein', 'carbohydrate', 'fat', 'fat-saturated', 'fibre', 'salt') if x in food and not (x == 'salt' and brine)]

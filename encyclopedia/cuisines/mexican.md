@@ -16,7 +16,7 @@ Counted in our own 68 open recipes, so this shows what those cooks do, not a who
 - [guacamole](../ingredients/guacamole.md): in 4 recipes, 42 times as often as in all recipes
 - [refried beans](../ingredients/refried-beans.md): in 3 recipes, 37 times as often as in all recipes
 - [corn tortilla](../ingredients/corn-tortilla.md): in 7 recipes, 36 times as often as in all recipes
-- [flour tortilla](../ingredients/flour-tortilla.md): in 8 recipes, 33 times as often as in all recipes
+- [flour tortilla](../ingredients/flour-tortilla.md): in 9 recipes, 35 times as often as in all recipes
 - [salsa](../ingredients/salsa.md): in 6 recipes, 31 times as often as in all recipes
 - [tequila](../ingredients/tequila.md): in 5 recipes, 28 times as often as in all recipes
 - [brown bean](../ingredients/brown-bean.md): in 4 recipes, 25 times as often as in all recipes
@@ -24,7 +24,7 @@ Counted in our own 68 open recipes, so this shows what those cooks do, not a who
 - [avocado](../ingredients/avocado.md): in 6 recipes, 16 times as often as in all recipes
 - [cooking spray](../ingredients/cooking-spray.md): in 3 recipes, 12 times as often as in all recipes
 - [monterey jack](../ingredients/monterey-jack.md): in 4 recipes, 10 times as often as in all recipes
-- [black bean](../ingredients/black-bean.md): in 4 recipes, 10 times as often as in all recipes
+- [habanero](../ingredients/habanero.md): in 5 recipes, 10 times as often as in all recipes
 
 ## Flavours that return in threes
 
@@ -43,7 +43,7 @@ Counted in our own 68 open recipes, so this shows what those cooks do, not a who
 
 - [fry](../methods/fry.md): 34% of the recipes (32% overall)
 - [bake](../methods/bake.md): 29% of the recipes (29% overall)
-- [boil](../methods/boil.md): 22% of the recipes (35% overall)
+- [boil](../methods/boil.md): 22% of the recipes (34% overall)
 - [simmer](../methods/simmer.md): 18% of the recipes (19% overall)
 - [melt](../methods/melt.md): 13% of the recipes (14% overall)
 - [reduce](../methods/reduce.md): 12% of the recipes (15% overall)
