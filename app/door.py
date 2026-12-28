@@ -6,6 +6,7 @@ import ipaddress
 import os
 import re
 import threading
+from pathlib import Path
 from urllib.parse import quote, urlsplit
 
 from fastapi.responses import PlainTextResponse, RedirectResponse
@@ -18,12 +19,25 @@ GUESTS = ('/start', '/join', '/cook', '/recipe/', '/learn', '/learn/', '/read/',
 GUESTS_SEND = ('/sign-in', '/join', '/join/look', '/passkeys/ask', '/passkeys/sign-in')
 OWNER = ('/ask', '/idea/', '/elements', '/invites', '/invites/', '/members/')
 FOR_A_SCRIPT = ('/cooking/tick', '/ask', '/suggest', '/join/look', '/passkeys/')          # these want an answer, not another page
+ROOT = Path(__file__).resolve().parent.parent
+OPEN_NOTES = ('docs/01-what-makes-a-great-cook.md', 'docs/06-engine.md')      # of our own notes, what the pages Sources and Taste lead to. The rest of docs/ is for the owner
 ADDRESS = os.environ.get('SOUS_CHEF_ADDRESS_HEADER', '')                    # the header with the address of the visitor. Only when every visitor comes through a server that writes it itself
 LOCAL = ('localhost', '127.0.0.1')
 
 
 def on(path, some):
     return any(path == x or x.endswith('/') and path.startswith(x) for x in some)
+
+
+def note(path):
+    """Is this one of our working notes? Of the file that would really open, so ../ does not help"""
+    if not path.startswith('/read/') or '\0' in path:
+        return False
+    try:
+        file = (ROOT/path.removeprefix('/read/')).resolve().relative_to(ROOT).as_posix()
+    except (ValueError, OSError):
+        return False                                    # outside the app: the page itself says no
+    return file not in OPEN_NOTES and (file.lower().startswith('docs/') or file.lower().endswith('claude.md'))
 
 
 def for_guests(url):
@@ -43,7 +57,8 @@ def address(request):
 
 
 def host(request):
-    return urlsplit('//' + request.headers['host']).hostname
+    """The name without the port. web.py let only our own names in"""
+    return request.headers['host'].lower().partition(':')[0]
 
 
 class Door:
@@ -72,7 +87,7 @@ class Door:
 
     # ---- every question
     async def answer(self, request, call_next):
-        path = request.url.path
+        path = request.scope['path']                    # the one that the routes use
         if path.startswith('/static/'):
             return await call_next(request)
         if self.c.only is not None:                     # the tests: one kitchen, no accounts
@@ -84,6 +99,8 @@ class Door:
                 response = self.stop(request, path) or await self.for_a_guest(request, call_next)
             elif on(path, OWNER) and not me.owner:
                 response = PlainTextResponse('Only the owner can do that.', 403)
+            elif note(path) and not me.owner:
+                response = self.c.show(request, 'lost', 404)
             else:
                 response = await call_next(request)
         if first and not any(k == b'set-cookie' for k, _ in response.raw_headers):
@@ -96,6 +113,8 @@ class Door:
             return self.closed(request)
         if not (self.typing if path == '/suggest' else self.pages).add(address(request)):
             return PlainTextResponse('That is a lot at once. Wait a minute, please.', 429, {'Retry-After': '60'})
+        if note(path):
+            return self.c.show(request, 'lost', 404)
 
     async def for_a_guest(self, request, call_next):
         """Searching costs time, and strangers may not take it from the members"""
@@ -111,12 +130,12 @@ class Door:
 
     def closed(self, request):
         """To the start page, and back again after signing in"""
-        path, query, why = request.url.path, request.url.query, 'open'
+        path, query, why = request.scope['path'], request.scope['query_string'].decode('latin-1'), 'open'
         if on(path, FOR_A_SCRIPT):
             return PlainTextResponse('For this you need an account.', 401)
         if request.method not in ('GET', 'HEAD'):
-            came = urlsplit(request.headers.get('referer', ''))
-            path, query, why = *((came.path, came.query) if came.netloc == request.headers['host'] else ('/', '')), 'save'
+            came = re.fullmatch(r'https?://([^/?#]+)(/[^?#]*)(?:\?([^#]*))?(?:#.*)?', request.headers.get('referer', ''))
+            path, query, why = *((came[2], came[3]) if came and came[1] == request.headers['host'] else ('/', '')), 'save'
         if path in ('/', '/start') and request.method in ('GET', 'HEAD'):
             return RedirectResponse('/start', 303)
         return RedirectResponse(f"/start?back={quote(path + ('?' + query if query else ''), safe='')}&why={why}", 303)

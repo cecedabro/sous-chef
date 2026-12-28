@@ -17,6 +17,7 @@ from engine.methods import Methods
 from engine.safety import Safety
 from engine.scale import nice
 from engine.units import metric
+from .door import host
 from .logic.filters import Filters
 from .logic.find import FREE, Finder
 from .logic.helper import config
@@ -33,11 +34,10 @@ ROOT = HERE.parent
 FACES = ('meat', 'fish', 'vegetable', 'fruit', 'plant protein and pulse', 'dairy and egg', 'grain, pasta and bread', 'nut and seed', 'herb', 'wild plant')    # what a dish looks like, in this order
 
 
-def above(url):
+def above(path, query=''):
     """The main page above this one, for the back button. '' on a main page itself: the five parts and Me"""
-    path = url.path
     if path == '/learn':
-        return '/learn' if {'q', 'kind', 'group'} & set(re.findall(r'(\w+)=[^&]', url.query)) else ''
+        return '/learn' if {'q', 'kind', 'group'} & set(re.findall(r'(\w+)=[^&]', query)) else ''
     if path in ('/', '/cook', '/shopping', '/week', '/me'):
         return ''
     return '/cook' if path.startswith(('/recipe', '/exact', '/idea', '/surprise', '/saved')) else '/learn' if path.startswith(('/learn', '/read', '/sources')) else '/me' if path == '/elements' else '/'
@@ -153,7 +153,7 @@ class Context:
     def show(self, request: Request, template, status=200, /, **more):
         """A page. `said` and `undo` are what the last button did."""
         return self._pages.TemplateResponse(request, template + '.html', dict(
-            k=self.k, names=self.k.names, me=self.me, passkeys=domain_of(request.url.hostname or ''), here=request.url.path, up=above(request.url), version=self.version,
+            k=self.k, names=self.k.names, me=self.me, passkeys=domain_of(host(request)), here=request.scope['path'], up=above(request.scope['path'], request.scope['query_string'].decode('latin-1')), version=self.version,
             picture=self.pictures.url, painting=self.pictures.dish, faces=self.faces,
             undo=request.query_params.get('undo'), said=request.query_params.get('said', '')[:300], again=request.query_params.get('again', '')[:200],
             to_buy=len({x['ingredient'] or x['text'] for x in self.kitchen.shopping()}), ai=self.me.owner and (config() is not None or self.send is not None), **more), status_code=status)
