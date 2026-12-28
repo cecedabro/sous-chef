@@ -67,12 +67,12 @@ function startTimer(b) { ringing ||= new AudioContext(); const id = location.pat
   store('timers', [...all, {id, step: b.dataset.step ? 'Step ' + b.dataset.step : '', name: here, page: location.pathname + location.search + (b.dataset.step ? '#step-' + b.dataset.step : ''), end: Date.now() + b.dataset.timer * 60000}]); tick() }
 tick(); setInterval(tick, 1000);
 
-// steps you ticked stay ticked for half a day
-const done = () => { const was = recall('steps ' + location.pathname, {}); return new Set(Date.now() - (was.at || 0) < 432e5 ? was.done : []) };
-const steps = () => $$('[data-remember]').forEach(list => { const all = done(); $$('li', list).forEach((l, i) => { const box = $('input', l); l.classList.toggle('past', all.has(i)); if (box) box.checked = all.has(i) }) });
-steps();
+// a step you tick is kept in your kitchen, so the phone and the laptop show the same. One after the other, so two quick taps do not cross
+let kept = Promise.resolve();
 document.addEventListener('click', e => { const l = e.target.closest('.steps li'); if (!l || e.target.closest('button,a,aside')) return; const list = l.closest('[data-remember]'); if (!list) return l.classList.toggle('past');
-  if (e.target.closest('label') && !e.target.matches('input')) return; const all = done(), i = $$('li', list).indexOf(l); all.has(i) ? all.delete(i) : all.add(i); store('steps ' + location.pathname, {at: Date.now(), done: [...all]}); setTimeout(steps) });
+  if (e.target.closest('label') && !e.target.matches('input')) return; const on = !l.classList.contains('past'), show = x => { l.classList.toggle('past', x); setTimeout(() => $('input', l).checked = x) }; show(on);
+  const body = new URLSearchParams({recipe: list.dataset.remember, step: l.id.slice(5), x: list.dataset.x, on: on ? '1' : ''});
+  kept = kept.then(() => fetch('/cooking/tick', {method: 'POST', body, keepalive: true})).then(r => { if (!r.ok) throw 0; changed(); address(location.href) }).catch(() => { show(!on); say('That step was not kept. Is the server on?') }) });
 if ($('[data-awake]') && 'wakeLock' in navigator) { const hold = () => { if (document.visibilityState === 'visible') navigator.wakeLock.request('screen').then(() => $('#awake')?.removeAttribute('hidden')).catch(() => {}) }; hold(); document.addEventListener('visibilitychange', hold) }
 
 // ---- the filter. Every change goes to the server, and only what is different in its answer changes on the page, so everything can move softly
@@ -105,8 +105,8 @@ async function visit(url, options, from) { const n = ++turn, sent = options?.met
     const page = new DOMParser().parseFromString(await r.text(), 'text/html'); if (n !== turn) return;
     if (!r.ok) { if (!sent) throw 0; return say($('h1', page)?.textContent + '. Nothing was changed.') }
     const was = cards(), at = from?.getBoundingClientRect().top; if (sent) $$('dialog[open]:not(#filter)').forEach(d => d.close());
-    patch($('main'), $('main', page)); patch($('.tabs'), $('.tabs', page)); document.title = page.title; address(to); suggest(); steps(); settle(); tick();
-    if (sent && at && from.isConnected && scrollY > 80) scrollBy(0, from.getBoundingClientRect().top - at); const add = $('[name=add]'); if (add && String(url).includes('add=')) add.value = '';
+    patch($('main'), $('main', page)); patch($('.tabs'), $('.tabs', page)); document.title = page.title; address(to); suggest(); settle(); tick();
+    if ((sent || from?.matches('.value')) && at && from.isConnected && scrollY > 80) scrollBy(0, from.getBoundingClientRect().top - at); const add = $('[name=add]'); if (add && String(url).includes('add=')) add.value = '';
     const here = $('#choose')?.dataset.here; if (here && !to.searchParams.has('page')) address(here);
     $$('.dish[data-key], .food[data-key]').forEach(e => { const a = was.get(e.dataset.key), b = e.getBoundingClientRect(); if (b.top > innerHeight + 200 || b.bottom < -200) return;
       if (!a) move(e, [{opacity: 0}, {opacity: 1}]); else if (a.left !== b.left || a.top !== b.top) move(e, [{transform: `translate(${a.left - b.left}px, ${a.top - b.top}px)`}, {transform: 'none'}]) }) }
@@ -121,6 +121,7 @@ let slow; const waits = on => { clearTimeout(slow); if (on) slow = setTimeout(()
 const again = performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
 if (!again || history.state?.seen === undefined) address(location.href);
 const inside = () => window.navigation ? navigation.canGoBack : history.length > 1 && document.referrer.startsWith(location.origin + '/');
+addEventListener('pagereveal', e => e.viewTransition?.ready.catch(() => {}));   // a page that nobody sees, in a covered window, opens without the fade
 document.addEventListener('touchstart', () => {}, {passive: true});   // an iPhone shows a pressed button only when somebody listens
 document.addEventListener('click', e => { const timer = e.target.closest('[data-timer]'); if (timer) startTimer(timer);
   const a = e.target.closest('a[href]'); if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target || a.origin !== location.origin) return;

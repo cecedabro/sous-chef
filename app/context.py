@@ -38,7 +38,7 @@ def above(url):
         return '/learn' if {'q', 'kind', 'group'} & set(re.findall(r'(\w+)=[^&]', url.query)) else ''
     if path in ('/', '/cook', '/shopping', '/week', '/me'):
         return ''
-    return '/cook' if path.startswith(('/recipe', '/exact', '/idea', '/surprise')) else '/learn' if path.startswith(('/learn', '/read', '/sources')) else '/me' if path == '/elements' else '/'
+    return '/cook' if path.startswith(('/recipe', '/exact', '/idea', '/surprise', '/saved')) else '/learn' if path.startswith(('/learn', '/read', '/sources')) else '/me' if path == '/elements' else '/'
 
 
 def cite(reasons):
@@ -173,6 +173,10 @@ class Context:
             return ''
         guess = [f'{n[:40]} (do you mean {g}?)' if (g := self.words.guess(n)) else n[:40] for n in names[:5]]
         return f"I do not know: {', '.join(guess)}. Try another word."
+
+    def going(self):
+        """The dishes you are cooking now, for the line "go on with"""
+        return [x for x in self.kitchen.going() if x['recipe'] in self.finder.info][:2]
 
     def soon(self):
         """What must be used within three days. Not what is past its date"""

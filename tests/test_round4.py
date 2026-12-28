@@ -143,8 +143,10 @@ class Honest(unittest.TestCase):
         web.post('/shopping/recipe', data={'recipe': 'c/crispy-salmon'})
         self.assertEqual(len(kitchen.shopping()), said)
 
-    def test_people_are_guessed_and_it_says_so(self):
-        self.assertIn('our estimate', app()[0].get('/recipe/c/crispy-salmon').text)
+    def test_people_are_not_guessed(self):
+        page = app()[0].get('/recipe/c/crispy-salmon').text                 # E22: such a guess is too often wrong
+        self.assertNotIn('our estimate', page)
+        self.assertIn('Nutrition of the whole dish', page)
 
     def test_notes_of_wikidata_stay_there(self):
         for said, real in (('spice; for the species, use Q158468', None), ('part of an egg which feeds the developing embryo (for egg yolks from chickens specifically use Q14523825)', 'part of an egg which feeds the developing embryo'),

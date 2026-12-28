@@ -67,6 +67,7 @@
   'show': 'M2 12c3-5 6-7 10-7s7 2 10 7c-3 5-6 7-10 7s-7-2-10-7zM9 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0',
   'sort': 'M7 4v16M3 16l4 4 4-4M14 6h7M14 12h5M14 18h3',
   'name': 'M4 18l5-12 5 12M6 14h6M16 11h5l-5 7h5',
+  'keep': 'M6 3h12v18l-6-5-6 5z',
   'more': 'M6 9l6 6 6-6'}[name] }}"/></svg>
 {% endmacro %}
 
@@ -103,4 +104,23 @@
 <section data-place="{{ name }}"{{ ' hidden' if hidden }}><div class="place-top"><h2>{{ name|capitalize }}</h2><span class="soft">{{ things|length }} thing{{ 's' if things|length != 1 }}</span></div>
 {% if things %}<div class="foods">{% for x in things %}{{ food(x) }}{% endfor %}</div>{% else %}<p class="soft">Nothing here yet.</p>{% endif %}
 </section>
+{% endmacro %}
+
+{% macro go_on(x) %}
+{# A dish you are cooking: back to the step where you were, with the same amounts #}
+<div class="go-on" data-key="{{ x.recipe }}"><a href="/recipe/{{ x.recipe }}?x={{ '%g'|format(x.factor) }}#{{ 'step-' ~ x.next if x.next else 'done' }}">{{ icon('used') }}<span>{% if x.next %}Go on with <b>{{ x.title }}</b>, step {{ x.next }} of {{ x.steps }}{% else %}<b>{{ x.title }}</b>: all steps done. Did you eat it?{% endif %}</span></a><form method="post" action="/cooking/stop"><input type="hidden" name="recipe" value="{{ x.recipe }}"><input type="hidden" name="back" value="{{ here }}"><button class="plain">Not now</button></form></div>
+{% endmacro %}
+
+{% macro value(v, url, open=False, tile=False) %}
+{# One number of a dish. A tap shows which ingredient gives how much; another tap closes that #}
+<a class="value{{ ' as-tile' if tile }}" data-key="{{ v.id }}" data-swap href="{{ url }}{{ '&value=' ~ v.id if not open }}"{{ ' aria-current="true"' if open }}><span>{{ 'Carbs' if tile and v.id == 'carbohydrate' else v.name }}</span><b>{{ '≥ ' if not v.complete }}{{ v.amount|number }} {{ v.unit }}</b>{% if v.share and not tile %}{{ level(v.share.percent_day, 'over' if v.share.limit and v.share.percent_day > 100 else 'limit' if v.share.limit else '', 'of a day') }}<small>{{ v.share.percent_day }}%</small>{% endif %}</a>
+{% endmacro %}
+
+{% macro gives(food) %}
+{# Where one number comes from: each ingredient with its part, and behind a tap how we know it #}
+{% set v = food.chosen %}
+<section class="gives" id="gives" data-key="gives-{{ v.id }}"><p><b>{{ v.name }}, {{ 'in the whole dish' if food.whole else 'for one person' }}</b>{% if v.share %} <span class="soft">{{ 'at least ' if not v.complete }}{{ v.share.percent_day }}% of a day and {{ v.share.percent_week }}% of a week{{ '. Less is better' if v.share.limit }}. A day is {{ v.share.day|number }} {{ v.unit }}: {{ out(v.share.url, v.share.because) }}</span>{% endif %}</p>
+{% if food.without %}<p class="low">At least, because this is not in it: {{ food.without|join(', ') }}.</p>{% endif %}
+<ul>{% for g in food.gives %}<li><a href="/learn/ingredients/{{ g.ingredient }}">{{ pic(g.ingredient) }}<b class="first">{{ g.name }}</b></a><span class="n">{{ g.amount|number }} {{ v.unit }}</span>{{ level(g.share, of='of the ' ~ v.name) }}
+<details><summary><span>{{ g.grams|number }} g, {{ g.cooked or 'cooking not known' }}{% if g.change %}, {{ '+' if g.change > 0 else '−' }}{{ g.change|abs }}%{% endif %}</span></summary><p>The recipe: "{{ g.line|metric }}".</p><p>The table: {{ out(g.url, g.food) if g.url else g.food }}, {{ g.state|replace('-', ' ') }}. {{ k.cards[g.source].name if g.source in k.cards else g.source }}.{{ ' This is a food that comes close, not the same one.' if g.close }}</p><p>Cooking: {{ g.why }}.{% if g.factor %} {{ k.cards[g.factor].name if g.factor in k.cards else g.factor }}, "{{ g.factor_row }}".{% endif %}</p></details></li>{% else %}{% if not food.hardly %}<li>We could not find which ingredient gives it.</li>{% endif %}{% endfor %}</ul>{% if food.hardly %}<p class="soft">Almost nothing from: {{ food.hardly|join(', ') }}.</p>{% endif %}</section>
 {% endmacro %}

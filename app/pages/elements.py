@@ -36,8 +36,15 @@ def add(app, c):
         def pick(r, kind, missing, thaw=()):
             return Pretend(id=r, title=c.k.titles[r], kind=kind, because='it uses the salmon in time', hit=Pretend(missing=missing), minutes=25, guess=True, thaw=thaw, lesson=(0, *lesson))
         thing = lambda i, days, added, used=None, level='have': Food(Pretend(ingredient=i, level=level), days, added, used)
+        share = lambda percent, limit=False: Pretend(percent_day=percent, percent_week=percent // 7, limit=limit, day=14, url='https://www.efsa.europa.eu/', because='where the amount for a day comes from')
+        number = lambda i, name, amount, unit, complete=True, share=None: Pretend(id=i, name=name, amount=amount, unit=unit, complete=complete, share=share)
+        iron = number('iron', 'Iron', 4.1, 'mg', False, share(29))
+        numbers = Pretend(whole=False, chosen=iron, without=['rice'], hardly=['onion'], first=[number('energy-kcal', 'Energy', 640, 'kcal'), number('protein', 'Protein', 31, 'g'), number('carbohydrate', 'Carbohydrate', 58, 'g'), number('fat', 'Fat', 22, 'g', False)],
+                          more={'Minerals': [iron, number('zinc', 'Zinc', 11, 'mg', True, share(110)), number('salt', 'Salt', 7, 'g', True, share(117, True))]},
+                          gives=[Pretend(ingredient='lentil', name='lentil', line='300 g lentils', grams=75, amount=2.9, share=71, food='Lentils, dried', state='dried', source='ciqual', url='', close=False, cooked='boiled', change=-10, why='boiled: about 90% is left', factor='', factor_row='')])
         return c.show(
-            request, 'elements', f=chooser.view(Choice(Wish(minutes=30, per_serving={'energy-kcal': (None, 700)}, of_day={'iron': 15}, cuisine=('Southern Europe',), allergies=('peanut',))), pretend), settings=settings(), dishes=dishes, a_lesson=lesson[1],
+            request, 'elements', f=chooser.view(Choice(Wish(minutes=30, per_serving={'energy-kcal': (None, 700)}, of_day={'iron': 15}, cuisine=('Southern Europe',), allergies=('peanut',))), pretend), settings=settings(), dishes=dishes, a_lesson=lesson[1], numbers=numbers,
+            busy=Pretend(recipe=dishes[0], title=c.k.titles[dishes[0]], next=4, steps=9, factor=1),
             picks=[pick(dishes[0], 'Safe', []), pick(dishes[1], 'New', ['fennel', 'dill']), pick(dishes[2], 'Quick', [], ['peas'])],
             things=[thing('salmon', 1, 1), thing('milk', 3, 6, 0, 'low'), thing('leek', 5, 3), thing('cheddar', 21, 9, 3), thing('ham', -1, 12, 8), thing('butter', None, 40, 1, 'low')],
             findings=[Pretend(status=s, text=t, because='why we say so') for s, t in (('ok', 'The core gets hot enough.'), ('advice', 'Let it rest.'), ('problem', 'Not hot enough.'), ('unknown', 'We have no rule for this.'))])

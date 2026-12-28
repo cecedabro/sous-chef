@@ -1,10 +1,11 @@
-{% extends 'base.html' %}{% from 'parts.html' import dish, icon, level, switch, three with context %}{% block title %}Cook{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import dish, go_on, icon, level, switch, three with context %}{% block title %}Cook{% endblock %}
 {% block main %}
 <h1>What shall we cook?</h1>
+{% for x in going %}{{ go_on(x) }}{% endfor %}
 <form action="/cook" id="choose" data-here="{{ f.here }}"><input type="hidden" name="f" value="1">
 <div class="row"><div class="grow"><input name="q" value="{{ q }}" data-suggest autocomplete="off" aria-label="What do you feel like" placeholder="zalm, risotto"></div><button class="main">Find</button></div>
 {% if stock %}{{ switch('home', f.homes, f.wish.home, 'What you have at home') }}{% endif %}
-<div class="labels"><button type="button" class="opens" data-section="quick" aria-haspopup="dialog">{{ icon('filter') }}Filter</button>{% for name, text, url in f.labels %}<span class="label{{ ' leaves' if not url }}" data-key="{{ text if name == 'allergies' and url else name }}"><button type="button" data-section="{{ name }}">{{ text }}</button>{% if url %}<a href="{{ url }}" data-soft aria-label="{{ 'Leave it out again' if name == 'allergies' else 'Take off: ' ~ text }}">×</a>{% endif %}</span>{% endfor %}</div>
+<div class="labels"><button type="button" class="opens" data-section="quick" aria-haspopup="dialog">{{ icon('filter') }}Filter</button>{% for name, text, url in f.labels %}<span class="label{{ ' leaves' if not url }}" data-key="{{ text if name == 'allergies' and url else name }}"><button type="button" data-section="{{ name }}">{{ text }}</button>{% if url %}<a href="{{ url }}" data-soft aria-label="{{ 'Leave it out again' if name == 'allergies' else 'Take off: ' ~ text }}">×</a>{% endif %}</span>{% endfor %}{% if saved %}<a class="btn small" data-key="saved" href="/saved">{{ icon('keep') }}Saved {{ saved }}</a>{% endif %}</div>
 {% include 'filter.html' %}
 </form>
 

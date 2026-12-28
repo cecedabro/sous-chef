@@ -41,7 +41,7 @@ The one place for what this chat still has to do. Numbers in brackets are the po
 | 7 | Cook: the map (9) | The blocks of round 11 are in the filter, with the real numbers. A real map comes later |
 | 8 | Me: weekly goals that fill themselves in (2). Recipe: share of your week (11) | Needs engine: weekly goals |
 | 9 | Learn in a better order, and the why of an idea without the wall of text (points 14 and 5 of [21:45](../feedback/2026-12-27-2145.md)) | Mock-up 14, waits for his yes |
-| 10 | The recipe page, wave 3 step 2: macros and vitamins, what each ingredient gives, save, go on where you were. **Nutrition always shows where it comes from** (Cédric, 28 December, through the main chat): one short line with the numbers, "an estimate from the ingredients, not measured, not medical advice". Behind a tap, for each ingredient: how much, which food table, how it was cooked and what that changes. The number first, the rest quiet | Waits for engine's first and second pull request, and the form they send |
+| 10 | The recipe page, wave 3 step 2: macros and vitamins, what each ingredient gives, save, go on where you were. **Nutrition always shows where it comes from** (Cédric, 28 December, through the main chat): one short line with the numbers, "an estimate from the ingredients, not measured, not medical advice". Behind a tap, for each ingredient: how much, which food table, how it was cooked and what that changes. The number first, the rest quiet | Built: [phone](../../mockup/journey/17-the-recipe-page/phone.png), [laptop](../../mockup/journey/17-the-recipe-page/laptop.png). One normal portion of a whole dish waits for engine, choosing which pasta too. The next one is the filter in Learn |
 
 ## How going from page to page works
 
@@ -244,3 +244,7 @@ What it needs from the other chats: see [the list above](#what-version-1-of-the-
 | U21 | 2026-12-28 | One back button, at the left in the bar, in the place of the name Sous-chef. Not on the five parts and Me | Proposed |
 | U22 | 2026-12-28 | No movement takes longer than 0.25 s, also in the filter (that was 0.32). After 0.2 s of waiting a thin line in the bar says that something is on its way | Proposed |
 | U23 | 2026-12-28 | A button that keeps you on the page does not load the page again, and other amounts of a recipe are no steps in the history | Proposed |
+| U24 | 2026-12-28 | The recipe page shows four numbers at once and all others behind one tap. A tap on a number opens its breakdown on the same page, so the address keeps it and back brings you to it again | Proposed |
+| U25 | 2026-12-28 | An ingredient that gives less than 1% of a number has no row, only its name under "almost nothing from" | Proposed |
+| U26 | 2026-12-28 | We no longer guess for how many people a recipe is, also not for the amounts. It follows E22 | Proposed |
+| U27 | 2026-12-28 | "Go on with" stands on top of Kitchen and Cook, for two dishes at most, with "not now". Saved recipes have a button next to the filter, and a page of their own | Proposed |
