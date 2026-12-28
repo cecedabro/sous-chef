@@ -36,7 +36,7 @@
 </div>
 {% if total > sure and hits|length > sure %}<h2>{{ '{:,}'.format(total - sure) }}{{ ' more' if sure }} that {{ f.doubtful }}</h2>
 <div class="dishes">{% for h in hits[sure:] %}{{ card(h) }}{% endfor %}</div>{% endif %}
-{% if more %}<p class="row center gap"><a class="btn" href="{{ more }}">Show more</a></p>{% endif %}
+{% if more %}<p class="row center gap"><a class="btn" data-swap href="{{ more }}">Show more</a></p>{% endif %}
 {% elif asked or stock %}
 <section class="card"><p><b>No dish found.</b> {% if meant %}Did you mean <a href="/cook?q={{ meant|urlencode }}"><b>{{ meant }}</b></a>? {% endif %}Take something off, or <a href="{{ f.reset }}" data-soft>reset the filter</a>.</p></section>
 {% else %}

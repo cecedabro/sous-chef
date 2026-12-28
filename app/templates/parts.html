@@ -15,6 +15,11 @@
 <a class="dish" data-key="{{ r }}" href="/recipe/{{ r }}"><div class="faces">{% for i in faces(r) %}{{ pic(i) }}{% endfor %}</div><div><b class="display">{{ title }}</b>{{ caller() }}</div></a>
 {% endmacro %}
 
+{% macro back(up) %}
+{# On every page that is not a main page, at the left in the bar. To where you came from: app.js. Without that, or opened from a link: to the main page above it #}
+<a class="back" href="{{ up }}" data-back><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Back</a>
+{% endmacro %}
+
 {% macro out(url, text) %}<a href="{{ url }}" target="_blank" rel="noreferrer noopener">{{ text }}</a>{% endmacro %}
 
 {% macro finding(f) %}

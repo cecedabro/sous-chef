@@ -1,4 +1,4 @@
-{% extends 'base.html' %}{% from 'parts.html' import amount, dish, finding, food, icon, lesson, level, names_of, out, pic, place, switch, three, tick, tile with context %}{% block title %}Elements{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import amount, back, dish, finding, food, icon, lesson, level, names_of, out, pic, place, switch, three, tick, tile with context %}{% block title %}Elements{% endblock %}
 {% block main %}
 <h1>All elements</h1>
 <p class="text">Every building block of the app, with pretend food. The real pages use the same blocks and the same stylesheet, so a change there shows here too. The bar with the parts of the app is the real one, at the edge of your screen.</p>
@@ -24,6 +24,7 @@
 <p class="row center"><button>In the middle</button></p>
 <details class="never"><summary class="soft">Opens a few choices</summary><form><button type="button" class="plain">One of them</button></form></details></div>
 <div class="sample floats"><p class="soft">These float above the page. On a phone: the Ingredients button and the bar.</p><button class="float">Ingredients</button></div>
+<h3>Back</h3><p class="soft">In the bar, at the left, on every page that is not a main page.</p><p>{{ back('#buttons') }}</p>
 <h3>Timers that run</h3><p class="soft">On every page they stand in the bar on top.</p><div class="sample"><div class="bar-top"><div class="timers"><div><a href="#buttons"><b>6:58</b><span>Step 7</span></a><button aria-label="Stop this timer">×</button></div><div class="done"><a href="#buttons"><b>Time is up</b><span>Step 2 · Omelette</span></a><button aria-label="Stop this timer">×</button></div></div></div></div>
 
 <h2 id="fields">Fields</h2>

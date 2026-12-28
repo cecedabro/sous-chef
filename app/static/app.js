@@ -3,7 +3,7 @@ const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [..
 const make = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e };
 
 // names while you type: arrows and Enter work too
-$$('[data-suggest]').forEach(input => {
+const ready = new WeakSet(), suggest = () => $$('[data-suggest]').filter(i => !ready.has(i)).forEach(input => { ready.add(input);
   const box = make('div', '', 'suggest'); box.hidden = true; input.after(box); let last = 0, at = -1;
   const close = () => { box.hidden = true; box.replaceChildren(); at = -1 };
   const choose = name => { input.value = [...input.value.split(/[,\n]/).slice(0, -1).map(s => s.trim()), name].join(', '); close(); input.focus(); input.dispatchEvent(new Event('change', {bubbles: true})) };
@@ -24,6 +24,7 @@ $$('[data-suggest]').forEach(input => {
     else if (e.key === 'Enter' && at >= 0) { e.preventDefault(); all[at].click() } else if (e.key === 'Escape') close() });
   document.addEventListener('click', e => { if (!box.contains(e.target) && e.target !== input) close() });
 });
+suggest();
 
 // tap an item
 document.addEventListener('click', e => { const b = e.target.closest('[data-open]'); if (b) return $('#' + b.dataset.open).showModal();
@@ -31,13 +32,17 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-open
 
 // another place in the kitchen, softly and without a new page. A change you make then brings you back to that place
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
-$$('[data-in]').forEach(a => a.addEventListener('click', e => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); const to = a.dataset.in;
-  const go = () => { $$('[data-in]').forEach(b => b === a ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'));
-    $$('[data-place]').forEach(p => p.hidden = to ? p.dataset.place !== to : !$('.food', p)); $$('[data-stay]').forEach(i => i.value = a.getAttribute('href')); history.replaceState(null, '', a.href) };
-  document.startViewTransition && !calm.matches ? document.startViewTransition(go).ready.catch(() => {}) : go() }));
+const soft = go => document.startViewTransition && !calm.matches ? document.startViewTransition(go).ready.catch(() => {}) : go();
+function placeIn(a) { const to = a.dataset.in;
+  soft(() => { $$('[data-in]').forEach(b => b === a ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'));
+    $$('[data-place]').forEach(p => p.hidden = to ? p.dataset.place !== to : !$('.food', p)); $$('[data-stay]').forEach(i => i.value = a.getAttribute('href')); address(a.href) }) }
 
+// The address without a new step back. Each step remembers how many changes there were, so an old page knows that it is old
+const changes = () => { try { return +sessionStorage.getItem('changes') || 0 } catch { return 0 } };
+const address = to => history.replaceState({...history.state, seen: changes()}, '', to);
 // the line about what just happened is for once: not again when you go back
-if (/[?&](said|undo|again)=/.test(location.search)) { const u = new URL(location); ['said', 'undo', 'again'].forEach(x => u.searchParams.delete(x)); history.replaceState(null, '', u) }
+const once = url => { const u = new URL(url, location); ['said', 'undo', 'again'].forEach(x => u.searchParams.delete(x)); return u };
+if (/[?&](said|undo|again)=/.test(location.search)) address(once(location))
 
 // what this browser remembers. Private windows may refuse: then it works, but forgets
 const recall = (k, other) => { try { return JSON.parse(localStorage.getItem(k)) ?? other } catch { return other } }, store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} };
@@ -58,20 +63,21 @@ function tick() { const all = recall('timers', []).filter(t => Date.now() - t.en
     x.onclick = () => { store('timers', recall('timers', []).filter(o => o.id !== t.id)); tick() }; box.append(a, x); return box })) }
   all.forEach((t, i) => { const box = shelf.children[i], over = t.end <= Date.now(); $('b', box).textContent = left(t.end); box.classList.toggle('done', over);
     if (over && !t.rung) { t.rung = true; store('timers', all); beep() } }) }
-$$('[data-timer]').forEach((b, n) => b.addEventListener('click', () => { ringing ||= new AudioContext(); const id = location.pathname + '#' + n, all = recall('timers', []).filter(t => t.id !== id);
-  store('timers', [...all, {id, step: b.dataset.step ? 'Step ' + b.dataset.step : '', name: here, page: location.pathname + location.search + (b.dataset.step ? '#step-' + b.dataset.step : ''), end: Date.now() + b.dataset.timer * 60000}]); tick() }));
+function startTimer(b) { ringing ||= new AudioContext(); const id = location.pathname + '#' + $$('[data-timer]').indexOf(b), all = recall('timers', []).filter(t => t.id !== id);
+  store('timers', [...all, {id, step: b.dataset.step ? 'Step ' + b.dataset.step : '', name: here, page: location.pathname + location.search + (b.dataset.step ? '#step-' + b.dataset.step : ''), end: Date.now() + b.dataset.timer * 60000}]); tick() }
 tick(); setInterval(tick, 1000);
 
 // steps you ticked stay ticked for half a day
-$$('[data-remember]').forEach(list => { const k = 'steps ' + location.pathname, was = recall(k, {}), done = new Set(Date.now() - (was.at || 0) < 432e5 ? was.done : []);
-  $$('li', list).forEach((l, i) => { const box = $('input', l), show = () => { l.classList.toggle('past', done.has(i)); if (box) box.checked = done.has(i) }; show();
-    l.addEventListener('click', e => { if (e.target.closest('button,a,aside')) return; if (!e.target.closest('label') || e.target === box) { done.has(i) ? done.delete(i) : done.add(i); store(k, {at: Date.now(), done: [...done]}); setTimeout(show) } }) }) });
-$$('.steps:not([data-remember]) li').forEach(l => l.addEventListener('click', e => { if (!e.target.closest('button,a')) l.classList.toggle('past') }));
+const done = () => { const was = recall('steps ' + location.pathname, {}); return new Set(Date.now() - (was.at || 0) < 432e5 ? was.done : []) };
+const steps = () => $$('[data-remember]').forEach(list => { const all = done(); $$('li', list).forEach((l, i) => { const box = $('input', l); l.classList.toggle('past', all.has(i)); if (box) box.checked = all.has(i) }) });
+steps();
+document.addEventListener('click', e => { const l = e.target.closest('.steps li'); if (!l || e.target.closest('button,a,aside')) return; const list = l.closest('[data-remember]'); if (!list) return l.classList.toggle('past');
+  if (e.target.closest('label') && !e.target.matches('input')) return; const all = done(), i = $$('li', list).indexOf(l); all.has(i) ? all.delete(i) : all.add(i); store('steps ' + location.pathname, {at: Date.now(), done: [...all]}); setTimeout(steps) });
 if ($('[data-awake]') && 'wakeLock' in navigator) { const hold = () => { if (document.visibilityState === 'visible') navigator.wakeLock.request('screen').then(() => $('#awake')?.removeAttribute('hidden')).catch(() => {}) }; hold(); document.addEventListener('visibilitychange', hold) }
 
 // ---- the filter. Every change goes to the server, and only what is different in its answer changes on the page, so everything can move softly
 const EASE = 'cubic-bezier(.2,.8,.2,1)', move = (e, frames, ms = 240) => calm.matches || !e.animate ? null : e.animate(frames, {duration: ms, easing: EASE});
-const keyOf = n => n.nodeType !== 1 ? '#' + n.nodeType : [n.tagName, n.id, n.dataset.key, n.dataset.pane, n.dataset.section, n.name, ['checkbox', 'radio'].includes(n.type) ? n.value : '', n.className.split?.(' ')[0]].join();
+const keyOf = n => n.nodeType !== 1 ? '#' + n.nodeType : [n.tagName, n.id, n.dataset.key, n.dataset.pane, n.dataset.section, n.name, ['checkbox', 'radio'].includes(n.type) ? n.value : '', n.className.split?.(' ').find(c => c !== 'past')].join();
 const OURS = new Set(['open', 'data-open-now', 'aria-expanded', 'data-show']);   // what this file keeps itself
 const ours = n => n.closest?.('#look') && n.matches('[data-pane], .names button');
 const mine = n => n.nodeType === 1 && n.matches('.suggest, .timers');
@@ -82,6 +88,7 @@ function patch(old, now) {
   for (const a of [...old.attributes]) if (!now.hasAttribute(a.name) && !OURS.has(a.name)) old.removeAttribute(a.name);
   for (const a of now.attributes) if (!OURS.has(a.name) && old.getAttribute(a.name) !== a.value && !(busy && ['value', 'style'].includes(a.name))) old.setAttribute(a.name, a.value);
   if (old.tagName === 'INPUT') { old.checked = now.checked; if (!busy && !['checkbox', 'radio'].includes(old.type) && old.value !== now.value) old.value = now.value }
+  if (old.tagName === 'TEXTAREA') { if (!busy) { old.value = now.value; old.style.height = '' } return }
   if (old.tagName === 'SELECT' && !busy) { patchAll(old, now); old.value = now.value; return }
   patchAll(old, now) }
 // What is gone goes first, so the rest can stay where it is: an open window that is moved in the page would close
@@ -92,20 +99,54 @@ function patchAll(old, now) { const next = new Set([...now.childNodes].map(keyOf
   while (i < was.length) was[i++].remove() }
 let turn = 0, wait;
 const cards = () => new Map($$('.dish[data-key], .food[data-key]').map(e => [e.dataset.key, e.getBoundingClientRect()]));
-async function visit(url, options) { const n = ++turn; clearTimeout(wait); $('main').setAttribute('aria-busy', 'true');
-  try { const r = await fetch(url, options); if (n !== turn) return; if (!r.ok) throw 0; const page = new DOMParser().parseFromString(await r.text(), 'text/html'); if (n !== turn) return;
-    const was = cards(); patch($('main'), page.querySelector('main')); settle(); const add = $('[name=add]'); if (add && String(url).includes('add=')) add.value = '';
-    const here = $('#choose')?.dataset.here; if (here) history.replaceState(null, '', here);
+// url: what to ask. A form that leads to another page opens that page. from: what you tapped, it stays where it is on the screen
+async function visit(url, options, from) { const n = ++turn, sent = options?.method === 'POST'; clearTimeout(wait); waits(true);
+  try { const r = await fetch(url, {cache: 'no-store', ...options}); if (sent) changed(); if (n !== turn) return; const to = once(r.url); if (r.ok && to.pathname !== location.pathname) return location.href = r.url
+    const page = new DOMParser().parseFromString(await r.text(), 'text/html'); if (n !== turn) return;
+    if (!r.ok) { if (!sent) throw 0; return say($('h1', page)?.textContent + '. Nothing was changed.') }
+    const was = cards(), at = from?.getBoundingClientRect().top; if (sent) $$('dialog[open]:not(#filter)').forEach(d => d.close());
+    patch($('main'), $('main', page)); patch($('.tabs'), $('.tabs', page)); document.title = page.title; address(to); suggest(); steps(); settle(); tick();
+    if (sent && at && from.isConnected && scrollY > 80) scrollBy(0, from.getBoundingClientRect().top - at); const add = $('[name=add]'); if (add && String(url).includes('add=')) add.value = '';
+    const here = $('#choose')?.dataset.here; if (here && !to.searchParams.has('page')) address(here);
     $$('.dish[data-key], .food[data-key]').forEach(e => { const a = was.get(e.dataset.key), b = e.getBoundingClientRect(); if (b.top > innerHeight + 200 || b.bottom < -200) return;
-      if (!a) move(e, [{opacity: 0}, {opacity: 1}], 280); else if (a.left !== b.left || a.top !== b.top) move(e, [{transform: `translate(${a.left - b.left}px, ${a.top - b.top}px)`}, {transform: 'none'}], 340) }) }
-  catch { if (n === turn) location.href = typeof url === 'string' && !options ? url : location.href } finally { if (n === turn) $('main').removeAttribute('aria-busy') } }
+      if (!a) move(e, [{opacity: 0}, {opacity: 1}]); else if (a.left !== b.left || a.top !== b.top) move(e, [{transform: `translate(${a.left - b.left}px, ${a.top - b.top}px)`}, {transform: 'none'}]) }) }
+  catch { if (n !== turn) return; if (sent) say('That did not work. Is the server on? Look first if it was done, before you try again.'); else location.href = url } finally { if (n === turn) waits(false) } }
+const changed = () => { try { sessionStorage.setItem('changes', changes() + 1) } catch {} };
+// In the open window when there is one: the page behind it is out of sight
+function say(text) { const room = $$('dialog[open]').pop() || $('main'); $$('main > .said, dialog > .said').forEach(e => e.remove()); const line = make('div', '', 'said'); line.setAttribute('role', 'status'); line.append(make('span', text)); room.prepend(line) }
+// Something is on its way: a thin line in the bar, but only when it takes longer than a moment
+let slow; const waits = on => { clearTimeout(slow); if (on) slow = setTimeout(() => document.body.setAttribute('aria-busy', 'true'), 200); else document.body.removeAttribute('aria-busy') };
+
+// ---- from page to page. All of it are plain links and forms, that work without this file as well
+const again = performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
+if (!again || history.state?.seen === undefined) address(location.href);
+const inside = () => window.navigation ? navigation.canGoBack : history.length > 1 && document.referrer.startsWith(location.origin + '/');
+document.addEventListener('touchstart', () => {}, {passive: true});   // an iPhone shows a pressed button only when somebody listens
+document.addEventListener('click', e => { const timer = e.target.closest('[data-timer]'); if (timer) startTimer(timer);
+  const a = e.target.closest('a[href]'); if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target || a.origin !== location.origin) return;
+  if (a.matches('[data-in]')) { e.preventDefault(); return placeIn(a) }
+  if (a.matches('[data-back]') && inside()) { e.preventDefault(); waits(true); return history.back() }
+  if (a.hash && a.pathname === location.pathname && a.search === location.search) { const to = $('#' + CSS.escape(decodeURIComponent(a.hash.slice(1)))); if (!to) return; e.preventDefault(); address(a.href);
+    return soft(() => { to.scrollIntoView({behavior: 'instant'}); to.tabIndex = -1; to.focus({preventScroll: true}) }) }
+  if (a.matches('[data-swap]')) { e.preventDefault(); return visit(a.href, undefined, a) }
+  if (a.matches('.tabs a, .me')) $$('.tabs a, .me').forEach(x => x.classList.toggle('on', x === a));   // you see at once that it heard you
+  waits(true) });
+document.addEventListener('submit', e => { const f = e.target, b = e.submitter; if (e.defaultPrevented || f.method === 'dialog') return;
+  if (f.method === 'get') { if (!f.matches('[data-swap]')) return waits(true); e.preventDefault(); document.activeElement?.blur(); return visit(f.action.split('?')[0] + '?' + new URLSearchParams(new FormData(f))) }
+  e.preventDefault(); const d = new URLSearchParams(new FormData(f)), back = d.get('back'); if (b?.name) d.append(b.name, b.value); if (back === location.pathname) d.set('back', back + location.search);
+  if (f.hasAttribute('data-sent')) return; f.setAttribute('data-sent', ''); document.activeElement?.blur();   // two quick taps are one
+  visit(f.action, {method: 'POST', body: d}, f).finally(() => f.removeAttribute('data-sent')) });
+// Back on a page from before a change: it comes at once as it was, and then only what is different changes
+addEventListener('pageshow', e => { waits(false); if (e.persisted) tick(); 
+  $$('.tabs a, .me').forEach(x => x.classList.toggle('on', x.hasAttribute('data-here')));
+  if ((e.persisted || again) && history.state?.seen !== changes()) visit(location.href) });
 
 // a part of the filter: its choices come in sight, and the lit block slides to its name
 function section(id, box) { const pane = $(`[data-pane="${id}"]`, box); if (!pane) return; const before = $('.names [aria-current]', box), at = {new: 'quick', map: 'cuisine'}[id] || id;
   $$('[data-pane]', box).forEach(p => p.hidden = p !== pane); $$('.names button', box).forEach(b => b.dataset.section === at ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'));
-  $('.panes', box).scrollTop = 0; move(pane, [{opacity: 0}, {opacity: 1}], 260); const now = $('.names [aria-current]', box);
+  $('.panes', box).scrollTop = 0; move(pane, [{opacity: 0}, {opacity: 1}]); const now = $('.names [aria-current]', box);
   if (before && now && before !== now && !calm.matches) { const a = before.getBoundingClientRect(), b = now.getBoundingClientRect();
-    now.animate([{transform: `translateY(${a.top - b.top}px)`, height: a.height + 'px'}, {transform: 'none', height: b.height + 'px'}], {duration: 320, easing: EASE, pseudoElement: '::before'}) } }
+    now.animate([{transform: `translateY(${a.top - b.top}px)`, height: a.height + 'px'}, {transform: 'none', height: b.height + 'px'}], {duration: 240, easing: EASE, pseudoElement: '::before'}) } }
 // Europe is half on when only Greek is on. The browser knows no word for that in the page itself
 const settle = () => $$('.branch input').forEach(i => { const inside = $$('input', i.closest('.branch').nextElementSibling?.matches('.fold') ? i.closest('.branch').nextElementSibling : make('i')); i.indeterminate = !i.checked && inside.some(x => x.checked) });
 
@@ -138,7 +179,7 @@ if (chosen) {
     if (fold) { const box = $('#' + fold.dataset.unfold), on = !box.hasAttribute('data-open-now'); box.toggleAttribute('data-open-now', on); fold.setAttribute('aria-expanded', on) }
     if (b) { const from = openNow(), to = b.dataset.section; if (!cab.open) unfold(); section(to, cab); if (to === 'new' && from) send() }
     if (a && !(e.metaKey || e.ctrlKey || e.shiftKey)) { e.preventDefault(); visit(withOpen(a.getAttribute('href'))) } });
-  if (cab.hasAttribute('data-show')) { unfold(); history.replaceState(null, '', chosen.dataset.here) }
+  if (cab.hasAttribute('data-show')) { unfold(); address(chosen.dataset.here) }
   settle();
 }
 

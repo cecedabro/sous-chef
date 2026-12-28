@@ -8,7 +8,7 @@
 <h2>Safety and advice</h2>{% for f in safe + advice %}{{ finding(f) }}{% else %}<p>Our rules have nothing to say about this one.</p>{% endfor %}
 {% if beside %}<h2>At the same time</h2>{% for f in beside %}<p>{{ f.text|replace('"', '')|replace('-', ' ') }}</p>{% endfor %}{% endif %}
 </section>
-<section><h2 class="gap">Time plan</h2><form class="row"><label>Ready at <input type="time" name="ready" value="{{ ready }}"></label><button>Plan</button></form>
+<section><h2 class="gap">Time plan</h2><form class="row" data-swap><label>Ready at <input type="time" name="ready" value="{{ ready }}"></label><button>Plan</button></form>
 <table class="plan">{% for m in moments %}{% set s = r.steps[m.step] %}
 <tr{% if not m.hands %} class="wait"{% endif %}><td>{{ clock(at + m.start) if at is not none else '+' ~ '%d:%02d'|format(m.start // 60, m.start % 60) }}</td>
 <td><b class="first">{{ m.step|replace('-', ' ') }}</b>: {{ s.method }}{% if s.minutes %}, {{ '%g'|format(s.minutes) }}{% if s.minutes_to %} to {{ '%g'|format(s.minutes_to) }}{% endif %} min{% endif %}{% if s.heat_c %}, {{ '%g'|format(s.heat_c) }} °C{% endif %}{% if s.core_c %}, {{ '%g'|format(s.core_c) }} °C inside{% endif %}
