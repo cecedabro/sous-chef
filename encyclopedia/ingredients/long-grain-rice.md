@@ -23,7 +23,7 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 21 recipes with long grain rice have it, 8.9 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 5 of our 21 recipes with long grain rice have it, 6.1 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 21 recipes with long grain rice have it, 10.1 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 4 of our 21 recipes with long grain rice have it, 5.8 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 4 of our 21 recipes with long grain rice have it, 5.7 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 4 of our 21 recipes with long grain rice have it, 5.5 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 21 recipes with long grain rice have it, 5.2 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 9 of our 21 recipes with long grain rice have it, 2.4 times as often as by chance

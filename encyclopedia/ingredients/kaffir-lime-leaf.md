@@ -21,7 +21,7 @@ Leaves of the kaffir lime. [Wikidata Q67202802](https://www.wikidata.org/wiki/Q6
 - **[shallot](../ingredients/shallot.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[ginger](../ingredients/ginger.md)**: 4 of our 10 recipes with kaffir lime leaf have it, 8.9 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 9.1 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 9.0 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 10 recipes with kaffir lime leaf have it, 3.3 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 8.7 times as often as by chance
 - **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes

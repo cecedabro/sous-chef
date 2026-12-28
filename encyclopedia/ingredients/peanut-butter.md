@@ -34,8 +34,8 @@ tablespoon: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[sambal](../ingredients/sambal.md)**: 5 of our 50 recipes with peanut butter have it, 13.7 times as often as by chance
 - **[okra](../ingredients/okra.md)**: 4 of our 50 recipes with peanut butter have it, 12.6 times as often as by chance
 - **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 4 of our 50 recipes with peanut butter have it, 12.1 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 7 of our 50 recipes with peanut butter have it, 4.2 times as often as by chance
 - **[corn syrup](../ingredients/corn-syrup.md)**: 3 of our 50 recipes with peanut butter have it, 12.7 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 7 of our 50 recipes with peanut butter have it, 4.2 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 18 of our 50 recipes with peanut butter have it, 2.0 times as often as by chance
 - **[bread](../ingredients/bread.md)**: 4 of our 50 recipes with peanut butter have it, 6.4 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 9 of our 50 recipes with peanut butter have it, 3.0 times as often as by chance

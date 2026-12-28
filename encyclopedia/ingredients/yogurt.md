@@ -40,7 +40,7 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[chile powder](../ingredients/chile-powder.md)**: 7 of our 96 recipes with yogurt have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 3 of our 96 recipes with yogurt have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[ginger paste](../ingredients/ginger-paste.md)**: 3 of our 96 recipes with yogurt have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[chicken](../ingredients/chicken.md)**: 9 of our 96 recipes with yogurt have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[lemon juice](../ingredients/lemon-juice.md)**: 19 of our 96 recipes with yogurt have it, 2.6 times as often as by chance
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[tikka masala paste](../ingredients/tikka-masala-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[thousand island dressing](../ingredients/thousand-island-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes

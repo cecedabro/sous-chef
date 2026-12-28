@@ -20,7 +20,7 @@ decilitre: about 14.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[cloves](../ingredients/cloves.md)**: 7 of our 29 recipes with saffron have it, 7.9 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 5 of our 29 recipes with saffron have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[almond](../ingredients/almond.md)**: 3 of our 29 recipes with saffron have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[chicken](../ingredients/chicken.md)**: 6 of our 29 recipes with saffron have it, 6.3 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 6 of our 29 recipes with saffron have it, 6.2 times as often as by chance
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 4 of our 29 recipes with saffron have it, 7.1 times as often as by chance
 - **[raisin](../ingredients/raisin.md)**: 4 of our 29 recipes with saffron have it, 5.3 times as often as by chance
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes

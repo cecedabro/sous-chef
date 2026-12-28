@@ -27,7 +27,7 @@ Condiment. [Wikipedia](https://en.wikipedia.org/wiki/Oyster_sauce) · [Nederland
 - **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 10 recipes with oyster sauce have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 10 recipes with oyster sauce have it, 25.0 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 3 of our 10 recipes with oyster sauce have it, 19.0 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 3 of our 10 recipes with oyster sauce have it, 9.1 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 3 of our 10 recipes with oyster sauce have it, 9.0 times as often as by chance
 - **[rice](../ingredients/rice.md)**: 3 of our 10 recipes with oyster sauce have it, 7.0 times as often as by chance
 - **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes

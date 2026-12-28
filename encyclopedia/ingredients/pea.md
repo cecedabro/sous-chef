@@ -31,7 +31,7 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[celery](../ingredients/celery.md)**: 11 of our 56 recipes with pea have it, 5.6 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 15 of our 56 recipes with pea have it, 3.9 times as often as by chance
 - **[chile powder](../ingredients/chile-powder.md)**: 5 of our 56 recipes with pea have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[chicken](../ingredients/chicken.md)**: 9 of our 56 recipes with pea have it, 4.9 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 9 of our 56 recipes with pea have it, 4.8 times as often as by chance
 - **[tuna](../ingredients/tuna.md)**: 3 of our 56 recipes with pea have it, 22.8 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 8 of our 56 recipes with pea have it, 4.2 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: 5 of our 56 recipes with pea have it, 6.1 times as often as by chance

@@ -38,7 +38,7 @@ slice: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 25 recipes with pickle have it, 51.0 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 5 of our 25 recipes with pickle have it, 12.7 times as often as by chance
 - **[mustard](../ingredients/mustard.md)**: 3 of our 25 recipes with pickle have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[chicken](../ingredients/chicken.md)**: 6 of our 25 recipes with pickle have it, 7.3 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 6 of our 25 recipes with pickle have it, 7.2 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 25 recipes with pickle have it, 13.3 times as often as by chance
 - **[dill](../ingredients/dill.md)**: 4 of our 25 recipes with pickle have it, 12.6 times as often as by chance
 - **[vinegar](../ingredients/vinegar.md)**: 5 of our 25 recipes with pickle have it, 8.0 times as often as by chance
