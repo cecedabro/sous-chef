@@ -1661,7 +1661,7 @@ button.side {
   justify-items: center;
   gap: 1px;
   min-height: 54px;
-  padding: 5px 4px;
+  padding: 5px 1px;
   border: 1.5px solid transparent;
   border-radius: var(--r-small);
   background: var(--deep);
@@ -1678,6 +1678,8 @@ button.side {
 }
 .options b {
   font-weight: 600;
+  letter-spacing: -.01em;
+  overflow-wrap: normal;
 }
 .options small {
   color: var(--soft);
