@@ -90,7 +90,7 @@ A dish without a tap for 24 hours goes quiet by itself. The next tick starts it 
 | `k.recipe_servings[recipe].per` | | `'serving'`: the recipe says for how many people. `'dish'`: it does not, so all numbers are for the whole dish; never show those next to a day. `''`: no numbers, and `.why` says why. `.pieces` and `.piece`: 12 and `'muffins'`, or `None` and `''` |
 | `filters.whole_dish(recipe)` | | `{'iron': Part(name='Iron', amount=16.4, unit='mg', complete=False, missing=('rice',), goal=None, percent=None, ...), ...}`, only when `per` is `'dish'`; else `{}` |
 
-### 3. Search in the ingredients. Built, in pull request 23
+### 3. Search in the ingredients. Built, in pull request 24
 
 | Name | Input | Example answer |
 |---|---|---|
