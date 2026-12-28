@@ -18,7 +18,7 @@ Food made from minced pork products. [Wikidata Q54962305](https://www.wikidata.o
 
 ## Goes with
 
-- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 17 recipes with ground pork have it, 249.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 17 recipes with ground pork have it, 249.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 17 recipes with ground pork have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[ground beef](../ingredients/ground-beef.md)**: 3 of our 17 recipes with ground pork have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 17 recipes with ground pork have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)

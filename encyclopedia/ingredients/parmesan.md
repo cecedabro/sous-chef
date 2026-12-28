@@ -55,7 +55,7 @@ decilitre: about 42.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 38 of 163 recipes
+- [italian](../cuisines/italian.md): in 38 of 164 recipes
 - [greek](../cuisines/greek.md): in 3 of 30 recipes
 - [american](../cuisines/american.md): in 19 of 473 recipes
 

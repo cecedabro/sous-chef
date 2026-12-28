@@ -24,7 +24,7 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 - Text files are the truth, the database is built from them. Everything must run from scripts, without an AI.
 - Every answer has a reason (`because`) and a source. Not known is not known, never zero.
 - The strictest safety rule wins. A number without a source from the sources chat does not go in.
-- The user's data is in `app/logic/kitchen.py` only, on his own server. A change there must work with the kitchen he already has: add, never drop.
+- The user's data is in `app/logic/kitchen.py` only, on his own server. A change there must work with the kitchen he already has: add, never drop. When a rule inside a table must change, the table is written again as in `_renew_levels`: one transaction, every row compared, and a test on a file of the old version in `tests/old/`.
 - Tell UX what a new function gives: name, input and an example of the answer, in your hand-over.
 
 ## To do, from [the feedback of 12:26](../feedback/2026-12-27-1226.md)
@@ -105,6 +105,16 @@ Pull request 26 adds to each row of `gives`: `cooked` (`'boiled, the water throw
 
 Always show the state and the name of the food: soybeans are "raw" in the table and mean dry ones. With an allergy filter the page says once that this is no proof, and to read the label. The season is known for 25 ingredients only.
 
+## Per 100 g: the names
+
+| Name | Input | Example answer |
+|---|---|---|
+| `filters.per_100(recipe, kitchen.about())` | every recipe, and you | `Per100(known=True, because=(), grams=4360, may_miss=0, parts={'energy-kcal': Part(name='Energy', amount=170.6, unit='kcal', complete=False, missing=('vegetable oil',), ...)}, says='In 100 g of all ingredients together, ...')`. `known=False`: `parts` is `{}` and `because[0]` says why. Always show `says`. `goal` and `percent` are of a day, for these 100 g; `None` = no goal for it. With `missing` say "about, without vegetable oil", never "at least": the missing food has a weight too, so the real number can also be lower. `may_miss`: grams that can be missing in `grams` at most |
+| `filters.serving(recipe, you).doubt` | a recipe with servings | `''`, or `'one serving would be 1,859 kcal, more than half of what an adult needs in a day. The recipe may be for more people than it says'`. Show it with the numbers of the portion |
+| `filters.breakdown(recipe, nutrient, '100 g')` | the number that is tapped | the same as before, with `per='100 g'` |
+| `Wish(per_100={'energy-kcal': (None, 200)})` | at least, at most. The highest numbers: `kitchen.PER_100` | a filter beside `per_serving`, with its own `maybe` |
+| `kitchen.per_100()`, `kitchen.set_per_100({'protein': (8, None)})` | your own standard | as `per_serving`. A standard per serving that somebody has now stays; we cannot turn it into 100 g |
+
 ## Decisions
 
 | # | Date | Decision | Status |
@@ -143,3 +153,7 @@ Always show the state and the name of the food: soybeans are "raw" in the table 
 | E32 | 2026-12-28 | Accounts: one owner, members with an invite, guests who only look. A device stays signed in for 180 days after its last visit. A password has at least 10 letters and no other rules. The plan for this is of the main chat, and Cédric approved it | Built. The numbers are Proposed |
 | E33 | 2026-12-28 | One passkey works at home and on the public address: it belongs to their shared parent domain. The server still checks the exact address it comes from | Proposed |
 | E34 | 2026-12-28 | The owner can delete a member with their kitchen, and changes a forgotten password on the server | Proposed |
+| E35 | 2026-12-28 | Numbers per 100 g are the standard, of all ingredients as they go in. Cédric asked for 100 g; how we weigh is ours: at most 20% of the weight may be missing, and none when a marinade, brine or strained part is thrown away | Proposed. 1,332 of the 2,159 recipes with numbers have them |
+| E36 | 2026-12-28 | One serving over 1,000 kcal (half a day on the EU food label) or over 1 kg is doubtful: shown with that sentence, and unknown for the filters per serving | Proposed. 41 recipes, 37 by energy and 4 by weight |
+| E37 | 2026-12-28 | One normal portion uses the same weight as the numbers per 100 g. Changes E29, which asked a weight for everything that matters | Proposed |
+| E38 | 2026-12-28 | A fourth stock level: have, medium, low, gone. Cédric asked for medium. Cooking with something takes one step, so a full pack is gone after three dishes instead of two. Only low and gone go to the shopping list; medium counts as in stock | Proposed |

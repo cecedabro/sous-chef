@@ -19,15 +19,15 @@
 | with a measured taste | 134 | 8% |
 | with vegan or vegetarian known | 1,304 | 75% |
 | with an allergen that a source confirms | 237 | 14% |
-| recipes | 4,267 |  |
-| recipes with steps we can read | 4,260 |  |
-| recipes that name a kitchen tool | 2,332 |  |
-| recipes that name a pan or tray that matters | 1,390 |  |
-| recipes with nutrition in one serving | 871 |  |
+| recipes | 4,268 |  |
+| recipes with steps we can read | 4,261 |  |
+| recipes that name a kitchen tool | 2,333 |  |
+| recipes that name a pan or tray that matters | 1,391 |  |
+| recipes with nutrition in one serving | 875 |  |
 | cuisines on the map | 132 |  |
 | claims with a source | 13,452 |  |
 
-Of the 36,922 ingredient lines in the recipes we understand 88% with confidence.
+Of the 36,926 ingredient lines in the recipes we understand 88% with confidence.
 
 ## Where the nutrition comes from
 
@@ -64,9 +64,11 @@ A profile always comes from one table. The first table that has the food wins; w
 | Bundeslebensmittelschlüssel (BLS) 4.0 | measured | 4.0 (2025) | 2026-12-27 | CC BY 4.0 |
 | Health Council of the Netherlands: norms and guidelines | written |  | 2026-12-27 | All rights reserved, says each report. The website itself is CC0 |
 | Henry (2005): resting energy, the formula | written |  | 2026-12-27 | Copyright of the publisher |
+| Pizza in an oven at home: stone and steel | written |  | 2026-12-28 | All rights reserved |
 | Norwegian Food Composition Table (Matvaretabellen) 2026 | measured | 2026 | 2026-12-26 | CC BY 4.0 |
 | NVIC: wild garlic and its poisonous doubles | written |  | 2026-12-27 | All rights reserved, says the site of UMC Utrecht, where NVIC is. Its own page only allows parts of the yearly report |
 | Open Food Facts, the ingredient taxonomy | written |  | 2026-12-26 | Open Database Licence (ODbL) 1.0 |
+| Pizza Napoletana: the official rules | written |  | 2026-12-28 | All rights reserved (AVPN). The European text may be used again (Decision 2011/833/EU) |
 | Two studies on protein and training | written |  | 2026-12-27 | CC BY-NC 4.0 (Morton) and CC BY 4.0 (ISSN) |
 | RIVM: fox tapeworm, and honey for babies | written |  | 2026-12-27 | Rights with RIVM. Only text from its reports may be used again, not said for web pages |
 | Milieubelasting van voedingsmiddelen, database 3.0 (23 September 2024) | calculated | 2024-09-23 | 2026-12-27 | CC BY 4.0 |
@@ -90,9 +92,9 @@ Nothing.
 
 **No nutrition:** barbecue-rub (43), food-coloring (29), berbere (23), lemon-pepper (18), shrimp-paste (18), rosewater (16), pandan-leaf (15), ginger-garlic-paste (14), star-anise (14), almond-extract (12), locust-bean (12), orange-blossom-water (12), banana-leaf (11), chipotle-in-adobo (11), kaffir-lime-leaf (11), maggi-seasoning (11), mirin (11), adobo-sauce (10), beef-bone (10), bouquet-garni (10), liquid-smoke (9), annatto (8), gum-arabic (7), juniper-berry (7), cajun-seasoning (6), five-spice-powder (6), hickory-smoke-powder (6), injera (6), bitterleaf (5), bonito-flakes (5).
 
-**No weight:** water (1088), beef (135), oregano (135), ground-beef (126), fish (75), red-onion (67), mixed-herbs (66), mozzarella (63), pork (63), chocolate (60), ice (58), seasoned-salt (58), mixed-vegetables (57), dijon-mustard (51), smoked-paprika (49), sambal (44), barbecue-rub (43), ground-crayfish (41), sausage (41), mixed-fruit (38), mixed-minced-meat (38), shortcrust-pastry (36), bean-sprout (35), habanero (34), lamb (34), curry-leaf (33), dark-chocolate (31), white-onion (31), beer (30), spaghetti (30).
+**No weight:** water (1089), beef (135), oregano (135), ground-beef (126), fish (75), red-onion (67), mixed-herbs (66), mozzarella (63), pork (63), chocolate (60), ice (58), seasoned-salt (58), mixed-vegetables (57), dijon-mustard (51), smoked-paprika (49), sambal (44), barbecue-rub (43), ground-crayfish (41), sausage (41), mixed-fruit (38), mixed-minced-meat (38), shortcrust-pastry (36), bean-sprout (35), habanero (34), lamb (34), curry-leaf (33), dark-chocolate (31), white-onion (31), beer (30), spaghetti (30).
 
-**No wikidata number:** mixed-meat (86), dry-yeast (79), mixed-herbs (66), chile-flakes (62), red-chili-pepper (56), smoked-paprika (49), barbecue-rub (43), ground-crayfish (41), mixed-minced-meat (38), lamb (34), sweet-soy-sauce (31), ginger-paste (18), raw-meat (18), bacon-fat (15), sliced-almond (15), endive (13), hot-dog (13), stewing-beef (13), chipotle-powder (12), chipotle-in-adobo (11), yellow-bell-pepper (11), adobo-sauce (10), brown-bean (10), whipped-topping (10), chana-dal (8), dried-red-chili (8), fresh-yeast (8), mixed-berries (8), sultana (8), apricot-jam (7).
+**No wikidata number:** mixed-meat (86), dry-yeast (79), mixed-herbs (66), chile-flakes (62), red-chili-pepper (56), smoked-paprika (49), barbecue-rub (43), ground-crayfish (41), mixed-minced-meat (38), lamb (34), sweet-soy-sauce (31), ginger-paste (18), raw-meat (18), bacon-fat (15), sliced-almond (15), endive (13), hot-dog (13), stewing-beef (13), chipotle-powder (12), chipotle-in-adobo (11), yellow-bell-pepper (11), adobo-sauce (10), brown-bean (10), whipped-topping (10), fresh-yeast (9), chana-dal (8), dried-red-chili (8), mixed-berries (8), sultana (8), apricot-jam (7).
 
 ## Numbers to look at
 

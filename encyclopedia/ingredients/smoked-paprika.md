@@ -20,7 +20,7 @@ decilitre: about 46.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[thyme](../ingredients/thyme.md)**: 12 of our 49 recipes with smoked paprika have it, 5.9 times as often as by chance
 - **[lemon pepper](../ingredients/lemon-pepper.md)**: 5 of our 49 recipes with smoked paprika have it, 25.5 times as often as by chance
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 8 of our 49 recipes with smoked paprika have it, 8.4 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 12 of our 49 recipes with smoked paprika have it, 4.7 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 12 of our 49 recipes with smoked paprika have it, 4.8 times as often as by chance
 - **[dijon mustard](../ingredients/dijon-mustard.md)**: 6 of our 49 recipes with smoked paprika have it, 10.6 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 9 of our 49 recipes with smoked paprika have it, 5.4 times as often as by chance
 - **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 49 recipes with smoked paprika have it, 21.7 times as often as by chance

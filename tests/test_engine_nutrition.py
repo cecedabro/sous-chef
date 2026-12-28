@@ -38,7 +38,7 @@ class OneServing(unittest.TestCase):
     def test_why_not(self):
         whole = lines(('800 g potato', 'potato', 800), ('100 g butter', 'butter', 100))
         for says, some, why in ((None, whole, 'how many people'), ('4', whole + lines(('rice', 'rice', None)), 'how much rice'), ('4', lines(('800 g potato', 'potato', 800), ('onion', 'onion', None), ('leek', 'leek', None)), 'only 1 of its 3'),
-                                ('1', lines(('2 kg butter', 'butter', 2000)), 'read something wrongly')):
+                                ('1', lines(('3 kg butter', 'butter', 3000)), 'read something wrongly')):
             c = portion.count(K, says, some)
             self.assertIn(why, c.why)
             self.assertEqual(c.amounts, {})
@@ -197,17 +197,17 @@ class NutritionFilters(unittest.TestCase):
         s.set_per_serving({'energy-kcal': (None, 700)})
         s.set_about(sex='men')
         wish = F.standard(s)
-        self.assertEqual((wish.per_serving, wish.maybe, wish.you), ({'energy-kcal': (None, 700)}, ('per_serving',), {'sex': 'men'}))
+        self.assertEqual((wish.per_serving, wish.maybe, wish.you), ({'energy-kcal': (None, 700)}, ('per_serving', 'per_100'), {'sex': 'men'}))
 
     def test_quick_picks(self):
         s = Kitchen(':memory:')
         s.set_per_serving({'energy-kcal': (None, 700)})
-        wish = F.standard(s, of_day={'iron': 15}, per_serving={'protein': (30, None)}, minutes=30, maybe=('minutes', 'per_serving'))
+        wish = F.standard(s, of_day={'iron': 15}, per_serving={'protein': (30, None)}, minutes=30, maybe=('minutes', 'per_serving', 'per_100'))
         s.save_pick('Strong', F.choices(wish, s))
         self.assertEqual(F.pick(s.picks()['Strong']['choices'], s).wish, wish)
         strict = F.choices(dataclasses.replace(wish, maybe=()), s)
-        self.assertEqual(F.pick(strict, s).wish.maybe, ())
-        self.assertEqual(F.pick({'minutes': 20}, s).wish.maybe, ('per_serving',))
+        self.assertEqual(F.pick(strict, s).wish.maybe, ('per_100',))
+        self.assertEqual(F.pick({'minutes': 20}, s).wish.maybe, ('per_serving', 'per_100'))
         self.assertEqual(F.pick(F.choices(F.standard(s, per_serving={}), s), s).wish.per_serving, {})
         got = F.pick({'of_day': {'iron': 15, 'gold': 15}, 'maybe': ['allergies', 'moon']}, s)
         self.assertEqual((got.wish.of_day, got.gone), ({'iron': 15}, ('of_day: gold',)))

@@ -36,7 +36,7 @@ piece large: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 202
 - **[rice](../ingredients/rice.md)**: 11 of our 54 recipes with shrimp have it, 4.7 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 54 recipes with shrimp have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[pork](../ingredients/pork.md)**: 5 of our 54 recipes with shrimp have it, 9.1 times as often as by chance
-- **[habanero](../ingredients/habanero.md)**: 4 of our 54 recipes with shrimp have it, 10.1 times as often as by chance
+- **[habanero](../ingredients/habanero.md)**: 4 of our 54 recipes with shrimp have it, 10.2 times as often as by chance
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 54 recipes with shrimp have it, 15.7 times as often as by chance
 - **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 54 recipes with shrimp have it, 13.9 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 6 of our 54 recipes with shrimp have it, 4.7 times as often as by chance

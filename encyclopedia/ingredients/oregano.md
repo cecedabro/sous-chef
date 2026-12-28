@@ -51,7 +51,7 @@ Latin: *Origanum vulgare*. [Wikipedia](https://en.wikipedia.org/wiki/Oregano) ·
 ## Cuisines that use it most
 
 - [greek](../cuisines/greek.md): in 11 of 30 recipes
-- [italian](../cuisines/italian.md): in 22 of 163 recipes
+- [italian](../cuisines/italian.md): in 22 of 164 recipes
 - [american](../cuisines/american.md): in 21 of 473 recipes
 
 ## Nutrition per 100 g

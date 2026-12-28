@@ -17,7 +17,7 @@ piece large: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 202
 
 ## Goes with
 
-- **[galangal](../ingredients/galangal.md)**: 6 of our 81 recipes with shallot have it, 44.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[galangal](../ingredients/galangal.md)**: 6 of our 81 recipes with shallot have it, 45.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[white wine](../ingredients/white-wine.md)**: 14 of our 81 recipes with shallot have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[lemongrass](../ingredients/lemongrass.md)**: 7 of our 81 recipes with shallot have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[candlenut](../ingredients/candlenut.md)**: 4 of our 81 recipes with shallot have it, 52.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
@@ -53,7 +53,7 @@ piece large: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 202
 - [indonesian](../cuisines/indonesian.md): in 10 of 36 recipes
 - [french](../cuisines/french.md): in 14 of 94 recipes
 - [thai](../cuisines/thai.md): in 5 of 40 recipes
-- [italian](../cuisines/italian.md): in 6 of 163 recipes
+- [italian](../cuisines/italian.md): in 6 of 164 recipes
 
 ## Nutrition per 100 g
 

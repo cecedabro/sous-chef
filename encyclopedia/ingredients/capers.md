@@ -18,7 +18,7 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[anchovy](../ingredients/anchovy.md)**: 5 of our 27 recipes with capers have it, 60.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[olive](../ingredients/olive.md)**: 4 of our 27 recipes with capers have it, 44.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[olive](../ingredients/olive.md)**: 4 of our 27 recipes with capers have it, 45.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[olive oil](../ingredients/olive-oil.md)**: 19 of our 27 recipes with capers have it, 4.7 times as often as by chance
 - **[black olive](../ingredients/black-olive.md)**: 3 of our 27 recipes with capers have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[basil](../ingredients/basil.md)**: 7 of our 27 recipes with capers have it, 9.8 times as often as by chance
@@ -56,7 +56,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Caper), CC 
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 6 of 163 recipes
+- [italian](../cuisines/italian.md): in 6 of 164 recipes
 
 ## Nutrition per 100 g
 

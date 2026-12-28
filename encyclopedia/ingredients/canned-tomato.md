@@ -54,7 +54,7 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - [egyptian](../cuisines/egyptian.md): in 4 of 26 recipes
 - [mexican](../cuisines/mexican.md): in 7 of 68 recipes
 - [greek](../cuisines/greek.md): in 3 of 30 recipes
-- [italian](../cuisines/italian.md): in 11 of 163 recipes
+- [italian](../cuisines/italian.md): in 11 of 164 recipes
 - [american](../cuisines/american.md): in 27 of 473 recipes
 
 ## Nutrition per 100 g

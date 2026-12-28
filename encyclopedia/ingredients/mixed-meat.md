@@ -23,7 +23,7 @@ decilitre cooked: about 59.2 g ([USDA FoodData Central, SR Legacy 2018](../../da
 - **[stock cube](../ingredients/stock-cube.md)**: 14 of our 40 recipes with mixed meat have it, 14.7 times as often as by chance
 - **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 40 recipes with mixed meat have it, 59.0 times as often as by chance
 - **[dried fish](../ingredients/dried-fish.md)**: 4 of our 40 recipes with mixed meat have it, 47.2 times as often as by chance
-- **[dried shrimp](../ingredients/dried-shrimp.md)**: 3 of our 40 recipes with mixed meat have it, 79.6 times as often as by chance
+- **[dried shrimp](../ingredients/dried-shrimp.md)**: 3 of our 40 recipes with mixed meat have it, 79.7 times as often as by chance
 - **[locust bean](../ingredients/locust-bean.md)**: 4 of our 40 recipes with mixed meat have it, 38.6 times as often as by chance
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 5 of our 40 recipes with mixed meat have it, 22.1 times as often as by chance
 - **[bitterleaf](../ingredients/bitterleaf.md)**: 3 of our 40 recipes with mixed meat have it, 63.7 times as often as by chance

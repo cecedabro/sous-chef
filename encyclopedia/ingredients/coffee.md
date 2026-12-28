@@ -22,7 +22,7 @@ Brewed beverage made from seeds of Coffea genus. [Wikipedia](https://en.wikipedi
 ## Goes with
 
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: 3 of our 7 recipes with coffee have it, 28.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[nutmeg](../ingredients/nutmeg.md)**: 4 of our 7 recipes with coffee have it, 13.9 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 4 of our 7 recipes with coffee have it, 14.0 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 7 recipes with coffee have it, 7.0 times as often as by chance
 - **[cream liqueur](../ingredients/cream-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[whipped cream](../ingredients/whipped-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

@@ -35,22 +35,22 @@ class Doubtful(unittest.TestCase):
 class Weight(unittest.TestCase):
     def test_the_water_counts(self):
         carrots = [('carrot', '500 g carrots'), ('water', '1 litre water')]
-        self.assertAlmostEqual(dish_weight(K, dish(carrots, 'Simmer the carrots in the water.')), 1500)
-        self.assertIsNone(dish_weight(K, dish([carrots[0], ('water', 'water')], 'Simmer the carrots in the water.')))
-        self.assertIsNone(dish_weight(K, dish([('potato', '500 g potatoes'), carrots[1]], 'Boil the potatoes in the water. Drain.')))
+        self.assertAlmostEqual(dish_weight(K, dish(carrots, 'Simmer the carrots in the water.')).grams, 1500)
+        self.assertIsNone(dish_weight(K, dish([carrots[0], ('water', 'water')], 'Simmer the carrots in the water.')).grams)
+        self.assertIsNone(dish_weight(K, dish([('potato', '500 g potatoes'), carrots[1]], 'Boil the potatoes in the water. Drain.')).grams)
 
     def test_pasta_takes_up_water(self):
-        self.assertGreater(dish_weight(K, dish([('spaghetti', '500 g spaghetti')], 'Cook the spaghetti.')), 900)
-        self.assertIsNone(dish_weight(K, dish([('spaghetti', '500 g spaghetti')])))               # how it is cooked, we do not know
-        self.assertEqual(dish_weight(K, dish([('spaghetti', '500 g spaghetti'), ('stock', '2 litres stock')], 'Simmer the spaghetti in the stock.')) > 2000, True)
-        self.assertIsNone(dish_weight(K, dish([('barley', '500 g barley')], 'Simmer the barley.')))   # no table has it dry and cooked
+        self.assertGreater(dish_weight(K, dish([('spaghetti', '500 g spaghetti')], 'Cook the spaghetti.')).grams, 900)
+        self.assertIsNone(dish_weight(K, dish([('spaghetti', '500 g spaghetti')])).grams)               # how it is cooked, we do not know
+        self.assertEqual(dish_weight(K, dish([('spaghetti', '500 g spaghetti'), ('stock', '2 litres stock')], 'Simmer the spaghetti in the stock.')).grams > 2000, True)
+        self.assertIsNone(dish_weight(K, dish([('barley', '500 g barley')], 'Simmer the barley.')).grams)   # no table has it dry and cooked
 
     def test_meat_gets_lighter_in_the_pan(self):
-        self.assertAlmostEqual(dish_weight(K, dish([('beef', '500 g boneless beef')], 'Fry the beef.')), 500 * K.cooking_weight['beef', 'fry'])
+        self.assertAlmostEqual(dish_weight(K, dish([('beef', '500 g boneless beef')], 'Fry the beef.')).grams, 500 * K.cooking_weight['beef', 'fry'])
 
     def test_a_food_without_a_weight(self):
-        self.assertIsNone(dish_weight(K, dish([('carrot', '500 g carrots'), ('beef', 'some beef')])))
-        self.assertEqual(dish_weight(K, dish([('carrot', '500 g carrots'), ('salt', 'salt')])), 500)
+        self.assertIsNone(dish_weight(K, dish([('carrot', '500 g carrots'), ('beef', 'some beef')])).grams)
+        self.assertEqual(dish_weight(K, dish([('carrot', '500 g carrots'), ('salt', 'salt')])).grams, 500)
 
 
 class Portion(unittest.TestCase):

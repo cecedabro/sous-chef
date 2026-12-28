@@ -16,7 +16,7 @@ Mexican avocado-based dip, spread, or salad. [Wikipedia](https://en.wikipedia.or
 - **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 6 recipes with guacamole have it, 57.4 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 4 of our 6 recipes with guacamole have it, 11.8 times as often as by chance
 - **[cheese](../ingredients/cheese.md)**: 3 of our 6 recipes with guacamole have it, 22.4 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 6 recipes with guacamole have it, 21.4 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 6 recipes with guacamole have it, 21.5 times as often as by chance
 - **[salsa](../ingredients/salsa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[flour tortilla](../ingredients/flour-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes

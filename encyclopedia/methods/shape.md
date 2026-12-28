@@ -2,7 +2,7 @@
 
 No heat.
 
-Words we look for: shape, flatten. Named in 335 of 4247 recipes.
+Words we look for: shape, flatten. Named in 335 of 4248 recipes.
 
 ## Ingredients that get this most
 

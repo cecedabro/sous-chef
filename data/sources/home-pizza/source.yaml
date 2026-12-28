@@ -1,0 +1,20 @@
+id: home-pizza
+name: "Pizza in an oven at home: stone and steel"
+makers: "America's Test Kitchen, and Baking Steel, a shop"
+url: https://www.americastestkitchen.com/articles/7754-how-to-make-pizza-without-a-pizza-oven
+licence: "All rights reserved"
+licence_url: https://www.americastestkitchen.com/corporate-pages/terms-of-use
+retrieved: 2026-12-28
+kind: written
+gives: "Where the stone goes in a normal oven, how long to heat it, and how long a pizza bakes there"
+limits: >
+  Advice of cooks, not rules. Baking Steel sells the steels that it recommends. Both speak of an oven of 260 to 290 °C; many ovens here stop at 250 °C.
+fetch: {by hand: "a page or report we read; when it changes, read it again before you take a new copy"}
+copy: not in git               # The makers keep their rights. The copies are on the Mac of the owner of this repo, in ~/sous-chef-sources/home-pizza/.
+documents:              # which source name in knowledge/ and safety/ stands on which file
+  - {file: pizza-stone.html, proves: [home-stone], url: "https://www.americastestkitchen.com/articles/7754-how-to-make-pizza-without-a-pizza-oven"}
+  - {file: pizza-steel.html, proves: [home-steel], url: "https://bakingsteel.com/blogs/recipes/what-s-the-best-way-to-cook-pizza-at-home"}
+files: {}
+files_not_in_git:
+  pizza-stone.html: f23661597f6d9b1d9a69ec5987011a86c65e09b7e2444260f03d7b37498e867c
+  pizza-steel.html: b9f3ada2e81817d2f7803ca837f33e6c98d06abb7291515deb69c0ded1a72238

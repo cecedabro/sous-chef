@@ -194,12 +194,16 @@ class Chooser:
         return next((n for n, m in enumerate(steps, 1) if m >= now), len(steps)) if now else 0
 
     def on_card(self, hit, wish):
-        """What the card of a dish says about one serving, and what we do not know of it: (numbers, bars, notes)"""
-        s, short = self.filters.serving(hit.id, wish.you), []
+        """What the card of a dish says: (numbers, bars, notes). Per 100 g, as on the page of the dish. Of one serving when you filter on that, and when it is all we know"""
+        s, hundred, short = self.filters.serving(hit.id, wish.you), self.filters.per_100(hit.id), []
+        one = bool(wish.per_serving or wish.of_day) or not hundred.known
+        shown = s.parts if one else hundred.parts
         for n in dict.fromkeys(('energy-kcal', 'protein', *wish.per_serving)):
-            p = s.parts.get(n)
-            if p and p.amount is not None:
-                short.append(f'{"" if p.complete else "at least "}{p.amount:.0f} {MACROS[n][1]}' + ('' if n == 'energy-kcal' else f' {MACROS[n][0].lower()}'))
+            p = shown.get(n)
+            if p and p.amount is not None and not (one and s.doubt and not wish.per_serving):
+                short.append(f'{"" if p.complete else "at least " if one else "about "}{p.amount:.0f} {MACROS[n][1]}' + ('' if n == 'energy-kcal' else f' {MACROS[n][0].lower()}'))
+        if short:
+            short[-1] += ' in one serving' if one else ' per 100 g'
         bars = [(vitamin(n), p.percent, p.complete, p.say) for n in wish.of_day if (p := s.parts.get(n))]
         notes = [f'{", ".join(why[:2])}' for name, why in self.filters.notes(hit, wish).items() if name != 'home' and why]
         return short, bars, notes

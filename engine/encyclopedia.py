@@ -24,7 +24,7 @@ class Encyclopedia:
     # links between pages, from a page that is one folder deep
     def ing(self, i): return f'[{self.k.names[i]}](../ingredients/{i}.md)'
     def mix(self, m): return f'[{m.title}](../mixes/{m.id.replace("/", "-")}.md)'
-    def recipe(self, r): return f'[{self.k.titles[r]}](../../catalogue/recipes/{r}.md)'
+    def recipe(self, r): return f'[{self.k.titles[r]}](../../catalogue/{"" if r.startswith("own/") else "recipes/"}{r}.md)'
 
     def look_up(self, name):
         """The page about anything we know, or None. This is what the AI gets to read. Berbere is an ingredient and a mix: then you get both."""

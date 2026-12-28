@@ -124,6 +124,9 @@ if (!again || history.state?.seen === undefined) address(location.href);
 const inside = () => window.navigation ? navigation.canGoBack : history.length > 1 && document.referrer.startsWith(location.origin + '/');
 addEventListener('pagereveal', e => e.viewTransition?.ready.catch(() => {}));   // a page that cannot fade just opens. When app.css is not in the browser yet, Chrome still writes "Transition was aborted" once: no script can catch that
 document.addEventListener('touchstart', () => {}, {passive: true});   // an iPhone shows a pressed button only when somebody listens
+// the lit pill goes to the tab you tap. When the new page comes earlier, it goes on from there
+function pick(a) { const from = $('.tabs a.on i')?.getBoundingClientRect(); $$('.tabs a, .me').forEach(x => x.classList.toggle('on', x === a)); const pill = $('i', a), to = pill?.getBoundingClientRect(); if (!from || !to || from.left === to.left) return;
+  move(pill, [{transform: `translateX(${from.left - to.left}px) scaleX(${from.width / to.width})`, transformOrigin: '0 0'}, {transform: 'none', transformOrigin: '0 0'}]) }
 document.addEventListener('click', e => { const timer = e.target.closest('[data-timer]'); if (timer) startTimer(timer);
   const a = e.target.closest('a[href]'); if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target || a.origin !== location.origin) return;
   if (a.matches('[data-in]')) { e.preventDefault(); return placeIn(a) }
@@ -131,7 +134,7 @@ document.addEventListener('click', e => { const timer = e.target.closest('[data-
   if (a.hash && a.pathname === location.pathname && a.search === location.search) { const to = $('#' + CSS.escape(decodeURIComponent(a.hash.slice(1)))); if (!to) return; e.preventDefault(); address(a.href);
     return soft(() => { to.scrollIntoView({behavior: 'instant'}); to.tabIndex = -1; to.focus({preventScroll: true}) }) }
   if (a.matches('[data-swap]')) { e.preventDefault(); return visit(a.href, undefined, a) }
-  if (a.matches('.tabs a, .me')) $$('.tabs a, .me').forEach(x => x.classList.toggle('on', x === a));   // you see at once that it heard you
+  if (a.matches('.tabs a, .me')) pick(a);   // you see at once that it heard you
   waits(true) });
 document.addEventListener('submit', e => { const f = e.target, b = e.submitter; if (e.defaultPrevented || f.method === 'dialog') return;
   if (f.hasAttribute('data-plain')) return waits(true);   // its answer is shown once: do not ask for it twice

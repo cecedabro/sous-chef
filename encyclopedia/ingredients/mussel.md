@@ -23,7 +23,7 @@ piece: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[scallop](../ingredients/scallop.md)**: 3 of our 7 recipes with mussel have it, 202.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[scallop](../ingredients/scallop.md)**: 3 of our 7 recipes with mussel have it, 202.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 7 recipes with mussel have it, 9.7 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 3 of our 7 recipes with mussel have it, 7.0 times as often as by chance
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes

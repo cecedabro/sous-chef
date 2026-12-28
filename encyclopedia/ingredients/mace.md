@@ -18,16 +18,16 @@ decilitre: about 35.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[cloves](../ingredients/cloves.md)**: 12 of our 22 recipes with mace have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[cider](../ingredients/cider.md)**: 3 of our 22 recipes with mace have it, 82.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[oyster](../ingredients/oyster.md)**: 5 of our 22 recipes with mace have it, 80.4 times as often as by chance
+- **[cider](../ingredients/cider.md)**: 3 of our 22 recipes with mace have it, 82.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[oyster](../ingredients/oyster.md)**: 5 of our 22 recipes with mace have it, 80.5 times as often as by chance
 - **[allspice](../ingredients/allspice.md)**: 4 of our 22 recipes with mace have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[wine](../ingredients/wine.md)**: 3 of our 22 recipes with mace have it, 64.3 times as often as by chance
+- **[wine](../ingredients/wine.md)**: 3 of our 22 recipes with mace have it, 64.4 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 22 recipes with mace have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 22 recipes with mace have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 22 recipes with mace have it, 29.0 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: 3 of our 22 recipes with mace have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 22 recipes with mace have it, 13.2 times as often as by chance
-- **[shallot](../ingredients/shallot.md)**: 3 of our 22 recipes with mace have it, 7.1 times as often as by chance
+- **[shallot](../ingredients/shallot.md)**: 3 of our 22 recipes with mace have it, 7.2 times as often as by chance
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[savory](../ingredients/savory.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes

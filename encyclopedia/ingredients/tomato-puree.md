@@ -24,7 +24,7 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[ground beef](../ingredients/ground-beef.md)**: 3 of our 26 recipes with tomato purée have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[lemon](../ingredients/lemon.md)**: 5 of our 26 recipes with tomato purée have it, 4.9 times as often as by chance
 - **[parmesan](../ingredients/parmesan.md)**: 4 of our 26 recipes with tomato purée have it, 5.8 times as often as by chance
-- **[red wine](../ingredients/red-wine.md)**: 3 of our 26 recipes with tomato purée have it, 8.4 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 3 of our 26 recipes with tomato purée have it, 8.5 times as often as by chance
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[chile flakes](../ingredients/chile-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
@@ -52,7 +52,7 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 6 of 163 recipes
+- [italian](../cuisines/italian.md): in 6 of 164 recipes
 
 ## Nutrition per 100 g
 

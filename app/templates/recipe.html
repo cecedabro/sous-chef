@@ -2,7 +2,7 @@
 {% block main %}
 {{ cover(p.id, 4, lazy=False) }}
 <h1 class="gap">{{ p.title }}</h1>
-<p class="soft">{% if cuisines %}{{ cuisines|map('title')|join(', ') }}. {% endif %}{% if p.time %}{{ p.time }}. {% endif %}{% for d in fits %}<span class="tag">{{ d }}</span> {% endfor %}{{ out(p.url, 'Wikibooks Kookboek, in Dutch' if p.language == 'nl' else 'Wikibooks Cookbook') }}, {{ out('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0') }}</p>
+<p class="soft">{% if cuisines %}{{ cuisines|map('title')|join(', ') }}. {% endif %}{% if p.time %}{{ p.time }}. {% endif %}{% for d in fits %}<span class="tag">{{ d }}</span> {% endfor %}{% if p.id.startswith('own/') %}Our own recipe, after {{ out(p.url, 'the official rules') }}. <a href="/read/catalogue/{{ p.id }}.md">What is from the rules and what is our advice</a>{% else %}{{ out(p.url, 'Wikibooks Kookboek, in Dutch' if p.language == 'nl' else 'Wikibooks Cookbook') }}, {{ out('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0') }}{% endif %}</p>
 <div class="row"><button class="small" data-open="cooked">{{ icon('used') }}I cooked this</button><form method="post" action="/save"><input type="hidden" name="recipe" value="{{ p.id }}"><input type="hidden" name="back" value="{{ here }}">{% if kept %}<input type="hidden" name="off" value="1">{% endif %}<button class="small{{ ' kept' if kept }}">{{ icon('keep') }}{{ 'Saved' if kept else 'Save' }}</button></form></div>
 {% if p.intro %}<p class="text">{{ p.intro|metric }}</p>{% endif %}
 {% if bad %}<p class="card warn">Not for you: {% for i, a in bad %}{{ i }} has or may have {{ a }}{{ '; ' if not loop.last }}{% endfor %}.</p>{% elif mine %}<p class="soft">We did not see {{ mine|join(' or ') }} in the ingredients. That is no proof: we may have missed it, and we do not read the steps. Always read the labels.</p>{% endif %}
@@ -29,17 +29,21 @@
 {% if p.warnings %}<h2>The writer warns</h2><ul class="lines">{% for t in p.warnings %}<li><span>{{ t|metric }}</span></li>{% endfor %}</ul>{% endif %}
 {% if care %}<h2>Safety</h2><ul class="lines">{% for t, why in care.items() %}<li><span>{{ t }}<br><span class="soft">{{ why|cite }}</span></span></li>{% endfor %}</ul>{% endif %}
 
-<h2 id="nutrition">Nutrition{% if not food.why %}{{ ' of the whole dish' if food.whole else ' for one person' }}{{ ', ' ~ '%g'|format(x) ~ ' times the recipe' if food.whole and x != 1 }}{% endif %}</h2>
+<h2 id="nutrition">Nutrition{% if not food.why %}{{ {'100 g': ' per 100 g', 'dish': ' of the whole dish', 'serving': ' for one person'}[food.per] }}{{ ', ' ~ '%g'|format(x) ~ ' times the recipe' if food.per == 'dish' and x != 1 }}, an estimate{% endif %}</h2>
 {% if food.why %}<p class="soft">No numbers: {{ food.why }}.</p>{% else %}
-{% set url = '?x=' ~ '%.6g'|format(x) %}{% set now = food.chosen.id if food.chosen else '' %}
+{% set same = '?x=' ~ '%.6g'|format(x) %}{% set url = same ~ ('&per=portion' if food.both and food.per == 'serving' else '') %}{% if food.both %}<div class="chips"><a class="chip{{ ' on' if food.per == '100 g' }}" data-swap href="{{ same }}"{{ ' aria-current="true"'|safe if food.per == '100 g' }}>Per 100 g</a><a class="chip{{ ' on' if food.per == 'serving' }}" data-swap href="{{ same }}&per=portion"{{ ' aria-current="true"'|safe if food.per == 'serving' }}>For one person</a></div>{% endif %}
+{% if food.doubt %}<p class="low">This looks like too much: {{ food.doubt }}.</p>{% endif %}
+{% set now = food.chosen.id if food.chosen else '' %}
 <div class="values">{% for v in food.first %}{{ value(v, url, v.id == now, tile=True) }}{% endfor %}</div>
 {% if food.chosen and not food.open %}{{ gives(food) }}{% endif %}
-{% if food.whole %}<p class="soft">The recipe does not say for how many people it is.{% if food.pieces %} One of the {{ food.pieces[0] }} {{ food.pieces[1] }}: {% for name, amount, unit in food.pieces[2] %}{{ amount|number }} {{ unit }} {{ name|lower }}{{ ', ' if not loop.last }}{% endfor %}.{% endif %}</p>{% endif %}
+{% if food.per == 'dish' or food.pieces %}<p class="soft">{{ 'The recipe does not say for how many people it is.' if food.per == 'dish' }}{% if food.pieces %} One of the {{ food.pieces[0] }} {{ food.pieces[1] }}: {% for name, amount, unit in food.pieces[2] %}{{ amount|number }} {{ unit }} {{ name|lower }}{{ ', ' if not loop.last }}{% endfor %}.{% endif %}</p>{% endif %}
 {% if food.portion %}{{ portion(food) }}{% endif %}
-<p class="soft">{{ food.says }} Tap a number to see where it comes from.</p>
+{% if food.no_100 %}<p class="soft">Not per 100 g, because {{ food.no_100 }}.</p>{% endif %}
+{% if food.left_out %}<p class="soft">≈ is about, because {{ food.left_out }}. So the real number can be higher or lower.</p>{% endif %}
+<p class="soft">{{ food.what }} {{ food.says }} Tap a number to see where it comes from.</p>
 <details class="micros"{{ ' open' if food.open }}><summary>Vitamins, minerals and more</summary>
 {% for title, some in food.more.items() if some %}<h3>{{ title }}</h3><div>{% for v in some %}{{ value(v, url, v.id == now) }}{% if v.id == now %}{{ gives(food) }}{% endif %}{% endfor %}</div>{% endfor %}
-{% if not food.whole %}<p class="soft">The bar is the share of a day.</p>{% endif %}{% if food.unknown %}<p class="soft">Not known: {{ food.unknown|join(', ')|lower }}.</p>{% endif %}</details>
+{% if food.per == 'serving' %}<p class="soft">The bar is the share of a day.</p>{% endif %}{% if food.unknown %}<p class="soft">Not known: {{ food.unknown|join(', ')|lower }}.</p>{% endif %}</details>
 {% endif %}
 </section>
 
@@ -53,7 +57,7 @@
 <div class="row"><label>I ate <input type="number" name="eaten" value="1" min="0.5" step="0.5" class="short"> of</label><label><input type="number" name="servings" value="{{ (sv * x)|round(1) if sv else '' }}" min="1" step="0.5" required class="short" placeholder="?"> portions</label><label>on <input type="date" name="day" value="{{ today }}" max="{{ today }}"></label></div>
 <div class="row"><label>Left over for another day <input type="number" name="left" value="0" min="0" step="0.5" class="short"> portions</label></div>
 {% if not sv %}<p class="soft">The recipe does not say how many people it serves. Fill in how many portions you made.</p>{% endif %}
-{% set ns = namespace(any=false) %}{% for l in lines if l.home %}{% if not ns.any %}<p>Tick what is less now. Enough becomes low, low becomes gone.</p>{% set ns.any = true %}{% endif %}<label class="row"><input type="checkbox" name="used" value="{{ l.home }}"> {{ names[l.home] }}</label>{% endfor %}
+{% set ns = namespace(any=false) %}{% for l in lines if l.home %}{% if not ns.any %}<p>Tick what is less now. Each goes one step down: enough, medium, low, gone.</p>{% set ns.any = true %}{% endif %}<label class="row"><input type="checkbox" name="used" value="{{ l.home }}"> {{ names[l.home] }}</label>{% endfor %}
 {% if lesson %}<label class="row one"><input type="checkbox" name="lesson" value="{{ lesson[1] }}" checked> Keep "{{ lesson[2].title }}" in what I learned</label>{% endif %}<div class="row gap"><button class="main">Save</button><button type="button" class="plain" data-close>Not now</button></div></form></dialog>
 <button class="float" data-open="all-lines">Ingredients</button><dialog id="all-lines" aria-label="Ingredients"><h2>Ingredients</h2><ul class="lines">{% for l in lines %}<li>{{ l.text|metric }}</li>{% endfor %}</ul><p><button class="main" data-close>Back to the steps</button></p></dialog>
 </section></div>

@@ -23,10 +23,10 @@ decilitre: about 42.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[turmeric](../ingredients/turmeric.md)**: 19 of our 34 recipes with garam masala have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
-- **[chile powder](../ingredients/chile-powder.md)**: 15 of our 34 recipes with garam masala have it, 22.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[chile powder](../ingredients/chile-powder.md)**: 15 of our 34 recipes with garam masala have it, 22.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
 - **[garlic paste](../ingredients/garlic-paste.md)**: 7 of our 34 recipes with garam masala have it, 58.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
 - **[cilantro](../ingredients/cilantro.md)**: 16 of our 34 recipes with garam masala have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 7 of our 34 recipes with garam masala have it, 54.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 7 of our 34 recipes with garam masala have it, 54.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 11 of our 34 recipes with garam masala have it, 16.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[cumin](../ingredients/cumin.md)**: 15 of our 34 recipes with garam masala have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[cardamom](../ingredients/cardamom.md)**: 8 of our 34 recipes with garam masala have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)

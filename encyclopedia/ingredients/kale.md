@@ -26,7 +26,7 @@ decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 12 recipes with kale have it, 14.0 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 12 recipes with kale have it, 3.3 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 12 recipes with kale have it, 3.4 times as often as by chance
 - **[chickpea](../ingredients/chickpea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[kielbasa](../ingredients/kielbasa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

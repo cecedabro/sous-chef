@@ -12,7 +12,7 @@ Dehydrated fruit. [Wikipedia](https://en.wikipedia.org/wiki/Dried_cranberry) · 
 
 ## Goes with
 
-- **[cornbread](../ingredients/cornbread.md)**: 3 of our 6 recipes with dried cranberry have it, 212.3 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: 3 of our 6 recipes with dried cranberry have it, 212.4 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 3 of our 6 recipes with dried cranberry have it, 14.6 times as often as by chance
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[dried apricot](../ingredients/dried-apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

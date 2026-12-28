@@ -15,7 +15,7 @@ decilitre: about 54.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[turmeric](../ingredients/turmeric.md)**: 41 of our 82 recipes with chile powder have it, 14.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 22 of our 82 recipes with chile powder have it, 13.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[cumin](../ingredients/cumin.md)**: 34 of our 82 recipes with chile powder have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[garam masala](../ingredients/garam-masala.md)**: 15 of our 82 recipes with chile powder have it, 22.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[garam masala](../ingredients/garam-masala.md)**: 15 of our 82 recipes with chile powder have it, 22.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 26 of our 82 recipes with chile powder have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
 - **[cilantro](../ingredients/cilantro.md)**: 29 of our 82 recipes with chile powder have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 47 of our 82 recipes with chile powder have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)

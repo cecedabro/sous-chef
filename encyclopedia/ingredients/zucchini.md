@@ -62,7 +62,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Zucchini), 
 ## Cuisines that use it most
 
 - [french](../cuisines/french.md): in 3 of 94 recipes
-- [italian](../cuisines/italian.md): in 3 of 163 recipes
+- [italian](../cuisines/italian.md): in 3 of 164 recipes
 
 ## Nutrition per 100 g
 

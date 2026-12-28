@@ -21,7 +21,7 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[paprika](../ingredients/paprika.md)**: 71 of our 351 recipes with parsley have it, 3.7 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 63 of our 351 recipes with parsley have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[thyme](../ingredients/thyme.md)**: 43 of our 351 recipes with parsley have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[berbere](../ingredients/berbere.md)**: 17 of our 351 recipes with parsley have it, 9.3 times as often as by chance
+- **[berbere](../ingredients/berbere.md)**: 17 of our 351 recipes with parsley have it, 9.4 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 33 of our 351 recipes with parsley have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[tomato](../ingredients/tomato.md)**: 74 of our 351 recipes with parsley have it, 2.4 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 61 of our 351 recipes with parsley have it, 2.7 times as often as by chance
@@ -61,7 +61,7 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - [egyptian](../cuisines/egyptian.md): in 11 of 26 recipes
 - [greek](../cuisines/greek.md): in 6 of 30 recipes
 - [french](../cuisines/french.md): in 16 of 94 recipes
-- [italian](../cuisines/italian.md): in 25 of 163 recipes
+- [italian](../cuisines/italian.md): in 25 of 164 recipes
 
 ## Nutrition per 100 g
 

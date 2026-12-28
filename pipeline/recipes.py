@@ -5,6 +5,8 @@ import json
 import math
 import re
 
+import yaml
+
 from engine import allergens, tools
 from engine.matching import Matcher, ingredient_lines, key
 from engine.methods import Methods
@@ -14,13 +16,24 @@ from .cards import LINKS, ROOT, SOURCES
 from .link import read
 
 INDEX = ROOT/'catalogue/recipes/index.jsonl', ROOT/'catalogue/recipes/nl/index.jsonl'      # English, Dutch
+OWN = ROOT/'catalogue/own'                                   # recipes in our own words, written by hand; the text is the only file
 AT_LEAST = 3                                                   # recipes with both. Fewer is noise
+
+
+def own_recipes():
+    """The same record as in the index, from the text itself. `card` names its source in data/sources"""
+    out = []
+    for f in sorted(OWN.glob('*.md')):
+        text = f.read_text(encoding='utf-8')
+        said = re.search(r'(?ms)^## Ingredients$(.*?)(?=^## )', text)[1]
+        out.append({**yaml.safe_load(text.split('---\n')[1]), 'file': f'own/{f.name}', 'ingredients': re.findall(r'(?m)^- (.+)$', said)})
+    return out
 
 
 def all_recipes():
     """[(id, record)]. The id is the path of the file without the folder: a/acorn-crusted-salmon"""
     out = {}
-    for r in (json.loads(line) for index in INDEX for line in index.open(encoding='utf-8')):
+    for r in [*(json.loads(line) for index in INDEX for line in index.open(encoding='utf-8')), *own_recipes()]:
         name = re.sub(r'^recipes/|\.md$', '', r['file'])
         if name in out:
             raise SystemExit(f'recipe {name} appears twice')
@@ -58,7 +71,7 @@ def add_recipes(db, alias, names, log):
     how_sure, not_understood, used, together = (collections.Counter() for _ in range(4))
     recipes = all_recipes()
     for name, r in recipes:
-        db.execute('INSERT INTO recipe VALUES (?,?,?,?,?,?,?,?,?,?)', (name, r['title'], r['file'], r.get('category'), r.get('servings'), r.get('time'), r.get('quality'), 'dutch-cookbook' if r.get('language') == 'nl' else 'wikibooks', r['source'], r.get('language', 'en')))
+        db.execute('INSERT INTO recipe VALUES (?,?,?,?,?,?,?,?,?,?)', (name, r['title'], r['file'], r.get('category'), r.get('servings'), r.get('time'), r.get('quality'), r.get('card') or ('dutch-cookbook' if r.get('language') == 'nl' else 'wikibooks'), r['source'], r.get('language', 'en')))
         db.executemany('INSERT INTO recipe_cuisine VALUES (?,?)', [(name, c) for c in dict.fromkeys(better.get(name) or r.get('cuisines', []))])
         text = (ROOT/'catalogue'/r['file']).read_text(encoding='utf-8')
         db.executemany('INSERT INTO recipe_method VALUES (?,?)', [(name, m) for m in sorted(methods.in_recipe(text, r.get('language')))])

@@ -38,7 +38,8 @@ def singular(w):
     if w.endswith(('oes', 'ches', 'shes', 'xes', 'sses')) and w not in ('quiches',): return w[:-2]
     if w.endswith('s'): return w[:-1]
     return w
-def words(s): return [singular(w) for w in re.findall(r"[a-z]+(?:'[a-z]+)?", fold(s).replace('’', "'").replace('-', ' '))]
+DOUBLE_ZERO = re.compile(r'(?<![\d.,])(?:tipo |type )?00[ -]?(?=(?:flour|bloem)\b)')          # numbers are left out below, but "00 flour" is another flour than "flour"
+def words(s): return [singular(w) for w in re.findall(r"[a-z]+(?:'[a-z]+)?", DOUBLE_ZERO.sub('tipo ', fold(s)).replace('’', "'").replace('-', ' '))]
 def key(s): return ' '.join(words(s))
 def slug(s): return re.sub(r'[^a-z0-9]+', '-', fold(s)).strip('-')
 

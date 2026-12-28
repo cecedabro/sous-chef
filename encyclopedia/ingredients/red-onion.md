@@ -47,7 +47,7 @@ piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 ## Cuisines that use it most
 
 - [mexican](../cuisines/mexican.md): in 3 of 68 recipes
-- [italian](../cuisines/italian.md): in 4 of 163 recipes
+- [italian](../cuisines/italian.md): in 4 of 164 recipes
 - [american](../cuisines/american.md): in 11 of 473 recipes
 
 ## Nutrition per 100 g

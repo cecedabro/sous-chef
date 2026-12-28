@@ -1,0 +1,22 @@
+id: pizza-napoletana
+name: "Pizza Napoletana: the official rules"
+makers: "Associazione Verace Pizza Napoletana (AVPN) and the European Union"
+url: https://www.pizzanapoletana.org/en/ricetta_pizza_napoletana
+licence: "All rights reserved (AVPN). The European text may be used again (Decision 2011/833/EU)"
+licence_url: https://www.pizzanapoletana.org/en/
+retrieved: 2026-12-28
+kind: written
+gives: "What goes into a Neapolitan pizza dough, how much, and how long it rises and bakes"
+limits: >
+  Written for pizzerias with an oven of more than 400 °C, not for a kitchen at home.
+  The two differ: AVPN lets the dough rise 12 to 24 hours, the European text of 2010 about 6 to 8.
+  A newer European regulation (2022/2313) exists; its page did not open, so we did not read it. Of the one of 2010 we read the Spanish edition.
+fetch: {by hand: "a page or report we read; when it changes, read it again before you take a new copy"}
+copy: not in git               # AVPN keeps its rights. The copies are on the Mac of the owner of this repo, in ~/sous-chef-sources/pizza-napoletana/.
+documents:              # which source name in knowledge/ and safety/ stands on which file
+  - {file: avpn-2024.pdf, proves: [avpn-2024], url: "https://www.pizzanapoletana.org/public/pdf/Disciplinare-2024-ENG.pdf"}
+  - {file: eu-97-2010-es.pdf, proves: [eu-pizza-2010], url: "https://www.boe.es/doue/2010/034/L00007-00016.pdf"}
+files: {}
+files_not_in_git:
+  avpn-2024.pdf: 677066ed23f9d43b5439ac0e19281227b3d4b788a039d72c36938bf022441048
+  eu-97-2010-es.pdf: 0f2f715d06daaa9eebd6513bbab73ffd3fd1575b1ede6e44b3a302d992007469

@@ -146,7 +146,7 @@ class Honest(unittest.TestCase):
     def test_people_are_not_guessed(self):
         page = app()[0].get('/recipe/c/crispy-salmon').text                 # E22: such a guess is too often wrong
         self.assertNotIn('our estimate', page)
-        self.assertIn('Nutrition of the whole dish', page)
+        self.assertIn('Nutrition per 100 g', page)
 
     def test_notes_of_wikidata_stay_there(self):
         for said, real in (('spice; for the species, use Q158468', None), ('part of an egg which feeds the developing embryo (for egg yolks from chickens specifically use Q14523825)', 'part of an egg which feeds the developing embryo'),

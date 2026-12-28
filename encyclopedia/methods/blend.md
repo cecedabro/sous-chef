@@ -2,7 +2,7 @@
 
 No heat.
 
-Words we look for: blend, puree, purée, liquidize, blitz. Named in 525 of 4247 recipes.
+Words we look for: blend, puree, purée, liquidize, blitz. Named in 525 of 4248 recipes.
 
 ## Ingredients that get this most
 

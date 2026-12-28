@@ -19,9 +19,9 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 - **[white wine](../ingredients/white-wine.md)**: 6 of our 10 recipes with risotto rice have it, 32.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[parmesan](../ingredients/parmesan.md)**: 5 of our 10 recipes with risotto rice have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[chicken stock](../ingredients/chicken-stock.md)**: 5 of our 10 recipes with risotto rice have it, 14.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[chicken stock](../ingredients/chicken-stock.md)**: 5 of our 10 recipes with risotto rice have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[stock](../ingredients/stock.md)**: 3 of our 10 recipes with risotto rice have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 10 recipes with risotto rice have it, 3.3 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 10 recipes with risotto rice have it, 3.4 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[veal shank](../ingredients/veal-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -35,7 +35,7 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 9 of 163 recipes
+- [italian](../cuisines/italian.md): in 9 of 164 recipes
 
 ## Nutrition per 100 g
 

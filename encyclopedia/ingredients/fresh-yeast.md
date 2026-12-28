@@ -13,7 +13,7 @@ piece: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 6 of our 7 recipes with fresh yeast have it, 4.4 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 6 of our 8 recipes with fresh yeast have it, 3.8 times as often as by chance
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[fontina](../ingredients/fontina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -53,8 +53,9 @@ Baker's yeast, fresh (raw; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11010. A nutrient that is not listed is not known.
 
-## Recipes (7)
+## Recipes (8)
 
+- [Neapolitan Pizza Dough](../../catalogue/own/neapolitan-pizza-dough.md)
 - [North Staffordshire Oatcakes](../../catalogue/recipes/n/north-staffordshire-oatcakes.md)
 - [Pikelet (Australian Mini Pancakes)](../../catalogue/recipes/p/pikelet-australian-mini-pancakes.md)
 - [Serbian Flatbread (Lepinja)](../../catalogue/recipes/s/serbian-flatbread-lepinja.md)

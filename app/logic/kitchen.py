@@ -2,7 +2,7 @@
 
 Stock is a list of events. The newest one per ingredient says what you have, so everything can be undone.
 """
-import datetime as dt, json, os, sqlite3, threading
+import datetime as dt, json, os, re, sqlite3, threading
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -10,13 +10,14 @@ from engine.tools import TOOLS
 
 PRIVATE = Path(os.environ.get('SOUS_CHEF_PRIVATE') or Path(__file__).resolve().parent.parent.parent/'private')
 DB = PRIVATE/'kitchen.db'
-LEVELS = ('have', 'low', 'gone')
+LEVELS = ('have', 'medium', 'low', 'gone')       # from full to nothing. Cooking with it takes one step
 PLACES = ('fridge', 'cupboard', 'freezer')
 DIETS = ('no meat', 'vegetarian', 'vegan')      # no meat: fish is fine
 PER_SERVING = {'energy-kcal': 5000, 'protein': 500, 'carbohydrate': 500, 'fat': 500, 'fibre': 200}      # what you can set a standard for, and the highest number that makes sense: kcal, and grams
+PER_100 = {'energy-kcal': 900, 'protein': 100, 'carbohydrate': 100, 'fat': 100, 'fibre': 100}                 # the same for 100 g. Pure fat has 900 kcal
 SCHEMA = '''
 CREATE TABLE IF NOT EXISTS event (id INTEGER PRIMARY KEY, at TEXT NOT NULL, batch INTEGER NOT NULL, ingredient TEXT NOT NULL,
-  level TEXT NOT NULL CHECK (level IN ('have','low','gone')), place TEXT NOT NULL CHECK (place IN ('fridge','cupboard','freezer')),
+  level TEXT NOT NULL CHECK (level IN ('have','medium','low','gone')), place TEXT NOT NULL CHECK (place IN ('fridge','cupboard','freezer')),
   date TEXT, date_kind TEXT CHECK (date_kind IN ('use_by','best_before')), undone INTEGER NOT NULL DEFAULT 0);
 CREATE TABLE IF NOT EXISTS meal (id INTEGER PRIMARY KEY, day TEXT NOT NULL, recipe TEXT NOT NULL, title TEXT NOT NULL, eaten REAL NOT NULL, servings REAL, rating INTEGER, note TEXT, batch INTEGER, leftovers INTEGER NOT NULL DEFAULT 0);
 CREATE TABLE IF NOT EXISTS meal_item (meal INTEGER NOT NULL REFERENCES meal(id) ON DELETE CASCADE, ingredient TEXT NOT NULL, grams REAL, state TEXT);
@@ -76,6 +77,31 @@ class Kitchen:
             for _, name, kind, needed, default, _ in fresh.execute(f'PRAGMA table_info({table})').fetchall():
                 if name not in have: self.db.db.execute(f"ALTER TABLE {table} ADD COLUMN {name} {kind}{' NOT NULL' if needed else ''}{f' DEFAULT {default}' if default is not None else ''}")
         self.db.db.commit(); fresh.close()
+        self._renew_levels()
+
+    def _renew_levels(self):
+        """Until 0.12.0 the table event did not take the level "medium", and SQLite cannot change such a rule in a table. So it is written again: all in one transaction, and the old one goes only after every row is compared. When anything is wrong nothing has changed."""
+        db, rule = self.db.db, re.compile(r"level\s+IN\s*\([^)]*\)")
+        said = lambda: db.execute("SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'event'").fetchone()[0]
+        fine = lambda sql: "'medium'" in sql or "'low'" not in sql                 # it takes the word already, or it has no such rule
+        if fine(said()): return
+        db.execute('BEGIN IMMEDIATE')                                           # nobody else can write now
+        try:
+            old = said()
+            if not fine(old):                                                   # else another one did it while we waited
+                new, times = rule.subn("level IN ('have','medium','low','gone')", old)
+                new, named = re.subn(r'^CREATE TABLE\s+"?event"?', 'CREATE TABLE event_new', new)
+                if times != 1 or named != 1: raise RuntimeError('the table event is not as we know it, so nothing is changed')
+                db.execute(new)                                                 # with every column that the old one has, also one that we do not know
+                db.execute('INSERT INTO event_new SELECT * FROM event')
+                rows = lambda table: db.execute(f'SELECT * FROM {table} ORDER BY id').fetchall()
+                if rows('event') != rows('event_new'): raise RuntimeError('the copy of the table event is not the same, so nothing is changed')
+                db.execute('DROP TABLE event')
+                db.execute('ALTER TABLE event_new RENAME TO event')
+            db.commit()
+        except BaseException:
+            db.rollback()
+            raise
 
     def today(self): return dt.date.today()
     def now(self): return dt.datetime.now().replace(microsecond=0)
@@ -138,7 +164,7 @@ class Kitchen:
         if not leftovers: self.finish(recipe, batch)
         for i in dict.fromkeys(used):
             x = stock.get(i)
-            if x: self.put(i, 'low' if x.level == 'have' else 'gone', x.place, x.date, x.date_kind, batch)
+            if x: self.put(i, LEVELS[LEVELS.index(x.level) + 1], x.place, x.date, x.date_kind, batch)
         return batch, meal
     def rate(self, meal, rating):
         with self.db: self.db.execute('UPDATE meal SET rating = ? WHERE id = ?', (max(1, min(5, rating)), meal))
@@ -262,12 +288,17 @@ class Kitchen:
     def per_serving(self):
         """{nutrient: (at least or None, at most or None)}: your own standard for one serving. Not in it = any"""
         return {n: tuple(x) for n, x in self.get('per_serving', {}).items() if n in PER_SERVING}
-    def set_per_serving(self, some):
+    def per_100(self):
+        """The same, for 100 g of a dish"""
+        return {n: tuple(x) for n, x in self.get('per_100', {}).items() if n in PER_100}
+    def set_per_100(self, some): self._set_standard('per_100', PER_100, some)
+    def set_per_serving(self, some): self._set_standard('per_serving', PER_SERVING, some)
+    def _set_standard(self, key, known, some):
         """{nutrient: (at least, at most)}. Changes only these; (None, None) takes one off."""
         for n, (least, most) in some.items():
-            if n not in PER_SERVING: raise ValueError(f'no standard for {n}')
-            if not all(x is None or 0 <= x <= PER_SERVING[n] for x in (least, most)) or None not in (least, most) and least > most: raise ValueError(f'{n}: from {least} to {most} cannot be right')
-        self.set('per_serving', {n: x for n, x in {**self.get('per_serving', {}), **some}.items() if tuple(x) != (None, None)})
+            if n not in known: raise ValueError(f'no standard for {n}')
+            if not all(x is None or 0 <= x <= known[n] for x in (least, most)) or None not in (least, most) and least > most: raise ValueError(f'{n}: from {least} to {most} cannot be right')
+        self.set(key, {n: x for n, x in {**self.get(key, {}), **some}.items() if tuple(x) != (None, None)})
     def about(self):
         """{sex: 'women' or 'men', age, after_menopause}, only what you told. {} = nothing told: then the goals are the highest for an adult"""
         said = self.get('about', {})

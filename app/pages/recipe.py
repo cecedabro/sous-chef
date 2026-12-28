@@ -32,7 +32,7 @@ def add(app, c):
             return 'free', None, None
         mine = finder.at_home(line.options, home)
         if mine:
-            return stock[mine].level, mine, None
+            return 'low' if stock[mine].level == 'low' else 'have', mine, None                # medium is at home
         maybe = finder.maybe(line.options, stock)
         return ('maybe', None, maybe) if maybe else ('missing', None, None)
 
@@ -68,32 +68,36 @@ def add(app, c):
                 handy.append(name) if n.need == 'optional' else some.setdefault((all_ is TOOLS, n.one_of), []).append(name) if n.need == 'one of' else must.append([name])
         return must + list(some.values()), handy
 
-    def nutrition(r, x, chosen):
-        """What the page shows of the numbers. The engine counts; a whole dish grows with x, one serving stays one serving"""
-        counted, you = k.recipe_servings[r], kitchen.about()
+    def nutrition(r, x, chosen, portion=False):
+        """What the page shows of the numbers. The engine counts. 100 g when we know what the dish weighs, else one serving or the whole dish.
+        portion: you asked for one serving. A share of a day stands only with a serving: 100 g is nobody's day"""
+        counted, you, hundred = k.recipe_servings[r], kitchen.about(), c.filters.per_100(r, kitchen.about())
         if not counted.per:
             return dict(why=counted.why)
-        whole = counted.per == 'dish'
+        both = hundred.known and counted.per == 'serving'
+        per = '100 g' if hundred.known and not (portion and both) else counted.per
+        whole = per == 'dish'                                                  # only this one grows with x
         times_ = x if whole else 1
-        parts = c.filters.whole_dish(r) if whole else c.filters.serving(r, you).parts
-        day = {} if whole else {s.id: s for s in goals.shares(counted, k.nutrients, you)}
-        value = lambda n: dict(id=n, name=parts[n].name, amount=parts[n].amount * times_, unit=parts[n].unit, complete=parts[n].complete, share=day.get(n))
+        one = c.filters.serving(r, you) if per == 'serving' else None
+        parts = hundred.parts if per == '100 g' else c.filters.whole_dish(r) if whole else one.parts
+        day = {s.id: s for s in goals.shares(counted, k.nutrients, you)} if one else {}
+        value = lambda n: dict(id=n, name=parts[n].name, amount=parts[n].amount * times_, unit=parts[n].unit, complete=parts[n].complete, about=per == '100 g', share=day.get(n))
         known = {n for n in parts if parts[n].amount is not None}
-        out = dict(whole=whole, first=[value(n) for n in FIRST if n in known], more={title: [value(n) for n in some if n in known] for title, some in MORE.items()},
+        out = dict(per=per, both=both, doubt=one.doubt if one else '', what=hundred.says if per == '100 g' else '', left_out='; '.join(hundred.because) if per == '100 g' else '', no_100=hundred.because[0] if not hundred.known else '', first=[value(n) for n in FIRST if n in known], more={title: [value(n) for n in some if n in known] for title, some in MORE.items()},
                    unknown=[k.nutrients[n][0] for some in MORE.values() for n in some if n not in known], open=any(chosen in some for some in MORE.values()),
-                   pieces=(counted.pieces, counted.piece, [(value(n)['name'], parts[n].amount / counted.pieces, parts[n].unit) for n in FIRST[:2] if n in known]) if whole and counted.pieces else None)
-        portion = c.filters.normal_portion(r)                                  # stays the same when you make more
-        if portion:
-            out |= dict(portion=portion, portion_first=[(portion.parts[n].name, portion.parts[n].amount, portion.parts[n].unit, portion.parts[n].complete) for n in FIRST if n in portion.parts and portion.parts[n].amount is not None])
-        found = c.filters.breakdown(r, chosen) if chosen in known else None
+                   pieces=(counted.pieces, counted.piece, [(k.nutrients[n][0], counted.whole[n][0] / counted.pieces, k.nutrients[n][2]) for n in FIRST[:2] if counted.whole[n][0] is not None]) if counted.per == 'dish' and counted.pieces else None)
+        bowl = c.filters.normal_portion(r)                                     # stays the same when you make more
+        if bowl:
+            out |= dict(portion=bowl, portion_first=[(bowl.parts[n].name, bowl.parts[n].amount, bowl.parts[n].unit, bowl.parts[n].complete) for n in FIRST if n in bowl.parts and bowl.parts[n].amount is not None])
+        found = c.filters.breakdown(r, chosen, per if per == '100 g' else '') if chosen in known else None
         if found:
             out |= dict(chosen=value(chosen), without=found.without, hardly=list(dict.fromkeys(g.name for g in found.gives if g.share < 1)),
                         gives=[dataclasses.replace(g, amount=g.amount * times_, grams=g.grams * times_) for g in found.gives if g.share >= 1])
         return out | dict(says=Breakdown.says)
 
     @app.get('/recipe/{r:path}')
-    def recipe(request: Request, r: str, x: float = 0, value: str = ''):
-        """x: how many times the recipe. Not said: as you were cooking it, or for as many people as you cook for. value: the number that you tapped"""
+    def recipe(request: Request, r: str, x: float = 0, value: str = '', per: str = ''):
+        """x: how many times the recipe. Not said: as you were cooking it, or for as many people as you cook for. value: the number that you tapped. per=portion: the numbers of one serving, not of 100 g"""
         if r not in finder.info:
             raise HTTPException(404)
         page, stock, busy = finder.page(r), kitchen.stock(), kitchen.progress(r)
@@ -106,7 +110,7 @@ def add(app, c):
         care = safety_of([l for l, _ in page['lines']], kitchen.get('vulnerable', False), page['steps'], page['language'])
         return c.show(request, 'recipe', p=page, steps=steps, lesson=lesson, lines=recipe_lines(page['lines'], stock, x, r), times=times,
                       care=care, bad=finder.allergens(r, c.mine), mine=c.mine, fits=[d for d in ('vegan', 'vegetarian') if finder.fits(r, d)][:1],
-                      food=nutrition(r, x, value), sv=serves, x=x, needs=needs(r), busy=busy, kept=r in {s['recipe'] for s in kitchen.saved()},
+                      food=nutrition(r, x, value, per == 'portion'), sv=serves, x=x, needs=needs(r), busy=busy, kept=r in {s['recipe'] for s in kitchen.saved()},
                       planned=r in {p['recipe'] for p in kitchen.plan()}, today=kitchen.today().isoformat(), cuisines=c.cuisines_of.get(r, []),
                       exact=next((n for n, e in c.exact.items() if e.source == r), None))
 

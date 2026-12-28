@@ -22,7 +22,8 @@ BONELESS = re.compile(r'(?i)boneless|filet|fillet|ontbeend|zonder (?:been|bot)|m
 IN_SHELL = re.compile(r'(?i)\b(?:scrubbed|de-?bearded|beards?|live|alive|(?:met|in)(?: de| hun)? schelp\w*|in (?:the |their )?shells?)\b|^\W*[\d.,/½¼¾ ]+(?:kg|kilo\w*|lbs?|pounds?|pond)\b')     # shellfish by the kilo or pound is bought alive
 NO_SHELL = re.compile(r'(?i)\b(?:cooked|gekookte?|shucked|shelled|canned|tinned|frozen|smoked|gerookte?|zonder schelp\w*|blik\w*|meat|vlees)\b')
 HOT_OIL = re.compile(r'(?i)\bheat (?:the |some )?(?:\w+ )?oil\b|\boil .{0,30}(?:skillet|frying pan|deep)')
-MOST_KCAL = 2500                                        # in one serving. More: we read an amount wrongly
+HALF_A_DAY = load('daily-intake.yaml')['amounts']['energy-kcal'][0] / 2               # kcal in one serving. More: doubtful
+HEAVY_PLATE = 1000                                      # grams in one serving. More: doubtful
 MOST_SALT = 10                                          # grams in one serving. More: it is the brine, or an amount we read wrongly
 MATTERS = 25                                            # grams in one serving. A food of less may miss a number without being named
 SMALL = re.compile(r'(?i)\b(?:tsp|teaspoons?|tbsp|tablespoons?|theelepels?|tl|eetlepels?|el|drops?|druppels?|squeeze|splash|drizzle|scheutje|leaf|leaves|blaadjes?)\b')
@@ -40,6 +41,12 @@ MOST_IN_A_DISH = 20_000                                 # kcal in a whole dish. 
 LIQUID = {'drink and liquid', 'stock and soup'}
 DRY = {'pasta', 'rice', 'oats', 'whole grain', 'lentil', 'dried pulse'}         # kinds in knowledge/cooking.yaml that take up water
 BIG_PART = .25                                          # a line that we are not sure of stops the numbers when it is so much of the weight of the dish
+MAY_MISS = .2                                           # so much of the weight of a dish may be without a weight or numbers, or there are no numbers per 100 g
+PACK = 500                                              # grams that a can, bag or bottle without a size can be
+IN_A_PACK = re.compile(r'(?i)\b(?:cans?|tins?|packs?|packages?|packets?|bags?|jars?|box(?:es)?|bottles?|blik\w*|pak\w*|pot(?:je)?|zak\w*|fles\w*)\b')
+AS_NEEDED = re.compile(r'(?i)\b(?:as needed|naar behoefte)\b')
+NOT_EATEN = re.compile(r'(?i)\b(?:brine|pekel)\b|\b(?:discard|throw (?:away|out)|gooi)\b[^.;]{0,60}\b(?:marinade|solids|pulp)\b|\b(?:remove|take|lift|drain|haal|neem)\b[^.;]{0,50}\bmarinade\b')
+KEPT = re.compile(r'(?i)\breserv\w+|\bsave the\b|\bbewaar|\bdiscard the brine from the (?:can|jar)')     # "and keep the marinade for the sauce"
 TOO_LITTLE = 50                                         # kcal. Less, and a food is missing: then what is missing is the dish
 SALTY = {'salt', 'sodium'}                              # "salt to taste" does count for these
 
@@ -54,6 +61,14 @@ class Line:
 
 
 @dataclass(frozen=True)
+class Weighed:
+    """How heavy a whole dish is, about: everything that goes in, and the water that rice or pasta takes up. Before water evaporates, because no recipe says how much: cooked, 100 g holds a little more than we say"""
+    grams: float | None                                 # None: we do not know, and why says so
+    unweighed: float = 0                                # what can be missing at most, in grams: lines without a weight, or without numbers
+    why: str = ''
+
+
+@dataclass(frozen=True)
 class Counted:
     """One recipe, counted. why: the sentence that says why there are no numbers; '' = there are"""
     servings: int | None
@@ -65,6 +80,30 @@ class Counted:
 
     pieces: int | None = None                           # "makes 12 muffins": then whole / 12 is one muffin
     piece: str = ''                                     # what one is called, as the recipe says it: 'muffins'
+    weighed: Weighed = Weighed(None)                    # the whole dish
+
+    def in_100(self, nutrient):
+        """100 g of the dish -> (amount or None, the foods of which its number is missing, the least it can be). None: no numbers per 100 g, weighed.why or why says why
+
+        With a food missing the real amount can be more, but also less: what is missing has a weight too. The least counts it as if it had none of this."""
+        if not self.per or not self.weighed.grams:
+            return None
+        amount, missing = (self.amounts or self.whole)[nutrient]
+        if amount is None:
+            return None, missing, None
+        whole = amount * (self.servings if self.amounts else 1) * 100
+        return whole / self.weighed.grams, missing, whole / (self.weighed.grams + self.weighed.unweighed)
+
+    @property
+    def doubt(self):
+        """Why one serving of this recipe is not a normal plate. '' = nothing strange, or no serving"""
+        kcal = self.amounts.get('energy-kcal', (None,))[0] or 0
+        grams = (self.weighed.grams or 0) / (self.servings or 1) if self.amounts else 0
+        if kcal > HALF_A_DAY:
+            return f'one serving would be {kcal:,.0f} kcal, more than half of what an adult needs in a day. The recipe may be for more people than it says'
+        if grams > HEAVY_PLATE:
+            return f'one serving would weigh {grams / 1000:.1f} kg. The recipe may be for more people than it says'
+        return ''
 
     @property
     def per(self):
@@ -175,29 +214,54 @@ def after_cooking(k, line, in_liquid):
     return known or 1
 
 
-def dish_weight(k, lines):
-    """How heavy the whole dish is, about: everything that goes in, and the water that rice or pasta takes up. -> grams, or None when something that matters has no weight.
-
-    Before cooking: how much water evaporates we do not know. Then a portion holds a little more than we say.
-    """
-    wet = [l for l, w in lines if l.sure and k.group[l.options[0]] in LIQUID]
-    total = 0
+def dish_weight(k, lines, frying=(), steps=()):
+    """lines, frying: from weigh. steps: [(heading, step)] -> Weighed. Oil to fry in is not in it, and neither is what stands beside the dish"""
+    wet = [l for l, w in lines if l.sure and l.options and k.group[l.options[0]] in LIQUID]
+    unknown = lambda why: Weighed(None, 0, why)
+    if left := next((s for _, s in steps for s in re.split(r'(?<=[.;])\s', s) if NOT_EATEN.search(s) and not KEPT.search(s)), None):
+        return unknown(f'a part of what goes in is not eaten, and we do not know how much: "{left.strip()[:90]}"')
+    total = missing = 0
     for l, w in lines:
-        if not l.sure or not l.options:
-            if re.search(r'[a-z]', l.text, re.I) and not beside(l):
-                return None
+        if l.text in frying or not re.search(r'[a-z]', l.text, re.I):
             continue
-        if not w:
-            if l in wet and not SMALL.search(l.text) or matters(k, l) and not beside(l) and not SMALL.search(l.text):
-                return None                             # soup without its water would be far too strong
+        most = at_most(k, l, w)
+        if most is None:
+            return unknown(f'we do not know how much this is: "{l.text.strip()[:90]}"')
+        missing += most
+        if not (l.sure and l.options and w):
             continue
         if l.cooked and l.cooked.away and any('water' in k.family(x.options[0]) for x in wet):
-            return None                                 # is that the water that is thrown away?
+            return unknown(f'we do not know if the water is thrown away after cooking the {k.names[l.options[0]]}')
         becomes = after_cooking(k, l, bool(wet))
         if not becomes:
-            return None
+            return unknown(f'we do not know how much water the {k.names[l.options[0]]} takes up')
         total += on_the_plate(k, l, w) * becomes
-    return total or None
+    if missing > MAY_MISS * total:
+        return unknown('too much of it has no weight that we know')
+    return Weighed(total, missing) if total else unknown('nothing in it has a weight that we know')
+
+
+def at_most(k, line, weight):
+    """The most grams that this line can add to what we counted. 0 = it is counted, or too little to matter. None = it can be anything"""
+    if counts(k, line, weight) or line.sure and line.options and weight and 'water' in k.family(line.options[0]):
+        return 0
+    if weight:                                          # it has a weight, but no numbers
+        return weight.grams
+    liquid = any(k.group[o] in LIQUID or 'water' in k.family(o) for o in line.options)
+    if beside(line) and not (liquid and AS_NEEDED.search(line.text)) or line.options and not matters(k, line) and not liquid:
+        return 0
+    text = amounts.tidy(line.text)
+    said = amounts.said_weight(text)
+    if said:
+        return None if said is amounts.UNSURE else said.grams
+    first = re.match(r'\W*' + amounts.NUMBER + amounts.RANGE + r'\s*([a-zA-Z]+)?', text)
+    if first:
+        n, unit = amounts.number(first), (first[9] or '').lower()
+        size = amounts.VOLUME.get(unit) or amounts.VOLUME.get(unit.rstrip('s'))
+        return n * size * 100 if size else n * (PACK if IN_A_PACK.search(text) else ORDINARY)
+    if SMALL.search(line.text) or line.options and all(k.group[o] == 'oil and fat' for o in line.options):
+        return MATTERS                                  # "olive oil": a spoon or two
+    return None if not line.options or liquid or IN_A_PACK.search(text) else ORDINARY
 
 
 def doubtful_weight(line):
@@ -240,10 +304,8 @@ def count(k, says, lines):
                              *([f'we do not understand {"this line, and it weighs" if len(unread) == 1 else "these lines, and they weigh"} too much to leave out: {", ".join(unread[:3])}{f" and {len(unread) - 3} more" if len(unread) > 3 else ""}'] if unread else [])])
     elif good * 2 < len(real) or not good:
         why = f'only {good} of its {len(real)} foods that matter have a weight that we know'
-    elif not people and 'energy-kcal' in food and food['energy-kcal'][1] > MOST_IN_A_DISH:
+    elif 'energy-kcal' in food and food['energy-kcal'][1] > MOST_IN_A_DISH:
         why = f'by these amounts the dish has more than {MOST_IN_A_DISH:,} kcal, so we read something wrongly'
-    elif people and 'energy-kcal' in food and food['energy-kcal'][1] / people > MOST_KCAL:
-        why = f'by these amounts one serving has more than {MOST_KCAL:,} kcal, so we read something wrongly'
     else:
         why = ''
     foods = [(k.names[l.options[0]], amounts.profile(k, l.options[0], amounts.state_of(l.text))) for l, w in lines if not why and counts(k, l, w) and on_the_plate(k, l, w) / (people or USUAL) >= MATTERS]

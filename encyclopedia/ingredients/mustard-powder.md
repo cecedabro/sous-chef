@@ -22,7 +22,7 @@ decilitre: about 42.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[celery seed](../ingredients/celery-seed.md)**: 3 of our 31 recipes with mustard powder have it, 37.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 4 of our 31 recipes with mustard powder have it, 34.2 times as often as by chance
+- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 4 of our 31 recipes with mustard powder have it, 34.3 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 7 of our 31 recipes with mustard powder have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 6 of our 31 recipes with mustard powder have it, 9.1 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 31 recipes with mustard powder have it, 4.4 times as often as by chance

@@ -88,8 +88,8 @@
 {% endmacro %}
 
 {% macro amount(level, word=True) %}
-{# How much there is: three green blocks is enough, one yellow block is low. Never by the colour alone #}
-<span class="amount {{ level }}"><i></i><i></i><i></i>{% if word and level != 'have' %}<span>{{ level }}</span>{% endif %}</span>
+{# How much there is: the three bars of the sign in the filter, 3, 2, 1 or 0 of them filled. Never by the colour alone. word=False: next to a word that says it already #}
+<span class="amount {{ level }}"{% if not word %} aria-hidden="true"{% elif level in ('have', 'medium') %} role="img" aria-label="{{ {'have': 'enough', 'medium': 'medium'}[level] }}"{% endif %}><svg viewBox="3 3 18 18" aria-hidden="true"><path d="M4 20v-5h4v5z"/><path d="M10 20V10h4v10z"/><path d="M16 20V4h4v16z"/></svg>{% if word and level in ('low', 'gone') %}<span>{{ level }}</span>{% endif %}</span>
 {% endmacro %}
 
 {% macro tick(name, value, text, on, more='', kind='checkbox', id='', off=False) %}
@@ -110,7 +110,7 @@
 {% macro food(x) %}
 {# One thing in the kitchen with its four facts. On the picture: days left and the amount. Below the name: when it came, and when you last cooked with it. Opens the dialog d-<ingredient> #}
 {% set i, low = x.item.ingredient, x.item.level == 'low' %}
-<button class="food" data-key="{{ i }}" data-open="d-{{ i }}" aria-label="{{ names[i] }}{% if x.days is not none %}, {{ 'date passed' if x.days < 0 else 'until today' if x.days == 0 else x.days|span ~ ' left' }}{% endif %}, {{ 'running low' if low else 'enough' }}{% if x.added is not none %}, added {{ x.added|ago }}, {{ 'last cooked with ' ~ x.used|ago if x.used is not none else 'not cooked with yet' }}{% endif %}">
+<button class="food" data-key="{{ i }}" data-open="d-{{ i }}" aria-label="{{ names[i] }}{% if x.days is not none %}, {{ 'date passed' if x.days < 0 else 'until today' if x.days == 0 else x.days|span ~ ' left' }}{% endif %}, {{ {'low': 'running low', 'medium': 'medium left'}.get(x.item.level, 'enough') }}{% if x.added is not none %}, added {{ x.added|ago }}, {{ 'last cooked with ' ~ x.used|ago if x.used is not none else 'not cooked with yet' }}{% endif %}">
 <span class="face">{{ pic(i) }}<span class="marks">{% if x.days is not none %}<span class="mark is-days{{ ' now' if x.days <= 2 else ' soon' if x.days <= 5 }}">{{ 'passed' if x.days < 0 else 'today' if x.days == 0 else x.days|span }}</span>{% endif %}<span class="mark is-amount">{{ amount(x.item.level) }}</span></span></span>
 <b>{{ names[i] }}</b>{% if x.added is not none %}<span class="dates"><span class="is-added">{{ icon('added') }}{{ x.added|ago }}</span><span class="is-used">{{ icon('used') }}{{ x.used|ago if x.used is not none else 'not yet' }}</span></span>{% endif %}</button>
 {% endmacro %}
@@ -129,19 +129,19 @@
 
 {% macro value(v, url, open=False, tile=False) %}
 {# One number of a dish. A tap shows which ingredient gives how much; another tap closes that #}
-<a class="value{{ ' as-tile' if tile }}" data-key="{{ v.id }}" data-swap href="{{ url }}{{ '&value=' ~ v.id if not open }}"{{ ' aria-current="true"' if open }}><span>{{ 'Carbs' if tile and v.id == 'carbohydrate' else v.name }}</span><b>{{ '≥ ' if not v.complete }}{{ v.amount|number }} {{ v.unit }}</b>{% if v.share and not tile %}{{ level(v.share.percent_day, 'over' if v.share.limit and v.share.percent_day > 100 else 'limit' if v.share.limit else '', 'of a day') }}<small>{{ v.share.percent_day }}%</small>{% endif %}</a>
+<a class="value{{ ' as-tile' if tile }}" data-key="{{ v.id }}" data-swap href="{{ url }}{{ '&value=' ~ v.id if not open }}"{{ ' aria-current="true"' if open }}><span>{{ 'Carbs' if tile and v.id == 'carbohydrate' else v.name }}</span><b>{{ ('≈ ' if v.about else '≥ ') if not v.complete }}{{ v.amount|number }} {{ v.unit }}</b>{% if v.share and not tile %}{{ level(v.share.percent_day, 'over' if v.share.limit and v.share.percent_day > 100 else 'limit' if v.share.limit else '', 'of a day') }}<small>{{ v.share.percent_day }}%</small>{% endif %}</a>
 {% endmacro %}
 
 {% macro portion(food) %}
 {# One normal portion of a dish that does not say for how many people it is #}
-<div class="portion"><p><b>For {{ food.portion.words }}, {{ food.portion.grams }} g:</b> {% for name, amount, unit, complete in food.portion_first %}<span class="n">{{ '≥ ' if not complete }}{{ amount|number }} {{ unit }}</span>{{ ' ' ~ name|lower if unit != 'kcal' }}{{ ', ' if not loop.last }}{% endfor %}</p><p class="soft">{{ food.portion.says }} {{ out(food.portion.url, 'The table') }}</p></div>
+<div class="portion"><p><b>For {{ food.portion.words }}, {{ food.portion.grams }} g:</b> {% for name, amount, unit, complete in food.portion_first %}<span class="n">{{ '≈ ' if not complete }}{{ amount|number }} {{ unit }}</span>{{ ' ' ~ name|lower if unit != 'kcal' }}{{ ', ' if not loop.last }}{% endfor %}</p><p class="soft">{{ food.portion.says }} {{ out(food.portion.url, 'The table') }}</p></div>
 {% endmacro %}
 
 {% macro gives(food) %}
 {# Where one number comes from: each ingredient with its part, and behind a tap how we know it #}
 {% set v = food.chosen %}
-<section class="gives" id="gives" data-key="gives-{{ v.id }}"><p><b>{{ v.name }}, {{ 'in the whole dish' if food.whole else 'for one person' }}</b>{% if v.share %} <span class="soft">{{ 'at least ' if not v.complete }}{{ v.share.percent_day }}% of a day and {{ v.share.percent_week }}% of a week{{ '. Less is better' if v.share.limit }}. A day is {{ v.share.day|number }} {{ v.unit }}: {{ out(v.share.url, v.share.because) }}</span>{% endif %}</p>
-{% if food.without %}<p class="low">At least, because this is not in it: {{ food.without|join(', ') }}.</p>{% endif %}
+<section class="gives" id="gives" data-key="gives-{{ v.id }}"><p><b>{{ v.name }}, {{ {'100 g': 'in 100 g', 'dish': 'in the whole dish', 'serving': 'for one person'}[food.per] }}</b>{% if v.share %} <span class="soft">{{ 'at least ' if not v.complete }}{{ v.share.percent_day }}% of a day and {{ v.share.percent_week }}% of a week{{ '. Less is better' if v.share.limit }}. A day is {{ v.share.day|number }} {{ v.unit }}: {{ out(v.share.url, v.share.because) }}</span>{% endif %}</p>
+{% if food.without %}<p class="low">{% if food.per == '100 g' %}Without {{ food.without|join(', ') }}: we do not know that part, so the real number can be higher or lower.{% else %}At least, because this is not in it: {{ food.without|join(', ') }}.{% endif %}</p>{% endif %}
 <ul>{% for g in food.gives %}<li><a href="/learn/ingredients/{{ g.ingredient }}">{{ pic(g.ingredient) }}<b class="first">{{ g.name }}</b></a><span class="n">{{ g.amount|number }} {{ v.unit }}</span>{{ level(g.share, of='of the ' ~ v.name) }}
 <details><summary><span>{{ g.grams|number }} g, {{ g.cooked or 'cooking not known' }}{% if g.change %}, {{ '+' if g.change > 0 else '−' }}{{ g.change|abs }}%{% endif %}</span></summary><p>The recipe: "{{ g.line|metric }}".</p><p>The table: {{ out(g.url, g.food) if g.url else g.food }}{{ ', ' ~ g.state|replace('-', ' ') if g.state|replace('-', ' ') not in g.food|lower }}. {{ k.cards[g.source].name if g.source in k.cards else g.source }}.{{ ' This is a food that comes close, not the same one.' if g.close }}</p><p>Cooking: {{ g.why }}.{% if g.factor %} {{ k.cards[g.factor].name if g.factor in k.cards else g.factor }}, "{{ g.factor_row }}".{% endif %}</p></details></li>{% else %}{% if not food.hardly %}<li>We could not find which ingredient gives it.</li>{% endif %}{% endfor %}</ul>{% if food.hardly %}<p class="soft">Almost nothing from: {{ food.hardly|join(', ') }}.</p>{% endif %}</section>
 {% endmacro %}

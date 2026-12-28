@@ -20,7 +20,7 @@ Condiment. [Wikipedia](https://en.wikipedia.org/wiki/Oyster_sauce) · [Nederland
 ## Goes with
 
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 4 of our 10 recipes with oyster sauce have it, 113.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 10 recipes with oyster sauce have it, 74.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 10 recipes with oyster sauce have it, 75.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[spring onion](../ingredients/spring-onion.md)**: 5 of our 10 recipes with oyster sauce have it, 14.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 10 recipes with oyster sauce have it, 12.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[pickle](../ingredients/pickle.md)**: 3 of our 10 recipes with oyster sauce have it, 51.0 times as often as by chance

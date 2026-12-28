@@ -32,7 +32,7 @@ Chocolate with high cocoa percentages. [Wikipedia](https://en.wikipedia.org/wiki
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 22 recipes with dark chocolate have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: 5 of our 22 recipes with dark chocolate have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[flour](../ingredients/flour.md)**: 11 of our 22 recipes with dark chocolate have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[egg](../ingredients/egg.md)**: 13 of our 22 recipes with dark chocolate have it, 3.0 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 13 of our 22 recipes with dark chocolate have it, 3.1 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 22 recipes with dark chocolate have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[baking soda](../ingredients/baking-soda.md)**: 5 of our 22 recipes with dark chocolate have it, 7.4 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 22 recipes with dark chocolate have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)

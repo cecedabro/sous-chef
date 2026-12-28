@@ -28,7 +28,7 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: 10 of our 95 recipes with cheese have it, 4.7 times as often as by chance
 - **[caraway](../ingredients/caraway.md)**: 5 of our 95 recipes with cheese have it, 9.7 times as often as by chance
 - **[guacamole](../ingredients/guacamole.md)**: 3 of our 95 recipes with cheese have it, 22.4 times as often as by chance
-- **[mixed herbs](../ingredients/mixed-herbs.md)**: 6 of our 95 recipes with cheese have it, 7.2 times as often as by chance
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 6 of our 95 recipes with cheese have it, 7.3 times as often as by chance
 - **[pasta](../ingredients/pasta.md)**: 6 of our 95 recipes with cheese have it, 6.9 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 20 of our 95 recipes with cheese have it, 2.4 times as often as by chance
 - **[brown bean](../ingredients/brown-bean.md)**: 3 of our 95 recipes with cheese have it, 13.4 times as often as by chance

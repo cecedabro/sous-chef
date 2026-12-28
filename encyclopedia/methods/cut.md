@@ -2,7 +2,7 @@
 
 No heat.
 
-Words we look for: cut, chop, slice, dice, mince, halve, quarter, julienne, shred, trim, carve. Named in 1931 of 4247 recipes.
+Words we look for: cut, chop, slice, dice, mince, halve, quarter, julienne, shred, trim, carve. Named in 1931 of 4248 recipes.
 
 ## Ingredients that get this most
 

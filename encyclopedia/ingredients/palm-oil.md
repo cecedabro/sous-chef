@@ -28,7 +28,7 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[habanero](../ingredients/habanero.md)**: 9 of our 72 recipes with palm oil have it, 17.1 times as often as by chance
 - **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 72 recipes with palm oil have it, 59.0 times as often as by chance
 - **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 72 recipes with palm oil have it, 59.0 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 12 of our 72 recipes with palm oil have it, 7.1 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 12 of our 72 recipes with palm oil have it, 7.2 times as often as by chance
 
 ## Cuisines that use it most
 
