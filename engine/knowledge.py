@@ -381,7 +381,12 @@ class Knowledge:
     def identity(self, ingredient):
         r = self.db.execute('SELECT wikidata, label, description, latin, article_en, article_nl, dutch_name FROM identity WHERE ingredient_id = ?', (ingredient,)).fetchone()
         return Identity(*r) if r else None
-    def diet(self, ingredient): return dict(self.db.execute('SELECT diet, answer FROM diet WHERE ingredient_id = ?', (ingredient,)))
+    @cached_property
+    def _diets(self):
+        out = collections.defaultdict(dict)
+        for i, diet, answer in self.db.execute('SELECT ingredient_id, diet, answer FROM diet'): out[i][diet] = answer
+        return dict(out)
+    def diet(self, ingredient): return self._diets.get(ingredient, {})
     def diet_sources(self, ingredient): return self.db.execute('SELECT diet, answer, source_id FROM diet WHERE ingredient_id = ? ORDER BY diet', (ingredient,)).fetchall()
     def confirmed(self, ingredient):
         """Allergens that a source says too, not only our draft."""

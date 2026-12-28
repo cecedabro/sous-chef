@@ -115,6 +115,17 @@ Always show the state and the name of the food: soybeans are "raw" in the table 
 | `Wish(per_100={'energy-kcal': (None, 200)})` | at least, at most. The highest numbers: `kitchen.PER_100` | a filter beside `per_serving`, with its own `maybe` |
 | `kitchen.per_100()`, `kitchen.set_per_100({'protein': (8, None)})` | your own standard | as `per_serving`. A standard per serving that somebody has now stays; we cannot turn it into 100 g |
 
+## The number behind every choice on Cook
+
+`filters.counts(stock, wish, only=COUNTED, steps=(5, 10, 15), **search)` gives `{'cuisine': {'': Count(shown=812, unsure=0), 'greek': Count(...), 'Southern Europe': ...}, 'diet': {...}, 'effort': ..., 'tools': ..., 'minutes': ..., 'home': ..., 'meal': ...}`.
+
+- Each number is what `filters.count` gives when you make that choice, with all other groups as they are and what is chosen now in the same group off. A test compares them.
+- `''` is the number with that group off.
+- `tools` is the exception: the number **without** that tool, with your other tools as they are.
+- `steps`: the steps of the time slider. `minutes` stays the one of the search.
+- `filters.warm(steps)` works out once what each choice says of every dish, about a second. Call it in the background when the app starts. After that all groups together take about 1 ms on the Mac, and 4 to 6 ms for a new choice, a new search or a change in the kitchen.
+- `Wish(per_100={'iron': (2, None)})`: per 100 g also takes the vitamins and minerals of the filter, in the unit of `k.nutrients[n]`, compared with 2 decimals. Not in `kitchen.PER_100`, so nobody can make it a standard. Never call a dish a "source of" or "rich in" something.
+
 ## Decisions
 
 | # | Date | Decision | Status |
