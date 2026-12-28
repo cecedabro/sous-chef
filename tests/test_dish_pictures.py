@@ -108,6 +108,12 @@ for line in open(sys.argv[2]): Image.new('RGB', (64, 64), 'brown').save(to/(line
                 Pretend.answers = [GOOD]
                 self.assertFalse(d.judge(self.f/'stew/photo-1.jpg', ['stew', 'bowl'])['good'], name)
 
+    def test_a_cocotte_has_two_handles(self):
+        photo = self.f/'stew/photo-1.jpg'
+        for ware, good in (('cocotte', True), ('skillet', False)):
+            Pretend.answers = [{**GOOD, 'handles': 2}]
+            self.assertEqual(d.judge(photo, ['stew', 'bowl'], photo, {'ware': ware})['good'], good, ware)
+
     def test_a_little_off_is_fine_and_more_is_not(self):
         photo, must = self.f/'stew/photo-1.jpg', ['stew', 'carrot', 'pepper']
         for seen, fits, good in ((['clear', 'clear', 'no'], 'yes', True), (['clear', 'no', 'no'], 'yes', False), (['clear', 'clear', 'no'], 'partly', False),

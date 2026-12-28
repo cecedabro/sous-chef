@@ -227,7 +227,7 @@ It should show: {json.dumps(must, ensure_ascii=False)}. Did they see that, or cl
     wrong = [f'{"not clear" if s == "maybe" else "missing"}: {m}' for m, s in zip(must, a['seen']) if s != 'clear']
     wrong += [f'strange: {x}' for x in a['strange']] + ['a person or hand'] * a['people'] + ['letters in it'] * a['letters'] + ([f'{a["dishes"]} plates'] if a['dishes'] > 2 else [])
     wrong += [f'{"not clear, " if fits["fits"] == "partly" else ""}without a hint it looks like: {blind["what"]}'] * (fits['fits'] != 'yes') + [f'not real food: {blind["what"]}'] * (not blind['real'])
-    wrong += [f'a pan with {a["handles"]} long handles'] * (a['handles'] > 1)
+    wrong += [f'a pan with {a["handles"]} long handles'] * (a['handles'] > 1 and (look or {}).get('ware') not in ('cocotte', 'oven-dish'))      # those have two, one on each side
     # Good = the most important thing is clear, and at most two points off: one for what is not clear, two for one other food that is missing (a chopped pepper in a sauce).
     # Everything else is wrong at once
     def points():
