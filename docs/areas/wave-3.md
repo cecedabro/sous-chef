@@ -1,6 +1,6 @@
 # Wave 3: started 28 December 2026
 
-Cédric asked for [these seven points](../feedback/2026-12-28-learn-nutrition-smooth.md) and said the chats may build them. The numbers below are his points. Read them in his words first.
+Cédric asked for [these eight points](../feedback/2026-12-28-learn-nutrition-smooth.md) and said the chats may build them. The numbers below are his points. Read them in his words first.
 
 ## Measured before we start (0.8.1, on the server, from the Mac at home)
 
@@ -17,6 +17,8 @@ Before you build: write name, input and an example answer of every new function 
 2. **Nutrition in the recipes (2, 3).**
    - The breakdown: for one recipe and one nutrient, each ingredient with its grams, its amount, its share of the total, the table the number comes from, and the foods without a number, by name. The parts add up to the total: test it on all recipes with numbers
    - More recipes with numbers. A recipe that does not say for how many people gets the numbers **of the whole dish**: that is no guess. Per person only when the recipe says it, or as an estimate with the word "estimate" and why (sources 2). A total with a food missing is "at least", as in E15. Never a made-up number
+   - **The way it is cooked counts, roughly (8).** A script reads the method from the steps (`recipe_method` is there already) and per food, where the steps say it: boiled, fried, baked, stewed, raw. Then the share of each vitamin and mineral that stays, from an official table (sources 3). Boiled and the water thrown away is not the same as a soup or a stew, where it stays in the pan. Oil to fry in: say what we count. No method found: count it raw and say so. Never correct twice: a value that was measured in cooked food is already after cooking
+   - **Always the lineage and a disclaimer (8):** for each number the amount, the weight and where it comes from, the table of the food, the method and its factor. One short line on the page: an estimate from the ingredients, not measured, not medical advice
    - Then the 870 others: the foods and weights that stop most recipes first. Say how many recipes became complete, before and after
 3. **Search in the ingredients (1).** Filter and sort all ingredients: on any nutrient per 100 g (at least, at most, the most first), group, in season, at home, diet, allergens, nutrition known or not. Raw or cooked must be clear, and dried herbs must not win "most iron" without a word about how little you eat of them: a choice between "per 100 g" and "per normal portion", when sources has the portion. Not known is said, never hidden
 
@@ -31,10 +33,12 @@ After that the rest of wave 2: which pasta (3 there), reasons as rows, D10 to D1
 2. **The recipe page (2, 3, 6, 7).** After engine's first and second. Macros first, then vitamins and minerals, all of them behind one tap. Tap a value: which ingredient gives how much, as bars with the number; tap the ingredient: its page; back brings you to the same place. Save button, a list of saved recipes in Cook, and on Cook or Kitchen one quiet line "go on with …, step 4 of 9". This goes together with what was left of wave 2 for this page (11, 12, 13 there)
 3. **The filter in Learn (1).** After engine's third. The same cabinet and the same ways as in Cook, so there is nothing new to learn; only the choices are different. It starts with what he named: the most iron per 100 g in two taps. The nutrients pages link to it. Learn itself (round 14) waits for his yes; this filter must fit both the old and the new Learn
 
-## Sources: two pull requests
+## Sources: three pull requests
 
 1. **What stops the numbers (2):** values for ingredients that have none and are in most recipes, and weights for the lines that stop most recipes. Ask engine for that list. Same rules as S10
 2. **Portions, from official Dutch or European sources:** a normal portion per kind of food (for the filter in Learn), and per kind of dish (soup, main dish, sauce), so engine can say "estimate: 4 people" with a reason. Our own copy and a card for each source. When the page a recipe comes from does say for how many people, that goes before any estimate
+
+3. **What stays after cooking (8), do this one first after the portions:** how much of each vitamin and mineral is left per way of cooking and kind of food, and how much weight food gains or loses. Official or scientific tables, Europe first, with a card and our own copy where the licence allows. Say where there is no factor
 
 ## For all three
 

@@ -11,3 +11,4 @@ After version 0.8.1, close to Cédric's own words. He asked to let the chats do 
 | 5 | Everywhere | A back button as soon as you are deeper than a main page |
 | 6 | Recipe | A way to save recipes |
 | 7 | Cook | A sort of autosave of how far you were |
+| 8 | Recipe | Later the same morning, about recipes without nutrition: base it on the amounts of the ingredients, roughly apply the way they are cooked ("this could be scanned with a script"), and always show the lineage and a disclaimer |
