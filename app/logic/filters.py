@@ -7,6 +7,7 @@ A new filter is two things: a field in Wish with the same name, and a method of 
 Two fields are no filter, see NO_FILTER: which "we do not know" you want to see too, and what the goals need to know of you.
 """
 import dataclasses
+import functools
 import json
 import re
 from dataclasses import dataclass, field
@@ -27,6 +28,7 @@ FROM_ME = ('allergies', 'tools')                       # always as in Me: a quic
 NO_FILTER = ('maybe', 'you')
 DENSEST = {'dessert': 300, 'soup': 250, 'main-dish': 250, 'porridge': 250}            # kcal per 100 g. More is no plate or bowl of it, but dry lasagne sheets, icing or biscuits in the wrong category
 OMELETTE = re.compile(r'(?i)omelet|frittata|tortilla|scrambl|roerei')       # the portion of an egg dish is an omelette, not deviled eggs
+COUNTED = ('cuisine', 'diet', 'effort', 'tools', 'minutes', 'home', 'meal')       # the groups that counts() can count
 ALL = {}                                                # name -> (method, the sentence for the dishes that we do not know), filled by @filter
 
 
@@ -63,7 +65,7 @@ class Wish:
             raise ValueError(f'this filter does not exist: {self}')
         object.__setattr__(self, 'per_serving', {n: tuple(x) for n, x in self.per_serving.items() if tuple(x) != (None, None)})
         object.__setattr__(self, 'per_100', {n: tuple(x) for n, x in self.per_100.items() if tuple(x) != (None, None)})
-        if set(self.per_serving) - set(kitchen.PER_SERVING) or set(self.per_100) - set(kitchen.PER_100) or set(self.of_day) - set(goals.DISH['nutrients']) or set(self.of_day.values()) - set(goals.STEPS):
+        if set(self.per_serving) - set(kitchen.PER_SERVING) or set(self.per_100) - set(kitchen.PER_100) - set(goals.DISH['nutrients']) or set(self.of_day) - set(goals.DISH['nutrients']) or set(self.of_day.values()) - set(goals.STEPS):
             raise ValueError(f'no such nutrient or amount: {self.per_serving} {self.per_100} {self.of_day}')
         for least, most in (*self.per_serving.values(), *self.per_100.values()):
             if not all(x is None or isinstance(x, (int, float)) and x >= 0 for x in (least, most)) or None not in (least, most) and least > most:
@@ -172,7 +174,7 @@ class Filters:
             for r in some:
                 self.cuisines.setdefault(r, []).append(c)
         self._effort, self._inside = {}, {}             # what we worked out before
-        self._searches, self._said = Recent(8), Recent(100)
+        self._searches, self._said, self._bits = Recent(8), Recent(100), Recent(400)
 
     def standard(self, mine, **more):
         """The wish that somebody starts with: what Me says. more: what is different this time
@@ -318,7 +320,7 @@ class Filters:
             if not found:
                 return Answer(UNKNOWN, (c.weighed.why if c.per else c.why,))
             amount, missing, surely = found
-            digits = 0 if n == 'energy-kcal' else 1                 # what a page shows
+            digits = 0 if n == 'energy-kcal' else 1 if n in kitchen.PER_100 else 2                 # what a page shows
             got, sure = (None if x is None else round(x, digits) for x in (amount, surely))
             if missing and got is not None:                         # what is missing has a weight too, so only the least is certain
                 got = sure
@@ -452,6 +454,93 @@ class Filters:
         """[Count] for many wishes at once: every quick pick, or each step of a slider"""
         found = [self.find(stock, wish, **search) for wish in wishes]
         return [Count(len(f.hits), f.unsure) for f in found]
+
+
+    # ---- the number behind every choice
+    def counts(self, stock, wish, only=COUNTED, steps=(), **search):
+        """{group: {value: Count}}: how many dishes you get with this choice, all other groups as they are, and what is chosen now in its own group off. The same numbers as count().
+
+        '' in each group is the number with that group off. tools is the one exception: the number without that tool, your other tools as they are.
+        only: the groups to count. steps: those of the slider for the time, in minutes. search: as in find. Every dish is one bit in a number, and what a filter says of all dishes is kept, so one choice more costs next to nothing.
+        """
+        if set(only) - set(COUNTED):
+            raise ValueError(f'we cannot count {", ".join(sorted(set(only) - set(COUNTED)))}')
+        if wrong := self.strange(wish):
+            raise ValueError(f'we do not know: {", ".join(f"{name} {x}" for name, x in wrong)}')
+        out = {}
+        for group in only:
+            asked = {**search, 'meal': ''} if group == 'meal' else search
+            bits = lambda name, one: self.home_bits(stock, asked, one) if name == 'home' else self.bits(name, one, wish.you)
+            shown = sure = self.found_bits(stock, asked)
+            for name in self.on(wish):
+                if name != group:
+                    yes, unknown = bits(name, getattr(wish, name))
+                    shown, sure = shown & (yes | unknown if name in wish.maybe else yes), sure & yes
+            count = lambda yes, unknown=0: Count((n := (shown & (yes | unknown if group in wish.maybe else yes)).bit_count()), n - (sure & yes).bit_count())
+            if group == 'meal':
+                some = {m: (x, 0) for m, x in self.meal_bits.items()}
+            elif group == 'cuisine':
+                some = self.cuisine_bits
+            else:
+                values = {'diet': DIETS, 'effort': LEVELS, 'home': HOME, 'minutes': steps, 'tools': tools.TOOLS}[group]
+                some = {v: bits(group, {**(wish.tools or dict.fromkeys(tools.TOOLS, True)), v: False} if group == 'tools' else (v,) if group == 'effort' else v) for v in values}
+            out[group] = {'': count(-1), **{v: count(*x) for v, x in some.items()}}
+        return out
+
+    @cached_property
+    def place(self):
+        """recipe -> its bit"""
+        return {r: n for n, r in enumerate(self.finder.info)}
+
+    def pack(self, recipes):
+        """These dishes as one number, a bit for each"""
+        out = bytearray(len(self.place) // 8 + 1)
+        for r in recipes:
+            out[self.place[r] >> 3] |= 1 << (self.place[r] & 7)
+        return int.from_bytes(out, 'little')
+
+    def found_bits(self, stock, search):
+        """The dishes that this search finds. Your kitchen changes only their order, except with most_missing"""
+        key = as_key([list(stock) if search.get('most_missing') is not None else '', search])
+        return self._bits.get(('found', key), lambda: self.pack(h.id for h in self.look(stock, Wish(), search)[0]))
+
+    def home_bits(self, stock, search, home):
+        def make():
+            wish = Wish(home=home)
+            says = {h.id: self.at_home(h, wish).says for h in self.look(stock, Wish(), search)[0]}
+            return tuple(self.pack(r for r, x in says.items() if x == wanted) for wanted in (YES, UNKNOWN))
+        return self._bits.get(('home', home, as_key([list(stock), search])), make)
+
+    def warm(self, steps=()):
+        """Work out once what each choice says of every dish, about a second. In the background when the app starts, so nobody waits for it"""
+        self.counts([], Wish(), only=[x for x in COUNTED if x != 'home'], steps=steps)
+
+    def bits(self, name, value, you):
+        """(the dishes with yes, the dishes that we do not know) of one filter, for all our dishes. Not for home: that depends on the kitchen"""
+        def make():
+            wish = Wish(**{name: value, 'you': you})
+            says = {r: ALL[name][0](self, Only(r), wish).says for r in self.place}
+            return tuple(self.pack(r for r, x in says.items() if x == wanted) for wanted in (YES, UNKNOWN))
+        return self._bits.get((name, as_key([value, you if name == 'of_day' else ''])), make)
+
+    @cached_property
+    def meal_bits(self):
+        return {m: self.pack(r for r, x in self.finder.meal.items() if x == m) for m in sorted(set(self.finder.meal.values()))}
+
+    @cached_property
+    def cuisine_bits(self):
+        """{cuisine, region or continent: (yes, unknown)}"""
+        own = {c: self.pack(r for r in some if r in self.place) for c, some in self.k.every_cuisine.items()}
+        nameless = self.pack(r for r in self.place if r not in self.cuisines)
+        names = {*self.k.dishes_of, *self.k.world, *(x for rows in self.k.places.values() for row in rows for x in row[3:5])}
+        together = lambda some: functools.reduce(lambda a, b: a | b, some, 0)
+        return {name: (together(own.get(c, 0) for c in inside(self.k, name)), nameless) for name in names}
+
+
+@dataclass(frozen=True)
+class Only:
+    """A dish without a kitchen: enough for every filter but home"""
+    id: str
 
 
 def together(answers):
