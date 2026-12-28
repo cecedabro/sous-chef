@@ -43,6 +43,20 @@ class Per100(unittest.TestCase):
             for n in ('protein', 'fat', 'carbohydrate'):
                 self.assertLessEqual(c.in_100(n)[0] or 0, 100, (r, n))
 
+    def test_the_share_belongs_to_the_100_g(self):
+        for r in KNOWN[::40]:
+            p = F.per_100(r, {'sex': 'women'})
+            self.assertEqual(p.may_miss, round(S[r].weighed.unweighed))
+            for n, x in p.parts.items():
+                if x.percent is None:
+                    self.assertTrue(x.goal is None or x.amount is None, (r, n))
+                else:
+                    self.assertAlmostEqual(x.percent, 100 * x.amount / x.goal, delta=.51, msg=(r, n))
+        p = F.per_100(PICKERT)
+        self.assertEqual(p.parts['energy-kcal'].percent, round(p.parts['energy-kcal'].amount / 20))      # of 2,000 kcal
+        self.assertTrue(p.parts['protein'].percent and p.parts['iron'].percent)
+        self.assertNotEqual(F.per_100(PICKERT, {'sex': 'women', 'age': 30}).parts['iron'].goal, F.per_100(PICKERT, {'sex': 'men', 'age': 30}).parts['iron'].goal)
+
     def test_why_not(self):
         for r, c in S.items():
             p = F.per_100(r)

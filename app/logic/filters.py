@@ -138,7 +138,8 @@ class Per100:
     known: bool
     because: tuple                                      # not known: why. Known: what is not in it
     grams: int | None                                   # the whole dish, about
-    parts: dict                                         # nutrient -> Part, without goal and percent. {} = not known
+    parts: dict                                         # nutrient -> Part. goal and percent are of a day, for these 100 g. {} = not known. With missing: about this, it can be more or less, because what is missing has a weight too
+    may_miss: int = 0                                   # grams that can be missing in the weight of the dish at most. 0 = everything that matters is weighed
     says: str = 'In 100 g of all ingredients together, as they go in, with the water that pasta or rice takes up. Water that cooks away is not taken off, so 100 g on your plate can have a little more.'      # always show it
 
 
@@ -360,17 +361,18 @@ class Filters:
         out = len(c.left_out)
         return Serving(True, (f'an estimate, with what cooking takes away where we know it, for {c.servings} {"person" if c.servings == 1 else "people"}', *([f'{out} of its {c.lines} lines {"is" if out == 1 else "are"} not in it: {"; ".join(c.left_out)}'] if out else ())), c.servings, parts, c.doubt)
 
-    def per_100(self, recipe):
-        """100 g of the dish, also when the recipe does not say for how many people it is -> Per100"""
-        c = self.k.recipe_servings[recipe]
+    def per_100(self, recipe, you=None):
+        """100 g of the dish, also when the recipe does not say for how many people it is. you: Kitchen.about() -> Per100"""
+        c, need = self.k.recipe_servings[recipe], goals.daily(you)
         if not c.per or not c.weighed.grams:
             return Per100(False, (c.weighed.why if c.per else c.why,), None, {})
         parts = {}
         for n in self.k.nutrients:
-            amount, missing, _ = c.in_100(n)
-            parts[n] = Part(self.k.nutrients[n][0], amount, self.k.nutrients[n][2], amount is not None and not missing, missing, None, None, '', '')
+            (amount, missing, _), goal = c.in_100(n), need.get(n)
+            parts[n] = Part(self.k.nutrients[n][0], amount, self.k.nutrients[n][2], amount is not None and not missing, missing, goal and goal.amount,
+                            goals.percent(amount, goal.amount) if goal and amount is not None else None, goals.DISH['notes'].get(n, ''), '')
         out = len(c.left_out)
-        return Per100(True, (f'{out} of its {c.lines} lines {"is" if out == 1 else "are"} not in it: {"; ".join(c.left_out)}',) if out else (), round(c.weighed.grams), parts)
+        return Per100(True, (f'{out} of its {c.lines} lines {"is" if out == 1 else "are"} not in it: {"; ".join(c.left_out)}',) if out else (), round(c.weighed.grams), parts, round(c.weighed.unweighed))
 
     def whole_dish(self, recipe):
         """{nutrient: Part} of the whole dish, only for a recipe that does not say for how many people it is; else {}. No goal and no percent: a pan of soup is not somebody's day"""

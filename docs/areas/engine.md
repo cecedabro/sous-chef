@@ -109,7 +109,7 @@ Always show the state and the name of the food: soybeans are "raw" in the table 
 
 | Name | Input | Example answer |
 |---|---|---|
-| `filters.per_100(recipe)` | every recipe | `Per100(known=True, because=(), grams=4360, parts={'energy-kcal': Part(name='Energy', amount=170.6, unit='kcal', complete=False, missing=('vegetable oil',), ...)}, says='In 100 g of all ingredients together, ...')`. `known=False`: `parts` is `{}` and `because[0]` says why. Always show `says`. No goal and no percent |
+| `filters.per_100(recipe, kitchen.about())` | every recipe, and you | `Per100(known=True, because=(), grams=4360, may_miss=0, parts={'energy-kcal': Part(name='Energy', amount=170.6, unit='kcal', complete=False, missing=('vegetable oil',), ...)}, says='In 100 g of all ingredients together, ...')`. `known=False`: `parts` is `{}` and `because[0]` says why. Always show `says`. `goal` and `percent` are of a day, for these 100 g; `None` = no goal for it. With `missing` say "about, without vegetable oil", never "at least": the missing food has a weight too, so the real number can also be lower. `may_miss`: grams that can be missing in `grams` at most |
 | `filters.serving(recipe, you).doubt` | a recipe with servings | `''`, or `'one serving would be 1,859 kcal, more than half of what an adult needs in a day. The recipe may be for more people than it says'`. Show it with the numbers of the portion |
 | `filters.breakdown(recipe, nutrient, '100 g')` | the number that is tapped | the same as before, with `per='100 g'` |
 | `Wish(per_100={'energy-kcal': (None, 200)})` | at least, at most. The highest numbers: `kitchen.PER_100` | a filter beside `per_serving`, with its own `maybe` |
