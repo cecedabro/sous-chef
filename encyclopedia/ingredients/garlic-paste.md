@@ -22,7 +22,7 @@ Ingredient. [Wikidata Q57328617](https://www.wikidata.org/wiki/Q57328617)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 15 recipes with garlic paste have it, 10.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[ghee](../ingredients/ghee.md)**: 4 of our 15 recipes with garlic paste have it, 17.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[cardamom](../ingredients/cardamom.md)**: 4 of our 15 recipes with garlic paste have it, 14.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[chicken](../ingredients/chicken.md)**: 4 of our 15 recipes with garlic paste have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[chicken](../ingredients/chicken.md)**: 4 of our 15 recipes with garlic paste have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 15 recipes with garlic paste have it, 25.2 times as often as by chance
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 15 recipes with garlic paste have it, 10.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes

@@ -120,15 +120,19 @@ def with_or_without(k, line, weight):
 
 
 def of_recipe(k, lines):
-    """lines: [(Line, Weight or None)] -> (nutrients of the whole dish, how many lines counted, how many lines, names of the heavy things that are not in it)"""
+    """lines: [(Line, Weight or None)] -> (nutrients of the whole dish, how many lines counted, how many lines, the heavy things that are not in it: a name, or a whole line in quotes when we do not understand it)"""
     some = [(l, w) for l, w in lines if counts(k, l, w)]
     known = [(l.options[0], on_the_plate(k, l, w), amounts.state_of(l.text)) for l, w in some]
-    heavy = [k.names[l.options[0]] for l, w in lines if l.options and not counts(k, l, w) and not beside(l) and (k.group[l.options[0]] in HEAVY or set(k.family(l.options[0])) & HEAVY or set(k.family(l.options[0])) & RICH and re.search(r'\d', l.text))]
-    dish = sum(g for i, g, _ in known if i not in A_LITTLE)
-    for l, _ in lines:
+    dish, heavy = sum(g for i, g, _ in known if i not in A_LITTLE), []
+    for l, w in lines:
+        if counts(k, l, w):
+            continue
         light = {k.group[o] for o in l.options} <= {'vegetable', 'fruit'}                # 100 g of some vegetable: name it, but the rest still says something
+        family = {k.group[l.options[0]], *k.family(l.options[0])} if l.options else set()
         if (g := doubtful_weight(l)) >= 100 and (not l.options or not beside(l) and not light and g >= BIG_PART * (dish + g)):
-            heavy.append(plain(l.text))
+            heavy.append(f'"{l.text.strip()}"' if len(l.text) <= 90 else f'"{l.text[:90].rsplit(" ", 1)[0]} ..."')
+        elif family and not beside(l) and (family & HEAVY or family & RICH and re.search(r'\d', l.text)):
+            heavy.append(k.names[l.options[0]])
     return amounts.nutrition(k, known, lambda at, profile, nutrient: stays(k, some[at][0], profile, nutrient).share), len(known), len(lines), list(dict.fromkeys(heavy))
 
 
@@ -231,7 +235,9 @@ def count(k, says, lines):
     good = sum(counts(k, l, w) for l, w in real)
     out = [l for l, w in lines if not counts(k, l, w) and re.search(r'[a-z]', l.text, re.I)]                    # a line can be only "0"
     if heavy:
-        why = f'we do not know how much {", ".join(heavy)} is in it'
+        unread, names = [x for x in heavy if x.startswith('"')], [x for x in heavy if not x.startswith('"')]
+        why = ', and '.join([*([f'we do not know how much {", ".join(names)} is in it'] if names else []),
+                             *([f'we do not understand {"this line, and it weighs" if len(unread) == 1 else "these lines, and they weigh"} too much to leave out: {", ".join(unread[:3])}{f" and {len(unread) - 3} more" if len(unread) > 3 else ""}'] if unread else [])])
     elif good * 2 < len(real) or not good:
         why = f'only {good} of its {len(real)} foods that matter have a weight that we know'
     elif not people and 'energy-kcal' in food and food['energy-kcal'][1] > MOST_IN_A_DISH:

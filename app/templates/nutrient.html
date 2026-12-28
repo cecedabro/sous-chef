@@ -1,8 +1,9 @@
-{% extends 'base.html' %}{% from 'parts.html' import dish, level, out, tile with context %}{% block title %}{{ name }}{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import dish, icon, level, out, tile with context %}{% block title %}{{ name }}{% endblock %}
 {% block main %}
 <p class="soft"><a href="/learn">Learn</a> › <a href="/learn?kind=nutrients">Nutrients</a></p>
 <h1 class="first">{{ name }}</h1>
 {% if goal %}<p>{{ 'At most' if limit else 'Enough for a day' }}: <b>{{ goal[0]|number }} {{ goal[1] }}</b> <span class="soft">{{ goal[3] }}, {{ out(goal[4], 'source') }}. For healthy adults, not medical advice. You can choose another list in <a href="/me">Me</a>.</span></p>{% endif %}
+{% if find %}<p><a class="btn small" href="{{ find }}">{{ icon('filter') }}All foods, the most first</a></p>{% endif %}
 {% if home %}<h2>Most of it in your kitchen</h2><div class="strip">{% for i, amount in home %}{{ tile(i, amount) }}{% endfor %}</div>{% endif %}
 {% if dishes %}<h2>Dinners with it</h2><p class="soft">Each has at least one of the foods on this page as a main thing. We did not add up the whole dish.</p><div class="dishes">{% for h, i in dishes %}{% call dish(h.id, h.title) %}<p class="soft">with {{ names[i] }}</p>{% if h.missing %}<p><b class="missing">Missing {{ h.missing|length }}:</b> <span class="soft">{{ h.missing[:4]|join(', ') }}</span></p>{% endif %}{% endcall %}{% endfor %}</div>{% endif %}
 <h2>{{ 'Highest in it' if limit else 'Good sources' }}</h2>

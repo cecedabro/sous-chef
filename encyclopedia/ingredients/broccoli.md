@@ -34,7 +34,7 @@ floret: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 23 recipes with broccoli have it, 8.2 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 23 recipes with broccoli have it, 9.2 times as often as by chance
 - **[red onion](../ingredients/red-onion.md)**: 3 of our 23 recipes with broccoli have it, 8.8 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 3 of our 23 recipes with broccoli have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[chicken](../ingredients/chicken.md)**: 3 of our 23 recipes with broccoli have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[turmeric](../ingredients/turmeric.md)**: 4 of our 23 recipes with broccoli have it, 5.0 times as often as by chance
 - **[curry powder](../ingredients/curry-powder.md)**: 3 of our 23 recipes with broccoli have it, 6.8 times as often as by chance
 - **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes

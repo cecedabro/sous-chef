@@ -1,7 +1,8 @@
-{% extends 'base.html' %}{% from 'parts.html' import pic with context %}{% block title %}Learn{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import icon, pic with context %}{% block title %}Learn{% endblock %}
 {% block main %}
 <h1>Learn</h1>
 <form class="row" action="/learn"><div class="grow"><input name="q" data-suggest autocomplete="off" aria-label="Search" placeholder="prei, curry, frying"></div><button class="main">Search</button></form>
+<p><a class="btn small" href="/learn/find">{{ icon('filter') }}Find a food by what is in it</a></p>
 {% if today %}<a class="card hero" href="/learn/ingredients/{{ today }}"><div><p class="soft">Today</p><p class="display first">{{ names[today] }}</p><p class="soft">{{ text }}</p>{% if three %}<p>Try <b>{{ three|map('name_of')|join(' + ') }}</b></p>{% endif %}</div>{{ pic(today, lazy=False) }}</a>{% endif %}
 {% set id, title, some = week %}<a class="card hero" href="/learn/cuisines/{{ id }}"><div><p class="soft">Cuisine of the week</p><p class="display">{{ title }}</p><p>{{ some|map('name_of')|join(', ') }}</p>{% set have = some|select('in_kitchen', home)|list %}{% if have %}<p class="soft">You have {{ have|map('name_of')|join(' and ') }}</p>{% endif %}</div>{{ pic(some[0], lazy=False) }}</a>
 <h2>Ingredients</h2>

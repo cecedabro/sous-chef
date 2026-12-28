@@ -82,6 +82,9 @@ def add(app, c):
         out = dict(whole=whole, first=[value(n) for n in FIRST if n in known], more={title: [value(n) for n in some if n in known] for title, some in MORE.items()},
                    unknown=[k.nutrients[n][0] for some in MORE.values() for n in some if n not in known], open=any(chosen in some for some in MORE.values()),
                    pieces=(counted.pieces, counted.piece, [(value(n)['name'], parts[n].amount / counted.pieces, parts[n].unit) for n in FIRST[:2] if n in known]) if whole and counted.pieces else None)
+        portion = c.filters.normal_portion(r)                                  # stays the same when you make more
+        if portion:
+            out |= dict(portion=portion, portion_first=[(portion.parts[n].name, portion.parts[n].amount, portion.parts[n].unit, portion.parts[n].complete) for n in FIRST if n in portion.parts and portion.parts[n].amount is not None])
         found = c.filters.breakdown(r, chosen) if chosen in known else None
         if found:
             out |= dict(chosen=value(chosen), without=found.without, hardly=list(dict.fromkeys(g.name for g in found.gives if g.share < 1)),

@@ -95,10 +95,10 @@ function patch(old, now) {
 function patchAll(old, now) { const next = new Set([...now.childNodes].map(keyOf)), was = [...old.childNodes].filter(n => !mine(n) && (next.has(keyOf(n)) || n.remove())); let i = 0;
   for (const n of [...now.childNodes]) { const id = keyOf(n); let j = i; while (j < was.length && keyOf(was[j]) !== id) j++;
     if (j < was.length) { if (j !== i) { const same = was.splice(j, 1)[0]; old.insertBefore(same, was[i]); was.splice(i, 0, same) } patch(was[i], n); i++ }
-    else { const at = was[i] || null; old.insertBefore(n, at); if (n.nodeType === 1 && !n.matches('.dish')) move(n, [{opacity: 0}, {opacity: 1}]) } }
+    else { const at = was[i] || null; old.insertBefore(n, at); if (n.nodeType === 1 && !n.matches('.dish, .hit')) move(n, [{opacity: 0}, {opacity: 1}]) } }
   while (i < was.length) was[i++].remove() }
 let turn = 0, wait;
-const cards = () => new Map($$('.dish[data-key], .food[data-key]').map(e => [e.dataset.key, e.getBoundingClientRect()]));
+const cards = () => new Map($$('.dish[data-key], .food[data-key], .hit[data-key]').map(e => [e.dataset.key, e.getBoundingClientRect()]));
 // url: what to ask. A form that leads to another page opens that page. from: what you tapped, it stays where it is on the screen
 async function visit(url, options, from) { const n = ++turn, sent = options?.method === 'POST'; clearTimeout(wait); waits(true);
   try { const r = await fetch(url, {cache: 'no-store', ...options}); if (sent) changed(); if (n !== turn) return; const to = once(r.url); if (r.ok && to.pathname !== location.pathname) return location.href = r.url
@@ -108,7 +108,7 @@ async function visit(url, options, from) { const n = ++turn, sent = options?.met
     patch($('main'), $('main', page)); patch($('.tabs'), $('.tabs', page)); document.title = page.title; address(to); suggest(); settle(); tick();
     if ((sent || from?.matches('.value')) && at && from.isConnected && scrollY > 80) scrollBy(0, from.getBoundingClientRect().top - at); const add = $('[name=add]'); if (add && String(url).includes('add=')) add.value = '';
     const here = $('#choose')?.dataset.here; if (here && !to.searchParams.has('page')) address(here);
-    $$('.dish[data-key], .food[data-key]').forEach(e => { const a = was.get(e.dataset.key), b = e.getBoundingClientRect(); if (b.top > innerHeight + 200 || b.bottom < -200) return;
+    $$('.dish[data-key], .food[data-key], .hit[data-key]').forEach(e => { const a = was.get(e.dataset.key), b = e.getBoundingClientRect(); if (b.top > innerHeight + 200 || b.bottom < -200) return;
       if (!a) move(e, [{opacity: 0}, {opacity: 1}]); else if (a.left !== b.left || a.top !== b.top) move(e, [{transform: `translate(${a.left - b.left}px, ${a.top - b.top}px)`}, {transform: 'none'}]) }) }
   catch { if (n !== turn) return; if (sent) say('That did not work. Is the server on? Look first if it was done, before you try again.'); else location.href = url } finally { if (n === turn) waits(false) } }
 const changed = () => { try { sessionStorage.setItem('changes', changes() + 1) } catch {} };
@@ -157,7 +157,7 @@ if (chosen) {
   const said = () => { const d = new FormData(chosen), q = new URLSearchParams(); const off = $$('[name=tool]').filter(t => !t.checked).map(t => t.value);
     for (const [k, v] of d) if (!k.startsWith('pick-') && k !== 'tool' && (v || k === 'diet' || k === 'meal')) q.append(k, v);
     off.forEach(t => q.append('lack', t)); if (openNow()) q.set('open', openNow()); return q };
-  const send = (ms = 0) => { turn++; clearTimeout(wait); wait = setTimeout(() => visit('/cook?' + said()), ms) };
+  const send = (ms = 0) => { turn++; clearTimeout(wait); wait = setTimeout(() => visit(chosen.getAttribute('action') + '?' + said()), ms) };
   const withOpen = href => { const u = new URL(href, location); if (cab.open && !u.searchParams.has('open')) u.searchParams.set('open', openNow()); return u.pathname + u.search };
   // the slider and the box beside it say the same
   const show = (slide, minutes) => { const steps = slide.dataset.steps.split(' ').map(Number), range = $('[type=range]', slide), word = $('[data-now]', slide), at = steps.findIndex(s => s >= minutes), pos = !minutes ? 0 : at < 0 ? steps.length : at + 1; slide.classList.toggle('set', !!minutes);
@@ -171,7 +171,7 @@ if (chosen) {
     send() });
   chosen.addEventListener('submit', e => { const b = e.submitter; e.preventDefault();
     if (b?.formAction && b.hasAttribute('formaction')) { const d = said(); for (const [k, v] of new FormData(chosen)) if (k.startsWith('pick-')) d.append(k, v); d.append(b.name, b.value); return visit(b.getAttribute('formaction'), {method: 'POST', body: d}) }
-    if (b?.hasAttribute('data-show-all')) return cab.close(); document.activeElement?.blur(); visit('/cook?' + said()) });
+    if (b?.hasAttribute('data-show-all')) return cab.close(); document.activeElement?.blur(); visit(chosen.getAttribute('action') + '?' + said()) });
   chosen.addEventListener('keydown', e => { if (e.key !== 'Enter' || !e.target.matches('.cabinet input')) return; e.preventDefault();
     if (e.target.name === 'pick-name') $('[name=pick-do][value=keep]').click(); else if (e.target.name === 'add') send(); else e.target.blur() });
   chosen.addEventListener('click', e => { const b = e.target.closest('button[data-section]'), a = e.target.closest('a[data-soft]'), set = e.target.closest('[data-set]'), side = e.target.closest('[data-side]'), fold = e.target.closest('[data-unfold]');

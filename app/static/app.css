@@ -1466,6 +1466,47 @@ button.side {
   background-color: var(--deep);
   font-size: var(--t-small);
 }
+.micro.by-number {
+  grid-template-columns: 1fr auto auto;
+}
+.micro .number {
+  min-width: 84px;
+}
+.micro .number input {
+  width: 54px;
+}
+/* A food in the filter of Learn */
+.hits {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.hit {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+.hit > a {
+  display: grid;
+  grid-template-columns: 46px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0 12px;
+  min-height: 46px;
+  text-decoration: none;
+}
+.hit .pic {
+  border-radius: var(--r-small);
+}
+.hit .n {
+  text-align: right;
+}
+.hit .n small {
+  display: block;
+  color: var(--soft);
+}
+.hit > p {
+  margin: 2px 0 0 58px;
+  font-size: var(--t-small);
+}
 .micro.set select {
   border-color: var(--edge);
   color: var(--brass);
@@ -1671,6 +1712,18 @@ button.side {
   font-size: var(--t-small);
   font-weight: 400;
   color: var(--soft);
+}
+.portion {
+  margin: 12px 0;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+.portion p {
+  margin: 0;
+}
+.portion .n {
+  white-space: nowrap;
 }
 .micros {
   margin-top: 8px;

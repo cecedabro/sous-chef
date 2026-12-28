@@ -18,7 +18,7 @@ def dish(lines, *steps):
 class Doubtful(unittest.TestCase):
     def test_a_big_part_stops_the_numbers(self):
         c = count(K, '4', weigh(K, 'x', [Line('1 package (17 oz (482 g)) prepared beef tips with gravy', False, ('gravy',)), Line('200 g noodles', True, ('noodle',)), Line('200 g cream', True, ('cream',))], [])[0])
-        self.assertIn('beef tips', c.why)
+        self.assertEqual(c.why, 'we do not understand this line, and it weighs too much to leave out: "1 package (17 oz (482 g)) prepared beef tips with gravy"')
         self.assertEqual(c.amounts, {})
         self.assertFalse(K.recipe_servings['2/20-minute-beef-stroganoff'].per)
 
