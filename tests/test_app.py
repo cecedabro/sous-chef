@@ -18,7 +18,7 @@ class Stock(unittest.TestCase):
     def test_frozen_food_has_no_countdown(self): s = Kitchen(':memory:'); s.put('pea', place='freezer', date='2020-01-01'); self.assertIsNone(s.stock()['pea'].days(dt.date.today()))
     def test_cooking_lowers_and_undo_restores_all(self):
         s = Kitchen(':memory:'); s.put('salmon'); s.put('lemon', 'low'); b, _ = s.cooked('x', 'X', [('salmon', 500)], ['salmon', 'lemon'], 1, 2)
-        self.assertEqual({i: x.level for i, x in s.stock().items()}, {'salmon': 'low'}); s.undo(b); self.assertEqual({i: x.level for i, x in s.stock().items()}, {'salmon': 'have', 'lemon': 'low'}); self.assertEqual(s.meals(), [])
+        self.assertEqual({i: x.level for i, x in s.stock().items()}, {'salmon': 'medium'}); s.undo(b); self.assertEqual({i: x.level for i, x in s.stock().items()}, {'salmon': 'have', 'lemon': 'low'}); self.assertEqual(s.meals(), [])
 
 class Find(unittest.TestCase):
     HOME = 'salmon lemon butter olive-oil salt black-pepper'.split()
@@ -57,7 +57,7 @@ class Pages(unittest.TestCase):
     def test_text_is_not_html(self): self.assertNotIn('<script>alert', C.get('/cook', params={'q': '<script>alert(1)</script>'}).text)
     def test_add_cook_and_week(self):
         c = client(); r = c.post('/stock', data={'name': 'zalm, lemon, blorf'}); self.assertIn('blorf', r.text)
-        c.post('/cooked', data={'recipe': SALMON, 'eaten': '1', 'servings': '4', 'used': ['salmon']}); self.assertEqual(c.app.state.kitchen.stock()['salmon'].level, 'low'); self.assertIn('Protein', c.get('/week').text)
+        c.post('/cooked', data={'recipe': SALMON, 'eaten': '1', 'servings': '4', 'used': ['salmon']}); self.assertEqual(c.app.state.kitchen.stock()['salmon'].level, 'medium'); self.assertIn('Protein', c.get('/week').text)
 
 class Goals(unittest.TestCase):
     def test_portion_and_unknown(self):

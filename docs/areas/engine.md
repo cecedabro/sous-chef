@@ -24,7 +24,7 @@ You decide how the app works: the tables, the scripts, the search and the calcul
 - Text files are the truth, the database is built from them. Everything must run from scripts, without an AI.
 - Every answer has a reason (`because`) and a source. Not known is not known, never zero.
 - The strictest safety rule wins. A number without a source from the sources chat does not go in.
-- The user's data is in `app/logic/kitchen.py` only, on his own server. A change there must work with the kitchen he already has: add, never drop.
+- The user's data is in `app/logic/kitchen.py` only, on his own server. A change there must work with the kitchen he already has: add, never drop. When a rule inside a table must change, the table is written again as in `_renew_levels`: one transaction, every row compared, and a test on a file of the old version in `tests/old/`.
 - Tell UX what a new function gives: name, input and an example of the answer, in your hand-over.
 
 ## To do, from [the feedback of 12:26](../feedback/2026-12-27-1226.md)
@@ -143,3 +143,4 @@ Always show the state and the name of the food: soybeans are "raw" in the table 
 | E32 | 2026-12-28 | Accounts: one owner, members with an invite, guests who only look. A device stays signed in for 180 days after its last visit. A password has at least 10 letters and no other rules. The plan for this is of the main chat, and Cédric approved it | Built. The numbers are Proposed |
 | E33 | 2026-12-28 | One passkey works at home and on the public address: it belongs to their shared parent domain. The server still checks the exact address it comes from | Proposed |
 | E34 | 2026-12-28 | The owner can delete a member with their kitchen, and changes a forgotten password on the server | Proposed |
+| E38 | 2026-12-28 | A fourth stock level: have, medium, low, gone. Cédric asked for medium. Cooking with something takes one step, so a full pack is gone after three dishes instead of two. Only low and gone go to the shopping list; medium counts as in stock | Proposed |
