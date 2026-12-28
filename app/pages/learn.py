@@ -12,6 +12,7 @@ from engine.matching import key
 from ..logic import goals
 from ..context import ROOT
 from ..logic.tonight import LESSONS
+from .foods import SORTED
 
 KINDS = {'ingredients': 'Ingredients', 'mixes': 'Spice mixes', 'cuisines': 'Cuisines', 'nutrients': 'Nutrients', 'lessons': 'Lessons', 'methods': 'Methods', 'wild': 'Wild plants', 'articles': 'Articles'}
 OMEGA = {'epa-and-dha': ('omega 3', 'visvetzuren', 'fish oil')}         # how people call it
@@ -187,7 +188,7 @@ def add(app, c):
             if hit and len(dishes) < 3:
                 seen.add(hit.id)
                 dishes.append((hit, i))
-        return c.show(request, 'nutrient', name=goal[2], goal=goal, limit=limit, dishes=dishes, home=[(i, amount(x)) for x, i, _ in some if i in stock and x >= goal[0] * .05][:8],
+        return c.show(request, 'nutrient', find=f'/learn/find?sort={n}' if n in SORTED else '', name=goal[2], goal=goal, limit=limit, dishes=dishes, home=[(i, amount(x)) for x, i, _ in some if i in stock and x >= goal[0] * .05][:8],
                       rows=[(i, amount(x), 100 * x / goal[0], food.food, food.source) for x, i, food in some[:20]])
 
     @app.get('/learn/{kind}/{name}')

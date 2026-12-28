@@ -44,6 +44,8 @@ def add(app, c):
                           gives=[Pretend(ingredient='lentil', name='lentil', line='300 g lentils', grams=75, amount=2.9, share=71, food='Lentils, dried', state='dried', source='ciqual', url='', close=False, cooked='boiled', change=-10, why='boiled: about 90% is left', factor='', factor_row='')])
         return c.show(
             request, 'elements', f=chooser.view(Choice(Wish(minutes=30, per_serving={'energy-kcal': (None, 700)}, of_day={'iron': 15}, cuisine=('Southern Europe',), allergies=('peanut',))), pretend), settings=settings(), dishes=dishes, a_lesson=lesson[1], numbers=numbers,
+            hits=[Pretend(id=i, name=c.k.names[i], amount=a, unit='mg', per='100 g', grams=100, state=state, food=food, source='ciqual', url='https://ciqual.anses.fr/', close=close, less=False, small=small, notes=notes) for i, a, state, food, close, small, notes in (
+                ('thyme', 82.4, 'dried', 'Thyme, dried', False, 'you eat little of it: a teaspoon, dried is 1 g', ()), ('leek', .7, 'raw', 'Leek', True, '', ()), ('salmon', None, 'raw', 'Salmon', False, '', ('no number for iron',)))],
             busy=Pretend(recipe=dishes[0], title=c.k.titles[dishes[0]], next=4, steps=9, factor=1),
             picks=[pick(dishes[0], 'Safe', []), pick(dishes[1], 'New', ['fennel', 'dill']), pick(dishes[2], 'Quick', [], ['peas'])],
             things=[thing('salmon', 1, 1), thing('milk', 3, 6, 0, 'low'), thing('leek', 5, 3), thing('cheddar', 21, 9, 3), thing('ham', -1, 12, 8), thing('butter', None, 40, 1, 'low')],

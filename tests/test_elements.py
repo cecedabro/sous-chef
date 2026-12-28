@@ -40,7 +40,7 @@ class OneLook(unittest.TestCase):
 
     def test_pages_use_only_what_the_stylesheet_knows(self):
         recipe = re.search(r'href="(/recipe/[^"?]+)"', self.web.get('/cook').text)[1]
-        for url in ('/', '/cook', recipe, '/shopping', '/learn', '/learn/ingredients/salmon', '/learn/nutrients/iron', '/learn/cuisines/thai', '/learn?kind=mixes', '/week', '/me', '/sources', '/surprise/salmon'):
+        for url in ('/', '/cook', recipe, '/shopping', '/learn', '/learn/ingredients/salmon', '/learn/nutrients/iron', '/learn/cuisines/thai', '/learn?kind=mixes', '/learn/find?sort=iron', '/week', '/me', '/sources', '/surprise/salmon'):
             page = self.web.get(url)
             self.assertEqual(page.status_code, 200, url)
             self.assertFalse(classes(page.text) - STYLED - NO_STYLE, url)

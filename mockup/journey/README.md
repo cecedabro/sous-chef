@@ -142,3 +142,11 @@ The app itself, with pretend food. Four numbers at once, vitamins and minerals b
 
 ![Phone](17-the-recipe-page/phone.png)
 ![Laptop](17-the-recipe-page/laptop.png)
+
+## 19. The filter in Learn (28 December 2026)
+
+The app itself, with pretend food. Which food has the most iron, in two taps, per 100 g or per normal portion. The filter is the cabinet of Cook with other choices in it.
+
+![Phone](19-the-filter-in-learn/phone.png)
+![The filter](19-the-filter-in-learn/filter.png)
+![Laptop](19-the-filter-in-learn/laptop.png)

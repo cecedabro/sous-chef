@@ -1,0 +1,39 @@
+{# The filter in Learn: the cabinet of Cook with other choices. `f` comes from app/pages/foods.py #}
+{% from 'parts.html' import icon, names_of, slider, switch, tick with context %}
+{% macro doubt(name) %}{% if name in f.doubts %}{% set n, what, shown, _ = f.doubts[name] %}<div class="also">{{ tick('maybe', name, 'Also show foods where we do not know ' ~ what, shown, '{:,}'.format(n)) }}</div>{% endif %}{% endmacro %}
+<dialog class="cabinet" id="filter" tabindex="-1" aria-label="Filter"{% if f.open %} data-show{% endif %}>
+<header><h2>Filter</h2><button type="button" class="plain" data-close aria-label="Close">×</button></header>
+{{ names_of(f.sections, f.says, f.open or 'sort') }}
+<div class="panes">
+
+<section data-pane="sort"{{ ' hidden' if (f.open or 'sort') != 'sort' }}><h3>The most of</h3>{{ switch('order', f.orders, f.choice.order, 'Which comes first') }}
+{{ tick('sort', 'name', 'Nothing, by name', f.choice.sort == 'name', kind='radio') }}
+{% for title, some in f.sorts.items() %}<p class="hint">{{ title }}</p>{% for n, name in some.items() %}{{ tick('sort', n, name, f.choice.sort == n, kind='radio') }}{% endfor %}{% endfor %}</section>
+
+<section data-pane="group"{{ ' hidden' if f.open != 'group' }}><h3>Kind of food</h3><p class="hint">All. Tick to choose.</p>{% for g, n in f.groups %}{{ tick('group', g, g|capitalize, g in f.wish.group, n) }}{% endfor %}</section>
+
+<section data-pane="nutrition"{{ ' hidden' if f.open != 'nutrition' }}><h3>{{ f.per[f.choice.per] }}</h3>{{ switch('part', {'': 'Macros', 'micros': 'Micros'}, f.part, 'Macros or micros') }}
+<div class="macros">{% for x in f.macros %}<div class="slide{{ ' set' if x.now is not none }}" data-steps="{{ x.steps|join(' ') }}"><div class="row"><b>{{ x.name }}</b><button type="button" class="side" data-side aria-label="{{ x.name }}: {{ f.sides[x.side] }}. Tap to turn around">{{ f.sides[x.side] }}</button><input type="hidden" name="{{ x.id }}-is" value="{{ x.side }}"><label class="number"><input name="{{ x.id }}" inputmode="decimal" autocomplete="off" placeholder="any" value="{{ '%g'|format(x.now) if x.now is not none }}" aria-label="{{ x.name }}, {{ x.unit }}"> {{ x.unit }}</label></div>
+{{ slider(x, x.name) }}</div>{% endfor %}</div>
+<div class="micros">{% for x in f.micros %}<div class="micro by-number{{ ' set' if x.now is not none }}"><span>{{ x.name }}</span><button type="button" class="side" data-side aria-label="{{ x.name }}: {{ f.sides[x.side] }}. Tap to turn around">{{ f.sides[x.side] }}</button><input type="hidden" name="{{ x.id }}-is" value="{{ x.side }}"><label class="number"><input name="{{ x.id }}" inputmode="decimal" autocomplete="off" placeholder="any" value="{{ '%g'|format(x.now) if x.now is not none }}" aria-label="{{ x.name }}, {{ x.unit }}"> {{ x.unit }}</label>{% if x.day %}<small>An adult needs {{ '{:,g}'.format(x.day.amount) }} {{ x.day.unit }} a day{{ '. ' ~ x.day.note if x.day.note }}</small>{% endif %}</div>{% endfor %}
+<p class="hint">What you need in a day comes from EFSA, the highest amount when we do not know your age or sex. See <a href="/sources">the sources</a>. Not medical advice.</p></div>
+{{ doubt('least') }}{{ doubt('most') }}</section>
+
+<section data-pane="season"{{ ' hidden' if f.open != 'season' }}><h3>In season in the Netherlands</h3>{{ tick('season', '', 'Any time', not f.wish.season, kind='radio') }}{% for s in f.seasons %}{{ tick('season', s, s|capitalize, s == f.wish.season, kind='radio') }}{% endfor %}
+<p class="hint">We know the season of only {{ f.seasons_known }} foods.</p>{{ doubt('season') }}</section>
+
+<section data-pane="home"{{ ' hidden' if f.open != 'home' }}><h3>At home</h3>{% for v, t in f.homes.items() %}{{ tick('home', v, t, (v == 'yes') == f.wish.home, kind='radio') }}{% endfor %}</section>
+
+<section data-pane="diet"{{ ' hidden' if f.open != 'diet' }}><h3>Diet</h3>{% for v, t in f.diets.items() %}{{ tick('diet', v, t, v == f.wish.diet, kind='radio') }}{% endfor %}
+{% if f.wish.diet != f.me.diet %}<p class="hint">Only for now. Your own diet is in <a href="/me">Me</a>.</p>{% elif f.me.diet %}<p class="hint who">{{ icon('me') }}From your profile</p>{% endif %}{{ doubt('diet') }}</section>
+
+<section data-pane="allergies"{{ ' hidden' if f.open != 'allergies' }}><h3>Leave out</h3><div class="leave">{% for a, name, such, on, mine in f.allergens %}{{ tick('allergy', a, name, on, ('profile' if on else 'off now') if mine else such) }}{% endfor %}</div>
+{% if f.me.allergies|reject('in', f.wish.allergies)|list %}<p class="hint warn">Off for now. It is back on next time.</p>{% endif %}
+<p class="hint">We leave out where we find it. That is no proof for the other foods: always read the labels.</p></section>
+
+<section data-pane="state"{{ ' hidden' if f.open != 'state' }}><h3>Which numbers</h3>{% for v, t in f.states.items() %}{{ tick('state', v, t, v == f.wish.state, kind='radio') }}{% endfor %}
+<p class="hint">Dried beans are no cooked beans: with water in it, 100 g holds less. Few foods have numbers for cooked.</p>
+<h3>In the food tables</h3>{% for v, t in f.numbers.items() %}{{ tick('numbers', v, t, v == f.wish.numbers, kind='radio') }}{% endfor %}</section>
+</div>
+<div class="foot"><a href="{{ f.reset }}" data-soft>Reset filter</a><button class="main" data-show-all>Show {{ '{:,}'.format(f.total) }} food{{ 's' if f.total != 1 }}</button></div>
+</dialog>

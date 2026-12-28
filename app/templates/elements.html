@@ -1,4 +1,4 @@
-{% extends 'base.html' %}{% from 'parts.html' import amount, back, cover, dish, finding, food, gives, go_on, icon, lesson, level, names_of, out, pic, place, switch, three, tick, tile, value with context %}{% block title %}Elements{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import amount, back, cover, dish, finding, food, gives, go_on, hit, icon, lesson, level, names_of, out, pic, place, slider, switch, three, tick, tile, value with context %}{% block title %}Elements{% endblock %}
 {% block main %}
 <h1>All elements</h1>
 <p class="text">Every building block of the app, with pretend food. The real pages use the same blocks and the same stylesheet, so a change there shows here too. The bar with the parts of the app is the real one, at the edge of your screen.</p>
@@ -58,6 +58,8 @@
 <div class="sample">{{ switch('sample-home', f.homes, 'all', 'A switch') }}
 <div class="labels"><button type="button" class="opens">{{ icon('filter') }}Filter</button><span class="label"><button type="button">Up to 30 min</button><a href="#filter-parts" aria-label="Take off">×</a></span><span class="label leaves"><button type="button">No peanut</button></span></div>
 <div class="box">{{ names_of({'show': 'Show with each', 'sort': 'Sort by'}, {'show': 'chosen'}, 'show') }}<div class="panes">{{ tick('sample-a', '1', 'As many as you like', True, 12) }}{{ tick('sample-b', '1', 'One of these', True, kind='radio') }}<div class="leave">{{ tick('sample-c', '1', 'Left out', True) }}</div><div class="order">{{ tick('sample-d', '1', 'The order', True, kind='radio') }}</div><div class="also">{{ tick('sample-e', '1', 'Also show 12 that we do not know', False) }}</div><p class="hint">A small line</p><p class="hint who">{{ icon('me') }}From your profile</p></div></div>
+<h3>One slider, and an amount without one</h3><div class="slide">{{ slider({'steps': [5, 10, 15], 'step': 2}, 'Protein') }}</div><div class="micro by-number"><span>Iron</span><button type="button" class="side">at least</button><label class="number"><input inputmode="decimal" placeholder="any" aria-label="Iron, mg"> mg</label></div>
+<h3>Foods in the filter of Learn</h3><ul class="hits">{% for h in hits %}{{ hit(h, 'iron') }}{% endfor %}</ul>
 <h3>The whole filter</h3>{% include 'filter.html' %}</div>
 
 <h2 id="kitchen">Kitchen</h2>
