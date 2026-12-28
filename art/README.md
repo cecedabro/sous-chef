@@ -57,16 +57,17 @@ The rules of the loop:
 1. **Our recipe says which foods are in it, the photo only how they are served.** A photo of another dish is refused. Pizza dough gives no pizza.
 2. The painting is made from words, never from somebody's photo. The photos are only to look at and stay out of git and out of the app.
 3. The model says what it sees, first without a hint. The script decides if that is good.
-4. The painting is held next to the photo: the same shape, served in the same way?
+4. The painting is held next to the photo: the same shape, served in the same way? At the end a sanity check: points for how much the food is alike, and the colour of the main food, asked for each picture alone.
 5. Every dish is served in one thing from a fixed list: [servings.yaml](servings.yaml), from a pewter plate to a bamboo steamer.
-6. What fails gets a better description and one more try. After that: no picture. No photo: no picture either.
+6. Three rounds. What fails gets a better description, and after that a new one, from another photo when there is one. Then no picture. No photo: no picture either.
+7. Nothing is thrown away: `approved/` has the chosen paintings, `failed/` the best try of each failed dish and `failed.json` says why.
 
-All dishes go through one step before the next begins, so the two models change about four times in a run and not for every dish. It saves after each dish: stop it, and the same command goes on.
+All dishes go through one step before the next begins, so the two models change about six times in a run and not for every dish. It saves after each dish: stop it, and the same command goes on.
 
 ```bash
 export SOUS_CHEF_SEER=<address>        # the model that sees, OpenAI form, ends in /v1/chat/completions
 export SOUS_CHEF_SEER_KEY=<name>       # the NAME of its key in the keychain of this Mac, never the key
 export SOUS_CHEF_PAINTER=<command>     # the same as for the ingredients
-.venv/bin/python art/dish_photos.py ~/Pictures/dishes 10
+.venv/bin/python art/dish_photos.py ~/Pictures/dishes own 100          # 100 recipes with a photo on their own page
 .venv/bin/python art/dish_pictures.py all ~/Pictures/dishes      # then open ~/Pictures/dishes/index.html
 ```
