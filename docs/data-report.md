@@ -8,7 +8,7 @@
 |---|---|---|
 | ingredients | 1,734 |  |
 | with a nutrition profile of their own | 1,433 | 83% |
-| with a weight for a piece or a spoon | 620 | 36% |
+| with a weight for a piece or a spoon | 619 | 36% |
 | with a number in Wikidata | 1,436 | 83% |
 | with numbers in other databases | 810 | 47% |
 | with a page in the open cookbook | 366 | 21% |
@@ -25,7 +25,7 @@
 | recipes that name a pan or tray that matters | 1,390 |  |
 | recipes with nutrition in one serving | 819 |  |
 | cuisines on the map | 132 |  |
-| claims with a source | 13,421 |  |
+| claims with a source | 13,420 |  |
 
 Of the 36,922 ingredient lines in the recipes we understand 88% with confidence.
 
@@ -41,7 +41,7 @@ A profile always comes from one table. The first table that has the food wins; w
 | Norwegian Food Composition Table (Matvaretabellen) 2026 | 2121 | 535 | 22 |
 | Swedish Food Composition Database (Livsmedelsdatabasen) | 2606 | 5 | 337 |
 | Swiss Food Composition Database 7.1 | 1215 | 7 | 338 |
-| USDA FoodData Central, SR Legacy 2018 | 7793 | 205 | 457 |
+| USDA FoodData Central, SR Legacy 2018 | 7793 | 207 | 455 |
 
 ## Sources
 
@@ -394,6 +394,7 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | usda-sr-legacy | Yam, cooked, boiled, drained, or baked, with salt | yam | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Buckwheat groats, roasted, dry | buckwheat | dry, not cooked |
 | usda-sr-legacy | Pasta, cooked, unenriched, with added salt | pasta | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Winged beans, mature seeds, cooked, boiled, without salt | winged-bean | the ripe dry seeds; we eat the fresh pod |
 | usda-sr-legacy | Pigeon peas (red gram), mature seeds, cooked, boiled, with salt | toor-dal | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Winged beans, mature seeds, cooked, boiled, with salt | winged-bean | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Horseradish, prepared | horseradish | prepared with salt |
@@ -407,6 +408,7 @@ The name fitted, but the numbers or a rule did not. Is one of these right after 
 | usda-sr-legacy | Peanuts, all types, cooked, boiled, with salt | peanut | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Peanuts, all types, oil-roasted, with salt | peanut-oil | these are peanuts roasted in oil |
 | usda-sr-legacy | Peanuts, all types, dry-roasted, with salt | peanut | made with salt, fat or sugar that we would count twice |
+| usda-sr-legacy | Winged beans, mature seeds, raw | winged-bean | the ripe dry seeds; we eat the fresh pod |
 | usda-sr-legacy | Soybeans, mature seeds, cooked, boiled, with salt | soybean | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Yardlong beans, mature seeds, cooked, boiled, with salt | yardlong-bean | made with salt, fat or sugar that we would count twice |
 | usda-sr-legacy | Figs, dried, stewed | fig | stewed |
