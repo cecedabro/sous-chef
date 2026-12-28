@@ -8,7 +8,7 @@ Variety of common bean with reddish seeds and kidney shape. [Wikipedia](https://
 
 ## What it weighs
 
-decilitre: about 77.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beans, kidney, red, mature seeds, raw").
+decilitre: about 77.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beans, kidney, red, mature seeds, raw"); can drained: about 266 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beans, kidney, red, mature seeds, canned, drained solids").
 
 ## Diet
 

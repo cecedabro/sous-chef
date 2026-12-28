@@ -108,7 +108,7 @@ What is in one serving, counted before cooking by engine/portion.py. One row for
 
 The numbers of the recipes that have them.
 
-41,040 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
+41,742 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
 
 ## taste_food
 
@@ -160,7 +160,7 @@ An empty place in a profile, filled with the number of the same food in another 
 
 What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
 
-1,050 rows. Columns: `ingredient_id`, `unit`, `grams`, `code`.
+1,082 rows. Columns: `ingredient_id`, `unit`, `grams`, `code`.
 
 ## edible
 
@@ -242,5 +242,5 @@ LINEAGE. Every single thing we claim about an ingredient, with who says it and w
 
 ## claim
 
-14,707 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
+14,739 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
 

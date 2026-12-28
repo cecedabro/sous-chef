@@ -6,6 +6,10 @@
 
 Dry foodstuff used in baking. [Wikipedia](https://en.wikipedia.org/wiki/Baking_mix) · [Wikidata Q798465](https://www.wikidata.org/wiki/Q798465)
 
+## What it weighs
+
+package: about 524 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cake, yellow, enriched, dry mix").
+
 ## Diet
 
 - vegan: maybe (our own allergen list and food groups, not checked by a person)

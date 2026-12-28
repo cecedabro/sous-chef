@@ -6,6 +6,10 @@
 
 Species of fish. Latin: *Melanogrammus aeglefinus*. [Wikipedia](https://en.wikipedia.org/wiki/Haddock) · [Nederlands](https://nl.wikipedia.org/wiki/Schelvis) · [Wikidata Q202406](https://www.wikidata.org/wiki/Q202406)
 
+## What it weighs
+
+fillet: about 193 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Fish, haddock, raw").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

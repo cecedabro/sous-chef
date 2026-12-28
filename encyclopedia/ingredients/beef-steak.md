@@ -6,6 +6,10 @@
 
 Flat cut of beef. [Wikipedia](https://en.wikipedia.org/wiki/Beefsteak) · [Nederlands](https://nl.wikipedia.org/wiki/Biefstuk) · [Wikidata Q10859394](https://www.wikidata.org/wiki/Q10859394)
 
+## What it weighs
+
+piece top sirloin: about 594 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beef, top sirloin, steak, separable lean and fat, trimmed to 1/8" fat, select, raw"); piece tenderloin: about 177 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Beef, tenderloin, steak, separable lean and fat, trimmed to 1/8" fat, choice, raw").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

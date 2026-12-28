@@ -8,7 +8,7 @@ Liquid that comes from the grated meat of a coconut. [Wikipedia](https://en.wiki
 
 ## What it weighs
 
-decilitre: about 102 g ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), "Coconut milk").
+decilitre: about 102 g ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), "Coconut milk"); can small: about 165 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Coconut milk, canned").
 
 ## Diet
 

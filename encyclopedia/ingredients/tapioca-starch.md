@@ -6,6 +6,10 @@
 
 Ingredient. [Wikidata Q57271754](https://www.wikidata.org/wiki/Q57271754)
 
+## What it weighs
+
+decilitre: about 54.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cornstarch").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

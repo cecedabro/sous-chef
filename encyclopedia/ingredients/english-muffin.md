@@ -6,6 +6,10 @@
 
 Small, round, flat yeast-leavened bread. [Wikipedia](https://en.wikipedia.org/wiki/English_muffin) · [Wikidata Q429483](https://www.wikidata.org/wiki/Q429483)
 
+## What it weighs
+
+piece: about 57 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Muffins, English, plain, enriched, with ca prop (includes sourdough)").
+
 ## Safety
 
 - allergen: contains gluten

@@ -27,7 +27,7 @@ class Weights(unittest.TestCase):
 
     def test_units_have_one_way_of_writing(self):
         for i, unit, *_ in ROWS:
-            self.assertRegex(unit, r'^(decilitre( (chopped|sliced))?|piece( (small|medium|large))?|slice|leaf|fillet|stick|cube|head|sprig)$', i)
+            self.assertRegex(unit, r'^(decilitre( (chopped|sliced|cooked))?|piece( (small|medium|large|top sirloin|tenderloin))?|slice( cooked)?|can( (small|drained))|package|leaf|fillet|stick|cube|head|sprig)$', i)
 
     def test_a_piece_is_never_of_another_food(self):
         self.assertEqual([r[:2] for r in ROWS if r[6] == 'close' and not r[1].startswith('decilitre')], [])
@@ -41,6 +41,7 @@ class Weights(unittest.TestCase):
     def test_read_in_the_original(self):
         self.assertEqual(GRAMS['zucchini', 'piece'], 285)                    # Norway, 06.085
         self.assertEqual(GRAMS['bacon', 'slice'], 28)                        # America, 168277: "1 slice raw"
+        self.assertEqual(GRAMS['bacon', 'slice cooked'], 8.1)                # America, 167914: fried it weighs less than a third
         self.assertEqual(GRAMS['butter', 'stick'], 113)                      # America, 173430
         self.assertEqual(GRAMS['basil', 'leaf'], .5)                         # America, 172232: "5 leaves", 2.5 g
         self.assertAlmostEqual(GRAMS['self-rising-flour', 'decilitre'] * 2.366, 125, delta=.2)          # America, 168895: a cup is 125 g

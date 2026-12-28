@@ -6,6 +6,10 @@
 
 Common name for any of the species of fish in the genus Gadus, and sometimes also some members of the families Euclichthyidae, Moridae and Muraenolepididae. [Wikipedia](https://en.wikipedia.org/wiki/Cod) · [Wikidata Q13194939](https://www.wikidata.org/wiki/Q13194939)
 
+## What it weighs
+
+fillet: about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cod, farmed, raw").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

@@ -8,7 +8,7 @@ Salt cured pork belly, back, or side, sometimes smoked. [Wikipedia](https://en.w
 
 ## What it weighs
 
-slice: about 28 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pork, cured, bacon, unprepared").
+slice: about 28 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pork, cured, bacon, unprepared"); slice cooked: about 8.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pork, cured, bacon, cooked, baked").
 
 ## Diet
 

@@ -8,7 +8,7 @@ Domesticated bird kept by humans primarily as a food source. Latin: *Gallus gall
 
 ## What it weighs
 
-piece: about 990 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Chicken, with skin, raw").
+piece: about 990 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Chicken, with skin, raw"); decilitre cooked: about 59.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Chicken, roasting, meat only, cooked, roasted").
 
 ## Diet
 

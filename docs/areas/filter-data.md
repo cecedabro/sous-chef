@@ -42,7 +42,7 @@ Change only the rows of your own part. State: open, busy, ready (with the functi
 | D14 | 1 | What to say above the goal, and the upper limits | ready: the same place; S8 proposed |
 | D17 | 1 | Allergens of the 100 most used ingredients, then the next | ready for the first 300: `knowledge/allergen-checks.yaml`; the other 1,434 are open. Checked by AI in the sources, not by a person |
 | D15 | 1 | Missing values, the foods in most recipes first | ready: `data/fill/fill.csv`, 1,592 numbers for 512 ingredients. It works when engine reads it. Of the 694 dishes all eleven nutrients of the filter are then known for 609, was 219; folate for 679, was 162. S10 proposed |
-| D16 | 1 | Weights of a cup, a piece, a slice | ready: `data/fill/weights.csv`, 101 weights for 92 ingredients. It works when engine reads it: the dishes with numbers go from 694 to 752. Most others are stopped by something else, see the note below |
+| D16 | 1 | Weights of a cup, a piece, a slice | ready: `data/fill/weights.csv`, 133 weights for 121 ingredients (32 of them in wave 3, from the list of what stops most recipes). It works when engine reads it: the dishes with numbers go from 694 to 752. Most others are stopped by something else, see the note below |
 | D18 | 3 | Cuisines over borders and regional kitchens | open |
 
 ### UX

@@ -4,7 +4,7 @@
 
 ## What it weighs
 
-slice: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ham, boiled").
+slice: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Ham, boiled"); decilitre: about 59.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pork, cured, ham, whole, separable lean only, roasted").
 
 ## Diet
 

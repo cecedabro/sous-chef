@@ -2,6 +2,10 @@
 
 *gemengd vlees*, meat. 
 
+## What it weighs
+
+decilitre cooked: about 59.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Chicken, roasting, meat only, cooked, roasted").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
