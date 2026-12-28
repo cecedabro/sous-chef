@@ -5,7 +5,7 @@ from functools import cached_property
 from pathlib import Path
 
 from .effort import Work
-from .portion import Counted
+from .portion import Counted, Weighed
 from .tools import Need
 
 DB = Path(__file__).resolve().parent.parent/'data/knowledge.db'
@@ -170,8 +170,8 @@ class Knowledge:
         for r, n, amount, missing in self.db.execute('SELECT recipe_id, nutrient, amount, missing FROM recipe_nutrition'):
             if missing not in read: read[missing] = tuple(json.loads(missing))
             numbers[r][n] = (amount, read[missing])
-        return {r: Counted(people, why or '', lines, tuple(json.loads(out)), *((numbers.get(r, {}), {}) if people else ({}, numbers.get(r, {}))), pieces, piece or '')
-                for r, people, pieces, piece, why, lines, out in self.db.execute('SELECT recipe_id, servings, pieces, piece, why, lines, left_out FROM recipe_serving')}
+        return {r: Counted(people, why or '', lines, tuple(json.loads(out)), *((numbers.get(r, {}), {}) if people else ({}, numbers.get(r, {}))), pieces, piece or '', Weighed(grams, unweighed, no_grams or ''))
+                for r, people, pieces, piece, why, lines, out, grams, unweighed, no_grams in self.db.execute('SELECT recipe_id, servings, pieces, piece, why, lines, left_out, grams, unweighed, no_grams FROM recipe_serving')}
     @cached_property
     def places(self):
         """cuisine -> [(country code, country, place, region, continent)]"""

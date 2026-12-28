@@ -102,7 +102,7 @@ The pans, trays and dishes of a size or kind that not every dish needs, see engi
 
 What is in one serving, counted by engine/portion.py from the raw food, times what is left after cooking where a table says it. One row for every recipe; `why` says why there are no numbers, NULL = there are.
 
-4,267 rows. Columns: `recipe_id`, `servings`, `pieces`, `piece`, `why`, `lines`, `left_out`.
+4,267 rows. Columns: `recipe_id`, `servings`, `pieces`, `piece`, `why`, `lines`, `left_out`, `grams`, `unweighed`, `no_grams`.
 
 ## cooking_kind
 
@@ -124,7 +124,7 @@ How heavy food is after cooking, divided by before (data/fill/cooking-weight.csv
 
 The numbers of the recipes that have them.
 
-116,424 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
+116,586 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
 
 ## taste_food
 

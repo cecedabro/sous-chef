@@ -17,7 +17,7 @@ from engine.allergens import compared
 from engine.answer import NO, UNKNOWN, YES, Answer
 from engine.cuisines import inside
 from engine.effort import LEVELS, duration, effort
-from engine.portion import breakdown, dish_weight, load
+from engine.portion import breakdown, load
 from . import goals, kitchen
 from .find import Recent
 
@@ -50,6 +50,7 @@ class Wish:
     allergies: tuple = ()                               # allergens that must not be in it
     without: tuple = ()                                 # ingredients you do not like
     per_serving: dict = field(default_factory=dict)     # {nutrient: (at least or None, at most or None)}, what Kitchen.per_serving() gives
+    per_100: dict = field(default_factory=dict)         # the same, in 100 g of the dish: Kitchen.per_100()
     of_day: dict = field(default_factory=dict)          # {vitamin or mineral: one of goals.STEPS}
     maybe: tuple = ()                                   # filters of which you also want to see the dishes that we do not know. Never allergies
     you: dict = field(default_factory=dict)             # what Kitchen.about() gives, for the goals of a day
@@ -61,9 +62,10 @@ class Wish:
         if self.home not in ('', *HOME) or self.diet not in ('', *DIETS) or set(self.effort) - set(LEVELS) or set(self.tools) - set(tools.TOOLS) or not isinstance(self.minutes, int):
             raise ValueError(f'this filter does not exist: {self}')
         object.__setattr__(self, 'per_serving', {n: tuple(x) for n, x in self.per_serving.items() if tuple(x) != (None, None)})
-        if set(self.per_serving) - set(kitchen.PER_SERVING) or set(self.of_day) - set(goals.DISH['nutrients']) or set(self.of_day.values()) - set(goals.STEPS):
-            raise ValueError(f'no such nutrient or amount: {self.per_serving} {self.of_day}')
-        for least, most in self.per_serving.values():
+        object.__setattr__(self, 'per_100', {n: tuple(x) for n, x in self.per_100.items() if tuple(x) != (None, None)})
+        if set(self.per_serving) - set(kitchen.PER_SERVING) or set(self.per_100) - set(kitchen.PER_100) or set(self.of_day) - set(goals.DISH['nutrients']) or set(self.of_day.values()) - set(goals.STEPS):
+            raise ValueError(f'no such nutrient or amount: {self.per_serving} {self.per_100} {self.of_day}')
+        for least, most in (*self.per_serving.values(), *self.per_100.values()):
             if not all(x is None or isinstance(x, (int, float)) and x >= 0 for x in (least, most)) or None not in (least, most) and least > most:
                 raise ValueError(f'from {least} to {most} cannot be right')
         if 'allergies' in self.maybe:
@@ -127,6 +129,17 @@ class Serving:
     because: tuple
     servings: int | None
     parts: dict                                         # nutrient -> Part
+    doubt: str = ''                                     # why this portion is not a normal plate. '' = nothing strange. Show it with the numbers
+
+
+@dataclass(frozen=True)
+class Per100:
+    """What is in 100 g of the dish. The standard way to show it: it does not depend on for how many people the recipe says it is"""
+    known: bool
+    because: tuple                                      # not known: why. Known: what is not in it
+    grams: int | None                                   # the whole dish, about
+    parts: dict                                         # nutrient -> Part, without goal and percent. {} = not known
+    says: str = 'In 100 g of all ingredients together, as they go in, with the water that pasta or rice takes up. Water that cooks away is not taken off, so 100 g on your plate can have a little more.'      # always show it
 
 
 @dataclass(frozen=True)
@@ -135,7 +148,7 @@ class Breakdown:
     name: str
     unit: str
     total: float | None                                 # None: of none of its foods
-    per: str                                            # 'serving', or 'dish': the whole dish, because the recipe does not say for how many people it is
+    per: str                                            # '100 g', 'serving', or 'dish': the whole dish, because the recipe does not say for how many people it is
     servings: int | None
     complete: bool                                      # False: the real total is this or more
     gives: tuple                                        # engine.portion.Gives, the most first
@@ -164,7 +177,7 @@ class Filters:
         """The wish that somebody starts with: what Me says. more: what is different this time
 
         A standard for one serving would hide most dishes, because we cannot count them. So those stay, and notes() says it."""
-        return Wish(**{'per_serving': mine.per_serving(), 'maybe': ('per_serving',), 'you': mine.about(), 'diet': mine.diet(), 'tools': mine.tools(), 'allergies': tuple(mine.get('allergies', [])), 'without': tuple(i for i in mine.dislikes() if i in self.k.names), **more})
+        return Wish(**{'per_serving': mine.per_serving(), 'per_100': mine.per_100(), 'maybe': ('per_serving', 'per_100'), 'you': mine.about(), 'diet': mine.diet(), 'tools': mine.tools(), 'allergies': tuple(mine.get('allergies', [])), 'without': tuple(i for i in mine.dislikes() if i in self.k.names), **more})
 
     # ---- does it exist?
     def strange(self, wish):
@@ -287,8 +300,8 @@ class Filters:
     @filter('per_serving', 'cannot be counted: the recipe does not say for how many people it is, or an amount is missing')
     def in_a_serving(self, hit, wish):
         c = self.k.recipe_servings[hit.id]
-        if c.why:
-            return Answer(UNKNOWN, (c.why,))
+        if c.why or c.doubt:
+            return Answer(UNKNOWN, (c.why or c.doubt,))
         answers = []
         for n, (least, most) in wish.per_serving.items():
             (amount, missing), (name, _, unit, _) = c.amounts[n], self.k.nutrients[n]
@@ -296,11 +309,26 @@ class Filters:
             answers.append(self.compare(name, got, f'{got} {unit} in one serving', missing, least, most))
         return together(answers)
 
+    @filter('per_100', 'cannot be counted per 100 g: we do not know what the dish weighs, or an amount is missing')
+    def in_100_g(self, hit, wish):
+        c, answers = self.k.recipe_servings[hit.id], []
+        for n, (least, most) in wish.per_100.items():
+            found, (name, _, unit, _) = c.in_100(n), self.k.nutrients[n]
+            if not found:
+                return Answer(UNKNOWN, (c.weighed.why if c.per else c.why,))
+            amount, missing, surely = found
+            digits = 0 if n == 'energy-kcal' else 1                 # what a page shows
+            got, sure = (None if x is None else round(x, digits) for x in (amount, surely))
+            if missing and got is not None:                         # what is missing has a weight too, so only the least is certain
+                got = sure
+            answers.append(self.compare(name, got, f'{got:g} {unit} in 100 g' if got is not None else '', missing, least, most))
+        return together(answers)
+
     @filter('of_day', 'have a food without a number for it, or cannot be counted')
     def of_a_day(self, hit, wish):
         c, need = self.k.recipe_servings[hit.id], goals.of_a_day(wish.you)
-        if c.why:
-            return Answer(UNKNOWN, (c.why,))
+        if c.why or c.doubt:
+            return Answer(UNKNOWN, (c.why or c.doubt,))
         answers = []
         for n, step in wish.of_day.items():
             amount, missing = c.amounts[n]
@@ -330,7 +358,19 @@ class Filters:
             parts[n] = Part(name, amount, unit, amount is not None and not missing, missing, goal and goal.amount, goals.percent(amount, goal.amount) if goal and amount is not None else None,
                             goal.note if goal else '', goals.too_much(n, c.amounts, goal.amount) if goal else '')
         out = len(c.left_out)
-        return Serving(True, (f'an estimate, with what cooking takes away where we know it, for {c.servings} {"person" if c.servings == 1 else "people"}', *([f'{out} of its {c.lines} lines {"is" if out == 1 else "are"} not in it: {"; ".join(c.left_out)}'] if out else ())), c.servings, parts)
+        return Serving(True, (f'an estimate, with what cooking takes away where we know it, for {c.servings} {"person" if c.servings == 1 else "people"}', *([f'{out} of its {c.lines} lines {"is" if out == 1 else "are"} not in it: {"; ".join(c.left_out)}'] if out else ())), c.servings, parts, c.doubt)
+
+    def per_100(self, recipe):
+        """100 g of the dish, also when the recipe does not say for how many people it is -> Per100"""
+        c = self.k.recipe_servings[recipe]
+        if not c.per or not c.weighed.grams:
+            return Per100(False, (c.weighed.why if c.per else c.why,), None, {})
+        parts = {}
+        for n in self.k.nutrients:
+            amount, missing, _ = c.in_100(n)
+            parts[n] = Part(self.k.nutrients[n][0], amount, self.k.nutrients[n][2], amount is not None and not missing, missing, None, None, '', '')
+        out = len(c.left_out)
+        return Per100(True, (f'{out} of its {c.lines} lines {"is" if out == 1 else "are"} not in it: {"; ".join(c.left_out)}',) if out else (), round(c.weighed.grams), parts)
 
     def whole_dish(self, recipe):
         """{nutrient: Part} of the whole dish, only for a recipe that does not say for how many people it is; else {}. No goal and no percent: a pan of soup is not somebody's day"""
@@ -343,26 +383,26 @@ class Filters:
 
     def normal_portion(self, recipe):
         """One bowl of the soup -> NormalPortion. None: the recipe says for how many people it is, we have no portion for this kind of dish, or we do not know what the dish weighs"""
-        whole, info = self.k.recipe_servings[recipe].whole, self.finder.info[recipe]
+        c, info = self.k.recipe_servings[recipe], self.finder.info[recipe]
+        whole, dish = c.whole, c.weighed.grams
         kind, words, grams = self.portion_of.get(info['category'], ('', '', 0))
         if not whole or not kind or kind == 'egg-dish' and not OMELETTE.search(info['title']):
             return None
-        dish = dish_weight(self.k, self.finder.page(recipe)['lines'])
         kcal = whole['energy-kcal'][0]
         if not dish or dish < grams or not kcal or kcal / dish * 100 > DENSEST.get(kind, 900):
             return None
         parts = {n: Part(p.name, p.amount and p.amount * grams / dish, p.unit, p.complete, p.missing, None, None, '', '') for n, p in self.whole_dish(recipe).items()}
         return NormalPortion(words, grams, round(dish), parts)
 
-    def breakdown(self, recipe, nutrient):
-        """Which food gives how much of this number. -> Breakdown, or None when the dish has no numbers"""
+    def breakdown(self, recipe, nutrient, per=''):
+        """Which food gives how much of this number. per: '100 g', or not said: one serving, or the whole dish when we know no serving. -> Breakdown, or None when the dish has no numbers"""
         c = self.k.recipe_servings[recipe]
-        if not c.per:
+        if not c.per or per == '100 g' and not c.weighed.grams:
             return None
-        total, missing = (c.amounts or c.whole)[nutrient]
+        total, missing = c.in_100(nutrient)[:2] if per == '100 g' else (c.amounts or c.whole)[nutrient]
         name, _, unit, _ = self.k.nutrients[nutrient]
-        gives = breakdown(self.k, self.finder.page(recipe)['lines'], nutrient, c.servings) if total is not None else ()
-        return Breakdown(name, unit, total, c.per, c.servings, total is not None and not missing, gives, missing)
+        gives = breakdown(self.k, self.finder.page(recipe)['lines'], nutrient, c.weighed.grams / 100 if per == '100 g' else c.servings) if total is not None else ()
+        return Breakdown(name, unit, total, per or c.per, c.servings, total is not None and not missing, gives, missing)
 
     # ---- all together
     def on(self, wish):
