@@ -261,3 +261,6 @@ What it needs from the other chats: see [the list above](#what-version-1-of-the-
 | U35 | 2026-12-28 | A guest sees only the tabs Cook and Learn, on every page the line that we do not know their allergies, and dishes at once instead of "your kitchen is empty". No "missing" with a dish or an ingredient | Proposed |
 | U36 | 2026-12-28 | Account, invites and people stand below Me as it is now. An invite asks one number of people, so there is no switch between one person and a group. The page of an invite asks the server what the invite says, with the code in the form and never in an address | Proposed |
 | U37 | 2026-12-28 | Deleting an account asks the password, removing somebody asks their name. Both in a window, both in red | Proposed |
+| U40 | 2026-12-28 | Nutrition of a dish is per 100 g, and the title says "an estimate". A share of a day stands only with the numbers for one person, never with 100 g | Agreed |
+| U41 | 2026-12-28 | "For one person" stays as the second choice, with a warning when it cannot be a normal plate. When we do not know the weight of a dish, the old numbers stay, with the reason | Proposed |
+| U42 | 2026-12-28 | A card on Cook says per 100 g too. When you filter on nutrition it says "in one serving", because the filter counts that | Proposed |

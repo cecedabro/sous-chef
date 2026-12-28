@@ -17,7 +17,7 @@ class Recipe(unittest.TestCase):
         cls.app = create(cls.kitchen)
         cls.web = TestClient(cls.app, base_url='http://localhost', headers={'origin': 'http://localhost'})
         cls.k = cls.app.state.k
-        per = lambda what: next(r for r, s in cls.k.recipe_servings.items() if s.per == what)
+        per = lambda what: next(r for r, s in cls.k.recipe_servings.items() if s.per == what and (what != 'dish' or not s.weighed.grams))      # a dish whose weight we do not know
         cls.person, cls.dish, cls.none = per('serving'), per('dish'), per('')
 
     def page(self, r, query=''):
@@ -29,13 +29,41 @@ class Recipe(unittest.TestCase):
     def energy(page):
         return float(re.search(r'data-key="energy-kcal".*?<b>(?:≥ )?([\d,.]+) kcal', page, re.S)[1].replace(',', ''))
 
-    def test_the_page_shows_the_numbers_of_the_filter(self):
+    def test_the_page_shows_the_numbers_of_the_engine(self):
+        """100 g when we know what the dish weighs, else one serving or the whole dish"""
         filters = Filters(Finder(self.k))
         for what, get in (('serving', lambda r: filters.serving(r, self.kitchen.about()).parts), ('dish', filters.whole_dish)):
-            for r in [r for r, s in self.k.recipe_servings.items() if s.per == what][::150]:
-                want = get(r)['energy-kcal'].amount
+            for r in [r for r, s in self.k.recipe_servings.items() if s.per == what][::120]:
+                hundred, page = filters.per_100(r), self.page(r)
+                want = (hundred.parts if hundred.known else get(r))['energy-kcal'].amount
+                self.assertIn('Nutrition ' + ('per 100 g' if hundred.known else {'serving': 'for one person', 'dish': 'of the whole dish'}[what]) + ', an estimate', page, r)
                 if want is not None:
-                    self.assertAlmostEqual(self.energy(self.page(r)), want, delta=max(1, want * .01), msg=r)
+                    self.assertAlmostEqual(self.energy(page), want, delta=max(1, want * .01), msg=r)
+
+    def test_100_g_says_what_it_is_and_never_a_share_of_a_day(self):
+        filters = Filters(Finder(self.k))
+        r = next(r for r, s in self.k.recipe_servings.items() if s.per == 'serving' and filters.per_100(r).known)
+        for query in ('', '?value=iron', '?value=protein'):
+            page = self.page(r, query)
+            self.assertIn(filters.per_100(r).says, page)
+            for words in ('of a day', 'share of a day', '% of a week'):
+                self.assertNotIn(words, page)
+        self.assertIn('Iron, in 100 g', self.page(r, '?value=iron'))
+        page = self.page(r, '?per=portion&value=iron')
+        self.assertIn('Iron, for one person', page)
+        self.assertIn('of a day', page)
+
+    def test_a_portion_that_cannot_be_says_so(self):
+        filters = Filters(Finder(self.k))
+        r, doubt = next((r, d) for r, s in self.k.recipe_servings.items() if s.per == 'serving' and filters.per_100(r).known for d in [filters.serving(r, {}).doubt] if d)
+        self.assertNotIn(doubt, self.page(r))
+        self.assertIn(doubt, self.page(r, '?per=portion'))
+
+    def test_the_card_says_of_what_the_numbers_are(self):
+        self.assertIn(' per 100 g</p>', unescape(self.web.get('/cook?q=potato').text))
+        only = unescape(self.web.get('/cook?f=1&protein=20&protein-is=least').text)
+        self.assertIn(' in one serving</p>', only)
+        self.assertNotIn(' per 100 g</p>', only)
 
     def test_numbers_always_stand_with_the_disclaimer(self):
         for r in (self.person, self.dish):

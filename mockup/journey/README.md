@@ -181,3 +181,10 @@ The app itself, with made-up people and food. Different from round 21: invites s
 
 ![Phone](22-accounts-in-the-app/phone.png)
 ![Laptop](22-accounts-in-the-app/laptop.png)
+
+## 24. Nutrition per 100 g (28 December 2026)
+
+The app itself, with pretend food. Per 100 g is the standard now; one person is the second choice, and says so when it cannot be right. The dish is the Pickert that Cédric named.
+
+![Phone](24-nutrition-per-100-g/phone.png)
+![Laptop](24-nutrition-per-100-g/laptop.png)
