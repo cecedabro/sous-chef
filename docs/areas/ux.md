@@ -41,6 +41,7 @@ The one place for what this chat still has to do. Numbers in brackets are the po
 | 7 | Cook: the map (9) | The blocks of round 11 are in the filter, with the real numbers. A real map comes later |
 | 8 | Me: weekly goals that fill themselves in (2). Recipe: share of your week (11) | Needs engine: weekly goals |
 | 9 | Learn in a better order, and the why of an idea without the wall of text (points 14 and 5 of [21:45](../feedback/2026-12-27-2145.md)) | Mock-up 14, waits for his yes |
+| 10 | The recipe page, wave 3 step 2: macros and vitamins, what each ingredient gives, save, go on where you were. **Nutrition always shows where it comes from** (Cédric, 28 December, through the main chat): one short line with the numbers, "an estimate from the ingredients, not measured, not medical advice". Behind a tap, for each ingredient: how much, which food table, how it was cooked and what that changes. The number first, the rest quiet | Waits for engine's first and second pull request, and the form they send |
 
 ## How going from page to page works
 
