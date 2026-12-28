@@ -108,17 +108,17 @@ What is in one serving, counted by engine/portion.py from the raw food, times wh
 
 What is left of a nutrient after cooking (data/fill/cooking.csv), and which ingredient is which kind of food there (knowledge/cooking.yaml). No row: NOT KNOWN, then it is counted raw.
 
-0 rows. Columns: `ingredient_id`, `kind`.
+710 rows. Columns: `ingredient_id`, `kind`.
 
 ## cooking_left
 
-0 rows. Columns: `kind`, `method`, `liquid`, `nutrient`, `share`, `source_id`, `line`.
+3,511 rows. Columns: `kind`, `method`, `liquid`, `nutrient`, `share`, `source_id`, `line`.
 
 ## recipe_nutrition
 
 The numbers of the recipes that have them.
 
-114,804 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
+117,504 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
 
 ## taste_food
 
@@ -170,7 +170,7 @@ An empty place in a profile, filled with the number of the same food in another 
 
 What one piece, clove, slice or spoon weighs. Only from a table, never guessed.
 
-1,049 rows. Columns: `ingredient_id`, `unit`, `grams`, `code`.
+1,081 rows. Columns: `ingredient_id`, `unit`, `grams`, `code`.
 
 ## edible
 
@@ -252,5 +252,5 @@ LINEAGE. Every single thing we claim about an ingredient, with who says it and w
 
 ## claim
 
-14,706 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
+14,738 rows. Columns: `ingredient_id`, `what`, `says`, `source_id`, `record`, `url`, `how`.
 
