@@ -497,8 +497,7 @@ def main():
          9937: ("Woman's Institute Library of Cookery, vol. 3", "Woman's Institute", '1918 to 1923', 'Soup, meat, poultry, fish'), 9938: ("Woman's Institute Library of Cookery, vol. 4", "Woman's Institute", '1918 to 1923', 'Salads, cold desserts, cakes, pastry'),
          9939: ("Woman's Institute Library of Cookery, vol. 5", "Woman's Institute", '1918 to 1923', 'Fruit, drinks, meal planning'), 69370: ('Leaves from our Tuscan Kitchen', 'Janet Ross', '1899', 'Vegetables the Tuscan way'),
          64339: ('Nieuw volledig Oost-Indisch kookboek', 'J. M. J. Catenius-van der Meijden', '1902', 'Indonesian and Dutch East Indies cooking, in Dutch'), 75027: ('La Cuisine Creole', 'Lafcadio Hearn', '1885', 'New Orleans Creole cooking'),
-         76573: ('Chinese recipes', 'Nellie C. Wong', 'early 20th century', 'Chinese home cooking'), 25914: ('The Khaki Kook Book', 'Mary Kennedy Core', '1917', 'Indian cooking for a Western kitchen'),
-         8102: ('The Forme of Cury', 'The master-cooks of King Richard II, edited by Samuel Pegge', 'about 1390, printed 1780', 'English court cooking of the Middle Ages, in Middle English'),
+                  8102: ('The Forme of Cury', 'The master-cooks of King Richard II, edited by Samuel Pegge', 'about 1390, printed 1780', 'English court cooking of the Middle Ages, in Middle English'),
          26567: ('Le Viandier de Taillevent', 'Guillaume Tirel, called Taillevent', '14th century, old print', 'French court cooking of the Middle Ages, in old French')}
     br = []
     for i, (ti, au, yr, wh) in B.items():
