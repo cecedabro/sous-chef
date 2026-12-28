@@ -140,7 +140,7 @@ class Context:
         """A page. `said` and `undo` are what the last button did."""
         return self._pages.TemplateResponse(request, template + '.html', dict(
             k=self.k, names=self.k.names, here=request.url.path, up=above(request.url), version=self.version,
-            picture=self.pictures.url, faces=self.faces,
+            picture=self.pictures.url, painting=self.pictures.dish, faces=self.faces,
             undo=request.query_params.get('undo'), said=request.query_params.get('said', '')[:300], again=request.query_params.get('again', '')[:200],
             to_buy=len({x['ingredient'] or x['text'] for x in self.kitchen.shopping()}), ai=config() is not None or self.send is not None, **more), status_code=status)
 
