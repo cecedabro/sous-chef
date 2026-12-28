@@ -6,6 +6,10 @@
 
 Type of meat cut. [Wikipedia](https://en.wikipedia.org/wiki/Pork_chop) · [Wikidata Q860985](https://www.wikidata.org/wiki/Q860985)
 
+## What it weighs
+
+piece: about 185 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pork, fresh, loin, top loin (chops), boneless, separable lean only, raw").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

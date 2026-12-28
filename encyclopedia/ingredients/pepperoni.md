@@ -6,6 +6,10 @@
 
 American variety of salami, usually made from cured pork and beef mixed together. [Wikipedia](https://en.wikipedia.org/wiki/Pepperoni) · [Nederlands](https://nl.wikipedia.org/wiki/Pepperoni) · [Wikidata Q855131](https://www.wikidata.org/wiki/Q855131)
 
+## What it weighs
+
+slice: about 2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Pepperoni, beef and pork, sliced").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

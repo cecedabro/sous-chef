@@ -8,7 +8,7 @@ Cracker confectionery usually sweetened with honey. [Wikipedia](https://en.wikip
 
 ## What it weighs
 
-decilitre crushed: about 35.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cookies, graham crackers, plain or honey (includes cinnamon)").
+decilitre crushed: about 35.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cookies, graham crackers, plain or honey (includes cinnamon)"); piece: about 14 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cookies, graham crackers, plain or honey (includes cinnamon)").
 
 ## Diet
 

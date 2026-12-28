@@ -2,7 +2,8 @@
 
 Every line says in which row of which table it stands. The grams are read there by this script, never typed. Europe first; America (us:) where Europe has nothing.
 A cup or a spoon is written as grams per decilitre, as everywhere in the app: the spoons in our recipes are American, the Norwegian ones are smaller.
-Not here: chicken wings, because some recipes count half ones; bay leaves and fresh oregano, because no table weighs them.
+Not here: chicken wings, because some recipes count half ones and the tables weigh them with the bone or without the skin; a slab of spareribs and a cup of crumbled
+cornbread, because no table weighs them; a boneless pork loin roast, because the only one is a whole loin of 2.2 kg; ground crayfish; a loaf of bread; bay leaves and fresh oregano, because no table weighs them.
 Bacon and mint are weighed raw: a slice of bacon that is fried already weighs less than half.
 Only the food itself. For a cup or a spoon a food that is as heavy may stand in, and then it says `close`; for a piece never.
 """
@@ -77,6 +78,39 @@ date, decilitre | us:171726 | cup, chopped
 pineapple, decilitre | us:169124 | cup, chunks
 desiccated-coconut, decilitre | us:168586 | cup, shredded | close
 coconut, decilitre | us:170169 | cup, shredded
+wave 3: what stops the most recipes (cooked = weighed after cooking)
+chicken, decilitre cooked | us:172395 | cup, chopped or diced
+turkey, decilitre cooked | us:172395 | cup, chopped or diced | close
+mixed-meat, decilitre cooked | us:172395 | cup, chopped or diced | close
+ham, decilitre | us:168284 | cup
+cooked-ham, decilitre | us:168284 | cup
+bacon, slice cooked | us:167914 | slice cooked
+chicken-thigh, piece | no:03.330 | pcs
+pork-chop, piece | us:168251 | chop
+pork-tenderloin, piece | us:168312 | roast (Yield from 1 raw roast, with refuse, weighing 504g)
+beef-steak, piece top sirloin | us:169551 | steak
+beef-steak, piece tenderloin | us:169545 | steak
+pepperoni, slice | us:174575 | piece
+pigeon, piece | us:171079 | squab
+cod, fillet | no:04.326 | fillet
+haddock, fillet | us:171964 | fillet
+tilapia, fillet | us:175176 | fillet
+red-snapper, fillet | us:173698 | fillet
+shrimp, piece large | no:04.340 | pcs
+sugar, cube | no:09.002 | pcs
+feta, decilitre | no:01.188 | decilitre
+coconut-milk, can small | no:06.701 | box (small)
+kidney-bean, can drained | us:174285 | can drained solids
+split-pea, decilitre | us:172428 | cup
+edamame, decilitre | us:168410 | cup
+wheat-germ, decilitre | us:168892 | cup
+tapioca-starch, decilitre | us:169698 | cup | close
+matzo, piece | us:172740 | matzo
+english-muffin, piece | us:174994 | muffin
+cracker, piece | us:172746 | cracker square
+graham-cracker, piece | us:174957 | large rectangular piece or 2 squares or 4 small rectangular pieces
+wafer, piece | us:174973 | medium
+cake-mix, package | us:174947 | package (18.50 oz)
 sauce, stock and drink
 stock, decilitre | no:12.004 | decilitre
 stock-cube, cube | us:171562 | cube

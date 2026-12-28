@@ -8,7 +8,7 @@ Very fine sugar. [Wikidata Q3502834](https://www.wikidata.org/wiki/Q3502834)
 
 ## What it weighs
 
-teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sugar, white, caster sugar, cube sugar"); tablespoon: about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sugar, white, caster sugar, cube sugar"); decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sugar, white, caster sugar, cube sugar").
+teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sugar, white, caster sugar, cube sugar"); tablespoon: about 13 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sugar, white, caster sugar, cube sugar"); decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sugar, white, caster sugar, cube sugar"); cube: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Sugar, white, caster sugar, cube sugar").
 
 ## Diet
 

@@ -6,6 +6,10 @@
 
 Preparation of soybeans eaten in East Asian cuisines. [Wikipedia](https://en.wikipedia.org/wiki/Edamame) · [Nederlands](https://nl.wikipedia.org/wiki/Edamame) · [Wikidata Q1377879](https://www.wikidata.org/wiki/Q1377879)
 
+## What it weighs
+
+decilitre: about 49.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Edamame, frozen, unprepared").
+
 ## Diet
 
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

@@ -6,6 +6,10 @@
 
 Section of chicken leg. [Wikidata Q102354615](https://www.wikidata.org/wiki/Q102354615)
 
+## What it weighs
+
+piece: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Chicken, thigh (leg without drumstick), with skin, raw").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

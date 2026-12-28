@@ -6,6 +6,10 @@
 
 Thin, crispy type of biscuit. [Wikipedia](https://en.wikipedia.org/wiki/Wafer) · [Wikidata Q117072235](https://www.wikidata.org/wiki/Q117072235)
 
+## What it weighs
+
+piece: about 4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cookies, vanilla wafers, lower fat").
+
 ## Diet
 
 - vegan: maybe (our own allergen list and food groups, not checked by a person)

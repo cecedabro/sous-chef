@@ -6,6 +6,10 @@
 
 Decapod crustaceans. [Wikipedia](https://en.wikipedia.org/wiki/Shrimp) · [Wikidata Q1517781](https://www.wikidata.org/wiki/Q1517781)
 
+## What it weighs
+
+piece large: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "King prawns, raw").
+
 ## Diet
 
 - vegan: no ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)

@@ -8,7 +8,7 @@ Brined white cheese from Greece. [Wikipedia](https://en.wikipedia.org/wiki/Feta)
 
 ## What it weighs
 
-decilitre crumbled: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, feta"); decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, grated").
+decilitre crumbled: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Cheese, feta"); decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Cheese, goat milk, Feta").
 
 ## Diet
 
