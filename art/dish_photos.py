@@ -3,6 +3,7 @@
 
     python3 art/dish_photos.py FOLDER 10          10 dishes, a fixed random choice (100 has the same first 10)
     python3 art/dish_photos.py FOLDER 11-20       number 11 to 20 of that same order
+    python3 art/dish_photos.py FOLDER own 100     100 dishes that have a photo on their own page, in that same order. Quick: no search
     python3 art/dish_photos.py FOLDER name ...    these recipes, by their id: p/pupusas nl/borsjtsj
 
 First the photos on the recipe's own page on Wikibooks, then the main photo of its page on Wikipedia, the Commons category
@@ -14,6 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MOST, WIDE, SMALLEST = 5, 960, 300                               # photos per dish; pixels: how wide we ask, and the least it must be
+PAUSE = 6.5                                                      # seconds between two questions: who gives no contact address may ask 10 a minute (mediawiki.org, Wikimedia APIs/Rate limits)
 AGENT = {'User-Agent': 'CookbookCatalogueBot/0.1 (generic research client)'}
 NOT_A_DISH = ('Spice mix recipes', 'Beverage recipes')           # later: these need another kind of picture
 
@@ -22,8 +24,15 @@ class Busy(Exception):
     """The wiki gave an error in place of an answer"""
 
 
+last = {}                                                        # host -> when we last asked it something
+
+
 def get(url, tries=4):
+    host = urllib.parse.urlsplit(url).netloc
+    kind, pause = ('photos', 2) if host.startswith('upload.') else ('questions', PAUSE)
     for n in range(tries):
+        time.sleep(max(0, last.get(kind, 0) + pause - time.time()))
+        last[kind] = time.time()
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=AGENT), timeout=30) as r:
                 return r.read()
@@ -101,10 +110,33 @@ def recipes(db, names, first, last):
     return [rows[x] for x in good[first - 1:last]]
 
 
+def with_own_photo(rows, n):
+    """The first n recipes with a main photo on their own page, and that photo -> [(recipe, photo)]. 50 pages in one question, so it is few questions"""
+    out = []
+    for k in range(0, len(rows), 100):
+        if len(out) >= n:
+            break
+        for lang in ('en', 'nl'):
+            some, host = [r for r in rows[k:k + 100] if urllib.parse.urlsplit(r[4]).netloc.startswith(lang + '.')], f'{lang}.wikibooks.org'
+            for m in range(0, len(some), 50):
+                page = {urllib.parse.unquote(r[4].split('/wiki/')[1]).split('#')[0].replace('_', ' '): r for r in some[m:m + 50]}
+                q = dict(action='query', format='json', prop='pageimages', piprop='name', pilimit=50, titles='|'.join(page))
+                answer = json.loads(get(f'https://{host}/w/api.php?{urllib.parse.urlencode(q)}'))
+                photo = {p['title']: p['pageimage'].replace('_', ' ') for p in answer.get('query', {}).get('pages', {}).values() if p.get('pageimage', '').lower().endswith(('.jpg', '.jpeg'))}
+                known = {x['title']: x for x in ask(host, titles='|'.join(f'File:{x}' for x in sorted(set(photo.values()))))} if photo else {}
+                out += [(page[t], {**known[x], 'found': 'on the page of the recipe'}) for t, x in photo.items() if t in page and x in known]
+        print(f'{len(out)} with a photo in the first {k + 100} recipes', flush=True)
+    place = {r[0]: i for i, r in enumerate(rows)}
+    return sorted(out, key=lambda x: place[x[0][0]])[:n]
+
+
 def main(folder, *what):
     span = re.fullmatch(r'(?:(\d+)-)?(\d+)', what[0]) if len(what) == 1 else None
     db, late, ran = sqlite3.connect(f'file:{ROOT/"data/knowledge.db"}?mode=ro', uri=True), [], []
-    for id, title, category, language, url, file in recipes(db, () if span else what, int(span[1] or 1) if span else 0, int(span[2]) if span else 0):
+    own = what[0] == 'own' and int(what[1])
+    ready = {r: photo for r, photo in with_own_photo(recipes(db, (), 1, 10 ** 6), own)} if own else {}
+    some = list(ready) if own else recipes(db, () if span else what, int(span[1] or 1) if span else 0, int(span[2]) if span else 0)
+    for id, title, category, language, url, file in some:
         to = Path(folder)/id.replace('/', '--')
         if (to/'dish.json').exists():
             had = json.loads((to/'dish.json').read_text(encoding='utf-8'))
@@ -113,7 +145,7 @@ def main(folder, *what):
         to.mkdir(parents=True, exist_ok=True)
         kept = []
         try:
-            found, searched = photos(title, url)
+            found, searched = ([ready[(id, title, category, language, url, file)]], 'not needed') if own else photos(title, url)
         except (Busy, urllib.error.URLError, TimeoutError) as e:
             late.append(id)                                      # no dish.json, so the next run tries it again
             print(f'{id}: later, {e}', flush=True)
@@ -131,12 +163,10 @@ def main(folder, *what):
             x['file'] = f'photo-{len(kept) + 1}.jpg'
             (to/x['file']).write_bytes(data)
             kept.append(x)
-            time.sleep(.5)
         half = to/'dish.part'
         half.write_text(json.dumps({'id': id, 'title': title, 'category': category, 'language': language, 'recipe': f'catalogue/{file}', 'search': searched, 'photos': kept}, indent=1, ensure_ascii=False), encoding='utf-8')
         half.replace(to/'dish.json')                             # only when all of it is there
         print(f'{id}: {len(kept)} photos, {sum(x["found"].startswith("on") for x in kept)} from its own page. Search: {searched}', flush=True)
-        time.sleep(.5)
 
 
 if __name__ == '__main__':

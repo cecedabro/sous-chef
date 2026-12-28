@@ -1,0 +1,20 @@
+# What a dish is served in. Every painting of a dish has exactly one of these: the model that sees chooses from this list, and the words go to the painter as they are.
+# name: {for: when to choose it, words: what the painter gets}. "The food" follows the words, so end with "in it" or "on it" in mind. Add one: a line here is enough.
+plate:          {for: "a dish on a flat plate: rice with a sauce, meat with vegetables, pancakes", words: "One round, slightly worn pewter dinner plate"}
+deep-plate:     {for: "pasta, risotto, a stew or a curry with much sauce", words: "One wide shallow white earthenware bowl"}
+soup-bowl:      {for: "soup, porridge, noodles in broth", words: "One round earthenware soup bowl"}
+small-bowl:     {for: "a dip, a sauce, a dressing, a spread, a chutney", words: "One small round blue and white Delft bowl"}
+large-bowl:     {for: "a salad, or a dish to share that is loose", words: "One large wide wooden bowl"}
+platter:        {for: "things to share: rolls, fritters, a roast, fried fish, stuffed vegetables", words: "One long oval pewter serving platter"}
+skillet:        {for: "what is fried or baked in the pan and served in it: eggs in sauce, a frittata, a hash, a steak, cornbread", words: "One round black cast-iron skillet with one long cast-iron handle that points to the right"}
+copper-pan:     {for: "what is made in a pan with a sauce and served in it: a pan sauce, a risotto, glazed or creamy vegetables, a saute", words: "One round shallow polished copper pan, copper on the outside and silver-grey tin on the inside, with one long brass handle that points to the right"}
+cocotte:        {for: "a stew, a braise, a soup or beans that come to the table in the big pot", words: "One big round open heavy enamelled cast-iron cocotte, a Dutch oven in deep dark green, with two small loop handles, one on each side"}
+oven-dish:      {for: "a gratin, a casserole, lasagne, a crumble", words: "One rectangular glazed earthenware oven dish"}
+pie-dish:       {for: "a pie, a tart, a quiche", words: "One round shallow earthenware pie dish"}
+cake-stand:     {for: "a whole cake", words: "One low round pewter cake stand"}
+board:          {for: "bread, pizza, cheese, sandwiches, dough", words: "One round wooden board"}
+bamboo-steamer: {for: "steamed buns and dumplings", words: "One round open bamboo steamer basket with a woven bottom"}
+basket:         {for: "small breads, rolls, biscuits, crackers", words: "One low woven basket lined with a white linen cloth"}
+small-plate:    {for: "cookies, sweets, small bites, one slice of something", words: "One small round blue and white Delft plate"}
+glass:          {for: "a cold drink, or a dessert in layers", words: "One clear footed glass"}
+jar:            {for: "jam, pickles, what is kept", words: "One clear glass jar without a lid"}
