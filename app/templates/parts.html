@@ -73,6 +73,10 @@
   'show': 'M2 12c3-5 6-7 10-7s7 2 10 7c-3 5-6 7-10 7s-7-2-10-7zM9 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0',
   'sort': 'M7 4v16M3 16l4 4 4-4M14 6h7M14 12h5M14 18h3',
   'name': 'M4 18l5-12 5 12M6 14h6M16 11h5l-5 7h5',
+  'group': 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z',
+  'season': 'M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2',
+  'home': 'M3 11l9-7 9 7M6 9v11h12V9M10 20v-6h4v6',
+  'state': 'M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-4 3-5c0 2 1 3 2 3c2-2 1-6 1-9z',
   'keep': 'M6 3h12v18l-6-5-6 5z',
   'more': 'M6 9l6 6 6-6'}[name] }}"/></svg>
 {% endmacro %}
@@ -134,4 +138,15 @@
 {% if food.without %}<p class="low">At least, because this is not in it: {{ food.without|join(', ') }}.</p>{% endif %}
 <ul>{% for g in food.gives %}<li><a href="/learn/ingredients/{{ g.ingredient }}">{{ pic(g.ingredient) }}<b class="first">{{ g.name }}</b></a><span class="n">{{ g.amount|number }} {{ v.unit }}</span>{{ level(g.share, of='of the ' ~ v.name) }}
 <details><summary><span>{{ g.grams|number }} g, {{ g.cooked or 'cooking not known' }}{% if g.change %}, {{ '+' if g.change > 0 else '−' }}{{ g.change|abs }}%{% endif %}</span></summary><p>The recipe: "{{ g.line|metric }}".</p><p>The table: {{ out(g.url, g.food) if g.url else g.food }}{{ ', ' ~ g.state|replace('-', ' ') if g.state|replace('-', ' ') not in g.food|lower }}. {{ k.cards[g.source].name if g.source in k.cards else g.source }}.{{ ' This is a food that comes close, not the same one.' if g.close }}</p><p>Cooking: {{ g.why }}.{% if g.factor %} {{ k.cards[g.factor].name if g.factor in k.cards else g.factor }}, "{{ g.factor_row }}".{% endif %}</p></details></li>{% else %}{% if not food.hardly %}<li>We could not find which ingredient gives it.</li>{% endif %}{% endfor %}</ul>{% if food.hardly %}<p class="soft">Almost nothing from: {{ food.hardly|join(', ') }}.</p>{% endif %}</section>
+{% endmacro %}
+
+{% macro slider(x, words='') %}
+{# The slider of a filter. x: its steps and where it stands. All the way to the left is "any" #}
+<input type="range" min="0" max="{{ x.steps|length }}" value="{{ x.step }}" style="--share:{{ (x.step / x.steps|length * 100)|round|int }}%" aria-label="{{ words }}">{% endmacro %}
+
+{% macro hit(h, by='') %}
+{# A food in the filter of Learn: how much is in it, of which food in which table, and what else must stand with the number #}
+<li class="hit" data-key="{{ h.id }}"><a href="/learn/ingredients/{{ h.id }}">{{ pic(h.id) }}<b class="first">{{ h.name }}</b>{% if by %}<span class="n">{% if h.amount is none %}<small>not known</small>{% else %}<b>{{ 'less than ' if h.less }}{{ h.amount|number }} {{ h.unit }}</b><small>in {{ h.grams|number }} g</small>{% endif %}</span>{% endif %}</a>
+{% if h.food %}<p class="soft">{{ out(h.url, h.food) if h.url else h.food }}{{ ', ' ~ h.state|replace('-', ' ') if h.state and h.state|replace('-', ' ') not in h.food|lower }}. {{ k.cards[h.source].name if h.source in k.cards else h.source }}{{ ', the closest food we found' if h.close }}</p>{% endif %}
+{% if by and h.small and h.amount is not none %}<p class="low">{{ h.small|capitalize }}</p>{% endif %}{% for t in h.notes %}<p class="soft">{{ t|capitalize }}</p>{% endfor %}</li>
 {% endmacro %}

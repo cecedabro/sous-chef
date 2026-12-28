@@ -1,0 +1,19 @@
+{% extends 'base.html' %}{% from 'parts.html' import icon, hit, switch with context %}{% block title %}Find a food{% endblock %}
+{% block main %}
+<h1>{{ 'Which food has the ' ~ ('least ' if f.choice.order else 'most ') ~ f.by ~ '?' if f.by else 'Find a food' }}</h1>
+<form action="/learn/find" id="choose" data-here="{{ f.here }}"><input type="hidden" name="f" value="1">
+<div class="row"><div class="grow"><input name="q" value="{{ f.choice.q }}" autocomplete="off" aria-label="Name of a food" placeholder="linzen, cheese"></div><button class="main">Find</button></div>
+{{ switch('per', f.per, f.choice.per, 'Per 100 g or per normal portion') }}
+<div class="labels"><button type="button" class="opens" data-section="sort" aria-haspopup="dialog">{{ icon('filter') }}Filter</button>{% for name, text, url in f.labels %}<span class="label{{ ' leaves' if not url }}" data-key="{{ text if name == 'allergies' and url else name }}"><button type="button" data-section="{{ name }}">{{ text }}</button>{% if url %}<a href="{{ url }}" data-soft aria-label="{{ 'Leave it out again' if name == 'allergies' else 'Take off: ' ~ text }}">×</a>{% endif %}</span>{% endfor %}</div>
+{% if not f.by %}<p class="hint">The most first:</p><div class="chips" data-key="top">{% for name, url in f.top %}<a class="chip" href="{{ url }}" data-soft>{{ name }}</a>{% endfor %}<button type="button" class="chip" data-section="sort">More</button></div>{% endif %}
+{% include 'foods-filter.html' %}
+</form>
+{% if wild %}<p class="warn">Some of these are wild plants. Only eat one when you are completely sure which plant it is.</p>{% endif %}
+{% if found.total %}<p class="soft">{{ '{:,}'.format(found.total) }} food{{ 's' if found.total != 1 }}{% if f.by and found.unsorted %}. Of {{ '{:,}'.format(found.unsorted) }} we do not know the {{ f.by }}{{ ' in a normal portion' if f.choice.per == 'portion' }}: they come last{% endif %}.{% if f.by and f.choice.per == '100 g' and not f.choice.order and found.hits[:10]|selectattr('small')|list %} Dried herbs and spices win per 100 g, but you eat little of them. <a href="{{ f.portion }}" data-soft>Compare normal portions</a>{% endif %}</p>
+<ul class="hits">{% for h in found.hits %}{{ hit(h, f.by) }}{% endfor %}</ul>
+{% if more %}<p class="row center gap"><a class="btn" data-swap href="{{ more }}">Show more</a></p>{% endif %}
+{% else %}<section class="card"><p><b>No food found.</b> {% if meant %}Did you mean <a href="/learn/find?q={{ meant|urlencode }}"><b>{{ meant }}</b></a>? {% endif %}Take something off, or <a href="{{ f.reset }}" data-soft>reset the filter</a>.</p></section>{% endif %}
+{% for name, (n, what, shown, url) in f.doubts.items() if n %}<p class="soft">Of {{ '{:,}'.format(n) }} foods we do not know {{ what }}. <a href="{{ url }}" data-soft>{{ 'Hide them' if shown else 'Show them too, if the rest fits' }}</a></p>{% endfor %}
+{% if f.wish.allergies %}<p class="soft">Foods with {{ f.wish.allergies|join(', ') }} are left out where we find it. In the others we found nothing, and that is no proof. Always read the label.</p>{% endif %}
+<p class="soft">Numbers from official food tables, for the food as the line below its name says. Not medical advice.</p>
+{% endblock %}

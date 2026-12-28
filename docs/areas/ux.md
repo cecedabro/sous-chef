@@ -11,6 +11,7 @@ You decide how the app looks and feels. Cédric decides about you: **show him a 
 | What an element consists of | [parts.html](../../app/templates/parts.html), one macro for each |
 | Which elements a page has, and in which order | `app/templates/<page>.html` |
 | The filter on Cook: its address, words and lists | [filter.py](../../app/pages/filter.py) and [filter.html](../../app/templates/filter.html). What fits is decided in `app/logic/filters.py` |
+| The filter in Learn | [foods.py](../../app/pages/foods.py), [foods.html](../../app/templates/foods.html) and [foods-filter.html](../../app/templates/foods-filter.html). What fits is decided in `app/logic/foods.py`. Both filters share the script, the macros and the look |
 | What a page gets to show | `app/pages/<page>.py`. It asks `app/logic/` and does not calculate itself |
 | Timers, suggestions, ticking steps, going from page to page | [app.js](../../app/static/app.js) |
 
@@ -41,7 +42,8 @@ The one place for what this chat still has to do. Numbers in brackets are the po
 | 7 | Cook: the map (9) | The blocks of round 11 are in the filter, with the real numbers. A real map comes later |
 | 8 | Me: weekly goals that fill themselves in (2). Recipe: share of your week (11) | Needs engine: weekly goals |
 | 9 | Learn in a better order, and the why of an idea without the wall of text (points 14 and 5 of [21:45](../feedback/2026-12-27-2145.md)) | Mock-up 14, waits for his yes |
-| 10 | The recipe page, wave 3 step 2: macros and vitamins, what each ingredient gives, save, go on where you were. **Nutrition always shows where it comes from** (Cédric, 28 December, through the main chat): one short line with the numbers, "an estimate from the ingredients, not measured, not medical advice". Behind a tap, for each ingredient: how much, which food table, how it was cooked and what that changes. The number first, the rest quiet | Built: [phone](../../mockup/journey/17-the-recipe-page/phone.png), [laptop](../../mockup/journey/17-the-recipe-page/laptop.png). [One normal portion](../../mockup/journey/18-one-normal-portion/phone.png) of a whole dish is on it too. Choosing which pasta waits for engine. The next one is the filter in Learn |
+| 10 | The recipe page, wave 3 step 2: macros and vitamins, what each ingredient gives, save, go on where you were. **Nutrition always shows where it comes from** (Cédric, 28 December, through the main chat): one short line with the numbers, "an estimate from the ingredients, not measured, not medical advice". Behind a tap, for each ingredient: how much, which food table, how it was cooked and what that changes. The number first, the rest quiet | Built: [phone](../../mockup/journey/17-the-recipe-page/phone.png), [laptop](../../mockup/journey/17-the-recipe-page/laptop.png). [One normal portion](../../mockup/journey/18-one-normal-portion/phone.png) of a whole dish is on it too. Choosing which pasta waits for engine |
+| 11 | The filter in Learn, wave 3 step 3: the most iron per 100 g in two taps, per 100 g or per normal portion, with the cabinet of Cook | Built: [phone](../../mockup/journey/19-the-filter-in-learn/phone.png), [the filter](../../mockup/journey/19-the-filter-in-learn/filter.png), [laptop](../../mockup/journey/19-the-filter-in-learn/laptop.png). Its own page, `/learn/find`, so it fits the old Learn and the one of round 14 |
 
 ## How going from page to page works
 
@@ -249,3 +251,6 @@ What it needs from the other chats: see [the list above](#what-version-1-of-the-
 | U26 | 2026-12-28 | We no longer guess for how many people a recipe is, also not for the amounts. It follows E22 | Proposed |
 | U27 | 2026-12-28 | "Go on with" stands on top of Kitchen and Cook, for two dishes at most, with "not now". Saved recipes have a button next to the filter, and a page of their own | Proposed |
 | U28 | 2026-12-28 | One normal portion of a whole dish stands in its own box below the numbers of the dish, always with what it is and where it comes from. No portion known: no box | Proposed |
+| U29 | 2026-12-28 | The filter in Learn is a page of its own, with six nutrients in sight and the rest in the filter. Learn, the lists and the pages of the nutrients lead to it | Proposed |
+| U30 | 2026-12-28 | It starts per 100 g. When dried herbs win, one line says that you eat little of them and offers normal portions | Proposed |
+| U31 | 2026-12-28 | "At least" and "at most" for vitamins and minerals are amounts here, not a part of a day as on Cook. A part of a day per 100 g looks like the rule for a claim on a label, and that we never make | Proposed |
