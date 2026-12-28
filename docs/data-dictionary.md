@@ -10,7 +10,7 @@ sqlite3 data/knowledge.db "SELECT what, says, source_id, url FROM claim WHERE in
 
 ## source
 
-33 rows. Columns: `id`, `name`, `makers`, `url`, `licence`, `kind`, `gives`, `limits`, `retrieved`, `version`.
+34 rows. Columns: `id`, `name`, `makers`, `url`, `licence`, `kind`, `gives`, `limits`, `retrieved`, `version`.
 
 ## ingredient
 

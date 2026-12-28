@@ -74,6 +74,7 @@ A profile always comes from one table. The first table that has the food wins; w
 | Staatsbosbeheer: rules for picking | written |  | 2026-12-27 | All rights reserved |
 | Swedish Food Composition Database (Livsmedelsdatabasen) | measured |  | 2026-12-27 | CC BY 4.0 |
 | Swiss Food Composition Database 7.1 | measured | 7.1 | 2026-12-27 | Free to use, also commercially, when the source is named |
+| USDA Table of Nutrient Retention Factors, Release 6 (2007) | measured |  | 2026-12-28 | CC0 1.0 (public domain) |
 | USDA FoodData Central, SR Legacy 2018 | measured | 2018-04 | 2026-12-27 | CC0 1.0 (public domain) |
 | Voedingscentrum: safe food, pregnancy and sport | written |  | 2026-12-27 | Not clear: we did not find where the site says it |
 | WHO: Healthy diet, fact sheet | written |  | 2026-12-27 | CC BY-NC-SA 3.0 IGO |

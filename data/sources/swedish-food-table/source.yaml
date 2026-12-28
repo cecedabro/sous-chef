@@ -8,8 +8,11 @@ kind: measured
 gives: Nutrition of about 2,600 foods per 100 g, many Swedish dishes among them
 limits: >
   Foods as sold in Sweden; milk and margarine there have vitamin D added. Many dishes are calculated from a recipe, not measured.
+  recipe-factors.json.gz: how the Agency counts its 889 calculated dishes, per ingredient the way of cooking, what is left of six vitamins, and the weight before and after.
+  Got on 2026-12-28 from its open API (/livsmedel/{number}/ingredienser?sprak=2). It does not say whether cooking water is thrown away, and has no minerals.
   This first copy has energy in one unit only; the next time the script runs it has both kcal and kJ.
 fetch:
   - {file: foods.json.gz, step: sweden}
 files:
   foods.json.gz: 2069d2fdd62e899c2bb693036c422cd4f549dcb8a63ad7d99bbd696e8d0f5461
+  recipe-factors.json.gz: e5aea6fc65b16ae4898d7b1daa035b9df5184352c4904f78a7e10676059dc5d5

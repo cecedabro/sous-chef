@@ -1,0 +1,20 @@
+id: usda-retention
+name: USDA Table of Nutrient Retention Factors, Release 6 (2007)
+makers: United States Department of Agriculture, Nutrient Data Laboratory
+url: https://doi.org/10.15482/USDA.ADC/1409034
+licence: CC0 1.0 (public domain)
+licence_url: https://creativecommons.org/publicdomain/zero/1.0/
+retrieved: 2026-12-28
+kind: measured
+gives: The share of 26 vitamins, minerals and alcohol that is left after cooking, for 270 foods and ways of cooking, with and without the water or drippings
+limits: >
+  American and from 2007, many factors are older. Averages for a whole group of foods, rounded to 5%. Part of them is not measured but taken over from a food that looks like it.
+  Used only where Europe has no open table: minerals, and whether the cooking water is thrown away.
+fetch: {by hand: "the official download refused our request; this copy is the same table from the government web archive of the University of North Texas, https://webarchive.library.unt.edu/eot2008/20081006052345mp_/http://www.nal.usda.gov/fnic/foodcomp/Data/retn6/retn06.txt . The PDF has the size that the official catalogue gives, 126,629 bytes"}
+copy: in git
+documents:
+  - {file: retn06.txt, proves: [usda-retention], url: "https://webarchive.library.unt.edu/eot2008/20081006052345mp_/http://www.nal.usda.gov/fnic/foodcomp/Data/retn6/retn06.txt"}
+  - {file: retn06.pdf, proves: [], url: "https://webarchive.library.unt.edu/eot2008/20081006052345mp_/http://www.nal.usda.gov/fnic/foodcomp/Data/retn6/retn06.pdf"}
+files:
+  retn06.txt: 095b5fad45bb31676b8f065e173a9daac3d64f268762b6a96f18810050f41b96
+  retn06.pdf: 53ea1b82008226d8f4d24998d10a19995268bf64cd63da87543d0b94e6c8af8f
