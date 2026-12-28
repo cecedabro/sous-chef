@@ -1,4 +1,4 @@
-{% extends 'base.html' %}{% from 'parts.html' import amount, back, dish, finding, food, gives, go_on, icon, lesson, level, names_of, out, pic, place, switch, three, tick, tile, value with context %}{% block title %}Elements{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import amount, back, cover, dish, finding, food, gives, go_on, icon, lesson, level, names_of, out, pic, place, switch, three, tick, tile, value with context %}{% block title %}Elements{% endblock %}
 {% block main %}
 <h1>All elements</h1>
 <p class="text">Every building block of the app, with pretend food. The real pages use the same blocks and the same stylesheet, so a change there shows here too. The bar with the parts of the app is the real one, at the edge of your screen.</p>
@@ -50,7 +50,7 @@
 
 <h2 id="dishes">Dishes</h2>
 <div class="sample"><h3>Tonight</h3>{{ three(picks) }}<h3>In a list</h3><div class="dishes">{% for r in dishes %}{% call dish(r, k.titles[r]) %}<p class="have"><b>You have everything</b></p><div class="goal"><span>Iron</span>{{ level(34, of='of a day, Iron') }}<b>34%</b></div><div class="goal"><span>Vitamin C</span><small>not known</small></div>{% endcall %}{% endfor %}</div>
-<h3>On top of a recipe</h3><div class="faces wide">{% for i in ('egg', 'potato', 'onion', 'olive-oil') %}{{ pic(i) }}{% endfor %}</div>
+<h3>On top of a recipe</h3><div class="faces wide">{% for i in ('egg', 'potato', 'onion', 'olive-oil') %}{{ pic(i) }}{% endfor %}</div><h3>The same, with a painting of the dish</h3>{{ cover('f/falafel', 4) }}<div class="dishes gap">{% call dish('f/falafel', k.titles['f/falafel']) %}{% endcall %}</div>
 <a class="card idea" href="#dishes"><b>An idea of the AI</b><span>and why</span></a></div>
 
 <h2 id="filter-parts">Filter</h2>

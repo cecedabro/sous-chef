@@ -1,6 +1,6 @@
 # Pictures
 
-Two kinds: the [ingredients](#pictures-of-the-ingredients), and the [dishes](#pictures-of-the-dishes), which is still a test.
+Two kinds: the [ingredients](#pictures-of-the-ingredients), and the [dishes](#pictures-of-the-dishes).
 
 ## Pictures of the ingredients
 
@@ -45,7 +45,7 @@ The big originals (about 1.5 MB each) are not in git.
 
 ## Pictures of the dishes
 
-A test, not in the app yet. Three scripts, no pictures in git:
+The app shows a dish by its painting when a person approved one, and else by its ingredients. `art/dish_pictures.py app FOLDER` puts the approved ones, 720 pixels, in `app/static/art/dishes/`. The big ones and all other tries are not in git, they are in FOLDER. Three scripts:
 
 | Script | What |
 |---|---|

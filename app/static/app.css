@@ -2048,6 +2048,19 @@ input.short {
   overflow: hidden;
   max-width: 640px;
 }
+/* The painting of the finished dish, in place of its ingredients */
+.faces.one {
+  grid-template-columns: 1fr;
+}
+.faces.one .pic {
+  aspect-ratio: 16 / 9;
+}
+.faces.one.wide .pic {
+  aspect-ratio: 4 / 3;
+}
+.faces.one img {
+  object-position: 50% 78%;                                      /* the plate stands low in the painting */
+}
 .tiles.three {
   grid-template-columns: repeat(3, minmax(0, 220px));
 }

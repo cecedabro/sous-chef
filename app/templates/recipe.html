@@ -1,6 +1,6 @@
-{% extends 'base.html' %}{% from 'parts.html' import gives, icon, level, out, pic, value with context %}{% block title %}{{ p.title }}{% endblock %}
+{% extends 'base.html' %}{% from 'parts.html' import cover, gives, icon, level, out, pic, value with context %}{% block title %}{{ p.title }}{% endblock %}
 {% block main %}
-<div class="faces wide">{% for i in faces(p.id, 4) %}{{ pic(i, lazy=False) }}{% endfor %}</div>
+{{ cover(p.id, 4, lazy=False) }}
 <h1 class="gap">{{ p.title }}</h1>
 <p class="soft">{% if cuisines %}{{ cuisines|map('title')|join(', ') }}. {% endif %}{% if p.time %}{{ p.time }}. {% endif %}{% for d in fits %}<span class="tag">{{ d }}</span> {% endfor %}{{ out(p.url, 'Wikibooks Kookboek, in Dutch' if p.language == 'nl' else 'Wikibooks Cookbook') }}, CC BY-SA 4.0</p>
 <div class="row"><button class="small" data-open="cooked">{{ icon('used') }}I cooked this</button><form method="post" action="/save"><input type="hidden" name="recipe" value="{{ p.id }}"><input type="hidden" name="back" value="{{ here }}">{% if kept %}<input type="hidden" name="off" value="1">{% endif %}<button class="small{{ ' kept' if kept }}">{{ icon('keep') }}{{ 'Saved' if kept else 'Save' }}</button></form></div>
