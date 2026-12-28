@@ -254,3 +254,5 @@ What it needs from the other chats: see [the list above](#what-version-1-of-the-
 | U29 | 2026-12-28 | The filter in Learn is a page of its own, with six nutrients in sight and the rest in the filter. Learn, the lists and the pages of the nutrients lead to it | Proposed |
 | U30 | 2026-12-28 | It starts per 100 g. When dried herbs win, one line says that you eat little of them and offers normal portions | Proposed |
 | U31 | 2026-12-28 | "At least" and "at most" for vitamins and minerals are amounts here, not a part of a day as on Cook. A part of a day per 100 g looks like the rule for a claim on a label, and that we never make | Proposed |
+| U32 | 2026-12-28 | One amount for a day on every page: EFSA, and the EU food label only where EFSA has no fixed amount. The page names which one | Agreed (through the main chat) |
+| U33 | 2026-12-28 | The choice on Me is now "what I need in a day": the highest, for men or for women, and it counts everywhere. Year of birth and menopause wait for the page Me of round 14 | Proposed |
