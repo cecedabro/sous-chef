@@ -1,0 +1,84 @@
+# What stays after cooking: which ingredient is which kind of food, and which line of an official table goes with it.
+# The numbers are not here. data/fill/cooking.py takes them out of the tables and writes data/fill/cooking.csv and cooking-weight.csv.
+# The choice which line fits a food is made by the AI and not checked by a person. The numbers are never the AI's.
+#
+# How to read it
+#   The first kind that fits counts: `for` = these ingredients and what falls under them, `groups` = whole groups, `not` = never these.
+#   No kind, no method, or no line = no factor: count the food raw and say so.
+#   `already` = sold cooked, or eaten in small amounts as a paste or powder: no factor, its values are already after cooking.
+#   Never use a factor on a value that was measured in cooked food.
+# Methods: boil, simmer, steam, fry, bake, grill (the words of recipe_method). Simmer has the lines of boil, unless it has its own.
+#   usda:   {away: code, kept: code}  away = the water or drippings are thrown away, kept = they are eaten too. One code = no difference made.
+#   sweden: name of the way of cooking in the Swedish table. It gives six vitamins and the weight.
+# Which table wins: Sweden (Europe first) for the six vitamins when food is fried, baked or grilled. The American table for minerals, which
+#   Sweden does not have, and for everything boiled, simmered or steamed, because Sweden does not say whether the water is thrown away.
+sources: [swedish-food-table, usda-retention]
+
+says: >
+  Roughly counted for cooking, with average factors for a whole group of foods. How long, how hot and how much water change it.
+  This is an estimate, not a measurement and not medical advice.
+
+not_known: [iodine, selenium, manganese, chloride, vitamin-b5, vitamin-d, vitamin-e, vitamin-k1, vitamin-k2]
+
+# Lines of the American table we do not use, because they cannot be right: more minerals gone when the liquid is eaten than when it is thrown away.
+left_out: {2402: [calcium, iron, magnesium, phosphorus, potassium, sodium, zinc, copper]}
+
+already: [canned-tomato, chipotle-in-adobo, french-fries, fried-onion, hash-browns, mashed-potato, potato-chips, pumpkin-puree, roasted-red-pepper,
+  kimchi, pickle, sauerkraut, olive, capers, seaweed, kombu, nori, wakame, bread, bagel, breadcrumbs, cracker, croutons, tortilla-chips, popcorn,
+  hard-boiled-egg, fried-egg, century-egg, canned-tuna, canned-salmon, canned-sardine, smoked-fish, smoked-salmon, smoked-haddock, surimi, fish-sticks,
+  baked-beans, refried-beans, hummus, falafel, tofu, tempeh, seitan, natto, veggie-burger, textured-vegetable-protein, rotisserie-chicken, roast-beef,
+  pastrami, salami, bresaola, coppa, mortadella, liver-pate, canned-luncheon-meat, black-pudding, duck-confit, meringue, applesauce, canned-peach,
+  canned-pineapple, coconut-yogurt, peanut-butter, tahini, cornflakes, granola, muesli, gingerbread, shortbread, sponge-cake, ladyfinger]
+
+kinds:
+  - {kind: bacon, for: [bacon, guanciale], fry: {usda: 1456, sweden: 'Bacon, cooked'}, bake: {sweden: 'Bacon, cooked'}, grill: {usda: 1456}}
+  - {kind: ham, for: [ham], boil: {usda: {away: 1521, kept: 1522}}, bake: {usda: 1459, sweden: 'Pork loin smoked, ham smoked, cooked'}, fry: {sweden: 'Pork loin smoked, ham smoked, cooked'}, grill: {usda: 1451}}
+  - {kind: cooked sausage, for: [hot-dog, smoked-sausage], boil: {usda: {away: 1654, kept: 1655}}, fry: {usda: 1659, sweden: 'Sausage, cooked'}, grill: {usda: 1657}}
+  - {kind: raw sausage, for: [sausage], boil: {usda: {away: 1705, kept: 1706}}, fry: {usda: 1709, sweden: 'Sausage, cooked'}, grill: {usda: 1707}}
+  - {kind: liver, for: [liver, chicken-liver], boil: {usda: {away: 1152, kept: 1153}}, fry: {usda: 1151, sweden: 'Liver, cooked'}}
+  - {kind: other organ meat, for: [beef-kidney, lamb-kidney, pork-kidney, chicken-heart, chicken-gizzard, sweetbread, tripe], boil: {usda: {away: 1182, kept: 1183}}, fry: {usda: 1181}}
+  - {kind: minced meat, for: [ground-beef, mixed-minced-meat, hamburger-patty], boil: {usda: {away: 753, kept: 754}}, bake: {usda: {away: 749, kept: 750}, sweden: 'Beef mince fat <12%, cooked'}, fry: {sweden: 'Beef mince fat <12%, cooked'}, grill: {usda: 603}}
+  - {kind: beef, for: [beef], not: [beef-jerky, beef-bone], boil: {usda: {away: 653, kept: 654}, weight: 'Beef, meat, boiled'}, bake: {usda: 601}, fry: {usda: 604, sweden: 'Beef meat, fried, grilled'}, grill: {usda: 602, sweden: 'Beef meat, fried, grilled'}}
+  - {kind: veal, for: [veal], not: [veal-bone], boil: {usda: {away: 2055, kept: 2056}}, bake: {usda: 1954}, fry: {usda: 1952}, grill: {usda: 1951}}
+  - {kind: pork, for: [pork], not: [pork-rind, pork-back-fat], boil: {usda: {away: 1353, kept: 1354}}, bake: {usda: 1254, sweden: 'Pork meat, cooked'}, fry: {usda: 1252, sweden: 'Pork meat, cooked'}, grill: {usda: 1251}}
+  - {kind: lamb, for: [lamb, mutton], boil: {usda: {away: 1055, kept: 1056}, weight: 'Lamb, boiled'}, bake: {usda: 1004, sweden: 'Lamb, fried, ovenbaked'}, fry: {sweden: 'Lamb, fried, ovenbaked'}, grill: {usda: 1001}}
+  - {kind: chicken, for: [chicken], not: [chicken-foot, chicken-skin], boil: {usda: {away: 855, kept: 856}, weight: 'Chicken, boiled'}, bake: {usda: 805, sweden: 'Chicken, fried ovenbaked'}, fry: {usda: 803, sweden: 'Chicken, fried ovenbaked'}, grill: {usda: 801}}
+  - {kind: turkey, for: [turkey], boil: {usda: {away: 1851, kept: 1852}}, bake: {usda: 1805}}
+  - {kind: duck and goose, for: [duck, goose], bake: {sweden: 'Goose and duck w/ skin, cooked'}, fry: {sweden: 'Goose and duck w/ skin, cooked'}}
+  - {kind: game, for: [venison, wild-boar, hare], bake: {sweden: 'Game, cooked'}, fry: {sweden: 'Game, cooked'}}
+
+  # More than 5% fat in our own table = oily, as both sources split it.
+  - {kind: oily fish, for: [salmon, tuna, mackerel, herring, sardine, trout, sea-bass, eel, sturgeon, swordfish, milkfish, sprat, amberjack, garfish], boil: {usda: {away: 2551, kept: 2552}, weight: 'Fish, fat, boiled'}, bake: {usda: {away: 2451, kept: 2452}, sweden: 'Fish, fat, ovenbaked'}, fry: {usda: 2459, sweden: 'Fish, fat, fried'}, grill: {usda: {away: 2455, kept: 2456}}}
+  - {kind: lean fish, for: [fish], not: [whitebait, dried-fish], boil: {usda: {away: 2401, kept: 2402}, weight: 'Fish, lean, w/o skin, boiled'}, bake: {usda: {away: 2301, kept: 2302}, sweden: 'Fish, lean, w/o skin, ovenbaked'}, fry: {usda: 2309, sweden: 'Fish, lean, w/o skin, fried'}, grill: {usda: {away: 2305, kept: 2306}}}
+  - {kind: shellfish, for: [shrimp, crab, crayfish, lobster, mussel, clam, oyster, scallop, squid, octopus], not: [dried-shrimp, squid-ink, ground-crayfish], boil: {usda: {away: 2761, kept: 2762}}, steam: {usda: 2770}, bake: {usda: {kept: 2750}}, fry: {usda: 2755}, grill: {usda: 2753}}
+
+  - {kind: potato, for: [potato], boil: {usda: {away: 3308, kept: 3309}}, bake: {usda: 3301, sweden: 'Potato, fried, ovenbaked'}, fry: {usda: 3315, sweden: 'Potato, fried, ovenbaked'}}
+  - {kind: sweet potato, for: [sweet-potato], boil: {usda: {away: 3708, kept: 3709}}, bake: {usda: 3701}, fry: {usda: 3710}}
+  - {kind: tomato, for: [tomato], boil: {usda: 3751}, bake: {usda: 3751}, fry: {usda: 3752}, grill: {usda: 3752}}
+  - {kind: mushroom, for: [mushroom, chanterelle, porcini, shiitake, oyster-mushroom], boil: {usda: {away: 3775, kept: 3776}}, bake: {usda: 3771}, fry: {usda: 3780, sweden: 'Mushroom, cooked'}}
+  - {kind: onion, for: [onion, shallot, garlic, leek, spring-onion], boil: {usda: {away: 3455, kept: 3456}}, steam: {usda: 3464}, bake: {usda: 3451}, fry: {usda: 3460, sweden: 'Onion, fried'}}
+  - {kind: root vegetable, for: [carrot, parsnip, beetroot, celeriac, turnip, rutabaga, radish, daikon, kohlrabi, parsley-root, salsify, jerusalem-artichoke, cassava, taro, yam, lotus-root], boil: {usda: {away: 3455, kept: 3456}}, steam: {usda: 3464}, bake: {usda: 3451, sweden: 'Root vegetables, ovenbaked'}, fry: {usda: 3460, sweden: 'Vegetables, fried, ovenbaked'}}
+  - {kind: leafy vegetable, for: [spinach, new-zealand-spinach, malabar-spinach, water-spinach, chard, kale, collard-greens, mustard-greens, turnip-greens, beet-greens, sweet-potato-leaf, amaranth-leaf, cassava-leaf, taro-leaf, moringa-leaf, bitterleaf, lettuce, endive, curly-endive, arugula, watercress, bok-choy, choy-sum, gai-lan, tatsoi, mizuna], boil: {usda: {away: 3005, kept: 3006}}, bake: {usda: 3001, sweden: 'Vegetables, fried, ovenbaked'}, fry: {usda: 3015, sweden: 'Vegetables, fried, ovenbaked'}}
+  - {kind: other vegetable, groups: [vegetable], not: [dried-porcini, dried-shiitake, dried-red-chili, sun-dried-tomato, black-garlic, garlic-paste, ginger-paste, ginger-garlic-paste, wasabi, takuan, umeboshi, pickled-ginger, pickled-jalapeno, konjac, oca], boil: {usda: {away: 3775, kept: 3776}}, steam: {usda: 3784}, bake: {usda: 3771, sweden: 'Vegetables, fried, ovenbaked'}, fry: {usda: 3780, sweden: 'Vegetables, fried, ovenbaked'}}
+
+  # The American table has three cooking times. Lentils and split peas: the short one. All other dried pulses: the middle one, 45 to 75 minutes.
+  - {kind: lentil, for: [lentil, split-pea, chana-dal, toor-dal, urad-dal], boil: {usda: {away: 501, kept: 502}}}
+  - {kind: dried pulse, for: [bean, black-bean, black-eyed-pea, chickpea, kidney-bean, lima-bean, marrowfat-pea, mung-bean, pinto-bean, soybean, white-bean, dried-broad-bean, bambara-groundnut], boil: {usda: {away: 521, kept: 522}}}
+
+  - {kind: rice, for: [rice], not: [rice-flour, puffed-rice, rice-flakes, rice-paper], boil: {usda: {away: 431, kept: 432}, weight: 'Rice, boiled'}}
+  - {kind: pasta, for: [pasta, noodle, egg-noodle, ramen-noodle, rice-noodle, udon, soba, glass-noodle], boil: {usda: {away: 381, kept: 384}, weight: 'Pasta, boiled'}, bake: {usda: 380}}
+  - {kind: oats, for: [rolled-oats, steel-cut-oats], boil: {usda: 352}}
+  - {kind: whole grain, for: [barley, buckwheat, bulgur, couscous, farro, freekeh, millet, quinoa, spelt, wheat-berry, wild-rice, amaranth, fonio, sorghum, teff], not: [barley-malt], boil: {usda: 358}}
+  - {kind: flour, for: [flour, whole-wheat-flour, self-rising-flour, rye-flour, spelt-flour, barley-flour, buckwheat-flour, corn-flour, cornmeal, rice-flour, oat-flour, durum-flour, semolina, masa-harina, chickpea-flour], boil: {usda: 302}, steam: {usda: 302}, bake: {usda: 301}, fry: {usda: 305}}
+
+  - {kind: egg, for: [egg, egg-yolk, egg-white, duck-egg, goose-egg, quail-egg], boil: {usda: 105}, bake: {usda: 101, sweden: 'Egg, fried, baked'}, fry: {usda: 103, sweden: 'Egg, fried, baked'}}
+  - {kind: cheese, for: [cheese, cottage-cheese, cream-cheese, ricotta, mascarpone], boil: {usda: 5}, bake: {usda: 1, sweden: 'Cheese, cooked'}, grill: {usda: 3}}
+  - {kind: milk, for: [milk, buttermilk, cream, half-and-half], boil: {usda: 2151}, simmer: {usda: 2152}, bake: {sweden: 'Fluids, baked, heated'}}
+
+  - {kind: dried fruit, for: [raisin, currant, prune, date, dried-apricot, dried-fig, dried-cranberry, dried-cherry, dried-apple, dried-mango, dried-pear], boil: {usda: 255}, bake: {usda: 251}, fry: {usda: 253}}
+  - {kind: citrus fruit, for: [lemon, lime, orange, mandarin, grapefruit, lemon-juice, lime-juice, orange-juice, grapefruit-juice], boil: {usda: 270}, bake: {usda: 270}, fry: {usda: 270}, grill: {usda: 270}}
+  - {kind: fresh fruit, groups: [fruit], not: [lemon-zest, lime-zest, orange-zest, kaffir-lime-leaf, coconut, young-coconut, desiccated-coconut, coconut-flakes, amchoor, tamarind, pomegranate-molasses, candied-peel, candied-cherry, candied-ginger, maraschino-cherry, cherry-pie-filling, guacamole, avocado, preserved-lemon, dried-lime, umeboshi, banana-chips, freeze-dried-strawberry, apple-syrup, fruit-cocktail, barberry, goji-berry, elderflower], boil: {usda: 155}, bake: {usda: 151}, fry: {usda: 153}, grill: {usda: 152}}
+  - {kind: nut, for: [almond, walnut, hazelnut, pecan, cashew, pistachio, macadamia, brazil-nut, chestnut, pine-nut, peanut, mixed-nuts], boil: {usda: {kept: 2204}}, bake: {usda: 2203}}
+
+# Alcohol that is left, by how long it cooks along (minutes). Only the American table has it. After 2 hours the file has no number.
+alcohol: {0: 5002, 15: 5004, 30: 5005, 60: 5006, 90: 5007, 120: 5008}
