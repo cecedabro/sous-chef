@@ -1,0 +1,259 @@
+# For how many people or how many pieces a recipe is, when the app cannot read it there. Made by data/fill/servings.py. Do not edit: change the script.
+recipe,kind,number,thing,says,where
+a/afghan-bread,pieces,8,pieces,8 pieces,servings
+a/alfajores-latin-american-sandwich-cookies,pieces,40,cookies,40 cookies,servings
+a/almond-pancakes,pieces,8,pancakes,8 ea. 4 in (10.2 cm) pancakes,servings
+a/almond-toffee-blondies,pieces,36,pieces,3 dozen,servings
+a/american-alfredo-sauce,people,6,,could serve 6 as a first course,text
+a/ants-on-a-log,people,1,,1 to 2 people,servings
+a/apple-and-almond-cake,pieces,8,slices,8 slices,servings
+a/apple-bundt-cake,pieces,12,slices,12 slices,servings
+a/apple-streusel-muffins,pieces,12,muffins,12 muffins,servings
+a/apple-with-mustard-and-goat-cheese,pieces,6,slices,6 to 8 slices,servings
+b/baked-lemon-thyme-halibut,people,5,,16 ounces (5 servings),servings
+b/banana-cake,people,8,,"8–10, depending on the slices",servings
+b/banana-nut-muffins,pieces,20,muffins,20 ea. 2-inch muffins,servings
+b/banana-nutmeg-pancakes,pieces,8,pancakes,8 ea. 4-inch pancakes,servings
+b/banh-mi,pieces,1,sandwich,1 sandwich,servings
+b/baozi-steamed-yeasted-dumplings,pieces,12,baozi,12 baozi,servings
+b/basic-mayonnaise,people,12,,servings = 12,page
+b/bean-balls,pieces,24,balls,24 balls,servings
+b/beans-and-rice,people,5,,you can feed 5 or 6 people,text
+b/beef-and-guinness-casserole,people,4,,Serves four,text
+b/beurre-manie,people,6,,servings = 6,page
+b/biscotti,pieces,42,biscotti,42 biscotti,servings
+b/biscuits-ii,pieces,24,biscuits,24 biscuits,servings
+b/biscuits-iii,pieces,18,biscuits,18 biscuits,servings
+b/black-forest-cake,pieces,8,slices,8 slices,servings
+b/bliny,pieces,20,blini,20–25 blini,servings
+b/blueberry-muffin,pieces,12,muffins,12 muffins,servings
+b/bo-bia,pieces,9,pcs,9 pcs.,servings
+b/boxty-irish-potato-cakes,pieces,20,cakes,20 cakes,servings
+b/brazilian-feijoada,people,6,,The recipe below serves 6 people,text
+b/brigadeiro-brazilian-chocolate-fudge,pieces,25,pieces,25–30 pieces,servings
+b/brown-sugar-brownies,pieces,24,pieces,2 dozen,servings
+b/buckwheat-crepes,pieces,12,pancakes,12 pancakes,servings
+b/butter-tart,pieces,24,tarts,24 tarts,servings
+b/buttery-noodles-with-cheese,people,2,,enough for 2 people,text
+c/cake-mix-cookies,pieces,24,cookies,24 cookies,servings
+c/calzone,people,4,,4 or 5,servings
+c/caramel-sauce-i,people,36,,servings = 36,page
+c/carrot-cookies,pieces,48,cookies,48 cookies,servings
+c/carrot-jam,people,50,,servings = 50,page
+c/causa-rellena-con-pollo-peruvian-layered-potato-and-chicken,people,6,,6 or more,servings
+c/cheese-puffs-pao-de-queijo,pieces,20,puffs,20 puffs,servings
+c/cherry-berry-jumble-fruit-pie,pieces,8,slices,8 slices,servings
+c/chewy-ginger-cookies,pieces,50,cookies,50 cookies,servings
+c/chicken-gyros,people,3,,3 or more,servings
+c/choco-crunch-bites,pieces,18,pieces,About a dozen and a half,servings
+c/chocolate-and-nut-covered-strawberries,pieces,50,finished strawberries,50 finished strawberries,servings
+c/chocolate-chip-coffee-cake,people,8,,8 (2 cookies each),servings
+c/chocolate-chip-cookies-gluten-free,pieces,30,cookies,30 cookies,servings
+c/chocolate-chip-cookies-vegan,pieces,36,pieces,3 dozen,servings
+c/chocolate-chip-pancakes-ii,pieces,8,pancakes,8 ea. 4 in (10.2 cm) pancakes,servings
+c/chocolate-fudge,pieces,36,pieces,36–48 pieces,servings
+c/chocolate-scotcheroos,pieces,36,bar cookies,36 bar cookies,servings
+c/chocolate-truffles,pieces,24,truffles,This recipe makes about 24,text
+c/chokladboll-swedish-chocolate-balls,pieces,24,balls,24 balls,servings
+c/christmas-cinnamon-cookies,pieces,40,cookies,Makes 40 cookies,servings
+c/cocoa-coconut-bites,pieces,15,pieces,15 pieces,servings
+c/coconut-biscuits,pieces,15,biscuits,15–20 biscuits,servings
+c/communion-wafers,pieces,16,wafers,16 wafers,servings
+c/corn-muffins,pieces,12,muffins,12 ea. 3-inch muffins,servings
+c/corn-pancakes,pieces,8,pancakes,8 ea. 4-inch pancakes,servings
+c/corn-sticks,pieces,14,corn sticks,14 corn sticks,servings
+c/cranberry-orange-squares,pieces,15,squares,15–20 squares,servings
+c/cream-cheese-mints,pieces,148,mints,148 mints,servings
+c/cream-cheese-wontons,pieces,16,wontons,16–24 wontons,servings
+c/cream-wafers,pieces,20,cookies,20 cookies,servings
+c/creme-brulee-cheesecake,pieces,20,slices,20 slices,servings
+c/crepes-i,pieces,20,crêpes,20 crêpes,servings
+c/cupcakes-plain,pieces,15,cupcakes,15 cupcakes,servings
+c/custard-creams,pieces,12,cookies,12 cookies,servings
+d/deep-fried-chiles-filled-with-chickpea-flour-mirchi-bhajji,pieces,5,bhajjies,5–10 bhajjies,servings
+d/dhokla-steamed-black-gram-bread,pieces,4,pieces,4 pieces,servings
+d/dosa-i,pieces,10,dosa,10–15 dosa,servings
+d/dosa-ii,pieces,20,dosa,20 dosa,servings
+d/double-chocolate-brownies,pieces,16,brownies,16 brownies,servings
+d/dutch-apple-fritters-oliebollen,pieces,50,donuts,50 donuts,servings
+e/eclairs,pieces,12,éclairs,12 éclairs,servings
+e/english-muffins,pieces,18,muffins,~18 muffins,servings
+e/ensalada-rusa-uruguayan-potato-salad,people,3,,3 to 4 persons,servings
+f/fairy-cakes,pieces,18,cakes,18 cakes,servings
+f/fancy-crepes,pieces,20,crêpes,20 crêpes,servings
+f/florida-style-crab-cakes,pieces,5,crab cakes,5 crab cakes,servings
+f/french-dressing,people,6,,6 (¼ cup each),servings
+f/french-toast,pieces,2,slices,2–3 slices,servings
+f/fresh-mozzarella-bruschetta,pieces,24,bruschette,24 bruschette,servings
+f/fried-bacon-and-egg-sandwich-homemade-egg-mcmuffin,pieces,2,sandwiches,2 sandwiches,servings
+f/fried-onion-blooms,pieces,2,blooms,2 blooms,servings
+f/fudge-brownies,pieces,16,brownies,16 brownies,servings
+g/ghevar-rajasthani-honeycomb-fritter,pieces,10,pieces,10 pieces,servings
+g/ghraiba-bil-loz-libyan-almond-ghraiba,pieces,24,cookies,About 24 cookies,servings
+g/ginger-biscuits,pieces,48,biscuits,48 biscuits,servings
+g/ginger-pancakes,pieces,8,pancakes,8 ea. 4-inch pancakes,servings
+g/ginger-snaps,pieces,500,cookies,500 cookies,servings
+g/gingerbread-cookies-frosted-with-royal-icing,pieces,36,pieces,Makes about 3 dozens (36),servings
+g/gingerbread-pancakes-i,pieces,8,pancakes,8 ea. 4-inch pancakes,servings
+g/gingersnaps,pieces,24,cookies,24 cookies,servings
+g/goat-cheese-cakes,pieces,8,cakes,8 cakes,servings
+g/grilled-sliders,pieces,8,sliders,8 sliders,servings
+h/habichuela-con-dulce-dominican-sweet-beans,people,10,,10+,servings
+h/hallaca-venezuelan-stuffed-corn-dough,pieces,20,hallacas,20 hallacas,servings
+h/hard-tack,pieces,12,flatbreads,12 flatbreads,servings
+h/hawthorn-tea,people,8,,>8 servings,servings
+h/henry-thiele-s-pancake,pieces,4,pancakes,4 pancakes,servings
+h/herbed-corn,pieces,7,ears,7 ears,servings
+h/high-protein-pancakes,pieces,4,pancakes,4–5 pancakes,servings
+h/holland-tea-cakes,pieces,20,cookies,20 cookies,servings
+h/homemade-applesauce,people,8,,8 ea. ½-cup servings,servings
+h/honey-taffy,pieces,50,pieces,~50 pieces,servings
+h/hot-cross-bun,pieces,12,buns,12 buns,servings
+h/huancayo-potatoes-in-cream-sauce-papas-a-la-huancaina,people,6,,6 or more,servings
+i/iced-tea,people,24,,>24 servings,servings
+i/indian-butter-chicken-i,people,4,,4 to 6,servings
+j/jamaican-banana-fritters,pieces,25,fritters,25 fritters,servings
+j/jamaican-sorrel-soda,people,3,,Servings = 3,page
+k/kal-kals-sweet-curled-fritters,pieces,25,kal kals,25–30 kal kals,servings
+k/karelian-pasties-karjalanpiirakat,pieces,20,pastries,20 pastries,servings
+k/khao-pad-gai-thai-chicken-fried-rice,people,3,,3 as a meal,servings
+k/kid-friendly-pasta,people,4,,4 children,servings
+k/kid-friendly-pizza,people,4,,4 children,servings
+k/kilishi-nigerian-beef-jerky,pieces,10,pieces,10 pieces,servings
+k/koeksisters-fried-braided-pastry-in-syrup,pieces,36,pieces,3 dozen,servings
+k/koesisters-with-coconut,pieces,40,fritters,About 40 fritters,servings
+k/kuih-makmur-malaysian-peanut-cookies,pieces,10,pieces,10–20 pieces,servings
+l/lady-finger-cookies-savoiardi,pieces,60,biscotti,60 biscotti,servings
+l/lamb-kofta,pieces,15,kofta,"~15-20 kofta, depending on size",servings
+l/lamb-sausages-and-grilled-potatoes,people,6,,servings=6,page
+l/lancashire-parkin,pieces,32,slices,32 slices,servings
+l/leek-parsley-and-cheddar-mash,people,6,,6 (side),servings
+l/lefse-norwegian-potato-flatbread,pieces,40,lefse,About 40 lefse,servings
+l/lemon-blueberry-pancakes,pieces,8,pancakes,8 ea. 4-inch pancakes,servings
+l/lemon-custard-pastry-cups-pastel-de-nada,pieces,12,pastries,12 pastries,servings
+l/lemon-poppy-seed-muffins-glazed,pieces,12,muffins,12 muffins,servings
+l/lemon-poppy-seed-pancakes,pieces,8,pancakes,8 ea. 4-inch pancakes,servings
+l/lentil-burgers,pieces,4,burgers,"4–8 burgers, depending on size",servings
+l/light-fluffy-pancakes,pieces,8,pancakes,8 ea. 4-inch pancakes,servings
+l/linzer-torte-bar-cookies,pieces,32,bar cookies,32 bar cookies,servings
+l/louis-dressing,people,6,,6 (1/4 cup each),servings
+m/madeleines,pieces,36,madeleines,36 madeleines,servings
+m/maple-butter-tart,pieces,12,individual tarts,12 individual tarts,servings
+m/marsala-chicken-scallopini,people,4,,"4–6, depending on serving size",servings
+m/marshmallows,pieces,72,pieces,72 pieces,servings
+m/mashed-potatoes,people,4,,Yields 4 servings,text
+m/meat-and-shrimp-potstickers,pieces,24,dumplings,About 24 dumplings,servings
+m/meatballs-vegetarian,pieces,30,tiny meatballs,30–40 tiny meatballs,servings
+m/mince-pie-tartlets-with-pork,pieces,36,tartlets,36 tartlets,servings
+m/mocha-delight,pieces,16,slices,16 slices,servings
+m/mozzarella-tuna-melts,pieces,4,sandwiches,4 sandwiches,servings
+n/new-orleans-style-chicken-wing-dipping-sauce,people,8,,8 to 10,servings
+n/not-quite-eggs-benedict,people,1,,This recipe serves 1 for a full meal,text
+n/nut-roll,people,60,,Yield = 6 rolls; About 10 servings per roll,page
+n/nutty-brownie-bars,pieces,24,pieces,about 2 dozen,servings
+n/nutty-buddy-chocolate-cookie-bars,pieces,30,cookies,30 cookies,servings
+nl/aardappelsalade,people,3,,3-5 (basisrecept),servings
+nl/albondigas,people,4,,"4-10, afhankelijk van gebruik",servings
+nl/aloo-chaat-indiase-aardappelsalade,people,2,,2/3,servings
+nl/alplermagronen,people,4,,Porties=4 personen,page
+nl/appeltaart,pieces,6,stukken,6-8 stukken,servings
+nl/arretjescake,pieces,15,stukken,15-20 stukken,servings
+nl/bami-goreng,people,4,,"4 tot 6, afhankelijk van wat je er verder nog aan gerechten bijgeeft",servings
+nl/banaan-met-ardennerham,people,2,,4 bananen zijn goed voor 2 mensen,servings
+nl/bananenvla,people,4,,Porties=4,page
+nl/berchemse-boterkoekjes,pieces,30,stuks,30 stuks,servings
+nl/bitterballen,pieces,24,ballen,24 ballen,servings
+nl/bonensalade,people,2,,2-3 porties als hoofdgerecht; 8 porties als buffetgerecht,servings
+nl/bossche-bol,pieces,8,gebakjes,8 gebakjes,servings
+nl/cake,people,6,,6 mensen of meer,servings
+nl/champignons-als-bijgerecht-en-groentegerecht,people,4,,8 (bijgerecht) / 4 (groentegerecht),servings
+nl/chocolate-chip-cookies,pieces,30,koekjes,± 30 koekjes,servings
+nl/creme-brulee,people,4,,4 (4 bakjes),servings
+nl/crepe-suzette,pieces,3,flensjes,3 flensjes,servings
+nl/dobos-taart,pieces,12,stukken,12 stukken,servings
+nl/flan,people,6,,Porties = 6,page
+nl/flensje,people,4,,4 (8 flensjes),servings
+nl/frikandelbroodjes,pieces,10,broodjes,10 broodjes,servings
+nl/fudge,pieces,30,stuks,ongeveer 30 stuks,servings
+nl/garnaalkroketten,pieces,24,kroketten,24 kroketten,servings
+nl/gebakken-mosselen,people,2,,"2-6 (2 indien hoofdgerecht, 4-6 indien op brood bij de lunch)",servings
+nl/gehakttaart,pieces,8,punten,8 punten,servings
+nl/hartige-rijstkoekjes,people,2,,2 (als bijgerecht),servings
+nl/havermoutkoekjes,pieces,30,koekjes,30 koekjes,servings
+nl/kaaskroketten,pieces,6,stuks,6 tot 8 stuks,servings
+nl/kaastaart-met-frambozen,pieces,6,stukken,6 stukken,servings
+nl/kaiserschmarren,people,1,,Porties=1,page
+nl/kroketten-en-bitterballen,pieces,8,kroketten,ca. 8 kroketten,servings
+nl/kruidige-loempiaatjes-met-zalm-en-garnaal,pieces,16,stuks,16 stuks,servings
+nl/linzensalade,people,2,,2 (als hoofdgerecht),servings
+nl/nasi-goreng,people,5,,"5 tot 9, afhankelijk van wat je er verder nog bijgeeft",servings
+nl/oliebollen,pieces,50,oliebollen,± 50 oliebollen,servings
+nl/pannenkoeken,pieces,8,pannenkoeken,8 pannenkoeken,servings
+nl/pasta-champignons-room,people,2,,Twee,servings
+nl/poffertjes,people,1,,16 poffertjes (1 portie),servings
+nl/quatre-quart,people,6,,6 mensen of meer,servings
+nl/tandoorikip,people,2,,2/3,servings
+nl/tompoes,pieces,8,stuks,8 stuks,servings
+nl/vegetarische-nasi,people,4,,Porties = 4,page
+nl/vinaigrette,people,4,,voor 1 salade voor vier personen,servings
+nl/wentelteefje,people,4,,Porties= 4 porties,page
+nl/whoopie,pieces,15,whoopies,15 whoopies,servings
+nl/yoghurttaart-met-kersen,pieces,8,stukken,8 stukken,servings
+nl/zandkoekjes,pieces,60,koekjes,60 - 80 koekjes,servings
+nl/zoete-pompoentaart,pieces,8,stukken,8 stukken,servings
+o/oat-milk-homemade,people,8,,Servings=8,page
+o/oatmeal-chocolate-chip-cookies-i,pieces,12,cookies,12–18 cookies,servings
+o/oatmeal-chocolate-chip-cookies-ii,pieces,120,cookies,10 dozen cookies,servings
+o/oatmeal-chocolate-chip-cookies-iii,pieces,12,cookies,12 cookies,servings
+o/olive-ascolane-stuffed-fried-olives,pieces,50,stuffed olives,50 stuffed olives,servings
+o/oral-rehydration-solution,people,4,,4–5 (~200–250 ml each),servings
+o/orange-cardamom-pancakes,pieces,8,pancakes,8 ea. 4-inch pancakes,servings
+o/orange-chocolate-chip-muffins,pieces,12,muffins,12 muffins,servings
+o/out-of-salad-dressing-salad-dressing,people,12,,Servings=12,page
+p/palatschinken-czech-austrian-crepes,pieces,7,pieces,About 7 pieces,servings
+p/pancakes-vegan,pieces,5,pancakes,5 pancakes,servings
+p/paprika-chicken,people,6,,6–8 as main course,servings
+p/party-mix,people,24,,24 servings (½ cup each),servings
+p/peanut-butter-cookies,pieces,18,pieces,Makes about a dozen and a half,servings
+p/pineapple-tarts,pieces,4,tarts,4 tarts,servings
+p/pita,pieces,8,pitas,8 pitas,servings
+p/plain-bagels,pieces,12,bagels,12 bagels,servings
+p/plain-scones,pieces,8,scones,8–10 scones,servings
+p/pork-burritos-with-green-pepper-sauce,pieces,12,burritos,12 burritos,servings
+p/pork-gyoza,people,5,,5 or more,servings
+p/potato-candy-pinwheel,pieces,40,candies,+40 candies,servings
+p/pumpkin-muffins,pieces,15,muffins,About 15 ea. 2 ½-inch muffins,servings
+q/quesadilla,people,1,,Here are ingredients for one serving,text
+r/raita,people,5,,servings = 5,page
+r/ravioli,pieces,60,ravioli,About 60 ravioli,servings
+r/red-cross-fudge,people,80,,~80,servings
+r/rhubarb-pie,pieces,8,slices,8 slices,servings
+r/rice-milk,people,4,,Approximately 4,servings
+r/rum-balls,pieces,30,balls,30 balls,servings
+r/rumaki-bacon-wrapped-chicken-liver-and-water-chestnut,pieces,24,pieces,24 pieces,servings
+s/salmon-cakes,pieces,4,patties,4 patties,servings
+s/soft-spice-cookie,pieces,12,cookies,12–18 cookies,servings
+s/soft-sugar-cookies,pieces,12,cookies,12–18 cookies,servings
+s/sour-cream-dip,people,16,,servings = 16,page
+s/south-indian-millet-swallow-mudde,pieces,6,balls,6 balls,servings
+s/spicy-feta-burger,pieces,4,burgers,4 burgers,servings
+s/spritzgeback-german-spritz-butter-cookies,pieces,48,cookies,4–6 dozen cookies,servings
+s/sprout-salad,people,2,,This salad serves two adults,text
+s/steamed-buns-with-bbq-pork,pieces,12,buns,12 buns,servings
+s/strawberry-rhubarb-pie,pieces,8,slices,8 slices,servings
+s/stuffed-grape-leaves,pieces,20,pieces,20 +,servings
+t/texas-easy-chili,people,6,,6 (1 cup each),servings
+t/thin-waffles,pieces,10,waffles,10–25 waffles,servings
+t/thousand-island-dressing,people,6,,6 (1/4 cup each),servings
+t/turkish-delight,pieces,8,pieces,8 pieces,servings
+t/twice-baked-potatoes-i,people,5,,5 or 6 persons,servings
+v/vanillekipferl-almond-crescent-cookies,pieces,50,cookies,50 cookies,servings
+v/vegetable-party-sandwiches,pieces,112,party-size sandwiches,about 112 party-size sandwiches,servings
+v/vegetable-stew-and-dumplings,people,6,,Up to 6,servings
+w/wassel,people,75,,~75,servings
+w/whole-wheat-pancakes-vegan,pieces,13,pancakes,13 pancakes,servings
+w/wisconsin-ackawi-cheese-triangles,pieces,32,pieces,32 pieces,servings
+y/yeasted-kifli,pieces,60,cookies,60–80 cookies,servings
+y/yogurt-dip,people,8,,servings = 8,page
+z/zimtsterne-german-cinnamon-star-cookies,pieces,25,cookies,25 cookies,servings
+z/zucchini-pie,people,6,,6 to 8,servings
