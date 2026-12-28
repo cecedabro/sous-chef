@@ -4,6 +4,7 @@ Closed by default. A new page is for members until it is in GUESTS, and a new bu
 """
 import ipaddress
 import os
+import re
 import threading
 from urllib.parse import quote, urlsplit
 
@@ -14,15 +15,21 @@ from .logic.kitchens import serving
 
 # What a guest may open. 'x/' = everything below it too
 GUESTS = ('/start', '/join', '/cook', '/recipe/', '/learn', '/learn/', '/read/', '/exact/', '/surprise/', '/suggest', '/sources')
-GUESTS_SEND = ('/sign-in', '/join', '/passkeys/ask', '/passkeys/sign-in')
+GUESTS_SEND = ('/sign-in', '/join', '/join/look', '/passkeys/ask', '/passkeys/sign-in')
 OWNER = ('/ask', '/idea/', '/elements', '/invites', '/invites/', '/members/')
-FOR_A_SCRIPT = ('/cooking/tick', '/ask', '/suggest', '/passkeys/')          # these want an answer, not another page
+FOR_A_SCRIPT = ('/cooking/tick', '/ask', '/suggest', '/join/look', '/passkeys/')          # these want an answer, not another page
 ADDRESS = os.environ.get('SOUS_CHEF_ADDRESS_HEADER', '')                    # the header with the address of the visitor. Only when every visitor comes through a server that writes it itself
 LOCAL = ('localhost', '127.0.0.1')
 
 
 def on(path, some):
     return any(path == x or x.endswith('/') and path.startswith(x) for x in some)
+
+
+def for_guests(url):
+    """This page when a guest may open it, else Cook: where "go on as a guest" leads to"""
+    path = urlsplit(url).path if re.match(r'/(?![/\\])', url) else ''
+    return url if on(path, GUESTS) and path not in ('/start', '/join', '/suggest') else '/cook'
 
 
 def address(request):
@@ -104,12 +111,12 @@ class Door:
 
     def closed(self, request):
         """To the start page, and back again after signing in"""
-        path, query = request.url.path, request.url.query
+        path, query, why = request.url.path, request.url.query, 'open'
         if on(path, FOR_A_SCRIPT):
             return PlainTextResponse('For this you need an account.', 401)
         if request.method not in ('GET', 'HEAD'):
             came = urlsplit(request.headers.get('referer', ''))
-            path, query = (came.path, came.query) if came.netloc == request.headers['host'] else ('/', '')
+            path, query, why = *((came.path, came.query) if came.netloc == request.headers['host'] else ('/', '')), 'save'
         if path in ('/', '/start') and request.method in ('GET', 'HEAD'):
             return RedirectResponse('/start', 303)
-        return RedirectResponse(f"/start?back={quote(path + ('?' + query if query else ''), safe='')}&said={quote('For this you need an account.')}", 303)
+        return RedirectResponse(f"/start?back={quote(path + ('?' + query if query else ''), safe='')}&why={why}", 303)

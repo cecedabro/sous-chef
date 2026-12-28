@@ -34,7 +34,7 @@ class Pages(unittest.TestCase):
         return unescape(r.text)
 
     def test_only_known_classes_and_no_script_in_a_page(self):
-        for who, url in ((self.guest, '/start'), (self.guest, '/join'), (self.guest, '/cook'), (self.olga, '/me'), (self.anna, '/me')):
+        for who, url in ((self.guest, '/start'), (self.guest, '/join'), (self.guest, '/cook'), (self.olga, '/me'), (self.anna, '/me'), (self.anna, '/welcome')):
             page = self.get(who, url)
             self.assertFalse(classes(page) - STYLED - NO_STYLE, url)
             self.assertFalse(re.findall(r'<script(?![^>]*src=)', page), url)
@@ -81,6 +81,10 @@ class Pages(unittest.TestCase):
 
     def test_joining_says_who_can_see_what(self):
         self.assertIn('the owner of this server can technically open the files', self.get(self.guest, '/join'))
+
+    def test_the_start_page_says_why(self):
+        for why, words in (('save', 'To save this, sign in'), ('open', 'for people with a kitchen'), ('evil', 'Cook with what you have')):
+            self.assertIn(words, self.get(self.guest, f'/start?back=/cook&why={why}'))
 
     def test_the_link_goes_the_plain_way(self):
         """The script would ask for the answer twice, and the link is shown only once"""

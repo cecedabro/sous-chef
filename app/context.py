@@ -22,6 +22,7 @@ from .logic.find import FREE, Finder
 from .logic.helper import config
 from .logic.accounts import Accounts, Person
 from .logic.kitchens import Kitchens, Mine, asking
+from .logic.passkeys import domain_of
 from .links import links
 from .logic.tonight import Tonight
 from .pictures import Pictures
@@ -152,7 +153,7 @@ class Context:
     def show(self, request: Request, template, status=200, /, **more):
         """A page. `said` and `undo` are what the last button did."""
         return self._pages.TemplateResponse(request, template + '.html', dict(
-            k=self.k, names=self.k.names, me=self.me, here=request.url.path, up=above(request.url), version=self.version,
+            k=self.k, names=self.k.names, me=self.me, passkeys=domain_of(request.url.hostname or ''), here=request.url.path, up=above(request.url), version=self.version,
             picture=self.pictures.url, painting=self.pictures.dish, faces=self.faces,
             undo=request.query_params.get('undo'), said=request.query_params.get('said', '')[:300], again=request.query_params.get('again', '')[:200],
             to_buy=len({x['ingredient'] or x['text'] for x in self.kitchen.shopping()}), ai=self.me.owner and (config() is not None or self.send is not None), **more), status_code=status)

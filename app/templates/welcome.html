@@ -1,0 +1,8 @@
+{% extends 'base.html' %}{% from 'parts.html' import icon, paint %}{% block title %}Welcome{% endblock %}
+{% block main %}
+{{ paint('b--baozi-steamed-yeasted-dumplings') }}<div class="in">
+<h1>Your kitchen is ready</h1><p>Sign in faster next time? Your face or finger stays on your own device. We never get it.</p>
+<input type="hidden" name="back" value="/"><button type="button" class="main wide" data-passkey="add" hidden>{{ icon('face') }}Use Face ID or fingerprint</button>
+<a class="btn wide" href="/">Not now</a>
+<p class="soft">Your password always works too. You can also do this later, on the page Me.</p></div>
+{% endblock %}

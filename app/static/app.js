@@ -195,17 +195,23 @@ if (box) { const button = $('[data-unfold=look]');
     visit(f.action, {method: 'POST', body: new URLSearchParams(new FormData(f))}) }) }
 
 // ---- the start page, an invite and your account. The code of an invite is behind the # of its link: it goes in the form, and out of the address
+// What the invite says. Only the browser knows its code, so the page cannot have this by itself
+let seen; async function look(code) { const box = $('#invite'), token = code.value; if (!box || !token || token === seen) return; seen = token;
+  let r; try { r = await (await fetch('/join/look', {method: 'POST', body: new URLSearchParams({token})})).json() } catch { return } if (token !== code.value || !r.says) return;
+  if (r.says !== 'good') { code.closest('label').hidden = false; return box.replaceChildren(make('p', {full: 'All places of this invite are taken.', 'too old': 'This invite is too old.'}[r.says] || 'This invite does not work, or not any more.', 'warn'), make('p', 'Ask for a new link.')) }
+  const day = new Date(r.until + 'T12:00').toLocaleDateString('en-GB', {day: 'numeric', month: 'long'});
+  box.replaceChildren(...(r.note ? [make('blockquote', r.note)] : []), make('p', `This link works until ${day}.` + (r.group ? ` ${r.left} place${r.left === 1 ? '' : 's'} left.` : ''), 'soft')) }
 function door() { const code = $('main.door [name=token]'), keys = window.passkeys; if (code && location.hash.length > 1) { code.value = location.hash.slice(1); history.replaceState(history.state, '', location.pathname) }
-  if (code) code.closest('label').hidden = !!code.value && !$('main [role=alert]');
+  if (code) { code.closest('label').hidden = !!code.value && !$('main [role=alert]'); look(code) }
   $$('[data-passkey]').forEach(b => b.hidden = !keys?.supported); $$('[data-copy]').forEach(b => b.hidden = !navigator.clipboard); $$('[data-share]').forEach(b => b.hidden = !navigator.share) }
 door(); addEventListener('hashchange', door);
-document.addEventListener('change', e => { if (e.target.matches('main.door [name=token]')) e.target.value = e.target.value.trim().split('#').pop() });
+document.addEventListener('change', e => { if (e.target.matches('main.door [name=token]')) e.target.value = e.target.value.trim().split('#').pop(), look(e.target) });
 const device = () => /iPhone|iPad|Android|Mac|Windows/.exec(navigator.userAgent)?.[0] || 'This device';
 document.addEventListener('click', async e => { const b = e.target.closest('[data-passkey], [data-copy], [data-share]'); if (!b) return; const link = $('#' + (b.dataset.copy || b.dataset.share || 'main')).textContent;
   if (b.dataset.copy) return navigator.clipboard.writeText(link).then(() => { b.textContent = 'Copied' }, () => say('Copying did not work. Select the link yourself.'));
   if (b.dataset.share) return navigator.share({url: link}).catch(() => {});
   b.disabled = true; const adding = b.dataset.passkey === 'add', r = await (adding ? passkeys.add(device()) : passkeys.signIn()); b.disabled = false;
-  if (!r.ok) return r.error && say(r.error); changed(); if (adding) { await visit(location.href); return say('Done. Next time you can sign in here with Face ID or fingerprint.') }
+  if (!r.ok) return r.error && say(r.error); changed(); if (adding && location.pathname === '/me') { await visit(location.href); return say('Done. Next time you can sign in here with Face ID or fingerprint.') }
   const to = new URL($('[name=back]')?.value || '/', location.origin); location.href = to.origin === location.origin ? to.href : '/' });
 
 // the AI

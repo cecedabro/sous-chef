@@ -2,9 +2,9 @@
 from fastapi import Form, Request
 from fastapi.responses import JSONResponse, Response
 
-from ..door import address, host
+from ..door import address, for_guests, host
 from ..logic import passkeys
-from ..logic.accounts import Refused
+from ..logic.accounts import RULES, Refused
 from ..logic.passkeys import Questions
 
 
@@ -21,13 +21,13 @@ def add(app, c):
         return c.go('/me', refused.say)
 
     # ---- in and out
-    def start(request, back, error='', name='', status=200):
+    def start(request, back, error='', name='', status=200, why=''):
         """error and name never come from the address: a link could then put words in our mouth"""
-        return c.show(request, 'start', status, ready=accounts.ready, after=back[:500], error=error, name=name, passkeys=bool(passkeys.domain_of(host(request))))
+        return c.show(request, 'start', status, ready=accounts.ready, after=back[:500], guest_to=for_guests(back[:500]), why=why if why in ('save', 'open') else '', error=error, name=name)
 
     @app.get('/start')
-    def start_page(request: Request, back: str = '/'):
-        return start(request, back)
+    def start_page(request: Request, back: str = '/', why: str = ''):
+        return start(request, back, why=why)
 
     @app.post('/sign-in')
     def sign_in(request: Request, name: str = Form(''), password: str = Form(''), back: str = Form('/')):
@@ -42,19 +42,32 @@ def add(app, c):
         return door.let_out(request, c.go('/start', 'You are signed out' + (' on all your devices' if everywhere else '')))
 
     def join(request, token='', name='', error='', status=200):
-        return c.show(request, 'join', status, token=token, name=name, error=error)
+        return c.show(request, 'join', status, token=token, name=name, error=error, rules=RULES)
 
     @app.get('/join')
     def join_page(request: Request):
         """The code of the invite is behind the # of the link, which a browser never sends. So it is in no log"""
         return join(request)
 
+    @app.post('/join/look')
+    def look(request: Request, token: str = Form('')):
+        """For a script on the join page: only a browser knows the code"""
+        try:
+            return accounts.look(token[:200], address(request))
+        except Refused as no:
+            return told(no)
+
     @app.post('/join')
     def joined(request: Request, token: str = Form(''), name: str = Form(''), password: str = Form('')):
         try:
-            return inside(request, accounts.join(token[:200], name[:100], password, address(request)))
+            return inside(request, accounts.join(token[:200], name[:100], password, address(request)), '/welcome')
         except Refused as no:
             return join(request, token[:200], name[:100], no.say, no.status)
+
+    @app.get('/welcome')
+    def welcome(request: Request):
+        """Once, after joining: a passkey, or not now"""
+        return c.show(request, 'welcome') if passkeys.domain_of(host(request)) else c.go('/')
 
     # ---- your account
     @app.post('/account/password')

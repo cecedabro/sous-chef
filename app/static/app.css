@@ -2223,6 +2223,12 @@ button[hidden] {
   color: var(--soft);
   font-size: var(--t-small);
 }
+.door blockquote {
+  margin: 10px 0;
+  padding: 2px 0 2px 14px;
+  border-left: 3px solid var(--brass);
+  font: italic var(--t-lead) var(--serif);
+}
 .honest {
   margin: 24px 0 16px;
   padding-top: 16px;

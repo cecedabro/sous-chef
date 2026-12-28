@@ -32,6 +32,10 @@ CREATE TABLE IF NOT EXISTS passkey (id INTEGER PRIMARY KEY, account TEXT NOT NUL
   counter INTEGER NOT NULL, name TEXT NOT NULL, made TEXT NOT NULL, used TEXT);'''
 
 
+RULES = {'name': 'A name has 2 to 30 letters or digits. In between also a dot, - or _.',
+         'password': f'A password has at least {SHORTEST} letters. A short sentence is good.'}
+
+
 class Refused(Exception):
     """No, with a sentence for the page"""
     def __init__(self, say, status=400): super().__init__(say); self.say, self.status = say, status
@@ -74,6 +78,16 @@ class Invite:
     used: int
     until: dt.date
     joined: tuple                                       # the names of who came in with it
+
+
+@dataclass(frozen=True)
+class Look:
+    """An invite, for who holds the link and did not use it yet"""
+    says: str                                           # 'good', 'full', 'too old', or 'unknown': never made, or taken back by the owner
+    group: bool = False
+    left: int = 0                                       # places
+    until: dt.date | None = None                        # the last day
+    note: str = ''
 
 
 @dataclass(frozen=True)
@@ -174,13 +188,13 @@ def same(name):
 def good_name(name):
     name = name.strip()
     if not NAME.fullmatch(name):
-        raise Refused('A name has 2 to 30 letters or digits. In between also a dot, - or _.')
+        raise Refused(RULES['name'])
     return name
 
 
 def good_password(password):
     if not SHORTEST <= len(password) <= LONGEST:
-        raise Refused(f'A password has at least {SHORTEST} letters. A short sentence is good.')
+        raise Refused(RULES['password'])
     return password
 
 
@@ -195,6 +209,7 @@ class Accounts:
         self.db.db.executescript(SCHEMA)
         self.passwords = Passwords()
         self.wrong = {'here': Limit(5, 900), 'address': Limit(20, 900), 'name': Limit(50, 900)}      # wrong passwords in a quarter of an hour: this name from this address, this address, this name
+        self.looking = Limit(30, 900)                   # looks at an invite, from one address
         self.joining = Limit(10, 3600)                  # tries with an invite, from one address
 
     def today(self): return dt.date.today()
@@ -281,6 +296,16 @@ class Accounts:
         for n, name in self.db.execute('SELECT invite, name FROM account WHERE invite IS NOT NULL ORDER BY same'):
             joined[n].append(name)
         return tuple(Invite(n, note, people, used, dt.date.fromisoformat(until), tuple(joined[n])) for n, note, people, used, until in self.db.execute('SELECT id, note, people, used, until FROM invite ORDER BY id DESC'))
+
+    def look(self, token, address=''):
+        """-> Look. It uses nothing"""
+        if not self.looking.add(address):
+            raise Refused(WAIT, 429)
+        found = self.db.execute('SELECT people, used, until, note FROM invite WHERE hash = ?', (hashed(token),)).fetchone()
+        if not found:
+            return Look('unknown')
+        people, used, until, note = found
+        return Look('too old' if until < self.today().isoformat() else 'full' if used >= people else 'good', people > 1, people - used, dt.date.fromisoformat(until), note)
 
     def drop_invite(self, me, n):
         """The link stops working. Who came in with it, stays"""
