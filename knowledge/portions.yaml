@@ -1,0 +1,148 @@
+# How much one person eats: a normal portion per kind of dish and per kind of food. Most numbers are the "portion" in the official Norwegian food table (Mattilsynet, 2026), which we have in data/sources/.
+# Each number names the foods in that table that it stands on, and tests/test_sources_portions.py reads them there again. A Dutch list exists (Portie-online of RIVM), but Cédric has to look at its conditions first.
+# DRAFT: which kind a category or an ingredient belongs to is chosen by the AI and not checked by a person. A portion is what people usually eat, not advice.
+sources:
+  norwegian-food-table: {name: "Norwegian Food Composition Table (Matvaretabellen) 2026, Mattilsynet", url: "https://www.matvaretabellen.no/en/"}
+  vc-main-meals: {name: "Voedingscentrum: Adviezen voor hoofdmaaltijden, April 2026", url: "https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Professionals/Schijf%20van%20Vijf/Onderbouwing%20Schijf%20van%20Vijf/Adviezen%20hoofdmaaltijden.pdf"}
+
+# ---- DISHES: for a recipe that does not say for how many people it is.
+# people = weight of the whole dish / grams. Always with the word "estimate", and with the reason: "a bowl of soup is 350 g".
+# Only when: every heavy food has a weight, and water or stock too (soup without its water gives too few people). A recipe that says it, or data/fill/servings.csv, always goes first.
+# grams..to: the table has both, for a small and a large kind. Use grams for the estimate and show the range when there is one.
+# TESTED on our recipes that do say for how many people (data/fill/portions.py, 28 December 2026). `right` = [how many percent of the guesses are at most 1.5 times too high or too low, on how many recipes].
+# Even the best kinds are wrong in 4 of 10. So our advice: do not say "for 4 people", say what is in ONE NORMAL PORTION ("a bowl of soup, 350 g"). That needs no guess about people; only the water that cooks away or that pasta takes up makes it less exact.
+# If the app does guess the number of people: only where right is 50 or more on at least 20 recipes.
+dishes:
+  soup:
+    grams: 350
+    words: "a bowl of soup"
+    foods: ["10.150", "10.159", "10.164", "10.166", "10.167", "10.195"]
+    right: [60, 45]
+    categories: [Soup recipes, Recipes for soup]
+  main-dish:
+    grams: 300
+    to: 450
+    words: "a plate of a stew, a pasta or an oven dish"          # 450: with the potatoes in it
+    foods: ["03.256", "03.302", "03.462", "03.463", "03.254", "04.296", "06.708", "06.782", "10.226"]
+    foods_to: ["03.464", "03.251", "03.288"]
+    right: [55, 242]
+    categories: [Main course recipes, Main dish, Dinner recipes, Meat recipes, Chicken recipes, Beef recipes, Pork recipes, Lamb recipes, Duck recipes, Turkey recipes, Veal recipes, Poultry recipes, Seafood recipes, Fish recipes, Shrimp recipes, Salmon recipes, Stew recipes,
+      Curry recipes, Casserole recipes, Chili recipes, Pasta recipes, Rice recipes, Risotto recipes, Noodle recipes, Macaroni and cheese recipes, Biryani recipes, Stir fry recipes, Potato recipes, Bean recipes, Chickpea recipes, Tofu recipes, Dal recipes, Pot Pie recipes,
+      Vegetable recipes, Vegetarian recipes, Mushroom recipes, Cabbage recipes, Eggplant recipes, Okra recipes]      # vegetables: in our recipes a serving is 320 g, so they are meals and not a spoonful next to it
+  pizza-and-quiche:
+    grams: 300
+    words: "a portion of pizza or quiche"
+    foods: ["09.168", "09.167", "06.734", "03.261"]
+    right: [100, 1]
+    categories: [Pizza recipes]
+  porridge:
+    grams: 350
+    words: "a bowl of porridge"
+    foods: ["10.149", "05.127", "05.245", "10.152"]
+    right: [67, 3]
+    categories: [Porridge recipes, Oat recipes]
+  egg-dish:
+    grams: 125
+    words: "an omelette"
+    foods: ["02.006", "02.007"]
+    right: [31, 13]
+    categories: [Egg recipes]
+  salad:
+    grams: 135
+    words: "a salad next to the meal"
+    foods: ["06.712"]
+    right: [59, 27]
+    categories: [Salad recipes, salad recipes]
+  vegetable-dish:
+    grams: 130
+    words: "a vegetable stew next to the meal"
+    foods: ["06.706"]
+    right: [27, 11]
+    categories: [Side dish recipes]
+  cake-and-pie:
+    grams: 80
+    to: 95
+    words: "a slice of cake or pie"                              # 95: with cream
+    foods: ["05.111", "05.201", "05.205", "05.436", "05.131", "05.415"]
+    foods_to: ["05.112", "05.113"]
+    right: [50, 24]
+    categories: [Cake recipes, Cheesecake recipes, Pie recipes, Pie and tart recipes]
+  dessert:
+    grams: 95
+    to: 140
+    words: "a bowl of dessert"                                   # 95: mousse and ice cream, 140: pudding
+    foods: ["10.144", "01.308", "10.146"]
+    foods_to: ["10.174", "10.187", "01.020"]
+    right: [34, 92]
+    categories: [Recipes for dessert, "Recipes for dessert\u200e", Dessert recipes, Pudding recipes, Custard recipes, Mousse recipes, Ice cream recipes, Fruit dessert recipes, American dessert recipes]
+  warm-sauce:
+    grams: 75
+    words: "a portion of sauce"
+    foods: ["10.171", "10.198", "10.202"]
+    right: [21, 24]
+    categories: [Sauce recipes]
+  dressing:
+    grams: 25
+    words: "a portion of dressing"
+    foods: ["08.257", "08.125", "08.201"]
+    right: [50, 2]
+    categories: [Salad dressing recipes]
+no_portion: [Spice mix recipes, Broth and stock recipes, Stock recipes, Dough recipes, Marinade recipes, Condiment recipes, Chutney recipes, Pickle recipes, Frosting and icing recipes, Filling recipes, Syrup recipes, Mayonnaise recipes, Butter recipes,
+  Fermented food recipes, Fermented recipes, Flour recipes, Wine recipes]      # nobody eats these as such: only "the whole recipe"
+
+# ---- FOODS: "per normal portion" next to "per 100 g", for the filter in Learn. The first kind that fits counts: `for` are ingredients, with all their kinds (k.family), `groups` are whole groups.
+# raw / cooked: grams, for the raw (or dry) and the cooked food; use the one of the state that the nutrition is of. as_sold: there is only one.
+# from: which row of the Norwegian table, as "food: name of the row". No kind fits = the portion is not known. Say that, and do not guess: flour, stock and vinegar are not eaten as such.
+foods:
+  - {kind: small seeds, words: "a tablespoon", as_sold: 9, for: [sesame-seed, chia-seed, sunflower-seed, poppy-seed, pumpkin-seed, pine-nut], from: {as_sold: ["05.147: tablespoon"]}}
+  - {kind: herb, words: "a teaspoon, dried", as_sold: 1, groups: [herb], from: {as_sold: ["06.163: teaspoon", "06.172: teaspoon", "06.151: teaspoon"]}}      # fresh thyme weighs the same in a teaspoon (06.171)
+  - {kind: salt, words: "a pinch", as_sold: 0.5, for: [salt], says: {as_sold: vc-main-meals}}                          # "een snufje (tot 0,5 gram)"
+  - {kind: spice, words: "a teaspoon, ground", as_sold: 3, groups: [spice], from: {as_sold: ["06.158: teaspoon", "06.266: teaspoon", "06.153: teaspoon", "12.111: teaspoon"]}}
+  - {kind: oil, words: "a tablespoon", as_sold: 10, groups: [oil and fat], from: {as_sold: ["08.019: tablespoon", "08.235: tablespoon", "08.105: tablespoon"]}}
+  - {kind: pasta, words: "a plate of pasta", raw: 75, cooked: 195, for: [pasta], not: [fresh-pasta], from: {raw: ["05.016: portion"], cooked: ["05.130: portion"]}}
+  - {kind: fresh pasta, words: "a plate of fresh pasta", raw: 110, cooked: 195, for: [fresh-pasta], from: {raw: ["05.226: portion"], cooked: ["05.229: portion"]}}
+  - {kind: rice, words: "a portion of rice", raw: 55, cooked: 160, for: [rice], from: {raw: ["05.212: portion", "05.021: portion"], cooked: ["05.289: portion", "05.255: portion"]}}
+  - {kind: rice noodles, words: "a portion of noodles", raw: 85, cooked: 180, for: [rice-noodle], from: {raw: ["05.331: portion"], cooked: ["05.334: portion"]}}
+  - {kind: wheat noodles, words: "a portion of noodles", raw: 85, cooked: 180, for: [noodle, egg-noodle], from: {raw: ["05.330: portion", "05.222: portion"], cooked: ["05.243: portion"]}}
+  - {kind: bulgur, words: "a portion of bulgur", raw: 75, cooked: 225, for: [bulgur], from: {raw: ["05.233: portion"], cooked: ["05.285: portion"]}}
+  - {kind: couscous, words: "a portion of couscous", raw: 75, cooked: 190, for: [couscous], from: {raw: ["05.225: portion"], cooked: ["05.252: portion"]}}
+  - {kind: quinoa, words: "a portion of quinoa", raw: 75, cooked: 185, for: [quinoa], from: {raw: ["06.615: portion"], cooked: ["06.616: portion"]}}
+  - {kind: oats, words: "a bowl of oats, dry", raw: 100, for: [rolled-oats], from: {raw: ["05.003: portion"]}}
+  - {kind: bread, words: "a slice of bread", as_sold: 40, for: [bread], from: {as_sold: ["05.342: slice", "05.060: slice"]}}
+  - {kind: lentils, words: "a portion of lentils", raw: 85, cooked: 215, for: [lentil], from: {raw: ["06.104: portion", "06.184: portion"], cooked: ["06.105: portion"]}}
+  - {kind: beans, words: "a portion of beans", raw: 80, cooked: 190, for: [bean, chickpea, kidney-bean, black-bean, white-bean, pinto-bean, lima-bean], from: {raw: ["06.023: portion"], cooked: ["06.735: portion"]}}
+  - {kind: tofu, words: "a decilitre of cubes", as_sold: 100, for: [tofu], from: {as_sold: ["06.704: decilitre"]}}
+  - {kind: potatoes, words: "a portion of potatoes", raw: 170, cooked: 170, for: [potato], from: {raw: ["06.004: portion"], cooked: ["06.096: portion"]}}
+  - {kind: ham, words: "a slice", as_sold: 12, for: [ham], from: {as_sold: ["03.106: slice", "03.109: slice"]}}
+  - {kind: liver, words: "a portion of liver", raw: 125, for: [liver, chicken-liver], from: {raw: ["03.122: portion", "03.123: portion", "03.259: portion"]}}
+  - {kind: poultry, words: "a piece of chicken", raw: 195, cooked: 150, for: [chicken, turkey], from: {raw: ["03.205: portion", "03.204: portion"], cooked: ["03.481: portion", "03.241: portion"]}}
+  - {kind: sausage, words: "a portion of sausage", as_sold: 150, for: [sausage], from: {as_sold: ["03.145: portion", "03.148: portion"]}}
+  - {kind: bacon, words: "a slice", as_sold: 28, for: [bacon], weight: {as_sold: "bacon, slice"}}                      # the American weight in data/fill/weights.csv
+  - {kind: beef, words: "a piece of beef", raw: 200, cooked: 150, for: [beef, veal], from: {raw: ["03.476: portion", "03.037: portion"], cooked: ["03.268: portion", "03.280: portion"]}}
+  - {kind: pork, words: "a piece of pork", raw: 200, cooked: 150, for: [pork], from: {raw: ["03.209: portion"], cooked: ["03.492: portion"]}}
+  - {kind: lamb, words: "a piece of lamb", raw: 270, cooked: 150, for: [lamb], from: {raw: ["03.212: portion", "03.213: portion"], cooked: ["03.488: portion"]}}
+  - {kind: game, words: "a piece of game", raw: 200, cooked: 150, for: [venison, rabbit, hare, wild-boar], from: {raw: ["03.114: portion", "03.044: portion"], cooked: ["03.503: portion"]}}
+  - {kind: oily fish, words: "a piece of oily fish", raw: 175, cooked: 150, for: [salmon, mackerel, herring, trout, sprat, eel, halibut], from: {raw: ["04.220: portion", "04.023: portion", "04.382: portion"], cooked: ["04.225: portion", "04.227: portion"]}}
+  - {kind: shellfish, words: "a portion", cooked: 150, for: [shrimp, lobster, crayfish, squid], from: {cooked: ["04.054: portion", "04.302: portion", "04.121: portion"]}}
+  - {kind: mussels, words: "a portion of mussels", raw: 115, for: [mussel], from: {raw: ["04.053: portion"]}}
+  - {kind: fish, words: "a piece of fish", raw: 270, cooked: 200, for: [fish], from: {raw: ["04.327: portion", "04.110: portion"], cooked: ["04.347: portion", "04.218: portion"]}}
+  - {kind: grated cheese, words: "a tablespoon, grated", as_sold: 6, for: [parmesan, pecorino, grana-padano], from: {as_sold: ["01.200: tablespoon", "01.336: tablespoon"]}}
+  - {kind: cheese, words: "on a slice of bread", as_sold: 20, for: [cheese], from: {as_sold: ["01.302: for a slice of bread", "01.030: for a slice of bread"]}}
+  - {kind: egg, words: "one egg", raw: 55, cooked: 56, for: [egg], from: {raw: ["02.001: pcs"], cooked: ["02.026: pcs"]}}
+  - {kind: milk, words: "a glass", as_sold: 200, for: [milk], from: {as_sold: ["01.291: glass"]}}
+  - {kind: yoghurt, words: "a small pot", as_sold: 125, for: [yogurt], from: {as_sold: ["01.096: cup"]}}
+  - {kind: nut spread, words: "on a slice of bread", as_sold: 15, for: [peanut-butter, tahini], from: {as_sold: ["06.559: for a slice of bread", "06.702: for a slice of bread"]}}
+  - {kind: nuts, words: "a handful", as_sold: 20, groups: [nut and seed], from: {as_sold: ["06.107: handful", "06.560: handful", "06.557: handful"]}}
+  - {kind: dried fruit, words: "a small handful", as_sold: 20, for: [raisin, currant, date, dried-apricot, dried-fig, prune, dried-cranberry, dried-apple, dried-mango, dried-cherry, dried-pear], says: {as_sold: vc-main-meals}}      # "gedroogd fruit: tot 20 gram"
+  - {kind: flavouring vegetable, words: "one clove", as_sold: 3, for: [garlic], from: {as_sold: ["06.038: clove"]}}
+  - {kind: vegetables, words: "vegetables with a main meal", raw: 150, cooked: 150, groups: [vegetable], not: [ginger, chili-pepper, green-chili-pepper, red-chili-pepper, jalapeno, habanero, scotch-bonnet, horseradish, tomato-paste, sun-dried-tomato, capers, garlic-paste, ginger-paste, ginger-garlic-paste, serrano-chili, thai-chili, dried-red-chili, chipotle-in-adobo, cayenne-chili, guajillo-chile, ancho-chile, chipotle,
+     pasilla-chile, dried-shiitake, dried-porcini, dried-mushroom, banana-leaf, grape-leaf, nori, kombu, wakame, seaweed, pickle, pickled-ginger, pickled-jalapeno, olive, black-olive, green-olive, kalamata-olive, truffle, potato-chips], says: {raw: vc-main-meals, cooked: vc-main-meals}}      # advice ("150 gram of meer"), not what people eat
+  - {kind: olives, words: "five olives", as_sold: 20, for: [olive, black-olive, kalamata-olive], says: {as_sold: vc-main-meals}}      # "zwarte (tot 5 stuks, ongeveer 20 gram) olijven"
+  - {kind: fruit juice, words: "a glass", as_sold: 200, for: [orange-juice, pineapple-juice, grapefruit-juice], from: {as_sold: ["06.682: glass", "06.775: glass"]}}
+  - {kind: fruit, words: "one piece of fruit, such as an apple", as_sold: 125, groups: [fruit], not: [lemon, lime, lemon-juice, lime-juice, lemon-zest, lime-zest, orange-zest, coconut, desiccated-coconut, coconut-flakes, kaffir-lime-leaf, dried-lime, banana-chips, freeze-dried-strawberry, candied-peel, candied-ginger, candied-cherry, candied-orange-peel, candied-citron], from: {as_sold: ["06.758: pcs (medium)", "06.848: pcs"]}}
+  - {kind: wine, words: "a glass", as_sold: 120, for: [wine], from: {as_sold: ["13.060: glass"]}}
+  - {kind: beer, words: "a glass", as_sold: 500, for: [beer], from: {as_sold: ["13.024: glass"]}}                       # a Norwegian half litre. A Dutch glass is smaller
+  - {kind: condiment, words: "a tablespoon", as_sold: 16, for: [mustard, ketchup, jam], from: {as_sold: ["12.008: tablespoon", "06.762: tablespoon"]}}
+  - {kind: soy sauce, words: "a tablespoon", as_sold: 13, for: [soy-sauce], from: {as_sold: ["10.126: tablespoon"]}}
+  - {kind: honey, words: "a tablespoon", as_sold: 22, for: [honey], from: {as_sold: ["09.003: tablespoon"]}}
+  - {kind: sugar, words: "a teaspoon", as_sold: 5, for: [sugar, caster-sugar, brown-sugar], from: {as_sold: ["09.002: teaspoon"]}}
