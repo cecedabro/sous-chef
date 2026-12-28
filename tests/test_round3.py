@@ -3,6 +3,7 @@ import collections
 import datetime as dt
 import tempfile
 import unittest
+from unittest import mock
 
 from fastapi.testclient import TestClient
 
@@ -48,6 +49,14 @@ class Dinner(unittest.TestCase):
             some, every = T.mains(p['id'])
             self.assertTrue(every, p['title'])                            # there is chicken, so it is about the chicken
             self.assertTrue(all(F.at_home(o, home) or F.maybe(o, k.stock()) for o in some), p['title'])
+
+    def test_the_main_thing_is_at_home_on_every_day(self):
+        """The ideas change with the date: this failed on 28 December 2026 and passed the day before"""
+        k = kitchen([*SHELF, 'chicken-breast', 'broccoli'])
+        for i in range(20):
+            with mock.patch.object(Kitchen, 'today', lambda self, day=dt.date(2026, 12, 9) + dt.timedelta(days=i): day):
+                for p in T.picks(k, [], []):
+                    self.assertTrue(T.mains(p['id'])[1], (i, p['title']))
 
     def test_what_goes_first_comes_first(self):
         k = kitchen(SHELF, {'spinach': 1, 'salmon': 0})

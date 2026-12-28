@@ -139,7 +139,8 @@ class Picker:
         self.done = {m['recipe'] for m in kitchen.meals(21)} | shown | set(kitchen.get('never_dish', []))
         self.dice = random.Random(self.today.toordinal() + len(shown))
         self.hits = [h for h in self.finder.find(self.stock, mine=mine, soon=soon, limit=None, meal='dinner') if self.allowed(h)]
-        if any(self.k.group[i] in MAIN for i in self.stock) and not self.no_meat and not self.diet:                      # chicken at home: then the dinner is about the chicken
+        self.main_first = any(self.k.group[i] in MAIN for i in self.stock) and not self.no_meat and not self.diet        # chicken at home: then the dinner is about the chicken
+        if self.main_first:
             self.hits.sort(key=lambda h: not dishes.mains(h.id)[1])
         self.hits.sort(key=lambda h: bool(self.frozen(h)))                                             # what still has to thaw comes last
 
@@ -209,7 +210,7 @@ class Picker:
         cuisines = self.dishes.cuisines_of
         eaten = {c for m in self.kitchen.meals() for c in cuisines.get(m['recipe'], ())} | {'american'}
         new = [h for h in self.hits if (c := cuisines.get(h.id)) and not set(c) & eaten]
-        self.pick('Something new', sorted(new, key=lambda h: len(h.missing)), lambda h: f'you have not logged {a_dish(cuisines[h.id][0])} yet')
+        self.pick('Something new', sorted(new, key=lambda h: (bool(self.frozen(h)), self.main_first and not self.dishes.mains(h.id)[1], len(h.missing))), lambda h: f'you have not logged {a_dish(cuisines[h.id][0])} yet')
 
     def close_to_home(self):
         def because(h):
