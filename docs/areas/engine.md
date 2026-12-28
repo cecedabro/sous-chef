@@ -82,7 +82,7 @@ Everything is in the kitchen database, so the phone and the laptop show the same
 
 A dish without a tap for 24 hours goes quiet by itself. The next tick starts it again from the beginning. A recipe can disappear from the catalogue: check `recipe in finder.info` before you link to it.
 
-### 2. Who gives how much. Built, in pull request 22
+### 2. Who gives how much. Built, in pull request 22. How it was cooked: pull request 26
 
 | Name | Input | Example answer |
 |---|---|---|
@@ -90,13 +90,16 @@ A dish without a tap for 24 hours goes quiet by itself. The next tick starts it 
 | `k.recipe_servings[recipe].per` | | `'serving'`: the recipe says for how many people. `'dish'`: it does not, so all numbers are for the whole dish; never show those next to a day. `''`: no numbers, and `.why` says why. `.pieces` and `.piece`: 12 and `'muffins'`, or `None` and `''` |
 | `filters.whole_dish(recipe)` | | `{'iron': Part(name='Iron', amount=16.4, unit='mg', complete=False, missing=('rice',), goal=None, percent=None, ...), ...}`, only when `per` is `'dish'`; else `{}` |
 
+Pull request 26 adds to each row of `gives`: `cooked` (`'boiled, the water thrown away'`, `'not cooked'`, or `None` = we do not know), `change` (`-25` in percent, in `amount` already; `None` = not known and so not counted, never 0 for that), `why` (one sentence, always filled), `factor` and `factor_row` (the table and its line, `''` = none) and `sentence` (the words of the recipe). `Breakdown.says` is the line that always stands with it.
+
 ### 3. Search in the ingredients. Built, in pull request 24
 
 | Name | Input | Example answer |
 |---|---|---|
 | `foods = Foods(finder)`, from `app/logic/foods.py` | once, at the start | |
+| `foods.count(stock, wish, per='100 g', text='')` | | `41`, for the button |
 | `foods.standard(kitchen, **more)` | | the wish to start with: allergies and diet from Me |
-| `foods.find(stock, wish, sort='name', per='100 g', text='', least_first=False)` | `wish`: `FoodWish(least={'iron': 5}, most={}, group=('vegetable',), season='winter', home=False, diet='vegan', allergies=('nut',), numbers='', state='', maybe=())`. `sort`: `'name'` or a nutrient, the most first. `per`: `'100 g'` or `'portion'`. `numbers`: `''`, `'known'` or `'unknown'`. `state`: `''` = as you buy it, or `'cooked'`. `maybe`: also show what we do not know, never for allergies. A wrong word gives a `ValueError` | `FoundFoods(hits=(FoodHit(id='spearmint', name='spearmint', amount=87.5, unit='mg', per='100 g', grams=100, state='dried', food='Spearmint, dried', source='usda-sr-legacy', url=None, close=False, less=False, small='you eat little of it: a teaspoon, dried is 1 g', notes=()), ...), unsure=0, hidden={'least': (1225, 337)}, unsorted=0)`. `hidden`: how many do not fit, how many we do not know. `less`: the table says "less than" |
+| `foods.find(stock, wish, sort='name', per='100 g', text='', least_first=False, limit=None)` | `wish`: `FoodWish(least={'iron': 5}, most={}, group=('vegetable',), season='winter', home=False, diet='vegan', allergies=('nut',), numbers='', state='', maybe=())`. `sort`: `'name'` or a nutrient, the most first. `per`: `'100 g'` or `'portion'`. `numbers`: `''`, `'known'` or `'unknown'`. `state`: `''` = as you buy it, or `'cooked'`. `maybe`: also show what we do not know, never for allergies. A wrong word gives a `ValueError` | `FoundFoods(hits=(FoodHit(id='spearmint', name='spearmint', amount=87.5, unit='mg', per='100 g', grams=100, state='dried', food='Spearmint, dried', source='usda-sr-legacy', url=None, close=False, less=False, small='you eat little of it: a teaspoon, dried is 1 g', notes=()), ...), total=172, unsure=0, hidden={'least': (1225, 337)}, unsorted=0)`. `hidden`: how many do not fit, how many we do not know. `less`: the table says "less than" |
 
 Always show the state and the name of the food: soybeans are "raw" in the table and mean dry ones. With an allergy filter the page says once that this is no proof, and to read the label. The season is known for 25 ingredients only.
 
@@ -130,3 +133,4 @@ Always show the state and the name of the food: soybeans are "raw" in the table 
 | E24 | 2026-12-28 | A line without a weight counts as 25 g at most when it is a spoon or a garnish, and as 150 g when it is not. That decides if it is named as missing | Proposed |
 | E25 | 2026-12-28 | In the search for ingredients a borrowed number does not count: a red onion with the numbers of an onion has none of its own | Proposed |
 | E26 | 2026-12-28 | Dried herbs stay in the list of "most iron", with a sentence about how little you eat of them | Proposed |
+| E27 | 2026-12-28 | The way a food is cooked counts, by fixed rules from the steps and shares from a table. Cédric asked for it: roughly, with the lineage and a disclaimer. The rules are ours: cooked twice counts once, not found = raw | Proposed |
