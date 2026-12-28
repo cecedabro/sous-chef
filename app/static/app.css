@@ -71,7 +71,7 @@
   --shadow: 0 1px 2px #0006, 0 8px 24px #0005;
   --shadow-high: 0 10px 34px #0007;
   --quick: .18s;
-  --soft-move: .32s cubic-bezier(.2, .8, .2, 1);
+  --soft-move: .24s cubic-bezier(.2, .8, .2, 1);
 }
 @media (max-width: 780px) { :root { --t-h1: 29px; --t-h2: 21px; } }
 @media print { :root { color-scheme: light; --bg: #fff; --card: #fff; --fill: #eee; --ink: #000; --soft: #444; --line: #ccc; } }
@@ -182,7 +182,70 @@ a {
   gap: 22px;
   min-height: 58px;
 }
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  padding: 0 14px 0 6px;
+  margin-left: -6px;
+  min-width: 118px;
+  border-radius: var(--r-round);
+  font-weight: 600;
+  text-decoration: none;
+}
+.back svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: var(--brass);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.back:hover {
+  background: var(--fill);
+}
+/* You see at once that a tap was heard */
+.back:active, .tabs a:active, .me:active, .btn:active, button:active, .chip:active {
+  background: var(--lit);
+  color: var(--ink);
+}
+.dish:active, .tile:active, .rows a:active, a.card:active {
+  opacity: .75;
+}
+/* It takes longer than a moment: a thin line in the bar goes to and fro */
+body[aria-busy] > .bar-top::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 30%;
+  height: 2px;
+  background: var(--brass);
+  animation: to-and-fro .9s ease-in-out infinite alternate;
+}
+@keyframes to-and-fro {
+  to {
+    transform: translateX(233%);
+  }
+}
+/* To another page: the bar stays, the rest changes softly. A browser that does not know this just opens the page */
+@view-transition {
+  navigation: auto;
+}
+::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) {
+  animation-duration: var(--quick);
+}
+body > .bar-top {
+  view-transition-name: bar;
+}
+/* The name and the back button have one place and one width, so nothing else in the bar moves */
+.back + .brand {
+  display: none;
+}
 .brand {
+  min-width: 112px;
   font: 600 var(--t-h2) var(--serif);
   text-decoration: none;
 }
@@ -417,6 +480,13 @@ label.row {
   margin: 14px 0;
   box-shadow: var(--shadow);
   text-decoration: none;
+}
+/* It stays in sight below the bar: a button further down keeps you where you are */
+main > .said {
+  position: sticky;
+  top: 66px;
+  z-index: 5;
+  box-shadow: var(--shadow-high);
 }
 .said {
   display: flex;
@@ -913,7 +983,7 @@ html:has(.cabinet[open]) {
   border-radius: 0 0 var(--r-big) var(--r-big);
   overflow: hidden;
   transform: translateY(-105%);
-  transition: transform var(--soft-move), overlay .32s allow-discrete, display .32s allow-discrete;
+  transition: transform var(--soft-move), overlay .24s allow-discrete, display .24s allow-discrete;
 }
 .cabinet[open] {
   display: grid;
@@ -1921,6 +1991,9 @@ input.short {
   .me span {
     display: none;
   }
+  body > .bar-top .tabs {
+    view-transition-name: tabs;
+  }
   .tabs {
     position: fixed;
     left: 0;
@@ -2057,12 +2130,19 @@ input.short {
   }
 }
 @media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
   * {
     transition: none !important;
   }
+  body[aria-busy] > .bar-top::after {
+    width: 100%;
+    animation: none;
+  }
 }
 @media print {
-  .bar-top, .tabs, footer, form, .jump, button {
+  .bar-top, .tabs, footer, form, .jump, button, .said {
     display: none !important;
   }
 }

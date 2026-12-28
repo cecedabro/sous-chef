@@ -127,3 +127,11 @@ One clickable page, after his feedback of 21:45. The counts on Learn and the thr
 ![Me](14-learn-me-idea/02-me.png)
 ![Me, allergies open](14-learn-me-idea/03-me-open.png)
 ![An idea](14-learn-me-idea/04-idea.png)
+
+## 16. Smooth, and one back button (28 December 2026)
+
+No mock-up but the app itself, with pretend food. The bar stays and the rest fades, every page below a main page has a back button, and a button such as "Plan this dish" keeps you where you are. Number 15 is the round of recipe pictures of the main chat.
+
+![From Kitchen to Cook, on a slow line](16-smooth-and-back/to-another-page.png)
+![Phone](16-smooth-and-back/after-phone.png)
+![Laptop](16-smooth-and-back/after-laptop.png)

@@ -12,7 +12,7 @@
 <h2>Ingredients</h2>
 <p><a class="btn small" href="#steps">To the steps</a></p>
 <div class="row"><span class="soft">{% if sv %}For {{ 'about ' if guess }}{{ (sv * x)|number }}{% if guess %} (our estimate: 150 g of meat or fish each. The recipe {{ 'says ' ~ p.servings if p.servings else 'does not say' }}){% else %}{{ ' (the recipe says ' ~ p.servings ~ ')' if x != 1 or sv|string != p.servings|string }}{% endif %}{% else %}{{ 'The recipe once' if x == 1 else '%g times the recipe'|format(x) }}. It does not say for how many{% endif %}</span>
-{% if sv %}<a class="btn small" href="?x={{ [(sv * x - 1), 1]|max / sv }}" aria-label="One person less">−</a><a class="btn small" href="?x={{ (sv * x + 1) / sv }}" aria-label="One person more">+</a>{% else %}<a class="btn small" href="?x=0.5">½</a><a class="btn small" href="?x=1">1</a><a class="btn small" href="?x=2">2</a>{% endif %}{% if x != 1 %}<a class="soft" href="?x=1">the original recipe</a>{% endif %}</div>
+{% if sv %}<a class="btn small" data-swap href="?x={{ [(sv * x - 1), 1]|max / sv }}" aria-label="One person less">−</a><a class="btn small" data-swap href="?x={{ (sv * x + 1) / sv }}" aria-label="One person more">+</a>{% else %}<a class="btn small" data-swap href="?x=0.5">½</a><a class="btn small" data-swap href="?x=1">1</a><a class="btn small" data-swap href="?x=2">2</a>{% endif %}{% if x != 1 %}<a class="soft" data-swap href="?x=1">the original recipe</a>{% endif %}</div>
 {% if x != 1 %}<p class="soft">In the steps the new amount stands behind the old one, in [ ].</p>{% endif %}
 <ul class="lines">
 {% for l in lines %}
