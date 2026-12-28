@@ -24,7 +24,7 @@ def singles(word):
     """What a Dutch plural or small form can come from: uien -> ui, tomaatjes -> tomaat, boontjes -> boon"""
     out = [word]
     for end in ("'s", 'tjes', 'pjes', 'jes', 'etjes', 'tje', 'pje', 'je', 'eren', 'en', 'n', 's'):
-        if word.endswith(end) and len(word) > len(end) + 1 and not (end in ('tjes', 'tje') and word.endswith('s' + end)):      # restjes comes from rest, not from "res"
+        if word.endswith(end) and len(word) > len(end) + 1 and not (end in ('tjes', 'tje') and word.endswith('s' + end)) and not (end in ('pjes', 'pje') and not word.endswith('m' + end)):      # restjes comes from rest, not from "res"; reepjes from reep, not from ree (roe deer)
             out.append(word[:-len(end)])
     for w in filter(None, out[:]):
         if re.search(r'([bdfgklmnprst])\1$', w):                                       # kippen -> kip

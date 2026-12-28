@@ -25,7 +25,7 @@ decilitre whole: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 - **[garam masala](../ingredients/garam-masala.md)**: 3 of our 11 recipes with fennel seed have it, 34.1 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 11 recipes with fennel seed have it, 6.7 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 11 recipes with fennel seed have it, 8.3 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 3 of our 11 recipes with fennel seed have it, 8.3 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 3 of our 11 recipes with fennel seed have it, 8.2 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 3 of our 11 recipes with fennel seed have it, 7.9 times as often as by chance
 - **[savory](../ingredients/savory.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

@@ -20,7 +20,7 @@ sqlite3 data/knowledge.db "SELECT what, says, source_id, url FROM claim WHERE in
 
 SAME THING, other name. One name, one language, one ingredient.
 
-5,825 rows. Columns: `name`, `lang`, `ingredient_id`.
+5,826 rows. Columns: `name`, `lang`, `ingredient_id`.
 
 ## relation
 
@@ -52,7 +52,7 @@ No row here means UNKNOWN, not safe. Only ingredient.status = 'checked' makes "n
 
 ## recipe_word
 
-10,264 rows. Columns: `recipe_id`, `points_to`.
+10,223 rows. Columns: `recipe_id`, `points_to`.
 
 ## recipe_cuisine
 
@@ -66,13 +66,13 @@ No row here means UNKNOWN, not safe. Only ingredient.status = 'checked' makes "n
 
 More than one row for a line means "or": butter OR margarine.
 
-38,011 rows. Columns: `recipe_id`, `pos`, `ingredient_id`.
+38,009 rows. Columns: `recipe_id`, `pos`, `ingredient_id`.
 
 ## pairing
 
 What goes together, with the evidence kept apart per source.
 
-38,699 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`, `record`.
+38,700 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`, `record`.
 
 ## recipe_method
 
@@ -124,7 +124,7 @@ How heavy food is after cooking, divided by before (data/fill/cooking-weight.csv
 
 The numbers of the recipes that have them.
 
-116,370 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
+116,424 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
 
 ## taste_food
 

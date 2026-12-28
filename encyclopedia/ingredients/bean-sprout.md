@@ -121,8 +121,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Pindasoep (eenvoudige)](../../catalogue/recipes/nl/pindasoep-eenvoudige.md)
 - [Crab Fried Rice](../../catalogue/recipes/c/crab-fried-rice.md)
 - [Simple Ayurvedic Sprout Salad](../../catalogue/recipes/s/simple-ayurvedic-sprout-salad.md)
-- [Foe Yong Hai](../../catalogue/recipes/nl/foe-yong-hai.md)
 - [Salted Fish Fried Rice](../../catalogue/recipes/s/salted-fish-fried-rice.md)
+- [Betty's Salad](../../catalogue/recipes/b/betty-s-salad.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*
