@@ -32,7 +32,7 @@ def add(app, c):
             return 'free', None, None
         mine = finder.at_home(line.options, home)
         if mine:
-            return stock[mine].level, mine, None
+            return 'low' if stock[mine].level == 'low' else 'have', mine, None                # medium is at home
         maybe = finder.maybe(line.options, stock)
         return ('maybe', None, maybe) if maybe else ('missing', None, None)
 

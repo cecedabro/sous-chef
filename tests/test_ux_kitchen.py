@@ -68,5 +68,31 @@ class KitchenPage(unittest.TestCase):
         self.assertEqual([ago(n) for n in (0, 1, 9)], ['today', 'yesterday', '9 days ago'])
 
 
+class Amounts(unittest.TestCase):
+    """Three bars: 3, 2, 1 or 0 of them filled, and always a word for who does not see them"""
+    def setUp(self):
+        self.k = Kitchen(':memory:')
+        self.web = TestClient(create(self.k), base_url='http://localhost', headers={'origin': 'http://localhost'})
+        self.k.put('salmon', place='fridge')
+
+    def test_every_level_can_be_chosen_and_is_said(self):
+        for level, word, button in (('medium', 'medium left', 'Medium'), ('low', 'running low', 'Low'), ('have', 'enough', 'Enough')):
+            self.assertEqual(self.web.post('/stock', data={'ingredient': 'salmon', 'level': level}).status_code, 200)
+            page = self.web.get('/').text
+            self.assertRegex(page, rf'data-open="d-salmon" aria-label="[^"]*{word}')
+            self.assertIn(f'<span class="amount {level}"', page)
+            self.assertRegex(page, rf'value="{level}" class="main">(?s:.)*?{button}</button>')
+
+    def test_medium_is_at_home_in_a_recipe(self):
+        for level, word in (('medium', 'have'), ('low', 'low')):
+            self.web.post('/stock', data={'ingredient': 'salmon', 'level': level})
+            self.assertIn(f'<small class="{word}">{word}</small>', self.web.get('/recipe/c/crispy-salmon').text)
+
+    def test_the_pill_is_in_one_tab(self):
+        for url in ('/', '/cook', '/learn'):
+            tabs = self.web.get(url).text.split('<nav class="tabs"')[1].split('</nav>')[0]
+            self.assertEqual((tabs.count('<i></i>'), tabs.count('class="on"')), (5, 1), url)
+
+
 if __name__ == '__main__':
     unittest.main()

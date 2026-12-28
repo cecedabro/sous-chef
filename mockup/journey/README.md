@@ -188,3 +188,10 @@ Cédric: "the filters and recipe pages still need work". Five ideas for each, wi
 
 ![Filter](23-filter-and-recipe-ideas/filter.png)
 ![Recipe page](23-filter-and-recipe-ideas/recipe.png)
+
+## 25. Three bars and the sliding tab (28 December 2026)
+
+The app itself, with pretend food. The amount of a food as three bars, now with a medium. The third picture is halfway on the way from Kitchen to Learn, in slow motion: the lit pill slides along.
+
+![Phone](25-bars-and-the-sliding-tab/phone.png)
+![Laptop](25-bars-and-the-sliding-tab/laptop.png)
