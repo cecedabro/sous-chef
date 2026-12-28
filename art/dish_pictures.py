@@ -9,6 +9,7 @@
     python3 art/dish_pictures.py traps FOLDER     holds each painting next to the list of another dish. All must fail, or the check is worth nothing
     python3 art/dish_pictures.py page FOLDER      FOLDER/index.html, to look at everything yourself, FOLDER/approved, and FOLDER/failed with the best try and why
     python3 art/dish_pictures.py redo FOLDER      paints again what a person sent back with art/review.py, with their words first
+    python3 art/dish_pictures.py app FOLDER       puts the paintings that a person approved in the app, small. Never what only the check approved
 
 Three rounds, each for all dishes at once. What failed in round 1 gets a better description, what failed in round 2 a new one, from another photo when there is one.
 What still fails gets no picture and is kept in FOLDER/failed, and neither does a dish without a real photo: we do not guess how a dish looks. OUR RECIPE says which foods are in it, THE PHOTO only how they are served. The painting is made from words only, never from somebody's photo.
@@ -20,6 +21,7 @@ import base64, html, json, os, subprocess, sys, tempfile, time, urllib.error, ur
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+SMALL = 720                                                      # pixels in the app
 ROUNDS, SEEDS = (1, 2, 3), (7, 8)
 AROUND = ("{item} It stands alone in the middle of a dark wooden table, all of it in view, large, filling most of the picture, seen from slightly above. "
           "17th-century Dutch oil painting on panel with visible brushstrokes and warm glazes, one soft light from the left, plain very dark brown background.")
@@ -444,6 +446,21 @@ def page(folder):
     print(count, Path(folder)/'index.html')
 
 
+def app(folder):
+    """The paintings that a person approved, small, for app/static/art/dishes. What the check alone approved stays out"""
+    from PIL import Image
+    out, n = ROOT/'app/static/art/dishes', 0
+    out.mkdir(parents=True, exist_ok=True)
+    for dish in dishes(folder):
+        r, small = read(dish/'review.json'), out/f'{dish.name}.webp'
+        if r and r['verdict'] == 'yes':
+            Image.open(painting(dish, *r['painting'].split('-'))).convert('RGB').resize((SMALL, SMALL), Image.LANCZOS).save(small, quality=76, method=6)
+            n += 1
+        elif r:                                                  # approved before, and not any more
+            small.unlink(missing_ok=True)
+    print(f'{n} paintings in the app')
+
+
 def everything(folder):
     for step in (look, *(paint, check) * len(ROUNDS)):           # one model at a time, so it changes about six times
         print(f'== {step.__name__}', flush=True)
@@ -451,7 +468,7 @@ def everything(folder):
 
 
 if __name__ == '__main__':
-    steps = {'all': everything, 'look': look, 'paint': paint, 'check': check, 'traps': traps, 'page': page, 'redo': redo}
+    steps = {'all': everything, 'look': look, 'paint': paint, 'check': check, 'traps': traps, 'page': page, 'redo': redo, 'app': app}
     if len(sys.argv) != 3 or sys.argv[1] not in steps:
         sys.exit(__doc__)
     try:

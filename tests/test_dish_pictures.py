@@ -126,6 +126,13 @@ for line in open(sys.argv[2]): Image.new('RGB', (64, 64), 'brown').save(to/(line
         self.assertTrue((self.f/'approved/stew.png').exists())
         self.assertEqual(d.read(self.f/'failed.json'), [])
 
+    def test_the_ingredients_stand_next_to_the_painting(self):
+        self.assertIn('1 eetlepel fijngesneden verse dille', review.recipe('catalogue/recipes/nl/dillesaus.md')['ingredients'])
+        table = review.recipe('catalogue/recipes/b/baozi-steamed-yeasted-dumplings.md')
+        self.assertIn('Granulated white sugar · 2 tbsp · 25.2 g · 5.60%', table['ingredients'])
+        self.assertEqual(table['steps'][0], '# Dough')
+        self.assertEqual(review.recipe(None), {'ingredients': [], 'steps': []})
+
     def test_feedback_without_a_photo_or_recipe(self):
         x = self.dish('mace', photos=0)
         d.write(x/'dish.json', {'title': 'Mace', 'recipe': None, 'photos': [], 'around': '{item}'})

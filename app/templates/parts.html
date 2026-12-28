@@ -1,4 +1,4 @@
-{# The building blocks of the app. A page puts these together; its look is in static/app.css. Import them "with context": they need `picture`, `names` and `k`.
+{# The building blocks of the app. A page puts these together; its look is in static/app.css. Import them "with context": they need `picture`, `painting`, `faces`, `names` and `k`.
    Every macro here is also on the page /elements, with its real look. A new one goes there too: tests/test_elements.py checks it. #}
 
 {% macro pic(i, lazy=True) %}
@@ -10,9 +10,15 @@
 <a class="tile" href="/learn/ingredients/{{ i }}">{{ pic(i) }}<b>{{ names[i] }}</b><small>{{ below }}</small></a>
 {% endmacro %}
 
+{% macro cover(r, n=3, lazy=True) %}
+{# On top of a dish: its painting, or its ingredients side by side when there is none #}
+{% if painting(r) %}<div class="faces one{{ ' wide' if n == 4 }}"><span class="pic"><img src="{{ painting(r) }}" alt="" width="720" height="720"{% if lazy %} loading="lazy"{% endif %}></span></div>
+{% else %}<div class="faces{{ ' wide' if n == 4 }}">{% for i in faces(r, n) %}{{ pic(i, lazy) }}{% endfor %}</div>{% endif %}
+{% endmacro %}
+
 {% macro dish(r, title) %}
 {# A dish on a card. The words under the title come from the caller. #}
-<a class="dish" data-key="{{ r }}" href="/recipe/{{ r }}"><div class="faces">{% for i in faces(r) %}{{ pic(i) }}{% endfor %}</div><div><b class="display">{{ title }}</b>{{ caller() }}</div></a>
+<a class="dish" data-key="{{ r }}" href="/recipe/{{ r }}">{{ cover(r) }}<div><b class="display">{{ title }}</b>{{ caller() }}</div></a>
 {% endmacro %}
 
 {% macro back(up) %}

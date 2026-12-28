@@ -1,6 +1,6 @@
 # Pictures
 
-Two kinds: the [ingredients](#pictures-of-the-ingredients), and the [dishes](#pictures-of-the-dishes), which is still a test.
+Two kinds: the [ingredients](#pictures-of-the-ingredients), and the [dishes](#pictures-of-the-dishes).
 
 ## Pictures of the ingredients
 
@@ -45,7 +45,7 @@ The big originals (about 1.5 MB each) are not in git.
 
 ## Pictures of the dishes
 
-A test, not in the app yet. Three scripts, no pictures in git:
+The app shows a dish by its painting when a person approved one, and else by its ingredients. `art/dish_pictures.py app FOLDER` puts the approved ones, 720 pixels, in `app/static/art/dishes/`. The big ones and all other tries are not in git, they are in FOLDER. Three scripts:
 
 | Script | What |
 |---|---|
@@ -79,7 +79,7 @@ export SOUS_CHEF_PAINTER=<command>     # the same as for the ingredients
 .venv/bin/python art/review.py ~/Pictures/dishes      # the same three exports; then open http://localhost:8790
 ```
 
-One painting at a time next to the photo. Approve it, choose another try, or write what must be different, in English or Dutch. Each click is saved at
+One painting at a time, next to the photo and the ingredients of our recipe. Approve it, choose another try, or write what must be different, in English or Dutch. Each click is saved at
 once. "Paint my feedback" sends all your words together: the model that sees writes each description again with your words first, before the photo and
 the recipe, and the painter makes two new ones. They come back in the list. **A person decides here, not the check.** A dish without a good photo can be
 painted too when you say how it looks. Only this computer can open the page.
