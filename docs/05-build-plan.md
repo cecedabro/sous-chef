@@ -1,6 +1,6 @@
 # Build plan: from groceries to a salmon dinner
 
-26 December 2026. **A plan. No app code exists yet.** Built around Cédric's use case. It replaces section 8 (order of work) of
+26 December 2026. **The plan from before the app; kept as it was.** What is built now: [the app](08-app.md) and [where we are](decisions.md#where-we-are). Built around Cédric's use case. It replaces section 8 (order of work) of
 [the first plan](03-plan-kitchen-app.md); the rest of that document still counts.
 
 ## 1. The evening we build for

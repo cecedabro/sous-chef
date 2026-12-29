@@ -1,6 +1,6 @@
 # Data
 
-Everything the app knows comes from here, and can be traced back to here. **You can update all of it without AI**: 15 of the 18 datasets with one command, the other three by hand. See below.
+Everything the app knows comes from here, and can be traced back to here. **You can update all of it without AI**: the 15 datasets with tables and lists with one command. The texts that a person has to read, such as the food advice, by hand. See below.
 
 | Folder or file | What | Who changes it |
 |---|---|---|
@@ -92,9 +92,9 @@ Then `python3 -m pipeline report && python3 tools/build_encyclopedia.py`. Nutrit
 - **From an open cookbook**: they come in with their source (`dutch-cookbook` by script, the English one as below). A mistake in the text? Correct it at the source, then update.
 - **As exact steps**: a file in `knowledge/recipes/`, with a recipe from the catalogue as its `source`. Copy an existing one; `python3 -m engine check <name>` says what is wrong.
 
-### The three sources by hand
+### The sources by hand
 
-`status` says "by hand" at three. The taste database has no fixed address: its card says where to look. The English cookbook and the Wikipedia articles are 220 MB of texts: [how to renew them](../catalogue/README.md#rebuilding-it).
+`status` says "by hand" at these. Most are advice and rules in words, such as those of EFSA, RIVM and the Voedingscentrum: read the new version, and compare it with the numbers in `knowledge/` and `safety/`. The taste database has no fixed address: its card says where to look. The English cookbook and the Wikipedia articles are 220 MB of texts: [how to renew them](../catalogue/README.md#rebuilding-it).
 
 ### After an update
 

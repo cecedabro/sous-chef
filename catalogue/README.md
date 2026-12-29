@@ -12,7 +12,8 @@ converted by a script, not written by an AI. Only the README pages, [safety.md](
 | Ingredients | 661 pages |
 | Techniques and theory | 122 pages |
 | Guides and equipment | 269 pages |
-| Classic cookbooks | 14 full texts, two of them medieval |
+| Our own recipes | 1, in [own/](own/): Neapolitan pizza dough, with its sources |
+| Classic cookbooks | 12 full texts, two of them medieval |
 | Spice mixes and flavour bases | [mixes/](mixes/README.md) |
 | Wild herbs and weeds | [wild/](wild/README.md) |
 

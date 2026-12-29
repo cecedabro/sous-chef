@@ -1,7 +1,7 @@
 # The sandbox: encyclopedia, analysis, ideas and nudges
 
 *26 December 2026. **Built:** the data layout, the [encyclopedia](../encyclopedia/README.md) as pages, the idea tool and the analysis in the terminal, the safety
-rules. **Designed, not built:** the tab in the app, the AI and the nudges. The analysis stays as it is: no more scores for now.*
+rules. **Built later:** the encyclopedia as the page Learn, the odd idea and the daily push in [the app](08-app.md); the AI helper, not connected yet. The analysis stays in the terminal: no scores for now.*
 
 His idea in one line: one big sandbox of real knowledge. You can read it, throw a recipe at it, and let the AI play in it.
 

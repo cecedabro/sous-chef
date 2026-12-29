@@ -88,15 +88,6 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 81 | 2026-12-27 | A profile with calories goes before one without; a cup or spoon may be weighed with the closest food, a piece may not | Half an answer hid a whole one | Proposed |
 | 82 | 2026-12-27 | The Dutch cookbook of Wikibooks is in: 568 recipes, kept in Dutch, never translated. For allergies the app also looks inside Dutch words ("roomboter" has milk), too strict on purpose | Hardly any Dutch dish was in the app; a translation would be a text that nobody wrote | Proposed |
 | 83 | 2026-12-27 | No made-up pictures of wild plants, sorrel and bilberry; they keep the small drawing. All other pictures are looked at one by one | The model painted a wrong plant as wild garlic, and somebody could pick by the picture | Proposed |
-
-## Still open
-
-- How to show a very full fridge: group similar items, or let a shelf scroll.
-
-- Ten dishes he loves, as links or names (for step 3).
-- Which cookbooks, and in what form (for step 6).
-- Accepting RIVM's conditions for the nutrition table NEVO: he must do that himself (for step 5).
-- An app or website whose look he loves.
 | 84 | 2026-12-27 | No number of people in a recipe? Then we guess: 150 g of meat or fish each, and the page says it is our guess | Most recipes do not say it, and a dish without portions has no nutrition per person. 150 g is a normal raw portion, not a health advice | Proposed |
 | 85 | 2026-12-27 | "Three others" and "never show me this one" under the dinners; no star ratings | He said scores on recipes can wait. This is enough to never see the same three twice | Proposed |
 | 86 | 2026-12-27 | Leftovers stay on the first page for two days, and eating them logs the same food | Voedingscentrum: two days in the fridge. Throwing away less is one of his goals | Proposed |
@@ -125,12 +116,37 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 109 | 2026-12-27 | Only the main chat makes pictures; UX asks for them in words | One computer makes them, one list at a time. Cédric leaves open that UX may do it too | Proposed |
 | 110 | 2026-12-27 | First the data behind the filter, then the filter itself. The [shared list](areas/filter-data.md) says what is needed, who makes it and what is ready | Cédric | Agreed |
 | 111 | 2026-12-27 | We keep our own copy of every source. In git only where the licence allows it, otherwise on his Mac with a fingerprint in git | Cédric wants references that stay true; the repo is public | Agreed |
+| 112 | 2026-12-28 | Everybody has an own kitchen. Friends come in with an invite link of the owner, or look around as a guest. No strict system | Cédric: people must be able to keep their own preferences, "it's not as strict of course" | Agreed |
+| 113 | 2026-12-28 | Nutrition of a dish is per 100 g and is called an estimate, not "for one person" | Cédric. A recipe for a crowd gave almost 2,000 kcal for one | Agreed |
+| 114 | 2026-12-28 | Two old cookbooks are out of the catalogue; 12 are left | Cédric said yes | Agreed |
+| 115 | 2026-12-28 | Pizza dough is our own recipe from the rules of Naples: flour, water, salt and yeast. It is shown first | Cédric | Agreed |
+| 116 | 2026-12-28 | The new filter, the calmer recipe page and cooking one step at a time are built like mock-up 23 | Cédric: "put it all live and I trust your judgement" | Agreed |
+| 117 | 2026-12-28 | A model may look for wrong ingredient pictures, but only makes a list. A person judges it, and only then a picture is painted again | Cédric: "Don't let the pc re-design the ingredients on its own" | Agreed |
+| 118 | 2026-12-28 | One painter for all pictures: Z-Image Turbo | He looked at two painters without knowing which was which, and chose this one in five of six dishes; the sixth was a tie | Proposed |
+
+## Still open
+
+- How to show a very full fridge: group similar items, or let a shelf scroll.
+
+- Ten dishes he loves, as links or names (for step 3).
+- Which cookbooks, and in what form (for step 6).
+- Accepting RIVM's conditions for the nutrition table NEVO: he must do that himself (for step 5).
+- An app or website whose look he loves.
+- A licence for our own code.
+- Learn, Me and the page of an idea: mock-up 14 waits for his answer.
+- Open to friends on the internet: after his test of Face ID and an invite link.
 
 ## Where we are
 
-| Step | State |
+*29 December 2026, version 0.14.0. The steps are those of the [build plan](05-build-plan.md).*
+
+| Part | State |
 |---|---|
-| 0. Mock-up | Version 3 in [mockup/](../mockup/README.md): the drawn kitchen in five art styles. After five wilder styles with real examples his shortlist is old master, woodblock print or realistic |
-| 1. Foundation | Ingredient list: linked to real sources ([the counts](data-report.md)), 88% of lines matched with confidence, goal 95% |
-| Engine | Built: data layout, taste, nutrition, safety rules, the salmon evening (step B), ideas, [encyclopedia](../encyclopedia/README.md). Bread as the second test (step C): two breads, same percentages as the source |
-| 2 to 7 | First version of [the app](08-app.md): kitchen, find, recipe, learn, week, daily push. The AI helper is built and tested with a pretend AI, not yet with a real one |
+| Mock-ups | [28 rounds](../mockup/journey/README.md). The look is fixed: Dutch master |
+| Foundation | 1,734 ingredients, linked to real sources ([the counts](data-report.md)). 88% of the recipe lines matched with confidence, goal 95% |
+| Engine | Built: matching, amounts, taste, nutrition with what is lost by cooking, safety rules, tools, effort, unusual ideas, the [encyclopedia](../encyclopedia/README.md) |
+| [The app](08-app.md) | Live at home: kitchen, cook with filters, recipe, cooking step by step, shopping, learn, week, accounts |
+| Pictures | 1,613 ingredients, 25 dishes. Now: a better loop for the other dishes, and a check of all ingredient pictures |
+| AI helper | Built and tested with a pretend AI. Not connected to a real one |
+| Design | He is not happy with every page yet: a design round, one page at a time |
+| Not started | Recipe builder, importing cookbooks, searching the internet, scanning barcodes, the fridge screen |

@@ -1,5 +1,7 @@
 # Wave 2: started 27 December 2026, 22:10
 
+**Closed.** Built, except: Learn, Me and the page of an idea (mock-up 14 waits for his yes), and "which pasta do you mean".
+
 Cédric agreed to [this plan](../feedback/2026-12-27-2145.md) with two changes: **nutrition is in the filter from the start**, and what was wave 3 is done now too. The numbers (1 to 16) are his points there. Read them in his words first.
 
 ## Already there: use it, do not make it again
