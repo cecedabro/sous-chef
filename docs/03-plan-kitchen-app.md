@@ -1,7 +1,7 @@
 # The plan: one kitchen app, with the AI inside it
 
-25 December 2026, updated 26 December. **Agreed: an own app, simple stock tracking, web app first. The fridge screen is parked.** A first ingredient
-list exists; the app does not. What we learned from others, and the data model: [what others built](04-what-others-built.md). It builds on [what makes a great cook](01-what-makes-a-great-cook.md) and
+25 December 2026, updated 26 December. **Agreed: an own app, simple stock tracking, web app first. The fridge screen is parked.** This is the
+plan from before the app, kept as it was; now there is [the app](08-app.md). What we learned from others, and the data model: [what others built](04-what-others-built.md). It builds on [what makes a great cook](01-what-makes-a-great-cook.md) and
 [building it into a local model](02-building-it-into-a-local-model.md).
 
 ## In short

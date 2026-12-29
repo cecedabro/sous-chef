@@ -1,6 +1,6 @@
 # The app
 
-First version, 2026-12-26. Started like this, only your own computer can open it. For a home server see [below](#on-a-home-server).
+Written for version 0.14.0, 29 December 2026. Started like this, only your own computer can open it. For a home server see [below](#on-a-home-server).
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
@@ -8,17 +8,22 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m app                          # then open http://127.0.0.1:8017
 ```
 
+Only looking around? `.venv/bin/python tools/try.py` starts it with a pretend kitchen and keeps nothing.
+
 | Page | What it does |
 |---|---|
-| Kitchen | What you have, low or gone, on shelves. What must be used first on top. Every change can be undone. One small push a day, with the reason |
-| Cook | Type "ik wil mijn zalm opmaken" or a dish, or choose a cuisine or diet. Least missing first, and first what must be used. Plain code, no AI |
-| Recipe | The original text, with Celsius and centimetres behind Fahrenheit and inches. What you have and miss, safety, nutrition with how much of it was counted, timers, "I cooked this" |
-| Shop | What you plan to cook, and the shopping list, in the order of a shop, with the amount for each dish. What is missing for a dish goes on it with one button; what you bought goes into the kitchen |
-| Exact steps | Five recipes as exact steps. For bread: the dough in baker's percentages, and a time plan back from "ready at" |
-| Learn | All ingredients with what goes with them, how to choose and keep them, what can replace them, nutrition, taste, weights and footprint. Also spice mixes, cuisines, methods, wild plants and articles |
-| Sources | Where everything comes from. Each ingredient page ends with every claim on it, with the record it came from |
-| Week | What you ate next to the [Dutch food advice](../knowledge/guidelines.yaml), and nutrients next to the [EU label amounts](../knowledge/daily-intake.yaml) or [EFSA's numbers](../knowledge/reference-intakes.yaml) for men or women |
-| Me | For how many you cook, what you must not have, and stricter safety when somebody is pregnant, very young, old or ill |
+| Start | Sign in with a password or Face ID, or look around as a guest. Only there when an owner exists, see [accounts](#accounts) |
+| Kitchen | What you have, in its place: fridge, freezer, pantry. Enough, medium, low or gone, shown as three bars. What must be used first on top. Sort and filter with "Show, sort". Every change can be undone. One small push a day, with the reason |
+| Cook | Type "ik wil mijn zalm opmaken" or a dish. Least missing first, and first what must be used. Quick picks on the page itself, such as "Ready in 30 min". Three proposals for tonight. Plain code, no AI |
+| Filter on Cook | Four parts: basics (time, diet, effort, kind of dish, tools), nutrition per 100 g, cuisine, and what to leave out. Behind most choices stands how many dishes surely fit. What we do not know is not counted, but you can ask to see it |
+| Recipe | The original text, with Celsius and centimetres behind Fahrenheit and inches. What you still need first, more or fewer people, safety, "I cooked this", save. Nutrition per 100 g: which ingredient gives what, and from which table |
+| Cooking | "Start cooking" shows one step at a time, with the food for that step, a timer, and the safe temperature. It remembers where you were |
+| Shop | What you plan to cook, and the shopping list, in the order of a shop, with the amount for each dish. What you bought goes into the kitchen |
+| Exact steps | A few recipes as exact steps. For bread: the dough in baker's percentages, and a time plan back from "ready at" |
+| Learn | All ingredients with what goes with them, how to choose and keep them, what can replace them, nutrition, taste, weights and footprint. The filter sorts them, for example on the most iron. Also spice mixes, cuisines, methods, wild plants and articles |
+| Sources | Where everything comes from, with the licence. Each ingredient page ends with every claim on it, with the record it came from |
+| Week | What you ate next to the [Dutch food advice](../knowledge/guidelines.yaml), and nutrients next to [EFSA's amounts for a day](../knowledge/reference-intakes.yaml), or the [EU label amounts](../knowledge/daily-intake.yaml) where EFSA has none |
+| Me | For how many you cook, what you must not have, your diet, tools and account, and stricter safety when somebody is pregnant, very young, old or ill. The owner makes the invites here |
 
 ## How it is built
 
@@ -27,17 +32,19 @@ Who works on which part: [docs/areas/](areas/README.md). Try it with a pretend k
 | File | Job |
 |---|---|
 | `app/web.py` | Puts the app together and keeps other websites out |
-| `app/pages/` | One file per part of the app: `kitchen`, `cook`, `shopping`, `learn`, `week`, `sources`, `settings` |
+| `app/pages/` | One file per part of the app: `kitchen`, `cook` and `recipe`, `shopping`, `learn`, `week`, `sources`, `settings`, `accounts`. `filter` and `foods` are the filters of Cook and Learn |
 | `app/context.py` | What every page needs: the knowledge, your kitchen, and the way to show a page |
 | `app/templates/` | The pages. `parts.html` has what they share: a picture, a dish on a card. No thinking here |
 | `app/static/app.css` | The one stylesheet. Part 1 has every colour, size, corner and speed; a change there changes the whole site |
 | `/elements`, `app/templates/elements.html` | Every element of the app on one page, with the real look. A test fails when one is missing |
 | `app/pictures.py`, `app/static/art/` | The pictures, see [art/](../art/README.md). No picture: the first letter |
 | `app/logic/` | What the app knows and calculates for you, without any HTML. The files below |
-| `app/logic/kitchen.py` | Personal data in `private/kitchen.db` (never in git). The stock is a list of events; the newest one counts |
+| `app/logic/kitchen.py` | Personal data in `private/` (never in git): `kitchen.db`, or one file per person when there are accounts. The stock is a list of events; the newest one counts |
 | `engine/words.py` | Reads what somebody types: "3 uien", "500 g gehakt", a typo |
 | `engine/scale.py` | A line of a recipe for more or fewer people |
 | `app/logic/find.py` | Searches the catalogue with the stock. Cheddar counts as cheese, cheese does not count as cheddar |
+| `app/logic/filters.py`, `app/logic/foods.py` | What fits a filter: dishes on Cook, ingredients in Learn. Also the number behind every choice |
+| `app/logic/tonight.py` | The proposals for tonight, and why |
 | `app/logic/helper.py` | The AI on a short lead, see below |
 | `app/logic/nudges.py`, `app/logic/goals.py` | The daily push, the week next to the advice |
 | `engine/dossier.py` | Everything about one ingredient, each part with its source |
@@ -97,7 +104,8 @@ Try it with made-up people: `.venv/bin/python tools/try.py --accounts`. The test
 
 - Not every recipe line has a weight we can prove. The rest counts as unknown, never as zero, so nutrition is on the low side. The page shows how much was counted.
 - In the week, food counts with its weight in the recipe. Dried beans weigh more on your plate than in the pack, so there it is "at least".
-- Most recipes do not say how many people they serve. You fill that in when you log it.
+- Most recipes do not say how many people they serve. You fill that in when you log it. Nutrition is therefore per 100 g, an estimate: a dish loses or takes up water while it cooks.
+- The counts in the filter are the dishes that surely fit. A recipe without a time or without numbers is not in them.
 - The time plan of a bread knows no time for steps where the recipe gives none, such as shaping. The page names them.
 - Everybody has an own kitchen, but it is not encrypted: who owns the server can open the files. A forgotten password can only be changed on the server.
 - `private/` on your own computer has no backup.

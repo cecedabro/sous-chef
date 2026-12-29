@@ -1,5 +1,7 @@
 # Clickable mock-up (step 0)
 
+**This is the first drawing, from before the app.** The real one: [the app](../docs/08-app.md). All later rounds: [the design journey](journey/README.md).
+
 Open `index.html` in a browser. It shows the salmon evening from the [use case](../docs/use-case.md): a drawn kitchen (fridge, cupboard, freezer), add groceries, find a dish, recipe page, cook mode.
 
 Version 3, 26 December: the same app in five art styles (flat, storybook, clay, paper, retro print). It opens on a page that compares them; the bar at the bottom switches style on every page. All rounds, with pictures: [journey/](journey/README.md).

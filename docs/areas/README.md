@@ -35,4 +35,5 @@ Example, "protein for somebody of 75 kg": sources puts the rule with its source 
 - Is the only one that makes pictures: they are made on one computer, one list at a time. UX asks for them in its hand-over, in words.
 - Keeps `README.md`, `AGENTS.md`, `docs/decisions.md` and `docs/feedback/`.
 
-**Busy now:** [wave 3](wave-3.md), who does what in which order, what is left of [wave 2](wave-2.md), and [what the filter needs](filter-data.md), one list for all chats.
+**Busy now:** a design round, one page at a time (UX), and better pictures (main). What is left to do stands in the guide of each part; the state of the whole in [decisions](../decisions.md#where-we-are).
+Finished: [first jobs](first-jobs.md), [wave 2](wave-2.md), [wave 3](wave-3.md). [What the filter needs](filter-data.md) keeps the few points that are still open.

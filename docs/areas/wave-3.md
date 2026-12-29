@@ -1,5 +1,7 @@
 # Wave 3: started 28 December 2026
 
+**Closed: live since 0.11.0.** Kept because it says why things are the way they are.
+
 Cédric asked for [these eight points](../feedback/2026-12-28-learn-nutrition-smooth.md) and said the chats may build them. The numbers below are his points. Read them in his words first.
 
 ## Measured before we start (0.8.1, on the server, from the Mac at home)

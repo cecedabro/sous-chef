@@ -1,5 +1,7 @@
 # The first job of each chat
 
+**Finished, kept for the record.** What is next stands in the guide of each part.
+
 Start a chat in this repo, in its own worktree cut from `main`, and say: *"You are the UX and UI chat. Do your first job in docs/areas/first-jobs.md."* The same for "engine and data model" and "sources and lineage".
 
 ## For all three

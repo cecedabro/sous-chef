@@ -1,6 +1,6 @@
 # Building it into a local model
 
-*Design study, 2026-12-25. Nothing here is built or tested yet. Source codes like [F3] point to
+*Design study, 2026-12-25, kept as it was. What is built since then: [the app](08-app.md#the-ai-on-a-short-lead). Source codes like [F3] point to
 [sources.md](sources.md); rule numbers like R8 and S5 to [the research report](01-what-makes-a-great-cook.md).*
 
 ## The short answer

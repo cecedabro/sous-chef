@@ -12,7 +12,7 @@ CSS = re.sub(r'/\*.*?\*/', '', (APP/'static/app.css').read_text(encoding='utf-8'
 ELEMENTS = CSS[CSS.index('* {'):]                                              # after part 1, the settings
 STYLED = {c for rule in re.findall(r'([^{}]+)\{', CSS) for c in re.findall(r'\.([a-z][\w-]*)', rule)}
 SET_BY_JS = {'has-timers'}                                                   # on <body>, when a timer runs
-NO_STYLE = {'on', 'idea', 'have', 'free', 'fridge'}                                  # names without a look of their own, or only sometimes there
+NO_STYLE = {'on', 'idea', 'have', 'free', 'maybe', 'unsure', 'fridge'}                                  # names without a look of their own, or only sometimes there
 
 
 def classes(html):
