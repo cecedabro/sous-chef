@@ -27,7 +27,7 @@ def add(app, c):
         q, stock, wish = choice.q, kitchen.stock(), choice.wish
         text, out, no_allergens, unknown = finder.without(q)
         diet = next((d for w, d in dutch.WORDS['diets'].items() if re.search(rf'(?i)\b{w}\b', text)), '')
-        want, rest, either = finder.read(re.sub(rf"(?i)\b(?:{'|'.join(dutch.WORDS['diets'])})\b", ' ', text) if diet else text)
+        want, rest, either = finder.asked(re.sub(rf"(?i)\b(?:{'|'.join(dutch.WORDS['diets'])})\b", ' ', text) if diet else text)
         if diet:                                                               # what is a filter becomes one: "vegan curry" -> curry, with Vegan on
             q = re.sub(r'\s+', ' ', re.sub(rf"(?i)\b(?:{'|'.join(dutch.WORDS['diets'])})\b", ' ', q)).strip()
         cuisine = ()

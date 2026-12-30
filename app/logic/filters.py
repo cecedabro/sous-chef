@@ -28,7 +28,8 @@ FROM_ME = ('allergies', 'tools')                       # always as in Me: a quic
 NO_FILTER = ('maybe', 'you')
 DENSEST = {'dessert': 300, 'soup': 250, 'main-dish': 250, 'porridge': 250}            # kcal per 100 g. More is no plate or bowl of it, but dry lasagne sheets, icing or biscuits in the wrong category
 OMELETTE = re.compile(r'(?i)omelet|frittata|tortilla|scrambl|roerei')       # the portion of an egg dish is an omelette, not deviled eggs
-COUNTED = ('cuisine', 'diet', 'effort', 'tools', 'minutes', 'home', 'meal')       # the groups that counts() can count
+DISHES = ('soup',)                                     # the kinds of dish you can ask for
+COUNTED = ('dish', 'cuisine', 'diet', 'effort', 'tools', 'minutes', 'home', 'meal')       # the groups that counts() can count
 ALL = {}                                                # name -> (method, the sentence for the dishes that we do not know), filled by @filter
 
 
@@ -43,6 +44,7 @@ def filter(name, unknown):
 @dataclass(frozen=True)
 class Wish:
     """What you want to see. Empty = this filter is off."""
+    dish: str = ''                                      # a kind of dish, from DISHES: 'soup'
     cuisine: tuple = ()                                 # one is enough: ('greek', 'Eastern Asia', 'Africa'), cuisines, regions and continents
     home: str = ''                                      # all, few or more
     minutes: int = 0                                    # at most this long
@@ -61,7 +63,7 @@ class Wish:
         for name in ('cuisine', 'effort', 'allergies', 'without', 'maybe'):
             some = getattr(self, name)
             object.__setattr__(self, name, tuple(dict.fromkeys([some] if some and isinstance(some, str) else some)))
-        if self.home not in ('', *HOME) or self.diet not in ('', *DIETS) or set(self.effort) - set(LEVELS) or set(self.tools) - set(tools.TOOLS) or not isinstance(self.minutes, int):
+        if self.dish not in ('', *DISHES) or self.home not in ('', *HOME) or self.diet not in ('', *DIETS) or set(self.effort) - set(LEVELS) or set(self.tools) - set(tools.TOOLS) or not isinstance(self.minutes, int):
             raise ValueError(f'this filter does not exist: {self}')
         object.__setattr__(self, 'per_serving', {n: tuple(x) for n, x in self.per_serving.items() if tuple(x) != (None, None)})
         object.__setattr__(self, 'per_100', {n: tuple(x) for n, x in self.per_100.items() if tuple(x) != (None, None)})
@@ -232,6 +234,11 @@ class Filters:
         return self._effort[recipe]
 
     # ---- one filter, one dish: each gives an Answer
+    @filter('dish', 'are of no kind that we know')
+    def of_dish(self, hit, wish):
+        soup = hit.id in self.finder.soups
+        return Answer(YES if soup else NO, ('it is a soup' if soup else 'it is no soup',))
+
     @filter('cuisine', 'do not name a cuisine')
     def in_cuisine(self, hit, wish):
         mine = self.cuisines.get(hit.id)
@@ -482,7 +489,7 @@ class Filters:
             elif group == 'cuisine':
                 some = self.cuisine_bits
             else:
-                values = {'diet': DIETS, 'effort': LEVELS, 'home': HOME, 'minutes': steps, 'tools': tools.TOOLS}[group]
+                values = {'dish': DISHES, 'diet': DIETS, 'effort': LEVELS, 'home': HOME, 'minutes': steps, 'tools': tools.TOOLS}[group]
                 some = {v: bits(group, {**(wish.tools or dict.fromkeys(tools.TOOLS, True)), v: False} if group == 'tools' else (v,) if group == 'effort' else v) for v in values}
             out[group] = {'': count(-1), **{v: count(*x) for v, x in some.items()}}
         return out
