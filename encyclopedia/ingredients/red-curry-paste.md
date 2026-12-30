@@ -26,11 +26,11 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Goes with
 
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
-- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
+- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
-- **[jasmine rice](../ingredients/jasmine-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[jasmine rice](../ingredients/jasmine-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[basmati rice](../ingredients/basmati-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -41,6 +41,10 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## In spice mixes and flavour bases
 
 [Indian Curry Marinade](../mixes/i-indian-curry-marinade.md)
+
+## Cuisines that use it most
+
+- [thai](../cuisines/thai.md): in 3 of 44 recipes
 
 ## Nutrition per 100 g
 
@@ -71,12 +75,13 @@ Curry paste (as-sold; the closest food in the table).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.131. A nutrient that is not listed is not known.
 
-## Recipes (5)
+## Recipes (6)
 
 - [Peanut Curry Sauce](../../catalogue/recipes/p/peanut-curry-sauce.md)
 - [Tod Mun (Thai Fish Cakes)](../../catalogue/recipes/t/tod-mun-thai-fish-cakes.md)
 - [Shrimp Curry](../../catalogue/recipes/s/shrimp-curry.md)
 - [Indian Curry Marinade](../../catalogue/recipes/i/indian-curry-marinade.md)
+- [Panang-Style Beef Curry](../../catalogue/public-domain/panang-style-beef-curry.md)
 - [Spicy Chicken Stew](../../catalogue/recipes/s/spicy-chicken-stew.md)
 
 ---

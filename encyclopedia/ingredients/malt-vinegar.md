@@ -23,8 +23,8 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[adobo sauce](../ingredients/adobo-sauce.md)**: 3 of our 10 recipes with malt vinegar have it, 141.6 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 10 recipes with malt vinegar have it, 8.1 times as often as by chance
+- **[adobo sauce](../ingredients/adobo-sauce.md)**: 3 of our 11 recipes with malt vinegar have it, 140.2 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 11 recipes with malt vinegar have it, 7.4 times as often as by chance
 - **[tartar sauce](../ingredients/tartar-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[pickling spice](../ingredients/pickling-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -66,7 +66,7 @@ Vinegar (as-sold; the closest food in the table).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-339. A nutrient that is not listed is not known.
 
-## Recipes (10)
+## Recipes (11)
 
 - [Cayenne Hot Sauce](../../catalogue/recipes/c/cayenne-hot-sauce.md)
 - [Smoky Chipotle Hot Sauce](../../catalogue/recipes/s/smoky-chipotle-hot-sauce.md)

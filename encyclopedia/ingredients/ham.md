@@ -30,21 +30,21 @@ slice: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[cheese](../ingredients/cheese.md)**: 9 of our 42 recipes with ham have it, 9.6 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 7 of our 42 recipes with ham have it, 10.6 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 8 of our 42 recipes with ham have it, 7.2 times as often as by chance
-- **[endive](../ingredients/endive.md)**: 3 of our 42 recipes with ham have it, 30.3 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 6 of our 42 recipes with ham have it, 6.3 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 7 of our 42 recipes with ham have it, 4.8 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 42 recipes with ham have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 42 recipes with ham have it, 10.8 times as often as by chance
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 42 recipes with ham have it, 10.8 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 4 of our 42 recipes with ham have it, 6.5 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 4 of our 42 recipes with ham have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 42 recipes with ham have it, 8.2 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 9 of our 48 recipes with ham have it, 7.9 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 7 of our 48 recipes with ham have it, 9.1 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 8 of our 48 recipes with ham have it, 7.2 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 8 of our 48 recipes with ham have it, 6.4 times as often as by chance
+- **[endive](../ingredients/endive.md)**: 3 of our 48 recipes with ham have it, 26.3 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 8 of our 48 recipes with ham have it, 4.8 times as often as by chance
+- **[bread](../ingredients/bread.md)**: 5 of our 48 recipes with ham have it, 7.5 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 48 recipes with ham have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[puff pastry](../ingredients/puff-pastry.md)**: 3 of our 48 recipes with ham have it, 10.3 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 48 recipes with ham have it, 10.3 times as often as by chance
+- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 48 recipes with ham have it, 6.2 times as often as by chance
+- **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 48 recipes with ham have it, 8.5 times as often as by chance
 - **[emmental](../ingredients/emmental.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[tomato soup](../ingredients/tomato-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[mustard powder](../ingredients/mustard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[marmalade](../ingredients/marmalade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[mortadella](../ingredients/mortadella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
@@ -66,7 +66,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Ham), CC BY
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 5 of 164 recipes
+- [italian](../cuisines/italian.md): in 6 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -114,7 +114,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/ham-meat](https://www.britannica.com/topic/ham-meat)
 
-## Recipes (42)
+## Recipes (48)
 
 - [Banaan met ardennerham](../../catalogue/recipes/nl/banaan-met-ardennerham.md)
 - [Christmas Ham](../../catalogue/recipes/c/christmas-ham.md)

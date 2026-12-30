@@ -9,12 +9,14 @@
 
 ## Goes with
 
-- **[ground beef](../ingredients/ground-beef.md)**: 5 of our 37 recipes with mixed herbs have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[cheese](../ingredients/cheese.md)**: 6 of our 37 recipes with mixed herbs have it, 7.3 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 5 of our 37 recipes with mixed herbs have it, 6.0 times as often as by chance
-- **[crème fraîche](../ingredients/creme-fraiche.md)**: 3 of our 37 recipes with mixed herbs have it, 12.8 times as often as by chance
-- **[mustard](../ingredients/mustard.md)**: 4 of our 37 recipes with mixed herbs have it, 8.1 times as often as by chance
-- **[ham](../ingredients/ham.md)**: 3 of our 37 recipes with mixed herbs have it, 8.2 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 5 of our 38 recipes with mixed herbs have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[cheese](../ingredients/cheese.md)**: 6 of our 38 recipes with mixed herbs have it, 6.6 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 5 of our 38 recipes with mixed herbs have it, 6.0 times as often as by chance
+- **[crème fraîche](../ingredients/creme-fraiche.md)**: 3 of our 38 recipes with mixed herbs have it, 12.2 times as often as by chance
+- **[lard](../ingredients/lard.md)**: 3 of our 38 recipes with mixed herbs have it, 12.2 times as often as by chance
+- **[ricotta](../ingredients/ricotta.md)**: 3 of our 38 recipes with mixed herbs have it, 11.4 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 4 of our 38 recipes with mixed herbs have it, 7.3 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 3 of our 38 recipes with mixed herbs have it, 7.6 times as often as by chance
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[breakfast sausage](../ingredients/breakfast-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[tomato purée](../ingredients/tomato-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -24,6 +26,10 @@
 When choosing fresh herbs, look for those with bright green foliage, with no wilting, rotting, or discoloration. They should generally be stored in the fridge, where it's important to keep them moist without allowing them to rot. One way to do this is to place the stems in a cup of water; you can also wrap the herbs in a damp towel.**' They will keep for up to 3 weeks.**' Freezing will extend the shelf life of fresh herbs, but it will ruin the texture and appearance—this is typically fine when adding the herbs to a cooked dish, but do not freeze herbs destined for use as a garnish. Freezing the herbs in water or oil will help shield them from oxidative damage.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Herbs_and_Spices), CC BY-SA 4.0.
+
+## Cuisines that use it most
+
+- [italian](../cuisines/italian.md): in 3 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -58,7 +64,7 @@ Herbs, fresh (average) (raw; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11080. A nutrient that is not listed is not known.
 
-## Recipes (37)
+## Recipes (38)
 
 - [Victorian Butter](../../catalogue/recipes/v/victorian-butter.md)
 - [Gyuveche (Bulgarian Casserole) II](../../catalogue/recipes/g/gyuveche-bulgarian-casserole-ii.md)

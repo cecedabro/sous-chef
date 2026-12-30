@@ -17,18 +17,18 @@ decilitre: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](
 
 ## Goes with
 
-- **[oregano](../ingredients/oregano.md)**: 31 of our 112 recipes with basil have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[mozzarella](../ingredients/mozzarella.md)**: 20 of our 112 recipes with basil have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[olive oil](../ingredients/olive-oil.md)**: 68 of our 112 recipes with basil have it, 4.1 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 24 of our 112 recipes with basil have it, 8.1 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 13 of our 112 recipes with basil have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[bocconcini](../ingredients/bocconcini.md)**: 3 of our 112 recipes with basil have it, 37.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[ricotta](../ingredients/ricotta.md)**: 10 of our 112 recipes with basil have it, 13.1 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 14 of our 112 recipes with basil have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
-- **[plum tomato](../ingredients/plum-tomato.md)**: 7 of our 112 recipes with basil have it, 12.6 times as often as by chance
-- **[chile flakes](../ingredients/chile-flakes.md)**: 10 of our 112 recipes with basil have it, 6.4 times as often as by chance
-- **[pine nut](../ingredients/pine-nut.md)**: 4 of our 112 recipes with basil have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[capers](../ingredients/capers.md)**: 7 of our 112 recipes with basil have it, 9.8 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 38 of our 130 recipes with basil have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
+- **[mozzarella](../ingredients/mozzarella.md)**: 21 of our 130 recipes with basil have it, 12.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[olive oil](../ingredients/olive-oil.md)**: 76 of our 130 recipes with basil have it, 3.8 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 27 of our 130 recipes with basil have it, 7.2 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 15 of our 130 recipes with basil have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[bocconcini](../ingredients/bocconcini.md)**: 3 of our 130 recipes with basil have it, 35.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[thyme](../ingredients/thyme.md)**: 17 of our 130 recipes with basil have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[ricotta](../ingredients/ricotta.md)**: 10 of our 130 recipes with basil have it, 11.1 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 25 of our 130 recipes with basil have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[chile flakes](../ingredients/chile-flakes.md)**: 13 of our 130 recipes with basil have it, 6.9 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 18 of our 130 recipes with basil have it, 3.7 times as often as by chance
+- **[tomato sauce](../ingredients/tomato-sauce.md)**: 10 of our 130 recipes with basil have it, 6.7 times as often as by chance
 - **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[green curry paste](../ingredients/green-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[red curry paste](../ingredients/red-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -38,12 +38,12 @@ decilitre: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](
 
 ## In threes
 
-- [basil](../ingredients/basil.md) + [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md): 8 recipes
-- [basil](../ingredients/basil.md) + [oregano](../ingredients/oregano.md) + [parsley](../ingredients/parsley.md): 8 recipes
-- [basil](../ingredients/basil.md) + [oregano](../ingredients/oregano.md) + [tomato paste](../ingredients/tomato-paste.md): 8 recipes
-- [basil](../ingredients/basil.md) + [canned tomato](../ingredients/canned-tomato.md) + [celery](../ingredients/celery.md): 5 recipes
-- [basil](../ingredients/basil.md) + [canned tomato](../ingredients/canned-tomato.md) + [oregano](../ingredients/oregano.md): 5 recipes
-- [basil](../ingredients/basil.md) + [garlic powder](../ingredients/garlic-powder.md) + [oregano](../ingredients/oregano.md): 5 recipes
+- [basil](../ingredients/basil.md) + [oregano](../ingredients/oregano.md) + [parsley](../ingredients/parsley.md): 12 recipes
+- [basil](../ingredients/basil.md) + [oregano](../ingredients/oregano.md) + [tomato paste](../ingredients/tomato-paste.md): 11 recipes
+- [basil](../ingredients/basil.md) + [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md): 9 recipes
+- [basil](../ingredients/basil.md) + [canned tomato](../ingredients/canned-tomato.md) + [oregano](../ingredients/oregano.md): 7 recipes
+- [basil](../ingredients/basil.md) + [oregano](../ingredients/oregano.md) + [rosemary](../ingredients/rosemary.md): 7 recipes
+- [basil](../ingredients/basil.md) + [canned tomato](../ingredients/canned-tomato.md) + [celery](../ingredients/celery.md): 6 recipes
 
 ## In spice mixes and flavour bases
 
@@ -65,7 +65,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Basil), CC 
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 35 of 164 recipes
+- [italian](../cuisines/italian.md): in 46 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -113,16 +113,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/basil](https://www.britannica.com/plant/basil) · [GBIF 2927096](https://www.gbif.org/species/2927096) · [NCBI taxonomy 39350](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39350) · [Plants For A Future Ocimum basilicum](https://pfaf.org/user/Plant.aspx?LatinName=Ocimum%20basilicum) · [World Flora Online wfo-0000253230](https://www.worldfloraonline.org/taxon/wfo-0000253230)
 
-## Recipes (112)
+## Recipes (130)
 
 - [Eggplant Parmesan (Melanzane alla Parmigiana) II](../../catalogue/recipes/e/eggplant-parmesan-melanzane-alla-parmigiana-ii.md)
 - [Ham Sauce (Historic)](../../catalogue/recipes/h/ham-sauce-historic.md)
 - [Meringata di Frutta in Coppa (Meringue with Fruit and Cream)](../../catalogue/recipes/m/meringata-di-frutta-in-coppa-meringue-with-fruit-and-cream.md)
 - [Pork and Lima Skillet](../../catalogue/recipes/p/pork-and-lima-skillet.md)
+- [Pasta (store bought)](../../catalogue/public-domain/pasta.md)
 - [Potato Gnocchi with Basil and Sun-dried Tomatoes](../../catalogue/recipes/p/potato-gnocchi-with-basil-and-sun-dried-tomatoes.md)
-- [Mozzarella met tomaten](../../catalogue/recipes/nl/mozzarella-met-tomaten.md)
-- [Scholfilet in bouillon](../../catalogue/recipes/nl/scholfilet-in-bouillon.md)
-- [Pesto I](../../catalogue/recipes/p/pesto-i.md)
+- [Chipolata Sausage in Balsamic Vinegar](../../catalogue/public-domain/chipolata-in-balsamic-vinegar.md)
+- [Spaghetti Sauce, a fuller recipe](../../catalogue/public-domain/spaghetti-sauce.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

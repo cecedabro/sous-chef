@@ -1,0 +1,24 @@
+---
+title: "Butter Biscuits"
+source: "https://github.com/ronaldl29/public-domain-recipes/blob/cf36838fc221e70331652ca145e9c193bfaaca52/content/butter-biscuits.md"
+revision: "8b67868"
+license: "Unlicense (public domain)"
+allergens_found: ["gluten", "milk"]
+quality: "B"
+---
+
+# Butter Biscuits
+
+## Ingredients
+
+- Half a pound of butter.
+- Two pounds of flour, sifted
+- Half a pint of milk, or cold water.
+- A salt-spoonful of salt.
+
+## Procedure
+
+1. Cut up the butter in the flour, and put the salt to it. Wet it to a stiff dough with the milk or water. Mix it well with a knife.
+1. Throw some flour on the paste-board, take the dough out of the pan, and knead it very well.
+1. Roll it out into a large thick sheet, and beat it very hard on both sides with the rolling-pin. Beat it a long time.
+1. Cut it out with a tin, or cup, into small round thick cakes. Beat each cake on both sides, with the rolling-pin. Prick them, with a fork. Put them in buttered pans, and bake them of a light brown in a slow oven.

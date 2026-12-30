@@ -17,14 +17,13 @@ leaf: about 2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda
 
 ## Goes with
 
-- **[lemon juice](../ingredients/lemon-juice.md)**: 5 of our 7 recipes with arugula have it, 9.5 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 7 recipes with arugula have it, 3.8 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 5 of our 9 recipes with arugula have it, 7.6 times as often as by chance
 - **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[prosciutto](../ingredients/prosciutto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[prosciutto](../ingredients/prosciutto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[bocconcini](../ingredients/bocconcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[bresaola](../ingredients/bresaola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[radicchio](../ingredients/radicchio.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[beetroot](../ingredients/beetroot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[beetroot](../ingredients/beetroot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[watercress](../ingredients/watercress.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[ciabatta](../ingredients/ciabatta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[curly endive](../ingredients/curly-endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -85,15 +84,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/arugula](https://www.britannica.com/plant/arugula) · [GBIF 5375925](https://www.gbif.org/species/5375925) · [NCBI taxonomy 29727](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=29727) · [Plants For A Future Eruca vesicaria sativa](https://pfaf.org/user/Plant.aspx?LatinName=Eruca%20vesicaria%20sativa) · [World Flora Online wfo-0000677418](https://www.worldfloraonline.org/taxon/wfo-0000677418)
 
-## Recipes (7)
+## Recipes (9)
 
 - [Steak, Bacon, and Arugula Salad](../../catalogue/recipes/s/steak-bacon-and-arugula-salad.md)
 - [Grilled Chicken and Arugula Salad](../../catalogue/recipes/g/grilled-chicken-and-arugula-salad.md)
 - [Spicy Crab and Arugula Salad](../../catalogue/recipes/s/spicy-crab-and-arugula-salad.md)
+- [Cannellini Bean Salad](../../catalogue/public-domain/cannellini-bean-salad.md)
+- [Tuh'u](../../catalogue/public-domain/tuhu.md)
 - [Pasta met zalm en rucola](../../catalogue/recipes/nl/pasta-met-zalm-en-rucola.md)
 - [Spinach Fritters](../../catalogue/recipes/s/spinach-fritters.md)
 - [Crispy Fish Sandwich](../../catalogue/recipes/c/crispy-fish-sandwich.md)
-- [Fattoush](../../catalogue/recipes/f/fattoush.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

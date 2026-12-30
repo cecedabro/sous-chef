@@ -17,12 +17,10 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[chile powder](../ingredients/chile-powder.md)**: 3 of our 13 recipes with coconut oil have it, 12.0 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 13 recipes with coconut oil have it, 4.7 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 4 of our 13 recipes with coconut oil have it, 4.8 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 3 of our 13 recipes with coconut oil have it, 7.0 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 3 of our 13 recipes with coconut oil have it, 6.7 times as often as by chance
-- **[coconut flour](../ingredients/coconut-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 17 recipes with coconut oil have it, 7.0 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 3 of our 17 recipes with coconut oil have it, 9.6 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 17 recipes with coconut oil have it, 3.7 times as often as by chance
+- **[coconut flour](../ingredients/coconut-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); in 1 of our own recipes
 - **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[honey](../ingredients/honey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[cacao powder](../ingredients/cacao-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -43,7 +41,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Coconut_Oil
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 3 of 186 recipes
+- [indian](../cuisines/indian.md): in 3 of 198 recipes
 
 ## Nutrition per 100 g
 
@@ -85,16 +83,16 @@ That table has no number for these, so they come from another one: Selenium: Oil
 
 [AGROVOC c_1714](http://aims.fao.org/aos/agrovoc/c_1714) · [Britannica topic/coconut-oil](https://www.britannica.com/topic/coconut-oil)
 
-## Recipes (13)
+## Recipes (17)
 
+- [Coconut Oil Coffee](../../catalogue/public-domain/coconut-oil-coffee.md)
+- [Popcorn, a fuller recipe](../../catalogue/public-domain/popcorn.md)
 - [Rocky Road Confectionery II](../../catalogue/recipes/r/rocky-road-confectionery-ii.md)
 - [Cocoa-Coconut Bites](../../catalogue/recipes/c/cocoa-coconut-bites.md)
+- [Keto Coconut Bread](../../catalogue/public-domain/coconut-flour-bread.md)
 - [Pork Aachi](../../catalogue/recipes/p/pork-aachi.md)
+- [Tofu Stir Fry](../../catalogue/public-domain/tofu-stir-fry.md)
 - [Blackberry Oat Bars (Gluten-Free)](../../catalogue/recipes/b/blackberry-oat-bars-gluten-free.md)
-- [Cassava Pone](../../catalogue/recipes/c/cassava-pone.md)
-- [Raspberry Almond Shortbread Bars](../../catalogue/recipes/r/raspberry-almond-shortbread-bars.md)
-- [Green Bean Casserole (Vegan)](../../catalogue/recipes/g/green-bean-casserole-vegan.md)
-- [Turmeric Chicken and Asparagus Stir-Fry](../../catalogue/recipes/t/turmeric-chicken-and-asparagus-stir-fry.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

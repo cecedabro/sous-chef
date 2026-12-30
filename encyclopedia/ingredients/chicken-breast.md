@@ -30,27 +30,28 @@ piece: about 272 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/u
 
 ## Goes with
 
-- **[chicken stock](../ingredients/chicken-stock.md)**: 16 of our 94 recipes with chicken breast have it, 5.1 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 32 of our 94 recipes with chicken breast have it, 2.3 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 11 of our 94 recipes with chicken breast have it, 3.4 times as often as by chance
-- **[rapeseed oil](../ingredients/rapeseed-oil.md)**: 6 of our 94 recipes with chicken breast have it, 5.8 times as often as by chance
-- **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 94 recipes with chicken breast have it, 7.5 times as often as by chance
-- **[croutons](../ingredients/croutons.md)**: 3 of our 94 recipes with chicken breast have it, 10.4 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 7 of our 94 recipes with chicken breast have it, 3.9 times as often as by chance
-- **[crème fraîche](../ingredients/creme-fraiche.md)**: 4 of our 94 recipes with chicken breast have it, 6.7 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 3 of our 94 recipes with chicken breast have it, 8.0 times as often as by chance
-- **[fish sauce](../ingredients/fish-sauce.md)**: 4 of our 94 recipes with chicken breast have it, 5.5 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 12 of our 94 recipes with chicken breast have it, 2.3 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 18 of our 107 recipes with chicken breast have it, 4.9 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 36 of our 107 recipes with chicken breast have it, 2.2 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 12 of our 107 recipes with chicken breast have it, 3.3 times as often as by chance
+- **[rapeseed oil](../ingredients/rapeseed-oil.md)**: 6 of our 107 recipes with chicken breast have it, 5.5 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 10 of our 107 recipes with chicken breast have it, 3.3 times as often as by chance
+- **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 107 recipes with chicken breast have it, 7.2 times as often as by chance
+- **[cherry tomato](../ingredients/cherry-tomato.md)**: 3 of our 107 recipes with chicken breast have it, 10.0 times as often as by chance
+- **[croutons](../ingredients/croutons.md)**: 3 of our 107 recipes with chicken breast have it, 9.3 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 7 of our 107 recipes with chicken breast have it, 3.5 times as often as by chance
+- **[crème fraîche](../ingredients/creme-fraiche.md)**: 4 of our 107 recipes with chicken breast have it, 5.8 times as often as by chance
+- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 107 recipes with chicken breast have it, 7.6 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 3 of our 107 recipes with chicken breast have it, 7.6 times as often as by chance
 - **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
 ## Cuisines that use it most
 
-- [thai](../cuisines/thai.md): in 4 of 40 recipes
-- [italian](../cuisines/italian.md): in 8 of 164 recipes
-- [american](../cuisines/american.md): in 18 of 473 recipes
+- [thai](../cuisines/thai.md): in 4 of 44 recipes
+- [italian](../cuisines/italian.md): in 9 of 211 recipes
+- [american](../cuisines/american.md): in 18 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -95,16 +96,16 @@ That table has no number for these, so they come from another one: Vitamin C: Ch
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (94)
+## Recipes (107)
 
 - [Cola BBQ Chicken](../../catalogue/recipes/c/cola-bbq-chicken.md)
+- [Roasted chicken breast](../../catalogue/public-domain/roasted-chicken-breast.md)
 - [Stuffed Grilled Chicken Breasts](../../catalogue/recipes/s/stuffed-grilled-chicken-breasts.md)
 - [Crunchy Baked Chicken](../../catalogue/recipes/c/crunchy-baked-chicken.md)
 - [Easy Onion Chicken](../../catalogue/recipes/e/easy-onion-chicken.md)
 - [Kid-Friendly Pizza](../../catalogue/recipes/k/kid-friendly-pizza.md)
 - [Chicken with Paprika and Cream](../../catalogue/recipes/c/chicken-with-paprika-and-cream.md)
 - [French Onioned Chicken](../../catalogue/recipes/f/french-onioned-chicken.md)
-- [Honey Garlic Chicken](../../catalogue/recipes/h/honey-garlic-chicken.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

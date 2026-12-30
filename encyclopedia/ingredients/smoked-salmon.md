@@ -26,6 +26,8 @@ Smoked food. [Wikipedia](https://en.wikipedia.org/wiki/Smoked_salmon) · [Wikida
 
 ## Goes with
 
+- **[chives](../ingredients/chives.md)**: 3 of our 10 recipes with smoked salmon have it, 37.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[basil](../ingredients/basil.md)**: 3 of our 10 recipes with smoked salmon have it, 10.7 times as often as by chance
 - **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[dill](../ingredients/dill.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
@@ -33,13 +35,12 @@ Smoked food. [Wikipedia](https://en.wikipedia.org/wiki/Smoked_salmon) · [Wikida
 - **[crème fraîche](../ingredients/creme-fraiche.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[capers](../ingredients/capers.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[chives](../ingredients/chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[horseradish sauce](../ingredients/horseradish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[nori](../ingredients/nori.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 473 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -83,7 +84,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (8)
+## Recipes (10)
 
 - [Portable Eggs Benedict](../../catalogue/recipes/p/portable-eggs-benedict.md)
 - [Manx Smoked Salmon](../../catalogue/recipes/m/manx-smoked-salmon.md)
@@ -91,8 +92,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Smoked Salmon Dip](../../catalogue/recipes/s/smoked-salmon-dip.md)
 - [Smoked Salmon Ravioli Filling](../../catalogue/recipes/s/smoked-salmon-ravioli-filling.md)
 - [Basic Omelet](../../catalogue/recipes/b/basic-omelet.md)
+- [Smoked Salmon Quiche](../../catalogue/public-domain/smoked-salmon-quiche.md)
 - [Smoked Salmon Chowder](../../catalogue/recipes/s/smoked-salmon-chowder.md)
-- [Bánh Mì](../../catalogue/recipes/b/banh-mi.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

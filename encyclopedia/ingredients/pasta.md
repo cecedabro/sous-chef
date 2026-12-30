@@ -31,20 +31,21 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[basil](../ingredients/basil.md)**: 7 of our 39 recipes with pasta have it, 6.8 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 6 of our 39 recipes with pasta have it, 6.9 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 6 of our 39 recipes with pasta have it, 6.5 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 15 of our 39 recipes with pasta have it, 2.6 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 6 of our 39 recipes with pasta have it, 5.8 times as often as by chance
-- **[mascarpone](../ingredients/mascarpone.md)**: 3 of our 39 recipes with pasta have it, 14.9 times as often as by chance
-- **[pea](../ingredients/pea.md)**: 4 of our 39 recipes with pasta have it, 7.8 times as often as by chance
-- **[zucchini](../ingredients/zucchini.md)**: 3 of our 39 recipes with pasta have it, 10.2 times as often as by chance
-- **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: 3 of our 39 recipes with pasta have it, 9.6 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 5 of our 39 recipes with pasta have it, 4.9 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 8 of our 46 recipes with pasta have it, 6.2 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 8 of our 46 recipes with pasta have it, 6.1 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 7 of our 46 recipes with pasta have it, 6.0 times as often as by chance
+- **[pecorino](../ingredients/pecorino.md)**: 3 of our 46 recipes with pasta have it, 18.9 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 6 of our 46 recipes with pasta have it, 5.5 times as often as by chance
+- **[mascarpone](../ingredients/mascarpone.md)**: 3 of our 46 recipes with pasta have it, 13.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 16 of our 46 recipes with pasta have it, 2.3 times as often as by chance
+- **[pea](../ingredients/pea.md)**: 4 of our 46 recipes with pasta have it, 6.1 times as often as by chance
+- **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: 3 of our 46 recipes with pasta have it, 8.6 times as often as by chance
+- **[zucchini](../ingredients/zucchini.md)**: 3 of our 46 recipes with pasta have it, 8.2 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 5 of our 46 recipes with pasta have it, 4.1 times as often as by chance
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 14 of 164 recipes
+- [italian](../cuisines/italian.md): in 19 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -90,16 +91,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/pasta](https://www.britannica.com/topic/pasta)
 
-## Recipes (39)
+## Recipes (46)
 
 - [Pasta met kip](../../catalogue/recipes/nl/pasta-met-kip.md)
 - [Pastasalade](../../catalogue/recipes/nl/pastasalade.md)
 - [Pesto pasta](../../catalogue/recipes/nl/pesto-pasta.md)
+- [Cinque Pi](../../catalogue/public-domain/cinque-pi.md)
+- [Pasta (store bought)](../../catalogue/public-domain/pasta.md)
 - [Pasta alla Gricia (Pasta with Guanciale)](../../catalogue/recipes/p/pasta-alla-gricia-pasta-with-guanciale.md)
 - [Carbonara Pasta](../../catalogue/recipes/c/carbonara-pasta.md)
 - [Fried Pasta](../../catalogue/recipes/f/fried-pasta.md)
-- [Pasta Romanov](../../catalogue/recipes/p/pasta-romanov.md)
-- [Quick Baked Beef-Pasta Dish](../../catalogue/recipes/q/quick-baked-beef-pasta-dish.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

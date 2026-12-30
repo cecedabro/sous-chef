@@ -21,7 +21,7 @@ decilitre: about 70.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[yeast](../ingredients/yeast.md)**: 3 of our 27 recipes with semolina have it, 8.6 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 3 of our 27 recipes with semolina have it, 9.2 times as often as by chance
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[ghee](../ingredients/ghee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
@@ -35,8 +35,8 @@ decilitre: about 70.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 3 of 164 recipes
-- [indian](../cuisines/indian.md): in 3 of 186 recipes
+- [indian](../cuisines/indian.md): in 3 of 198 recipes
+- [italian](../cuisines/italian.md): in 3 of 211 recipes
 
 ## Nutrition per 100 g
 

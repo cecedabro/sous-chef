@@ -17,23 +17,22 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[coriander seed](../ingredients/coriander-seed.md)**: 104 of our 275 recipes with cumin have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
-- **[cilantro](../ingredients/cilantro.md)**: 98 of our 275 recipes with cumin have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[turmeric](../ingredients/turmeric.md)**: 76 of our 275 recipes with cumin have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
-- **[paprika](../ingredients/paprika.md)**: 75 of our 275 recipes with cumin have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[chile powder](../ingredients/chile-powder.md)**: 34 of our 275 recipes with cumin have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 54 of our 275 recipes with cumin have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 26 of our 275 recipes with cumin have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[chili powder](../ingredients/chili-powder.md)**: 19 of our 275 recipes with cumin have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[cardamom](../ingredients/cardamom.md)**: 23 of our 275 recipes with cumin have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[garam masala](../ingredients/garam-masala.md)**: 15 of our 275 recipes with cumin have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 17 of our 275 recipes with cumin have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[garlic paste](../ingredients/garlic-paste.md)**: 10 of our 275 recipes with cumin have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 110 of our 295 recipes with cumin have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
+- **[cilantro](../ingredients/cilantro.md)**: 101 of our 295 recipes with cumin have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[turmeric](../ingredients/turmeric.md)**: 79 of our 295 recipes with cumin have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
+- **[paprika](../ingredients/paprika.md)**: 80 of our 295 recipes with cumin have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[chile powder](../ingredients/chile-powder.md)**: 36 of our 295 recipes with cumin have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 57 of our 295 recipes with cumin have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[chili powder](../ingredients/chili-powder.md)**: 21 of our 295 recipes with cumin have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 26 of our 295 recipes with cumin have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[cardamom](../ingredients/cardamom.md)**: 25 of our 295 recipes with cumin have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[oregano](../ingredients/oregano.md)**: 33 of our 295 recipes with cumin have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[garlic paste](../ingredients/garlic-paste.md)**: 11 of our 295 recipes with cumin have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 17 of our 295 recipes with cumin have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
 - **[black salt](../ingredients/black-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[nigella](../ingredients/nigella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -41,14 +40,15 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[moong dal](../ingredients/moong-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[mustard oil](../ingredients/mustard-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[cassia](../ingredients/cassia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 
 ## In threes
 
 - [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [parsley](../ingredients/parsley.md): 45 recipes
+- [cilantro](../ingredients/cilantro.md) + [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md): 42 recipes
 - [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 42 recipes
-- [cilantro](../ingredients/cilantro.md) + [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md): 41 recipes
-- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [paprika](../ingredients/paprika.md): 40 recipes
-- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 40 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 42 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [paprika](../ingredients/paprika.md): 41 recipes
 - [cumin](../ingredients/cumin.md) + [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md): 38 recipes
 
 ## In spice mixes and flavour bases
@@ -65,8 +65,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cumin), CC 
 
 - [egyptian](../cuisines/egyptian.md): in 17 of 26 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 22 of 39 recipes
-- [indian](../cuisines/indian.md): in 54 of 186 recipes
-- [mexican](../cuisines/mexican.md): in 12 of 68 recipes
+- [indian](../cuisines/indian.md): in 56 of 198 recipes
+- [mexican](../cuisines/mexican.md): in 17 of 83 recipes
 
 ## Nutrition per 100 g
 
@@ -112,8 +112,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_2024](http://aims.fao.org/aos/agrovoc/c_2024) · [Britannica plant/cumin](https://www.britannica.com/plant/cumin) · [GBIF 3034775](https://www.gbif.org/species/3034775) · [NCBI taxonomy 52462](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=52462) · [World Flora Online wfo-0000629277](https://www.worldfloraonline.org/taxon/wfo-0000629277)
 
-## Recipes (275)
+## Recipes (295)
 
+- [Chicharrones](../../catalogue/public-domain/chicharrones.md)
 - [Black Bean Soup and Salsa Verde](../../catalogue/recipes/b/black-bean-soup-and-salsa-verde.md)
 - [Chili Powder I](../../catalogue/recipes/c/chili-powder-i.md)
 - [Jal-jeera (Cumin Mango Lemonade)](../../catalogue/recipes/j/jal-jeera-cumin-mango-lemonade.md)
@@ -121,7 +122,6 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Bulgarian Fresh Sausage (Kebapcheta)](../../catalogue/recipes/b/bulgarian-fresh-sausage-kebapcheta.md)
 - [Coriander Chutney](../../catalogue/recipes/c/coriander-chutney.md)
 - [Fried Chicken and Fried Potatoes](../../catalogue/recipes/f/fried-chicken-and-fried-potatoes.md)
-- [Green Mango and Cumin Drink (Aam Panna)](../../catalogue/recipes/g/green-mango-and-cumin-drink-aam-panna.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

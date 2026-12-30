@@ -17,12 +17,14 @@ decilitre: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cumin](../ingredients/cumin.md)**: 5 of our 9 recipes with red lentil have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 9 recipes with red lentil have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 9 recipes with red lentil have it, 5.2 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 9 recipes with red lentil have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[cumin](../ingredients/cumin.md)**: 7 of our 13 recipes with red lentil have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 13 recipes with red lentil have it, 21.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[olive oil](../ingredients/olive-oil.md)**: 10 of our 13 recipes with red lentil have it, 5.0 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 13 recipes with red lentil have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 13 recipes with red lentil have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[red onion](../ingredients/red-onion.md)**: 3 of our 13 recipes with red lentil have it, 14.4 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 4 of our 13 recipes with red lentil have it, 5.6 times as often as by chance
 - **[berbere](../ingredients/berbere.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[curry paste](../ingredients/curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -30,7 +32,7 @@ decilitre: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[naan](../ingredients/naan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[split pea](../ingredients/split-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[bulgur](../ingredients/bulgur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[curry powder](../ingredients/curry-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[curry powder](../ingredients/curry-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## Cuisines that use it most
 
@@ -76,16 +78,16 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (9)
+## Recipes (13)
 
 - [Sriracha Oatmeal and Lentils](../../catalogue/recipes/s/sriracha-oatmeal-and-lentils.md)
 - [Rodelinzensoep](../../catalogue/recipes/nl/rodelinzensoep.md)
 - [Egyptian Lentil Stew](../../catalogue/recipes/e/egyptian-lentil-stew.md)
 - [Red Lentil Soup](../../catalogue/recipes/r/red-lentil-soup.md)
-- [Soy-Lentil-Vegetable Stew](../../catalogue/recipes/s/soy-lentil-vegetable-stew.md)
-- [Mesir Wat (Spicy Ethiopian Lentil Stew)](../../catalogue/recipes/m/mesir-wat-spicy-ethiopian-lentil-stew.md)
-- [Yemiser Selatta (Ethiopian Lentil Salad)](../../catalogue/recipes/y/yemiser-selatta-ethiopian-lentil-salad.md)
-- [Egyptian Lentil Soup](../../catalogue/recipes/e/egyptian-lentil-soup.md)
+- [Lebanese Lentil Soup](../../catalogue/public-domain/lebanese-lentil-soup.md)
+- [Pineapple Lentil Curry](../../catalogue/public-domain/pineapple-lentil-curry.md)
+- [Red Lentil Dahl](../../catalogue/public-domain/red-lentil-dahl.md)
+- [Turkish Red Lentil Soup](../../catalogue/public-domain/turkish-red-lentil-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -17,11 +17,14 @@ piece: about 120 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 6 of our 15 recipes with beetroot have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[cabbage](../ingredients/cabbage.md)**: 4 of our 15 recipes with beetroot have it, 24.6 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 7 of our 15 recipes with beetroot have it, 6.7 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 7 of our 17 recipes with beetroot have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[cabbage](../ingredients/cabbage.md)**: 5 of our 17 recipes with beetroot have it, 26.2 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 8 of our 17 recipes with beetroot have it, 6.5 times as often as by chance
+- **[dill](../ingredients/dill.md)**: 3 of our 17 recipes with beetroot have it, 13.6 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 17 recipes with beetroot have it, 8.9 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 17 recipes with beetroot have it, 6.9 times as often as by chance
 - **[gherkin](../ingredients/gherkin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[herring](../ingredients/herring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[pomegranate](../ingredients/pomegranate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[walnut oil](../ingredients/walnut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -31,9 +34,11 @@ piece: about 120 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## In threes
 
-- [beetroot](../ingredients/beetroot.md) + [cabbage](../ingredients/cabbage.md) + [carrot](../ingredients/carrot.md): 4 recipes
-- [beetroot](../ingredients/beetroot.md) + [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md): 4 recipes
+- [beetroot](../ingredients/beetroot.md) + [cabbage](../ingredients/cabbage.md) + [carrot](../ingredients/carrot.md): 5 recipes
+- [beetroot](../ingredients/beetroot.md) + [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md): 5 recipes
 - [beetroot](../ingredients/beetroot.md) + [cabbage](../ingredients/cabbage.md) + [celery](../ingredients/celery.md): 3 recipes
+- [beetroot](../ingredients/beetroot.md) + [cabbage](../ingredients/cabbage.md) + [potato](../ingredients/potato.md): 3 recipes
+- [beetroot](../ingredients/beetroot.md) + [canned tomato](../ingredients/canned-tomato.md) + [carrot](../ingredients/carrot.md): 3 recipes
 - [beetroot](../ingredients/beetroot.md) + [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md): 3 recipes
 
 ## Choosing and keeping
@@ -101,7 +106,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_867](http://aims.fao.org/aos/agrovoc/c_867)
 
-## Recipes (15)
+## Recipes (17)
 
 - [Bietensalade met kaas en noten](../../catalogue/recipes/nl/bietensalade-met-kaas-en-noten.md)
 - [Red Beet Food Coloring](../../catalogue/recipes/r/red-beet-food-coloring.md)

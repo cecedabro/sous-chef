@@ -21,8 +21,8 @@ decilitre: about 106.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 10 of our 31 recipes with evaporated milk have it, 5.1 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 31 recipes with evaporated milk have it, 9.3 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 10 of our 34 recipes with evaporated milk have it, 4.8 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 34 recipes with evaporated milk have it, 8.7 times as often as by chance
 - **[caramel](../ingredients/caramel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[whole wheat pasta](../ingredients/whole-wheat-pasta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -32,6 +32,7 @@ decilitre: about 106.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Cuisines that use it most
 
+- [filipino](../cuisines/filipino.md): in 4 of 25 recipes
 - [nigerian](../cuisines/nigerian.md): in 3 of 153 recipes
 
 ## Nutrition per 100 g
@@ -80,7 +81,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/evaporated-milk](https://www.britannica.com/topic/evaporated-milk)
 
-## Recipes (31)
+## Recipes (34)
 
 - [Halo-Halo (Filipino Layered Dessert)](../../catalogue/recipes/h/halo-halo-filipino-layered-dessert.md)
 - [Nigerian Tea (Hot Chocolate)](../../catalogue/recipes/n/nigerian-tea-hot-chocolate.md)

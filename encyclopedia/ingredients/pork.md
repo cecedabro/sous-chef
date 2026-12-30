@@ -18,15 +18,15 @@ Meat from a pig. [Wikipedia](https://en.wikipedia.org/wiki/Pork) · [Nederlands]
 
 ## Goes with
 
-- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 3 of our 43 recipes with pork have it, 49.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 43 recipes with pork have it, 10.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[chorizo](../ingredients/chorizo.md)**: 3 of our 43 recipes with pork have it, 32.9 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 5 of our 43 recipes with pork have it, 9.1 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 7 of our 43 recipes with pork have it, 5.3 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 43 recipes with pork have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 14 of our 43 recipes with pork have it, 1.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[rice](../ingredients/rice.md)**: 7 of our 43 recipes with pork have it, 3.8 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 5 of our 43 recipes with pork have it, 5.0 times as often as by chance
+- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 3 of our 43 recipes with pork have it, 53.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 43 recipes with pork have it, 10.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[chorizo](../ingredients/chorizo.md)**: 3 of our 43 recipes with pork have it, 32.3 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 5 of our 43 recipes with pork have it, 9.4 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 43 recipes with pork have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 7 of our 43 recipes with pork have it, 5.0 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 14 of our 43 recipes with pork have it, 1.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[rice](../ingredients/rice.md)**: 7 of our 43 recipes with pork have it, 3.9 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 5 of our 43 recipes with pork have it, 5.1 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 3 of our 43 recipes with pork have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); not in our own recipes
 - **[veal](../ingredients/veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 2 of our own recipes
@@ -43,7 +43,9 @@ Meat from a pig. [Wikipedia](https://en.wikipedia.org/wiki/Pork) · [Nederlands]
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 5 of 35 recipes
+- [chinese](../cuisines/chinese.md): in 5 of 41 recipes
+- [filipino](../cuisines/filipino.md): in 3 of 25 recipes
+- [american](../cuisines/american.md): in 7 of 492 recipes
 
 ## Nutrition per 100 g
 

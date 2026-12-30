@@ -22,21 +22,21 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[mustard](../ingredients/mustard.md)**: 11 of our 106 recipes with vinegar have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[cucumber](../ingredients/cucumber.md)**: 8 of our 106 recipes with vinegar have it, 4.8 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 5 of our 106 recipes with vinegar have it, 8.0 times as often as by chance
-- **[mustard powder](../ingredients/mustard-powder.md)**: 3 of our 106 recipes with vinegar have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[tomato](../ingredients/tomato.md)**: 18 of our 106 recipes with vinegar have it, 1.9 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 24 of our 106 recipes with vinegar have it, 1.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[mustard](../ingredients/mustard.md)**: 12 of our 112 recipes with vinegar have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 112 recipes with vinegar have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[cucumber](../ingredients/cucumber.md)**: 8 of our 112 recipes with vinegar have it, 4.7 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 5 of our 112 recipes with vinegar have it, 7.9 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 9 of our 112 recipes with vinegar have it, 2.7 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 26 of our 112 recipes with vinegar have it, 1.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
-- **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[pickling spice](../ingredients/pickling-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[ham](../ingredients/ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
 ## In threes
 
 - [lemon juice](../ingredients/lemon-juice.md) + [tomato](../ingredients/tomato.md) + [vinegar](../ingredients/vinegar.md): 8 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [cloves](../ingredients/cloves.md) + [vinegar](../ingredients/vinegar.md): 5 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [cloves](../ingredients/cloves.md) + [vinegar](../ingredients/vinegar.md): 6 recipes
 - [cucumber](../ingredients/cucumber.md) + [lemon juice](../ingredients/lemon-juice.md) + [vinegar](../ingredients/vinegar.md): 5 recipes
 - [cucumber](../ingredients/cucumber.md) + [tomato](../ingredients/tomato.md) + [vinegar](../ingredients/vinegar.md): 4 recipes
 - [lemon juice](../ingredients/lemon-juice.md) + [mustard](../ingredients/mustard.md) + [vinegar](../ingredients/vinegar.md): 4 recipes
@@ -45,6 +45,10 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## In spice mixes and flavour bases
 
 [Adobo](../mixes/w-adobo.md), [Chermoula](../mixes/w-chermoula.md), [Epis](../mixes/w-epis.md), [Persillade](../mixes/w-persillade.md), [Recado rojo](../mixes/w-recado-rojo.md)
+
+## Cuisines that use it most
+
+- [filipino](../cuisines/filipino.md): in 3 of 25 recipes
 
 ## Nutrition per 100 g
 
@@ -91,16 +95,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/vinegar](https://www.britannica.com/topic/vinegar)
 
-## Recipes (106)
+## Recipes (112)
 
 - [Poached Egg](../../catalogue/recipes/p/poached-egg.md)
 - [Duck Stock](../../catalogue/recipes/d/duck-stock.md)
 - [Ham Sauce (Historic)](../../catalogue/recipes/h/ham-sauce-historic.md)
 - [Homemade Paneer](../../catalogue/recipes/h/homemade-paneer.md)
 - [Gepocheerd ei](../../catalogue/recipes/nl/gepocheerd-ei.md)
+- [Pickled Red Onions](../../catalogue/public-domain/pickled-onions.md)
 - [Raspberry Vinegar](../../catalogue/recipes/r/raspberry-vinegar.md)
 - [Ayib (Ethiopian Fresh Cheese)](../../catalogue/recipes/a/ayib-ethiopian-fresh-cheese.md)
-- [Cauliflower Rice](../../catalogue/recipes/c/cauliflower-rice.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

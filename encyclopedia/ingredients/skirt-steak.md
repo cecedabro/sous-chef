@@ -12,6 +12,10 @@
 - heat it to 55 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx)) ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
 
+## Goes with
+
+- **[guacamole](../ingredients/guacamole.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
 ## Nutrition per 100 g
 
 Beef, plate steak, boneless, inside skirt, separable lean and fat, trimmed to 0" fat, choice, raw (raw; same food).
@@ -45,6 +49,10 @@ Beef, plate steak, boneless, inside skirt, separable lean and fat, trimmed to 0"
 | Vitamin K1 | 1.5 µg |
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172159. A nutrient that is not listed is not known.
+
+## Recipes (1)
+
+- [Fajitas](../../catalogue/public-domain/fajitas.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

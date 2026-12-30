@@ -15,6 +15,11 @@ decilitre: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Goes with
+
+- **[bulgur](../ingredients/bulgur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[bay leaf](../ingredients/bay-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
 ## Nutrition per 100 g
 
 Lentils, green, uncooked (raw; same food).
@@ -54,6 +59,10 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 - 0.6 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Lentil, green, dried"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## Recipes (1)
+
+- [Lenten Lentil Curry](../../catalogue/public-domain/lenten-lentil-curry.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

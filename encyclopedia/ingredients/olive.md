@@ -21,12 +21,12 @@ Fruit of the olive tree. [Wikipedia](https://en.wikipedia.org/wiki/Olive) · [Wi
 
 ## Goes with
 
-- **[capers](../ingredients/capers.md)**: 4 of our 14 recipes with olive have it, 45.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[basil](../ingredients/basil.md)**: 4 of our 14 recipes with olive have it, 10.8 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 4 of our 14 recipes with olive have it, 9.9 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 6 of our 14 recipes with olive have it, 4.9 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 14 recipes with olive have it, 3.4 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 3 of our 14 recipes with olive have it, 9.6 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 4 of our 17 recipes with olive have it, 40.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[feta](../ingredients/feta.md)**: 3 of our 17 recipes with olive have it, 34.0 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 5 of our 17 recipes with olive have it, 10.5 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 4 of our 17 recipes with olive have it, 7.7 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 6 of our 17 recipes with olive have it, 4.1 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 3 of our 17 recipes with olive have it, 7.4 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[cumin](../ingredients/cumin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[caper berry](../ingredients/caper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -44,7 +44,8 @@ Fruit of the olive tree. [Wikipedia](https://en.wikipedia.org/wiki/Olive) · [Wi
 
 ## Cuisines that use it most
 
-- [greek](../cuisines/greek.md): in 3 of 30 recipes
+- [greek](../cuisines/greek.md): in 3 of 34 recipes
+- [italian](../cuisines/italian.md): in 3 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -90,16 +91,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_12926](http://aims.fao.org/aos/agrovoc/c_12926) · [Britannica plant/olive-fruit](https://www.britannica.com/plant/olive-fruit)
 
-## Recipes (14)
+## Recipes (17)
 
 - [Turkey and Bacon Salad](../../catalogue/recipes/t/turkey-and-bacon-salad.md)
 - [Couscous met bloemkool](../../catalogue/recipes/nl/couscous-met-bloemkool.md)
 - [Arjoli (Maltese Herbed Bread Dip)](../../catalogue/recipes/a/arjoli-maltese-herbed-bread-dip.md)
 - [Gemarineerde olijven](../../catalogue/recipes/nl/gemarineerde-olijven.md)
 - [Griekse salade](../../catalogue/recipes/nl/griekse-salade.md)
+- [Tunisian Tajine (laidback version)](../../catalogue/public-domain/tunisian-tajine.md)
 - [Rolitos (Gibraltarian Beef Rolls)](../../catalogue/recipes/r/rolitos-gibraltarian-beef-rolls.md)
 - [Burrito](../../catalogue/recipes/nl/burrito.md)
-- [Eolische salade](../../catalogue/recipes/nl/eolische-salade.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -21,18 +21,17 @@ decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 
 ## Goes with
 
-- **[currant](../ingredients/currant.md)**: 5 of our 23 recipes with brandy have it, 40.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cinnamon](../ingredients/cinnamon.md)**: 10 of our 23 recipes with brandy have it, 5.3 times as often as by chance
-- **[lemon zest](../ingredients/lemon-zest.md)**: 6 of our 23 recipes with brandy have it, 12.3 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 5 of our 23 recipes with brandy have it, 8.3 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 23 recipes with brandy have it, 5.3 times as often as by chance
-- **[almond](../ingredients/almond.md)**: 3 of our 23 recipes with brandy have it, 9.7 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 10 of our 23 recipes with brandy have it, 2.2 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 23 recipes with brandy have it, 7.0 times as often as by chance
+- **[currant](../ingredients/currant.md)**: 6 of our 24 recipes with brandy have it, 48.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[suet](../ingredients/suet.md)**: 3 of our 24 recipes with brandy have it, 64.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[lemon zest](../ingredients/lemon-zest.md)**: 6 of our 24 recipes with brandy have it, 12.6 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 10 of our 24 recipes with brandy have it, 5.2 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 6 of our 24 recipes with brandy have it, 9.9 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 6 of our 24 recipes with brandy have it, 6.0 times as often as by chance
+- **[almond](../ingredients/almond.md)**: 3 of our 24 recipes with brandy have it, 9.6 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 3 of our 24 recipes with brandy have it, 7.1 times as often as by chance
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[green peppercorn](../ingredients/green-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[chicken liver](../ingredients/chicken-liver.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
@@ -78,7 +77,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/brandy](https://www.britannica.com/topic/brandy)
 
-## Recipes (23)
+## Recipes (24)
 
 - [Brandy Butter](../../catalogue/recipes/b/brandy-butter.md)
 - [New World Affogato](../../catalogue/recipes/n/new-world-affogato.md)

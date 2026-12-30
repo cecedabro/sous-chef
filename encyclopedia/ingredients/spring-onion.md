@@ -17,39 +17,39 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[bean sprout](../ingredients/bean-sprout.md)**: 15 of our 147 recipes with spring onion have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 11 of our 147 recipes with spring onion have it, 18.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[sesame oil](../ingredients/sesame-oil.md)**: 14 of our 147 recipes with spring onion have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 25 of our 147 recipes with spring onion have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[fish sauce](../ingredients/fish-sauce.md)**: 12 of our 147 recipes with spring onion have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 13 of our 147 recipes with spring onion have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[ginger](../ingredients/ginger.md)**: 24 of our 147 recipes with spring onion have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[shrimp](../ingredients/shrimp.md)**: 11 of our 147 recipes with spring onion have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 5 of our 147 recipes with spring onion have it, 14.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[chicken](../ingredients/chicken.md)**: 16 of our 147 recipes with spring onion have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[napa cabbage](../ingredients/napa-cabbage.md)**: 4 of our 147 recipes with spring onion have it, 14.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 4 of our 147 recipes with spring onion have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[bean sprout](../ingredients/bean-sprout.md)**: 16 of our 160 recipes with spring onion have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[sesame oil](../ingredients/sesame-oil.md)**: 16 of our 160 recipes with spring onion have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 27 of our 160 recipes with spring onion have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 11 of our 160 recipes with spring onion have it, 16.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[ginger](../ingredients/ginger.md)**: 30 of our 160 recipes with spring onion have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 12 of our 160 recipes with spring onion have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 14 of our 160 recipes with spring onion have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[shrimp](../ingredients/shrimp.md)**: 12 of our 160 recipes with spring onion have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 6 of our 160 recipes with spring onion have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[chicken](../ingredients/chicken.md)**: 18 of our 160 recipes with spring onion have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[napa cabbage](../ingredients/napa-cabbage.md)**: 4 of our 160 recipes with spring onion have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[cucumber](../ingredients/cucumber.md)**: 14 of our 160 recipes with spring onion have it, 5.7 times as often as by chance
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
-- **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[doubanjiang](../ingredients/doubanjiang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[yellow bean sauce](../ingredients/yellow-bean-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[rump steak](../ingredients/rump-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[tiger prawn](../ingredients/tiger-prawn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[soba](../ingredients/soba.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
-- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 5 of our own recipes
+- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 6 of our own recipes
+- **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
 ## In threes
 
-- [ginger](../ingredients/ginger.md) + [soy sauce](../ingredients/soy-sauce.md) + [spring onion](../ingredients/spring-onion.md): 8 recipes
-- [cucumber](../ingredients/cucumber.md) + [spring onion](../ingredients/spring-onion.md) + [tomato](../ingredients/tomato.md): 7 recipes
-- [parsley](../ingredients/parsley.md) + [spring onion](../ingredients/spring-onion.md) + [tomato](../ingredients/tomato.md): 7 recipes
-- [lemon juice](../ingredients/lemon-juice.md) + [parsley](../ingredients/parsley.md) + [spring onion](../ingredients/spring-onion.md): 6 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [spring onion](../ingredients/spring-onion.md) + [thyme](../ingredients/thyme.md): 5 recipes
-- [bean sprout](../ingredients/bean-sprout.md) + [fish sauce](../ingredients/fish-sauce.md) + [spring onion](../ingredients/spring-onion.md): 5 recipes
+- [ginger](../ingredients/ginger.md) + [soy sauce](../ingredients/soy-sauce.md) + [spring onion](../ingredients/spring-onion.md): 10 recipes
+- [parsley](../ingredients/parsley.md) + [spring onion](../ingredients/spring-onion.md) + [tomato](../ingredients/tomato.md): 9 recipes
+- [cucumber](../ingredients/cucumber.md) + [spring onion](../ingredients/spring-onion.md) + [tomato](../ingredients/tomato.md): 8 recipes
+- [lemon juice](../ingredients/lemon-juice.md) + [parsley](../ingredients/parsley.md) + [spring onion](../ingredients/spring-onion.md): 7 recipes
+- [lemon juice](../ingredients/lemon-juice.md) + [spring onion](../ingredients/spring-onion.md) + [tomato](../ingredients/tomato.md): 6 recipes
+- [mint](../ingredients/mint.md) + [parsley](../ingredients/parsley.md) + [spring onion](../ingredients/spring-onion.md): 6 recipes
 
 ## In spice mixes and flavour bases
 
@@ -67,10 +67,10 @@ spring. Source: [Fruit and vegetables calendar of the European Commission](../..
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 14 of 35 recipes
-- [japanese](../cuisines/japanese.md): in 9 of 40 recipes
-- [indonesian](../cuisines/indonesian.md): in 6 of 36 recipes
-- [thai](../cuisines/thai.md): in 6 of 40 recipes
+- [chinese](../cuisines/chinese.md): in 15 of 41 recipes
+- [japanese](../cuisines/japanese.md): in 11 of 46 recipes
+- [indonesian](../cuisines/indonesian.md): in 7 of 37 recipes
+- [thai](../cuisines/thai.md): in 6 of 44 recipes
 
 ## Nutrition per 100 g
 
@@ -106,7 +106,7 @@ Scallion, spring onion, raw (raw; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.113. A nutrient that is not listed is not known.
 
-## Recipes (147)
+## Recipes (160)
 
 - [Crab and Corn Salad](../../catalogue/recipes/c/crab-and-corn-salad.md)
 - [New Orleans Style Chicken Wing Dipping Sauce](../../catalogue/recipes/n/new-orleans-style-chicken-wing-dipping-sauce.md)
@@ -114,8 +114,8 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 - [Jerk Lobster](../../catalogue/recipes/j/jerk-lobster.md)
 - [Appel-komkommersalade](../../catalogue/recipes/nl/appel-komkommersalade.md)
 - [Scribbled Eggs](../../catalogue/recipes/s/scribbled-eggs.md)
-- [Albanian Vegetable Pie](../../catalogue/recipes/a/albanian-vegetable-pie.md)
-- [Champ (Irish Mashed Potato with Scallion)](../../catalogue/recipes/c/champ-irish-mashed-potato-with-scallion.md)
+- [Dianne's Southwestern Cornbread Salad](../../catalogue/public-domain/diannes-southwest-salad.md)
+- [Fried Anglerfish fillet](../../catalogue/public-domain/fried-anglerfish-fillet.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

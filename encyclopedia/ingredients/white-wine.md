@@ -30,24 +30,24 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[shallot](../ingredients/shallot.md)**: 14 of our 79 recipes with white wine have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[risotto rice](../ingredients/risotto-rice.md)**: 6 of our 79 recipes with white wine have it, 32.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[parsley](../ingredients/parsley.md)**: 26 of our 79 recipes with white wine have it, 4.0 times as often as by chance
-- **[lemon](../ingredients/lemon.md)**: 13 of our 79 recipes with white wine have it, 4.2 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 11 of our 79 recipes with white wine have it, 4.1 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 9 of our 79 recipes with white wine have it, 5.0 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 9 of our 79 recipes with white wine have it, 4.4 times as often as by chance
-- **[linguine](../ingredients/linguine.md)**: 3 of our 79 recipes with white wine have it, 20.2 times as often as by chance
-- **[scallop](../ingredients/scallop.md)**: 3 of our 79 recipes with white wine have it, 17.9 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 11 of our 79 recipes with white wine have it, 3.4 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 24 of our 79 recipes with white wine have it, 2.0 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 7 of our 79 recipes with white wine have it, 4.6 times as often as by chance
-- **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
-- **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[shallot](../ingredients/shallot.md)**: 18 of our 87 recipes with white wine have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[risotto rice](../ingredients/risotto-rice.md)**: 7 of our 87 recipes with white wine have it, 31.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[parsley](../ingredients/parsley.md)**: 27 of our 87 recipes with white wine have it, 3.8 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 14 of our 87 recipes with white wine have it, 4.1 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 13 of our 87 recipes with white wine have it, 4.3 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 29 of our 87 recipes with white wine have it, 2.2 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 9 of our 87 recipes with white wine have it, 4.5 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 11 of our 87 recipes with white wine have it, 3.7 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 10 of our 87 recipes with white wine have it, 4.0 times as often as by chance
+- **[linguine](../ingredients/linguine.md)**: 3 of our 87 recipes with white wine have it, 17.7 times as often as by chance
+- **[scallop](../ingredients/scallop.md)**: 3 of our 87 recipes with white wine have it, 17.7 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 9 of our 87 recipes with white wine have it, 4.0 times as often as by chance
+- **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
+- **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[white grape juice](../ingredients/white-grape-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[veal shank](../ingredients/veal-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[cockle](../ingredients/cockle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
@@ -60,8 +60,8 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 11 of 94 recipes
-- [italian](../cuisines/italian.md): in 11 of 164 recipes
+- [french](../cuisines/french.md): in 13 of 108 recipes
+- [italian](../cuisines/italian.md): in 14 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -107,16 +107,16 @@ That table has no number for these, so they come from another one: Selenium: Win
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (79)
+## Recipes (87)
 
 - [Sabayon](../../catalogue/recipes/nl/sabayon.md)
 - [Risotto](../../catalogue/recipes/nl/risotto.md)
 - [Angels on Horseback (Bacon-wrapped Oysters)](../../catalogue/recipes/a/angels-on-horseback-bacon-wrapped-oysters.md)
+- [French mustard sauce porkchops (Côtes de porc charcutières)](../../catalogue/public-domain/french-mustard-sauce-porkchops.md)
 - [Risotto (Basic)](../../catalogue/recipes/r/risotto-basic.md)
 - [Kandeel](../../catalogue/recipes/nl/kandeel.md)
 - [Oesterveloutésoep](../../catalogue/recipes/nl/oesterveloutesoep.md)
-- [Sailor's Sauce (Hartshorne)](../../catalogue/recipes/s/sailor-s-sauce-hartshorne.md)
-- [Beurre Blanc](../../catalogue/recipes/b/beurre-blanc.md)
+- [Fondue](../../catalogue/public-domain/fondue.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

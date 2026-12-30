@@ -72,8 +72,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 2415075](https://www.gbif.org/species/2415075) · [NCBI taxonomy 8074](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8074)
 
-## Recipes (2)
+## Recipes (3)
 
+- [Fried Anglerfish fillet](../../catalogue/public-domain/fried-anglerfish-fillet.md)
 - [Fish and Chips](../../catalogue/recipes/f/fish-and-chips.md)
 - [Bouillabaisse](../../catalogue/recipes/b/bouillabaisse.md)
 

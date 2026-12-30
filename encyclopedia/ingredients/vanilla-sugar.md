@@ -17,23 +17,23 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 22 of our 37 recipes with vanilla sugar have it, 3.1 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 9 of our 37 recipes with vanilla sugar have it, 8.4 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 19 of our 37 recipes with vanilla sugar have it, 2.6 times as often as by chance
-- **[strawberry](../ingredients/strawberry.md)**: 4 of our 37 recipes with vanilla sugar have it, 13.5 times as often as by chance
-- **[gelatin](../ingredients/gelatin.md)**: 3 of our 37 recipes with vanilla sugar have it, 19.1 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 37 recipes with vanilla sugar have it, 5.3 times as often as by chance
-- **[lemon zest](../ingredients/lemon-zest.md)**: 5 of our 37 recipes with vanilla sugar have it, 6.4 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 4 of our 37 recipes with vanilla sugar have it, 8.2 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 6 of our 37 recipes with vanilla sugar have it, 4.7 times as often as by chance
-- **[egg white](../ingredients/egg-white.md)**: 4 of our 37 recipes with vanilla sugar have it, 6.0 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 10 of our 37 recipes with vanilla sugar have it, 2.4 times as often as by chance
-- **[quark](../ingredients/quark.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
+- **[quark](../ingredients/quark.md)**: 3 of our 39 recipes with vanilla sugar have it, 35.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[egg](../ingredients/egg.md)**: 24 of our 39 recipes with vanilla sugar have it, 3.1 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 9 of our 39 recipes with vanilla sugar have it, 8.2 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 21 of our 39 recipes with vanilla sugar have it, 2.7 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 7 of our 39 recipes with vanilla sugar have it, 6.1 times as often as by chance
+- **[strawberry](../ingredients/strawberry.md)**: 4 of our 39 recipes with vanilla sugar have it, 13.6 times as often as by chance
+- **[gelatin](../ingredients/gelatin.md)**: 3 of our 39 recipes with vanilla sugar have it, 19.8 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 5 of our 39 recipes with vanilla sugar have it, 6.4 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 4 of our 39 recipes with vanilla sugar have it, 8.2 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 6 of our 39 recipes with vanilla sugar have it, 4.5 times as often as by chance
+- **[egg white](../ingredients/egg-white.md)**: 4 of our 39 recipes with vanilla sugar have it, 6.2 times as often as by chance
 - **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 
 ## Cuisines that use it most
 
-- [austrian](../cuisines/austrian.md): in 5 of 35 recipes
+- [austrian](../cuisines/austrian.md): in 5 of 39 recipes
+- [german](../cuisines/german.md): in 3 of 31 recipes
 
 ## Nutrition per 100 g
 
@@ -72,7 +72,7 @@ That table has no number for these, so they come from another one: Iron: Vanilla
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (37)
+## Recipes (39)
 
 - [Tuttifrutti](../../catalogue/recipes/nl/tuttifrutti.md)
 - [Panna cotta](../../catalogue/recipes/nl/panna-cotta.md)

@@ -21,27 +21,26 @@ decilitre: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[mustard powder](../ingredients/mustard-powder.md)**: 3 of our 11 recipes with celery seed have it, 37.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[paprika](../ingredients/paprika.md)**: 6 of our 11 recipes with celery seed have it, 10.1 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 5 of our 11 recipes with celery seed have it, 5.5 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 11 recipes with celery seed have it, 12.9 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 3 of our 11 recipes with celery seed have it, 10.2 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 11 recipes with celery seed have it, 7.0 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 3 of our 11 recipes with celery seed have it, 6.6 times as often as by chance
+- **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 13 recipes with celery seed have it, 41.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 4 of our 13 recipes with celery seed have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[paprika](../ingredients/paprika.md)**: 6 of our 13 recipes with celery seed have it, 8.5 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 13 recipes with celery seed have it, 14.1 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 13 recipes with celery seed have it, 11.1 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 5 of our 13 recipes with celery seed have it, 4.7 times as often as by chance
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
 - **[dill seed](../ingredients/dill-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[green tomato](../ingredients/green-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[white cabbage](../ingredients/white-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
+- **[white cabbage](../ingredients/white-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[white vinegar](../ingredients/white-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[turmeric](../ingredients/turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
-- **[vinegar](../ingredients/vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[onion powder](../ingredients/onion-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[vinegar](../ingredients/vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
+- **[onion powder](../ingredients/onion-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[cabbage](../ingredients/cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## In threes
 
 - [celery seed](../ingredients/celery-seed.md) + [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md): 4 recipes
+- [celery seed](../ingredients/celery-seed.md) + [mayonnaise](../ingredients/mayonnaise.md) + [mustard powder](../ingredients/mustard-powder.md): 3 recipes
 - [celery seed](../ingredients/celery-seed.md) + [paprika](../ingredients/paprika.md) + [thyme](../ingredients/thyme.md): 3 recipes
 
 ## In spice mixes and flavour bases
@@ -62,7 +61,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Celery_Seed
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 473 recipes
+- [american](../cuisines/american.md): in 6 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -98,7 +97,7 @@ Spices, celery seed (as-sold; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170920. A nutrient that is not listed is not known.
 
-## Recipes (11)
+## Recipes (13)
 
 - [Prime Rib Seasoning](../../catalogue/recipes/p/prime-rib-seasoning.md)
 - [Seasoned Salt I](../../catalogue/recipes/s/seasoned-salt-i.md)

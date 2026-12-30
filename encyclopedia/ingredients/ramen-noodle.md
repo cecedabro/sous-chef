@@ -17,7 +17,7 @@
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[sliced almond](../ingredients/sliced-almond.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
-- **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[chili oil](../ingredients/chili-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[sambal](../ingredients/sambal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
@@ -55,9 +55,10 @@ Noodles, wheat, without egg, uncooked (dried; the closest food in the table).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.222. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
 - [Chicken Cabbage Salad](../../catalogue/recipes/c/chicken-cabbage-salad.md)
+- [Japanese Noodle Soup](../../catalogue/public-domain/japanese-noodle-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

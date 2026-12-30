@@ -26,18 +26,18 @@ slice: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[celeriac](../ingredients/celeriac.md)**: 8 of our 67 recipes with leek have it, 46.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[carrot](../ingredients/carrot.md)**: 29 of our 67 recipes with leek have it, 7.1 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 18 of our 67 recipes with leek have it, 7.7 times as often as by chance
-- **[turnip](../ingredients/turnip.md)**: 4 of our 67 recipes with leek have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 16 of our 67 recipes with leek have it, 5.4 times as often as by chance
-- **[parsnip](../ingredients/parsnip.md)**: 3 of our 67 recipes with leek have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[ham](../ingredients/ham.md)**: 7 of our 67 recipes with leek have it, 10.6 times as often as by chance
-- **[brown bean](../ingredients/brown-bean.md)**: 4 of our 67 recipes with leek have it, 25.4 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 9 of our 67 recipes with leek have it, 6.5 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 16 of our 67 recipes with leek have it, 3.4 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 9 of our 67 recipes with leek have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[curry powder](../ingredients/curry-powder.md)**: 8 of our 67 recipes with leek have it, 6.3 times as often as by chance
+- **[celeriac](../ingredients/celeriac.md)**: 9 of our 74 recipes with leek have it, 46.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[carrot](../ingredients/carrot.md)**: 32 of our 74 recipes with leek have it, 6.8 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 19 of our 74 recipes with leek have it, 7.4 times as often as by chance
+- **[turnip](../ingredients/turnip.md)**: 4 of our 74 recipes with leek have it, 16.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 17 of our 74 recipes with leek have it, 5.1 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 21 of our 74 recipes with leek have it, 3.9 times as often as by chance
+- **[parsnip](../ingredients/parsnip.md)**: 3 of our 74 recipes with leek have it, 15.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[brown bean](../ingredients/brown-bean.md)**: 4 of our 74 recipes with leek have it, 25.0 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 7 of our 74 recipes with leek have it, 9.1 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 9 of our 74 recipes with leek have it, 5.4 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 9 of our 74 recipes with leek have it, 5.3 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 5 of our 74 recipes with leek have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[bouquet garni](../ingredients/bouquet-garni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -45,12 +45,12 @@ slice: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## In threes
 
+- [carrot](../ingredients/carrot.md) + [leek](../ingredients/leek.md) + [potato](../ingredients/potato.md): 14 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [leek](../ingredients/leek.md): 12 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [leek](../ingredients/leek.md): 11 recipes
-- [carrot](../ingredients/carrot.md) + [leek](../ingredients/leek.md) + [potato](../ingredients/potato.md): 11 recipes
-- [carrot](../ingredients/carrot.md) + [celeriac](../ingredients/celeriac.md) + [leek](../ingredients/leek.md): 7 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [leek](../ingredients/leek.md): 12 recipes
+- [carrot](../ingredients/carrot.md) + [celeriac](../ingredients/celeriac.md) + [leek](../ingredients/leek.md): 8 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [leek](../ingredients/leek.md) + [potato](../ingredients/potato.md): 7 recipes
 - [carrot](../ingredients/carrot.md) + [leek](../ingredients/leek.md) + [parsley](../ingredients/parsley.md): 7 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [celeriac](../ingredients/celeriac.md) + [leek](../ingredients/leek.md): 6 recipes
 
 ## In spice mixes and flavour bases
 
@@ -68,8 +68,8 @@ spring, winter. Source: [Fruit and vegetables calendar of the European Commissio
 
 ## Cuisines that use it most
 
-- [dutch](../cuisines/dutch.md): in 5 of 50 recipes
-- [french](../cuisines/french.md): in 4 of 94 recipes
+- [dutch](../cuisines/dutch.md): in 6 of 53 recipes
+- [french](../cuisines/french.md): in 4 of 108 recipes
 
 ## Nutrition per 100 g
 
@@ -119,7 +119,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_12128](http://aims.fao.org/aos/agrovoc/c_12128) · [Britannica plant/leek](https://www.britannica.com/plant/leek) · [GBIF 2856465](https://www.gbif.org/species/2856465)
 
-## Recipes (67)
+## Recipes (74)
 
 - [Leek, Parsley, and Cheddar Mash](../../catalogue/recipes/l/leek-parsley-and-cheddar-mash.md)
 - [Pot-au-feu](../../catalogue/recipes/nl/pot-au-feu.md)

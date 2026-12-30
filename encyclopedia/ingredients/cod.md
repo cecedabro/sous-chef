@@ -87,9 +87,11 @@ That table has no number for these, so they come from another one: Selenium: Cod
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (6)
+## Recipes (8)
 
 - [Kabeljauw met paprika](../../catalogue/recipes/nl/kabeljauw-met-paprika.md)
+- [Newfoundland Cod Chowder](../../catalogue/public-domain/newfoundland-cod-chowder.md)
+- [Portuguese Creamy Cod](../../catalogue/public-domain/portuguese-creamy-cod.md)
 - [Coconut Crusted Baked Cod](../../catalogue/recipes/c/coconut-crusted-baked-cod.md)
 - [Fish and Chips](../../catalogue/recipes/f/fish-and-chips.md)
 - [Daniel Webster's Chowder](../../catalogue/recipes/d/daniel-webster-s-chowder.md)

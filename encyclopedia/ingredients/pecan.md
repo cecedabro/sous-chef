@@ -21,25 +21,25 @@ decilitre: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[bourbon](../ingredients/bourbon.md)**: 4 of our 27 recipes with pecan have it, 104.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[corn syrup](../ingredients/corn-syrup.md)**: 5 of our 27 recipes with pecan have it, 39.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[sweet potato](../ingredients/sweet-potato.md)**: 4 of our 27 recipes with pecan have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 11 of our 27 recipes with pecan have it, 7.9 times as often as by chance
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 27 recipes with pecan have it, 23.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 11 of our 27 recipes with pecan have it, 6.4 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 27 recipes with pecan have it, 19.2 times as often as by chance
-- **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 27 recipes with pecan have it, 12.1 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 14 of our 27 recipes with pecan have it, 2.7 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 5 of our 27 recipes with pecan have it, 5.2 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 6 of our 27 recipes with pecan have it, 4.2 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 12 of our 27 recipes with pecan have it, 2.3 times as often as by chance
+- **[bourbon](../ingredients/bourbon.md)**: 4 of our 29 recipes with pecan have it, 106.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[corn syrup](../ingredients/corn-syrup.md)**: 5 of our 29 recipes with pecan have it, 39.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[sweet potato](../ingredients/sweet-potato.md)**: 4 of our 29 recipes with pecan have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 11 of our 29 recipes with pecan have it, 7.7 times as often as by chance
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 29 recipes with pecan have it, 23.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 11 of our 29 recipes with pecan have it, 6.2 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 29 recipes with pecan have it, 19.5 times as often as by chance
+- **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 29 recipes with pecan have it, 12.1 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 15 of our 29 recipes with pecan have it, 2.6 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 13 of our 29 recipes with pecan have it, 2.3 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 5 of our 29 recipes with pecan have it, 5.2 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 6 of our 29 recipes with pecan have it, 3.9 times as often as by chance
 - **[mace](../ingredients/mace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[caramel](../ingredients/caramel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[caramel sauce](../ingredients/caramel-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 14 of 473 recipes
+- [american](../cuisines/american.md): in 14 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -88,7 +88,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/pecan](https://www.britannica.com/plant/pecan) · [GBIF 3054289](https://www.gbif.org/species/3054289) · [NCBI taxonomy 32201](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=32201) · [Plants For A Future Carya illinoinensis](https://pfaf.org/user/Plant.aspx?LatinName=Carya%20illinoinensis) · [World Flora Online wfo-0000588763](https://www.worldfloraonline.org/taxon/wfo-0000588763)
 
-## Recipes (27)
+## Recipes (29)
 
 - [Dump Cake](../../catalogue/recipes/d/dump-cake.md)
 - [Glazed Sweet Potatoes](../../catalogue/recipes/g/glazed-sweet-potatoes.md)

@@ -72,8 +72,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/trout](https://www.britannica.com/animal/trout)
 
-## Recipes (1)
+## Recipes (2)
 
+- [Baked Trout](../../catalogue/public-domain/baked-trout.md)
 - [Campfire Trout](../../catalogue/recipes/c/campfire-trout.md)
 
 ---

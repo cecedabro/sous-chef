@@ -27,9 +27,9 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 13 recipes with hazelnut have it, 44.6 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 13 recipes with hazelnut have it, 10.0 times as often as by chance
-- **[egg white](../ingredients/egg-white.md)**: 3 of our 13 recipes with hazelnut have it, 12.9 times as often as by chance
+- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 14 recipes with hazelnut have it, 43.1 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 14 recipes with hazelnut have it, 9.7 times as often as by chance
+- **[egg white](../ingredients/egg-white.md)**: 3 of our 14 recipes with hazelnut have it, 13.0 times as often as by chance
 - **[chocolate hazelnut spread](../ingredients/chocolate-hazelnut-spread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[brazil nut](../ingredients/brazil-nut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -93,7 +93,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/European-filbert](https://www.britannica.com/plant/European-filbert) · [GBIF 2875979](https://www.gbif.org/species/2875979) · [NCBI taxonomy 13451](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=13451) · [Plants For A Future Corylus avellana](https://pfaf.org/user/Plant.aspx?LatinName=Corylus%20avellana) · [World Flora Online wfo-0000925259](https://www.worldfloraonline.org/taxon/wfo-0000925259)
 
-## Recipes (13)
+## Recipes (14)
 
 - [Passover Hazelnut Loaf Cake](../../catalogue/recipes/p/passover-hazelnut-loaf-cake.md)
 - [Hazelnut Meringue](../../catalogue/recipes/h/hazelnut-meringue.md)
@@ -101,8 +101,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Zimtsterne (German Cinnamon Star Cookies)](../../catalogue/recipes/z/zimtsterne-german-cinnamon-star-cookies.md)
 - [Passover Hazelnut Chocolate Loaf](../../catalogue/recipes/p/passover-hazelnut-chocolate-loaf.md)
 - [Soft Boiled Meringues](../../catalogue/recipes/s/soft-boiled-meringues.md)
+- [Country Crisp Cereals](../../catalogue/public-domain/country-crisp-cereals.md)
 - [Fryske dúmkes](../../catalogue/recipes/nl/fryske-dumkes.md)
-- [Puff Pastry with Nuts and Whipped Cream (Om Ali)](../../catalogue/recipes/p/puff-pastry-with-nuts-and-whipped-cream-om-ali.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

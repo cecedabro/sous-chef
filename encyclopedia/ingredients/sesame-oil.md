@@ -21,30 +21,30 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 17 of our 33 recipes with sesame oil have it, 16.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[spring onion](../ingredients/spring-onion.md)**: 14 of our 33 recipes with sesame oil have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[sesame seed](../ingredients/sesame-seed.md)**: 8 of our 33 recipes with sesame oil have it, 25.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[ginger](../ingredients/ginger.md)**: 13 of our 33 recipes with sesame oil have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 6 of our 33 recipes with sesame oil have it, 28.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 5 of our 33 recipes with sesame oil have it, 37.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[bean sprout](../ingredients/bean-sprout.md)**: 4 of our 33 recipes with sesame oil have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[cornstarch](../ingredients/cornstarch.md)**: 7 of our 33 recipes with sesame oil have it, 8.8 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 5 of our 33 recipes with sesame oil have it, 12.6 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 8 of our 33 recipes with sesame oil have it, 5.6 times as often as by chance
-- **[sherry](../ingredients/sherry.md)**: 3 of our 33 recipes with sesame oil have it, 19.3 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 33 recipes with sesame oil have it, 7.1 times as often as by chance
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
+- **[soy sauce](../ingredients/soy-sauce.md)**: 21 of our 41 recipes with sesame oil have it, 15.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[ginger](../ingredients/ginger.md)**: 19 of our 41 recipes with sesame oil have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[spring onion](../ingredients/spring-onion.md)**: 16 of our 41 recipes with sesame oil have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[sesame seed](../ingredients/sesame-seed.md)**: 8 of our 41 recipes with sesame oil have it, 21.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 7 of our 41 recipes with sesame oil have it, 28.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 6 of our 41 recipes with sesame oil have it, 35.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 5 of our 41 recipes with sesame oil have it, 31.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 41 recipes with sesame oil have it, 17.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[bok choy](../ingredients/bok-choy.md)**: 3 of our 41 recipes with sesame oil have it, 48.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 3 of our 41 recipes with sesame oil have it, 30.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[cornstarch](../ingredients/cornstarch.md)**: 10 of our 41 recipes with sesame oil have it, 10.2 times as often as by chance
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 41 recipes with sesame oil have it, 26.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[gochujang](../ingredients/gochujang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
-- **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[chili oil](../ingredients/chili-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
+- **[wood ear](../ingredients/wood-ear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[soba](../ingredients/soba.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[glass noodle](../ingredients/glass-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[peanut oil](../ingredients/peanut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -52,9 +52,9 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 8 of 35 recipes
-- [japanese](../cuisines/japanese.md): in 4 of 40 recipes
-- [indian](../cuisines/indian.md): in 3 of 186 recipes
+- [chinese](../cuisines/chinese.md): in 10 of 41 recipes
+- [japanese](../cuisines/japanese.md): in 6 of 46 recipes
+- [indian](../cuisines/indian.md): in 3 of 198 recipes
 
 ## Nutrition per 100 g
 
@@ -102,8 +102,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_25504](http://aims.fao.org/aos/agrovoc/c_25504)
 
-## Recipes (33)
+## Recipes (41)
 
+- [Spicy Mayo](../../catalogue/public-domain/spicy-mayo.md)
 - [Tekka (Japanese Root Vegetables in Miso)](../../catalogue/recipes/t/tekka-japanese-root-vegetables-in-miso.md)
 - [Baozi (Steamed Yeasted Dumplings)](../../catalogue/recipes/b/baozi-steamed-yeasted-dumplings.md)
 - [Pan-Fried Shanghai Noodles](../../catalogue/recipes/p/pan-fried-shanghai-noodles.md)
@@ -111,7 +112,6 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Soy Mustard Lamb Chops](../../catalogue/recipes/s/soy-mustard-lamb-chops.md)
 - [Sesame Ginger Marinade](../../catalogue/recipes/s/sesame-ginger-marinade.md)
 - [Garlic Pork Chops with Black Mushrooms](../../catalogue/recipes/g/garlic-pork-chops-with-black-mushrooms.md)
-- [Kiwi and Asian Pear in Lemon Dressing](../../catalogue/recipes/k/kiwi-and-asian-pear-in-lemon-dressing.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -32,10 +32,11 @@ piece: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 5 of our 26 recipes with puff pastry have it, 8.6 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 12 of our 26 recipes with puff pastry have it, 2.4 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 5 of our 26 recipes with puff pastry have it, 4.7 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 26 recipes with puff pastry have it, 5.3 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 5 of our 28 recipes with puff pastry have it, 8.1 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 5 of our 28 recipes with puff pastry have it, 6.3 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 13 of our 28 recipes with puff pastry have it, 2.3 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 3 of our 28 recipes with puff pastry have it, 10.3 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 5 of our 28 recipes with puff pastry have it, 4.3 times as often as by chance
 - **[liver pâté](../ingredients/liver-pate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[brie](../ingredients/brie.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[beef tallow](../ingredients/beef-tallow.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -43,7 +44,8 @@ piece: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 3 of 94 recipes
+- [british](../cuisines/british.md): in 3 of 87 recipes
+- [french](../cuisines/french.md): in 3 of 108 recipes
 
 ## Nutrition per 100 g
 
@@ -83,16 +85,16 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/puff-pastry](https://www.britannica.com/topic/puff-pastry)
 
-## Recipes (26)
+## Recipes (28)
 
 - [Frikandelbroodjes](../../catalogue/recipes/nl/frikandelbroodjes.md)
+- [Sausage Rolls](../../catalogue/public-domain/sausage-rolls.md)
 - [Appelflap](../../catalogue/recipes/nl/appelflap.md)
 - [Tarte tatin](../../catalogue/recipes/nl/tarte-tatin.md)
 - [Baked Brie in Puff Pastry](../../catalogue/recipes/b/baked-brie-in-puff-pastry.md)
 - [Appelbol](../../catalogue/recipes/nl/appelbol.md)
 - [Gehakttaart](../../catalogue/recipes/nl/gehakttaart.md)
 - [Zoete pompoentaart](../../catalogue/recipes/nl/zoete-pompoentaart.md)
-- [Pineapple Tarts](../../catalogue/recipes/p/pineapple-tarts.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

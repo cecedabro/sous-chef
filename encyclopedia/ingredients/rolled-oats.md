@@ -21,18 +21,18 @@ tablespoon: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[brown sugar](../ingredients/brown-sugar.md)**: 22 of our 55 recipes with rolled oats have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[baking soda](../ingredients/baking-soda.md)**: 14 of our 55 recipes with rolled oats have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[margarine](../ingredients/margarine.md)**: 11 of our 55 recipes with rolled oats have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 6 of our 55 recipes with rolled oats have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[golden syrup](../ingredients/golden-syrup.md)**: 3 of our 55 recipes with rolled oats have it, 21.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 4 of our 55 recipes with rolled oats have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 12 of our 55 recipes with rolled oats have it, 3.4 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 5 of our 55 recipes with rolled oats have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[flour](../ingredients/flour.md)**: 20 of our 55 recipes with rolled oats have it, 1.9 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 5 of our 55 recipes with rolled oats have it, 4.9 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 11 of our 55 recipes with rolled oats have it, 2.4 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 4 of our 55 recipes with rolled oats have it, 5.5 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 22 of our 64 recipes with rolled oats have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[baking soda](../ingredients/baking-soda.md)**: 15 of our 64 recipes with rolled oats have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[margarine](../ingredients/margarine.md)**: 11 of our 64 recipes with rolled oats have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 6 of our 64 recipes with rolled oats have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[golden syrup](../ingredients/golden-syrup.md)**: 3 of our 64 recipes with rolled oats have it, 19.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 4 of our 64 recipes with rolled oats have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[banana](../ingredients/banana.md)**: 8 of our 64 recipes with rolled oats have it, 7.5 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 14 of our 64 recipes with rolled oats have it, 3.6 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 6 of our 64 recipes with rolled oats have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[coconut](../ingredients/coconut.md)**: 3 of our 64 recipes with rolled oats have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[cinnamon](../ingredients/cinnamon.md)**: 13 of our 64 recipes with rolled oats have it, 2.5 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 13 of our 64 recipes with rolled oats have it, 1.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[sunflower seed](../ingredients/sunflower-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
@@ -48,7 +48,7 @@ tablespoon: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Cuisines that use it most
 
-- [british](../cuisines/british.md): in 4 of 82 recipes
+- [british](../cuisines/british.md): in 5 of 87 recipes
 
 ## Nutrition per 100 g
 
@@ -96,16 +96,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/oats](https://www.britannica.com/topic/oats)
 
-## Recipes (55)
+## Recipes (64)
 
 - [Oat Fufu](../../catalogue/recipes/o/oat-fufu.md)
 - [Oat Milk (Homemade)](../../catalogue/recipes/o/oat-milk-homemade.md)
+- [Banana and oatmeal cookies](../../catalogue/public-domain/banana-oatmeal-cookies.md)
+- [Two Ingredient Pancakes](../../catalogue/public-domain/two-ingredient-pancakes.md)
 - [Quaker Oat Swallow](../../catalogue/recipes/q/quaker-oat-swallow.md)
 - [Basic Flapjacks](../../catalogue/recipes/b/basic-flapjacks.md)
 - [Flapjacks](../../catalogue/recipes/f/flapjacks.md)
 - [Microwave Oat Porridge](../../catalogue/recipes/m/microwave-oat-porridge.md)
-- [Beanburger](../../catalogue/recipes/b/beanburger.md)
-- [Flapjacks (Lower-sugar)](../../catalogue/recipes/f/flapjacks-lower-sugar.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

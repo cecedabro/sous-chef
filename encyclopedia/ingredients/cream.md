@@ -21,30 +21,29 @@ decilitre: about 101 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Goes with
 
-- **[egg yolk](../ingredients/egg-yolk.md)**: 12 of our 85 recipes with cream have it, 4.9 times as often as by chance
-- **[gelatin](../ingredients/gelatin.md)**: 5 of our 85 recipes with cream have it, 13.9 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 8 of our 85 recipes with cream have it, 4.1 times as often as by chance
-- **[oyster](../ingredients/oyster.md)**: 3 of our 85 recipes with cream have it, 12.5 times as often as by chance
-- **[croutons](../ingredients/croutons.md)**: 3 of our 85 recipes with cream have it, 11.5 times as often as by chance
-- **[strawberry](../ingredients/strawberry.md)**: 4 of our 85 recipes with cream have it, 5.9 times as often as by chance
-- **[chocolate](../ingredients/chocolate.md)**: 4 of our 85 recipes with cream have it, 5.7 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 8 of our 85 recipes with cream have it, 3.1 times as often as by chance
-- **[white wine](../ingredients/white-wine.md)**: 6 of our 85 recipes with cream have it, 3.8 times as often as by chance
-- **[date](../ingredients/date.md)**: 3 of our 85 recipes with cream have it, 7.5 times as often as by chance
-- **[lemon](../ingredients/lemon.md)**: 9 of our 85 recipes with cream have it, 2.7 times as often as by chance
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 5 of our 85 recipes with cream have it, 4.0 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 12 of our 95 recipes with cream have it, 4.5 times as often as by chance
+- **[gelatin](../ingredients/gelatin.md)**: 5 of our 95 recipes with cream have it, 13.5 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 9 of our 95 recipes with cream have it, 4.1 times as often as by chance
+- **[oyster](../ingredients/oyster.md)**: 3 of our 95 recipes with cream have it, 12.2 times as often as by chance
+- **[croutons](../ingredients/croutons.md)**: 3 of our 95 recipes with cream have it, 10.4 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 5 of our 95 recipes with cream have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[strawberry](../ingredients/strawberry.md)**: 4 of our 95 recipes with cream have it, 5.6 times as often as by chance
+- **[chocolate](../ingredients/chocolate.md)**: 4 of our 95 recipes with cream have it, 5.3 times as often as by chance
+- **[date](../ingredients/date.md)**: 3 of our 95 recipes with cream have it, 7.3 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 8 of our 95 recipes with cream have it, 2.8 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 7 of our 95 recipes with cream have it, 3.1 times as often as by chance
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
+- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[garlic paste](../ingredients/garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
+- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 4 of our own recipes
 - **[custard powder](../ingredients/custard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[turmeric](../ingredients/turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
-- **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 3 of our own recipes
+- **[turmeric](../ingredients/turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 3 of our own recipes
+- **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 4 of our own recipes
 - **[cashew](../ingredients/cashew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
-- **[tomato purée](../ingredients/tomato-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Choosing and keeping
 
@@ -54,7 +53,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cream), CC 
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 5 of 94 recipes
+- [french](../cuisines/french.md): in 6 of 108 recipes
 
 ## Nutrition per 100 g
 
@@ -96,16 +95,16 @@ That table has no number for these, so they come from another one: Folate (vitam
 
 [Britannica topic/cream-dairy-product](https://www.britannica.com/topic/cream-dairy-product)
 
-## Recipes (85)
+## Recipes (95)
 
 - [Chocolate Icing](../../catalogue/recipes/c/chocolate-icing.md)
 - [White Russian](../../catalogue/recipes/nl/white-russian.md)
+- [Pepper Sauce](../../catalogue/public-domain/pepper-sauce.md)
 - [Chocolate Sandesh](../../catalogue/recipes/c/chocolate-sandesh.md)
 - [Pasta met kip](../../catalogue/recipes/nl/pasta-met-kip.md)
+- [Cinque Pi](../../catalogue/public-domain/cinque-pi.md)
 - [Strawberry Cream Pie](../../catalogue/recipes/s/strawberry-cream-pie.md)
 - [Brown Sugar Icing](../../catalogue/recipes/b/brown-sugar-icing.md)
-- [Jigarthanda Milk](../../catalogue/recipes/j/jigarthanda-milk.md)
-- [Chocoladefondue](../../catalogue/recipes/nl/chocoladefondue.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

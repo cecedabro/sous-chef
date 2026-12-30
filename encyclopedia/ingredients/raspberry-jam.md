@@ -17,8 +17,8 @@ tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 8 recipes with raspberry jam have it, 72.4 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 5 of our 8 recipes with raspberry jam have it, 3.2 times as often as by chance
+- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 9 recipes with raspberry jam have it, 67.1 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 6 of our 9 recipes with raspberry jam have it, 3.4 times as often as by chance
 - **[raspberry vinegar](../ingredients/raspberry-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[almond paste](../ingredients/almond-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[lemon curd](../ingredients/lemon-curd.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -65,16 +65,16 @@ That table has no number for these, so they come from another one: Selenium: Ras
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (8)
+## Recipes (9)
 
 - [Eton Mess Easter Sharing Eggs](../../catalogue/recipes/e/eton-mess-easter-sharing-eggs.md)
 - [Jam Roly-Poly](../../catalogue/recipes/j/jam-roly-poly.md)
+- [Oatmeal Pancakes](../../catalogue/public-domain/oatmeal-pancakes.md)
 - [Raspberry Scones](../../catalogue/recipes/r/raspberry-scones.md)
 - [Bløtkake (Norwegian Berries and Cream Cake)](../../catalogue/recipes/b/bltkake-norwegian-berries-and-cream-cake.md)
 - [Queen of Puddings](../../catalogue/recipes/q/queen-of-puddings.md)
 - [Raspberry Filled Pastry Strips (Alexandertorte)](../../catalogue/recipes/r/raspberry-filled-pastry-strips-alexandertorte.md)
 - [Rugelach](../../catalogue/recipes/r/rugelach.md)
-- [Crêpes I](../../catalogue/recipes/c/crepes-i.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

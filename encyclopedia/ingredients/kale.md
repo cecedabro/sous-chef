@@ -25,10 +25,12 @@ decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 12 recipes with kale have it, 14.0 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 12 recipes with kale have it, 3.4 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 13 recipes with kale have it, 12.1 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 13 recipes with kale have it, 3.5 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 3 of our 13 recipes with kale have it, 8.0 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 3 of our 13 recipes with kale have it, 6.7 times as often as by chance
 - **[chickpea](../ingredients/chickpea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[kielbasa](../ingredients/kielbasa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Choosing and keeping
@@ -89,7 +91,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/kale](https://www.britannica.com/plant/kale)
 
-## Recipes (12)
+## Recipes (13)
 
 - [Stamppot boerenkool](../../catalogue/recipes/nl/stamppot-boerenkool.md)
 - [Kale and Garlic Pasta](../../catalogue/recipes/k/kale-and-garlic-pasta.md)
@@ -98,7 +100,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Sese Plaintains (Cameroonian Plantain Stew)](../../catalogue/recipes/s/sese-plaintains-cameroonian-plantain-stew.md)
 - [Zuppa Toscana](../../catalogue/recipes/z/zuppa-toscana.md)
 - [Brown Rice with Other Starches and Vegetables (Pandora's Feast)](../../catalogue/recipes/b/brown-rice-with-other-starches-and-vegetables-pandora-s-feast.md)
-- [Warm Black Bean Salad with Kale and Tomatoes](../../catalogue/recipes/w/warm-black-bean-salad-with-kale-and-tomatoes.md)
+- [Fennel White Bean and Kale Soup](../../catalogue/public-domain/fennel-beans-and-kale-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

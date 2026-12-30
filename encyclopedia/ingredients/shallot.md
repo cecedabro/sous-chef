@@ -17,18 +17,18 @@ piece large: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 202
 
 ## Goes with
 
-- **[galangal](../ingredients/galangal.md)**: 6 of our 81 recipes with shallot have it, 45.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[white wine](../ingredients/white-wine.md)**: 14 of our 81 recipes with shallot have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[lemongrass](../ingredients/lemongrass.md)**: 7 of our 81 recipes with shallot have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[candlenut](../ingredients/candlenut.md)**: 4 of our 81 recipes with shallot have it, 52.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[tarragon](../ingredients/tarragon.md)**: 6 of our 81 recipes with shallot have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[shrimp paste](../ingredients/shrimp-paste.md)**: 4 of our 81 recipes with shallot have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 81 recipes with shallot have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[mushroom](../ingredients/mushroom.md)**: 7 of our 81 recipes with shallot have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 7 of our 81 recipes with shallot have it, 7.2 times as often as by chance
-- **[bouquet garni](../ingredients/bouquet-garni.md)**: 3 of our 81 recipes with shallot have it, 22.5 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 17 of our 81 recipes with shallot have it, 2.5 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 10 of our 81 recipes with shallot have it, 3.6 times as often as by chance
+- **[white wine](../ingredients/white-wine.md)**: 18 of our 87 recipes with shallot have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[galangal](../ingredients/galangal.md)**: 6 of our 87 recipes with shallot have it, 39.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[lemongrass](../ingredients/lemongrass.md)**: 7 of our 87 recipes with shallot have it, 21.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[candlenut](../ingredients/candlenut.md)**: 4 of our 87 recipes with shallot have it, 42.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[tarragon](../ingredients/tarragon.md)**: 6 of our 87 recipes with shallot have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[shrimp paste](../ingredients/shrimp-paste.md)**: 4 of our 87 recipes with shallot have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 87 recipes with shallot have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[parsley](../ingredients/parsley.md)**: 20 of our 87 recipes with shallot have it, 2.8 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 12 of our 87 recipes with shallot have it, 4.0 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 7 of our 87 recipes with shallot have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 7 of our 87 recipes with shallot have it, 6.8 times as often as by chance
+- **[bouquet garni](../ingredients/bouquet-garni.md)**: 3 of our 87 recipes with shallot have it, 22.8 times as often as by chance
 - **[champagne vinegar](../ingredients/champagne-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[demi-glace](../ingredients/demi-glace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -38,11 +38,11 @@ piece large: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 202
 ## In threes
 
 - [ginger](../ingredients/ginger.md) + [shallot](../ingredients/shallot.md) + [turmeric](../ingredients/turmeric.md): 6 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [parsley](../ingredients/parsley.md) + [shallot](../ingredients/shallot.md): 5 recipes
 - [galangal](../ingredients/galangal.md) + [shallot](../ingredients/shallot.md) + [turmeric](../ingredients/turmeric.md): 5 recipes
 - [ginger](../ingredients/ginger.md) + [lemongrass](../ingredients/lemongrass.md) + [shallot](../ingredients/shallot.md): 5 recipes
 - [lemongrass](../ingredients/lemongrass.md) + [shallot](../ingredients/shallot.md) + [turmeric](../ingredients/turmeric.md): 5 recipes
 - [parsley](../ingredients/parsley.md) + [shallot](../ingredients/shallot.md) + [thyme](../ingredients/thyme.md): 5 recipes
-- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [shallot](../ingredients/shallot.md): 4 recipes
 
 ## In spice mixes and flavour bases
 
@@ -50,10 +50,10 @@ piece large: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 202
 
 ## Cuisines that use it most
 
-- [indonesian](../cuisines/indonesian.md): in 10 of 36 recipes
-- [french](../cuisines/french.md): in 14 of 94 recipes
-- [thai](../cuisines/thai.md): in 5 of 40 recipes
-- [italian](../cuisines/italian.md): in 6 of 164 recipes
+- [indonesian](../cuisines/indonesian.md): in 10 of 37 recipes
+- [french](../cuisines/french.md): in 17 of 108 recipes
+- [thai](../cuisines/thai.md): in 5 of 44 recipes
+- [italian](../cuisines/italian.md): in 7 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -101,16 +101,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_8728](http://aims.fao.org/aos/agrovoc/c_8728) · [Britannica plant/shallot-plant](https://www.britannica.com/plant/shallot-plant) · [GBIF 2856558](https://www.gbif.org/species/2856558) · [NCBI taxonomy 1476995](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1476995) · [Plants For A Future Allium cepa aggregatum](https://pfaf.org/user/Plant.aspx?LatinName=Allium%20cepa%20aggregatum) · [World Flora Online wfo-0000755698](https://www.worldfloraonline.org/taxon/wfo-0000755698)
 
-## Recipes (81)
+## Recipes (87)
 
 - [Asparagus Soup](../../catalogue/recipes/a/asparagus-soup.md)
 - [Hartshorne Catsup for Sea-stores](../../catalogue/recipes/h/hartshorne-catsup-for-sea-stores.md)
 - [Mock Béarnaise Sauce](../../catalogue/recipes/m/mock-bearnaise-sauce.md)
+- [French mustard sauce porkchops (Côtes de porc charcutières)](../../catalogue/public-domain/french-mustard-sauce-porkchops.md)
 - [Seared Duck Breast with Pinot Noir Reduction](../../catalogue/recipes/s/seared-duck-breast-with-pinot-noir-reduction.md)
 - [Wilted Greens](../../catalogue/recipes/w/wilted-greens.md)
 - [Beurre à la Bourguignonne (Garlic Scallion Butter)](../../catalogue/recipes/b/beurre-a-la-bourguignonne-garlic-scallion-butter.md)
 - [Garlic Butter Sauce](../../catalogue/recipes/g/garlic-butter-sauce.md)
-- [Kousenband voor Surinaamse roti](../../catalogue/recipes/nl/kousenband-voor-surinaamse-roti.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -25,10 +25,10 @@ decilitre: about 113 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Goes with
 
-- **[chili powder](../ingredients/chili-powder.md)**: 4 of our 16 recipes with barbecue sauce have it, 22.1 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 3 of our 16 recipes with barbecue sauce have it, 20.4 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 4 of our 16 recipes with barbecue sauce have it, 22.2 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 3 of our 16 recipes with barbecue sauce have it, 21.7 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 4 of our 16 recipes with barbecue sauce have it, 9.5 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 3 of our 16 recipes with barbecue sauce have it, 11.9 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 3 of our 16 recipes with barbecue sauce have it, 12.2 times as often as by chance
 - **[pork ribs](../ingredients/pork-ribs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[barbecue rub](../ingredients/barbecue-rub.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[baked beans](../ingredients/baked-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -42,7 +42,7 @@ decilitre: about 113 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 8 of 473 recipes
+- [american](../cuisines/american.md): in 8 of 492 recipes
 
 ## Nutrition per 100 g
 

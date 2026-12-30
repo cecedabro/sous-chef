@@ -16,7 +16,7 @@ piece: about 57 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 
 ## Goes with
 
-- **[canadian bacon](../ingredients/canadian-bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
+- **[canadian bacon](../ingredients/canadian-bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[hollandaise](../ingredients/hollandaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
@@ -61,11 +61,12 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (3)
+## Recipes (4)
 
 - [Fried Bacon and Egg Sandwich (Homemade Egg McMuffin)](../../catalogue/recipes/f/fried-bacon-and-egg-sandwich-homemade-egg-mcmuffin.md)
 - [Mini English Muffin Pizzas](../../catalogue/recipes/m/mini-english-muffin-pizzas.md)
 - [Mini Three-Cheese English Muffin Pizzas](../../catalogue/recipes/m/mini-three-cheese-english-muffin-pizzas.md)
+- [Eggs Benedict](../../catalogue/public-domain/eggs-benedict.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

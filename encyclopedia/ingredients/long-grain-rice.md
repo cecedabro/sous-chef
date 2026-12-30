@@ -17,16 +17,15 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[chicken stock](../ingredients/chicken-stock.md)**: 6 of our 21 recipes with long grain rice have it, 8.5 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 8 of our 21 recipes with long grain rice have it, 4.6 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 21 recipes with long grain rice have it, 8.8 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 21 recipes with long grain rice have it, 8.9 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 5 of our 21 recipes with long grain rice have it, 6.1 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 21 recipes with long grain rice have it, 10.1 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 4 of our 21 recipes with long grain rice have it, 5.7 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 4 of our 21 recipes with long grain rice have it, 5.5 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 21 recipes with long grain rice have it, 5.2 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 9 of our 21 recipes with long grain rice have it, 2.4 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 6 of our 23 recipes with long grain rice have it, 7.5 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 23 recipes with long grain rice have it, 8.4 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 8 of our 23 recipes with long grain rice have it, 4.2 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 5 of our 23 recipes with long grain rice have it, 6.4 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 5 of our 23 recipes with long grain rice have it, 6.3 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 23 recipes with long grain rice have it, 8.0 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 5 of our 23 recipes with long grain rice have it, 5.9 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 5 of our 23 recipes with long grain rice have it, 5.6 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 23 recipes with long grain rice have it, 9.3 times as often as by chance
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[grape leaf](../ingredients/grape-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -37,7 +36,7 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 3 of 186 recipes
+- [indian](../cuisines/indian.md): in 3 of 198 recipes
 
 ## Nutrition per 100 g
 
@@ -74,16 +73,16 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 That table has no number for these, so they come from another one: Iron: Rice, white, long grain, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Calcium: Rice, white, long grain, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Selenium: Rice, white, long grain, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)); Vitamin C: Rice, white, long grain, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
-## Recipes (21)
+## Recipes (23)
 
 - [Chicken Bog (Grand Strand)](../../catalogue/recipes/c/chicken-bog-grand-strand.md)
 - [Chicken Bog II](../../catalogue/recipes/c/chicken-bog-ii.md)
 - [Egyptian Rice with Vermicelli](../../catalogue/recipes/e/egyptian-rice-with-vermicelli.md)
 - [Kheer (Rice Pudding)](../../catalogue/recipes/k/kheer-rice-pudding.md)
+- [Loaded Mexican Rice](../../catalogue/public-domain/loaded-mexican-rice.md)
 - [Soso (Coconut Rice)](../../catalogue/recipes/s/soso-coconut-rice.md)
 - [Chicken Bog I](../../catalogue/recipes/c/chicken-bog-i.md)
 - [Hoppin John](../../catalogue/recipes/h/hoppin-john.md)
-- [Liberian Butter Rice](../../catalogue/recipes/l/liberian-butter-rice.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

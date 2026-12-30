@@ -22,12 +22,13 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[cider](../ingredients/cider.md)**: 3 of our 9 recipes with wine have it, 202.3 times as often as by chance
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 9 recipes with wine have it, 70.8 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 3 of our 9 recipes with wine have it, 64.4 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 9 recipes with wine have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 9 recipes with wine have it, 9.6 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 9 recipes with wine have it, 8.1 times as often as by chance
+- **[cider](../ingredients/cider.md)**: 3 of our 13 recipes with wine have it, 152.6 times as often as by chance
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 13 recipes with wine have it, 53.4 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 3 of our 13 recipes with wine have it, 46.4 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 13 recipes with wine have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[apple](../ingredients/apple.md)**: 3 of our 13 recipes with wine have it, 13.2 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 4 of our 13 recipes with wine have it, 7.4 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 13 recipes with wine have it, 6.7 times as often as by chance
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[sambal](../ingredients/sambal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -70,16 +71,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica topic/wine](https://www.britannica.com/topic/wine)
 
-## Recipes (9)
+## Recipes (13)
 
+- [Broiled Venison Steaks](../../catalogue/public-domain/broiled-venison-steaks.md)
 - [Egg Noodles I](../../catalogue/recipes/e/egg-noodles-i.md)
 - [Mince Pie with Meat I](../../catalogue/recipes/m/mince-pie-with-meat-i.md)
+- [Chilli con Carne](../../catalogue/public-domain/pork-based-chili-con-carne.md)
 - [Soy Sauce Chicken](../../catalogue/recipes/s/soy-sauce-chicken.md)
+- [Apple Chicken](../../catalogue/public-domain/apple-chicken.md)
+- [Plum Pudding](../../catalogue/public-domain/plum-pudding.md)
 - [Vegetarische lasagne](../../catalogue/recipes/nl/vegetarische-lasagne.md)
-- [Classic Mince Pies](../../catalogue/recipes/c/classic-mince-pies.md)
-- [Zürcher geschnetzeltes](../../catalogue/recipes/nl/zurcher-geschnetzeltes.md)
-- [Mince Pie Tartlets with Pork](../../catalogue/recipes/m/mince-pie-tartlets-with-pork.md)
-- [Tonkotsu Ramen](../../catalogue/recipes/t/tonkotsu-ramen.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

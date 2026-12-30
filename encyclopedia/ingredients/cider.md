@@ -18,11 +18,11 @@ Fermented alcoholic beverage from apple juice. [Wikipedia](https://en.wikipedia.
 
 ## Goes with
 
-- **[mace](../ingredients/mace.md)**: 3 of our 7 recipes with cider have it, 82.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[wine](../ingredients/wine.md)**: 3 of our 7 recipes with cider have it, 202.3 times as often as by chance
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 7 recipes with cider have it, 91.0 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 4 of our 7 recipes with cider have it, 30.7 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 7 recipes with cider have it, 10.5 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 3 of our 7 recipes with cider have it, 86.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[wine](../ingredients/wine.md)**: 3 of our 7 recipes with cider have it, 152.6 times as often as by chance
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 7 recipes with cider have it, 99.2 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 4 of our 7 recipes with cider have it, 32.6 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 7 recipes with cider have it, 10.3 times as often as by chance
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

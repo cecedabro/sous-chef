@@ -57,10 +57,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica science/mineral-water](https://www.britannica.com/science/mineral-water)
 
-## Recipes (5)
+## Recipes (6)
 
 - [Coffee Concentrate](../../catalogue/recipes/c/coffee-concentrate.md)
 - [Palatschinken (Czech/Austrian Crepes)](../../catalogue/recipes/p/palatschinken-czech-austrian-crepes.md)
+- [Russian Okroshka](../../catalogue/public-domain/okroshka.md)
 - [Gemarineerde olijven](../../catalogue/recipes/nl/gemarineerde-olijven.md)
 - [Savory Pumpkin Scones](../../catalogue/recipes/s/savory-pumpkin-scones.md)
 - [Proja (Serbian Cornbread)](../../catalogue/recipes/p/proja-serbian-cornbread.md)

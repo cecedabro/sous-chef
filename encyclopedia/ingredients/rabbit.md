@@ -18,11 +18,15 @@ Mammals of the family Leporidae. [Wikipedia](https://en.wikipedia.org/wiki/Rabbi
 
 ## Goes with
 
-- **[chicken](../ingredients/chicken.md)**: 3 of our 8 recipes with rabbit have it, 11.3 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 4 of our 11 recipes with rabbit have it, 10.7 times as often as by chance
 - **[bouquet garni](../ingredients/bouquet-garni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[rosemary](../ingredients/rosemary.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[mushroom](../ingredients/mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+
+## Cuisines that use it most
+
+- [spanish](../cuisines/spanish.md): in 3 of 43 recipes
 
 ## Nutrition per 100 g
 
@@ -71,16 +75,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/rabbit](https://www.britannica.com/animal/rabbit)
 
-## Recipes (8)
+## Recipes (11)
 
 - [Rabbit with Abbey Beer (Konijn met Paterbier)](../../catalogue/recipes/r/rabbit-with-abbey-beer-konijn-met-paterbier.md)
 - [Roasted Rabbit](../../catalogue/recipes/r/roasted-rabbit.md)
+- [Pulled Rabbit](../../catalogue/public-domain/pulled-rabbit.md)
 - [Paella](../../catalogue/recipes/nl/paella.md)
+- [Rabbits with Onions](../../catalogue/public-domain/rabbit-onions.md)
 - [Konijn met pruimen](../../catalogue/recipes/nl/konijn-met-pruimen.md)
 - [Valencian-Inspired Paella](../../catalogue/recipes/v/valencian-inspired-paella.md)
 - [Maltese Rabbit Stew (Stuffat tal-Fenek)](../../catalogue/recipes/m/maltese-rabbit-stew-stuffat-tal-fenek.md)
-- [Stifádo](../../catalogue/recipes/nl/stifado.md)
-- [Paella Valenciana](../../catalogue/recipes/p/paella-valenciana.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

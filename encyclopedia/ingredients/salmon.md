@@ -34,7 +34,7 @@ fillet: about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Goes with
 
 - **[lemon](../ingredients/lemon.md)**: 5 of our 29 recipes with salmon have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[olive oil](../ingredients/olive-oil.md)**: 12 of our 29 recipes with salmon have it, 2.8 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 12 of our 29 recipes with salmon have it, 2.7 times as often as by chance
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[shiso](../ingredients/shiso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -47,7 +47,7 @@ fillet: about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 7 of 473 recipes
+- [american](../cuisines/american.md): in 7 of 492 recipes
 
 ## Nutrition per 100 g
 

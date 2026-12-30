@@ -30,30 +30,30 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[bay leaf](../ingredients/bay-leaf.md)**: 17 of our 58 recipes with red wine have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[tomato paste](../ingredients/tomato-paste.md)**: 15 of our 58 recipes with red wine have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[thyme](../ingredients/thyme.md)**: 14 of our 58 recipes with red wine have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[olive oil](../ingredients/olive-oil.md)**: 33 of our 58 recipes with red wine have it, 3.8 times as often as by chance
-- **[beef stock](../ingredients/beef-stock.md)**: 8 of our 58 recipes with red wine have it, 10.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[rosemary](../ingredients/rosemary.md)**: 11 of our 58 recipes with red wine have it, 7.4 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 13 of our 58 recipes with red wine have it, 3.7 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 8 of our 58 recipes with red wine have it, 4.8 times as often as by chance
-- **[orange](../ingredients/orange.md)**: 5 of our 58 recipes with red wine have it, 8.5 times as often as by chance
-- **[bacon](../ingredients/bacon.md)**: 7 of our 58 recipes with red wine have it, 4.7 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 7 of our 58 recipes with red wine have it, 4.6 times as often as by chance
-- **[sirloin](../ingredients/sirloin.md)**: 3 of our 58 recipes with red wine have it, 12.9 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 16 of our 62 recipes with red wine have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 17 of our 62 recipes with red wine have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[thyme](../ingredients/thyme.md)**: 14 of our 62 recipes with red wine have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[olive oil](../ingredients/olive-oil.md)**: 34 of our 62 recipes with red wine have it, 3.6 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 8 of our 62 recipes with red wine have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[rosemary](../ingredients/rosemary.md)**: 12 of our 62 recipes with red wine have it, 7.5 times as often as by chance
+- **[stewing beef](../ingredients/stewing-beef.md)**: 3 of our 62 recipes with red wine have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[orange](../ingredients/orange.md)**: 6 of our 62 recipes with red wine have it, 9.3 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 9 of our 62 recipes with red wine have it, 4.7 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 13 of our 62 recipes with red wine have it, 3.3 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 8 of our 62 recipes with red wine have it, 4.6 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 7 of our 62 recipes with red wine have it, 4.3 times as often as by chance
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[demi-glace](../ingredients/demi-glace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[lamb shank](../ingredients/lamb-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[beef short ribs](../ingredients/beef-short-ribs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[beef cheek](../ingredients/beef-cheek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[dried porcini](../ingredients/dried-porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[caciocavallo](../ingredients/caciocavallo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[duck](../ingredients/duck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[beef tenderloin](../ingredients/beef-tenderloin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[oxtail](../ingredients/oxtail.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -61,9 +61,9 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Cuisines that use it most
 
-- [spanish](../cuisines/spanish.md): in 3 of 34 recipes
-- [french](../cuisines/french.md): in 6 of 94 recipes
-- [italian](../cuisines/italian.md): in 6 of 164 recipes
+- [spanish](../cuisines/spanish.md): in 3 of 43 recipes
+- [french](../cuisines/french.md): in 7 of 108 recipes
+- [italian](../cuisines/italian.md): in 8 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -109,7 +109,7 @@ That table has no number for these, so they come from another one: Folate (vitam
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (58)
+## Recipes (62)
 
 - [Stoofperen](../../catalogue/recipes/nl/stoofperen.md)
 - [Sangria](../../catalogue/recipes/nl/sangria.md)

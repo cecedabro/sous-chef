@@ -21,35 +21,37 @@ decilitre: about 102 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Goes with
 
-- **[pandan leaf](../ingredients/pandan-leaf.md)**: 7 of our 60 recipes with coconut milk have it, 49.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[lemongrass](../ingredients/lemongrass.md)**: 6 of our 60 recipes with coconut milk have it, 25.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 5 of our 60 recipes with coconut milk have it, 35.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[palm sugar](../ingredients/palm-sugar.md)**: 5 of our 60 recipes with coconut milk have it, 25.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[fish sauce](../ingredients/fish-sauce.md)**: 6 of our 60 recipes with coconut milk have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[cassava](../ingredients/cassava.md)**: 3 of our 60 recipes with coconut milk have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[ginger](../ingredients/ginger.md)**: 9 of our 60 recipes with coconut milk have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[rice flour](../ingredients/rice-flour.md)**: 5 of our 60 recipes with coconut milk have it, 14.8 times as often as by chance
-- **[glutinous rice flour](../ingredients/glutinous-rice-flour.md)**: 3 of our 60 recipes with coconut milk have it, 23.6 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 11 of our 60 recipes with coconut milk have it, 3.2 times as often as by chance
-- **[food coloring](../ingredients/food-coloring.md)**: 3 of our 60 recipes with coconut milk have it, 11.8 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 4 of our 60 recipes with coconut milk have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[red curry paste](../ingredients/red-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
+- **[pandan leaf](../ingredients/pandan-leaf.md)**: 7 of our 67 recipes with coconut milk have it, 44.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[lemongrass](../ingredients/lemongrass.md)**: 6 of our 67 recipes with coconut milk have it, 24.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 5 of our 67 recipes with coconut milk have it, 34.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[palm sugar](../ingredients/palm-sugar.md)**: 5 of our 67 recipes with coconut milk have it, 24.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 6 of our 67 recipes with coconut milk have it, 11.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[cassava](../ingredients/cassava.md)**: 3 of our 67 recipes with coconut milk have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[ginger](../ingredients/ginger.md)**: 10 of our 67 recipes with coconut milk have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[rice flour](../ingredients/rice-flour.md)**: 5 of our 67 recipes with coconut milk have it, 13.8 times as often as by chance
+- **[glutinous rice flour](../ingredients/glutinous-rice-flour.md)**: 3 of our 67 recipes with coconut milk have it, 23.0 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 5 of our 67 recipes with coconut milk have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cilantro](../ingredients/cilantro.md)**: 12 of our 67 recipes with coconut milk have it, 3.2 times as often as by chance
+- **[peanut](../ingredients/peanut.md)**: 3 of our 67 recipes with coconut milk have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[red curry paste](../ingredients/red-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
 - **[green curry paste](../ingredients/green-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[yellow curry paste](../ingredients/yellow-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[basmati rice](../ingredients/basmati-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[peanut sauce](../ingredients/peanut-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
-- **[curry paste](../ingredients/curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[curry paste](../ingredients/curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[candlenut](../ingredients/candlenut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[jasmine rice](../ingredients/jasmine-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[jasmine rice](../ingredients/jasmine-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[fresh turmeric](../ingredients/fresh-turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 
 ## Cuisines that use it most
 
-- [thai](../cuisines/thai.md): in 13 of 40 recipes
-- [indonesian](../cuisines/indonesian.md): in 6 of 36 recipes
+- [thai](../cuisines/thai.md): in 17 of 44 recipes
+- [indonesian](../cuisines/indonesian.md): in 6 of 37 recipes
+- [filipino](../cuisines/filipino.md): in 3 of 25 recipes
+- [indian](../cuisines/indian.md): in 5 of 198 recipes
 
 ## Nutrition per 100 g
 
@@ -96,16 +98,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/coconut-milk](https://www.britannica.com/topic/coconut-milk) · [FoodOn 03303084](http://purl.obolibrary.org/obo/FOODON_03303084)
 
-## Recipes (60)
+## Recipes (67)
 
 - [Coconut Pudding II](../../catalogue/recipes/c/coconut-pudding-ii.md)
 - [Coconut Rice (Indonesian)](../../catalogue/recipes/c/coconut-rice-indonesian.md)
+- [Ginataang Kalabasa](../../catalogue/public-domain/ginataang-kalabasa.md)
 - [Avocado Coconut Smoothie](../../catalogue/recipes/a/avocado-coconut-smoothie.md)
 - [Bua Loi (Rice Balls in Sweet Coconut Milk)](../../catalogue/recipes/b/bua-loi-rice-balls-in-sweet-coconut-milk.md)
 - [Coconut Rice (Nasi Lemak)](../../catalogue/recipes/c/coconut-rice-nasi-lemak.md)
 - [Haupia (Hawaiian Coconut Pudding)](../../catalogue/recipes/h/haupia-hawaiian-coconut-pudding.md)
 - [Rice an' Peas](../../catalogue/recipes/r/rice-an-peas.md)
-- [Vanilla Coconut Caramel](../../catalogue/recipes/v/vanilla-coconut-caramel.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

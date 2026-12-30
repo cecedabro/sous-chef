@@ -18,9 +18,9 @@ Domesticated mammal raised for its meat and milk. Latin: *Capra aegagrus hircus*
 
 ## Goes with
 
-- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 7 recipes with goat have it, 33.7 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 4 of our 7 recipes with goat have it, 24.0 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 7 recipes with goat have it, 45.5 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 7 recipes with goat have it, 36.7 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 4 of our 7 recipes with goat have it, 25.4 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 7 recipes with goat have it, 49.6 times as often as by chance
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[curry powder](../ingredients/curry-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 

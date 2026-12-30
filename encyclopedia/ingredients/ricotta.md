@@ -21,15 +21,16 @@ decilitre: about 104.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[mozzarella](../ingredients/mozzarella.md)**: 11 of our 29 recipes with ricotta have it, 28.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.62)
-- **[parmesan](../ingredients/parmesan.md)**: 12 of our 29 recipes with ricotta have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[spinach](../ingredients/spinach.md)**: 6 of our 29 recipes with ricotta have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[egg](../ingredients/egg.md)**: 21 of our 29 recipes with ricotta have it, 3.7 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 10 of our 29 recipes with ricotta have it, 13.1 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 6 of our 29 recipes with ricotta have it, 9.3 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 6 of our 29 recipes with ricotta have it, 7.2 times as often as by chance
-- **[cream cheese](../ingredients/cream-cheese.md)**: 3 of our 29 recipes with ricotta have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[tomato paste](../ingredients/tomato-paste.md)**: 6 of our 29 recipes with ricotta have it, 5.6 times as often as by chance
+- **[mozzarella](../ingredients/mozzarella.md)**: 11 of our 32 recipes with ricotta have it, 25.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.62)
+- **[parmesan](../ingredients/parmesan.md)**: 13 of our 32 recipes with ricotta have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[spinach](../ingredients/spinach.md)**: 6 of our 32 recipes with ricotta have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[egg](../ingredients/egg.md)**: 23 of our 32 recipes with ricotta have it, 3.6 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 10 of our 32 recipes with ricotta have it, 11.1 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 7 of our 32 recipes with ricotta have it, 7.1 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 6 of our 32 recipes with ricotta have it, 8.5 times as often as by chance
+- **[cream cheese](../ingredients/cream-cheese.md)**: 3 of our 32 recipes with ricotta have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[tomato paste](../ingredients/tomato-paste.md)**: 6 of our 32 recipes with ricotta have it, 5.1 times as often as by chance
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 32 recipes with ricotta have it, 11.4 times as often as by chance
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 1 of our own recipes
 - **[cannelloni](../ingredients/cannelloni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[shell pasta](../ingredients/shell-pasta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
@@ -45,7 +46,7 @@ decilitre: about 104.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 10 of 164 recipes
+- [italian](../cuisines/italian.md): in 13 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -85,16 +86,16 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/ricotta](https://www.britannica.com/topic/ricotta) · [FoodOn 03302908](http://purl.obolibrary.org/obo/FOODON_03302908)
 
-## Recipes (29)
+## Recipes (32)
 
 - [Calzone](../../catalogue/recipes/c/calzone.md)
+- [Ricotta lasagna filling](../../catalogue/public-domain/ricotta-lasagna-filling.md)
 - [Cannoli](../../catalogue/recipes/c/cannoli.md)
 - [Chicken and Ricotta Paninis](../../catalogue/recipes/c/chicken-and-ricotta-paninis.md)
 - [Kovaim (Hungarian Cheese Dumplings)](../../catalogue/recipes/k/kovaim-hungarian-cheese-dumplings.md)
+- [Ravioli, a fuller recipe](../../catalogue/public-domain/ravioli.md)
 - [Cheese Ravioli Filling](../../catalogue/recipes/c/cheese-ravioli-filling.md)
 - [Italian Chicken Rolls](../../catalogue/recipes/i/italian-chicken-rolls.md)
-- [Cheese Stuffed Tomatoes](../../catalogue/recipes/c/cheese-stuffed-tomatoes.md)
-- [Spinach and Ricotta Lasagna](../../catalogue/recipes/s/spinach-and-ricotta-lasagna.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

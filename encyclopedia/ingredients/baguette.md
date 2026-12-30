@@ -36,10 +36,9 @@ slice: about 29 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 
 ## Goes with
 
-- **[gruyère](../ingredients/gruyere.md)**: 4 of our 20 recipes with baguette have it, 70.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[stock](../ingredients/stock.md)**: 4 of our 20 recipes with baguette have it, 7.6 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 20 recipes with baguette have it, 7.9 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 4 of our 20 recipes with baguette have it, 4.9 times as often as by chance
+- **[gruyère](../ingredients/gruyere.md)**: 4 of our 21 recipes with baguette have it, 67.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[stock](../ingredients/stock.md)**: 4 of our 21 recipes with baguette have it, 7.3 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 21 recipes with baguette have it, 7.7 times as often as by chance
 - **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[fig jam](../ingredients/fig-jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[brie](../ingredients/brie.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -48,7 +47,7 @@ slice: about 29 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 3 of 94 recipes
+- [french](../cuisines/french.md): in 3 of 108 recipes
 
 ## Nutrition per 100 g
 
@@ -97,16 +96,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/baguette-bread](https://www.britannica.com/topic/baguette-bread)
 
-## Recipes (20)
+## Recipes (21)
 
 - [Pinchos](../../catalogue/recipes/nl/pinchos.md)
 - [Garlic Bread](../../catalogue/recipes/g/garlic-bread.md)
 - [Po' Boy](../../catalogue/recipes/p/po-boy.md)
 - [Cinnamon Croutons](../../catalogue/recipes/c/cinnamon-croutons.md)
 - [Garlic Croutons I](../../catalogue/recipes/g/garlic-croutons-i.md)
+- [Hangover Eggs](../../catalogue/public-domain/hangover-eggs.md)
 - [Seafood Bruschetta](../../catalogue/recipes/s/seafood-bruschetta.md)
 - [Witlofsoep](../../catalogue/recipes/nl/witlofsoep.md)
-- [Cheese Spread on French Bread](../../catalogue/recipes/c/cheese-spread-on-french-bread.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

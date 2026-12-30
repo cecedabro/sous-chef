@@ -58,8 +58,9 @@ Turkey, Ground, raw (raw; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171505. A nutrient that is not listed is not known.
 
-## Recipes (2)
+## Recipes (3)
 
+- [Egg Roll in a Bowl](../../catalogue/public-domain/eggroll-in-a-bowl.md)
 - [Spaghetti Bake](../../catalogue/recipes/s/spaghetti-bake.md)
 - [Turkey & Barley Cabbage Rolls with Fresh Dill](../../catalogue/recipes/t/turkey-barley-cabbage-rolls-with-fresh-dill.md)
 

@@ -17,32 +17,31 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[cumin](../ingredients/cumin.md)**: 19 of our 48 recipes with chili powder have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[ground beef](../ingredients/ground-beef.md)**: 13 of our 48 recipes with chili powder have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[canned tomato](../ingredients/canned-tomato.md)**: 10 of our 48 recipes with chili powder have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[kidney bean](../ingredients/kidney-bean.md)**: 5 of our 48 recipes with chili powder have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[black bean](../ingredients/black-bean.md)**: 5 of our 48 recipes with chili powder have it, 17.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 14 of our 48 recipes with chili powder have it, 5.4 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 10 of our 48 recipes with chili powder have it, 7.8 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 10 of our 48 recipes with chili powder have it, 7.3 times as often as by chance
-- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 4 of our 48 recipes with chili powder have it, 22.1 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 8 of our 48 recipes with chili powder have it, 6.2 times as often as by chance
-- **[cheddar](../ingredients/cheddar.md)**: 6 of our 48 recipes with chili powder have it, 9.2 times as often as by chance
-- **[molasses](../ingredients/molasses.md)**: 5 of our 48 recipes with chili powder have it, 9.8 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 21 of our 52 recipes with chili powder have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[ground beef](../ingredients/ground-beef.md)**: 13 of our 52 recipes with chili powder have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[canned tomato](../ingredients/canned-tomato.md)**: 11 of our 52 recipes with chili powder have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[kidney bean](../ingredients/kidney-bean.md)**: 6 of our 52 recipes with chili powder have it, 23.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[black bean](../ingredients/black-bean.md)**: 5 of our 52 recipes with chili powder have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[garlic powder](../ingredients/garlic-powder.md)**: 13 of our 52 recipes with chili powder have it, 9.0 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 16 of our 52 recipes with chili powder have it, 5.9 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 11 of our 52 recipes with chili powder have it, 6.9 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 12 of our 52 recipes with chili powder have it, 4.2 times as often as by chance
+- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 4 of our 52 recipes with chili powder have it, 22.2 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 6 of our 52 recipes with chili powder have it, 9.7 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 8 of our 52 recipes with chili powder have it, 5.9 times as often as by chance
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
-- **[tomato sauce](../ingredients/tomato-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[tomato purée](../ingredients/tomato-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## In threes
 
-- [chili powder](../ingredients/chili-powder.md) + [cumin](../ingredients/cumin.md) + [oregano](../ingredients/oregano.md): 8 recipes
-- [cayenne pepper](../ingredients/cayenne-pepper.md) + [chili powder](../ingredients/chili-powder.md) + [garlic powder](../ingredients/garlic-powder.md): 5 recipes
-- [cayenne pepper](../ingredients/cayenne-pepper.md) + [chili powder](../ingredients/chili-powder.md) + [paprika](../ingredients/paprika.md): 5 recipes
-- [cayenne pepper](../ingredients/cayenne-pepper.md) + [chili powder](../ingredients/chili-powder.md) + [tomato paste](../ingredients/tomato-paste.md): 5 recipes
-- [chili powder](../ingredients/chili-powder.md) + [cumin](../ingredients/cumin.md) + [paprika](../ingredients/paprika.md): 5 recipes
-- [chili powder](../ingredients/chili-powder.md) + [garlic powder](../ingredients/garlic-powder.md) + [paprika](../ingredients/paprika.md): 5 recipes
+- [chili powder](../ingredients/chili-powder.md) + [cumin](../ingredients/cumin.md) + [oregano](../ingredients/oregano.md): 9 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [chili powder](../ingredients/chili-powder.md) + [garlic powder](../ingredients/garlic-powder.md): 7 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [chili powder](../ingredients/chili-powder.md) + [paprika](../ingredients/paprika.md): 7 recipes
+- [chili powder](../ingredients/chili-powder.md) + [garlic powder](../ingredients/garlic-powder.md) + [paprika](../ingredients/paprika.md): 7 recipes
+- [chili powder](../ingredients/chili-powder.md) + [cumin](../ingredients/cumin.md) + [paprika](../ingredients/paprika.md): 6 recipes
+- [canned tomato](../ingredients/canned-tomato.md) + [chili powder](../ingredients/chili-powder.md) + [cumin](../ingredients/cumin.md): 5 recipes
 
 ## In spice mixes and flavour bases
 
@@ -58,8 +57,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chili_Powde
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 6 of 68 recipes
-- [american](../cuisines/american.md): in 30 of 473 recipes
+- [mexican](../cuisines/mexican.md): in 7 of 83 recipes
+- [american](../cuisines/american.md): in 30 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -95,7 +94,7 @@ Chili powder (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.152. A nutrient that is not listed is not known.
 
-## Recipes (48)
+## Recipes (52)
 
 - [Easy Chili](../../catalogue/recipes/e/easy-chili.md)
 - [Falafel Seitan Bratwurst](../../catalogue/recipes/f/falafel-seitan-bratwurst.md)

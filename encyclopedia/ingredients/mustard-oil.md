@@ -21,23 +21,25 @@ decilitre: about 94.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 4 recipes with mustard oil have it, 13.3 times as often as by chance
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 5 recipes with mustard oil have it, 32.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[yogurt](../ingredients/yogurt.md)**: 3 of our 5 recipes with mustard oil have it, 25.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[cilantro](../ingredients/cilantro.md)**: 4 of our 5 recipes with mustard oil have it, 14.5 times as often as by chance
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
 - **[garlic paste](../ingredients/garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
-- **[yogurt](../ingredients/yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
 - **[turmeric](../ingredients/turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[chile powder](../ingredients/chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
+- **[cumin](../ingredients/cumin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 3 of 186 recipes
+- [indian](../cuisines/indian.md): in 4 of 198 recipes
 
 ## Nutrition per 100 g
 
@@ -72,11 +74,12 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 [AGROVOC c_36137](http://aims.fao.org/aos/agrovoc/c_36137)
 
-## Recipes (4)
+## Recipes (5)
 
 - [Chyapa Shutki Bharta](../../catalogue/recipes/c/chyapa-shutki-bharta.md)
 - [Chicken Tikka Masala](../../catalogue/recipes/c/chicken-tikka-masala.md)
 - [Chukauni (Nepalese Potato Salad)](../../catalogue/recipes/c/chukauni-nepalese-potato-salad.md)
+- [Coriander Chicken](../../catalogue/public-domain/coriander-chicken.md)
 - [Chicken Tikka](../../catalogue/recipes/c/chicken-tikka.md)
 
 ---

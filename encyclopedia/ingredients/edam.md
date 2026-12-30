@@ -65,5 +65,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/Edam-cheese](https://www.britannica.com/topic/Edam-cheese)
 
+## Recipes (1)
+
+- [Wholemeal Pizza](../../catalogue/public-domain/wholemeal-pizza.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

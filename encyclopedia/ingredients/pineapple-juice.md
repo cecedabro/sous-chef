@@ -21,7 +21,7 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[ginger ale](../ingredients/ginger-ale.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[rum](../ingredients/rum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[champagne](../ingredients/champagne.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[champagne](../ingredients/champagne.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[cranberry juice](../ingredients/cranberry-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[lemon lime soda](../ingredients/lemon-lime-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[orange juice](../ingredients/orange-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -70,12 +70,14 @@ That table has no number for these, so they come from another one: Folate (vitam
 
 [AGROVOC c_25496](http://aims.fao.org/aos/agrovoc/c_25496)
 
-## Recipes (4)
+## Recipes (6)
 
 - [French Martini](../../catalogue/recipes/f/french-martini.md)
+- [Party Mimosa](../../catalogue/public-domain/party-mimosa.md)
 - [Beach Tropicana](../../catalogue/recipes/b/beach-tropicana.md)
 - [Pad Thai Sauce](../../catalogue/recipes/p/pad-thai-sauce.md)
 - [Percolator Punch](../../catalogue/recipes/p/percolator-punch.md)
+- [Pininyahang Manok](../../catalogue/public-domain/pininyahang-manok.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

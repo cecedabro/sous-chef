@@ -18,5 +18,9 @@ Not known: no clear match in our nutrition tables.
 
 [Britannica topic/kvass](https://www.britannica.com/topic/kvass)
 
+## Recipes (1)
+
+- [Russian Okroshka](../../catalogue/public-domain/okroshka.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

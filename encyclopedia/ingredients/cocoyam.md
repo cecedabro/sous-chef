@@ -13,7 +13,7 @@ Starchy tropical root vegetable. [Wikipedia](https://en.wikipedia.org/wiki/Cocoy
 
 ## Goes with
 
-- **[crayfish](../ingredients/crayfish.md)**: 3 of our 8 recipes with cocoyam have it, 199.1 times as often as by chance
+- **[crayfish](../ingredients/crayfish.md)**: 3 of our 8 recipes with cocoyam have it, 216.9 times as often as by chance
 
 ## Cuisines that use it most
 

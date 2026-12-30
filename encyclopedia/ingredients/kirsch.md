@@ -21,10 +21,10 @@ decilitre: about 95 g ([Swiss Food Composition Database 7.1](../../data/sources/
 
 ## Goes with
 
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 3 of our 7 recipes with kirsch have it, 28.9 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 7 recipes with kirsch have it, 17.8 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 7 recipes with kirsch have it, 13.9 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 7 recipes with kirsch have it, 12.4 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 3 of our 7 recipes with kirsch have it, 30.5 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 7 recipes with kirsch have it, 17.9 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 7 recipes with kirsch have it, 14.5 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 7 recipes with kirsch have it, 12.5 times as often as by chance
 - **[sour cherry](../ingredients/sour-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[dried cherry](../ingredients/dried-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

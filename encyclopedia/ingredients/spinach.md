@@ -25,18 +25,18 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[ricotta](../ingredients/ricotta.md)**: 6 of our 63 recipes with spinach have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[salsa](../ingredients/salsa.md)**: 4 of our 63 recipes with spinach have it, 22.5 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 9 of our 63 recipes with spinach have it, 5.4 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 7 of our 63 recipes with spinach have it, 6.6 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 21 of our 63 recipes with spinach have it, 2.2 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 63 recipes with spinach have it, 8.4 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 63 recipes with spinach have it, 11.2 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 7 of our 63 recipes with spinach have it, 4.7 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 63 recipes with spinach have it, 6.7 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 6 of our 63 recipes with spinach have it, 4.2 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 6 of our 63 recipes with spinach have it, 4.1 times as often as by chance
-- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 63 recipes with spinach have it, 7.0 times as often as by chance
+- **[ricotta](../ingredients/ricotta.md)**: 6 of our 69 recipes with spinach have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[salsa](../ingredients/salsa.md)**: 4 of our 69 recipes with spinach have it, 20.6 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 10 of our 69 recipes with spinach have it, 5.0 times as often as by chance
+- **[feta](../ingredients/feta.md)**: 3 of our 69 recipes with spinach have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[palm oil](../ingredients/palm-oil.md)**: 7 of our 69 recipes with spinach have it, 6.5 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 69 recipes with spinach have it, 11.2 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 69 recipes with spinach have it, 8.0 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 7 of our 69 recipes with spinach have it, 4.5 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 7 of our 69 recipes with spinach have it, 4.4 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 21 of our 69 recipes with spinach have it, 2.0 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 69 recipes with spinach have it, 6.7 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 6 of our 69 recipes with spinach have it, 3.8 times as often as by chance
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[artichoke heart](../ingredients/artichoke-heart.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -44,7 +44,6 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[shell pasta](../ingredients/shell-pasta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[alfredo sauce](../ingredients/alfredo-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[cottage cheese](../ingredients/cottage-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
-- **[feta](../ingredients/feta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[sourdough starter](../ingredients/sourdough-starter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[phyllo dough](../ingredients/phyllo-dough.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[marinara sauce](../ingredients/marinara-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
@@ -77,8 +76,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Spinach), C
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 8 of 164 recipes
-- [mexican](../cuisines/mexican.md): in 3 of 68 recipes
+- [japanese](../cuisines/japanese.md): in 3 of 46 recipes
+- [italian](../cuisines/italian.md): in 9 of 211 recipes
+- [mexican](../cuisines/mexican.md): in 3 of 83 recipes
 
 ## Nutrition per 100 g
 
@@ -128,7 +128,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/spinach](https://www.britannica.com/plant/spinach) · [GBIF 3083647](https://www.gbif.org/species/3083647) · [NCBI taxonomy 3562](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3562) · [World Flora Online wfo-0000437543](https://www.worldfloraonline.org/taxon/wfo-0000437543)
 
-## Recipes (63)
+## Recipes (69)
 
 - [Easy Wedding Soup](../../catalogue/recipes/e/easy-wedding-soup.md)
 - [Italian Tricolor Soup](../../catalogue/recipes/i/italian-tricolor-soup.md)

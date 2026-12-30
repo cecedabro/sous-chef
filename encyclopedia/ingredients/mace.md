@@ -17,23 +17,24 @@ decilitre: about 35.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[cloves](../ingredients/cloves.md)**: 12 of our 22 recipes with mace have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[cider](../ingredients/cider.md)**: 3 of our 22 recipes with mace have it, 82.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[oyster](../ingredients/oyster.md)**: 5 of our 22 recipes with mace have it, 80.5 times as often as by chance
-- **[allspice](../ingredients/allspice.md)**: 4 of our 22 recipes with mace have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[wine](../ingredients/wine.md)**: 3 of our 22 recipes with mace have it, 64.4 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 22 recipes with mace have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 22 recipes with mace have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 22 recipes with mace have it, 29.0 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 22 recipes with mace have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 22 recipes with mace have it, 13.2 times as often as by chance
-- **[shallot](../ingredients/shallot.md)**: 3 of our 22 recipes with mace have it, 7.2 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 13 of our 23 recipes with mace have it, 18.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[cider](../ingredients/cider.md)**: 3 of our 23 recipes with mace have it, 86.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[oyster](../ingredients/oyster.md)**: 5 of our 23 recipes with mace have it, 83.8 times as often as by chance
+- **[allspice](../ingredients/allspice.md)**: 4 of our 23 recipes with mace have it, 15.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[cardamom](../ingredients/cardamom.md)**: 4 of our 23 recipes with mace have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 23 recipes with mace have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 23 recipes with mace have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 23 recipes with mace have it, 46.4 times as often as by chance
+- **[wine](../ingredients/wine.md)**: 3 of our 23 recipes with mace have it, 46.4 times as often as by chance
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 23 recipes with mace have it, 30.2 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 23 recipes with mace have it, 12.8 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 23 recipes with mace have it, 4.8 times as often as by chance
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[savory](../ingredients/savory.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[pork back fat](../ingredients/pork-back-fat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[currant](../ingredients/currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
-- **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
+- **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[anise](../ingredients/anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[candied orange peel](../ingredients/candied-orange-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
@@ -45,10 +46,10 @@ decilitre: about 35.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 - [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [mace](../ingredients/mace.md): 5 recipes
 - [allspice](../ingredients/allspice.md) + [cloves](../ingredients/cloves.md) + [mace](../ingredients/mace.md): 4 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [cloves](../ingredients/cloves.md) + [mace](../ingredients/mace.md): 3 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [cloves](../ingredients/cloves.md) + [mace](../ingredients/mace.md): 4 recipes
+- [cardamom](../ingredients/cardamom.md) + [cloves](../ingredients/cloves.md) + [mace](../ingredients/mace.md): 4 recipes
 - [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [mace](../ingredients/mace.md): 3 recipes
-- [cardamom](../ingredients/cardamom.md) + [cloves](../ingredients/cloves.md) + [mace](../ingredients/mace.md): 3 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [coriander seed](../ingredients/coriander-seed.md) + [mace](../ingredients/mace.md): 3 recipes
+- [cardamom](../ingredients/cardamom.md) + [coriander seed](../ingredients/coriander-seed.md) + [mace](../ingredients/mace.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -84,7 +85,7 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 [Britannica topic/mace-spice](https://www.britannica.com/topic/mace-spice)
 
-## Recipes (22)
+## Recipes (23)
 
 - [Hartshorne Catsup for Sea-stores](../../catalogue/recipes/h/hartshorne-catsup-for-sea-stores.md)
 - [Stewed Oysters I](../../catalogue/recipes/s/stewed-oysters-i.md)

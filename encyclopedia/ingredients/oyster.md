@@ -23,11 +23,11 @@ piece: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[mace](../ingredients/mace.md)**: 5 of our 12 recipes with oyster have it, 80.5 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 5 of our 12 recipes with oyster have it, 7.8 times as often as by chance
-- **[cream](../ingredients/cream.md)**: 3 of our 12 recipes with oyster have it, 12.5 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 3 of our 12 recipes with oyster have it, 8.2 times as often as by chance
-- **[lemon](../ingredients/lemon.md)**: 3 of our 12 recipes with oyster have it, 6.4 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 5 of our 12 recipes with oyster have it, 83.8 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 5 of our 12 recipes with oyster have it, 8.0 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 3 of our 12 recipes with oyster have it, 12.2 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 12 recipes with oyster have it, 8.3 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 3 of our 12 recipes with oyster have it, 6.3 times as often as by chance
 - **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[hollandaise](../ingredients/hollandaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

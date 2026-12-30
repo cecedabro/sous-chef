@@ -13,13 +13,14 @@ Latin: *Salvia officinalis*. [Wikipedia](https://en.wikipedia.org/wiki/Salvia_of
 
 ## Goes with
 
-- **[rosemary](../ingredients/rosemary.md)**: 6 of our 18 recipes with sage have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[thyme](../ingredients/thyme.md)**: 4 of our 18 recipes with sage have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[oregano](../ingredients/oregano.md)**: 3 of our 18 recipes with sage have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[cream cheese](../ingredients/cream-cheese.md)**: 3 of our 18 recipes with sage have it, 10.9 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 4 of our 18 recipes with sage have it, 6.4 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 7 of our 21 recipes with sage have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[thyme](../ingredients/thyme.md)**: 5 of our 21 recipes with sage have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[oregano](../ingredients/oregano.md)**: 4 of our 21 recipes with sage have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[parmesan](../ingredients/parmesan.md)**: 4 of our 21 recipes with sage have it, 6.6 times as often as by chance
+- **[cream cheese](../ingredients/cream-cheese.md)**: 3 of our 21 recipes with sage have it, 10.0 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 4 of our 21 recipes with sage have it, 5.5 times as often as by chance
 - **[savory](../ingredients/savory.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
-- **[marjoram](../ingredients/marjoram.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
+- **[marjoram](../ingredients/marjoram.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 2 of our own recipes
 - **[cornbread](../ingredients/cornbread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[turkey](../ingredients/turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[parsley](../ingredients/parsley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
@@ -33,8 +34,10 @@ Latin: *Salvia officinalis*. [Wikipedia](https://en.wikipedia.org/wiki/Salvia_of
 
 ## In threes
 
+- [oregano](../ingredients/oregano.md) + [sage](../ingredients/sage.md) + [thyme](../ingredients/thyme.md): 4 recipes
+- [rosemary](../ingredients/rosemary.md) + [sage](../ingredients/sage.md) + [thyme](../ingredients/thyme.md): 4 recipes
 - [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [sage](../ingredients/sage.md): 3 recipes
-- [rosemary](../ingredients/rosemary.md) + [sage](../ingredients/sage.md) + [thyme](../ingredients/thyme.md): 3 recipes
+- [oregano](../ingredients/oregano.md) + [rosemary](../ingredients/rosemary.md) + [sage](../ingredients/sage.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -43,6 +46,10 @@ Latin: *Salvia officinalis*. [Wikipedia](https://en.wikipedia.org/wiki/Salvia_of
 ## Instead of it
 
 - **[hyssop](../ingredients/hyssop.md)**: "Try substituting hyssop for sage in savory dishes." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Hyssop))
+
+## Cuisines that use it most
+
+- [italian](../cuisines/italian.md): in 4 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -90,16 +97,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_33867](http://aims.fao.org/aos/agrovoc/c_33867) · [Britannica plant/sage-plant](https://www.britannica.com/plant/sage-plant) · [GBIF 2927004](https://www.gbif.org/species/2927004) · [NCBI taxonomy 38868](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=38868) · [World Flora Online wfo-0000301765](https://www.worldfloraonline.org/taxon/wfo-0000301765)
 
-## Recipes (18)
+## Recipes (21)
 
 - [Hawthorn Tea](../../catalogue/recipes/h/hawthorn-tea.md)
+- [Baked pasta with broccoli, boiled eggs and scamorza cheese](../../catalogue/public-domain/baked-pasta-with-broccoli.md)
 - [Herinnering aan het bos](../../catalogue/recipes/nl/herinnering-aan-het-bos.md)
 - [Stuffing](../../catalogue/recipes/s/stuffing.md)
 - [Cheese Spread on French Bread](../../catalogue/recipes/c/cheese-spread-on-french-bread.md)
 - [Cheesy Mascarpone Cornbread Stuffing](../../catalogue/recipes/c/cheesy-mascarpone-cornbread-stuffing.md)
+- [Gnocchi](../../catalogue/public-domain/gnocchi.md)
 - [Bulk Sausage](../../catalogue/recipes/b/bulk-sausage.md)
-- [Holiday Stuffing](../../catalogue/recipes/h/holiday-stuffing.md)
-- [Honey Apple Glazed Pork](../../catalogue/recipes/h/honey-apple-glazed-pork.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

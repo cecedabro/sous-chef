@@ -8,7 +8,8 @@ Spice mixture used in Chinese cuisine. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Goes with
 
-- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 6 recipes with five spice powder have it, 19.3 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 7 recipes with five spice powder have it, 13.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 7 recipes with five spice powder have it, 16.5 times as often as by chance
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
@@ -24,7 +25,7 @@ Spice mixture used in Chinese cuisine. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 3 of 35 recipes
+- [chinese](../cuisines/chinese.md): in 3 of 41 recipes
 
 ## Nutrition per 100 g
 
@@ -34,9 +35,10 @@ Not known: no clear match in our nutrition tables.
 
 [Britannica topic/Chinese-five-spice-powder](https://www.britannica.com/topic/Chinese-five-spice-powder)
 
-## Recipes (6)
+## Recipes (7)
 
 - [Fusion Spice Cookie (Gluten-Free)](../../catalogue/recipes/f/fusion-spice-cookie-gluten-free.md)
+- [Sticky Porkchops](../../catalogue/public-domain/sticky-porkchops.md)
 - [California Fusion Peach Salsa](../../catalogue/recipes/c/california-fusion-peach-salsa.md)
 - [Cantonese Roast Duck](../../catalogue/recipes/c/cantonese-roast-duck.md)
 - [Cantonese Crispy Fried Chicken](../../catalogue/recipes/c/cantonese-crispy-fried-chicken.md)

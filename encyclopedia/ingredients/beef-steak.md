@@ -30,7 +30,7 @@ piece top sirloin: about 594 g ([USDA FoodData Central, SR Legacy 2018](../../da
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 8 of our 18 recipes with beef steak have it, 3.0 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 8 of our 19 recipes with beef steak have it, 2.7 times as often as by chance
 - **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[noodle](../ingredients/noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -85,16 +85,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (18)
+## Recipes (19)
 
 - [Steak Sandwiches](../../catalogue/recipes/s/steak-sandwiches.md)
 - [Biefstuk](../../catalogue/recipes/nl/biefstuk.md)
 - [Pan-fried Beef Steak](../../catalogue/recipes/p/pan-fried-beef-steak.md)
 - [Broiled Sirloin Steak](../../catalogue/recipes/b/broiled-sirloin-steak.md)
+- [Hellfire Steak](../../catalogue/public-domain/hellfire-steak.md)
 - [Blackened Sirloin](../../catalogue/recipes/b/blackened-sirloin.md)
 - [Grilled Sirloin Steak](../../catalogue/recipes/g/grilled-sirloin-steak.md)
 - [Duitse biefstuk](../../catalogue/recipes/nl/duitse-biefstuk.md)
-- [Steak Tacos](../../catalogue/recipes/s/steak-tacos.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -29,18 +29,18 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cinnamon](../ingredients/cinnamon.md)**: 41 of our 111 recipes with raisin have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[almond](../ingredients/almond.md)**: 12 of our 111 recipes with raisin have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[cashew](../ingredients/cashew.md)**: 10 of our 111 recipes with raisin have it, 15.3 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 15 of our 111 recipes with raisin have it, 7.3 times as often as by chance
-- **[suet](../ingredients/suet.md)**: 4 of our 111 recipes with raisin have it, 19.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[walnut](../ingredients/walnut.md)**: 9 of our 111 recipes with raisin have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[milk](../ingredients/milk.md)**: 35 of our 111 recipes with raisin have it, 2.8 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 11 of our 111 recipes with raisin have it, 5.5 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 42 of our 111 recipes with raisin have it, 2.0 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 18 of our 111 recipes with raisin have it, 3.1 times as often as by chance
-- **[pine nut](../ingredients/pine-nut.md)**: 5 of our 111 recipes with raisin have it, 10.6 times as often as by chance
-- **[brandy](../ingredients/brandy.md)**: 5 of our 111 recipes with raisin have it, 8.3 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 42 of our 117 recipes with raisin have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[almond](../ingredients/almond.md)**: 12 of our 117 recipes with raisin have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[suet](../ingredients/suet.md)**: 5 of our 117 recipes with raisin have it, 22.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[walnut](../ingredients/walnut.md)**: 10 of our 117 recipes with raisin have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cashew](../ingredients/cashew.md)**: 10 of our 117 recipes with raisin have it, 15.2 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 15 of our 117 recipes with raisin have it, 7.3 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 37 of our 117 recipes with raisin have it, 2.7 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 11 of our 117 recipes with raisin have it, 5.3 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 44 of our 117 recipes with raisin have it, 1.9 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 18 of our 117 recipes with raisin have it, 3.1 times as often as by chance
+- **[brandy](../ingredients/brandy.md)**: 6 of our 117 recipes with raisin have it, 9.9 times as often as by chance
+- **[sliced almond](../ingredients/sliced-almond.md)**: 5 of our 117 recipes with raisin have it, 11.6 times as often as by chance
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
@@ -52,12 +52,12 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## In threes
 
-- [cinnamon](../ingredients/cinnamon.md) + [raisin](../ingredients/raisin.md) + [vanilla extract](../ingredients/vanilla-extract.md): 11 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [raisin](../ingredients/raisin.md) + [vanilla extract](../ingredients/vanilla-extract.md): 12 recipes
 - [apple](../ingredients/apple.md) + [cinnamon](../ingredients/cinnamon.md) + [raisin](../ingredients/raisin.md): 7 recipes
 - [cardamom](../ingredients/cardamom.md) + [cashew](../ingredients/cashew.md) + [raisin](../ingredients/raisin.md): 7 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [raisin](../ingredients/raisin.md): 6 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [mixed nuts](../ingredients/mixed-nuts.md) + [raisin](../ingredients/raisin.md): 6 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [lemon zest](../ingredients/lemon-zest.md) + [raisin](../ingredients/raisin.md): 5 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [mixed nuts](../ingredients/mixed-nuts.md) + [raisin](../ingredients/raisin.md): 5 recipes
 
 ## In spice mixes and flavour bases
 
@@ -65,9 +65,9 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Cuisines that use it most
 
-- [german](../cuisines/german.md): in 3 of 26 recipes
-- [austrian](../cuisines/austrian.md): in 4 of 35 recipes
-- [indian](../cuisines/indian.md): in 12 of 186 recipes
+- [german](../cuisines/german.md): in 5 of 31 recipes
+- [austrian](../cuisines/austrian.md): in 5 of 39 recipes
+- [indian](../cuisines/indian.md): in 12 of 198 recipes
 
 ## Nutrition per 100 g
 
@@ -113,7 +113,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/raisin](https://www.britannica.com/topic/raisin) · [FoodOn 03310758](http://purl.obolibrary.org/obo/FOODON_03310758)
 
-## Recipes (111)
+## Recipes (117)
 
 - [Ants on a Log](../../catalogue/recipes/a/ants-on-a-log.md)
 - [Mead](../../catalogue/recipes/m/mead.md)
@@ -121,8 +121,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Eve's Apple (Cinnamon Raisin-stuffed Apple)](../../catalogue/recipes/e/eve-s-apple-cinnamon-raisin-stuffed-apple.md)
 - [Boerenjongens](../../catalogue/recipes/nl/boerenjongens.md)
 - [Choco-koekjescake](../../catalogue/recipes/nl/choco-koekjescake.md)
+- [Kvass](../../catalogue/public-domain/kvass.md)
 - [Quick Finnish Lemon Mead (Sima)](../../catalogue/recipes/q/quick-finnish-lemon-mead-sima.md)
-- [Boilo (Hot Spiced Citrus Whiskey)](../../catalogue/recipes/b/boilo-hot-spiced-citrus-whiskey.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

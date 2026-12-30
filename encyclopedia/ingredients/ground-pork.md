@@ -18,10 +18,11 @@ Food made from minced pork products. [Wikidata Q54962305](https://www.wikidata.o
 
 ## Goes with
 
-- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 17 recipes with ground pork have it, 249.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 17 recipes with ground pork have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 17 recipes with ground pork have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 17 recipes with ground pork have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 20 recipes with ground pork have it, 231.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 20 recipes with ground pork have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ground beef](../ingredients/ground-beef.md)**: 4 of our 20 recipes with ground pork have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 20 recipes with ground pork have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[parsley](../ingredients/parsley.md)**: 6 of our 20 recipes with ground pork have it, 3.7 times as often as by chance
 - **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -70,16 +71,16 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 That table has no number for these, so they come from another one: Fibre: Pork, minced, raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
-## Recipes (17)
+## Recipes (20)
 
 - [Lumpiang Shanghai (Filipino Pork Spring Rolls)](../../catalogue/recipes/l/lumpiang-shanghai-filipino-pork-spring-rolls.md)
 - [Pork Gyoza](../../catalogue/recipes/p/pork-gyoza.md)
+- [Chilli con Carne](../../catalogue/public-domain/pork-based-chili-con-carne.md)
 - [Swedish Meatballs I](../../catalogue/recipes/s/swedish-meatballs-i.md)
 - [Bulk Sausage](../../catalogue/recipes/b/bulk-sausage.md)
 - [Frikadeller (Danish Meatballs)](../../catalogue/recipes/f/frikadeller-danish-meatballs.md)
+- [Miso Ginger Pork](../../catalogue/public-domain/miso-ginger-pork.md)
 - [Fuk-Thong Pad Khai (Thai Stir-Fried Pumpkin)](../../catalogue/recipes/f/fuk-thong-pad-khai-thai-stir-fried-pumpkin.md)
-- [Tokyo Pancake (Khanom Tokyo)](../../catalogue/recipes/t/tokyo-pancake-khanom-tokyo.md)
-- [Filipino-style Spaghetti](../../catalogue/recipes/f/filipino-style-spaghetti.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

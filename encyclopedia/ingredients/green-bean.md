@@ -30,28 +30,28 @@ decilitre: about 42.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 12 of our 33 recipes with green bean have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 33 recipes with green bean have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[turmeric](../ingredients/turmeric.md)**: 6 of our 33 recipes with green bean have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[chickpea](../ingredients/chickpea.md)**: 3 of our 33 recipes with green bean have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[broccoli](../ingredients/broccoli.md)**: 4 of our 33 recipes with green bean have it, 22.4 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 9 of our 33 recipes with green bean have it, 3.9 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 6 of our 33 recipes with green bean have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 4 of our 33 recipes with green bean have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[white onion](../ingredients/white-onion.md)**: 3 of our 33 recipes with green bean have it, 15.4 times as often as by chance
-- **[capers](../ingredients/capers.md)**: 3 of our 33 recipes with green bean have it, 14.3 times as often as by chance
-- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 33 recipes with green bean have it, 11.7 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 7 of our 33 recipes with green bean have it, 3.9 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 13 of our 36 recipes with green bean have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 36 recipes with green bean have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[turmeric](../ingredients/turmeric.md)**: 6 of our 36 recipes with green bean have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[chickpea](../ingredients/chickpea.md)**: 3 of our 36 recipes with green bean have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[broccoli](../ingredients/broccoli.md)**: 4 of our 36 recipes with green bean have it, 16.6 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 36 recipes with green bean have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 4 of our 36 recipes with green bean have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[cilantro](../ingredients/cilantro.md)**: 6 of our 36 recipes with green bean have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[tomato](../ingredients/tomato.md)**: 10 of our 36 recipes with green bean have it, 3.2 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 9 of our 36 recipes with green bean have it, 3.5 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 3 of our 36 recipes with green bean have it, 14.3 times as often as by chance
+- **[white onion](../ingredients/white-onion.md)**: 3 of our 36 recipes with green bean have it, 12.4 times as often as by chance
 - **[corn](../ingredients/corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
-- **[pea](../ingredients/pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[pea](../ingredients/pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[fried onion](../ingredients/fried-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
-- **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[curry leaf](../ingredients/curry-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 
@@ -78,7 +78,10 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Green_Bean)
 
 ## Cuisines that use it most
 
+- [filipino](../cuisines/filipino.md): in 3 of 25 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 4 of 39 recipes
+- [thai](../cuisines/thai.md): in 3 of 44 recipes
+- [american](../cuisines/american.md): in 6 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -124,7 +127,7 @@ That table has no number for these, so they come from another one: Folate (vitam
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (33)
+## Recipes (36)
 
 - [Kid-Friendly Pasta](../../catalogue/recipes/k/kid-friendly-pasta.md)
 - [Sperzieboontjes met knoflook](../../catalogue/recipes/nl/sperzieboontjes-met-knoflook.md)

@@ -22,6 +22,21 @@ tablespoon: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - allergen: may contain soy
 - allergen: may contain sulphite
 
+## Goes with
+
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[ground pork](../ingredients/ground-pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[spring onion](../ingredients/spring-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[shrimp](../ingredients/shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[butterhead lettuce](../ingredients/butterhead-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
 ## Nutrition per 100 g
 
 Chili sauce, sweet (as-sold; same food).
@@ -55,6 +70,11 @@ Chili sauce, sweet (as-sold; same food).
 | Vitamin E | 1.2 mg |
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.177. A nutrient that is not listed is not known.
+
+## Recipes (2)
+
+- [Hakka-Style Meatballs](../../catalogue/public-domain/hakka-style-meatballs.md)
+- [Spicy Kung Pao-Style Chicken](../../catalogue/public-domain/spicy-kung-pao-style-chicken.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

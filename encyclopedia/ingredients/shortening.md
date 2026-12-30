@@ -21,16 +21,18 @@ decilitre: about 86.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 51 of our 61 recipes with shortening have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[baking powder](../ingredients/baking-powder.md)**: 26 of our 61 recipes with shortening have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[egg](../ingredients/egg.md)**: 35 of our 61 recipes with shortening have it, 3.0 times as often as by chance
-- **[baking soda](../ingredients/baking-soda.md)**: 9 of our 61 recipes with shortening have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[milk](../ingredients/milk.md)**: 22 of our 61 recipes with shortening have it, 3.2 times as often as by chance
-- **[cream of tartar](../ingredients/cream-of-tartar.md)**: 6 of our 61 recipes with shortening have it, 15.5 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 14 of our 61 recipes with shortening have it, 3.6 times as often as by chance
-- **[cornmeal](../ingredients/cornmeal.md)**: 5 of our 61 recipes with shortening have it, 6.6 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 13 of our 61 recipes with shortening have it, 2.6 times as often as by chance
-- **[orange zest](../ingredients/orange-zest.md)**: 3 of our 61 recipes with shortening have it, 8.4 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 51 of our 63 recipes with shortening have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[baking powder](../ingredients/baking-powder.md)**: 26 of our 63 recipes with shortening have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[egg](../ingredients/egg.md)**: 36 of our 63 recipes with shortening have it, 2.9 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 9 of our 63 recipes with shortening have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[milk](../ingredients/milk.md)**: 24 of our 63 recipes with shortening have it, 3.3 times as often as by chance
+- **[cream of tartar](../ingredients/cream-of-tartar.md)**: 6 of our 63 recipes with shortening have it, 15.7 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 14 of our 63 recipes with shortening have it, 3.6 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 14 of our 63 recipes with shortening have it, 2.8 times as often as by chance
+- **[cornmeal](../ingredients/cornmeal.md)**: 5 of our 63 recipes with shortening have it, 6.9 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 5 of our 63 recipes with shortening have it, 5.5 times as often as by chance
+- **[orange zest](../ingredients/orange-zest.md)**: 3 of our 63 recipes with shortening have it, 8.5 times as often as by chance
+- **[dry yeast](../ingredients/dry-yeast.md)**: 5 of our 63 recipes with shortening have it, 4.1 times as often as by chance
 - **[duck confit](../ingredients/duck-confit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[pheasant](../ingredients/pheasant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
@@ -44,7 +46,7 @@ decilitre: about 86.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 19 of 473 recipes
+- [american](../cuisines/american.md): in 20 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -84,7 +86,7 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 [Britannica topic/shortening](https://www.britannica.com/topic/shortening)
 
-## Recipes (61)
+## Recipes (63)
 
 - [Cake Pan Goop](../../catalogue/recipes/c/cake-pan-goop.md)
 - [Biscuit Mix for Backpacking](../../catalogue/recipes/b/biscuit-mix-for-backpacking.md)

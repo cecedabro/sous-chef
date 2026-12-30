@@ -25,18 +25,18 @@ decilitre chopped: about 63 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[tomato](../ingredients/tomato.md)**: 46 of our 115 recipes with green bell pepper have it, 4.5 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 23 of our 115 recipes with green bell pepper have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[paprika](../ingredients/paprika.md)**: 29 of our 115 recipes with green bell pepper have it, 4.7 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 25 of our 115 recipes with green bell pepper have it, 3.6 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 37 of our 115 recipes with green bell pepper have it, 2.2 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 22 of our 115 recipes with green bell pepper have it, 3.0 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 14 of our 115 recipes with green bell pepper have it, 4.2 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 25 of our 115 recipes with green bell pepper have it, 2.6 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 15 of our 115 recipes with green bell pepper have it, 3.5 times as often as by chance
-- **[chili powder](../ingredients/chili-powder.md)**: 8 of our 115 recipes with green bell pepper have it, 6.2 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 15 of our 115 recipes with green bell pepper have it, 3.3 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 14 of our 115 recipes with green bell pepper have it, 3.5 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 47 of our 120 recipes with green bell pepper have it, 4.5 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 24 of our 120 recipes with green bell pepper have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[paprika](../ingredients/paprika.md)**: 31 of our 120 recipes with green bell pepper have it, 4.7 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 26 of our 120 recipes with green bell pepper have it, 3.4 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 39 of our 120 recipes with green bell pepper have it, 2.1 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 26 of our 120 recipes with green bell pepper have it, 2.6 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 22 of our 120 recipes with green bell pepper have it, 2.9 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 16 of our 120 recipes with green bell pepper have it, 3.6 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 15 of our 120 recipes with green bell pepper have it, 3.6 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 14 of our 120 recipes with green bell pepper have it, 3.8 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 8 of our 120 recipes with green bell pepper have it, 5.9 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 15 of our 120 recipes with green bell pepper have it, 3.2 times as often as by chance
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -47,8 +47,8 @@ decilitre chopped: about 63 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## In threes
 
+- [green bell pepper](../ingredients/green-bell-pepper.md) + [paprika](../ingredients/paprika.md) + [tomato](../ingredients/tomato.md): 17 recipes
 - [green bell pepper](../ingredients/green-bell-pepper.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 17 recipes
-- [green bell pepper](../ingredients/green-bell-pepper.md) + [paprika](../ingredients/paprika.md) + [tomato](../ingredients/tomato.md): 16 recipes
 - [carrot](../ingredients/carrot.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [tomato](../ingredients/tomato.md): 13 recipes
 - [cilantro](../ingredients/cilantro.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [tomato](../ingredients/tomato.md): 13 recipes
 - [green bell pepper](../ingredients/green-bell-pepper.md) + [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md): 12 recipes
@@ -60,9 +60,10 @@ decilitre chopped: about 63 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Cuisines that use it most
 
-- [spanish](../cuisines/spanish.md): in 4 of 34 recipes
-- [thai](../cuisines/thai.md): in 3 of 40 recipes
-- [american](../cuisines/american.md): in 22 of 473 recipes
+- [turkish](../cuisines/turkish.md): in 3 of 25 recipes
+- [spanish](../cuisines/spanish.md): in 5 of 43 recipes
+- [thai](../cuisines/thai.md): in 3 of 44 recipes
+- [american](../cuisines/american.md): in 22 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -107,7 +108,7 @@ That table has no number for these, so they come from another one: Selenium: Bel
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (115)
+## Recipes (120)
 
 - [Recaíto (Puerto Rican Culantro Sauce)](../../catalogue/recipes/r/recaito-puerto-rican-culantro-sauce.md)
 - [Meatless Sloppy Joes](../../catalogue/recipes/m/meatless-sloppy-joes.md)

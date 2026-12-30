@@ -17,18 +17,18 @@ decilitre: about 85.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 163 of our 270 recipes with vanilla extract have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[baking soda](../ingredients/baking-soda.md)**: 59 of our 270 recipes with vanilla extract have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[baking powder](../ingredients/baking-powder.md)**: 75 of our 270 recipes with vanilla extract have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[flour](../ingredients/flour.md)**: 136 of our 270 recipes with vanilla extract have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 49 of our 270 recipes with vanilla extract have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 25 of our 270 recipes with vanilla extract have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 55 of our 270 recipes with vanilla extract have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 18 of our 270 recipes with vanilla extract have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 23 of our 270 recipes with vanilla extract have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[milk](../ingredients/milk.md)**: 83 of our 270 recipes with vanilla extract have it, 2.7 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 20 of our 270 recipes with vanilla extract have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 17 of our 270 recipes with vanilla extract have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[egg](../ingredients/egg.md)**: 169 of our 282 recipes with vanilla extract have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[baking soda](../ingredients/baking-soda.md)**: 61 of our 282 recipes with vanilla extract have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[baking powder](../ingredients/baking-powder.md)**: 77 of our 282 recipes with vanilla extract have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[flour](../ingredients/flour.md)**: 142 of our 282 recipes with vanilla extract have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 49 of our 282 recipes with vanilla extract have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 25 of our 282 recipes with vanilla extract have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 56 of our 282 recipes with vanilla extract have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 19 of our 282 recipes with vanilla extract have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 24 of our 282 recipes with vanilla extract have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[milk](../ingredients/milk.md)**: 90 of our 282 recipes with vanilla extract have it, 2.7 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 22 of our 282 recipes with vanilla extract have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 18 of our 282 recipes with vanilla extract have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[custard powder](../ingredients/custard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[butter extract](../ingredients/butter-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
@@ -40,18 +40,17 @@ decilitre: about 85.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## In threes
 
 - [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md) + [vanilla extract](../ingredients/vanilla-extract.md): 14 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [raisin](../ingredients/raisin.md) + [vanilla extract](../ingredients/vanilla-extract.md): 11 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [raisin](../ingredients/raisin.md) + [vanilla extract](../ingredients/vanilla-extract.md): 12 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [vanilla extract](../ingredients/vanilla-extract.md): 7 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [mixed nuts](../ingredients/mixed-nuts.md) + [vanilla extract](../ingredients/vanilla-extract.md): 6 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [mixed nuts](../ingredients/mixed-nuts.md) + [vanilla extract](../ingredients/vanilla-extract.md): 7 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [vanilla extract](../ingredients/vanilla-extract.md) + [walnut](../ingredients/walnut.md): 5 recipes
 - [allspice](../ingredients/allspice.md) + [cinnamon](../ingredients/cinnamon.md) + [vanilla extract](../ingredients/vanilla-extract.md): 4 recipes
 
 ## Cuisines that use it most
 
-- [german](../cuisines/german.md): in 3 of 26 recipes
+- [german](../cuisines/german.md): in 4 of 31 recipes
 - [egyptian](../cuisines/egyptian.md): in 3 of 26 recipes
-- [austrian](../cuisines/austrian.md): in 4 of 35 recipes
-- [greek](../cuisines/greek.md): in 3 of 30 recipes
+- [austrian](../cuisines/austrian.md): in 4 of 39 recipes
 
 ## Nutrition per 100 g
 
@@ -89,16 +88,16 @@ That table has no number for these, so they come from another one: Saturated fat
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (270)
+## Recipes (282)
 
 - [Chocolate Sandesh](../../catalogue/recipes/c/chocolate-sandesh.md)
 - [Meringue Cookies I](../../catalogue/recipes/m/meringue-cookies-i.md)
+- [Homemade Ice Cream](../../catalogue/public-domain/homemade-ice-cream.md)
 - [Simple Chocolate Fudge](../../catalogue/recipes/s/simple-chocolate-fudge.md)
 - [Brown Sugar Icing](../../catalogue/recipes/b/brown-sugar-icing.md)
 - [Classic Vanilla Milkshake](../../catalogue/recipes/c/classic-vanilla-milkshake.md)
 - [Cream Cheese American Buttercream](../../catalogue/recipes/c/cream-cheese-american-buttercream.md)
 - [Cream Soda](../../catalogue/recipes/c/cream-soda.md)
-- [Hot Chocolate with Cayenne](../../catalogue/recipes/h/hot-chocolate-with-cayenne.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

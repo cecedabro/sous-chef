@@ -76,8 +76,9 @@ That table has no number for these, so they come from another one: Folate (vitam
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (3)
+## Recipes (4)
 
+- [Savory Squash](../../catalogue/public-domain/savory-squash.md)
 - [Three Sisters Soup](../../catalogue/recipes/t/three-sisters-soup.md)
 - [Butternut Squash Soup](../../catalogue/recipes/b/butternut-squash-soup.md)
 - [Roast Butternut, Biltong and Brown Rice Salad](../../catalogue/recipes/r/roast-butternut-biltong-and-brown-rice-salad.md)

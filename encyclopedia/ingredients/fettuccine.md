@@ -53,9 +53,10 @@ Pasta, dry, unenriched (dried; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168927. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
 - [Garlic Parmesan Pasta](../../catalogue/recipes/g/garlic-parmesan-pasta.md)
+- [Garlic Butter Seafood Pasta](../../catalogue/public-domain/seafood-pasta.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

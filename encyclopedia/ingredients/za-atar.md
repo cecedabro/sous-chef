@@ -19,8 +19,9 @@ Herbal spice used in seasoning. [Wikipedia](https://en.wikipedia.org/wiki/Za'ata
 
 Not known: no clear match in our nutrition tables.
 
-## Recipes (1)
+## Recipes (2)
 
+- [Zaatar](../../catalogue/public-domain/zaatar.md)
 - [Israeli Salad](../../catalogue/recipes/i/israeli-salad.md)
 
 ---

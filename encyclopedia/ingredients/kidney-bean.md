@@ -21,14 +21,15 @@ decilitre: about 77.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[black bean](../ingredients/black-bean.md)**: 5 of our 20 recipes with kidney bean have it, 42.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[chili powder](../ingredients/chili-powder.md)**: 5 of our 20 recipes with kidney bean have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[corn](../ingredients/corn.md)**: 5 of our 20 recipes with kidney bean have it, 19.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[canned tomato](../ingredients/canned-tomato.md)**: 5 of our 20 recipes with kidney bean have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 20 recipes with kidney bean have it, 5.4 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 5 of our 20 recipes with kidney bean have it, 4.1 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 20 recipes with kidney bean have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[cumin](../ingredients/cumin.md)**: 3 of our 20 recipes with kidney bean have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[chili powder](../ingredients/chili-powder.md)**: 6 of our 23 recipes with kidney bean have it, 23.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[black bean](../ingredients/black-bean.md)**: 5 of our 23 recipes with kidney bean have it, 35.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[corn](../ingredients/corn.md)**: 6 of our 23 recipes with kidney bean have it, 19.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[canned tomato](../ingredients/canned-tomato.md)**: 6 of our 23 recipes with kidney bean have it, 10.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[tomato sauce](../ingredients/tomato-sauce.md)**: 3 of our 23 recipes with kidney bean have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[carrot](../ingredients/carrot.md)**: 6 of our 23 recipes with kidney bean have it, 4.1 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 23 recipes with kidney bean have it, 4.7 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 4 of our 23 recipes with kidney bean have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 23 recipes with kidney bean have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 2 of our own recipes
 - **[great northern bean](../ingredients/great-northern-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[wax bean](../ingredients/wax-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
@@ -36,16 +37,16 @@ decilitre: about 77.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[chickpea](../ingredients/chickpea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[black eyed pea](../ingredients/black-eyed-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[tomato sauce](../ingredients/tomato-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[smoked sausage](../ingredients/smoked-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[split pea](../ingredients/split-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[baked beans](../ingredients/baked-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 3 of 186 recipes
-- [american](../cuisines/american.md): in 5 of 473 recipes
+- [indian](../cuisines/indian.md): in 3 of 198 recipes
+- [american](../cuisines/american.md): in 6 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -91,16 +92,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/kidney-bean](https://www.britannica.com/plant/kidney-bean)
 
-## Recipes (20)
+## Recipes (23)
 
 - [Azteca (Aztec-inspired Bean Soup)](../../catalogue/recipes/a/azteca-aztec-inspired-bean-soup.md)
 - [Three Bean Confetti Salad](../../catalogue/recipes/t/three-bean-confetti-salad.md)
 - [Boston Baked Beans](../../catalogue/recipes/b/boston-baked-beans.md)
+- [Chilli con Carne](../../catalogue/public-domain/pork-based-chili-con-carne.md)
 - [Bell Pepper Chili](../../catalogue/recipes/b/bell-pepper-chili.md)
 - [Indian Beans](../../catalogue/recipes/i/indian-beans.md)
 - [Habichuela con Dulce (Dominican Sweet Beans)](../../catalogue/recipes/h/habichuela-con-dulce-dominican-sweet-beans.md)
 - [Minestra](../../catalogue/recipes/m/minestra.md)
-- [Rajma (Sindhi Kidney Bean Curry)](../../catalogue/recipes/r/rajma-sindhi-kidney-bean-curry.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

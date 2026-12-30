@@ -30,10 +30,10 @@ piece: about 185 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/u
 
 ## Goes with
 
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 7 of our 13 recipes with pork chop have it, 27.9 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 5 of our 13 recipes with pork chop have it, 38.9 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 4 of our 13 recipes with pork chop have it, 9.0 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 13 recipes with pork chop have it, 5.7 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 7 of our 15 recipes with pork chop have it, 25.7 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 5 of our 15 recipes with pork chop have it, 36.7 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 4 of our 15 recipes with pork chop have it, 7.8 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 15 recipes with pork chop have it, 5.1 times as often as by chance
 
 ## Nutrition per 100 g
 
@@ -76,16 +76,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (13)
+## Recipes (15)
 
 - [Pashofa (Chickasaw Pork and Corn)](../../catalogue/recipes/p/pashofa-chickasaw-pork-and-corn.md)
 - [Apple Stuffed Pork Chops](../../catalogue/recipes/a/apple-stuffed-pork-chops.md)
 - [Pan-Seared Pork Chops](../../catalogue/recipes/p/pan-seared-pork-chops.md)
 - [Apple Glazed Pork Chops](../../catalogue/recipes/a/apple-glazed-pork-chops.md)
 - [Baked Pork Chops](../../catalogue/recipes/b/baked-pork-chops.md)
+- [Sticky Porkchops](../../catalogue/public-domain/sticky-porkchops.md)
 - [Wine Glazed Pork Chops](../../catalogue/recipes/w/wine-glazed-pork-chops.md)
 - [Garlic Pork Chops with Black Mushrooms](../../catalogue/recipes/g/garlic-pork-chops-with-black-mushrooms.md)
-- [Pork Chops Cacciatore](../../catalogue/recipes/p/pork-chops-cacciatore.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

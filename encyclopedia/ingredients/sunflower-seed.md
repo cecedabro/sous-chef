@@ -26,7 +26,7 @@ tablespoon: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[pumpkin seed](../ingredients/pumpkin-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.65); in 1 of our own recipes
-- **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
+- **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[rolled oats](../ingredients/rolled-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[ramen noodle](../ingredients/ramen-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
@@ -86,12 +86,14 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_25507](http://aims.fao.org/aos/agrovoc/c_25507) · [Britannica topic/sunflower-seed](https://www.britannica.com/topic/sunflower-seed)
 
-## Recipes (6)
+## Recipes (8)
 
 - [Choco-Crunch Bites](../../catalogue/recipes/c/choco-crunch-bites.md)
+- [Sourdough bread with seeds and grains](../../catalogue/public-domain/sourdough-bread-with-seeds-and-grains.md)
 - [Broccoli Salad](../../catalogue/recipes/b/broccoli-salad.md)
 - [Simple Ayurvedic Sprout Salad](../../catalogue/recipes/s/simple-ayurvedic-sprout-salad.md)
 - [Müsli](../../catalogue/recipes/m/musli.md)
+- [Spinach-Rice Casserole](../../catalogue/public-domain/spinach-rice-casserole.md)
 - [Chicken Cabbage Salad](../../catalogue/recipes/c/chicken-cabbage-salad.md)
 - [Zaadjestaart](../../catalogue/recipes/nl/zaadjestaart.md)
 

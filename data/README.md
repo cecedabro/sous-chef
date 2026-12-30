@@ -140,6 +140,7 @@ sqlite3 data/knowledge.db "SELECT amount, unit, food, record, folder FROM number
 | [agribalyse](sources/agribalyse/source.yaml), France | Calculated | The same, where RIVM has nothing |
 | [flavorgraph](sources/flavorgraph/source.yaml) | Counted | What is used together, from about a million recipes |
 | [wikibooks](sources/wikibooks/source.yaml) | Written | 3,699 recipes, and what the cookbook says about choosing, keeping and replacing. Texts in [catalogue/](../catalogue/README.md) |
+| [public-domain-recipes](sources/public-domain-recipes/source.yaml) | Written | 383 home recipes, among them soups and stews. Texts in [catalogue/public-domain/](../catalogue/public-domain/) |
 | [wikipedia-food](sources/wikipedia-food/source.yaml) | Written | Spice mixes, flavour bases, wild plants |
 | [wikidata](sources/wikidata/source.yaml) | Written | What it is, Latin name, a check of our Dutch name, and its number in eight other databases |
 | [eu-season-calendar](sources/eu-season-calendar/source.yaml) | Written | Which fruit and vegetables are in season here, per season |

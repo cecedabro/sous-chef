@@ -17,12 +17,16 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 44 recipes with white pepper have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[shallot](../ingredients/shallot.md)**: 5 of our 44 recipes with white pepper have it, 6.0 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 5 of our 44 recipes with white pepper have it, 5.0 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 6 of our 44 recipes with white pepper have it, 3.9 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 5 of our 44 recipes with white pepper have it, 2.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cumin](../ingredients/cumin.md)**: 4 of our 44 recipes with white pepper have it, 1.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 47 recipes with white pepper have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[allspice](../ingredients/allspice.md)**: 3 of our 47 recipes with white pepper have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[heavy cream](../ingredients/heavy-cream.md)**: 7 of our 47 recipes with white pepper have it, 4.3 times as often as by chance
+- **[shallot](../ingredients/shallot.md)**: 5 of our 47 recipes with white pepper have it, 5.7 times as often as by chance
+- **[dill](../ingredients/dill.md)**: 4 of our 47 recipes with white pepper have it, 6.6 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 5 of our 47 recipes with white pepper have it, 4.6 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 47 recipes with white pepper have it, 3.7 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 4 of our 47 recipes with white pepper have it, 5.3 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 6 of our 47 recipes with white pepper have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cumin](../ingredients/cumin.md)**: 5 of our 47 recipes with white pepper have it, 1.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[green peppercorn](../ingredients/green-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[pink peppercorn](../ingredients/pink-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -32,9 +36,9 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[fennel seed](../ingredients/fennel-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[truffle](../ingredients/truffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[turmeric](../ingredients/turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
 ## In threes
 
@@ -47,7 +51,7 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 3 of 94 recipes
+- [french](../cuisines/french.md): in 3 of 108 recipes
 
 ## Nutrition per 100 g
 
@@ -92,7 +96,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/white-pepper](https://www.britannica.com/topic/white-pepper)
 
-## Recipes (44)
+## Recipes (47)
 
 - [Romanian Grilled Sausages (Mititei)](../../catalogue/recipes/r/romanian-grilled-sausages-mititei.md)
 - [Basic Lasagna](../../catalogue/recipes/b/basic-lasagna.md)

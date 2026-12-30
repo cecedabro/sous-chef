@@ -25,18 +25,18 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[parsley](../ingredients/parsley.md)**: 123 of our 634 recipes with olive oil have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[basil](../ingredients/basil.md)**: 68 of our 634 recipes with olive oil have it, 4.1 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 51 of our 634 recipes with olive oil have it, 3.1 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 54 of our 634 recipes with olive oil have it, 3.0 times as often as by chance
-- **[red wine](../ingredients/red-wine.md)**: 33 of our 634 recipes with olive oil have it, 3.8 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 48 of our 634 recipes with olive oil have it, 2.9 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 62 of our 634 recipes with olive oil have it, 2.4 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 103 of our 634 recipes with olive oil have it, 1.8 times as often as by chance
-- **[capers](../ingredients/capers.md)**: 19 of our 634 recipes with olive oil have it, 4.7 times as often as by chance
-- **[chile flakes](../ingredients/chile-flakes.md)**: 23 of our 634 recipes with olive oil have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[lemon juice](../ingredients/lemon-juice.md)**: 89 of our 634 recipes with olive oil have it, 1.9 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 80 of our 634 recipes with olive oil have it, 1.9 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 134 of our 712 recipes with olive oil have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[basil](../ingredients/basil.md)**: 76 of our 712 recipes with olive oil have it, 3.8 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 56 of our 712 recipes with olive oil have it, 3.0 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 61 of our 712 recipes with olive oil have it, 2.8 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 57 of our 712 recipes with olive oil have it, 2.8 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 71 of our 712 recipes with olive oil have it, 2.4 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 34 of our 712 recipes with olive oil have it, 3.6 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 116 of our 712 recipes with olive oil have it, 1.9 times as often as by chance
+- **[chile flakes](../ingredients/chile-flakes.md)**: 27 of our 712 recipes with olive oil have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[lemon juice](../ingredients/lemon-juice.md)**: 97 of our 712 recipes with olive oil have it, 1.9 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 19 of our 712 recipes with olive oil have it, 4.6 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 46 of our 712 recipes with olive oil have it, 2.5 times as often as by chance
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[ancho chile](../ingredients/ancho-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
@@ -48,11 +48,11 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Cuisines that use it most
 
-- [spanish](../cuisines/spanish.md): in 24 of 34 recipes
-- [greek](../cuisines/greek.md): in 21 of 30 recipes
+- [spanish](../cuisines/spanish.md): in 30 of 43 recipes
+- [greek](../cuisines/greek.md): in 23 of 34 recipes
 - [egyptian](../cuisines/egyptian.md): in 16 of 26 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 21 of 39 recipes
-- [italian](../cuisines/italian.md): in 75 of 164 recipes
+- [italian](../cuisines/italian.md): in 91 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -101,16 +101,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_25491](http://aims.fao.org/aos/agrovoc/c_25491) · [Britannica topic/olive-oil](https://www.britannica.com/topic/olive-oil)
 
-## Recipes (634)
+## Recipes (712)
 
+- [Croutons](../../catalogue/public-domain/croutons.md)
 - [Basic Pizza Sauce](../../catalogue/recipes/b/basic-pizza-sauce.md)
 - [Friggione (Onion and Tomato Relish)](../../catalogue/recipes/f/friggione-onion-and-tomato-relish.md)
 - [Grilled Filet Mignon](../../catalogue/recipes/g/grilled-filet-mignon.md)
 - [Grilled Portobello Mushrooms](../../catalogue/recipes/g/grilled-portobello-mushrooms.md)
 - [Grilled Prime Rib](../../catalogue/recipes/g/grilled-prime-rib.md)
 - [Mayonnaise (Vegan)](../../catalogue/recipes/m/mayonnaise-vegan.md)
-- [Tostones (Fried Plantains)](../../catalogue/recipes/t/tostones-fried-plantains.md)
-- [Eggplant Parmesan (Melanzane alla Parmigiana) II](../../catalogue/recipes/e/eggplant-parmesan-melanzane-alla-parmigiana-ii.md)
+- [Quick Breakfast Spaghetti](../../catalogue/public-domain/quickbreakfastspaghetti.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

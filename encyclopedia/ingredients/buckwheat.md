@@ -17,7 +17,6 @@ decilitre: about 71.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 3 of our 3 recipes with buckwheat have it, 5.5 times as often as by chance
 - **[millet](../ingredients/millet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[farfalle](../ingredients/farfalle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[chia seed](../ingredients/chia-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -69,10 +68,11 @@ That table has no number for these, so they come from another one: Selenium: Buc
 
 [AGROVOC c_9471](http://aims.fao.org/aos/agrovoc/c_9471) · [Britannica plant/buckwheat](https://www.britannica.com/plant/buckwheat) · [GBIF 2889373](https://www.gbif.org/species/2889373) · [NCBI taxonomy 3617](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3617) · [Plants For A Future Fagopyrum esculentum](https://pfaf.org/user/Plant.aspx?LatinName=Fagopyrum%20esculentum) · [World Flora Online wfo-0000685460](https://www.worldfloraonline.org/taxon/wfo-0000685460)
 
-## Recipes (3)
+## Recipes (4)
 
 - [Koolrabi met boekweit](../../catalogue/recipes/nl/koolrabi-met-boekweit.md)
 - [Boekweit met doperwten](../../catalogue/recipes/nl/boekweit-met-doperwten.md)
+- [Merchant's Buckwheat](../../catalogue/public-domain/merchants-buckwheat.md)
 - [Pittige groenteschotel met boekweit](../../catalogue/recipes/nl/pittige-groenteschotel-met-boekweit.md)
 
 ---

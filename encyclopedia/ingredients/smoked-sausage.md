@@ -29,7 +29,7 @@ Dutch kind of sausage. [Wikipedia](https://en.wikipedia.org/wiki/Rookworst) · [
 
 ## Goes with
 
-- **[bacon](../ingredients/bacon.md)**: 3 of our 9 recipes with smoked sausage have it, 13.1 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 3 of our 9 recipes with smoked sausage have it, 12.7 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 3 of our 9 recipes with smoked sausage have it, 9.6 times as often as by chance
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[cajun seasoning](../ingredients/cajun-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -44,7 +44,7 @@ Dutch kind of sausage. [Wikipedia](https://en.wikipedia.org/wiki/Rookworst) · [
 
 ## Cuisines that use it most
 
-- [dutch](../cuisines/dutch.md): in 3 of 50 recipes
+- [dutch](../cuisines/dutch.md): in 3 of 53 recipes
 
 ## Nutrition per 100 g
 

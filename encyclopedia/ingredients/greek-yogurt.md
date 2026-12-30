@@ -17,13 +17,13 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
+- **[cucumber](../ingredients/cucumber.md)**: 3 of our 9 recipes with greek yogurt have it, 21.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[stevia sweetener](../ingredients/stevia-sweetener.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[naan](../ingredients/naan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[sweetener](../ingredients/sweetener.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[tzatziki](../ingredients/tzatziki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[ground lamb](../ingredients/ground-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[chia seed](../ingredients/chia-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -63,13 +63,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (5)
+## Recipes (9)
 
 - [Yoghurt met honing en walnoten](../../catalogue/recipes/nl/yoghurt-met-honing-en-walnoten.md)
+- [Chimichanga](../../catalogue/public-domain/chimichanga.md)
+- [Onion Raitha (Indian Tzatziki)](../../catalogue/public-domain/onion-raitha.md)
+- [Blueberry Smoothie](../../catalogue/public-domain/blueberry-smoothie.md)
 - [Tzatziki](../../catalogue/recipes/nl/tzatziki.md)
 - [Paprika-komkommersalade](../../catalogue/recipes/nl/paprika-komkommersalade.md)
 - [Spinach Fritters](../../catalogue/recipes/s/spinach-fritters.md)
-- [Murghi Korma (Chicken Korma)](../../catalogue/recipes/m/murghi-korma-chicken-korma.md)
+- [Turkish-Style Spiced Chicken](../../catalogue/public-domain/turkish-style-spiced-chicken.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

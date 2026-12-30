@@ -81,13 +81,14 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/milk-chocolate](https://www.britannica.com/topic/milk-chocolate)
 
-## Recipes (7)
+## Recipes (8)
 
 - [Campfire S'mores](../../catalogue/recipes/c/campfire-s-mores.md)
 - [Chocoladeletter](../../catalogue/recipes/nl/chocoladeletter.md)
 - [Rocky Road Confectionery II](../../catalogue/recipes/r/rocky-road-confectionery-ii.md)
 - [Modeling Chocolate](../../catalogue/recipes/m/modeling-chocolate.md)
 - [Muffins](../../catalogue/recipes/nl/muffins.md)
+- [Banana Muffins with Chocolate](../../catalogue/public-domain/banana-muffins-with-chocolate.md)
 - [Milk Chocolate Pepper Vodka Tart](../../catalogue/recipes/m/milk-chocolate-pepper-vodka-tart.md)
 - [Chocolate Chip Balls](../../catalogue/recipes/c/chocolate-chip-balls.md)
 

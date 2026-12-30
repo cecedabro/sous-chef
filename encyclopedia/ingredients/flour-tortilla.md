@@ -29,14 +29,16 @@ piece large: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 202
 
 ## Goes with
 
-- **[salsa](../ingredients/salsa.md)**: 3 of our 16 recipes with flour tortilla have it, 66.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[cilantro](../ingredients/cilantro.md)**: 7 of our 16 recipes with flour tortilla have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[monterey jack](../ingredients/monterey-jack.md)**: 3 of our 16 recipes with flour tortilla have it, 33.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 16 recipes with flour tortilla have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[chile flakes](../ingredients/chile-flakes.md)**: 3 of our 16 recipes with flour tortilla have it, 13.5 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 16 recipes with flour tortilla have it, 9.5 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 16 recipes with flour tortilla have it, 8.8 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 16 recipes with flour tortilla have it, 8.0 times as often as by chance
+- **[salsa](../ingredients/salsa.md)**: 3 of our 17 recipes with flour tortilla have it, 62.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[cilantro](../ingredients/cilantro.md)**: 7 of our 17 recipes with flour tortilla have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[monterey jack](../ingredients/monterey-jack.md)**: 3 of our 17 recipes with flour tortilla have it, 34.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 17 recipes with flour tortilla have it, 10.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[lime](../ingredients/lime.md)**: 3 of our 17 recipes with flour tortilla have it, 13.6 times as often as by chance
+- **[chile flakes](../ingredients/chile-flakes.md)**: 3 of our 17 recipes with flour tortilla have it, 12.2 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 17 recipes with flour tortilla have it, 8.9 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 17 recipes with flour tortilla have it, 8.2 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 17 recipes with flour tortilla have it, 7.7 times as often as by chance
+- **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 17 recipes with flour tortilla have it, 7.6 times as often as by chance
 - **[guacamole](../ingredients/guacamole.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[enchilada sauce](../ingredients/enchilada-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
@@ -48,8 +50,8 @@ piece large: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 202
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 9 of 68 recipes
-- [american](../cuisines/american.md): in 8 of 473 recipes
+- [mexican](../cuisines/mexican.md): in 10 of 83 recipes
+- [american](../cuisines/american.md): in 8 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -83,16 +85,16 @@ Wheat tortilla wrap, to be filled (as-sold; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7815. A nutrient that is not listed is not known.
 
-## Recipes (16)
+## Recipes (17)
 
 - [Enchilada](../../catalogue/recipes/nl/enchilada.md)
 - [Sincronizada (Fried Ham and Cheese Tortilla Sandwich)](../../catalogue/recipes/s/sincronizada-fried-ham-and-cheese-tortilla-sandwich.md)
 - [Turkey Wrap](../../catalogue/recipes/t/turkey-wrap.md)
 - [Greek Chicken Wrap](../../catalogue/recipes/g/greek-chicken-wrap.md)
+- [Slow-cooked Chicken Tacos](../../catalogue/public-domain/chicken-tacos.md)
 - [Steak Tacos](../../catalogue/recipes/s/steak-tacos.md)
 - [Mesquite Chicken Wraps](../../catalogue/recipes/m/mesquite-chicken-wraps.md)
 - [Quesadilla](../../catalogue/recipes/q/quesadilla.md)
-- [Microwave Quesadilla](../../catalogue/recipes/m/microwave-quesadilla.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

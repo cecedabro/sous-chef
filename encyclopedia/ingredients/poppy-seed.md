@@ -17,14 +17,14 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 9 recipes with poppy seed have it, 15.7 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 9 recipes with poppy seed have it, 3.7 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 9 recipes with poppy seed have it, 10.8 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 10 recipes with poppy seed have it, 15.1 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 10 recipes with poppy seed have it, 10.1 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 10 recipes with poppy seed have it, 3.5 times as often as by chance
 - **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 3 of 186 recipes
+- [indian](../cuisines/indian.md): in 3 of 198 recipes
 
 ## Nutrition per 100 g
 
@@ -71,16 +71,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_25498](http://aims.fao.org/aos/agrovoc/c_25498) · [Britannica topic/poppy-seed](https://www.britannica.com/topic/poppy-seed)
 
-## Recipes (9)
+## Recipes (10)
 
 - [Poppyseed Chicken](../../catalogue/recipes/p/poppyseed-chicken.md)
+- [Challah Bread](../../catalogue/public-domain/challah-bread.md)
 - [Ghavoot (Iranian Nut and Seed Powder)](../../catalogue/recipes/g/ghavoot-iranian-nut-and-seed-powder.md)
 - [Rice Modak (Coconut Pastries) II](../../catalogue/recipes/r/rice-modak-coconut-pastries-ii.md)
 - [Germknödel (Plum and Poppy Seed Dumpling)](../../catalogue/recipes/g/germknodel-plum-and-poppy-seed-dumpling.md)
 - [Lemon Poppy Seed Muffins (Glazed)](../../catalogue/recipes/l/lemon-poppy-seed-muffins-glazed.md)
 - [Lemon Poppy Seed Pancakes](../../catalogue/recipes/l/lemon-poppy-seed-pancakes.md)
 - [Curried Chiles (Mirchi ka Salan)](../../catalogue/recipes/c/curried-chiles-mirchi-ka-salan.md)
-- [Prekmurska Gibanica (Slovenian Layered Strudel Cake)](../../catalogue/recipes/p/prekmurska-gibanica-slovenian-layered-strudel-cake.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

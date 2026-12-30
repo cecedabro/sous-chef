@@ -1,36 +1,36 @@
 # American cuisine
 
-Counted in our own 473 open recipes, so this shows what those cooks do, not a whole country. Background: [article](../../catalogue/cuisines/american.md).
+Counted in our own 492 open recipes, so this shows what those cooks do, not a whole country. Background: [article](../../catalogue/cuisines/american.md).
 
 ## Spices and herbs that stand out
 
 - [chipotle powder](../ingredients/chipotle-powder.md): in 8 recipes, 6 times as often as in all recipes
 - [cajun seasoning](../ingredients/cajun-seasoning.md): in 4 recipes, 6 times as often as in all recipes
-- [chili powder](../ingredients/chili-powder.md): in 30 recipes, 6 times as often as in all recipes
-- [hickory smoke powder](../ingredients/hickory-smoke-powder.md): in 3 recipes, 4 times as often as in all recipes
-- [garlic salt](../ingredients/garlic-salt.md): in 5 recipes, 4 times as often as in all recipes
-- [celery seed](../ingredients/celery-seed.md): in 4 recipes, 3 times as often as in all recipes
-- [onion powder](../ingredients/onion-powder.md): in 9 recipes, 3 times as often as in all recipes
-- [mustard powder](../ingredients/mustard-powder.md): in 10 recipes, 2.9 times as often as in all recipes
+- [old bay seasoning](../ingredients/old-bay-seasoning.md): in 3 recipes, 6 times as often as in all recipes
+- [chili powder](../ingredients/chili-powder.md): in 30 recipes, 5 times as often as in all recipes
+- [hickory smoke powder](../ingredients/hickory-smoke-powder.md): in 3 recipes, 5 times as often as in all recipes
+- [celery seed](../ingredients/celery-seed.md): in 6 recipes, 4 times as often as in all recipes
+- [garlic salt](../ingredients/garlic-salt.md): in 6 recipes, 4 times as often as in all recipes
+- [onion powder](../ingredients/onion-powder.md): in 11 recipes, 3 times as often as in all recipes
+- [mustard powder](../ingredients/mustard-powder.md): in 11 recipes, 3 times as often as in all recipes
 - [italian seasoning](../ingredients/italian-seasoning.md): in 6 recipes, 2.7 times as often as in all recipes
-- [garlic powder](../ingredients/garlic-powder.md): in 30 recipes, 2.4 times as often as in all recipes
-- [chile flakes](../ingredients/chile-flakes.md): in 15 recipes, 2.3 times as often as in all recipes
-- [barbecue rub](../ingredients/barbecue-rub.md): in 10 recipes, 2.1 times as often as in all recipes
+- [garlic powder](../ingredients/garlic-powder.md): in 32 recipes, 2.4 times as often as in all recipes
+- [barbecue rub](../ingredients/barbecue-rub.md): in 10 recipes, 2.2 times as often as in all recipes
 
 ## Other ingredients that stand out
 
-- [relish](../ingredients/relish.md): in 3 recipes, and in no other cuisine we have
 - [chipotle](../ingredients/chipotle.md): in 5 recipes, and in no other cuisine we have
-- [guacamole](../ingredients/guacamole.md): in 5 recipes, 7 times as often as in all recipes
+- [guacamole](../ingredients/guacamole.md): in 5 recipes, 8 times as often as in all recipes
 - [tortilla chips](../ingredients/tortilla-chips.md): in 6 recipes, 7 times as often as in all recipes
+- [relish](../ingredients/relish.md): in 3 recipes, 7 times as often as in all recipes
 - [chipotle in adobo](../ingredients/chipotle-in-adobo.md): in 6 recipes, 7 times as often as in all recipes
-- [pepperoni](../ingredients/pepperoni.md): in 5 recipes, 6 times as often as in all recipes
-- [cream of chicken soup](../ingredients/cream-of-chicken-soup.md): in 4 recipes, 6 times as often as in all recipes
 - [bourbon](../ingredients/bourbon.md): in 4 recipes, 6 times as often as in all recipes
 - [adobo sauce](../ingredients/adobo-sauce.md): in 6 recipes, 6 times as often as in all recipes
-- [cooking spray](../ingredients/cooking-spray.md): in 10 recipes, 6 times as often as in all recipes
-- [beef chuck](../ingredients/beef-chuck.md): in 5 recipes, 6 times as often as in all recipes
-- [turkey](../ingredients/turkey.md): in 6 recipes, 5 times as often as in all recipes
+- [cooking spray](../ingredients/cooking-spray.md): in 11 recipes, 6 times as often as in all recipes
+- [turkey](../ingredients/turkey.md): in 7 recipes, 6 times as often as in all recipes
+- [pepperoni](../ingredients/pepperoni.md): in 5 recipes, 6 times as often as in all recipes
+- [refried beans](../ingredients/refried-beans.md): in 3 recipes, 6 times as often as in all recipes
+- [pizza sauce](../ingredients/pizza-sauce.md): in 3 recipes, 6 times as often as in all recipes
 
 ## Flavours that return in threes
 

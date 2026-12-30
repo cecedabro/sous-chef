@@ -13,14 +13,14 @@ Rhizome of several plants from the ginger family (Zingiberaceae). [Wikipedia](ht
 
 ## Goes with
 
-- **[shallot](../ingredients/shallot.md)**: 6 of our 7 recipes with galangal have it, 45.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[lemongrass](../ingredients/lemongrass.md)**: 4 of our 7 recipes with galangal have it, 142.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 7 recipes with galangal have it, 182.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[turmeric](../ingredients/turmeric.md)**: 5 of our 7 recipes with galangal have it, 20.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 7 recipes with galangal have it, 35.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[ginger](../ingredients/ginger.md)**: 5 of our 7 recipes with galangal have it, 15.9 times as often as by chance
+- **[shallot](../ingredients/shallot.md)**: 6 of our 8 recipes with galangal have it, 39.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[lemongrass](../ingredients/lemongrass.md)**: 4 of our 8 recipes with galangal have it, 136.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[candlenut](../ingredients/candlenut.md)**: 3 of our 8 recipes with galangal have it, 347.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 8 recipes with galangal have it, 173.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
+- **[turmeric](../ingredients/turmeric.md)**: 5 of our 8 recipes with galangal have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 8 recipes with galangal have it, 31.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[ginger](../ingredients/ginger.md)**: 6 of our 8 recipes with galangal have it, 15.8 times as often as by chance
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.72); in 2 of our own recipes
-- **[candlenut](../ingredients/candlenut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.67); in 2 of our own recipes
 - **[fresh turmeric](../ingredients/fresh-turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); not in our own recipes
 - **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[tamarind](../ingredients/tamarind.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
@@ -31,6 +31,7 @@ Rhizome of several plants from the ginger family (Zingiberaceae). [Wikipedia](ht
 - **[tamarind paste](../ingredients/tamarind-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[chili pepper](../ingredients/chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[thai chili](../ingredients/thai-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 
 ## In threes
 
@@ -39,7 +40,7 @@ Rhizome of several plants from the ginger family (Zingiberaceae). [Wikipedia](ht
 - [galangal](../ingredients/galangal.md) + [ginger](../ingredients/ginger.md) + [turmeric](../ingredients/turmeric.md): 4 recipes
 - [galangal](../ingredients/galangal.md) + [lemongrass](../ingredients/lemongrass.md) + [shallot](../ingredients/shallot.md): 4 recipes
 - [galangal](../ingredients/galangal.md) + [lemongrass](../ingredients/lemongrass.md) + [turmeric](../ingredients/turmeric.md): 4 recipes
-- [galangal](../ingredients/galangal.md) + [ginger](../ingredients/ginger.md) + [kaffir lime leaf](../ingredients/kaffir-lime-leaf.md): 3 recipes
+- [candlenut](../ingredients/candlenut.md) + [galangal](../ingredients/galangal.md) + [ginger](../ingredients/ginger.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -55,7 +56,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Galangal), 
 
 ## Cuisines that use it most
 
-- [indonesian](../cuisines/indonesian.md): in 5 of 36 recipes
+- [indonesian](../cuisines/indonesian.md): in 6 of 37 recipes
 
 ## Nutrition per 100 g
 
@@ -90,11 +91,12 @@ Ginger, fresh (raw; the closest food in the table).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-890. A nutrient that is not listed is not known.
 
-## Recipes (7)
+## Recipes (8)
 
 - [Rijst met kokos en mango chutney](../../catalogue/recipes/nl/rijst-met-kokos-en-mango-chutney.md)
 - [Sayur Asem (Indonesian Tamarind Vegetable Soup)](../../catalogue/recipes/s/sayur-asem-indonesian-tamarind-vegetable-soup.md)
 - [Atjar tjampoer](../../catalogue/recipes/nl/atjar-tjampoer.md)
+- [Mee Soto](../../catalogue/public-domain/mee-soto.md)
 - [Burmese Pork Curry](../../catalogue/recipes/b/burmese-pork-curry.md)
 - [Rendang (Indonesian Beef and Coconut Stew)](../../catalogue/recipes/r/rendang-indonesian-beef-and-coconut-stew.md)
 - [Rendang](../../catalogue/recipes/nl/rendang.md)

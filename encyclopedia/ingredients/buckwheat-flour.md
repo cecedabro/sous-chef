@@ -72,8 +72,9 @@ That table has no number for these, so they come from another one: Folate (vitam
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (6)
+## Recipes (7)
 
+- [Breton Crêpes (Breton Galettes)](../../catalogue/public-domain/breton-crepes.md)
 - [Buckwheat Crêpes](../../catalogue/recipes/b/buckwheat-crepes.md)
 - [Balkenbrij](../../catalogue/recipes/nl/balkenbrij.md)
 - [Boekweitkoek](../../catalogue/recipes/nl/boekweitkoek.md)

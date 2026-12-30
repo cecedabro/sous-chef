@@ -29,12 +29,14 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 9 recipes with quark have it, 14.4 times as often as by chance
-- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
+- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 3 of our 10 recipes with quark have it, 35.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 5 of our 10 recipes with quark have it, 16.9 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 6 of our 10 recipes with quark have it, 3.0 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 6 of our 10 recipes with quark have it, 3.0 times as often as by chance
 
 ## Cuisines that use it most
 
-- [austrian](../cuisines/austrian.md): in 4 of 35 recipes
+- [austrian](../cuisines/austrian.md): in 4 of 39 recipes
 
 ## Nutrition per 100 g
 
@@ -79,16 +81,16 @@ That table has no number for these, so they come from another one: Saturated fat
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (9)
+## Recipes (10)
 
 - [Bananenvla](../../catalogue/recipes/nl/bananenvla.md)
 - [Kwarktaart met bosbessen](../../catalogue/recipes/nl/kwarktaart-met-bosbessen.md)
 - [Knoflooksaus op kwarkbasis](../../catalogue/recipes/nl/knoflooksaus-op-kwarkbasis.md)
 - [Pastries Filled with Jam (Marmeladetascherl)](../../catalogue/recipes/p/pastries-filled-with-jam-marmeladetascherl.md)
+- [Quarkbällchen – Fried curd balls](../../catalogue/public-domain/quarkbaellchen.md)
 - [Strawberry Dumplings](../../catalogue/recipes/s/strawberry-dumplings.md)
 - [Austrian Apricot Dumplings (Marillenknödel)](../../catalogue/recipes/a/austrian-apricot-dumplings-marillenknodel.md)
 - [Zaadjestaart](../../catalogue/recipes/nl/zaadjestaart.md)
-- [Holzknechtnocken with Strawberry Curd au Gratin](../../catalogue/recipes/h/holzknechtnocken-with-strawberry-curd-au-gratin.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

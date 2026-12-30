@@ -32,17 +32,18 @@ Class of soup and cooking stock used in Japanese cuisines. [Wikipedia](https://e
 
 ## Cuisines that use it most
 
-- [japanese](../cuisines/japanese.md): in 3 of 40 recipes
+- [japanese](../cuisines/japanese.md): in 3 of 46 recipes
 
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.
 
-## Recipes (3)
+## Recipes (4)
 
 - [Simple Restaurant Miso Soup](../../catalogue/recipes/s/simple-restaurant-miso-soup.md)
 - [Agedashi Tofu](../../catalogue/recipes/a/agedashi-tofu.md)
 - [Gyudon (Japanese Beef and Rice Bowl)](../../catalogue/recipes/g/gyudon-japanese-beef-and-rice-bowl.md)
+- [Clam Chowder](../../catalogue/public-domain/clam-chowder.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

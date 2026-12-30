@@ -17,18 +17,18 @@ decilitre cubes: about 34.7 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[zucchini](../ingredients/zucchini.md)**: 6 of our 42 recipes with eggplant have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[tomato](../ingredients/tomato.md)**: 17 of our 42 recipes with eggplant have it, 4.6 times as often as by chance
-- **[tahini](../ingredients/tahini.md)**: 3 of our 42 recipes with eggplant have it, 23.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[okra](../ingredients/okra.md)**: 6 of our 42 recipes with eggplant have it, 22.5 times as often as by chance
-- **[squash](../ingredients/squash.md)**: 3 of our 42 recipes with eggplant have it, 43.3 times as often as by chance
-- **[chile powder](../ingredients/chile-powder.md)**: 4 of our 42 recipes with eggplant have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[turmeric](../ingredients/turmeric.md)**: 5 of our 42 recipes with eggplant have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[basil](../ingredients/basil.md)**: 6 of our 42 recipes with eggplant have it, 5.4 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 15 of our 42 recipes with eggplant have it, 2.4 times as often as by chance
-- **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 42 recipes with eggplant have it, 12.1 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 5 of our 42 recipes with eggplant have it, 5.7 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 16 of our 42 recipes with eggplant have it, 2.1 times as often as by chance
+- **[zucchini](../ingredients/zucchini.md)**: 6 of our 45 recipes with eggplant have it, 16.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[tomato](../ingredients/tomato.md)**: 18 of our 45 recipes with eggplant have it, 4.6 times as often as by chance
+- **[okra](../ingredients/okra.md)**: 6 of our 45 recipes with eggplant have it, 22.9 times as often as by chance
+- **[tahini](../ingredients/tahini.md)**: 3 of our 45 recipes with eggplant have it, 22.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[squash](../ingredients/squash.md)**: 4 of our 45 recipes with eggplant have it, 41.1 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 6 of our 45 recipes with eggplant have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[olive oil](../ingredients/olive-oil.md)**: 18 of our 45 recipes with eggplant have it, 2.6 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 7 of our 45 recipes with eggplant have it, 5.5 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 4 of our 45 recipes with eggplant have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[pumpkin](../ingredients/pumpkin.md)**: 3 of our 45 recipes with eggplant have it, 11.9 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 45 recipes with eggplant have it, 5.1 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 16 of our 45 recipes with eggplant have it, 2.1 times as often as by chance
 - **[curry leaf](../ingredients/curry-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[ghee](../ingredients/ghee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
@@ -38,12 +38,12 @@ decilitre cubes: about 34.7 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## In threes
 
+- [carrot](../ingredients/carrot.md) + [eggplant](../ingredients/eggplant.md) + [potato](../ingredients/potato.md): 5 recipes
+- [basil](../ingredients/basil.md) + [eggplant](../ingredients/eggplant.md) + [tomato](../ingredients/tomato.md): 4 recipes
 - [bell pepper](../ingredients/bell-pepper.md) + [eggplant](../ingredients/eggplant.md) + [zucchini](../ingredients/zucchini.md): 4 recipes
-- [carrot](../ingredients/carrot.md) + [eggplant](../ingredients/eggplant.md) + [potato](../ingredients/potato.md): 4 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [eggplant](../ingredients/eggplant.md) + [turmeric](../ingredients/turmeric.md): 4 recipes
 - [eggplant](../ingredients/eggplant.md) + [okra](../ingredients/okra.md) + [tomato](../ingredients/tomato.md): 4 recipes
 - [eggplant](../ingredients/eggplant.md) + [tomato](../ingredients/tomato.md) + [zucchini](../ingredients/zucchini.md): 4 recipes
-- [basil](../ingredients/basil.md) + [eggplant](../ingredients/eggplant.md) + [tomato](../ingredients/tomato.md): 3 recipes
-- [bell pepper](../ingredients/bell-pepper.md) + [eggplant](../ingredients/eggplant.md) + [tomato](../ingredients/tomato.md): 3 recipes
 
 ## Choosing and keeping
 
@@ -63,8 +63,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Eggplant), 
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 6 of 186 recipes
-- [italian](../cuisines/italian.md): in 3 of 164 recipes
+- [indian](../cuisines/indian.md): in 7 of 198 recipes
 
 ## Nutrition per 100 g
 
@@ -113,16 +112,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/eggplant](https://www.britannica.com/plant/eggplant) · [GBIF 2930617](https://www.gbif.org/species/2930617) · [NCBI taxonomy 4111](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4111) · [World Flora Online wfo-0001029464](https://www.worldfloraonline.org/taxon/wfo-0001029464)
 
-## Recipes (42)
+## Recipes (45)
 
 - [Nigerian Eggplant Fufu](../../catalogue/recipes/n/nigerian-eggplant-fufu.md)
 - [Eggplant Parmesan (Melanzane alla Parmigiana) II](../../catalogue/recipes/e/eggplant-parmesan-melanzane-alla-parmigiana-ii.md)
+- [Zarangollo](../../catalogue/public-domain/zarangollo.md)
 - [Romanian Roasted Eggplant Spread I](../../catalogue/recipes/r/romanian-roasted-eggplant-spread-i.md)
 - [Romanian Roasted Eggplant Spread II](../../catalogue/recipes/r/romanian-roasted-eggplant-spread-ii.md)
 - [Eggplant and Tahini (Moutabbal)](../../catalogue/recipes/e/eggplant-and-tahini-moutabbal.md)
 - [Grilled Eggplant with Garlic Butter](../../catalogue/recipes/g/grilled-eggplant-with-garlic-butter.md)
 - [Aubergines in tomatensaus](../../catalogue/recipes/nl/aubergines-in-tomatensaus.md)
-- [Baingan Bartha (South Indian Eggplant with Coconut and Chili) I](../../catalogue/recipes/b/baingan-bartha-south-indian-eggplant-with-coconut-and-chili-i.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

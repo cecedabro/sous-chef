@@ -16,11 +16,11 @@ Puréed apples. [Wikipedia](https://en.wikipedia.org/wiki/Apple_sauce) · [Neder
 
 ## Goes with
 
-- **[baking soda](../ingredients/baking-soda.md)**: 4 of our 9 recipes with applesauce have it, 14.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 9 recipes with applesauce have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 9 recipes with applesauce have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[flour](../ingredients/flour.md)**: 5 of our 9 recipes with applesauce have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 9 recipes with applesauce have it, 8.1 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 4 of our 10 recipes with applesauce have it, 13.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 10 recipes with applesauce have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 10 recipes with applesauce have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[flour](../ingredients/flour.md)**: 5 of our 10 recipes with applesauce have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 10 recipes with applesauce have it, 7.2 times as often as by chance
 - **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[buttermilk](../ingredients/buttermilk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[wheat bran](../ingredients/wheat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -73,8 +73,9 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (9)
+## Recipes (10)
 
+- [Älplermagronen (Alpine macaroni)](../../catalogue/public-domain/aelplermagronen.md)
 - [Broodschotel](../../catalogue/recipes/nl/broodschotel.md)
 - [Potato Pancakes](../../catalogue/recipes/p/potato-pancakes.md)
 - [Sirniki (Russian Cheese Fritters)](../../catalogue/recipes/s/sirniki-russian-cheese-fritters.md)
@@ -82,7 +83,6 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Buckwheat Ginger Banana Cake with Chocolate](../../catalogue/recipes/b/buckwheat-ginger-banana-cake-with-chocolate.md)
 - [Filosoof](../../catalogue/recipes/nl/filosoof.md)
 - [Applesauce Cake](../../catalogue/recipes/a/applesauce-cake.md)
-- [Vegan Gingerbread Cake](../../catalogue/recipes/v/vegan-gingerbread-cake.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

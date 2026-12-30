@@ -29,18 +29,18 @@ decilitre: about 42.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[ricotta](../ingredients/ricotta.md)**: 12 of our 112 recipes with parmesan have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[italian sausage](../ingredients/italian-sausage.md)**: 7 of our 112 recipes with parmesan have it, 29.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[basil](../ingredients/basil.md)**: 24 of our 112 recipes with parmesan have it, 8.1 times as often as by chance
-- **[marinara sauce](../ingredients/marinara-sauce.md)**: 6 of our 112 recipes with parmesan have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[olive oil](../ingredients/olive-oil.md)**: 48 of our 112 recipes with parmesan have it, 2.9 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 19 of our 112 recipes with parmesan have it, 7.6 times as often as by chance
-- **[cottage cheese](../ingredients/cottage-cheese.md)**: 6 of our 112 recipes with parmesan have it, 15.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[risotto rice](../ingredients/risotto-rice.md)**: 5 of our 112 recipes with parmesan have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[parsley](../ingredients/parsley.md)**: 24 of our 112 recipes with parmesan have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[spaghetti](../ingredients/spaghetti.md)**: 10 of our 112 recipes with parmesan have it, 13.5 times as often as by chance
-- **[italian seasoning](../ingredients/italian-seasoning.md)**: 8 of our 112 recipes with parmesan have it, 15.2 times as often as by chance
-- **[tomato sauce](../ingredients/tomato-sauce.md)**: 9 of our 112 recipes with parmesan have it, 7.9 times as often as by chance
+- **[ricotta](../ingredients/ricotta.md)**: 13 of our 133 recipes with parmesan have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[italian sausage](../ingredients/italian-sausage.md)**: 8 of our 133 recipes with parmesan have it, 25.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[basil](../ingredients/basil.md)**: 27 of our 133 recipes with parmesan have it, 7.2 times as often as by chance
+- **[risotto rice](../ingredients/risotto-rice.md)**: 7 of our 133 recipes with parmesan have it, 20.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[olive oil](../ingredients/olive-oil.md)**: 57 of our 133 recipes with parmesan have it, 2.8 times as often as by chance
+- **[marinara sauce](../ingredients/marinara-sauce.md)**: 6 of our 133 recipes with parmesan have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[parsley](../ingredients/parsley.md)**: 29 of our 133 recipes with parmesan have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 20 of our 133 recipes with parmesan have it, 6.8 times as often as by chance
+- **[cottage cheese](../ingredients/cottage-cheese.md)**: 6 of our 133 recipes with parmesan have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[spaghetti](../ingredients/spaghetti.md)**: 11 of our 133 recipes with parmesan have it, 11.3 times as often as by chance
+- **[italian seasoning](../ingredients/italian-seasoning.md)**: 9 of our 133 recipes with parmesan have it, 14.9 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 15 of our 133 recipes with parmesan have it, 4.4 times as often as by chance
 - **[half and half](../ingredients/half-and-half.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
@@ -55,9 +55,8 @@ decilitre: about 42.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 38 of 164 recipes
-- [greek](../cuisines/greek.md): in 3 of 30 recipes
-- [american](../cuisines/american.md): in 19 of 473 recipes
+- [italian](../cuisines/italian.md): in 54 of 211 recipes
+- [greek](../cuisines/greek.md): in 3 of 34 recipes
 
 ## Nutrition per 100 g
 
@@ -103,8 +102,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/Parmesan](https://www.britannica.com/topic/Parmesan)
 
-## Recipes (112)
+## Recipes (133)
 
+- [Lasagna](../../catalogue/public-domain/lasagna.md)
 - [Alfredo Sauce](../../catalogue/recipes/a/alfredo-sauce.md)
 - [Crunchy Baked Chicken](../../catalogue/recipes/c/crunchy-baked-chicken.md)
 - [Green Bean Casserole with Pimento](../../catalogue/recipes/g/green-bean-casserole-with-pimento.md)
@@ -112,7 +112,6 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Semolina Minestrone](../../catalogue/recipes/s/semolina-minestrone.md)
 - [Agnolotti Pasta Soup (Agnolotti in Brodo)](../../catalogue/recipes/a/agnolotti-pasta-soup-agnolotti-in-brodo.md)
 - [Risotto](../../catalogue/recipes/nl/risotto.md)
-- [Spaghetti met herfstpaddenstoelen](../../catalogue/recipes/nl/spaghetti-met-herfstpaddenstoelen.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -68,8 +68,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [FoodOn 00002734](http://purl.obolibrary.org/obo/FOODON_00002734)
 
-## Recipes (2)
+## Recipes (3)
 
+- [Medieval Beef Soup](../../catalogue/public-domain/medieval-beef-soup.md)
 - [Pasties](../../catalogue/recipes/p/pasties.md)
 - [Beef Croquettes](../../catalogue/recipes/b/beef-croquettes.md)
 

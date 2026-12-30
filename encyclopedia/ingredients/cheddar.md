@@ -21,18 +21,18 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: 3 of our 58 recipes with cheddar have it, 36.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[tortilla chips](../ingredients/tortilla-chips.md)**: 3 of our 58 recipes with cheddar have it, 27.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[salsa](../ingredients/salsa.md)**: 3 of our 58 recipes with cheddar have it, 18.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[garlic salt](../ingredients/garlic-salt.md)**: 4 of our 58 recipes with cheddar have it, 24.4 times as often as by chance
-- **[chili powder](../ingredients/chili-powder.md)**: 6 of our 58 recipes with cheddar have it, 9.2 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 7 of our 58 recipes with cheddar have it, 6.1 times as often as by chance
-- **[bacon](../ingredients/bacon.md)**: 7 of our 58 recipes with cheddar have it, 4.7 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 6 of our 58 recipes with cheddar have it, 4.9 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 15 of our 58 recipes with cheddar have it, 2.3 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 7 of our 58 recipes with cheddar have it, 3.5 times as often as by chance
-- **[dijon mustard](../ingredients/dijon-mustard.md)**: 4 of our 58 recipes with cheddar have it, 6.0 times as often as by chance
-- **[mustard powder](../ingredients/mustard-powder.md)**: 3 of our 58 recipes with cheddar have it, 7.1 times as often as by chance
+- **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: 3 of our 65 recipes with cheddar have it, 30.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[tortilla chips](../ingredients/tortilla-chips.md)**: 3 of our 65 recipes with cheddar have it, 26.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[salsa](../ingredients/salsa.md)**: 3 of our 65 recipes with cheddar have it, 16.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[garlic salt](../ingredients/garlic-salt.md)**: 4 of our 65 recipes with cheddar have it, 19.0 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 20 of our 65 recipes with cheddar have it, 2.6 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 8 of our 65 recipes with cheddar have it, 6.2 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 6 of our 65 recipes with cheddar have it, 8.2 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 8 of our 65 recipes with cheddar have it, 4.7 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 7 of our 65 recipes with cheddar have it, 4.9 times as often as by chance
+- **[dijon mustard](../ingredients/dijon-mustard.md)**: 4 of our 65 recipes with cheddar have it, 5.2 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 11 of our 65 recipes with cheddar have it, 2.4 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 7 of our 65 recipes with cheddar have it, 3.1 times as often as by chance
 - **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[cottage cheese](../ingredients/cottage-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
@@ -54,8 +54,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cheddar_Che
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 22 of 473 recipes
-- [mexican](../cuisines/mexican.md): in 3 of 68 recipes
+- [american](../cuisines/american.md): in 23 of 492 recipes
+- [mexican](../cuisines/mexican.md): in 3 of 83 recipes
 
 ## Nutrition per 100 g
 
@@ -104,16 +104,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_203707f0](http://aims.fao.org/aos/agrovoc/c_203707f0) · [Britannica topic/cheddar-cheese](https://www.britannica.com/topic/cheddar-cheese) · [FoodOn 03302458](http://purl.obolibrary.org/obo/FOODON_03302458)
 
-## Recipes (58)
+## Recipes (65)
 
 - [Frito Pie (Baked)](../../catalogue/recipes/f/frito-pie-baked.md)
 - [Grilled Cheese Sandwich II](../../catalogue/recipes/g/grilled-cheese-sandwich-ii.md)
 - [Easy Nachos](../../catalogue/recipes/e/easy-nachos.md)
 - [Fried Cheese Balls with Sausage](../../catalogue/recipes/f/fried-cheese-balls-with-sausage.md)
 - [Nachos](../../catalogue/recipes/n/nachos.md)
+- [Cheddar-Crusted Chicken](../../catalogue/public-domain/cheddar-crusted-chicken.md)
 - [Four Cheese Pizza](../../catalogue/recipes/f/four-cheese-pizza.md)
 - [Macho Nachos](../../catalogue/recipes/m/macho-nachos.md)
-- [Sausage-Egg Breakfast Dish](../../catalogue/recipes/s/sausage-egg-breakfast-dish.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

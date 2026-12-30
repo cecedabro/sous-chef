@@ -13,10 +13,10 @@ Species of plant, Tamarind. Latin: *Tamarindus indica*. [Wikipedia](https://en.w
 
 ## Goes with
 
-- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 11 recipes with tamarind have it, 35.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[turmeric](../ingredients/turmeric.md)**: 3 of our 11 recipes with tamarind have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 11 recipes with tamarind have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[chile powder](../ingredients/chile-powder.md)**: 3 of our 11 recipes with tamarind have it, 14.1 times as often as by chance
+- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 11 recipes with tamarind have it, 36.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[turmeric](../ingredients/turmeric.md)**: 3 of our 11 recipes with tamarind have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 11 recipes with tamarind have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[chile powder](../ingredients/chile-powder.md)**: 3 of our 11 recipes with tamarind have it, 14.8 times as often as by chance
 - **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 2 of our own recipes
 - **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
@@ -36,7 +36,7 @@ Species of plant, Tamarind. Latin: *Tamarindus indica*. [Wikipedia](https://en.w
 
 ## Cuisines that use it most
 
-- [thai](../cuisines/thai.md): in 3 of 40 recipes
+- [thai](../cuisines/thai.md): in 3 of 44 recipes
 
 ## Nutrition per 100 g
 

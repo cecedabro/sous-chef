@@ -17,18 +17,18 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[cumin](../ingredients/cumin.md)**: 76 of our 147 recipes with turmeric have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 55 of our 147 recipes with turmeric have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.70)
-- **[chile powder](../ingredients/chile-powder.md)**: 41 of our 147 recipes with turmeric have it, 14.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
-- **[cilantro](../ingredients/cilantro.md)**: 57 of our 147 recipes with turmeric have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 25 of our 147 recipes with turmeric have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[ginger](../ingredients/ginger.md)**: 40 of our 147 recipes with turmeric have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[garam masala](../ingredients/garam-masala.md)**: 19 of our 147 recipes with turmeric have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 18 of our 147 recipes with turmeric have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 26 of our 147 recipes with turmeric have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 71 of our 147 recipes with turmeric have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[asafoetida](../ingredients/asafoetida.md)**: 14 of our 147 recipes with turmeric have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
-- **[garlic paste](../ingredients/garlic-paste.md)**: 11 of our 147 recipes with turmeric have it, 21.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[cumin](../ingredients/cumin.md)**: 79 of our 156 recipes with turmeric have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 58 of our 156 recipes with turmeric have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.70)
+- **[chile powder](../ingredients/chile-powder.md)**: 43 of our 156 recipes with turmeric have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
+- **[cilantro](../ingredients/cilantro.md)**: 58 of our 156 recipes with turmeric have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 25 of our 156 recipes with turmeric have it, 16.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[ginger](../ingredients/ginger.md)**: 45 of our 156 recipes with turmeric have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[garam masala](../ingredients/garam-masala.md)**: 19 of our 156 recipes with turmeric have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 18 of our 156 recipes with turmeric have it, 16.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 26 of our 156 recipes with turmeric have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 73 of our 156 recipes with turmeric have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[garlic paste](../ingredients/garlic-paste.md)**: 12 of our 156 recipes with turmeric have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[asafoetida](../ingredients/asafoetida.md)**: 14 of our 156 recipes with turmeric have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
@@ -45,7 +45,7 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## In threes
 
 - [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 42 recipes
-- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 40 recipes
+- [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md): 42 recipes
 - [cumin](../ingredients/cumin.md) + [tomato](../ingredients/tomato.md) + [turmeric](../ingredients/turmeric.md): 32 recipes
 - [cilantro](../ingredients/cilantro.md) + [coriander seed](../ingredients/coriander-seed.md) + [turmeric](../ingredients/turmeric.md): 27 recipes
 - [cumin](../ingredients/cumin.md) + [paprika](../ingredients/paprika.md) + [turmeric](../ingredients/turmeric.md): 27 recipes
@@ -58,8 +58,8 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Cuisines that use it most
 
 - [ethiopian](../cuisines/ethiopian.md): in 20 of 39 recipes
-- [indian](../cuisines/indian.md): in 57 of 186 recipes
-- [indonesian](../cuisines/indonesian.md): in 5 of 36 recipes
+- [indian](../cuisines/indian.md): in 61 of 198 recipes
+- [indonesian](../cuisines/indonesian.md): in 5 of 37 recipes
 
 ## Nutrition per 100 g
 
@@ -105,16 +105,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_2034](http://aims.fao.org/aos/agrovoc/c_2034) · [Britannica plant/turmeric](https://www.britannica.com/plant/turmeric) · [GBIF 2757624](https://www.gbif.org/species/2757624) · [NCBI taxonomy 136217](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=136217) · [World Flora Online wfo-0000365771](https://www.worldfloraonline.org/taxon/wfo-0000365771)
 
-## Recipes (147)
+## Recipes (156)
 
 - [Khichdi (South Asian Rice and Lentils)](../../catalogue/recipes/k/khichdi-south-asian-rice-and-lentils.md)
+- [Popcorn, a fuller recipe](../../catalogue/public-domain/popcorn.md)
 - [Langar Dal](../../catalogue/recipes/l/langar-dal.md)
 - [Pickled Green Mango (Aavakaaya)](../../catalogue/recipes/p/pickled-green-mango-aavakaaya.md)
+- [Turmeric Flatbread](../../catalogue/public-domain/turmeric-flatbread.md)
 - [Tamil Spice Mix (Milagai Podi)](../../catalogue/recipes/t/tamil-spice-mix-milagai-podi.md)
 - [Bengal Potatoes](../../catalogue/recipes/b/bengal-potatoes.md)
 - [Indian Mango, Chilli Powder, and Cumin Condiment (Chhundo)](../../catalogue/recipes/i/indian-mango-chilli-powder-and-cumin-condiment-chhundo.md)
-- [Spiced Kefir](../../catalogue/recipes/s/spiced-kefir.md)
-- [Sylheti Tangy Curry](../../catalogue/recipes/s/sylheti-tangy-curry.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

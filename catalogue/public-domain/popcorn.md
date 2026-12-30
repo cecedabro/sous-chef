@@ -1,0 +1,26 @@
+---
+title: "Popcorn, a fuller recipe"
+source: "https://github.com/ronaldl29/public-domain-recipes/blob/cf36838fc221e70331652ca145e9c193bfaaca52/content/popcorn.md"
+revision: "3c939fd"
+license: "Unlicense (public domain)"
+category: "Snack recipes"
+quality: "B"
+---
+
+# Popcorn, a fuller recipe
+
+## Ingredients
+
+- 1/3 cup popcorn kernels
+- 3 tbsp coconut oil
+- Finely ground salt
+- Turmeric (optional)
+
+## Procedure
+
+1. Place oil and 3 test kernels into a high-sided and heat-retaining pot over med-high heat. The un-displaced oil won't cover the bottom, so ensure the test kernels are actually touching it.
+1. Wait for all 3 of the kernels to pop. The pot and oil are at the right temperature when this happens.
+1. Remove pot from heat and add the rest of the kernels. Ensure they all get nice and oily by swirling the pot or mixing them with a wooden spoon.
+1. Allow 30 seconds for heat to evenly spread through the kernels. It helps them all pop at the same time.
+1. Return to heat and a cover with a wide strainer as a cover. This allows you to release as much steam as possible, which is your main enemy. You can use a regular pot lid insted but it's less effective for releasing steam.
+1. When the corn is all popped, pour it into a bowl and toss with salt and/or whatever else you like to put on it. Turmeric will make popcorn yellow and add a traditional taste.

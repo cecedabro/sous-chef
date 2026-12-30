@@ -17,7 +17,7 @@ piece: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 11 recipes with rhubarb have it, 7.1 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 11 recipes with rhubarb have it, 7.4 times as often as by chance
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 11 recipes with rhubarb have it, 11.4 times as often as by chance
 - **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[tapioca pearls](../ingredients/tapioca-pearls.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
@@ -33,8 +33,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Rhubarb), C
 
 ## Cuisines that use it most
 
-- [british](../cuisines/british.md): in 3 of 82 recipes
-- [american](../cuisines/american.md): in 3 of 473 recipes
+- [british](../cuisines/british.md): in 3 of 87 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 

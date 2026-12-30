@@ -21,9 +21,9 @@ decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[baguette](../ingredients/baguette.md)**: 4 of our 12 recipes with gruyère have it, 70.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[nutmeg](../ingredients/nutmeg.md)**: 6 of our 12 recipes with gruyère have it, 12.2 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 12 recipes with gruyère have it, 7.2 times as often as by chance
+- **[baguette](../ingredients/baguette.md)**: 4 of our 13 recipes with gruyère have it, 67.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[nutmeg](../ingredients/nutmeg.md)**: 6 of our 13 recipes with gruyère have it, 11.1 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 13 recipes with gruyère have it, 6.7 times as often as by chance
 - **[kirsch](../ingredients/kirsch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[chard](../ingredients/chard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -36,7 +36,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Gruy%C3%A8r
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 5 of 94 recipes
+- [french](../cuisines/french.md): in 6 of 108 recipes
 
 ## Nutrition per 100 g
 
@@ -83,16 +83,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/Gruyere](https://www.britannica.com/topic/Gruyere)
 
-## Recipes (12)
+## Recipes (13)
 
 - [Sauce Mornay](../../catalogue/recipes/s/sauce-mornay.md)
 - [Cheese Spaetzle](../../catalogue/recipes/c/cheese-spaetzle.md)
+- [Farci tomatoes](../../catalogue/public-domain/farci-tomatoes.md)
 - [Potato Gratin](../../catalogue/recipes/p/potato-gratin.md)
 - [Steak, Bacon, and Gruyere Paninis](../../catalogue/recipes/s/steak-bacon-and-gruyere-paninis.md)
 - [Aardappelgratin](../../catalogue/recipes/nl/aardappelgratin.md)
 - [Fondue Neuchateloise](../../catalogue/recipes/f/fondue-neuchateloise.md)
 - [Kaasfondue](../../catalogue/recipes/nl/kaasfondue.md)
-- [French Onion Soup](../../catalogue/recipes/f/french-onion-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

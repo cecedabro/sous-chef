@@ -17,30 +17,30 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[parsley](../ingredients/parsley.md)**: 226 of our 1331 recipes with black pepper have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[olive oil](../ingredients/olive-oil.md)**: 380 of our 1331 recipes with black pepper have it, 1.9 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 127 of our 1331 recipes with black pepper have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 121 of our 1331 recipes with black pepper have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[paprika](../ingredients/paprika.md)**: 148 of our 1331 recipes with black pepper have it, 2.1 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 142 of our 1331 recipes with black pepper have it, 1.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[chicken stock](../ingredients/chicken-stock.md)**: 94 of our 1331 recipes with black pepper have it, 2.1 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 77 of our 1331 recipes with black pepper have it, 2.3 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 82 of our 1331 recipes with black pepper have it, 2.1 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 143 of our 1331 recipes with black pepper have it, 1.8 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 129 of our 1331 recipes with black pepper have it, 1.8 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 95 of our 1331 recipes with black pepper have it, 1.9 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 232 of our 1364 recipes with black pepper have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[thyme](../ingredients/thyme.md)**: 131 of our 1364 recipes with black pepper have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[olive oil](../ingredients/olive-oil.md)**: 393 of our 1364 recipes with black pepper have it, 1.9 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 123 of our 1364 recipes with black pepper have it, 2.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[cumin](../ingredients/cumin.md)**: 145 of our 1364 recipes with black pepper have it, 1.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[paprika](../ingredients/paprika.md)**: 151 of our 1364 recipes with black pepper have it, 2.0 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 133 of our 1364 recipes with black pepper have it, 1.9 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 80 of our 1364 recipes with black pepper have it, 2.3 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 96 of our 1364 recipes with black pepper have it, 2.0 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 87 of our 1364 recipes with black pepper have it, 2.1 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 150 of our 1364 recipes with black pepper have it, 1.7 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 96 of our 1364 recipes with black pepper have it, 1.9 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 23 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 11 of our own recipes
-- **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 9 of our own recipes
+- **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 11 of our own recipes
 - **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[green peppercorn](../ingredients/green-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[beef tongue](../ingredients/beef-tongue.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 3 of our own recipes
 - **[pink peppercorn](../ingredients/pink-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
-- **[cinnamon](../ingredients/cinnamon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 67 of our own recipes
+- **[cinnamon](../ingredients/cinnamon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 69 of our own recipes
+- **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 6 of our own recipes
 - **[cassia](../ingredients/cassia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[pork trotter](../ingredients/pork-trotter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
-- **[tripe](../ingredients/tripe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -49,7 +49,6 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Cuisines that use it most
 
 - [egyptian](../cuisines/egyptian.md): in 17 of 26 recipes
-- [italian](../cuisines/italian.md): in 79 of 164 recipes
 
 ## Nutrition per 100 g
 
@@ -95,7 +94,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/black-pepper-plant](https://www.britannica.com/plant/black-pepper-plant) · [GBIF 3086357](https://www.gbif.org/species/3086357) · [NCBI taxonomy 13216](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=13216) · [World Flora Online wfo-0000486494](https://www.worldfloraonline.org/taxon/wfo-0000486494)
 
-## Recipes (1331)
+## Recipes (1364)
 
 - [Char Sui (Asian Barbecued Pork)](../../catalogue/recipes/c/char-sui-asian-barbecued-pork.md)
 - [Long Island Roast Duckling](../../catalogue/recipes/l/long-island-roast-duckling.md)

@@ -21,25 +21,26 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[dill](../ingredients/dill.md)**: 9 of our 84 recipes with sour cream have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[guacamole](../ingredients/guacamole.md)**: 4 of our 84 recipes with sour cream have it, 33.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[refried beans](../ingredients/refried-beans.md)**: 3 of our 84 recipes with sour cream have it, 30.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[tortilla chips](../ingredients/tortilla-chips.md)**: 3 of our 84 recipes with sour cream have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[salsa](../ingredients/salsa.md)**: 3 of our 84 recipes with sour cream have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cheddar](../ingredients/cheddar.md)**: 7 of our 84 recipes with sour cream have it, 6.1 times as often as by chance
-- **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: 3 of our 84 recipes with sour cream have it, 15.2 times as often as by chance
-- **[jalapeño](../ingredients/jalapeno.md)**: 5 of our 84 recipes with sour cream have it, 6.8 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 5 of our 84 recipes with sour cream have it, 6.5 times as often as by chance
-- **[black bean](../ingredients/black-bean.md)**: 4 of our 84 recipes with sour cream have it, 8.1 times as often as by chance
-- **[cream cheese](../ingredients/cream-cheese.md)**: 6 of our 84 recipes with sour cream have it, 4.7 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 7 of our 84 recipes with sour cream have it, 3.9 times as often as by chance
+- **[dill](../ingredients/dill.md)**: 10 of our 92 recipes with sour cream have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[guacamole](../ingredients/guacamole.md)**: 4 of our 92 recipes with sour cream have it, 33.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[refried beans](../ingredients/refried-beans.md)**: 3 of our 92 recipes with sour cream have it, 30.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[tortilla chips](../ingredients/tortilla-chips.md)**: 3 of our 92 recipes with sour cream have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[salsa](../ingredients/salsa.md)**: 3 of our 92 recipes with sour cream have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cheddar](../ingredients/cheddar.md)**: 8 of our 92 recipes with sour cream have it, 6.2 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 6 of our 92 recipes with sour cream have it, 5.8 times as often as by chance
+- **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: 3 of our 92 recipes with sour cream have it, 15.1 times as often as by chance
+- **[jalapeño](../ingredients/jalapeno.md)**: 5 of our 92 recipes with sour cream have it, 6.4 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 5 of our 92 recipes with sour cream have it, 6.3 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 8 of our 92 recipes with sour cream have it, 3.8 times as often as by chance
+- **[black bean](../ingredients/black-bean.md)**: 4 of our 92 recipes with sour cream have it, 7.2 times as often as by chance
 - **[hash browns](../ingredients/hash-browns.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 8 of 68 recipes
-- [american](../cuisines/american.md): in 28 of 473 recipes
+- [mexican](../cuisines/mexican.md): in 9 of 83 recipes
+- [austrian](../cuisines/austrian.md): in 3 of 39 recipes
+- [american](../cuisines/american.md): in 29 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -79,7 +80,7 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/sour-cream](https://www.britannica.com/topic/sour-cream)
 
-## Recipes (84)
+## Recipes (92)
 
 - [Frito Pie (No-bake)](../../catalogue/recipes/f/frito-pie-no-bake.md)
 - [Simple Nachos](../../catalogue/recipes/s/simple-nachos.md)
@@ -87,8 +88,8 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 - [Cucumber and Radish Salad](../../catalogue/recipes/c/cucumber-and-radish-salad.md)
 - [Eve's Apple (Cinnamon Raisin-stuffed Apple)](../../catalogue/recipes/e/eve-s-apple-cinnamon-raisin-stuffed-apple.md)
 - [Aardappelsoep](../../catalogue/recipes/nl/aardappelsoep.md)
+- [Lithuanian Cold Borscht](../../catalogue/public-domain/lithuanian-cold-borscht.md)
 - [Bean and Green Chili Soup](../../catalogue/recipes/b/bean-and-green-chili-soup.md)
-- [Chicken Parisian](../../catalogue/recipes/c/chicken-parisian.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

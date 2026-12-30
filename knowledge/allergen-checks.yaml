@@ -18,7 +18,8 @@ not_on_the_list: [salt, black-pepper, onion, water, sugar, garlic, olive-oil, to
   chickpea, strawberry, sweet-potato, chives, mixed-fruit, saffron, beef-steak, bean-sprout, orange-juice, habanero, lamb, marjoram, curry-leaf, pumpkin, broccoli, cauliflower, maple-syrup, black-bean, white-onion, long-grain-rice,
   peach, okra, plantain, sunflower-oil, sparkling-water, avocado, chickpea-flour, cream-of-tartar, lard, mace, mango, orange-zest, pineapple, scotch-bonnet, kidney-bean, onion-powder, caraway, rice-flour, plum-tomato, tea,
   brown-rice, corn-syrup, sage, sirloin, basmati-rice, coffee, pork-ribs, tarragon, white-bean, cassava, lemongrass, pork-loin, raspberry, veal, beetroot, chicken-wing, ground-pork, vanilla-bean, fenugreek, turnip,
-  pine-nut]      # pine-nut: the law names eight nuts, and this is not one of them. Somebody can still react to it
+  pine-nut,
+  chicken-thigh, fennel, white-cabbage, rosewater]      # pine-nut: the law names eight nuts, and this is not one of them. Somebody can still react to it
 
 # It is the allergen, or cannot be made without it
 contains:
@@ -32,6 +33,7 @@ contains:
   cream: {milk: [eu-allergens, fsa-2014]}
   sour-cream: {milk: [eu-allergens, fsa-2014]}
   cheese: {milk: [eu-allergens, fsa-2014]}
+  pecorino: {milk: [eu-allergens, fsa-2014]}
   parmesan: {milk: [eu-allergens, fsa-2014]}
   cheddar: {milk: [eu-allergens, fsa-2014]}
   cream-cheese: {milk: [eu-allergens, fsa-2014]}
@@ -84,6 +86,7 @@ contains:
   flour-tortilla: {gluten: [eu-allergens]}
   white-bread: {gluten: [eu-allergens, vc-grains]}      # and what bread or pasta may contain: the app adds that by itself
   baguette: {gluten: [eu-allergens, vc-grains]}
+  macaroni: {gluten: [eu-allergens, vc-grains]}
   spaghetti: {gluten: [eu-allergens, vc-grains]}
 
 # Made in a factory: it differs per brand, so always "check the label". The allergens are what we know of, not all there can be.
@@ -96,6 +99,8 @@ check_the_label:
   breadcrumbs: {gluten: [eu-allergens, fsa-2014], sesame: [fsa-2014], nut: [fsa-2014], mustard: [fsa-2014], lupin: [fsa-2014], milk: [], egg: [], soy: []}      # made of bread
   pasta: {gluten: [eu-allergens, vc-grains], egg: [fsa-2014], lupin: [fsa-2014]}
   baking-powder: {gluten: [fsa-2014]}
+  noodle: {gluten: [fsa-2014], egg: [fsa-2014]}                       # "pasta"; which noodle is not said
+  red-wine-vinegar: {sulphite: []}
   mayonnaise: {egg: [fsa-2014], mustard: [fsa-2014]}
   mustard: {mustard: [eu-allergens, fsa-2014]}
   worcestershire-sauce: {fish: [fsa-2014], gluten: [fsa-2014], soy: [fsa-2014]}      # gluten and soy: "sauces"

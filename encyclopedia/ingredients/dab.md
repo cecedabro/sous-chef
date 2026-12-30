@@ -52,5 +52,9 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 [GBIF 5213960](https://www.gbif.org/species/5213960) · [NCBI taxonomy 27771](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=27771)
 
+## Recipes (1)
+
+- [Blueberry Smoothie](../../catalogue/public-domain/blueberry-smoothie.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

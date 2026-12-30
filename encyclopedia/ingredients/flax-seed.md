@@ -11,6 +11,21 @@ Seed of the flax plant. [Wikipedia](https://en.wikipedia.org/wiki/Flaxseed) · [
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Goes with
+
+- **[sunflower seed](../ingredients/sunflower-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
+- **[teff](../ingredients/teff.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
+- **[brewer's yeast](../ingredients/brewer-s-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
+- **[psyllium husk](../ingredients/psyllium-husk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
+- **[oat bran](../ingredients/oat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
+- **[chia seed](../ingredients/chia-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[hemp seed](../ingredients/hemp-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
+- **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[oat flour](../ingredients/oat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[pumpkin seed](../ingredients/pumpkin-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[ascorbic acid](../ingredients/ascorbic-acid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+
 ## Nutrition per 100 g
 
 Linseed (as-sold; same food).
@@ -55,6 +70,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## The same in other databases
 
 [AGROVOC c_12192](http://aims.fao.org/aos/agrovoc/c_12192) · [Britannica topic/linseed](https://www.britannica.com/topic/linseed)
+
+## Recipes (2)
+
+- [Sourdough bread with seeds and grains](../../catalogue/public-domain/sourdough-bread-with-seeds-and-grains.md)
+- [Hearty Breakfast Oatmeal ](../../catalogue/public-domain/hearty-breakfast-oatmeal.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

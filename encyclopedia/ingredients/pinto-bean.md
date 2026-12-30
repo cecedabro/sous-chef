@@ -36,7 +36,7 @@ decilitre: about 81.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 473 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -72,16 +72,16 @@ Beans, pinto, mature seeds, raw (Includes foods for USDA's Food Distribution Pro
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 175199. A nutrient that is not listed is not known.
 
-## Recipes (8)
+## Recipes (9)
 
 - [Refried Beans](../../catalogue/recipes/r/refried-beans.md)
 - [Central Texan Pinto Beans](../../catalogue/recipes/c/central-texan-pinto-beans.md)
 - [South Texan Pinto Beans](../../catalogue/recipes/s/south-texan-pinto-beans.md)
+- [Drunken beans (Pintos Borrachos)](../../catalogue/public-domain/drunken-beans.md)
 - [Three Bean Confetti Salad](../../catalogue/recipes/t/three-bean-confetti-salad.md)
 - [Feijão Tropeiro (Brazilian Beans and Sausage)](../../catalogue/recipes/f/feijao-tropeiro-brazilian-beans-and-sausage.md)
 - [Chili with Meat](../../catalogue/recipes/c/chili-with-meat.md)
 - [Dutch Oven Beans](../../catalogue/recipes/d/dutch-oven-beans.md)
-- [Tuscan Bean Soup](../../catalogue/recipes/t/tuscan-bean-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

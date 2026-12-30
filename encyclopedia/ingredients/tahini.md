@@ -21,11 +21,10 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[chickpea](../ingredients/chickpea.md)**: 4 of our 13 recipes with tahini have it, 38.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[eggplant](../ingredients/eggplant.md)**: 3 of our 13 recipes with tahini have it, 23.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[lemon juice](../ingredients/lemon-juice.md)**: 5 of our 13 recipes with tahini have it, 5.1 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 13 recipes with tahini have it, 7.5 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with tahini have it, 3.1 times as often as by chance
+- **[chickpea](../ingredients/chickpea.md)**: 4 of our 14 recipes with tahini have it, 33.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[eggplant](../ingredients/eggplant.md)**: 3 of our 14 recipes with tahini have it, 22.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[lemon juice](../ingredients/lemon-juice.md)**: 5 of our 14 recipes with tahini have it, 4.9 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 14 recipes with tahini have it, 6.6 times as often as by chance
 - **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[tamari](../ingredients/tamari.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[nutritional yeast](../ingredients/nutritional-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -80,16 +79,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/tahini](https://www.britannica.com/topic/tahini)
 
-## Recipes (13)
+## Recipes (14)
 
 - [Sesame Milk](../../catalogue/recipes/s/sesame-milk.md)
 - [Tahini Yogurt Sauce](../../catalogue/recipes/t/tahini-yogurt-sauce.md)
+- [Tahini short bread](../../catalogue/public-domain/tahini-short-bread.md)
 - [Tahini Cookies](../../catalogue/recipes/t/tahini-cookies.md)
 - [Eggplant and Tahini (Moutabbal)](../../catalogue/recipes/e/eggplant-and-tahini-moutabbal.md)
 - [Hummus III](../../catalogue/recipes/h/hummus-iii.md)
 - [Chocolate Spread](../../catalogue/recipes/c/chocolate-spread.md)
 - [Baba Ganoush](../../catalogue/recipes/b/baba-ganoush.md)
-- [Hummus I](../../catalogue/recipes/h/hummus-i.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

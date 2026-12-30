@@ -19,21 +19,21 @@ Common name for several kinds of bivalve molluscs. [Wikipedia](https://en.wikipe
 
 ## Goes with
 
-- **[salt pork](../ingredients/salt-pork.md)**: 3 of our 8 recipes with clam have it, 265.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[potato](../ingredients/potato.md)**: 5 of our 8 recipes with clam have it, 9.0 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 3 of our 8 recipes with clam have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[celery](../ingredients/celery.md)**: 3 of our 8 recipes with clam have it, 10.8 times as often as by chance
-- **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
-- **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
+- **[salt pork](../ingredients/salt-pork.md)**: 3 of our 10 recipes with clam have it, 198.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[potato](../ingredients/potato.md)**: 6 of our 10 recipes with clam have it, 8.3 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 10 recipes with clam have it, 8.7 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 3 of our 10 recipes with clam have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 1 of our own recipes
+- **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[white wine](../ingredients/white-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+- **[white wine](../ingredients/white-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[linguine](../ingredients/linguine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[monkfish](../ingredients/monkfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[aioli](../ingredients/aioli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[chorizo](../ingredients/chorizo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 
 ## Choosing and keeping
@@ -46,7 +46,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Clam), CC B
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 473 recipes
+- [american](../cuisines/american.md): in 4 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -86,7 +86,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica animal/clam](https://www.britannica.com/animal/clam)
 
-## Recipes (8)
+## Recipes (10)
 
 - [Manhattan Clam Chowder I](../../catalogue/recipes/m/manhattan-clam-chowder-i.md)
 - [Dashi (Japanese Soup Stock)](../../catalogue/recipes/d/dashi-japanese-soup-stock.md)
@@ -95,7 +95,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - [Spaghetti with Clams](../../catalogue/recipes/s/spaghetti-with-clams.md)
 - [Miso Soup (Traditional)](../../catalogue/recipes/m/miso-soup-traditional.md)
 - [New England Clam Chowder](../../catalogue/recipes/n/new-england-clam-chowder.md)
-- [Manhattan Clam Chowder II](../../catalogue/recipes/m/manhattan-clam-chowder-ii.md)
+- [Clam Chowder](../../catalogue/public-domain/clam-chowder.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

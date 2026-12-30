@@ -22,10 +22,9 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 17 of our 28 recipes with balsamic vinegar have it, 4.1 times as often as by chance
-- **[red wine](../ingredients/red-wine.md)**: 3 of our 28 recipes with balsamic vinegar have it, 7.8 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 4 of our 28 recipes with balsamic vinegar have it, 5.4 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 4 of our 28 recipes with balsamic vinegar have it, 5.0 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 17 of our 28 recipes with balsamic vinegar have it, 3.9 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 3 of our 28 recipes with balsamic vinegar have it, 8.0 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 4 of our 28 recipes with balsamic vinegar have it, 5.1 times as often as by chance
 - **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[radicchio](../ingredients/radicchio.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
@@ -35,8 +34,8 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 7 of 164 recipes
-- [american](../cuisines/american.md): in 5 of 473 recipes
+- [italian](../cuisines/italian.md): in 7 of 211 recipes
+- [american](../cuisines/american.md): in 5 of 492 recipes
 
 ## Nutrition per 100 g
 

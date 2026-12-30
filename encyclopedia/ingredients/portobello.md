@@ -21,7 +21,7 @@ decilitre diced: about 36.3 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 4 recipes with portobello have it, 5.0 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 4 recipes with portobello have it, 4.9 times as often as by chance
 - **[oyster mushroom](../ingredients/oyster-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 

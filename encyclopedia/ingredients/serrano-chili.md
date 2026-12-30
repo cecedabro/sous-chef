@@ -17,8 +17,8 @@ decilitre chopped: about 44.4 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Goes with
 
-- **[cilantro](../ingredients/cilantro.md)**: 5 of our 9 recipes with serrano chili have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
+- **[cilantro](../ingredients/cilantro.md)**: 6 of our 10 recipes with serrano chili have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -35,7 +35,7 @@ decilitre chopped: about 44.4 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 3 of 68 recipes
+- [mexican](../cuisines/mexican.md): in 4 of 83 recipes
 
 ## Nutrition per 100 g
 
@@ -71,16 +71,16 @@ Peppers, serrano, raw (raw; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 169395. A nutrient that is not listed is not known.
 
-## Recipes (9)
+## Recipes (10)
 
 - [Chile Lime Marinade](../../catalogue/recipes/c/chile-lime-marinade.md)
 - [Spicy Carrot Aioli](../../catalogue/recipes/s/spicy-carrot-aioli.md)
+- [Salsa Verde](../../catalogue/public-domain/salsa-verde.md)
 - [Spicy Plantain Chips](../../catalogue/recipes/s/spicy-plantain-chips.md)
 - [Creamy Aioli Salsa](../../catalogue/recipes/c/creamy-aioli-salsa.md)
 - [Spicy Mexican Omelet](../../catalogue/recipes/s/spicy-mexican-omelet.md)
 - [Spanish Rice](../../catalogue/recipes/s/spanish-rice.md)
 - [Steak Enchiladas](../../catalogue/recipes/s/steak-enchiladas.md)
-- [Ground Beef and Potato Taquitos](../../catalogue/recipes/g/ground-beef-and-potato-taquitos.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -60,10 +60,11 @@ That table has no number for these, so they come from another one: Sugars: Quino
 
 [AGROVOC c_13716](http://aims.fao.org/aos/agrovoc/c_13716) · [Britannica plant/quinoa](https://www.britannica.com/plant/quinoa) · [GBIF 3083935](https://www.gbif.org/species/3083935) · [NCBI taxonomy 63459](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=63459) · [World Flora Online wfo-0000601712](https://www.worldfloraonline.org/taxon/wfo-0000601712)
 
-## Recipes (2)
+## Recipes (3)
 
 - [Quinoa (Cooked)](../../catalogue/recipes/q/quinoa-cooked.md)
 - [Quinoa, Shiitake Mushrooms and Adzuki Beans](../../catalogue/recipes/q/quinoa-shiitake-mushrooms-and-adzuki-beans.md)
+- [Pesto Chicken Quinoa Bowls](../../catalogue/public-domain/pesto-chicken-quinoa-bowls.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

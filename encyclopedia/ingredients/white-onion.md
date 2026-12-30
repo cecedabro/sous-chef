@@ -17,12 +17,12 @@ piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[capers](../ingredients/capers.md)**: 3 of our 25 recipes with white onion have it, 18.9 times as often as by chance
-- **[green bean](../ingredients/green-bean.md)**: 3 of our 25 recipes with white onion have it, 15.4 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 5 of our 25 recipes with white onion have it, 4.9 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 3 of our 25 recipes with white onion have it, 7.6 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 6 of our 25 recipes with white onion have it, 3.5 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 9 of our 25 recipes with white onion have it, 2.4 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 3 of our 31 recipes with white onion have it, 16.6 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 8 of our 31 recipes with white onion have it, 3.6 times as often as by chance
+- **[green bean](../ingredients/green-bean.md)**: 3 of our 31 recipes with white onion have it, 12.4 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 12 of our 31 recipes with white onion have it, 2.5 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 3 of our 31 recipes with white onion have it, 7.2 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 5 of our 31 recipes with white onion have it, 3.9 times as often as by chance
 - **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[guajillo chile](../ingredients/guajillo-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -35,7 +35,13 @@ piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## In threes
 
+- [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md) + [white onion](../ingredients/white-onion.md): 3 recipes
 - [mushroom](../ingredients/mushroom.md) + [thyme](../ingredients/thyme.md) + [white onion](../ingredients/white-onion.md): 3 recipes
+
+## Cuisines that use it most
+
+- [spanish](../cuisines/spanish.md): in 3 of 43 recipes
+- [italian](../cuisines/italian.md): in 3 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -74,16 +80,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 That table has no number for these, so they come from another one: Folate (vitamin B11): Onion, Norwegian, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food.
 
-## Recipes (25)
+## Recipes (31)
 
+- [Spanish Tortilla](../../catalogue/public-domain/spanish-tortilla.md)
+- [Zarangollo](../../catalogue/public-domain/zarangollo.md)
 - [Cucumber, Tomato, and Onion Salad](../../catalogue/recipes/c/cucumber-tomato-and-onion-salad.md)
 - [Onion Rings](../../catalogue/recipes/o/onion-rings.md)
 - [Risotto ai Funghi](../../catalogue/recipes/r/risotto-ai-funghi.md)
 - [Marinated Cucumbers and Onions](../../catalogue/recipes/m/marinated-cucumbers-and-onions.md)
+- [Shakshouka](../../catalogue/public-domain/shakshouka.md)
 - [Tortilla Española](../../catalogue/recipes/t/tortilla-espanola.md)
-- [Musakhan (Palestinian Spiced Chicken)](../../catalogue/recipes/m/musakhan-palestinian-spiced-chicken.md)
-- [Pork Braised with Garlic and Onions of Indonesia (Babi Kecap)](../../catalogue/recipes/p/pork-braised-with-garlic-and-onions-of-indonesia-babi-kecap.md)
-- [Beef Tongue with Chiles, Corn and Tomato (Lengua de Res)](../../catalogue/recipes/b/beef-tongue-with-chiles-corn-and-tomato-lengua-de-res.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*
