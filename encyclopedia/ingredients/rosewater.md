@@ -13,7 +13,7 @@ Flavoured water made by distilling rose petals with water. [Wikipedia](https://e
 
 ## Goes with
 
-- **[pistachio](../ingredients/pistachio.md)**: 4 of our 15 recipes with rosewater have it, 65.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[pistachio](../ingredients/pistachio.md)**: 4 of our 15 recipes with rosewater have it, 64.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[orange blossom water](../ingredients/orange-blossom-water.md)**: 3 of our 15 recipes with rosewater have it, 84.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[cardamom](../ingredients/cardamom.md)**: 5 of our 15 recipes with rosewater have it, 18.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[ghee](../ingredients/ghee.md)**: 4 of our 15 recipes with rosewater have it, 18.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)

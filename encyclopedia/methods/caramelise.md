@@ -2,11 +2,11 @@
 
 Dry heat: pan, oven, grill or hot fat. It can brown food.
 
-Words we look for: caramelise, caramelize. Named in 37 of 4628 recipes.
+Words we look for: caramelise, caramelize. Named in 37 of 4627 recipes.
 
 ## Ingredients that get this most
 
-[coriander seed](../ingredients/coriander-seed.md) (6 of 179), [sugar](../ingredients/sugar.md) (19 of 1058), [cumin](../ingredients/cumin.md) (5 of 295), [cinnamon](../ingredients/cinnamon.md) (5 of 370), [garlic](../ingredients/garlic.md) (12 of 941), [water](../ingredients/water.md) (13 of 1079), [butter](../ingredients/butter.md) (12 of 1132), [onion](../ingredients/onion.md) (12 of 1173), [vegetable oil](../ingredients/vegetable-oil.md) (8 of 796), [milk](../ingredients/milk.md) (5 of 542)
+[coriander seed](../ingredients/coriander-seed.md) (6 of 179), [sugar](../ingredients/sugar.md) (19 of 1058), [cumin](../ingredients/cumin.md) (5 of 295), [cinnamon](../ingredients/cinnamon.md) (5 of 370), [garlic](../ingredients/garlic.md) (12 of 941), [water](../ingredients/water.md) (13 of 1079), [butter](../ingredients/butter.md) (12 of 1132), [onion](../ingredients/onion.md) (12 of 1173), [vegetable oil](../ingredients/vegetable-oil.md) (8 of 795), [milk](../ingredients/milk.md) (5 of 541)
 
 ## Cuisines that do it most
 

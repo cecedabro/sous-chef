@@ -12,8 +12,6 @@ quality: "C"
 
 # Hearty Breakfast Oatmeal 
 
-If your Oatmeal isn't Hearty Breakfast Oatmeal... Is it even Oatmeal?
-
 ## Ingredients
 
 - 1/2 cup Large Flake Oats (no partially cooked quick-oats allowed!)

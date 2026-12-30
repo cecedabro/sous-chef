@@ -17,7 +17,7 @@ Soft Italian dairy product made by acid-heat coagulation of cream. [Wikipedia](h
 
 ## Goes with
 
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 7 of our 22 recipes with mascarpone have it, 22.7 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 7 of our 22 recipes with mascarpone have it, 22.6 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 9 of our 22 recipes with mascarpone have it, 11.9 times as often as by chance
 - **[egg yolk](../ingredients/egg-yolk.md)**: 8 of our 22 recipes with mascarpone have it, 12.8 times as often as by chance
 - **[chocolate](../ingredients/chocolate.md)**: 3 of our 22 recipes with mascarpone have it, 17.1 times as often as by chance

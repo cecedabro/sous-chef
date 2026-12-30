@@ -29,7 +29,7 @@ tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[vinegar](../ingredients/vinegar.md)**: 12 of our 67 recipes with mustard have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[vinegar](../ingredients/vinegar.md)**: 12 of our 67 recipes with mustard have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[ketchup](../ingredients/ketchup.md)**: 9 of our 67 recipes with mustard have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 14 of our 67 recipes with mustard have it, 9.6 times as often as by chance
 - **[pickle](../ingredients/pickle.md)**: 4 of our 67 recipes with mustard have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)

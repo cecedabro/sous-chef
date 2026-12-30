@@ -85,7 +85,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Switchel (Ginger Water)](../../catalogue/recipes/s/switchel-ginger-water.md)
 - [Grilled Peaches with Vanilla Maple Sauce](../../catalogue/recipes/g/grilled-peaches-with-vanilla-maple-sauce.md)
 - [Imitation Caramel Sauce (vegan)](../../catalogue/recipes/i/imitation-caramel-sauce-vegan.md)
-- [Bread](../../catalogue/public-domain/bread.md)
+- [Basic yeast bread](../../catalogue/public-domain/bread.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

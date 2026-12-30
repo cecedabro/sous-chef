@@ -20,7 +20,7 @@ decilitre: about 62.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[tomato](../ingredients/tomato.md)**: 42 of our 104 recipes with bell pepper have it, 4.6 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 28 of our 104 recipes with bell pepper have it, 3.3 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 21 of our 104 recipes with bell pepper have it, 3.7 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 16 of our 104 recipes with bell pepper have it, 4.5 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 16 of our 104 recipes with bell pepper have it, 4.4 times as often as by chance
 - **[zucchini](../ingredients/zucchini.md)**: 8 of our 104 recipes with bell pepper have it, 9.6 times as often as by chance
 - **[beef](../ingredients/beef.md)**: 12 of our 104 recipes with bell pepper have it, 5.5 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 21 of our 104 recipes with bell pepper have it, 3.2 times as often as by chance

@@ -19,7 +19,7 @@
 | with a measured taste | 134 | 8% |
 | with vegan or vegetarian known | 1,304 | 75% |
 | with an allergen that a source confirms | 237 | 14% |
-| recipes | 4,651 |  |
+| recipes | 4,650 |  |
 | recipes with steps we can read | 4,639 |  |
 | recipes that name a kitchen tool | 2,516 |  |
 | recipes that name a pan or tray that matters | 1,506 |  |
@@ -27,7 +27,7 @@
 | cuisines on the map | 132 |  |
 | claims with a source | 13,452 |  |
 
-Of the 40,021 ingredient lines in the recipes we understand 88% with confidence.
+Of the 40,013 ingredient lines in the recipes we understand 88% with confidence.
 
 ## Where the nutrition comes from
 

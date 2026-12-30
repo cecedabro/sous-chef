@@ -9,7 +9,7 @@ decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[flour](../ingredients/flour.md)**: 71 of our 90 recipes with dry yeast have it, 4.0 times as often as by chance
-- **[bread flour](../ingredients/bread-flour.md)**: 8 of our 90 recipes with dry yeast have it, 22.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[bread flour](../ingredients/bread-flour.md)**: 8 of our 90 recipes with dry yeast have it, 22.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
 - **[milk](../ingredients/milk.md)**: 25 of our 90 recipes with dry yeast have it, 2.4 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 27 of our 90 recipes with dry yeast have it, 1.7 times as often as by chance
 - **[shortening](../ingredients/shortening.md)**: 5 of our 90 recipes with dry yeast have it, 4.1 times as often as by chance

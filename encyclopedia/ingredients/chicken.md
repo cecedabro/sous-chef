@@ -24,7 +24,7 @@ piece: about 990 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 - **[chicken stock](../ingredients/chicken-stock.md)**: 31 of our 157 recipes with chicken have it, 5.7 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 18 of our 157 recipes with chicken have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[rice](../ingredients/rice.md)**: 26 of our 157 recipes with chicken have it, 4.0 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 26 of our 157 recipes with chicken have it, 3.9 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 23 of our 157 recipes with chicken have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[celery](../ingredients/celery.md)**: 21 of our 157 recipes with chicken have it, 3.9 times as often as by chance
 - **[chile powder](../ingredients/chile-powder.md)**: 11 of our 157 recipes with chicken have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)

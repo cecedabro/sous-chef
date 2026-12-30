@@ -12,9 +12,9 @@ Species of tree in the family Euphorbiaceae. Latin: *Aleurites moluccanus*. [Wik
 
 ## Goes with
 
-- **[galangal](../ingredients/galangal.md)**: 3 of our 5 recipes with candlenut have it, 347.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[galangal](../ingredients/galangal.md)**: 3 of our 5 recipes with candlenut have it, 347.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
 - **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 5 recipes with candlenut have it, 163.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[shallot](../ingredients/shallot.md)**: 4 of our 5 recipes with candlenut have it, 42.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[shallot](../ingredients/shallot.md)**: 4 of our 5 recipes with candlenut have it, 42.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[ginger](../ingredients/ginger.md)**: 4 of our 5 recipes with candlenut have it, 16.8 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 5 recipes with candlenut have it, 17.4 times as often as by chance
 - **[fresh turmeric](../ingredients/fresh-turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.69); in 1 of our own recipes

@@ -17,7 +17,7 @@ decilitre: about 82.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 7 recipes with split pea have it, 17.0 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 7 recipes with split pea have it, 16.9 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 3 of our 7 recipes with split pea have it, 12.4 times as often as by chance
 - **[ham hock](../ingredients/ham-hock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[lentil](../ingredients/lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

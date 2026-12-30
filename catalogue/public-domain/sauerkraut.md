@@ -10,7 +10,7 @@ quality: "B"
 
 # Sauerkraut
 
-Sauerkraut is a based lacto-fermented food that is healthy and has a long shelf live.
+Sauerkraut is a lacto-fermented food that is healthy and has a long shelf live.
 
 ## Ingredients
 

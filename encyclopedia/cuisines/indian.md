@@ -19,8 +19,8 @@ Counted in our own 198 open recipes, so this shows what those cooks do, not a wh
 
 ## Other ingredients that stand out
 
-- [moong dal](../ingredients/moong-dal.md): in 3 recipes, and in no other cuisine we have
 - [paneer](../ingredients/paneer.md): in 4 recipes, and in no other cuisine we have
+- [moong dal](../ingredients/moong-dal.md): in 3 recipes, and in no other cuisine we have
 - [tamarind paste](../ingredients/tamarind-paste.md): in 6 recipes, 20 times as often as in all recipes
 - [mustard oil](../ingredients/mustard-oil.md): in 4 recipes, 19 times as often as in all recipes
 - [ginger garlic paste](../ingredients/ginger-garlic-paste.md): in 10 recipes, 17 times as often as in all recipes

@@ -24,7 +24,7 @@ decilitre: about 65 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[flour](../ingredients/flour.md)**: 22 of our 53 recipes with cornmeal have it, 2.1 times as often as by chance
 - **[shortening](../ingredients/shortening.md)**: 5 of our 53 recipes with cornmeal have it, 6.9 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 20 of our 53 recipes with cornmeal have it, 1.9 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 4 of our 53 recipes with cornmeal have it, 6.4 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 4 of our 53 recipes with cornmeal have it, 6.3 times as often as by chance
 - **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 53 recipes with cornmeal have it, 6.9 times as often as by chance
 - **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 53 recipes with cornmeal have it, 6.7 times as often as by chance
 - **[catfish](../ingredients/catfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

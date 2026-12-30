@@ -25,7 +25,7 @@ decilitre: about 52.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[brown sugar](../ingredients/brown-sugar.md)**: 9 of our 58 recipes with self rising flour have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[margarine](../ingredients/margarine.md)**: 10 of our 58 recipes with self rising flour have it, 5.2 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 12 of our 58 recipes with self rising flour have it, 3.9 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 18 of our 58 recipes with self rising flour have it, 2.6 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 18 of our 58 recipes with self rising flour have it, 2.7 times as often as by chance
 - **[cooking apple](../ingredients/cooking-apple.md)**: 3 of our 58 recipes with self rising flour have it, 26.6 times as often as by chance
 - **[baking soda](../ingredients/baking-soda.md)**: 6 of our 58 recipes with self rising flour have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes

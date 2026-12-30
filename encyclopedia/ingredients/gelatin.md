@@ -26,7 +26,7 @@ piece: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 - **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 18 recipes with gelatin have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[egg white](../ingredients/egg-white.md)**: 4 of our 18 recipes with gelatin have it, 13.5 times as often as by chance
 - **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 3 of our 18 recipes with gelatin have it, 19.8 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 18 recipes with gelatin have it, 7.9 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 18 recipes with gelatin have it, 7.8 times as often as by chance
 - **[glucose syrup](../ingredients/glucose-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes
 - **[cream cheese](../ingredients/cream-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes

@@ -26,7 +26,7 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[cardamom](../ingredients/cardamom.md)**: 41 of our 370 recipes with cinnamon have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[brown sugar](../ingredients/brown-sugar.md)**: 62 of our 370 recipes with cinnamon have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[raisin](../ingredients/raisin.md)**: 42 of our 370 recipes with cinnamon have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[apple](../ingredients/apple.md)**: 34 of our 370 recipes with cinnamon have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[apple](../ingredients/apple.md)**: 34 of our 370 recipes with cinnamon have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[baking soda](../ingredients/baking-soda.md)**: 44 of our 370 recipes with cinnamon have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[allspice](../ingredients/allspice.md)**: 25 of our 370 recipes with cinnamon have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[ground ginger](../ingredients/ground-ginger.md)**: 26 of our 370 recipes with cinnamon have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)

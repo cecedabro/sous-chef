@@ -14,7 +14,6 @@ quality: "A"
 # Limoncini
 
 "Limoncini" literally means "little lemons" but is a sweet, whereas "arancini" means "little oranges" but is a main dish (typical of southern Italy).
-Please, don't confuse these dishes: they are very different and you may find yourself on the wrong side of a feud.
 
 ## Ingredients
 

@@ -22,7 +22,7 @@ decilitre: about 28.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[ginger](../ingredients/ginger.md)**: 10 of our 17 recipes with lemongrass have it, 12.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[galangal](../ingredients/galangal.md)**: 4 of our 17 recipes with lemongrass have it, 136.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
 - **[shallot](../ingredients/shallot.md)**: 7 of our 17 recipes with lemongrass have it, 21.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[fresh turmeric](../ingredients/fresh-turmeric.md)**: 3 of our 17 recipes with lemongrass have it, 204.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[fresh turmeric](../ingredients/fresh-turmeric.md)**: 3 of our 17 recipes with lemongrass have it, 204.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[coconut milk](../ingredients/coconut-milk.md)**: 6 of our 17 recipes with lemongrass have it, 24.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[candlenut](../ingredients/candlenut.md)**: 3 of our 17 recipes with lemongrass have it, 163.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[chili pepper](../ingredients/chili-pepper.md)**: 6 of our 17 recipes with lemongrass have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)

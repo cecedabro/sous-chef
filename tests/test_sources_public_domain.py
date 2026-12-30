@@ -41,7 +41,7 @@ class PublicDomain(unittest.TestCase):
         for r in INDEX:
             theirs = set(words(data['pages'][Path(r['file']).stem][1]))
             ours = set(words((ROOT/'catalogue'/r['file']).read_text(encoding='utf-8').split('---', 2)[2]))
-            self.assertLessEqual(ours - theirs - {'procedure', 'a', 'fuller', 'recipe', 'md', 'ingredients'}, set(words(r['title'])), r['file'])
+            self.assertLessEqual(ours - theirs - {'procedure', 'a', 'an', 'fuller', 'recipe', 'md', 'ingredients'}, set(words(r['title'])), r['file'])
 
 
 if __name__ == '__main__':

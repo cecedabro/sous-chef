@@ -1,5 +1,5 @@
 ---
-title: "Bread"
+title: "Basic yeast bread"
 source: "https://github.com/ronaldl29/public-domain-recipes/blob/cf36838fc221e70331652ca145e9c193bfaaca52/content/bread.md"
 revision: "b2db232"
 license: "Unlicense (public domain)"
@@ -9,7 +9,7 @@ quality: "B"
 check: ["long-at-room-temperature"]
 ---
 
-# Bread
+# Basic yeast bread
 
 This is a recipe for a basic loaf of bread. The dough itself can be used however. I've made buns, rolls, and whole bread loafs using this same exact dough every time without a problem. Eat within 3 days as it will probably be going stale around then (as bread without preservatives and other junk should).
 

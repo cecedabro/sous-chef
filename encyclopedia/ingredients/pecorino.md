@@ -26,7 +26,7 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[olive oil](../ingredients/olive-oil.md)**: 9 of our 16 recipes with pecorino have it, 3.7 times as often as by chance
 - **[pasta](../ingredients/pasta.md)**: 3 of our 16 recipes with pecorino have it, 18.9 times as often as by chance
 - **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 16 recipes with pecorino have it, 9.8 times as often as by chance
-- **[chile flakes](../ingredients/chile-flakes.md)**: 3 of our 16 recipes with pecorino have it, 13.0 times as often as by chance
+- **[chile flakes](../ingredients/chile-flakes.md)**: 3 of our 16 recipes with pecorino have it, 12.9 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 3 of our 16 recipes with pecorino have it, 6.7 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 3 of our 16 recipes with pecorino have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[orecchiette](../ingredients/orecchiette.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

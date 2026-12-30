@@ -119,7 +119,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Ham Sauce (Historic)](../../catalogue/recipes/h/ham-sauce-historic.md)
 - [Meringata di Frutta in Coppa (Meringue with Fruit and Cream)](../../catalogue/recipes/m/meringata-di-frutta-in-coppa-meringue-with-fruit-and-cream.md)
 - [Pork and Lima Skillet](../../catalogue/recipes/p/pork-and-lima-skillet.md)
-- [Pasta (store bought)](../../catalogue/public-domain/pasta.md)
+- [How to boil dried pasta](../../catalogue/public-domain/pasta.md)
 - [Potato Gnocchi with Basil and Sun-dried Tomatoes](../../catalogue/recipes/p/potato-gnocchi-with-basil-and-sun-dried-tomatoes.md)
 - [Chipolata Sausage in Balsamic Vinegar](../../catalogue/public-domain/chipolata-in-balsamic-vinegar.md)
 - [Spaghetti Sauce, a fuller recipe](../../catalogue/public-domain/spaghetti-sauce.md)

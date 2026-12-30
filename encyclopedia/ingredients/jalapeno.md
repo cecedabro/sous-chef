@@ -23,10 +23,10 @@ piece: about 14 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 - **[lime](../ingredients/lime.md)**: 4 of our 39 recipes with jalapeño have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[sour cream](../ingredients/sour-cream.md)**: 5 of our 39 recipes with jalapeño have it, 6.4 times as often as by chance
 - **[pickle](../ingredients/pickle.md)**: 3 of our 39 recipes with jalapeño have it, 13.7 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 39 recipes with jalapeño have it, 4.5 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 39 recipes with jalapeño have it, 4.4 times as often as by chance
 - **[bacon](../ingredients/bacon.md)**: 5 of our 39 recipes with jalapeño have it, 4.9 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 6 of our 39 recipes with jalapeño have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[tomato](../ingredients/tomato.md)**: 9 of our 39 recipes with jalapeño have it, 2.7 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 9 of our 39 recipes with jalapeño have it, 2.6 times as often as by chance
 - **[cabbage](../ingredients/cabbage.md)**: 3 of our 39 recipes with jalapeño have it, 6.8 times as often as by chance
 - **[cornmeal](../ingredients/cornmeal.md)**: 3 of our 39 recipes with jalapeño have it, 6.7 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes

@@ -17,7 +17,7 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 14 recipes with raspberry have it, 17.0 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 14 recipes with raspberry have it, 16.9 times as often as by chance
 - **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 14 recipes with raspberry have it, 17.1 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 14 recipes with raspberry have it, 5.9 times as often as by chance
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 1 of our own recipes

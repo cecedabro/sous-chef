@@ -31,7 +31,7 @@ cube: about 4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda
 - **[mixed meat](../ingredients/mixed-meat.md)**: 14 of our 104 recipes with stock cube have it, 14.8 times as often as by chance
 - **[habanero](../ingredients/habanero.md)**: 12 of our 104 recipes with stock cube have it, 16.7 times as often as by chance
 - **[dried fish](../ingredients/dried-fish.md)**: 7 of our 104 recipes with stock cube have it, 34.6 times as often as by chance
-- **[potash](../ingredients/potash.md)**: 7 of our 104 recipes with stock cube have it, 31.2 times as often as by chance
+- **[potash](../ingredients/potash.md)**: 7 of our 104 recipes with stock cube have it, 31.1 times as often as by chance
 - **[locust bean](../ingredients/locust-bean.md)**: 7 of our 104 recipes with stock cube have it, 28.3 times as often as by chance
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 9 of our 104 recipes with stock cube have it, 16.7 times as often as by chance
 - **[stockfish](../ingredients/stockfish.md)**: 5 of our 104 recipes with stock cube have it, 37.1 times as often as by chance

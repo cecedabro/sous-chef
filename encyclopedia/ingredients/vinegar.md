@@ -22,12 +22,13 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[mustard](../ingredients/mustard.md)**: 12 of our 112 recipes with vinegar have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 112 recipes with vinegar have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[cucumber](../ingredients/cucumber.md)**: 8 of our 112 recipes with vinegar have it, 4.7 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 5 of our 112 recipes with vinegar have it, 7.9 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 9 of our 112 recipes with vinegar have it, 2.7 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 26 of our 112 recipes with vinegar have it, 1.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[mustard](../ingredients/mustard.md)**: 12 of our 111 recipes with vinegar have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 111 recipes with vinegar have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[cucumber](../ingredients/cucumber.md)**: 8 of our 111 recipes with vinegar have it, 4.7 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 5 of our 111 recipes with vinegar have it, 8.0 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 9 of our 111 recipes with vinegar have it, 2.7 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 18 of our 111 recipes with vinegar have it, 1.9 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 26 of our 111 recipes with vinegar have it, 1.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[pickling spice](../ingredients/pickling-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -95,7 +96,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/vinegar](https://www.britannica.com/topic/vinegar)
 
-## Recipes (112)
+## Recipes (111)
 
 - [Poached Egg](../../catalogue/recipes/p/poached-egg.md)
 - [Duck Stock](../../catalogue/recipes/d/duck-stock.md)

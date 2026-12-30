@@ -19,7 +19,7 @@ teaspoon: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 - **[cumin](../ingredients/cumin.md)**: 110 of our 179 recipes with coriander seed have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
 - **[turmeric](../ingredients/turmeric.md)**: 58 of our 179 recipes with coriander seed have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.70)
-- **[cilantro](../ingredients/cilantro.md)**: 51 of our 179 recipes with coriander seed have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[cilantro](../ingredients/cilantro.md)**: 51 of our 179 recipes with coriander seed have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[paprika](../ingredients/paprika.md)**: 47 of our 179 recipes with coriander seed have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[chile powder](../ingredients/chile-powder.md)**: 27 of our 179 recipes with coriander seed have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
 - **[cardamom](../ingredients/cardamom.md)**: 21 of our 179 recipes with coriander seed have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)

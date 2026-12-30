@@ -2,7 +2,7 @@
 
 Wet heat: water or steam. Not hotter than about 100 °C, so nothing browns.
 
-Words we look for: boil, blanch, parboil. Named in 1590 of 4628 recipes.
+Words we look for: boil, blanch, parboil. Named in 1590 of 4627 recipes.
 
 ## Ingredients that get this most
 

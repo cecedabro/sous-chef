@@ -23,7 +23,7 @@ decilitre: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Goes with
 
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 4 of our 11 recipes with dark soy sauce have it, 93.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: 3 of our 11 recipes with dark soy sauce have it, 210.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: 3 of our 11 recipes with dark soy sauce have it, 210.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[ginger](../ingredients/ginger.md)**: 6 of our 11 recipes with dark soy sauce have it, 11.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 11 recipes with dark soy sauce have it, 30.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[spring onion](../ingredients/spring-onion.md)**: 4 of our 11 recipes with dark soy sauce have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)

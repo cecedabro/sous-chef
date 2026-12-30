@@ -24,7 +24,7 @@ that great.
 - kombucha scoby
 - optional additional teas
 - optional juices, fruits, spices
-- patience ;)
+- patience
 
 ## Procedure
 

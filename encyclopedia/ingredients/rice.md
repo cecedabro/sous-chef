@@ -25,7 +25,7 @@ decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[chicken](../ingredients/chicken.md)**: 26 of our 194 recipes with rice have it, 4.0 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 26 of our 194 recipes with rice have it, 3.9 times as often as by chance
 - **[bean sprout](../ingredients/bean-sprout.md)**: 8 of our 194 recipes with rice have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[saffron](../ingredients/saffron.md)**: 8 of our 194 recipes with rice have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 14 of our 194 recipes with rice have it, 6.1 times as often as by chance

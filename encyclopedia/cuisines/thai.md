@@ -5,13 +5,13 @@ Counted in our own 44 open recipes, so this shows what those cooks do, not a who
 ## Spices and herbs that stand out
 
 - [cilantro](../ingredients/cilantro.md): in 10 recipes, 4 times as often as in all recipes
-- [coriander seed](../ingredients/coriander-seed.md): in 4 recipes, 2.4 times as often as in all recipes
+- [coriander seed](../ingredients/coriander-seed.md): in 4 recipes, 2.3 times as often as in all recipes
 
 ## Other ingredients that stand out
 
 - [fish sauce](../ingredients/fish-sauce.md): in 18 recipes, 54 times as often as in all recipes
-- [red curry paste](../ingredients/red-curry-paste.md): in 3 recipes, 53 times as often as in all recipes
 - [kaffir lime leaf](../ingredients/kaffir-lime-leaf.md): in 5 recipes, 53 times as often as in all recipes
+- [red curry paste](../ingredients/red-curry-paste.md): in 3 recipes, 53 times as often as in all recipes
 - [lemongrass](../ingredients/lemongrass.md): in 8 recipes, 49 times as often as in all recipes
 - [palm sugar](../ingredients/palm-sugar.md): in 5 recipes, 38 times as often as in all recipes
 - [tamarind](../ingredients/tamarind.md): in 3 recipes, 29 times as often as in all recipes

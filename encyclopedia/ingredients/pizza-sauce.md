@@ -22,7 +22,7 @@ decilitre: about 103.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[pepperoni](../ingredients/pepperoni.md)**: 3 of our 5 recipes with pizza sauce have it, 347.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
+- **[pepperoni](../ingredients/pepperoni.md)**: 3 of our 5 recipes with pizza sauce have it, 347.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
 - **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 5 recipes with pizza sauce have it, 59.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[parmesan](../ingredients/parmesan.md)**: 3 of our 5 recipes with pizza sauce have it, 20.9 times as often as by chance
 - **[pizza base](../ingredients/pizza-base.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes

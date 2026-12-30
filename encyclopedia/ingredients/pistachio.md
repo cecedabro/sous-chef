@@ -21,13 +21,13 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[rosewater](../ingredients/rosewater.md)**: 4 of our 19 recipes with pistachio have it, 65.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[rosewater](../ingredients/rosewater.md)**: 4 of our 19 recipes with pistachio have it, 64.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[orange blossom water](../ingredients/orange-blossom-water.md)**: 3 of our 19 recipes with pistachio have it, 66.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[almond](../ingredients/almond.md)**: 7 of our 19 recipes with pistachio have it, 28.4 times as often as by chance
 - **[ghee](../ingredients/ghee.md)**: 4 of our 19 recipes with pistachio have it, 14.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[cardamom](../ingredients/cardamom.md)**: 3 of our 19 recipes with pistachio have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[cashew](../ingredients/cashew.md)**: 3 of our 19 recipes with pistachio have it, 28.1 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 9 of our 19 recipes with pistachio have it, 4.0 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 9 of our 19 recipes with pistachio have it, 4.1 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 19 recipes with pistachio have it, 3.9 times as often as by chance
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 19 recipes with pistachio have it, 6.6 times as often as by chance
 - **[khoya](../ingredients/khoya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes

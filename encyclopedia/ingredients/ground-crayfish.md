@@ -20,7 +20,7 @@
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 10 of our 40 recipes with ground crayfish have it, 48.2 times as often as by chance
 - **[locust bean](../ingredients/locust-bean.md)**: 6 of our 40 recipes with ground crayfish have it, 63.1 times as often as by chance
 - **[dried fish](../ingredients/dried-fish.md)**: 5 of our 40 recipes with ground crayfish have it, 64.3 times as often as by chance
-- **[bitterleaf](../ingredients/bitterleaf.md)**: 4 of our 40 recipes with ground crayfish have it, 92.6 times as often as by chance
+- **[bitterleaf](../ingredients/bitterleaf.md)**: 4 of our 40 recipes with ground crayfish have it, 92.5 times as often as by chance
 - **[stockfish](../ingredients/stockfish.md)**: 4 of our 40 recipes with ground crayfish have it, 77.1 times as often as by chance
 - **[smoked fish](../ingredients/smoked-fish.md)**: 4 of our 40 recipes with ground crayfish have it, 51.4 times as often as by chance
 - **[potash](../ingredients/potash.md)**: 4 of our 40 recipes with ground crayfish have it, 46.3 times as often as by chance

@@ -4,7 +4,7 @@
 
 ## Goes with
 
-- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 6 recipes with hickory smoke powder have it, 25.2 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 6 recipes with hickory smoke powder have it, 25.1 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 3 of our 6 recipes with hickory smoke powder have it, 18.1 times as often as by chance
 
 ## In spice mixes and flavour bases

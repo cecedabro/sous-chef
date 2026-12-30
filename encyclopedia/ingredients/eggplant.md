@@ -19,7 +19,7 @@ decilitre cubes: about 34.7 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 - **[zucchini](../ingredients/zucchini.md)**: 6 of our 45 recipes with eggplant have it, 16.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[tomato](../ingredients/tomato.md)**: 18 of our 45 recipes with eggplant have it, 4.6 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 6 of our 45 recipes with eggplant have it, 22.9 times as often as by chance
+- **[okra](../ingredients/okra.md)**: 6 of our 45 recipes with eggplant have it, 22.8 times as often as by chance
 - **[tahini](../ingredients/tahini.md)**: 3 of our 45 recipes with eggplant have it, 22.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[squash](../ingredients/squash.md)**: 4 of our 45 recipes with eggplant have it, 41.1 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 6 of our 45 recipes with eggplant have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)

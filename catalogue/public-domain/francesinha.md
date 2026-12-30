@@ -16,8 +16,6 @@ Francesinha is a traditional dish from the city of Porto. The francesinha in its
 
 ## Ingredients
 
-### Based Ingredients
-
 - bread
 - linguiça (type of Portuguese sausage)
 - ham

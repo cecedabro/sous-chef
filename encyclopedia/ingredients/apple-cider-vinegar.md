@@ -32,8 +32,8 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[pork chop](../ingredients/pork-chop.md)**: 7 of our 84 recipes with apple cider vinegar have it, 25.7 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: 8 of our 84 recipes with apple cider vinegar have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 11 of our 84 recipes with apple cider vinegar have it, 11.0 times as often as by chance
-- **[apple cider](../ingredients/apple-cider.md)**: 6 of our 84 recipes with apple cider vinegar have it, 33.1 times as often as by chance
-- **[celery seed](../ingredients/celery-seed.md)**: 4 of our 84 recipes with apple cider vinegar have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[apple cider](../ingredients/apple-cider.md)**: 6 of our 84 recipes with apple cider vinegar have it, 33.0 times as often as by chance
+- **[celery seed](../ingredients/celery-seed.md)**: 4 of our 84 recipes with apple cider vinegar have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[red cabbage](../ingredients/red-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[honey mustard](../ingredients/honey-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

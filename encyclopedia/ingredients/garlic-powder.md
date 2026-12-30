@@ -18,7 +18,7 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Goes with
 
 - **[onion powder](../ingredients/onion-powder.md)**: 24 of our 128 recipes with garlic powder have it, 25.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.74)
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 41 of our 128 recipes with garlic powder have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 41 of our 128 recipes with garlic powder have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[paprika](../ingredients/paprika.md)**: 31 of our 128 recipes with garlic powder have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 21 of our 128 recipes with garlic powder have it, 13.8 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 19 of our 128 recipes with garlic powder have it, 5.7 times as often as by chance

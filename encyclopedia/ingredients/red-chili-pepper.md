@@ -22,8 +22,8 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 23 of our 55 recipes with red chili pepper have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[fried egg](../ingredients/fried-egg.md)**: 4 of our 55 recipes with red chili pepper have it, 84.1 times as often as by chance
 - **[fish sauce](../ingredients/fish-sauce.md)**: 5 of our 55 recipes with red chili pepper have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[chana dal](../ingredients/chana-dal.md)**: 3 of our 55 recipes with red chili pepper have it, 31.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[galangal](../ingredients/galangal.md)**: 3 of our 55 recipes with red chili pepper have it, 31.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[chana dal](../ingredients/chana-dal.md)**: 3 of our 55 recipes with red chili pepper have it, 31.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[galangal](../ingredients/galangal.md)**: 3 of our 55 recipes with red chili pepper have it, 31.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[rice](../ingredients/rice.md)**: 14 of our 55 recipes with red chili pepper have it, 6.1 times as often as by chance
 - **[black lentil](../ingredients/black-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.64); not in our own recipes
 - **[urad dal](../ingredients/urad-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); not in our own recipes

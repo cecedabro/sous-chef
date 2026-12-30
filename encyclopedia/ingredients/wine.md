@@ -22,7 +22,7 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[cider](../ingredients/cider.md)**: 3 of our 13 recipes with wine have it, 152.6 times as often as by chance
+- **[cider](../ingredients/cider.md)**: 3 of our 13 recipes with wine have it, 152.5 times as often as by chance
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 13 recipes with wine have it, 53.4 times as often as by chance
 - **[mace](../ingredients/mace.md)**: 3 of our 13 recipes with wine have it, 46.4 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 13 recipes with wine have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)

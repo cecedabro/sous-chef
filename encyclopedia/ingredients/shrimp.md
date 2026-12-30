@@ -39,9 +39,9 @@ piece large: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 202
 - **[pork](../ingredients/pork.md)**: 5 of our 57 recipes with shrimp have it, 9.4 times as often as by chance
 - **[habanero](../ingredients/habanero.md)**: 4 of our 57 recipes with shrimp have it, 10.1 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 13 of our 57 recipes with shrimp have it, 2.8 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 20 of our 57 recipes with shrimp have it, 2.0 times as often as by chance
 - **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 57 recipes with shrimp have it, 13.5 times as often as by chance
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 57 recipes with shrimp have it, 13.5 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 20 of our 57 recipes with shrimp have it, 2.0 times as often as by chance
 - **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 57 recipes with shrimp have it, 12.8 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 6 of our 57 recipes with shrimp have it, 4.7 times as often as by chance
 - **[italian sausage](../ingredients/italian-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes

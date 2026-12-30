@@ -20,7 +20,7 @@ piece large: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 202
 - **[white wine](../ingredients/white-wine.md)**: 18 of our 87 recipes with shallot have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[galangal](../ingredients/galangal.md)**: 6 of our 87 recipes with shallot have it, 39.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[lemongrass](../ingredients/lemongrass.md)**: 7 of our 87 recipes with shallot have it, 21.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[candlenut](../ingredients/candlenut.md)**: 4 of our 87 recipes with shallot have it, 42.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[candlenut](../ingredients/candlenut.md)**: 4 of our 87 recipes with shallot have it, 42.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[tarragon](../ingredients/tarragon.md)**: 6 of our 87 recipes with shallot have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: 4 of our 87 recipes with shallot have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 87 recipes with shallot have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)

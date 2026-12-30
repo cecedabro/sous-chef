@@ -1,6 +1,6 @@
 # Recipes of the public domain collection that we left out
 
-Made by `data/fill/public_domain.py`. 383 are in, 64 are out.
+Made by `data/fill/public_domain.py`. 382 are in, 65 are out.
 
 | Recipe | Why |
 |---|---|
@@ -16,6 +16,7 @@ Made by `data/fill/public_domain.py`. 383 are in, 64 are out.
 | [Bread Pudding](https://github.com/ronaldl29/public-domain-recipes/blob/cf36838fc221e70331652ca145e9c193bfaaca52/content/bread-pudding.md) | we have this dish already, at least as complete (quality A) |
 | [Hamburger dressing](https://github.com/ronaldl29/public-domain-recipes/blob/cf36838fc221e70331652ca145e9c193bfaaca52/content/burger-dressing.md) | no usable ingredient list or method |
 | [Caesar Salad](https://github.com/ronaldl29/public-domain-recipes/blob/cf36838fc221e70331652ca145e9c193bfaaca52/content/caesar-salad.md) | we have this dish already, at least as complete (quality A) |
+| [Cheese](https://github.com/ronaldl29/public-domain-recipes/blob/cf36838fc221e70331652ca145e9c193bfaaca52/content/cheese.md) | making cheese at home: needs tested food safety guidance (rule S8) |
 | [Chicken Paprikash](https://github.com/ronaldl29/public-domain-recipes/blob/cf36838fc221e70331652ca145e9c193bfaaca52/content/chicken-paprikash.md) | we have this dish already, at least as complete (quality A) |
 | [Chicken Parmesan](https://github.com/ronaldl29/public-domain-recipes/blob/cf36838fc221e70331652ca145e9c193bfaaca52/content/chicken-parmesan.md) | we have this dish already, at least as complete (quality B) |
 | [Chicken Tikka Masala](https://github.com/ronaldl29/public-domain-recipes/blob/cf36838fc221e70331652ca145e9c193bfaaca52/content/chicken-tikka-masala.md) | we have this dish already, at least as complete (quality A) |

@@ -18,7 +18,7 @@ decilitre: about 85.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[egg](../ingredients/egg.md)**: 169 of our 282 recipes with vanilla extract have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[baking soda](../ingredients/baking-soda.md)**: 61 of our 282 recipes with vanilla extract have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[baking soda](../ingredients/baking-soda.md)**: 61 of our 282 recipes with vanilla extract have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[baking powder](../ingredients/baking-powder.md)**: 77 of our 282 recipes with vanilla extract have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[flour](../ingredients/flour.md)**: 142 of our 282 recipes with vanilla extract have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 49 of our 282 recipes with vanilla extract have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)

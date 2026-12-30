@@ -28,7 +28,7 @@ decilitre: about 122 g ([Swiss Food Composition Database 7.1](../../data/sources
 - **[barbecue rub](../ingredients/barbecue-rub.md)**: 12 of our 90 recipes with worcestershire sauce have it, 14.7 times as often as by chance
 - **[hot sauce](../ingredients/hot-sauce.md)**: 7 of our 90 recipes with worcestershire sauce have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[pork ribs](../ingredients/pork-ribs.md)**: 7 of our 90 recipes with worcestershire sauce have it, 30.0 times as often as by chance
-- **[celery salt](../ingredients/celery-salt.md)**: 3 of our 90 recipes with worcestershire sauce have it, 30.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[celery salt](../ingredients/celery-salt.md)**: 3 of our 90 recipes with worcestershire sauce have it, 30.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[liquid smoke](../ingredients/liquid-smoke.md)**: 3 of our 90 recipes with worcestershire sauce have it, 25.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[soy sauce](../ingredients/soy-sauce.md)**: 15 of our 90 recipes with worcestershire sauce have it, 5.1 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 13 of our 90 recipes with worcestershire sauce have it, 5.5 times as often as by chance
