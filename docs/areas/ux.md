@@ -56,6 +56,7 @@ Every page is a plain link and every button a plain form. Without the script, or
 - **Another version of the same page** has `data-swap` on its link or form: the amounts, "Show more", another list in Learn. It is no step in the history, so back never goes through them one by one.
 - **Back:** the macro `back`, shown when `above()` in `app/context.py` gives a main page. With the script it goes to where you came from, like the button of the browser. Opened from a link, it goes to that main page.
 - **An old page after back:** it comes at once as it was, and when something was changed since, it asks for the new version.
+- **A page never keeps loading itself.** Without a tap, the script opens the same address once at most (`alone` in app.js). After that, or when the server does not answer, the page stays and a line says that it may be old. Measured in WebKit on 30 December 2026.
 - A new page or button needs nothing special for this. Do not attach things to an element when the page loads: it may be replaced. Listen on the document, as app.js does.
 
 ## What Cédric said
@@ -283,4 +284,5 @@ What it needs from the other chats: see [the list above](#what-version-1-of-the-
 | U50 | 2026-12-28 | Behind a choice stands how many dishes surely fit when you choose it, with everything else as it is. No number for allergies, and none after "without onion" in the search box: rather none than a wrong one | Agreed (through the main chat): a number; what it means is proposed |
 | U51 | 2026-12-28 | Nutrition is filtered per 100 g, and a slider is only there when you add it. A choice "in one serving" from before stays and counts too, with a cross, but there are no new ones | Agreed (through the main chat); how older ones stay is proposed |
 | U52 | 2026-12-28 | The time keeps its slider and its box, which mock-up 23 did not have: Cédric asked for both on 27 December | Proposed |
+| U53 | 2026-12-30 | A page opens another address by itself once at most, until you tap something. When the server does not answer, the page stays as it was, with a line that it may be old | Proposed |
 | U54 | 2026-12-30 | "Soup" is a quick pick on Cook, and "Only soup" a tick under Kind of dish in the filter, so it stays on when you change something else. It works next to the kind: dinner and soup | Asked through the main chat; the place of the tick is proposed |

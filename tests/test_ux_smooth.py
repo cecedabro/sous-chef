@@ -48,6 +48,14 @@ class Smooth(unittest.TestCase):
             self.assertEqual(self.web.get(f'/static/{f}').headers['cache-control'], 'no-cache')
             self.assertEqual(self.web.get(f'/static/{f}?v=old').headers['cache-control'], 'no-cache')
 
+    def test_a_page_never_keeps_loading_itself(self):
+        """Coming back to an old page goes through alone(), which opens the same address once at most. The rest needs a tap"""
+        js = self.web.get('/static/app.js').text
+        self.assertEqual(js.count('location.href = '), 4, 'a new place that opens a page: without a tap it must go through alone()')
+        self.assertNotRegex(js, r'location\.(reload|assign|replace)\(')
+        self.assertIn("changes()) visit(location.href, {alone: true})", js)
+        self.assertRegex(js, r"function alone\(url\) \{ try \{ .*if \(been\.includes\(url\)\) throw 0;")
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -107,7 +107,7 @@ let turn = 0, wait;
 const cards = () => new Map($$('.dish[data-key], .food[data-key], .hit[data-key]').map(e => [e.dataset.key, e.getBoundingClientRect()]));
 // url: what to ask. A form that leads to another page opens that page. from: what you tapped, it stays where it is on the screen
 async function visit(url, options, from) { const n = ++turn, sent = options?.method === 'POST'; clearTimeout(wait); waits(true);
-  try { const r = await fetch(url, {cache: 'no-store', ...options}); if (sent) changed(); if (n !== turn) return; const to = once(r.url); if (r.ok && to.pathname !== location.pathname) return location.href = r.url
+  try { const r = await fetch(url, {cache: 'no-store', ...options}); if (sent) changed(); if (n !== turn) return; const to = once(r.url); if (r.ok && to.pathname !== location.pathname) return options?.alone ? alone(r.url) : location.href = r.url
     const page = new DOMParser().parseFromString(await r.text(), 'text/html'); if (n !== turn) return;
     const wrong = !r.ok && $('main [role=alert]', page);   // the same page again, with what was wrong: a password, an invite
     if (!r.ok && !wrong) { if (!sent) throw 0; return say($('h1', page)?.textContent + '. Nothing was changed.') }
@@ -118,7 +118,11 @@ async function visit(url, options, from) { const n = ++turn, sent = options?.met
     const here = $('#choose')?.dataset.here; if (here && !to.searchParams.has('page')) address(here);
     $$('.dish[data-key], .food[data-key], .hit[data-key]').forEach(e => { const a = was.get(e.dataset.key), b = e.getBoundingClientRect(); if (b.top > innerHeight + 200 || b.bottom < -200) return;
       if (!a) move(e, [{opacity: 0}, {opacity: 1}]); else if (a.left !== b.left || a.top !== b.top) move(e, [{transform: `translate(${a.left - b.left}px, ${a.top - b.top}px)`}, {transform: 'none'}]) }) }
-  catch { if (n !== turn) return; if (sent) say('That did not work. Is the server on? Look first if it was done, before you try again.'); else location.href = url } finally { if (n === turn) waits(false) } }
+  catch { if (n !== turn) return; if (sent) say('That did not work. Is the server on? Look first if it was done, before you try again.'); else if (options?.alone) say(OLD); else location.href = url } finally { if (n === turn) waits(false) } }
+// To another page without a tap (you are signed out, for example). Never twice to the same address until you tap something: a page that keeps loading itself keeps the server busy for everybody
+const OLD = 'This page may be old: the server did not answer. Load it again in a moment.';
+function alone(url) { try { const been = JSON.parse(sessionStorage.getItem('alone') || '[]'); if (been.includes(url)) throw 0; sessionStorage.setItem('alone', JSON.stringify([...been, url])); location.href = url } catch { say('This page may be old. Load it again to see what changed.') } }
+['click', 'submit'].forEach(x => document.addEventListener(x, () => { try { sessionStorage.removeItem('alone') } catch {} }, true));
 const changed = () => { try { sessionStorage.setItem('changes', changes() + 1) } catch {} };
 // In the open window when there is one: the page behind it is out of sight
 function say(text) { const room = $$('dialog[open]').pop() || $('main'); $$('main > .said, dialog > .said').forEach(e => e.remove()); const line = make('div', '', 'said'); line.setAttribute('role', 'status'); line.append(make('span', text)); room.prepend(line) }
@@ -152,7 +156,7 @@ document.addEventListener('submit', e => { const f = e.target, b = e.submitter; 
 // Back on a page from before a change: it comes at once as it was, and then only what is different changes
 addEventListener('pageshow', e => { waits(false); if (e.persisted) tick(); 
   $$('.tabs a, .me').forEach(x => x.classList.toggle('on', x.hasAttribute('data-here')));
-  if ((e.persisted || again) && history.state?.seen !== changes()) visit(location.href) });
+  if ((e.persisted || again) && history.state?.seen !== changes()) visit(location.href, {alone: true}) });
 
 // a part of the filter: its choices come in sight, and the lit block slides to its name
 function section(id, box) { const pane = $(`[data-pane="${id}"]`, box); if (!pane) return; const before = $('.names [aria-current]', box), at = {new: 'basics', map: 'cuisine'}[id] || id;
