@@ -97,7 +97,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Pastasalade](../../catalogue/recipes/nl/pastasalade.md)
 - [Pesto pasta](../../catalogue/recipes/nl/pesto-pasta.md)
 - [Cinque Pi](../../catalogue/public-domain/cinque-pi.md)
-- [Pasta (store bought)](../../catalogue/public-domain/pasta.md)
+- [How to boil dried pasta](../../catalogue/public-domain/pasta.md)
 - [Pasta alla Gricia (Pasta with Guanciale)](../../catalogue/recipes/p/pasta-alla-gricia-pasta-with-guanciale.md)
 - [Carbonara Pasta](../../catalogue/recipes/c/carbonara-pasta.md)
 - [Fried Pasta](../../catalogue/recipes/f/fried-pasta.md)

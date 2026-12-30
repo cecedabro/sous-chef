@@ -2,7 +2,7 @@
 
 No heat.
 
-Words we look for: dredge, dip, brush, baste. Named in 593 of 4628 recipes.
+Words we look for: dredge, dip, brush, baste. Named in 593 of 4627 recipes.
 
 ## Ingredients that get this most
 

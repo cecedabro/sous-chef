@@ -25,7 +25,7 @@ decilitre: about 57.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 19 of our 34 recipes with mixed nuts have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[baking soda](../ingredients/baking-soda.md)**: 7 of our 34 recipes with mixed nuts have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[baking powder](../ingredients/baking-powder.md)**: 12 of our 34 recipes with mixed nuts have it, 6.7 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 14 of our 34 recipes with mixed nuts have it, 5.2 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 14 of our 34 recipes with mixed nuts have it, 5.1 times as often as by chance
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 34 recipes with mixed nuts have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[flour](../ingredients/flour.md)**: 18 of our 34 recipes with mixed nuts have it, 2.7 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 18 of our 34 recipes with mixed nuts have it, 2.7 times as often as by chance

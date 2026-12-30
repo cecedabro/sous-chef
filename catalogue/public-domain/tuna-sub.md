@@ -9,7 +9,7 @@ quality: "C"
 
 # Tuna Sub
 
-Use the best tuna you can find. I like oil-packed but water is OK. Someone you know has a tuna salad recipe.
+Use the best tuna you can find. I like oil-packed but water is OK.
 
 ## Ingredients
 

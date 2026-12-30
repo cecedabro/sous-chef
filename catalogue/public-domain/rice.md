@@ -1,5 +1,5 @@
 ---
-title: "Rice"
+title: "Plain boiled rice"
 source: "https://github.com/ronaldl29/public-domain-recipes/blob/cf36838fc221e70331652ca145e9c193bfaaca52/content/rice.md"
 revision: "3f368f2"
 license: "Unlicense (public domain)"
@@ -7,7 +7,7 @@ category: "Side dish recipes"
 quality: "C"
 ---
 
-# Rice
+# Plain boiled rice
 
 Rice is easy to make in any pot.
 The simple use of different spices can change its use or what it accents.

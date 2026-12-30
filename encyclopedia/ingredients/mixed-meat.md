@@ -28,7 +28,7 @@ decilitre cooked: about 59.2 g ([USDA FoodData Central, SR Legacy 2018](../../da
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 5 of our 42 recipes with mixed meat have it, 23.0 times as often as by chance
 - **[bitterleaf](../ingredients/bitterleaf.md)**: 3 of our 42 recipes with mixed meat have it, 66.1 times as often as by chance
 - **[chili pepper](../ingredients/chili-pepper.md)**: 7 of our 42 recipes with mixed meat have it, 7.3 times as often as by chance
-- **[potash](../ingredients/potash.md)**: 3 of our 42 recipes with mixed meat have it, 33.1 times as often as by chance
+- **[potash](../ingredients/potash.md)**: 3 of our 42 recipes with mixed meat have it, 33.0 times as often as by chance
 - **[spinach](../ingredients/spinach.md)**: 5 of our 42 recipes with mixed meat have it, 8.0 times as often as by chance
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 

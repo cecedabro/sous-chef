@@ -23,7 +23,7 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[mixed meat](../ingredients/mixed-meat.md)**: 16 of our 72 recipes with palm oil have it, 24.5 times as often as by chance
 - **[locust bean](../ingredients/locust-bean.md)**: 9 of our 72 recipes with palm oil have it, 52.6 times as often as by chance
 - **[dried fish](../ingredients/dried-fish.md)**: 8 of our 72 recipes with palm oil have it, 57.1 times as often as by chance
-- **[smoked fish](../ingredients/smoked-fish.md)**: 6 of our 72 recipes with palm oil have it, 42.9 times as often as by chance
+- **[smoked fish](../ingredients/smoked-fish.md)**: 6 of our 72 recipes with palm oil have it, 42.8 times as often as by chance
 - **[habanero](../ingredients/habanero.md)**: 9 of our 72 recipes with palm oil have it, 18.1 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 25 of our 72 recipes with palm oil have it, 4.0 times as often as by chance
 - **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 72 recipes with palm oil have it, 64.3 times as often as by chance

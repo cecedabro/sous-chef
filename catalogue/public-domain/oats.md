@@ -1,5 +1,5 @@
 ---
-title: "Oats"
+title: "Oat porridge with toppings"
 source: "https://github.com/ronaldl29/public-domain-recipes/blob/cf36838fc221e70331652ca145e9c193bfaaca52/content/oats.md"
 revision: "3f368f2"
 license: "Unlicense (public domain)"
@@ -8,7 +8,7 @@ allergens_found: ["peanut"]
 quality: "C"
 ---
 
-# Oats
+# Oat porridge with toppings
 
 Oats are great for breakfast. On their own they're pretty bland, but become
 great when you add some things to the bowl. This recipe offers some suggestions

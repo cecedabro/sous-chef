@@ -1,5 +1,5 @@
 ---
-title: "Pasta (store bought)"
+title: "How to boil dried pasta"
 source: "https://github.com/ronaldl29/public-domain-recipes/blob/cf36838fc221e70331652ca145e9c193bfaaca52/content/pasta.md"
 revision: "3f368f2"
 license: "Unlicense (public domain)"
@@ -9,7 +9,7 @@ allergens_found: ["gluten", "milk"]
 quality: "C"
 ---
 
-# Pasta (store bought)
+# How to boil dried pasta
 
 This is a simple outline of how to cook pasta.
 TL;DR: you boil it.

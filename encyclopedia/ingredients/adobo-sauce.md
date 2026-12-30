@@ -4,7 +4,7 @@
 
 ## Goes with
 
-- **[chipotle in adobo](../ingredients/chipotle-in-adobo.md)**: 6 of our 9 recipes with adobo sauce have it, 385.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[chipotle in adobo](../ingredients/chipotle-in-adobo.md)**: 6 of our 9 recipes with adobo sauce have it, 385.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
 - **[malt vinegar](../ingredients/malt-vinegar.md)**: 3 of our 9 recipes with adobo sauce have it, 140.2 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: 3 of our 9 recipes with adobo sauce have it, 19.0 times as often as by chance
 - **[chipotle](../ingredients/chipotle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes

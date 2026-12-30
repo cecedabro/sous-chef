@@ -13,7 +13,7 @@ teaspoon: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Goes with
 
 - **[flour](../ingredients/flour.md)**: 116 of our 140 recipes with baking soda have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 61 of our 140 recipes with baking soda have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 61 of our 140 recipes with baking soda have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[egg](../ingredients/egg.md)**: 94 of our 140 recipes with baking soda have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[baking powder](../ingredients/baking-powder.md)**: 49 of our 140 recipes with baking soda have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[buttermilk](../ingredients/buttermilk.md)**: 24 of our 140 recipes with baking soda have it, 16.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
@@ -94,7 +94,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Anzac Biscuits I](../../catalogue/recipes/a/anzac-biscuits-i.md)
 - [Microwave Peanut Brittle](../../catalogue/recipes/m/microwave-peanut-brittle.md)
 - [Naan](../../catalogue/recipes/n/naan.md)
-- [Pancake](../../catalogue/public-domain/pancake.md)
+- [Simple pancakes with baking soda](../../catalogue/public-domain/pancake.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

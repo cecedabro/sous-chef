@@ -30,8 +30,8 @@ piece: about 65 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 
 ## Goes with
 
-- **[dried apple](../ingredients/dried-apple.md)**: 5 of our 10 recipes with cornbread have it, 231.4 times as often as by chance
-- **[dried cranberry](../ingredients/dried-cranberry.md)**: 3 of our 10 recipes with cornbread have it, 231.4 times as often as by chance
+- **[dried apple](../ingredients/dried-apple.md)**: 5 of our 10 recipes with cornbread have it, 231.3 times as often as by chance
+- **[dried cranberry](../ingredients/dried-cranberry.md)**: 3 of our 10 recipes with cornbread have it, 231.3 times as often as by chance
 - **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 10 recipes with cornbread have it, 77.1 times as often as by chance
 - **[jam](../ingredients/jam.md)**: 4 of our 10 recipes with cornbread have it, 66.1 times as often as by chance
 - **[walnut](../ingredients/walnut.md)**: 4 of our 10 recipes with cornbread have it, 27.6 times as often as by chance

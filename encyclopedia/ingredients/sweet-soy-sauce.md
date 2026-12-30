@@ -29,7 +29,7 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[sambal](../ingredients/sambal.md)**: 17 of our 28 recipes with sweet soy sauce have it, 90.6 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 19 of our 28 recipes with sweet soy sauce have it, 3.9 times as often as by chance
 - **[curry powder](../ingredients/curry-powder.md)**: 8 of our 28 recipes with sweet soy sauce have it, 15.4 times as often as by chance
-- **[brown rice](../ingredients/brown-rice.md)**: 4 of our 28 recipes with sweet soy sauce have it, 33.1 times as often as by chance
+- **[brown rice](../ingredients/brown-rice.md)**: 4 of our 28 recipes with sweet soy sauce have it, 33.0 times as often as by chance
 - **[rice](../ingredients/rice.md)**: 8 of our 28 recipes with sweet soy sauce have it, 6.8 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 28 recipes with sweet soy sauce have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[leek](../ingredients/leek.md)**: 5 of our 28 recipes with sweet soy sauce have it, 11.2 times as often as by chance

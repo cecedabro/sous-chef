@@ -22,10 +22,10 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Goes with
 
 - **[cardamom](../ingredients/cardamom.md)**: 22 of our 66 recipes with ghee have it, 18.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[cashew](../ingredients/cashew.md)**: 14 of our 66 recipes with ghee have it, 37.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[cashew](../ingredients/cashew.md)**: 14 of our 66 recipes with ghee have it, 37.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[jaggery](../ingredients/jaggery.md)**: 6 of our 66 recipes with ghee have it, 42.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[turmeric](../ingredients/turmeric.md)**: 15 of our 66 recipes with ghee have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 6 of our 66 recipes with ghee have it, 30.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 6 of our 66 recipes with ghee have it, 30.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[chile powder](../ingredients/chile-powder.md)**: 11 of our 66 recipes with ghee have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[asafoetida](../ingredients/asafoetida.md)**: 7 of our 66 recipes with ghee have it, 18.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[curry leaf](../ingredients/curry-leaf.md)**: 7 of our 66 recipes with ghee have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)

@@ -1,5 +1,5 @@
 ---
-title: "Eggs"
+title: "Eggs: boiled, fried or scrambled"
 source: "https://github.com/ronaldl29/public-domain-recipes/blob/cf36838fc221e70331652ca145e9c193bfaaca52/content/eggs.md"
 revision: "ab251b0"
 license: "Unlicense (public domain)"
@@ -9,11 +9,10 @@ quality: "C"
 check: ["raw-or-soft-egg"]
 ---
 
-# Eggs
+# Eggs: boiled, fried or scrambled
 
 Eggs are great. This page will contain all sorts of "basic" ways of having an
-egg. Feel free to suggest more, as per the instructions on the
-[homepage](/index.html).
+egg.
 
 ## Ingredients
 

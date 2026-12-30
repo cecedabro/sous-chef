@@ -13,7 +13,7 @@
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 3 recipes with wheat gluten have it, 30.9 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 3 recipes with wheat gluten have it, 30.8 times as often as by chance
 - **[yeast](../ingredients/yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[nutritional yeast](../ingredients/nutritional-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[dry yeast](../ingredients/dry-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes

@@ -38,7 +38,7 @@ decilitre: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[tofu](../ingredients/tofu.md)**: 10 of our 150 recipes with soy sauce have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[cornstarch](../ingredients/cornstarch.md)**: 19 of our 150 recipes with soy sauce have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[sake](../ingredients/sake.md)**: 6 of our 150 recipes with soy sauce have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: 4 of our 150 recipes with soy sauce have it, 30.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: 4 of our 150 recipes with soy sauce have it, 30.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 7 of our 150 recipes with soy sauce have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[sesame seed](../ingredients/sesame-seed.md)**: 10 of our 150 recipes with soy sauce have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[peanut oil](../ingredients/peanut-oil.md)**: 9 of our 150 recipes with soy sauce have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)

@@ -1,5 +1,5 @@
 ---
-title: "Pancake"
+title: "Simple pancakes with baking soda"
 source: "https://github.com/ronaldl29/public-domain-recipes/blob/cf36838fc221e70331652ca145e9c193bfaaca52/content/pancake.md"
 revision: "30a9ddd"
 license: "Unlicense (public domain)"
@@ -10,7 +10,7 @@ allergens_found: ["gluten", "milk", "egg"]
 quality: "A"
 ---
 
-# Pancake
+# Simple pancakes with baking soda
 
 ## Ingredients
 - 200g wheat flour or 100g glutenfree flour

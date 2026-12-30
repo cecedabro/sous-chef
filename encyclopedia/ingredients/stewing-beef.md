@@ -17,7 +17,7 @@
 - **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 14 recipes with stewing beef have it, 11.1 times as often as by chance
 - **[red wine](../ingredients/red-wine.md)**: 3 of our 14 recipes with stewing beef have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[tomato paste](../ingredients/tomato-paste.md)**: 5 of our 14 recipes with stewing beef have it, 9.7 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 4 of our 14 recipes with stewing beef have it, 6.9 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 4 of our 14 recipes with stewing beef have it, 6.8 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 3 of our 14 recipes with stewing beef have it, 8.3 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 3 of our 14 recipes with stewing beef have it, 7.1 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 3 of our 14 recipes with stewing beef have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)

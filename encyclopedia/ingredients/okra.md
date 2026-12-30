@@ -19,7 +19,7 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 27 recipes with okra have it, 28.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[palm oil](../ingredients/palm-oil.md)**: 7 of our 27 recipes with okra have it, 16.7 times as often as by chance
-- **[eggplant](../ingredients/eggplant.md)**: 6 of our 27 recipes with okra have it, 22.9 times as often as by chance
+- **[eggplant](../ingredients/eggplant.md)**: 6 of our 27 recipes with okra have it, 22.8 times as often as by chance
 - **[canned tomato](../ingredients/canned-tomato.md)**: 5 of our 27 recipes with okra have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[beef](../ingredients/beef.md)**: 6 of our 27 recipes with okra have it, 10.6 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 7 of our 27 recipes with okra have it, 7.0 times as often as by chance

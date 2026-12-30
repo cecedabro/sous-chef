@@ -11,8 +11,7 @@ quality: "C"
 # Parmesan potatoes
 
 You can have this as a side dish, or for breakfast. Well, you can have it
-whenever and wherever you want if you are cooking it! We are grown ups here
-after all.
+whenever and wherever you want if you are cooking it!
 
 ## Ingredients
 

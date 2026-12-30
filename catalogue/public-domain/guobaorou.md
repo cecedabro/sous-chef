@@ -34,4 +34,4 @@ quality: "A"
 1. When the tomato-sugar mix boils, add vinegar and starch slurry. Stir until thickened a little.
 1. Toss fried pork. Stir. Add carrot in a bit. Fry until sauce clings to the pork and caramelizes slightly.
 
-Serve while hot, ideally with rice :)
+Serve while hot, ideally with rice

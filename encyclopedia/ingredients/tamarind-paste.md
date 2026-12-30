@@ -23,7 +23,7 @@ decilitre: about 50.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[cilantro](../ingredients/cilantro.md)**: 5 of our 7 recipes with tamarind paste have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 4 of our 7 recipes with tamarind paste have it, 14.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[turmeric](../ingredients/turmeric.md)**: 3 of our 7 recipes with tamarind paste have it, 12.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[coconut](../ingredients/coconut.md)**: 3 of our 7 recipes with tamarind paste have it, 50.9 times as often as by chance
+- **[coconut](../ingredients/coconut.md)**: 3 of our 7 recipes with tamarind paste have it, 50.8 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 7 recipes with tamarind paste have it, 5.0 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 3 of our 7 recipes with tamarind paste have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[jaggery](../ingredients/jaggery.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 1 of our own recipes

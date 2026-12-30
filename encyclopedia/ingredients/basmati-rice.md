@@ -17,7 +17,7 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cashew](../ingredients/cashew.md)**: 4 of our 23 recipes with basmati rice have it, 31.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cashew](../ingredients/cashew.md)**: 4 of our 23 recipes with basmati rice have it, 30.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[chile powder](../ingredients/chile-powder.md)**: 5 of our 23 recipes with basmati rice have it, 11.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[saffron](../ingredients/saffron.md)**: 3 of our 23 recipes with basmati rice have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[cumin](../ingredients/cumin.md)**: 6 of our 23 recipes with basmati rice have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)

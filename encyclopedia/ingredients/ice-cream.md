@@ -33,7 +33,7 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[whipped cream](../ingredients/whipped-cream.md)**: 4 of our 15 recipes with ice cream have it, 53.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[whipped cream](../ingredients/whipped-cream.md)**: 4 of our 15 recipes with ice cream have it, 53.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[banana](../ingredients/banana.md)**: 4 of our 15 recipes with ice cream have it, 16.0 times as often as by chance
 - **[chocolate syrup](../ingredients/chocolate-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[chocolate milk](../ingredients/chocolate-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes

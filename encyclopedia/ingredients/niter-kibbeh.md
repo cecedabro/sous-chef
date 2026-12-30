@@ -20,12 +20,12 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[berbere](../ingredients/berbere.md)**: 5 of our 7 recipes with niter kibbeh have it, 150.3 times as often as by chance
+- **[berbere](../ingredients/berbere.md)**: 5 of our 7 recipes with niter kibbeh have it, 150.2 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 7 of our 7 recipes with niter kibbeh have it, 18.1 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 7 of our 7 recipes with niter kibbeh have it, 12.2 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 5 of our 7 recipes with niter kibbeh have it, 13.1 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 5 of our 7 recipes with niter kibbeh have it, 11.2 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 7 recipes with niter kibbeh have it, 17.0 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 7 recipes with niter kibbeh have it, 16.9 times as often as by chance
 - **[ginger](../ingredients/ginger.md)**: 4 of our 7 recipes with niter kibbeh have it, 12.0 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: 3 of our 7 recipes with niter kibbeh have it, 24.2 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 7 recipes with niter kibbeh have it, 8.2 times as often as by chance

@@ -31,7 +31,7 @@ decilitre chopped: about 42.7 g ([USDA FoodData Central, SR Legacy 2018](../../d
 - **[chicken](../ingredients/chicken.md)**: 21 of our 160 recipes with celery have it, 3.9 times as often as by chance
 - **[beef stock](../ingredients/beef-stock.md)**: 13 of our 160 recipes with celery have it, 6.1 times as often as by chance
 - **[pea](../ingredients/pea.md)**: 13 of our 160 recipes with celery have it, 5.7 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 16 of our 160 recipes with celery have it, 4.5 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 16 of our 160 recipes with celery have it, 4.4 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 29 of our 160 recipes with celery have it, 2.5 times as often as by chance
 - **[turkey stock](../ingredients/turkey-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

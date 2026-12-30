@@ -25,7 +25,7 @@ piece medium: about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2
 
 ## Goes with
 
-- **[cinnamon](../ingredients/cinnamon.md)**: 34 of our 81 recipes with apple have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[cinnamon](../ingredients/cinnamon.md)**: 34 of our 81 recipes with apple have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[raisin](../ingredients/raisin.md)**: 15 of our 81 recipes with apple have it, 7.3 times as often as by chance
 - **[cider](../ingredients/cider.md)**: 4 of our 81 recipes with apple have it, 32.6 times as often as by chance
 - **[suet](../ingredients/suet.md)**: 4 of our 81 recipes with apple have it, 25.4 times as often as by chance

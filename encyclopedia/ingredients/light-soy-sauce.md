@@ -31,7 +31,7 @@ decilitre: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 19 recipes with light soy sauce have it, 17.7 times as often as by chance
 - **[cornstarch](../ingredients/cornstarch.md)**: 5 of our 19 recipes with light soy sauce have it, 11.0 times as often as by chance
 - **[rice](../ingredients/rice.md)**: 5 of our 19 recipes with light soy sauce have it, 6.3 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 19 recipes with light soy sauce have it, 14.1 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 19 recipes with light soy sauce have it, 14.0 times as often as by chance
 - **[shrimp](../ingredients/shrimp.md)**: 3 of our 19 recipes with light soy sauce have it, 12.8 times as often as by chance
 - **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes

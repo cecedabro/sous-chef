@@ -32,7 +32,7 @@ teaspoon: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 9 of our 244 recipes with baking powder have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[cornmeal](../ingredients/cornmeal.md)**: 12 of our 244 recipes with baking powder have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[brown sugar](../ingredients/brown-sugar.md)**: 35 of our 244 recipes with baking powder have it, 2.9 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 47 of our 244 recipes with baking powder have it, 2.4 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 78 of our 244 recipes with baking powder have it, 1.9 times as often as by chance
 
 ## Choosing and keeping
 

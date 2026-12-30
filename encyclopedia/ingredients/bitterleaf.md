@@ -4,7 +4,7 @@
 
 ## Goes with
 
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 5 recipes with bitterleaf have it, 92.6 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 5 recipes with bitterleaf have it, 92.5 times as often as by chance
 - **[palm oil](../ingredients/palm-oil.md)**: 4 of our 5 recipes with bitterleaf have it, 51.4 times as often as by chance
 - **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 5 recipes with bitterleaf have it, 66.1 times as often as by chance
 

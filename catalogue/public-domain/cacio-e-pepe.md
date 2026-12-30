@@ -11,7 +11,7 @@ quality: "C"
 
 # Cacio e Pepe
 
-Cacio e Pepe (meaning cheese and pepper) is not only based but also incredibly simple, ideal for lazy neets and similarly minded people who don't want to wash too many dishes and don't like complicated recipes with too many extra ingredients.
+Cacio e Pepe (meaning cheese and pepper) is incredibly simple.
 
 ## Ingredients
 

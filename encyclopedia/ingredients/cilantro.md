@@ -20,7 +20,7 @@ decilitre: about 6.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sourc
 - **[cumin](../ingredients/cumin.md)**: 101 of our 256 recipes with cilantro have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[turmeric](../ingredients/turmeric.md)**: 58 of our 256 recipes with cilantro have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 37 of our 256 recipes with cilantro have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 51 of our 256 recipes with cilantro have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 51 of our 256 recipes with cilantro have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[ginger](../ingredients/ginger.md)**: 49 of our 256 recipes with cilantro have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[chile powder](../ingredients/chile-powder.md)**: 30 of our 256 recipes with cilantro have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[lime](../ingredients/lime.md)**: 22 of our 256 recipes with cilantro have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)

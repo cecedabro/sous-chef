@@ -25,7 +25,7 @@ Raw, hard fat of cows or sheep, found around the loins and kidneys. [Wikipedia](
 - **[apple](../ingredients/apple.md)**: 4 of our 9 recipes with suet have it, 25.4 times as often as by chance
 - **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 9 recipes with suet have it, 16.8 times as often as by chance
 - **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 9 recipes with suet have it, 15.1 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 5 of our 9 recipes with suet have it, 4.7 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 5 of our 9 recipes with suet have it, 4.8 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 6 of our 9 recipes with suet have it, 3.4 times as often as by chance
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes

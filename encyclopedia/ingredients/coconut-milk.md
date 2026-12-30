@@ -21,7 +21,7 @@ decilitre: about 102 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Goes with
 
-- **[pandan leaf](../ingredients/pandan-leaf.md)**: 7 of our 67 recipes with coconut milk have it, 44.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[pandan leaf](../ingredients/pandan-leaf.md)**: 7 of our 67 recipes with coconut milk have it, 43.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[lemongrass](../ingredients/lemongrass.md)**: 6 of our 67 recipes with coconut milk have it, 24.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 5 of our 67 recipes with coconut milk have it, 34.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[palm sugar](../ingredients/palm-sugar.md)**: 5 of our 67 recipes with coconut milk have it, 24.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)

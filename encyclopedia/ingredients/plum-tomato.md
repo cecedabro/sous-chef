@@ -15,7 +15,7 @@ piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 - **[olive oil](../ingredients/olive-oil.md)**: 16 of our 25 recipes with plum tomato have it, 4.2 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 7 of our 25 recipes with plum tomato have it, 10.0 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 8 of our 25 recipes with plum tomato have it, 5.8 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 6 of our 25 recipes with plum tomato have it, 8.4 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 6 of our 25 recipes with plum tomato have it, 8.3 times as often as by chance
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 25 recipes with plum tomato have it, 9.3 times as often as by chance
 - **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 25 recipes with plum tomato have it, 9.0 times as often as by chance
 - **[spinach](../ingredients/spinach.md)**: 3 of our 25 recipes with plum tomato have it, 8.0 times as often as by chance

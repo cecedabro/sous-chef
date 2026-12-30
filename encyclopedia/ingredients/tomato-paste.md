@@ -22,7 +22,7 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[beef stock](../ingredients/beef-stock.md)**: 15 of our 171 recipes with tomato paste have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[oregano](../ingredients/oregano.md)**: 21 of our 171 recipes with tomato paste have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[carrot](../ingredients/carrot.md)**: 38 of our 171 recipes with tomato paste have it, 3.5 times as often as by chance
-- **[lasagna sheet](../ingredients/lasagna-sheet.md)**: 4 of our 171 recipes with tomato paste have it, 21.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[lasagna sheet](../ingredients/lasagna-sheet.md)**: 4 of our 171 recipes with tomato paste have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[parsley](../ingredients/parsley.md)**: 41 of our 171 recipes with tomato paste have it, 2.9 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 31 of our 171 recipes with tomato paste have it, 3.3 times as often as by chance
 - **[beef](../ingredients/beef.md)**: 18 of our 171 recipes with tomato paste have it, 5.0 times as often as by chance

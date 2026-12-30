@@ -13,7 +13,7 @@ Crushed mixture of raw ginger and garlic cloves, used in curries. [Wikipedia](ht
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 8 of our 14 recipes with ginger garlic paste have it, 31.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[cloves](../ingredients/cloves.md)**: 8 of our 14 recipes with ginger garlic paste have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 8 of our 14 recipes with ginger garlic paste have it, 14.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
-- **[ghee](../ingredients/ghee.md)**: 6 of our 14 recipes with ginger garlic paste have it, 30.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[ghee](../ingredients/ghee.md)**: 6 of our 14 recipes with ginger garlic paste have it, 30.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 14 recipes with ginger garlic paste have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[cardamom](../ingredients/cardamom.md)**: 5 of our 14 recipes with ginger garlic paste have it, 20.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[cilantro](../ingredients/cilantro.md)**: 7 of our 14 recipes with ginger garlic paste have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)

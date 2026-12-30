@@ -50,7 +50,7 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 - [Strawberry Fromage Frais](../../catalogue/recipes/s/strawberry-fromage-frais.md)
 - [Panna Cotta with Red Fruit Sauce](../../catalogue/recipes/p/panna-cotta-with-red-fruit-sauce.md)
-- [Oats](../../catalogue/public-domain/oats.md)
+- [Oat porridge with toppings](../../catalogue/public-domain/oats.md)
 - [Honey Mug Cake](../../catalogue/recipes/h/honey-mug-cake.md)
 - [Pavlova](../../catalogue/recipes/p/pavlova.md)
 - [Green Tea and Berry Pavlovas](../../catalogue/recipes/g/green-tea-and-berry-pavlovas.md)

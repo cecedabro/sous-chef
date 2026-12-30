@@ -14,7 +14,7 @@ quality: "A"
 
 _Pesto_ designates a kind of sauce made by mashing ingredients to a cream, most often used with [pasta](pasta.md).
 This version is made of chicory and tomato, but the most known is _pesto genovese_.
-Do not confuse them: Italian people are very sensitive about food!
+Do not confuse them!
 
 ## Ingredients
 

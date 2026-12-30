@@ -22,7 +22,7 @@ slice: about 2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usd
 
 ## Goes with
 
-- **[pizza sauce](../ingredients/pizza-sauce.md)**: 3 of our 8 recipes with pepperoni have it, 347.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
+- **[pizza sauce](../ingredients/pizza-sauce.md)**: 3 of our 8 recipes with pepperoni have it, 347.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
 - **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 8 recipes with pepperoni have it, 37.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[provolone](../ingredients/provolone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes

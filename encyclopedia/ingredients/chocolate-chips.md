@@ -35,7 +35,7 @@ decilitre: about 71 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 - **[pecan](../ingredients/pecan.md)**: 5 of our 41 recipes with chocolate chips have it, 19.5 times as often as by chance
 - **[banana](../ingredients/banana.md)**: 7 of our 41 recipes with chocolate chips have it, 10.3 times as often as by chance
 - **[corn syrup](../ingredients/corn-syrup.md)**: 4 of our 41 recipes with chocolate chips have it, 22.6 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 10 of our 41 recipes with chocolate chips have it, 5.0 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 10 of our 41 recipes with chocolate chips have it, 4.9 times as often as by chance
 - **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[caramel](../ingredients/caramel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[marshmallow](../ingredients/marshmallow.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes

@@ -20,7 +20,7 @@ Spice mixture in Ethiopia and Eritrea. [Wikipedia](https://en.wikipedia.org/wiki
 - **[cumin](../ingredients/cumin.md)**: 15 of our 22 recipes with berbere have it, 10.7 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 14 of our 22 recipes with berbere have it, 11.7 times as often as by chance
 - **[injera](../ingredients/injera.md)**: 5 of our 22 recipes with berbere have it, 175.3 times as often as by chance
-- **[niter kibbeh](../ingredients/niter-kibbeh.md)**: 5 of our 22 recipes with berbere have it, 150.3 times as often as by chance
+- **[niter kibbeh](../ingredients/niter-kibbeh.md)**: 5 of our 22 recipes with berbere have it, 150.2 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 11 of our 22 recipes with berbere have it, 9.6 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 15 of our 22 recipes with berbere have it, 4.4 times as often as by chance
 - **[beef](../ingredients/beef.md)**: 6 of our 22 recipes with berbere have it, 13.0 times as often as by chance

@@ -12,7 +12,7 @@ quality: "C"
 
 # Tomato Flavored Hamburger and Macaroni
 
-This is a based, easy and relatively quick to make meal. Great for making in large batches with a big pot and eating throughout the week.
+This is an easy and relatively quick to make meal. Great for making in large batches with a big pot and eating throughout the week.
 
 ## Ingredients
 

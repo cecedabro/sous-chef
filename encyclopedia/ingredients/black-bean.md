@@ -24,7 +24,7 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[kidney bean](../ingredients/kidney-bean.md)**: 5 of our 28 recipes with black bean have it, 35.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[canned tomato](../ingredients/canned-tomato.md)**: 8 of our 28 recipes with black bean have it, 11.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[cumin](../ingredients/cumin.md)**: 11 of our 28 recipes with black bean have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[salsa](../ingredients/salsa.md)**: 4 of our 28 recipes with black bean have it, 50.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[salsa](../ingredients/salsa.md)**: 4 of our 28 recipes with black bean have it, 50.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[chili powder](../ingredients/chili-powder.md)**: 5 of our 28 recipes with black bean have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[corn](../ingredients/corn.md)**: 4 of our 28 recipes with black bean have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[cilantro](../ingredients/cilantro.md)**: 7 of our 28 recipes with black bean have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)

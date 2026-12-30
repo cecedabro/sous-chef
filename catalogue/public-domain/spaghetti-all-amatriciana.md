@@ -14,8 +14,6 @@ check: ["alcohol"]
 
 # Spaghetti all'amatriciana
 
-Ignore the fact that those in the photo are pennette and not spaghetti, that's all I had that day.
-
 ## Ingredients
 
 - Pecorino romano cheese preferably or Parmesan 1.5oz (40g)

@@ -4,7 +4,7 @@
 Usage:  python3 data/fill/public_domain.py                 convert the copy in data/sources/public-domain-recipes/
         python3 data/fill/public_domain.py fetch CLONE     first make that copy from a git clone of the collection
 
-The words of a recipe are not changed. Left out: the photos, the writers' names, and the recipes listed below with their reason.
+The words of a recipe are not changed, except that slang and jokes are cut (CUTS). Left out: the photos, the writers' names, and the recipes listed below with their reason.
 The same rules as for Wikibooks give the quality letter, the flags and the pages that are left out (tools/build_catalogue.py)."""
 import gzip
 import json
@@ -35,6 +35,40 @@ LEFT_OUT = {
     **dict.fromkeys(['fruit-jam', 'ketchup', 'belgian-pear-syrup'], 'home canning (rule S8)'),
     'soleier': 'eggs kept for days outside the fridge: needs tested food safety guidance (rule S8)',
     'peat-carrot-salad': 'health claims (rule S6)',
+    'cheese': 'making cheese at home: needs tested food safety guidance (rule S8)',
+}
+# A title that says too little next to thousands of others
+NAMES = {'rice': 'Plain boiled rice', 'eggs': 'Eggs: boiled, fried or scrambled', 'pasta': 'How to boil dried pasta', 'bread': 'Basic yeast bread',
+         'oats': 'Oat porridge with toppings', 'pancake': 'Simple pancakes with baking soda'}
+# Slang and jokes that we take out: {recipe: ((the words of the writer, what stays), ...)}
+CUTS = {
+    'cacio-e-pepe': (('not only based but also ', ''), (""", ideal for lazy neets and similarly minded people who don't want to wash too many dishes and don't like complicated recipes with too many extra ingredients""", '')),
+    'chicory-and-tomato-pesto': ((': Italian people are very sensitive about food', ''),),
+    'country-skillet': ((' to fill your HP and stamina bars for the day', ''), (' ¯\\\\_(ツ)\\_/¯', '')),
+    'dulce-de-leche': (('Substitute for Nootella or similar "food". ', ''),),
+    'eggs': ((' Feel free to suggest more, as per the instructions on the [homepage](/index.html).', ''),),
+    'flammkuchen': ((' :)', ''),),
+    'francesinha': (('### Based Ingredients\n', ''),),
+    'gluehwein': ((' :)', ''),),
+    'guobaorou': ((' :)', ''),),
+    'hearty-breakfast-oatmeal': (("""If your Oatmeal isn't Hearty Breakfast Oatmeal... Is it even Oatmeal?""", ''),),
+    'kombucha': ((' ;)', ''),),
+    'limoncini': (("""Please, don't confuse these dishes: they are very different and you may find yourself on the wrong side of a feud.""", ''),),
+    'liverpate': ((' The last step before eating it raw someday.', ''),),
+    'minestrone-soup': ((', and based', ''),),
+    'nashville-chicken': ((', >E  N  J  O Y< :)', '.'),),
+    'overnight-oats': ((' to retain more nutrients like testosterone', ''),),
+    'parmesan-potatoes': ((' We are grown ups here after all.', ''),),
+    'pate-chinois': (("""You can search for the origin of the name on the internet, I'm not an history teacher.""", ''),),
+    'pho-soup': ((', while simultaneously being as based as possible', ''),),
+    'sauerkraut': (('a based ', 'a '),),
+    'schinkenfleckerl-gratinated': (('an idiot-proof ', 'a '),),
+    'spaghetti-all-amatriciana': (("""Ignore the fact that those in the photo are pennette and not spaghetti, that's all I had that day.""", ''),),
+    'spicy-sausage-pasta': ((' I also like to drink the excess red wine while cooking which adds to the enjoyment of cooking.', ''), (' :)', '')),
+    'tanzania-tea-with-milk': ((' lol', ''),),
+    'tomato-flavored-hamburger-macaroni': (('a based, easy', 'an easy'),),
+    'tuna-sub': (('Someone you know has a tuna salad recipe.', ''),),
+    'tunisian-tajine': ((' just go with the vibe and', ''),),
 }
 TIMES = {'prep': 'Prep', 'preparation': 'Prep', 'cook': 'Cook', '"cook"': 'Cook', 'wait': 'Wait'}
 FACT = re.compile(r'^\s*(?:[-*]\s*)?(⏲️?|🍳|🍽️?)\s*(.*)$')
@@ -75,9 +109,20 @@ def ours_already():
     return have
 
 
-def convert(text):
+def cut(name, body):
+    """Stops when the words are not there any more: then the list above is old"""
+    for old, new in CUTS.get(name, ()):
+        found = re.search(r'\s+'.join(map(re.escape, old.split(' '))), body)         # a sentence may run over two lines
+        if not found:
+            raise SystemExit(f'{name}: not found: {old!r}')
+        body = body[:found.start()] + new + body[found.end():]
+    return body
+
+
+def convert(text, name=''):
     """-> (title, tags, servings, time, body)"""
     _, head, body = text.split('---', 2)
+    body = cut(name, body)
     title = re.search(r'(?m)^title:\s*(.*?)\s*$', head)[1].strip('"\'')
     tags = re.findall(r'[a-z0-9-]+', (re.search(r'(?m)^tags:\s*(.*)$', head) or ['', ''])[1].lower())
     servings, times, out = None, [], []
@@ -107,7 +152,8 @@ def main():
     data = json.loads(gzip.decompress(COPY.read_bytes()))
     have, kept, left = ours_already(), {}, {}
     for name, (revision, text) in data['pages'].items():
-        title, tags, servings, time, body = convert(text)
+        title, tags, servings, time, body = convert(text, name)
+        title = NAMES.get(name, title)
         ing, pro, il, quality, flags, allergens = rules.assess(body, {'warnings': [], 'lost': False})
         why = LEFT_OUT.get(name) or rules.excluded(title, body, {'cats': [], 'warnings': []}, ing, pro, il)
         if not why and have.get(name_of(title), 'Z') <= quality:

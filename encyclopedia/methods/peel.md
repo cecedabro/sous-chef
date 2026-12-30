@@ -2,7 +2,7 @@
 
 No heat.
 
-Words we look for: peel, hull, deseed, devein. Named in 390 of 4628 recipes.
+Words we look for: peel, hull, deseed, devein. Named in 390 of 4627 recipes.
 
 ## Ingredients that get this most
 

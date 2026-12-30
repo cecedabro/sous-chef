@@ -12,7 +12,7 @@ quality: "B"
 # Country Breakfast Skillet
 
 If you are feeling quite hungry after just waking up and want to have a
-breakfast to fill your HP and stamina bars for the day, I've got just the
+breakfast, I've got just the
 perfect recipe for you.
 
 To be honest, this is more of a build-your-own dish. What I am providing here, I
@@ -59,7 +59,7 @@ have used, but seldom use.
       thoroughly.
 1. Cut the cheese into small slices and add it.
 1. Cook for a couple of minutes more, until eggs are cooked enough. Don't let
-   the eggs dry (unless that's the way you like your eggs ¯\\_(ツ)\_/¯).
+   the eggs dry (unless that's the way you like your eggs).
 1. For the final touch, chop the parsley (or whatever other spices/herbs you
    decided to use) and add it on top.
 1. Serve hot and add some freshly ground pepper.
