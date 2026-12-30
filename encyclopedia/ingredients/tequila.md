@@ -21,8 +21,8 @@ decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 
 ## Goes with
 
-- **[lime juice](../ingredients/lime-juice.md)**: 5 of our 11 recipes with tequila have it, 25.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[habanero](../ingredients/habanero.md)**: 4 of our 11 recipes with tequila have it, 49.8 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 5 of our 11 recipes with tequila have it, 26.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[habanero](../ingredients/habanero.md)**: 4 of our 11 recipes with tequila have it, 52.6 times as often as by chance
 - **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 1 of our own recipes
 - **[ice](../ingredients/ice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[lime](../ingredients/lime.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
@@ -41,8 +41,8 @@ decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 5 of 68 recipes
-- [american](../cuisines/american.md): in 3 of 473 recipes
+- [mexican](../cuisines/mexican.md): in 5 of 83 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 

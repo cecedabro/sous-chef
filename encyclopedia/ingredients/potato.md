@@ -29,31 +29,31 @@ decilitre diced: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 76 of our 295 recipes with potato have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[cabbage](../ingredients/cabbage.md)**: 16 of our 295 recipes with potato have it, 5.0 times as often as by chance
-- **[beef stock](../ingredients/beef-stock.md)**: 18 of our 295 recipes with potato have it, 4.5 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 15 of our 295 recipes with potato have it, 4.9 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 21 of our 295 recipes with potato have it, 3.4 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 87 of our 295 recipes with potato have it, 1.6 times as often as by chance
-- **[caraway](../ingredients/caraway.md)**: 10 of our 295 recipes with potato have it, 6.3 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 27 of our 295 recipes with potato have it, 2.6 times as often as by chance
-- **[pea](../ingredients/pea.md)**: 15 of our 295 recipes with potato have it, 3.9 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 30 of our 295 recipes with potato have it, 1.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[leek](../ingredients/leek.md)**: 16 of our 295 recipes with potato have it, 3.4 times as often as by chance
-- **[chile powder](../ingredients/chile-powder.md)**: 18 of our 295 recipes with potato have it, 3.2 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 87 of our 333 recipes with potato have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[cabbage](../ingredients/cabbage.md)**: 19 of our 333 recipes with potato have it, 5.1 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 20 of our 333 recipes with potato have it, 4.5 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 21 of our 333 recipes with potato have it, 3.9 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 27 of our 333 recipes with potato have it, 3.1 times as often as by chance
+- **[caraway](../ingredients/caraway.md)**: 11 of our 333 recipes with potato have it, 6.4 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 15 of our 333 recipes with potato have it, 4.4 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 22 of our 333 recipes with potato have it, 3.2 times as often as by chance
+- **[pea](../ingredients/pea.md)**: 17 of our 333 recipes with potato have it, 3.6 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 33 of our 333 recipes with potato have it, 1.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[celery](../ingredients/celery.md)**: 29 of our 333 recipes with potato have it, 2.5 times as often as by chance
+- **[beetroot](../ingredients/beetroot.md)**: 8 of our 333 recipes with potato have it, 6.5 times as often as by chance
 - **[pretzel](../ingredients/pretzel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
-- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 3 of our own recipes
+- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 4 of our own recipes
 - **[sorrel](../ingredients/sorrel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
+- **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## In threes
 
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [potato](../ingredients/potato.md): 22 recipes
-- [carrot](../ingredients/carrot.md) + [cumin](../ingredients/cumin.md) + [potato](../ingredients/potato.md): 19 recipes
-- [carrot](../ingredients/carrot.md) + [parsley](../ingredients/parsley.md) + [potato](../ingredients/potato.md): 18 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [potato](../ingredients/potato.md): 23 recipes
+- [carrot](../ingredients/carrot.md) + [cumin](../ingredients/cumin.md) + [potato](../ingredients/potato.md): 20 recipes
+- [carrot](../ingredients/carrot.md) + [parsley](../ingredients/parsley.md) + [potato](../ingredients/potato.md): 20 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md): 18 recipes
 - [cumin](../ingredients/cumin.md) + [potato](../ingredients/potato.md) + [tomato](../ingredients/tomato.md): 18 recipes
 - [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md) + [tomato](../ingredients/tomato.md): 17 recipes
-- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [potato](../ingredients/potato.md): 16 recipes
 
 ## Choosing and keeping
 
@@ -63,10 +63,10 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Potato), CC
 
 ## Cuisines that use it most
 
-- [dutch](../cuisines/dutch.md): in 17 of 50 recipes
-- [spanish](../cuisines/spanish.md): in 8 of 34 recipes
-- [german](../cuisines/german.md): in 6 of 26 recipes
-- [british](../cuisines/british.md): in 12 of 82 recipes
+- [dutch](../cuisines/dutch.md): in 18 of 53 recipes
+- [spanish](../cuisines/spanish.md): in 12 of 43 recipes
+- [german](../cuisines/german.md): in 6 of 31 recipes
+- [british](../cuisines/british.md): in 13 of 87 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 5 of 39 recipes
 
 ## Nutrition per 100 g
@@ -116,7 +116,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/potato](https://www.britannica.com/plant/potato) · [GBIF 2930262](https://www.gbif.org/species/2930262) · [NCBI taxonomy 4113](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4113) · [World Flora Online wfo-0001031908](https://www.worldfloraonline.org/taxon/wfo-0001031908)
 
-## Recipes (295)
+## Recipes (333)
 
 - [Boiled Potatoes](../../catalogue/recipes/b/boiled-potatoes.md)
 - [Potato Snow](../../catalogue/recipes/p/potato-snow.md)

@@ -25,18 +25,18 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[banana](../ingredients/banana.md)**: 6 of our 34 recipes with strawberry have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[whipped cream](../ingredients/whipped-cream.md)**: 5 of our 34 recipes with strawberry have it, 28.4 times as often as by chance
-- **[peach](../ingredients/peach.md)**: 3 of our 34 recipes with strawberry have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[vanilla ice cream](../ingredients/vanilla-ice-cream.md)**: 3 of our 34 recipes with strawberry have it, 31.2 times as often as by chance
-- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 4 of our 34 recipes with strawberry have it, 13.5 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 34 recipes with strawberry have it, 5.7 times as often as by chance
-- **[ice](../ingredients/ice.md)**: 4 of our 34 recipes with strawberry have it, 9.3 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 5 of our 34 recipes with strawberry have it, 6.5 times as often as by chance
-- **[orange](../ingredients/orange.md)**: 3 of our 34 recipes with strawberry have it, 8.7 times as often as by chance
-- **[cream](../ingredients/cream.md)**: 4 of our 34 recipes with strawberry have it, 5.9 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 34 recipes with strawberry have it, 4.2 times as often as by chance
-- **[lime](../ingredients/lime.md)**: 3 of our 34 recipes with strawberry have it, 7.1 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 6 of our 35 recipes with strawberry have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[whipped cream](../ingredients/whipped-cream.md)**: 5 of our 35 recipes with strawberry have it, 28.7 times as often as by chance
+- **[peach](../ingredients/peach.md)**: 3 of our 35 recipes with strawberry have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[vanilla ice cream](../ingredients/vanilla-ice-cream.md)**: 3 of our 35 recipes with strawberry have it, 33.1 times as often as by chance
+- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 4 of our 35 recipes with strawberry have it, 13.6 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 35 recipes with strawberry have it, 5.8 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 4 of our 35 recipes with strawberry have it, 9.8 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 5 of our 35 recipes with strawberry have it, 6.1 times as often as by chance
+- **[orange](../ingredients/orange.md)**: 3 of our 35 recipes with strawberry have it, 8.3 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 4 of our 35 recipes with strawberry have it, 5.6 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 35 recipes with strawberry have it, 4.2 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 6 of our 35 recipes with strawberry have it, 1.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[blueberry](../ingredients/blueberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[sponge cake](../ingredients/sponge-cake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
@@ -100,16 +100,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/Fragaria-ananassa](https://www.britannica.com/plant/Fragaria-ananassa) · [GBIF 3029912](https://www.gbif.org/species/3029912) · [Plants For A Future Fragaria x ananassa](https://pfaf.org/user/Plant.aspx?LatinName=Fragaria%20x%20ananassa) · [World Flora Online wfo-0001005541](https://www.worldfloraonline.org/taxon/wfo-0001005541)
 
-## Recipes (34)
+## Recipes (35)
 
 - [Superbeitjes](../../catalogue/recipes/nl/superbeitjes.md)
+- [Strawberry Compote](../../catalogue/public-domain/strawberry-compote.md)
 - [Bowl zonder alcohol](../../catalogue/recipes/nl/bowl-zonder-alcohol.md)
 - [Confituur](../../catalogue/recipes/nl/confituur.md)
 - [Strawberry Cream Pie](../../catalogue/recipes/s/strawberry-cream-pie.md)
 - [Fruit for the Day Smoothie](../../catalogue/recipes/f/fruit-for-the-day-smoothie.md)
 - [Fruity White Sangria](../../catalogue/recipes/f/fruity-white-sangria.md)
 - [Fraises Wilhelmine](../../catalogue/recipes/nl/fraises-wilhelmine.md)
-- [Peach, Strawberry and Ice Cream Smoothie](../../catalogue/recipes/p/peach-strawberry-and-ice-cream-smoothie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

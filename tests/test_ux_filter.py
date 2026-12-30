@@ -128,7 +128,7 @@ class Filter(unittest.TestCase):
         sure, unknown = self.sure(self.get())
         self.assertTrue(sure > 24 and unknown)
         self.assertNotIn('more that we cannot count</h2>', self.get())
-        self.assertIn(f'<h2>{unknown:,} more that we cannot count</h2>', self.get(page=2))
+        self.assertIn(f'<h2>{unknown:,} more that we cannot count</h2>', self.get(page=sure // 24 + 1))
 
     def test_no_dish_surely_fits(self):
         page = self.get(protein='least-499')

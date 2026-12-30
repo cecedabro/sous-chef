@@ -13,8 +13,8 @@ Dish consisting of various kinds of fruit, sometimes served in a liquid, either 
 
 ## Goes with
 
-- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 11 recipes with mixed fruit have it, 89.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 4 of our 11 recipes with mixed fruit have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 12 recipes with mixed fruit have it, 89.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 12 recipes with mixed fruit have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[pectin](../ingredients/pectin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -42,7 +42,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Fruit), CC 
 
 ## Cuisines that use it most
 
-- [british](../cuisines/british.md): in 4 of 82 recipes
+- [british](../cuisines/british.md): in 4 of 87 recipes
 
 ## Nutrition per 100 g
 
@@ -86,16 +86,16 @@ That table has no number for these, so they come from another one: Folate (vitam
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (11)
+## Recipes (12)
 
 - [Sorbetijs](../../catalogue/recipes/nl/sorbetijs.md)
 - [Fruit Crumble](../../catalogue/recipes/f/fruit-crumble.md)
 - [Traditional Pound Cake](../../catalogue/recipes/t/traditional-pound-cake.md)
 - [Welsh Fruit Bread (Bara Brith) II](../../catalogue/recipes/w/welsh-fruit-bread-bara-brith-ii.md)
 - [Basic Cobbler](../../catalogue/recipes/b/basic-cobbler.md)
+- [Bloody Mary Mix](../../catalogue/public-domain/bloody-mary-mix.md)
 - [Welsh Fruit Bread (Bara Brith) III](../../catalogue/recipes/w/welsh-fruit-bread-bara-brith-iii.md)
 - [Caramelized Raspberry Sauce](../../catalogue/recipes/c/caramelized-raspberry-sauce.md)
-- [British Christmas Pudding](../../catalogue/recipes/b/british-christmas-pudding.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

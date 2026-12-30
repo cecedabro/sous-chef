@@ -23,21 +23,20 @@ decilitre: about 122 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Goes with
 
-- **[ketchup](../ingredients/ketchup.md)**: 20 of our 83 recipes with worcestershire sauce have it, 16.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 23 of our 83 recipes with worcestershire sauce have it, 14.4 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 12 of our 83 recipes with worcestershire sauce have it, 14.6 times as often as by chance
-- **[pork ribs](../ingredients/pork-ribs.md)**: 7 of our 83 recipes with worcestershire sauce have it, 32.6 times as often as by chance
-- **[liquid smoke](../ingredients/liquid-smoke.md)**: 3 of our 83 recipes with worcestershire sauce have it, 30.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[hot sauce](../ingredients/hot-sauce.md)**: 6 of our 83 recipes with worcestershire sauce have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 14 of our 83 recipes with worcestershire sauce have it, 5.5 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 14 of our 83 recipes with worcestershire sauce have it, 4.9 times as often as by chance
-- **[molasses](../ingredients/molasses.md)**: 8 of our 83 recipes with worcestershire sauce have it, 9.1 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 8 of our 83 recipes with worcestershire sauce have it, 8.4 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 11 of our 83 recipes with worcestershire sauce have it, 5.0 times as often as by chance
-- **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 83 recipes with worcestershire sauce have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ketchup](../ingredients/ketchup.md)**: 20 of our 90 recipes with worcestershire sauce have it, 15.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 23 of our 90 recipes with worcestershire sauce have it, 14.1 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 12 of our 90 recipes with worcestershire sauce have it, 14.7 times as often as by chance
+- **[hot sauce](../ingredients/hot-sauce.md)**: 7 of our 90 recipes with worcestershire sauce have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[pork ribs](../ingredients/pork-ribs.md)**: 7 of our 90 recipes with worcestershire sauce have it, 30.0 times as often as by chance
+- **[celery salt](../ingredients/celery-salt.md)**: 3 of our 90 recipes with worcestershire sauce have it, 30.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[liquid smoke](../ingredients/liquid-smoke.md)**: 3 of our 90 recipes with worcestershire sauce have it, 25.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 15 of our 90 recipes with worcestershire sauce have it, 5.1 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 13 of our 90 recipes with worcestershire sauce have it, 5.5 times as often as by chance
+- **[molasses](../ingredients/molasses.md)**: 8 of our 90 recipes with worcestershire sauce have it, 9.1 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 14 of our 90 recipes with worcestershire sauce have it, 4.6 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 17 of our 90 recipes with worcestershire sauce have it, 3.6 times as often as by chance
 - **[tabasco](../ingredients/tabasco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
-- **[steak sauce](../ingredients/steak-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[celery salt](../ingredients/celery-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[steak sauce](../ingredients/steak-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
 ## In threes
 
@@ -54,8 +53,8 @@ decilitre: about 122 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 26 of 473 recipes
-- [british](../cuisines/british.md): in 4 of 82 recipes
+- [american](../cuisines/american.md): in 29 of 492 recipes
+- [british](../cuisines/british.md): in 4 of 87 recipes
 
 ## Nutrition per 100 g
 
@@ -93,7 +92,7 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/Worcester-sauce](https://www.britannica.com/topic/Worcester-sauce)
 
-## Recipes (83)
+## Recipes (90)
 
 - [Ginger Peach Glazed BBQ Ribs](../../catalogue/recipes/g/ginger-peach-glazed-bbq-ribs.md)
 - [North Carolina Style BBQ Chicken](../../catalogue/recipes/n/north-carolina-style-bbq-chicken.md)

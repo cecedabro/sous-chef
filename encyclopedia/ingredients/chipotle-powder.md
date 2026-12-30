@@ -4,11 +4,11 @@
 
 ## Goes with
 
-- **[rosemary](../ingredients/rosemary.md)**: 7 of our 12 recipes with chipotle powder have it, 22.7 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 6 of our 12 recipes with chipotle powder have it, 18.6 times as often as by chance
-- **[lemon zest](../ingredients/lemon-zest.md)**: 4 of our 12 recipes with chipotle powder have it, 15.7 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 12 recipes with chipotle powder have it, 8.1 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 5 of our 12 recipes with chipotle powder have it, 7.8 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 7 of our 12 recipes with chipotle powder have it, 22.5 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 6 of our 12 recipes with chipotle powder have it, 18.1 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 4 of our 12 recipes with chipotle powder have it, 16.8 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 12 recipes with chipotle powder have it, 8.5 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 5 of our 12 recipes with chipotle powder have it, 8.0 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 5 of our 12 recipes with chipotle powder have it, 7.7 times as often as by chance
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
@@ -30,7 +30,7 @@
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 8 of 473 recipes
+- [american](../cuisines/american.md): in 8 of 492 recipes
 
 ## Nutrition per 100 g
 

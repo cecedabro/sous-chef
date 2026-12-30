@@ -63,10 +63,11 @@ Edamame, soy beans, frozen (raw; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.197. A nutrient that is not listed is not known.
 
-## Recipes (2)
+## Recipes (3)
 
 - [Thai Peanut Fried Rice (Vegan)](../../catalogue/recipes/t/thai-peanut-fried-rice-vegan.md)
 - [Thai Peanut Fried Rice](../../catalogue/recipes/t/thai-peanut-fried-rice.md)
+- [Smoked Salmon Pasta Primavera](../../catalogue/public-domain/smoked-salmon-pasta-primavera.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

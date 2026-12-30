@@ -19,9 +19,10 @@ Not known: no clear match in our nutrition tables.
 
 [Britannica topic/matcha](https://www.britannica.com/topic/matcha)
 
-## Recipes (2)
+## Recipes (3)
 
 - [Almond-Cowitch Matcha Smoothie](../../catalogue/recipes/a/almond-cowitch-matcha-smoothie.md)
+- [Matcha Cookies](../../catalogue/public-domain/matcha-cookies.md)
 - [Green Tea and Berry Pavlovas](../../catalogue/recipes/g/green-tea-and-berry-pavlovas.md)
 
 ---

@@ -29,18 +29,18 @@ decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../da
 
 ## Goes with
 
-- **[shiitake](../ingredients/shiitake.md)**: 3 of our 97 recipes with mushroom have it, 18.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[carrot](../ingredients/carrot.md)**: 20 of our 97 recipes with mushroom have it, 3.4 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 12 of our 97 recipes with mushroom have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[cheese](../ingredients/cheese.md)**: 11 of our 97 recipes with mushroom have it, 5.1 times as often as by chance
-- **[shallot](../ingredients/shallot.md)**: 7 of our 97 recipes with mushroom have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[bacon](../ingredients/bacon.md)**: 11 of our 97 recipes with mushroom have it, 4.5 times as often as by chance
-- **[bean sprout](../ingredients/bean-sprout.md)**: 6 of our 97 recipes with mushroom have it, 9.1 times as often as by chance
-- **[white wine](../ingredients/white-wine.md)**: 9 of our 97 recipes with mushroom have it, 5.0 times as often as by chance
-- **[broccoli](../ingredients/broccoli.md)**: 5 of our 97 recipes with mushroom have it, 9.5 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 8 of our 97 recipes with mushroom have it, 5.2 times as often as by chance
-- **[ham](../ingredients/ham.md)**: 6 of our 97 recipes with mushroom have it, 6.3 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 11 of our 97 recipes with mushroom have it, 3.4 times as often as by chance
+- **[shiitake](../ingredients/shiitake.md)**: 3 of our 107 recipes with mushroom have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[cheese](../ingredients/cheese.md)**: 12 of our 107 recipes with mushroom have it, 4.7 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 8 of our 107 recipes with mushroom have it, 7.2 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 12 of our 107 recipes with mushroom have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[carrot](../ingredients/carrot.md)**: 20 of our 107 recipes with mushroom have it, 2.9 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 12 of our 107 recipes with mushroom have it, 4.3 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 9 of our 107 recipes with mushroom have it, 5.3 times as often as by chance
+- **[shallot](../ingredients/shallot.md)**: 7 of our 107 recipes with mushroom have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[bean sprout](../ingredients/bean-sprout.md)**: 6 of our 107 recipes with mushroom have it, 8.1 times as often as by chance
+- **[white wine](../ingredients/white-wine.md)**: 9 of our 107 recipes with mushroom have it, 4.5 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 9 of our 107 recipes with mushroom have it, 4.1 times as often as by chance
+- **[raw meat](../ingredients/raw-meat.md)**: 3 of our 107 recipes with mushroom have it, 16.2 times as often as by chance
 - **[mushroom stock](../ingredients/mushroom-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[dried porcini](../ingredients/dried-porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -77,9 +77,10 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mushroom), 
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 4 of 35 recipes
-- [french](../cuisines/french.md): in 7 of 94 recipes
-- [italian](../cuisines/italian.md): in 8 of 164 recipes
+- [chinese](../cuisines/chinese.md): in 4 of 41 recipes
+- [french](../cuisines/french.md): in 7 of 108 recipes
+- [italian](../cuisines/italian.md): in 11 of 211 recipes
+- [british](../cuisines/british.md): in 4 of 87 recipes
 
 ## Nutrition per 100 g
 
@@ -128,16 +129,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica science/mushroom](https://www.britannica.com/science/mushroom)
 
-## Recipes (97)
+## Recipes (107)
 
 - [Cream of Duck and Mushroom Soup](../../catalogue/recipes/c/cream-of-duck-and-mushroom-soup.md)
 - [Brown Rice Casserole](../../catalogue/recipes/b/brown-rice-casserole.md)
 - [Stevige kippensoep](../../catalogue/recipes/nl/stevige-kippensoep.md)
+- [Pan pizza](../../catalogue/public-domain/pan-pizza.md)
 - [Spaghetti Sauce](../../catalogue/recipes/s/spaghetti-sauce.md)
 - [English Breakfast](../../catalogue/recipes/e/english-breakfast.md)
 - [Champignonsaus](../../catalogue/recipes/nl/champignonsaus.md)
 - [Pizza-Flavored Omelet](../../catalogue/recipes/p/pizza-flavored-omelet.md)
-- [Sausage and Tortellini Soup](../../catalogue/recipes/s/sausage-and-tortellini-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

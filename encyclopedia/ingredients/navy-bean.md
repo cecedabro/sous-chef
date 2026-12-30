@@ -12,7 +12,7 @@ decilitre: about 87.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 3 recipes with navy bean have it, 6.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 3 recipes with navy bean have it, 6.5 times as often as by chance
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[salt pork](../ingredients/salt-pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes

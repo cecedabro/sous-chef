@@ -58,8 +58,9 @@ Flour, corn (as-sold; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-1045. A nutrient that is not listed is not known.
 
-## Recipes (12)
+## Recipes (13)
 
+- [Corn polenta](../../catalogue/public-domain/corn-polenta.md)
 - [Nsima (Cornmeal Swallow)](../../catalogue/recipes/n/nsima-cornmeal-swallow.md)
 - [Tuwo Masara (Nigerian Corn Fufu)](../../catalogue/recipes/t/tuwo-masara-nigerian-corn-fufu.md)
 - [Aadun (Nigerian Corn Flour with Palm Oil)](../../catalogue/recipes/a/aadun-nigerian-corn-flour-with-palm-oil.md)
@@ -67,7 +68,6 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 - [Posho (Ugandan Cornmeal Porridge)](../../catalogue/recipes/p/posho-ugandan-cornmeal-porridge.md)
 - [Mató de Pedralbes (Spanish Maize Custard)](../../catalogue/recipes/m/mato-de-pedralbes-spanish-maize-custard.md)
 - [Dambun Masara](../../catalogue/recipes/d/dambun-masara.md)
-- [Kokoro (Nigerian Cornmeal Snacks)](../../catalogue/recipes/k/kokoro-nigerian-cornmeal-snacks.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

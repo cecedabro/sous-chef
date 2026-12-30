@@ -17,10 +17,11 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 15 recipes with sliced almond have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[currant](../ingredients/currant.md)**: 3 of our 15 recipes with sliced almond have it, 36.9 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 4 of our 15 recipes with sliced almond have it, 10.2 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 3 of our 15 recipes with sliced almond have it, 7.6 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 17 recipes with sliced almond have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[raisin](../ingredients/raisin.md)**: 5 of our 17 recipes with sliced almond have it, 11.6 times as often as by chance
+- **[currant](../ingredients/currant.md)**: 3 of our 17 recipes with sliced almond have it, 34.0 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 17 recipes with sliced almond have it, 8.9 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 3 of our 17 recipes with sliced almond have it, 6.8 times as often as by chance
 - **[amaretto](../ingredients/amaretto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[ramen noodle](../ingredients/ramen-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
@@ -28,7 +29,7 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 473 recipes
+- [american](../cuisines/american.md): in 4 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -63,7 +64,7 @@ Almonds, flaked and ground (as-sold; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 14-870. A nutrient that is not listed is not known.
 
-## Recipes (15)
+## Recipes (17)
 
 - [Pralin](../../catalogue/recipes/p/pralin.md)
 - [Brown Rice Casserole](../../catalogue/recipes/b/brown-rice-casserole.md)

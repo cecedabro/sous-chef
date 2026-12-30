@@ -17,10 +17,11 @@ piece: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 6 of our 10 recipes with parsnip have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[leek](../ingredients/leek.md)**: 3 of our 10 recipes with parsnip have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 10 recipes with parsnip have it, 3.4 times as often as by chance
-- **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
+- **[carrot](../ingredients/carrot.md)**: 7 of our 12 recipes with parsnip have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[leek](../ingredients/leek.md)**: 3 of our 12 recipes with parsnip have it, 15.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 12 recipes with parsnip have it, 3.2 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 4 of our 12 recipes with parsnip have it, 4.6 times as often as by chance
+- **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 2 of our own recipes
 - **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[celeriac](../ingredients/celeriac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[parsley root](../ingredients/parsley-root.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -32,7 +33,9 @@ piece: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## In threes
 
+- [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [parsnip](../ingredients/parsnip.md): 3 recipes
 - [carrot](../ingredients/carrot.md) + [leek](../ingredients/leek.md) + [parsnip](../ingredients/parsnip.md): 3 recipes
+- [carrot](../ingredients/carrot.md) + [parsnip](../ingredients/parsnip.md) + [potato](../ingredients/potato.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -84,16 +87,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/parsnip](https://www.britannica.com/plant/parsnip) · [GBIF 8262702](https://www.gbif.org/species/8262702) · [NCBI taxonomy 4041](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4041) · [Plants For A Future Pastinaca sativa](https://pfaf.org/user/Plant.aspx?LatinName=Pastinaca%20sativa) · [World Flora Online wfo-0000391752](https://www.worldfloraonline.org/taxon/wfo-0000391752)
 
-## Recipes (10)
+## Recipes (12)
 
 - [Hutspot met pastinaak](../../catalogue/recipes/nl/hutspot-met-pastinaak.md)
 - [Apple Parsnip Soup](../../catalogue/recipes/a/apple-parsnip-soup.md)
 - [Pastinaak gestoofd in pompoen](../../catalogue/recipes/nl/pastinaak-gestoofd-in-pompoen.md)
+- [Collard Greens with Smoked Duck and Parsnips](../../catalogue/public-domain/collard-greens-with-smoked-duck-and-parnips.md)
 - [Common Sauce (Hartshorne)](../../catalogue/recipes/c/common-sauce-hartshorne.md)
+- [Scouse](../../catalogue/public-domain/scouse.md)
 - [Green Bean Casserole (Vegan)](../../catalogue/recipes/g/green-bean-casserole-vegan.md)
 - [Chicken Stock](../../catalogue/recipes/c/chicken-stock.md)
-- [Ale, Mustard and Winter Vegetable Pie](../../catalogue/recipes/a/ale-mustard-and-winter-vegetable-pie.md)
-- [Venison Pie](../../catalogue/recipes/v/venison-pie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

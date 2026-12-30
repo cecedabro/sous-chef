@@ -17,8 +17,7 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cumin](../ingredients/cumin.md)**: 3 of our 7 recipes with green olive have it, 6.6 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 7 recipes with green olive have it, 3.8 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 3 of our 8 recipes with green olive have it, 5.9 times as often as by chance
 - **[preserved lemon](../ingredients/preserved-lemon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[capers](../ingredients/capers.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[mortadella](../ingredients/mortadella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -58,10 +57,11 @@ Olive, green, in brine, drained (as-sold; same food).
 
 Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 492. A nutrient that is not listed is not known.
 
-## Recipes (7)
+## Recipes (8)
 
 - [Mediterranean Beef Stew](../../catalogue/recipes/m/mediterranean-beef-stew.md)
 - [Bagel Toast](../../catalogue/recipes/b/bagel-toast.md)
+- [Dominican Spaghetti](../../catalogue/public-domain/dominican-spaghetti.md)
 - [Panamanian Ropa Vieja](../../catalogue/recipes/p/panamanian-ropa-vieja.md)
 - [Olive Ascolane (Stuffed Fried Olives)](../../catalogue/recipes/o/olive-ascolane-stuffed-fried-olives.md)
 - [Chicken Tagine with Lemon and Olives](../../catalogue/recipes/c/chicken-tagine-with-lemon-and-olives.md)

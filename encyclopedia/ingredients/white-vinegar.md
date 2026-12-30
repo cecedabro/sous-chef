@@ -22,8 +22,11 @@ decilitre: about 100.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[cucumber](../ingredients/cucumber.md)**: 5 of our 33 recipes with white vinegar have it, 9.6 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 4 of our 33 recipes with white vinegar have it, 8.3 times as often as by chance
+- **[relish](../ingredients/relish.md)**: 3 of our 36 recipes with white vinegar have it, 96.4 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 5 of our 36 recipes with white vinegar have it, 9.1 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 4 of our 36 recipes with white vinegar have it, 7.8 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 5 of our 36 recipes with white vinegar have it, 5.0 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 36 recipes with white vinegar have it, 5.1 times as often as by chance
 - **[pickling spice](../ingredients/pickling-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -31,11 +34,12 @@ decilitre: about 100.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 ## In threes
 
 - [cumin](../ingredients/cumin.md) + [garlic powder](../ingredients/garlic-powder.md) + [white vinegar](../ingredients/white-vinegar.md): 3 recipes
+- [mayonnaise](../ingredients/mayonnaise.md) + [relish](../ingredients/relish.md) + [white vinegar](../ingredients/white-vinegar.md): 3 recipes
 - [paprika](../ingredients/paprika.md) + [thyme](../ingredients/thyme.md) + [white vinegar](../ingredients/white-vinegar.md): 3 recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 9 of 473 recipes
+- [american](../cuisines/american.md): in 10 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -71,7 +75,7 @@ Vinegar, distilled (as-sold; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 172237. A nutrient that is not listed is not known.
 
-## Recipes (33)
+## Recipes (36)
 
 - [Eärgon Salsa](../../catalogue/recipes/e/eargon-salsa.md)
 - [Tomato Juice](../../catalogue/recipes/t/tomato-juice.md)

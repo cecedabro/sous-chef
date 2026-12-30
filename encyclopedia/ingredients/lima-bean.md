@@ -21,7 +21,7 @@ decilitre: about 65 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[celery](../ingredients/celery.md)**: 3 of our 6 recipes with lima bean have it, 14.4 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 6 recipes with lima bean have it, 14.5 times as often as by chance
 - **[wax bean](../ingredients/wax-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[baked beans](../ingredients/baked-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[kidney bean](../ingredients/kidney-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes

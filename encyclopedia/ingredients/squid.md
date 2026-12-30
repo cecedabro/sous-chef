@@ -19,19 +19,21 @@ Order of mollusks. Latin: *Teuthida*. [Wikipedia](https://en.wikipedia.org/wiki/
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 4 recipes with squid have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
+- **[shrimp](../ingredients/shrimp.md)**: 3 of our 5 recipes with squid have it, 48.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 5 recipes with squid have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 5 recipes with squid have it, 8.2 times as often as by chance
+- **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[cockle](../ingredients/cockle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[swordfish](../ingredients/swordfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[tiger prawn](../ingredients/tiger-prawn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[octopus](../ingredients/octopus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[shrimp](../ingredients/shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[parsley](../ingredients/parsley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -80,11 +82,12 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [NCBI taxonomy 551290](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=551290)
 
-## Recipes (4)
+## Recipes (5)
 
 - [Zeevruchtensalade met inktvis en garnalen](../../catalogue/recipes/nl/zeevruchtensalade-met-inktvis-en-garnalen.md)
 - [Mực Nhồi Thịt (Vietnamese Stuffed Squid)](../../catalogue/recipes/m/muc-nhoi-thit-vietnamese-stuffed-squid.md)
 - [Arroz Negro (Valencian Squid Rice)](../../catalogue/recipes/a/arroz-negro-valencian-squid-rice.md)
+- [Garlic Butter Seafood Pasta](../../catalogue/public-domain/seafood-pasta.md)
 - [Seafood Kebabs with Zhoug Sauce](../../catalogue/recipes/s/seafood-kebabs-with-zhoug-sauce.md)
 
 ---

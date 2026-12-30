@@ -30,13 +30,17 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 22 recipes with sunflower oil have it, 12.6 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 6 of our 22 recipes with sunflower oil have it, 3.9 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 26 recipes with sunflower oil have it, 10.3 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 4 of our 26 recipes with sunflower oil have it, 6.6 times as often as by chance
 - **[honey](../ingredients/honey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[corn](../ingredients/corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[chestnut mushroom](../ingredients/chestnut-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[baking soda](../ingredients/baking-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
+## Cuisines that use it most
+
+- [german](../cuisines/german.md): in 3 of 31 recipes
 
 ## Nutrition per 100 g
 
@@ -85,7 +89,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_25506](http://aims.fao.org/aos/agrovoc/c_25506) · [Britannica topic/sunflower-oil](https://www.britannica.com/topic/sunflower-oil)
 
-## Recipes (22)
+## Recipes (26)
 
 - [Cucumber and Tomato Salad](../../catalogue/recipes/c/cucumber-and-tomato-salad.md)
 - [Kesra (Algerian Semolina Flatbread)](../../catalogue/recipes/k/kesra-algerian-semolina-flatbread.md)
@@ -93,8 +97,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Rustic Beer Bread](../../catalogue/recipes/r/rustic-beer-bread.md)
 - [Red Bell Peppers Stuffed with Cheese and Egg (Chushki Byurek)](../../catalogue/recipes/r/red-bell-peppers-stuffed-with-cheese-and-egg-chushki-byurek.md)
 - [Potatoes with Green Sauce](../../catalogue/recipes/p/potatoes-with-green-sauce.md)
+- [Red Bean Buns (豆沙包)](../../catalogue/public-domain/dou-sha-bao.md)
 - [Kyopulo (Eggplant with Peppers and Tomatoes)](../../catalogue/recipes/k/kyopulo-eggplant-with-peppers-and-tomatoes.md)
-- [Mohingha (Burmese Fish Noodle Soup)](../../catalogue/recipes/m/mohingha-burmese-fish-noodle-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

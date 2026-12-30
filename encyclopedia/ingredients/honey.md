@@ -29,18 +29,18 @@ tablespoon: about 22 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 27 of our 145 recipes with honey have it, 9.6 times as often as by chance
-- **[ice](../ingredients/ice.md)**: 16 of our 145 recipes with honey have it, 8.7 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 12 of our 145 recipes with honey have it, 8.4 times as often as by chance
-- **[pork loin](../ingredients/pork-loin.md)**: 8 of our 145 recipes with honey have it, 13.0 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 14 of our 145 recipes with honey have it, 4.9 times as often as by chance
-- **[pork ribs](../ingredients/pork-ribs.md)**: 5 of our 145 recipes with honey have it, 13.3 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 9 of our 145 recipes with honey have it, 5.4 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 15 of our 145 recipes with honey have it, 3.4 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 16 of our 145 recipes with honey have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[quick oats](../ingredients/quick-oats.md)**: 3 of our 145 recipes with honey have it, 17.6 times as often as by chance
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 6 of our 145 recipes with honey have it, 6.5 times as often as by chance
-- **[chicken breast](../ingredients/chicken-breast.md)**: 11 of our 145 recipes with honey have it, 3.4 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 27 of our 158 recipes with honey have it, 9.4 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 16 of our 158 recipes with honey have it, 8.7 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 12 of our 158 recipes with honey have it, 8.4 times as often as by chance
+- **[pork loin](../ingredients/pork-loin.md)**: 8 of our 158 recipes with honey have it, 13.0 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 20 of our 158 recipes with honey have it, 3.9 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 14 of our 158 recipes with honey have it, 4.6 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 17 of our 158 recipes with honey have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[pork ribs](../ingredients/pork-ribs.md)**: 5 of our 158 recipes with honey have it, 12.2 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 9 of our 158 recipes with honey have it, 4.8 times as often as by chance
+- **[quick oats](../ingredients/quick-oats.md)**: 3 of our 158 recipes with honey have it, 17.6 times as often as by chance
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 5 of our 158 recipes with honey have it, 8.1 times as often as by chance
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 6 of our 158 recipes with honey have it, 6.3 times as often as by chance
 - **[coconut oil](../ingredients/coconut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[almond butter](../ingredients/almond-butter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[pork tenderloin](../ingredients/pork-tenderloin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
@@ -51,8 +51,8 @@ tablespoon: about 22 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[almond milk](../ingredients/almond-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
-- **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[cashew](../ingredients/cashew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -66,9 +66,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Honey), CC 
 
 ## Cuisines that use it most
 
-- [greek](../cuisines/greek.md): in 4 of 30 recipes
-- [japanese](../cuisines/japanese.md): in 4 of 40 recipes
-- [chinese](../cuisines/chinese.md): in 3 of 35 recipes
+- [greek](../cuisines/greek.md): in 4 of 34 recipes
+- [chinese](../cuisines/chinese.md): in 4 of 41 recipes
+- [japanese](../cuisines/japanese.md): in 4 of 46 recipes
 
 ## Nutrition per 100 g
 
@@ -118,7 +118,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_3652](http://aims.fao.org/aos/agrovoc/c_3652) · [Britannica topic/honey](https://www.britannica.com/topic/honey)
 
-## Recipes (145)
+## Recipes (158)
 
 - [Honey Mustard Salmon](../../catalogue/recipes/h/honey-mustard-salmon.md)
 - [Ume-shu (Japanese Plum Juice)](../../catalogue/recipes/u/ume-shu-japanese-plum-juice.md)

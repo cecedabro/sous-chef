@@ -28,7 +28,7 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 3 of 186 recipes
+- [indian](../cuisines/indian.md): in 3 of 198 recipes
 
 ## Nutrition per 100 g
 

@@ -17,10 +17,10 @@ decilitre: about 140 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 11 recipes with golden syrup have it, 20.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[rolled oats](../ingredients/rolled-oats.md)**: 3 of our 11 recipes with golden syrup have it, 21.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[ground ginger](../ingredients/ground-ginger.md)**: 3 of our 11 recipes with golden syrup have it, 16.1 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 11 recipes with golden syrup have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 11 recipes with golden syrup have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[rolled oats](../ingredients/rolled-oats.md)**: 3 of our 11 recipes with golden syrup have it, 19.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ground ginger](../ingredients/ground-ginger.md)**: 3 of our 11 recipes with golden syrup have it, 17.3 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 3 of our 11 recipes with golden syrup have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[flour](../ingredients/flour.md)**: 5 of our 11 recipes with golden syrup have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[baking soda](../ingredients/baking-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 2 of our own recipes
 - **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
@@ -49,7 +49,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Golden_Syru
 
 ## Cuisines that use it most
 
-- [british](../cuisines/british.md): in 3 of 82 recipes
+- [british](../cuisines/british.md): in 3 of 87 recipes
 
 ## Nutrition per 100 g
 

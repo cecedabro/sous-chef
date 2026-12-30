@@ -15,12 +15,17 @@ Spice, crude drug. [Wikipedia](https://en.wikipedia.org/wiki/Sichuan_pepper) · 
 
 [Five-spice powder](../mixes/w-five-spice-powder.md)
 
+## Cuisines that use it most
+
+- [chinese](../cuisines/chinese.md): in 3 of 41 recipes
+
 ## Nutrition per 100 g
 
 Not known: no clear match in our nutrition tables.
 
-## Recipes (2)
+## Recipes (3)
 
+- [Yibin Burning Noodles](../../catalogue/public-domain/yibin-burning-noodles.md)
 - [Cantonese Crispy Fried Chicken](../../catalogue/recipes/c/cantonese-crispy-fried-chicken.md)
 - [Mapo Tofu](../../catalogue/recipes/m/mapo-tofu.md)
 

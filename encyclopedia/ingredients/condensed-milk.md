@@ -29,14 +29,14 @@ decilitre: about 129 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 32 recipes with condensed milk have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[caster sugar](../ingredients/caster-sugar.md)**: 6 of our 32 recipes with condensed milk have it, 10.6 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 3 of our 32 recipes with condensed milk have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[egg yolk](../ingredients/egg-yolk.md)**: 5 of our 32 recipes with condensed milk have it, 5.4 times as often as by chance
-- **[egg white](../ingredients/egg-white.md)**: 4 of our 32 recipes with condensed milk have it, 7.0 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 10 of our 36 recipes with condensed milk have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[caster sugar](../ingredients/caster-sugar.md)**: 6 of our 36 recipes with condensed milk have it, 9.9 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 3 of our 36 recipes with condensed milk have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[egg white](../ingredients/egg-white.md)**: 4 of our 36 recipes with condensed milk have it, 6.8 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 5 of our 36 recipes with condensed milk have it, 4.9 times as often as by chance
 - **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[graham cracker](../ingredients/graham-cracker.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
-- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[coconut flakes](../ingredients/coconut-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
@@ -55,7 +55,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Condensed_M
 
 ## Cuisines that use it most
 
-- [british](../cuisines/british.md): in 3 of 82 recipes
+- [british](../cuisines/british.md): in 3 of 87 recipes
 
 ## Nutrition per 100 g
 
@@ -102,16 +102,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_10054](http://aims.fao.org/aos/agrovoc/c_10054) · [Britannica topic/condensed-milk](https://www.britannica.com/topic/condensed-milk)
 
-## Recipes (32)
+## Recipes (36)
 
 - [Fudge](../../catalogue/recipes/nl/fudge.md)
+- [Brigadeiro](../../catalogue/public-domain/brigadeiro.md)
+- [Homemade Ice Cream](../../catalogue/public-domain/homemade-ice-cream.md)
 - [Simple Chocolate Fudge](../../catalogue/recipes/s/simple-chocolate-fudge.md)
 - [Brigadeiro (Brazilian Chocolate Fudge)](../../catalogue/recipes/b/brigadeiro-brazilian-chocolate-fudge.md)
 - [Coconut Pudding I](../../catalogue/recipes/c/coconut-pudding-i.md)
 - [Egg Soda](../../catalogue/recipes/e/egg-soda.md)
 - [Key Lime Meringue Pie](../../catalogue/recipes/k/key-lime-meringue-pie.md)
-- [Lolly Cake](../../catalogue/recipes/l/lolly-cake.md)
-- [No-Bake Cheesecake](../../catalogue/recipes/n/no-bake-cheesecake.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

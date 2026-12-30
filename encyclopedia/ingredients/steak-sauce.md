@@ -27,7 +27,7 @@ decilitre: about 114.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 - **[cola](../ingredients/cola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[montreal steak seasoning](../ingredients/montreal-steak-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
@@ -64,9 +64,10 @@ Sauce, steak, tomato based (as-sold; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171825. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
 - [Beef Tenderloin Steak](../../catalogue/recipes/b/beef-tenderloin-steak.md)
+- [Bloody Mary Mix](../../catalogue/public-domain/bloody-mary-mix.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

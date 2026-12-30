@@ -22,9 +22,9 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[oregano](../ingredients/oregano.md)**: 5 of our 18 recipes with white wine vinegar have it, 9.7 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 5 of our 18 recipes with white wine vinegar have it, 5.1 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 4 of our 18 recipes with white wine vinegar have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[oregano](../ingredients/oregano.md)**: 5 of our 19 recipes with white wine vinegar have it, 8.6 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 5 of our 19 recipes with white wine vinegar have it, 4.8 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 4 of our 19 recipes with white wine vinegar have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 3 of our own recipes
 - **[dijon mustard](../ingredients/dijon-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
@@ -67,7 +67,7 @@ Wine vinegar (as-sold; same food).
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food R121000. A nutrient that is not listed is not known.
 
-## Recipes (18)
+## Recipes (19)
 
 - [Fireweed Vinegar](../../catalogue/recipes/f/fireweed-vinegar.md)
 - [Alsatian Fresh Noodles (Nouilles fraîches à l'Alsacienne)](../../catalogue/recipes/a/alsatian-fresh-noodles-nouilles-fraiches-a-l-alsacienne.md)

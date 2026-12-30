@@ -18,9 +18,14 @@ Sauce of French cuisine. [Wikipedia](https://en.wikipedia.org/wiki/Béchamel_sau
 
 ## Goes with
 
+- **[parmesan](../ingredients/parmesan.md)**: 3 of our 8 recipes with bechamel have it, 13.0 times as often as by chance
 - **[bolognese sauce](../ingredients/bolognese-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+
+## Cuisines that use it most
+
+- [italian](../cuisines/italian.md): in 3 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -66,11 +71,14 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [FoodOn 00003259](http://purl.obolibrary.org/obo/FOODON_00003259)
 
-## Recipes (5)
+## Recipes (8)
 
 - [Soup alla Lombarda](../../catalogue/recipes/s/soup-alla-lombarda.md)
+- [Ardei umpluti with meat](../../catalogue/public-domain/ardei-umpluti.md)
 - [Neapolitan Soup](../../catalogue/recipes/n/neapolitan-soup.md)
+- [Baked pasta with broccoli, boiled eggs and scamorza cheese](../../catalogue/public-domain/baked-pasta-with-broccoli.md)
 - [Cauliflower Cheese](../../catalogue/recipes/c/cauliflower-cheese.md)
+- [Croque-monsieur bites](../../catalogue/public-domain/croque-monsieur.md)
 - [Moussaka](../../catalogue/recipes/nl/moussaka.md)
 - [Traditional Lasagne](../../catalogue/recipes/t/traditional-lasagne.md)
 

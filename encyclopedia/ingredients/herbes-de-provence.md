@@ -48,8 +48,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (2)
+## Recipes (4)
 
+- [Pan-seared Chicken Fillet](../../catalogue/public-domain/pan-seared-chicken.md)
+- [Pâté Chinois (Quebec Style Shepherd’s Pie)](../../catalogue/public-domain/pate-chinois.md)
 - [Ratatouille I](../../catalogue/recipes/r/ratatouille-i.md)
 - [Venison Bolognese Sauce](../../catalogue/recipes/v/venison-bolognese-sauce.md)
 

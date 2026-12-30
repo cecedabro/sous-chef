@@ -6,22 +6,22 @@ Counted in our own 153 open recipes, so this shows what those cooks do, not a wh
 
 - [scent leaf](../ingredients/scent-leaf.md): in 5 recipes, and in no other cuisine we have
 - [seasoned salt](../ingredients/seasoned-salt.md): in 3 recipes, 3 times as often as in all recipes
-- [ground ginger](../ingredients/ground-ginger.md): in 5 recipes, 1.9 times as often as in all recipes
+- [ground ginger](../ingredients/ground-ginger.md): in 5 recipes, 2.1 times as often as in all recipes
 
 ## Other ingredients that stand out
 
-- [potash](../ingredients/potash.md): in 10 recipes, and in no other cuisine we have
 - [psyllium husk](../ingredients/psyllium-husk.md): in 3 recipes, and in no other cuisine we have
-- [periwinkle](../ingredients/periwinkle.md): in 4 recipes, and in no other cuisine we have
 - [catfish](../ingredients/catfish.md): in 3 recipes, and in no other cuisine we have
+- [potash](../ingredients/potash.md): in 10 recipes, and in no other cuisine we have
+- [periwinkle](../ingredients/periwinkle.md): in 4 recipes, and in no other cuisine we have
 - [locust bean](../ingredients/locust-bean.md): in 11 recipes, and in no other cuisine we have
-- [stockfish](../ingredients/stockfish.md): in 5 recipes, 23 times as often as in all recipes
-- [yam](../ingredients/yam.md): in 11 recipes, 22 times as often as in all recipes
-- [utazi leaf](../ingredients/utazi-leaf.md): in 3 recipes, 21 times as often as in all recipes
-- [ground crayfish](../ingredients/ground-crayfish.md): in 30 recipes, 21 times as often as in all recipes
-- [dried fish](../ingredients/dried-fish.md): in 6 recipes, 19 times as often as in all recipes
-- [cocoyam](../ingredients/cocoyam.md): in 5 recipes, 17 times as often as in all recipes
-- [palm oil](../ingredients/palm-oil.md): in 44 recipes, 17 times as often as in all recipes
+- [stockfish](../ingredients/stockfish.md): in 5 recipes, 25 times as often as in all recipes
+- [yam](../ingredients/yam.md): in 11 recipes, 24 times as often as in all recipes
+- [utazi leaf](../ingredients/utazi-leaf.md): in 3 recipes, 23 times as often as in all recipes
+- [ground crayfish](../ingredients/ground-crayfish.md): in 30 recipes, 23 times as often as in all recipes
+- [dried fish](../ingredients/dried-fish.md): in 6 recipes, 20 times as often as in all recipes
+- [cocoyam](../ingredients/cocoyam.md): in 5 recipes, 19 times as often as in all recipes
+- [palm oil](../ingredients/palm-oil.md): in 44 recipes, 18 times as often as in all recipes
 
 ## Methods
 

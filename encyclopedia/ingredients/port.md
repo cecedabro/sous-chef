@@ -68,10 +68,11 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 [Britannica topic/port-wine](https://www.britannica.com/topic/port-wine)
 
-## Recipes (2)
+## Recipes (3)
 
 - [Fazant à la Brabançonne](../../catalogue/recipes/nl/fazant-a-la-brabanconne.md)
 - [Uiensoep](../../catalogue/recipes/nl/uiensoep.md)
+- [Francesinha](../../catalogue/public-domain/francesinha.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

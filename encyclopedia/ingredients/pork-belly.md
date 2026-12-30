@@ -18,7 +18,9 @@ Boneless cut of fatty meat from the belly of a pig. [Wikipedia](https://en.wikip
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 3 of our 7 recipes with pork belly have it, 7.0 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 5 of our 10 recipes with pork belly have it, 6.9 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 3 of our 10 recipes with pork belly have it, 18.8 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 4 of our 10 recipes with pork belly have it, 6.3 times as often as by chance
 - **[curing salt](../ingredients/curing-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[rock sugar](../ingredients/rock-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -75,8 +77,9 @@ That table has no number for these, so they come from another one: Vitamin A: Po
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (7)
+## Recipes (10)
 
+- [Almeirim Stone Soup](../../catalogue/public-domain/almeirim-stone-soup.md)
 - [Erwtensoep (Split Pea Soup)](../../catalogue/recipes/e/erwtensoep-split-pea-soup.md)
 - [Bánh Chưng](../../catalogue/recipes/b/banh-chung.md)
 - [Bicol Express](../../catalogue/recipes/b/bicol-express.md)

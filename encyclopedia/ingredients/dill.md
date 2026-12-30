@@ -17,15 +17,18 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[sour cream](../ingredients/sour-cream.md)**: 9 of our 54 recipes with dill have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cucumber](../ingredients/cucumber.md)**: 7 of our 54 recipes with dill have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[yogurt](../ingredients/yogurt.md)**: 10 of our 54 recipes with dill have it, 8.2 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 13 of our 54 recipes with dill have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[mint](../ingredients/mint.md)**: 7 of our 54 recipes with dill have it, 7.5 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 4 of our 54 recipes with dill have it, 12.6 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 6 of our 54 recipes with dill have it, 3.9 times as often as by chance
-- **[lemon](../ingredients/lemon.md)**: 5 of our 54 recipes with dill have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[potato](../ingredients/potato.md)**: 6 of our 54 recipes with dill have it, 1.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[sour cream](../ingredients/sour-cream.md)**: 10 of our 60 recipes with dill have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cucumber](../ingredients/cucumber.md)**: 8 of our 60 recipes with dill have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[parsley](../ingredients/parsley.md)**: 15 of our 60 recipes with dill have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[yogurt](../ingredients/yogurt.md)**: 11 of our 60 recipes with dill have it, 7.9 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 11 of our 60 recipes with dill have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[mint](../ingredients/mint.md)**: 7 of our 60 recipes with dill have it, 6.8 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 4 of our 60 recipes with dill have it, 11.9 times as often as by chance
+- **[horseradish](../ingredients/horseradish.md)**: 3 of our 60 recipes with dill have it, 19.3 times as often as by chance
+- **[beetroot](../ingredients/beetroot.md)**: 3 of our 60 recipes with dill have it, 13.6 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 7 of our 60 recipes with dill have it, 3.8 times as often as by chance
+- **[white pepper](../ingredients/white-pepper.md)**: 4 of our 60 recipes with dill have it, 6.6 times as often as by chance
+- **[feta](../ingredients/feta.md)**: 3 of our 60 recipes with dill have it, 9.6 times as often as by chance
 - **[smoked salmon](../ingredients/smoked-salmon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -41,12 +44,12 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## In threes
 
+- [carrot](../ingredients/carrot.md) + [dill](../ingredients/dill.md) + [potato](../ingredients/potato.md): 5 recipes
+- [dill](../ingredients/dill.md) + [lemon juice](../ingredients/lemon-juice.md) + [parsley](../ingredients/parsley.md): 5 recipes
 - [dill](../ingredients/dill.md) + [mint](../ingredients/mint.md) + [parsley](../ingredients/parsley.md): 5 recipes
+- [cabbage](../ingredients/cabbage.md) + [carrot](../ingredients/carrot.md) + [dill](../ingredients/dill.md): 4 recipes
+- [cabbage](../ingredients/cabbage.md) + [dill](../ingredients/dill.md) + [potato](../ingredients/potato.md): 4 recipes
 - [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [dill](../ingredients/dill.md): 4 recipes
-- [cumin](../ingredients/cumin.md) + [dill](../ingredients/dill.md) + [parsley](../ingredients/parsley.md): 4 recipes
-- [dill](../ingredients/dill.md) + [lemon](../ingredients/lemon.md) + [parsley](../ingredients/parsley.md): 4 recipes
-- [dill](../ingredients/dill.md) + [lemon juice](../ingredients/lemon-juice.md) + [parsley](../ingredients/parsley.md): 4 recipes
-- [dill](../ingredients/dill.md) + [oregano](../ingredients/oregano.md) + [thyme](../ingredients/thyme.md): 4 recipes
 
 ## In spice mixes and flavour bases
 
@@ -62,7 +65,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Dill), CC B
 
 ## Cuisines that use it most
 
-- [greek](../cuisines/greek.md): in 5 of 30 recipes
+- [greek](../cuisines/greek.md): in 6 of 34 recipes
 
 ## Nutrition per 100 g
 
@@ -110,7 +113,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/dill](https://www.britannica.com/plant/dill) · [GBIF 3034646](https://www.gbif.org/species/3034646) · [NCBI taxonomy 40922](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=40922) · [Plants For A Future Anethum graveolens](https://pfaf.org/user/Plant.aspx?LatinName=Anethum%20graveolens) · [World Flora Online wfo-0000536042](https://www.worldfloraonline.org/taxon/wfo-0000536042)
 
-## Recipes (54)
+## Recipes (60)
 
 - [Dillesaus](../../catalogue/recipes/nl/dillesaus.md)
 - [Koolrabi](../../catalogue/recipes/nl/koolrabi.md)

@@ -17,15 +17,15 @@ tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[dry yeast](../ingredients/dry-yeast.md)**: 8 of our 15 recipes with bread flour have it, 29.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[dry yeast](../ingredients/dry-yeast.md)**: 8 of our 18 recipes with bread flour have it, 22.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
 - **[yeast](../ingredients/yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
 - **[fresh yeast](../ingredients/fresh-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
-- **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[semolina](../ingredients/semolina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[milk powder](../ingredients/milk-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[sourdough starter](../ingredients/sourdough-starter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[buttermilk](../ingredients/buttermilk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[malt extract](../ingredients/malt-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -65,16 +65,16 @@ Flour, wheat, bread/strong, white (as-sold; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 11-887. A nutrient that is not listed is not known.
 
-## Recipes (15)
+## Recipes (18)
 
 - [Classic Puff Pastry](../../catalogue/recipes/c/classic-puff-pastry.md)
 - [No-Knead Bread](../../catalogue/recipes/n/no-knead-bread.md)
+- [Puff Pastry](../../catalogue/public-domain/puff-pastry.md)
 - [Rustic Beer Bread](../../catalogue/recipes/r/rustic-beer-bread.md)
 - [Focaccia (Genovese)](../../catalogue/recipes/f/focaccia-genovese.md)
 - [Mini Herb Baguettes](../../catalogue/recipes/m/mini-herb-baguettes.md)
 - [Groninger mosterdsoep](../../catalogue/recipes/nl/groninger-mosterdsoep.md)
 - [Milk Toast II](../../catalogue/recipes/m/milk-toast-ii.md)
-- [Challah](../../catalogue/recipes/c/challah.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

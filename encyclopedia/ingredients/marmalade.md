@@ -65,8 +65,9 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [AGROVOC c_12412](http://aims.fao.org/aos/agrovoc/c_12412) · [Britannica topic/marmalade](https://www.britannica.com/topic/marmalade)
 
-## Recipes (6)
+## Recipes (7)
 
+- [Crostata](../../catalogue/public-domain/crostata.md)
 - [Acorn Squash with Orange Marmalade](../../catalogue/recipes/a/acorn-squash-with-orange-marmalade.md)
 - [Duck à l'Orange](../../catalogue/recipes/d/duck-a-l-orange.md)
 - [Chocolate Orange Hot Cross Bun Trifle](../../catalogue/recipes/c/chocolate-orange-hot-cross-bun-trifle.md)

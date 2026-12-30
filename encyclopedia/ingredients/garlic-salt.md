@@ -13,10 +13,9 @@ Seasoned salt made of a mixture of dried, ground garlic and table salt. [Wikiped
 
 ## Goes with
 
-- **[cheddar](../ingredients/cheddar.md)**: 4 of our 12 recipes with garlic salt have it, 24.4 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 4 of our 12 recipes with garlic salt have it, 12.6 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 12 recipes with garlic salt have it, 11.8 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 3 of our 12 recipes with garlic salt have it, 7.2 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 5 of our 15 recipes with garlic salt have it, 12.6 times as often as by chance
+- **[cheddar](../ingredients/cheddar.md)**: 4 of our 15 recipes with garlic salt have it, 19.0 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 15 recipes with garlic salt have it, 9.2 times as often as by chance
 - **[celery salt](../ingredients/celery-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 
 ## In threes
@@ -25,7 +24,7 @@ Seasoned salt made of a mixture of dried, ground garlic and table salt. [Wikiped
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 5 of 473 recipes
+- [american](../cuisines/american.md): in 6 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -61,8 +60,9 @@ Seasoned salt/herb salt (as-sold; the closest food in the table).
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food R115000. A nutrient that is not listed is not known.
 
-## Recipes (12)
+## Recipes (15)
 
+- [Garlic Toast](../../catalogue/public-domain/garlic-toast.md)
 - [Hamburger Skillet Dinner](../../catalogue/recipes/h/hamburger-skillet-dinner.md)
 - [Garlic and Tarragon Dressing](../../catalogue/recipes/g/garlic-and-tarragon-dressing.md)
 - ['Out of Salad Dressing' Salad Dressing](../../catalogue/recipes/o/out-of-salad-dressing-salad-dressing.md)
@@ -70,7 +70,6 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 - [Potato Skins](../../catalogue/recipes/p/potato-skins.md)
 - [Beer Batter](../../catalogue/recipes/b/beer-batter.md)
 - [Deluxe Burgers](../../catalogue/recipes/d/deluxe-burgers.md)
-- [Bell Pepper Chili](../../catalogue/recipes/b/bell-pepper-chili.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

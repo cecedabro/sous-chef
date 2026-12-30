@@ -25,7 +25,8 @@ piece: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 3 recipes with radish have it, 28.9 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 9 recipes with radish have it, 12.9 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 3 of our 9 recipes with radish have it, 6.0 times as often as by chance
 - **[hominy](../ingredients/hominy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[sugar snap pea](../ingredients/sugar-snap-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -33,6 +34,10 @@ piece: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 ## In season in the Netherlands
 
 spring, summer. Source: [Fruit and vegetables calendar of the European Commission](../../data/sources/eu-season-calendar/source.yaml), for the climate with the Netherlands in it.
+
+## Cuisines that use it most
+
+- [mexican](../cuisines/mexican.md): in 3 of 83 recipes
 
 ## Nutrition per 100 g
 
@@ -80,10 +85,15 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/radish](https://www.britannica.com/plant/radish) · [GBIF 7678610](https://www.gbif.org/species/7678610) · [NCBI taxonomy 3726](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3726) · [Plants For A Future Raphanus sativus](https://pfaf.org/user/Plant.aspx?LatinName=Raphanus%20sativus) · [World Flora Online wfo-0000402430](https://www.worldfloraonline.org/taxon/wfo-0000402430)
 
-## Recipes (3)
+## Recipes (9)
 
 - [Cucumber and Radish Salad](../../catalogue/recipes/c/cucumber-and-radish-salad.md)
+- [Lithuanian Cold Borscht](../../catalogue/public-domain/lithuanian-cold-borscht.md)
+- [Frijol con puerco](../../catalogue/public-domain/frijol-con-puerco.md)
 - [Kanachi (Armenian Herb Salad)](../../catalogue/recipes/k/kanachi-armenian-herb-salad.md)
+- [Corn Salsa](../../catalogue/public-domain/corn-salsa.md)
+- [Russian Okroshka](../../catalogue/public-domain/okroshka.md)
+- [Perfect Potato Salad](../../catalogue/public-domain/perfect-potato-salad.md)
 - [Smokey Millet Super Grain Bowl With Crispy Tofu](../../catalogue/recipes/s/smokey-millet-super-grain-bowl-with-crispy-tofu.md)
 
 ---

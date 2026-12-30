@@ -77,9 +77,10 @@ That table has no number for these, so they come from another one: Fibre: Swiss 
 
 [Britannica plant/chard-plant](https://www.britannica.com/plant/chard-plant) · [NCBI taxonomy 1527200](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1527200)
 
-## Recipes (2)
+## Recipes (3)
 
 - [Green Leaf Juice](../../catalogue/recipes/g/green-leaf-juice.md)
+- [Lebanese Lentil Soup](../../catalogue/public-domain/lebanese-lentil-soup.md)
 - [Zuppa Toscana](../../catalogue/recipes/z/zuppa-toscana.md)
 
 ---

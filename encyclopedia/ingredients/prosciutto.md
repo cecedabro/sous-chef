@@ -17,7 +17,7 @@ Italian dry-cured ham. [Wikipedia](https://en.wikipedia.org/wiki/Prosciutto) · 
 
 ## Goes with
 
-- **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[mortadella](../ingredients/mortadella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[fig jam](../ingredients/fig-jam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -63,10 +63,11 @@ That table has no number for these, so they come from another one: Magnesium: Pa
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (3)
+## Recipes (4)
 
 - [Meloen met ham](../../catalogue/recipes/nl/meloen-met-ham.md)
 - [Ham Sauce (Modern)](../../catalogue/recipes/h/ham-sauce-modern.md)
+- [Cannellini Bean Salad](../../catalogue/public-domain/cannellini-bean-salad.md)
 - [Pork Tenderloin with Asparagus and Prosciutto](../../catalogue/recipes/p/pork-tenderloin-with-asparagus-and-prosciutto.md)
 
 ---

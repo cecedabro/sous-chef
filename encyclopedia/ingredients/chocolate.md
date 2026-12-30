@@ -21,18 +21,17 @@ Nutritionally dense or sweet food product from the seed of Theobroma cacao - coc
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 13 of our 35 recipes with chocolate have it, 5.8 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 7 of our 35 recipes with chocolate have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[marshmallow](../ingredients/marshmallow.md)**: 3 of our 35 recipes with chocolate have it, 21.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[egg yolk](../ingredients/egg-yolk.md)**: 8 of our 35 recipes with chocolate have it, 7.9 times as often as by chance
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 4 of our 35 recipes with chocolate have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 35 recipes with chocolate have it, 9.3 times as often as by chance
-- **[mascarpone](../ingredients/mascarpone.md)**: 3 of our 35 recipes with chocolate have it, 16.6 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 35 recipes with chocolate have it, 5.6 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 35 recipes with chocolate have it, 6.5 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 14 of our 35 recipes with chocolate have it, 2.1 times as often as by chance
-- **[cream](../ingredients/cream.md)**: 4 of our 35 recipes with chocolate have it, 5.7 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 6 of our 35 recipes with chocolate have it, 3.3 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 14 of our 37 recipes with chocolate have it, 6.2 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 7 of our 37 recipes with chocolate have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[marshmallow](../ingredients/marshmallow.md)**: 3 of our 37 recipes with chocolate have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[egg yolk](../ingredients/egg-yolk.md)**: 8 of our 37 recipes with chocolate have it, 7.6 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 4 of our 37 recipes with chocolate have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 37 recipes with chocolate have it, 9.5 times as often as by chance
+- **[mascarpone](../ingredients/mascarpone.md)**: 3 of our 37 recipes with chocolate have it, 17.1 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 37 recipes with chocolate have it, 5.5 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 4 of our 37 recipes with chocolate have it, 6.4 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 15 of our 37 recipes with chocolate have it, 2.0 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 4 of our 37 recipes with chocolate have it, 5.3 times as often as by chance
 - **[cocoa mass](../ingredients/cocoa-mass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[glucose syrup](../ingredients/glucose-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[coffee extract](../ingredients/coffee-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -54,7 +53,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chocolate),
 
 ## Cuisines that use it most
 
-- [german](../cuisines/german.md): in 3 of 26 recipes
+- [german](../cuisines/german.md): in 3 of 31 recipes
 
 ## Nutrition per 100 g
 
@@ -103,7 +102,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_1582](http://aims.fao.org/aos/agrovoc/c_1582) · [Britannica topic/chocolate](https://www.britannica.com/topic/chocolate) · [FoodOn 03307240](http://purl.obolibrary.org/obo/FOODON_03307240)
 
-## Recipes (35)
+## Recipes (37)
 
 - [Tofu Chocolate Mousse](../../catalogue/recipes/t/tofu-chocolate-mousse.md)
 - [Chocolate Milk](../../catalogue/recipes/c/chocolate-milk.md)

@@ -17,18 +17,18 @@ piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[orange](../ingredients/orange.md)**: 21 of our 167 recipes with lemon have it, 12.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
-- **[sparkling water](../ingredients/sparkling-water.md)**: 7 of our 167 recipes with lemon have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[parsley](../ingredients/parsley.md)**: 26 of our 167 recipes with lemon have it, 1.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[white wine](../ingredients/white-wine.md)**: 13 of our 167 recipes with lemon have it, 4.2 times as often as by chance
-- **[salmon](../ingredients/salmon.md)**: 5 of our 167 recipes with lemon have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[mint](../ingredients/mint.md)**: 8 of our 167 recipes with lemon have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[cloves](../ingredients/cloves.md)**: 14 of our 167 recipes with lemon have it, 2.7 times as often as by chance
-- **[orange liqueur](../ingredients/orange-liqueur.md)**: 3 of our 167 recipes with lemon have it, 12.7 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 16 of our 167 recipes with lemon have it, 2.5 times as often as by chance
-- **[lime](../ingredients/lime.md)**: 6 of our 167 recipes with lemon have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[tomato purée](../ingredients/tomato-puree.md)**: 5 of our 167 recipes with lemon have it, 4.9 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 39 of our 167 recipes with lemon have it, 1.6 times as often as by chance
+- **[orange](../ingredients/orange.md)**: 22 of our 183 recipes with lemon have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[sparkling water](../ingredients/sparkling-water.md)**: 7 of our 183 recipes with lemon have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[white wine](../ingredients/white-wine.md)**: 14 of our 183 recipes with lemon have it, 4.1 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 27 of our 183 recipes with lemon have it, 1.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[mint](../ingredients/mint.md)**: 9 of our 183 recipes with lemon have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[salmon](../ingredients/salmon.md)**: 5 of our 183 recipes with lemon have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[orange liqueur](../ingredients/orange-liqueur.md)**: 3 of our 183 recipes with lemon have it, 12.6 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 14 of our 183 recipes with lemon have it, 2.5 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 16 of our 183 recipes with lemon have it, 2.3 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 12 of our 183 recipes with lemon have it, 2.5 times as often as by chance
+- **[whisky](../ingredients/whisky.md)**: 3 of our 183 recipes with lemon have it, 8.4 times as often as by chance
+- **[lime](../ingredients/lime.md)**: 6 of our 183 recipes with lemon have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[herbal tea](../ingredients/herbal-tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[tartar sauce](../ingredients/tartar-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -63,8 +63,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Lemon), CC 
 
 ## Cuisines that use it most
 
-- [spanish](../cuisines/spanish.md): in 3 of 34 recipes
-- [british](../cuisines/british.md): in 5 of 82 recipes
+- [turkish](../cuisines/turkish.md): in 3 of 25 recipes
+- [spanish](../cuisines/spanish.md): in 3 of 43 recipes
 
 ## Nutrition per 100 g
 
@@ -113,16 +113,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 9198046](https://www.gbif.org/species/9198046) · [NCBI taxonomy 2708](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2708) · [World Flora Online wfo-0001133139](https://www.worldfloraonline.org/taxon/wfo-0001133139)
 
-## Recipes (167)
+## Recipes (183)
 
 - [Pear and Almond Smoothie (Vegan)](../../catalogue/recipes/p/pear-and-almond-smoothie-vegan.md)
 - [Preserved Lemon](../../catalogue/recipes/p/preserved-lemon.md)
+- [Granita](../../catalogue/public-domain/granita.md)
 - [Limoncello](../../catalogue/recipes/l/limoncello.md)
 - [Meringata with Ginger and Cream](../../catalogue/recipes/m/meringata-with-ginger-and-cream.md)
 - [Citroenjenever](../../catalogue/recipes/nl/citroenjenever.md)
 - [Pan-Fried White Brined Cheese (Saganaki)](../../catalogue/recipes/p/pan-fried-white-brined-cheese-saganaki.md)
-- [Adoyo (Nigerian Ogi Beverage)](../../catalogue/recipes/a/adoyo-nigerian-ogi-beverage.md)
-- [Beef Carpaccio II](../../catalogue/recipes/b/beef-carpaccio-ii.md)
+- [Orange jam](../../catalogue/public-domain/orange-jam.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -13,26 +13,26 @@ decilitre: about 46.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 33 of our 49 recipes with smoked paprika have it, 12.5 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 18 of our 49 recipes with smoked paprika have it, 14.3 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 18 of our 49 recipes with smoked paprika have it, 13.7 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 11 of our 49 recipes with smoked paprika have it, 11.6 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 12 of our 49 recipes with smoked paprika have it, 5.9 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 5 of our 49 recipes with smoked paprika have it, 25.5 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 8 of our 49 recipes with smoked paprika have it, 8.4 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 12 of our 49 recipes with smoked paprika have it, 4.8 times as often as by chance
-- **[dijon mustard](../ingredients/dijon-mustard.md)**: 6 of our 49 recipes with smoked paprika have it, 10.6 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 9 of our 49 recipes with smoked paprika have it, 5.4 times as often as by chance
-- **[chicken thigh](../ingredients/chicken-thigh.md)**: 3 of our 49 recipes with smoked paprika have it, 21.7 times as often as by chance
-- **[bacon fat](../ingredients/bacon-fat.md)**: 3 of our 49 recipes with smoked paprika have it, 20.0 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 35 of our 55 recipes with smoked paprika have it, 12.2 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 21 of our 55 recipes with smoked paprika have it, 13.8 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 18 of our 55 recipes with smoked paprika have it, 12.6 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 11 of our 55 recipes with smoked paprika have it, 11.0 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 14 of our 55 recipes with smoked paprika have it, 5.2 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 5 of our 55 recipes with smoked paprika have it, 24.7 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 12 of our 55 recipes with smoked paprika have it, 5.2 times as often as by chance
+- **[dijon mustard](../ingredients/dijon-mustard.md)**: 7 of our 55 recipes with smoked paprika have it, 10.7 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 8 of our 55 recipes with smoked paprika have it, 7.5 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 6 of our 55 recipes with smoked paprika have it, 9.7 times as often as by chance
+- **[onion powder](../ingredients/onion-powder.md)**: 5 of our 55 recipes with smoked paprika have it, 12.4 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 9 of our 55 recipes with smoked paprika have it, 4.8 times as often as by chance
 - **[chipotle powder](../ingredients/chipotle-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[manchego](../ingredients/manchego.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## In threes
 
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [smoked paprika](../ingredients/smoked-paprika.md): 14 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [rosemary](../ingredients/rosemary.md) + [smoked paprika](../ingredients/smoked-paprika.md): 13 recipes
-- [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [smoked paprika](../ingredients/smoked-paprika.md): 12 recipes
 - [rosemary](../ingredients/rosemary.md) + [smoked paprika](../ingredients/smoked-paprika.md) + [thyme](../ingredients/thyme.md): 10 recipes
 - [garlic powder](../ingredients/garlic-powder.md) + [rosemary](../ingredients/rosemary.md) + [smoked paprika](../ingredients/smoked-paprika.md): 9 recipes
 - [apple cider vinegar](../ingredients/apple-cider-vinegar.md) + [cayenne pepper](../ingredients/cayenne-pepper.md) + [smoked paprika](../ingredients/smoked-paprika.md): 8 recipes
@@ -73,8 +73,9 @@ Paprika, powder (dried; the closest food in the table).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11049. A nutrient that is not listed is not known.
 
-## Recipes (49)
+## Recipes (55)
 
+- [Dried tomato & plum bread spread](../../catalogue/public-domain/dried-tomato-plum-spread.md)
 - [Sweet Potatoes Sautéed with Honey](../../catalogue/recipes/s/sweet-potatoes-sauteed-with-honey.md)
 - [Honey Apple Marinade](../../catalogue/recipes/h/honey-apple-marinade.md)
 - [Pepper Crusted Flank Steak](../../catalogue/recipes/p/pepper-crusted-flank-steak.md)
@@ -82,7 +83,6 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 - [Fish Sticks](../../catalogue/recipes/f/fish-sticks.md)
 - [Fry Seasoning for Chicken](../../catalogue/recipes/f/fry-seasoning-for-chicken.md)
 - [Grilled Ribeye Steak](../../catalogue/recipes/g/grilled-ribeye-steak.md)
-- [Char-Grilled Strip Steak](../../catalogue/recipes/c/char-grilled-strip-steak.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

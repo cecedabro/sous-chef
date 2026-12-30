@@ -10,7 +10,7 @@ sqlite3 data/knowledge.db "SELECT what, says, source_id, url FROM claim WHERE in
 
 ## source
 
-36 rows. Columns: `id`, `name`, `makers`, `url`, `licence`, `kind`, `gives`, `limits`, `retrieved`, `version`.
+37 rows. Columns: `id`, `name`, `makers`, `url`, `licence`, `kind`, `gives`, `limits`, `retrieved`, `version`.
 
 ## ingredient
 
@@ -48,61 +48,61 @@ No row here means UNKNOWN, not safe. Only ingredient.status = 'checked' makes "n
 
 ## recipe
 
-4,268 rows. Columns: `id`, `title`, `file`, `category`, `servings`, `time`, `quality`, `source_id`, `source_url`, `language`.
+4,651 rows. Columns: `id`, `title`, `file`, `category`, `servings`, `time`, `quality`, `source_id`, `source_url`, `language`.
 
 ## recipe_word
 
-10,224 rows. Columns: `recipe_id`, `points_to`.
+11,202 rows. Columns: `recipe_id`, `points_to`.
 
 ## recipe_cuisine
 
-2,285 rows. Columns: `recipe_id`, `cuisine`.
+2,504 rows. Columns: `recipe_id`, `cuisine`.
 
 ## recipe_line
 
-36,926 rows. Columns: `recipe_id`, `pos`, `text`, `match`.
+40,021 rows. Columns: `recipe_id`, `pos`, `text`, `match`.
 
 ## recipe_line_ingredient
 
 More than one row for a line means "or": butter OR margarine.
 
-38,013 rows. Columns: `recipe_id`, `pos`, `ingredient_id`.
+41,129 rows. Columns: `recipe_id`, `pos`, `ingredient_id`.
 
 ## pairing
 
 What goes together, with the evidence kept apart per source.
 
-38,700 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`, `record`.
+39,254 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`, `record`.
 
 ## recipe_method
 
 Which cooking methods a recipe names. Found by word, see knowledge/methods.yaml.
 
-19,260 rows. Columns: `recipe_id`, `method`.
+20,909 rows. Columns: `recipe_id`, `method`.
 
 ## recipe_work
 
 How much work the text of a recipe is, for engine/effort.py. No row = no steps that we can read: work and tools are UNKNOWN.
 
-4,261 rows. Columns: `recipe_id`, `steps`, `sentences`, `longest`.
+4,639 rows. Columns: `recipe_id`, `steps`, `sentences`, `longest`.
 
 ## recipe_tool
 
 Which kitchen tools a recipe asks for, with the sentence that proves it. Found by word, see knowledge/tools.yaml and engine/tools.py. No row for a recipe that is in recipe_work: it names no special tool.
 
-3,678 rows. Columns: `recipe_id`, `tool`, `need`, `one_of`, `how`, `place`, `sentence`.
+3,928 rows. Columns: `recipe_id`, `tool`, `need`, `one_of`, `how`, `place`, `sentence`.
 
 ## recipe_vessel
 
 The pans, trays and dishes of a size or kind that not every dish needs, see engine/vessels.yaml. No filter uses them.
 
-1,588 rows. Columns: `recipe_id`, `vessel`, `need`, `one_of`, `place`, `sentence`.
+1,724 rows. Columns: `recipe_id`, `vessel`, `need`, `one_of`, `place`, `sentence`.
 
 ## recipe_serving
 
 What is in one serving, counted by engine/portion.py from the raw food, times what is left after cooking where a table says it. One row for every recipe; `why` says why there are no numbers, NULL = there are.
 
-4,268 rows. Columns: `recipe_id`, `servings`, `pieces`, `piece`, `why`, `lines`, `left_out`, `grams`, `unweighed`, `no_grams`.
+4,651 rows. Columns: `recipe_id`, `servings`, `pieces`, `piece`, `why`, `lines`, `left_out`, `grams`, `unweighed`, `no_grams`.
 
 ## cooking_kind
 
@@ -124,7 +124,7 @@ How heavy food is after cooking, divided by before (data/fill/cooking-weight.csv
 
 The numbers of the recipes that have them.
 
-116,640 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
+125,064 rows. Columns: `recipe_id`, `nutrient`, `amount`, `missing`.
 
 ## taste_food
 

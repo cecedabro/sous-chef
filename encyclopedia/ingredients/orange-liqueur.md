@@ -21,7 +21,7 @@ decilitre: about 110 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[lemon](../ingredients/lemon.md)**: 3 of our 6 recipes with orange liqueur have it, 12.7 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 3 of our 6 recipes with orange liqueur have it, 12.6 times as often as by chance
 - **[tequila](../ingredients/tequila.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 1 of our own recipes
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
 - **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes

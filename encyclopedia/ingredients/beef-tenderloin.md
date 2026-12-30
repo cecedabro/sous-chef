@@ -19,7 +19,7 @@ Cut from the loin of beef. [Wikipedia](https://en.wikipedia.org/wiki/Beef_tender
 ## Goes with
 
 - **[liver pâté](../ingredients/liver-pate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
-- **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[red wine](../ingredients/red-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[demi-glace](../ingredients/demi-glace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[ghee](../ingredients/ghee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -55,9 +55,10 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 That table has no number for these, so they come from another one: Calcium: Beef, tenderloin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Magnesium: Beef, tenderloin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Potassium: Beef, tenderloin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin A: Beef, tenderloin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin C: Beef, tenderloin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin D: Beef, tenderloin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Vitamin E: Beef, tenderloin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)); Folate (vitamin B11): Beef, tenderloin, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
-## Recipes (1)
+## Recipes (2)
 
 - [Beef Carpaccio I](../../catalogue/recipes/b/beef-carpaccio-i.md)
+- [Modern Borscht](../../catalogue/public-domain/modern-borscht.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

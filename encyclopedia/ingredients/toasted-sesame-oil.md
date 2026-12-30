@@ -17,7 +17,7 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 4 recipes with toasted sesame oil have it, 32.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 4 recipes with toasted sesame oil have it, 30.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
 - **[tofu](../ingredients/tofu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes

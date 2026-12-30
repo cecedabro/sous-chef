@@ -20,7 +20,7 @@
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 473 recipes
+- [american](../cuisines/american.md): in 4 of 492 recipes
 
 ## Nutrition per 100 g
 

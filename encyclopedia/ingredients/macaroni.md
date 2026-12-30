@@ -23,8 +23,8 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cheese](../ingredients/cheese.md)**: 5 of our 13 recipes with macaroni have it, 17.2 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 6 of our 13 recipes with macaroni have it, 4.1 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 5 of our 17 recipes with macaroni have it, 12.4 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 7 of our 17 recipes with macaroni have it, 3.5 times as often as by chance
 - **[cheddar](../ingredients/cheddar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[colby](../ingredients/colby.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -33,7 +33,7 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 473 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -75,16 +75,16 @@ That table has no number for these, so they come from another one: Vitamin A: Pa
 
 [Britannica topic/macaroni-pasta](https://www.britannica.com/topic/macaroni-pasta)
 
-## Recipes (13)
+## Recipes (17)
 
+- [Älplermagronen (Alpine macaroni)](../../catalogue/public-domain/aelplermagronen.md)
 - [Stovetop Mac n' Cheese](../../catalogue/recipes/s/stovetop-mac-n-cheese.md)
 - [Traditional Tuna Casserole](../../catalogue/recipes/t/traditional-tuna-casserole.md)
 - [Macaroni and Cheese II](../../catalogue/recipes/m/macaroni-and-cheese-ii.md)
+- [Chicken Pasta Casserole](../../catalogue/public-domain/chicken-pasta-casserole.md)
+- [Egyptian Lentils](../../catalogue/public-domain/egyptian-lentils.md)
 - [Adult Macaroni and Cheese](../../catalogue/recipes/a/adult-macaroni-and-cheese.md)
 - [Älplermagronen](../../catalogue/recipes/nl/alplermagronen.md)
-- [Macaronisoep](../../catalogue/recipes/nl/macaronisoep.md)
-- [Minestronesoep](../../catalogue/recipes/nl/minestronesoep.md)
-- [Chicken Sopas](../../catalogue/recipes/c/chicken-sopas.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

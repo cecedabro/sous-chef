@@ -60,8 +60,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (2)
+## Recipes (3)
 
+- [Cheesy Ham and Potato Bake](../../catalogue/public-domain/cheesy-ham-and-potato-bake.md)
 - [Kroppkakor (Swedish Potato and Pork Dumplings)](../../catalogue/recipes/k/kroppkakor-swedish-potato-and-pork-dumplings.md)
 - [Arambasici (Croatian Sour Cabbage Rolls)](../../catalogue/recipes/a/arambasici-croatian-sour-cabbage-rolls.md)
 

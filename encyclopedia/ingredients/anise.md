@@ -17,11 +17,11 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 13 recipes with anise have it, 12.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 13 recipes with anise have it, 6.6 times as often as by chance
-- **[ground ginger](../ingredients/ground-ginger.md)**: 4 of our 13 recipes with anise have it, 18.2 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 3 of our 13 recipes with anise have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[allspice](../ingredients/allspice.md)**: 3 of our 13 recipes with anise have it, 19.6 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 13 recipes with anise have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 13 recipes with anise have it, 6.7 times as often as by chance
+- **[ground ginger](../ingredients/ground-ginger.md)**: 4 of our 13 recipes with anise have it, 19.5 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 13 recipes with anise have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[allspice](../ingredients/allspice.md)**: 3 of our 13 recipes with anise have it, 20.5 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 4 of our 13 recipes with anise have it, 5.8 times as often as by chance
 - **[sambuca](../ingredients/sambuca.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[mace](../ingredients/mace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes

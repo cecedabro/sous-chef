@@ -15,7 +15,7 @@ Type of edible-pod pea. Latin: *Pisum sativum var. macrocarpum*. [Wikipedia](htt
 
 - **[water chestnut](../ingredients/water-chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -24,7 +24,7 @@ Type of edible-pod pea. Latin: *Pisum sativum var. macrocarpum*. [Wikipedia](htt
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[spaghetti](../ingredients/spaghetti.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[teriyaki sauce](../ingredients/teriyaki-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[soy sauce](../ingredients/soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[soy sauce](../ingredients/soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -68,8 +68,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 11380879](https://www.gbif.org/species/11380879) · [NCBI taxonomy 257612](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=257612) · [World Flora Online wfo-0001448541](https://www.worldfloraonline.org/taxon/wfo-0001448541)
 
-## Recipes (1)
+## Recipes (2)
 
+- [Beef and Broccoli](../../catalogue/public-domain/beef-and-broccoli.md)
 - [Tjaptjoi](../../catalogue/recipes/nl/tjaptjoi.md)
 
 ---

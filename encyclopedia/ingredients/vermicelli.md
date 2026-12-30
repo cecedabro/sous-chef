@@ -60,9 +60,10 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 [Britannica topic/vermicelli](https://www.britannica.com/topic/vermicelli)
 
-## Recipes (2)
+## Recipes (3)
 
 - [Stevige kippensoep](../../catalogue/recipes/nl/stevige-kippensoep.md)
+- [Lenten Lentil Curry](../../catalogue/public-domain/lenten-lentil-curry.md)
 - [Sheer Khurma](../../catalogue/recipes/s/sheer-khurma.md)
 
 ---

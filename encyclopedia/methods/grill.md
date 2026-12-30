@@ -2,15 +2,15 @@
 
 Dry heat: pan, oven, grill or hot fat. It can brown food.
 
-Words we look for: grill, broil, toast, barbecue. Named in 398 of 4248 recipes.
+Words we look for: grill, broil, toast, barbecue. Named in 425 of 4628 recipes.
 
 ## Ingredients that get this most
 
-[hamburger bun](../ingredients/hamburger-bun.md) (13 of 19), [sirloin](../ingredients/sirloin.md) (11 of 17), [barbecue rub](../ingredients/barbecue-rub.md) (27 of 42), [barbecue sauce](../ingredients/barbecue-sauce.md) (10 of 16), [beef steak](../ingredients/beef-steak.md) (9 of 18), [dijon mustard](../ingredients/dijon-mustard.md) (19 of 49), [salmon](../ingredients/salmon.md) (11 of 29), [bread](../ingredients/bread.md) (19 of 53), [sesame seed](../ingredients/sesame-seed.md) (13 of 41), [chicken wing](../ingredients/chicken-wing.md) (6 of 19), [smoked paprika](../ingredients/smoked-paprika.md) (15 of 49), [apple cider vinegar](../ingredients/apple-cider-vinegar.md) (25 of 82), [baguette](../ingredients/baguette.md) (6 of 20), [lemon pepper](../ingredients/lemon-pepper.md) (5 of 17), [lamb](../ingredients/lamb.md) (6 of 21)
+[hamburger bun](../ingredients/hamburger-bun.md) (13 of 19), [barbecue rub](../ingredients/barbecue-rub.md) (27 of 42), [barbecue sauce](../ingredients/barbecue-sauce.md) (10 of 16), [sirloin](../ingredients/sirloin.md) (11 of 18), [beef steak](../ingredients/beef-steak.md) (10 of 19), [pork chop](../ingredients/pork-chop.md) (7 of 15), [salmon](../ingredients/salmon.md) (11 of 29), [dijon mustard](../ingredients/dijon-mustard.md) (20 of 55), [bread](../ingredients/bread.md) (22 of 64), [lamb](../ingredients/lamb.md) (7 of 22), [chicken wing](../ingredients/chicken-wing.md) (6 of 19), [garlic paste](../ingredients/garlic-paste.md) (5 of 16), [sesame seed](../ingredients/sesame-seed.md) (13 of 43), [apple cider vinegar](../ingredients/apple-cider-vinegar.md) (25 of 84), [lemon pepper](../ingredients/lemon-pepper.md) (5 of 17)
 
 ## Cuisines that do it most
 
-[spanish](../cuisines/spanish.md) (24%), [egyptian](../cuisines/egyptian.md) (19%), [chinese](../cuisines/chinese.md) (11%), [american](../cuisines/american.md) (11%), [french](../cuisines/french.md) (11%)
+[egyptian](../cuisines/egyptian.md) (19%), [spanish](../cuisines/spanish.md) (19%), [american](../cuisines/american.md) (12%), [chinese](../cuisines/chinese.md) (10%), [french](../cuisines/french.md) (9%)
 
 ## Read more
 

@@ -29,18 +29,18 @@ decilitre: about 110 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 20 of our 62 recipes with ketchup have it, 16.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[mustard](../ingredients/mustard.md)**: 9 of our 62 recipes with ketchup have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 8 of our 62 recipes with ketchup have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 13 of our 62 recipes with ketchup have it, 6.8 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 11 of our 62 recipes with ketchup have it, 8.4 times as often as by chance
-- **[molasses](../ingredients/molasses.md)**: 5 of our 62 recipes with ketchup have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[pickle](../ingredients/pickle.md)**: 6 of our 62 recipes with ketchup have it, 16.4 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 7 of our 62 recipes with ketchup have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[whisky](../ingredients/whisky.md)**: 3 of our 62 recipes with ketchup have it, 22.8 times as often as by chance
-- **[white vinegar](../ingredients/white-vinegar.md)**: 4 of our 62 recipes with ketchup have it, 8.3 times as often as by chance
-- **[pea](../ingredients/pea.md)**: 5 of our 62 recipes with ketchup have it, 6.1 times as often as by chance
-- **[tabasco](../ingredients/tabasco.md)**: 3 of our 62 recipes with ketchup have it, 12.1 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 20 of our 66 recipes with ketchup have it, 15.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[mustard](../ingredients/mustard.md)**: 9 of our 66 recipes with ketchup have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 8 of our 66 recipes with ketchup have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 12 of our 66 recipes with ketchup have it, 8.3 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 14 of our 66 recipes with ketchup have it, 6.5 times as often as by chance
+- **[molasses](../ingredients/molasses.md)**: 5 of our 66 recipes with ketchup have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[pickle](../ingredients/pickle.md)**: 6 of our 66 recipes with ketchup have it, 16.2 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 7 of our 66 recipes with ketchup have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[whisky](../ingredients/whisky.md)**: 3 of our 66 recipes with ketchup have it, 23.4 times as often as by chance
+- **[hot sauce](../ingredients/hot-sauce.md)**: 5 of our 66 recipes with ketchup have it, 9.2 times as often as by chance
+- **[white vinegar](../ingredients/white-vinegar.md)**: 4 of our 66 recipes with ketchup have it, 7.8 times as often as by chance
+- **[sausage](../ingredients/sausage.md)**: 3 of our 66 recipes with ketchup have it, 11.7 times as often as by chance
 - **[chili sauce](../ingredients/chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 2 of our own recipes
 - **[liquid smoke](../ingredients/liquid-smoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -49,10 +49,10 @@ decilitre: about 110 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[pork ribs](../ingredients/pork-ribs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[hamburger bun](../ingredients/hamburger-bun.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[cheddar](../ingredients/cheddar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[mustard powder](../ingredients/mustard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[honey](../ingredients/honey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[mustard powder](../ingredients/mustard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[steak sauce](../ingredients/steak-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[hot dog](../ingredients/hot-dog.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In threes
 
@@ -71,7 +71,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Ketchup), C
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 16 of 473 recipes
+- [chinese](../cuisines/chinese.md): in 3 of 41 recipes
+- [american](../cuisines/american.md): in 16 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -120,7 +121,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_11963](http://aims.fao.org/aos/agrovoc/c_11963) · [Britannica topic/ketchup](https://www.britannica.com/topic/ketchup)
 
-## Recipes (62)
+## Recipes (66)
 
 - [Barbecue Sauce II](../../catalogue/recipes/b/barbecue-sauce-ii.md)
 - [Fry Sauce](../../catalogue/recipes/f/fry-sauce.md)
@@ -128,8 +129,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Hotdog](../../catalogue/recipes/nl/hotdog.md)
 - [Apple BBQ Sauce](../../catalogue/recipes/a/apple-bbq-sauce.md)
 - [Louis Dressing](../../catalogue/recipes/l/louis-dressing.md)
+- [Breakfast Wrap](../../catalogue/public-domain/breakfast-wrap.md)
 - [Sweet and Sour Grilled Tuna](../../catalogue/recipes/s/sweet-and-sour-grilled-tuna.md)
-- [Tartar Sauce](../../catalogue/recipes/t/tartar-sauce.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

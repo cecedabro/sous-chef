@@ -22,20 +22,18 @@ decilitre: about 93.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[cilantro](../ingredients/cilantro.md)**: 20 of our 60 recipes with vegetable stock have it, 5.9 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 20 of our 60 recipes with vegetable stock have it, 5.1 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 22 of our 60 recipes with vegetable stock have it, 4.4 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 18 of our 60 recipes with vegetable stock have it, 4.9 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 13 of our 60 recipes with vegetable stock have it, 6.3 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 13 of our 60 recipes with vegetable stock have it, 5.5 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 15 of our 60 recipes with vegetable stock have it, 4.7 times as often as by chance
-- **[sweet potato](../ingredients/sweet-potato.md)**: 7 of our 60 recipes with vegetable stock have it, 13.8 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 25 of our 60 recipes with vegetable stock have it, 2.8 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 14 of our 60 recipes with vegetable stock have it, 4.3 times as often as by chance
-- **[chickpea](../ingredients/chickpea.md)**: 4 of our 60 recipes with vegetable stock have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[canned tomato](../ingredients/canned-tomato.md)**: 9 of our 60 recipes with vegetable stock have it, 6.3 times as often as by chance
-- **[risotto rice](../ingredients/risotto-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
-- **[red lentil](../ingredients/red-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
+- **[cilantro](../ingredients/cilantro.md)**: 20 of our 65 recipes with vegetable stock have it, 5.6 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 21 of our 65 recipes with vegetable stock have it, 5.1 times as often as by chance
+- **[red lentil](../ingredients/red-lentil.md)**: 4 of our 65 recipes with vegetable stock have it, 21.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[parsley](../ingredients/parsley.md)**: 22 of our 65 recipes with vegetable stock have it, 4.1 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 19 of our 65 recipes with vegetable stock have it, 4.6 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 13 of our 65 recipes with vegetable stock have it, 5.9 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 27 of our 65 recipes with vegetable stock have it, 2.7 times as often as by chance
+- **[risotto rice](../ingredients/risotto-rice.md)**: 3 of our 65 recipes with vegetable stock have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 15 of our 65 recipes with vegetable stock have it, 4.4 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 13 of our 65 recipes with vegetable stock have it, 5.2 times as often as by chance
+- **[sweet potato](../ingredients/sweet-potato.md)**: 7 of our 65 recipes with vegetable stock have it, 12.5 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 15 of our 65 recipes with vegetable stock have it, 4.2 times as often as by chance
 - **[seitan](../ingredients/seitan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[pearl barley](../ingredients/pearl-barley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[cooking spray](../ingredients/cooking-spray.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -46,6 +44,8 @@ decilitre: about 93.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[soy milk](../ingredients/soy-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[quinoa](../ingredients/quinoa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
+- **[brown lentil](../ingredients/brown-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Cuisines that use it most
 
@@ -90,7 +90,7 @@ That table has no number for these, so they come from another one: Zinc: Vegetab
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (60)
+## Recipes (65)
 
 - [Beef Gravy Soup](../../catalogue/recipes/b/beef-gravy-soup.md)
 - [Egyptian Rice with Vermicelli](../../catalogue/recipes/e/egyptian-rice-with-vermicelli.md)

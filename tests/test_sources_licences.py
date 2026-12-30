@@ -13,7 +13,7 @@ from app.web import create
 ROOT = Path(__file__).resolve().parent.parent
 HOME = Path.home()/'sous-chef-sources'                  # our own copies; only on one Mac
 CARDS = {f.parent.name: yaml.safe_load(f.read_text(encoding='utf-8')) for f in sorted((ROOT/'data/sources').glob('*/source.yaml'))}
-OPEN = re.compile(r'CC BY|CC0|Licence Ouverte|Open Government|Apache|ODbL|Re-use allowed|Free to use')
+OPEN = re.compile(r'CC BY|CC0|Licence Ouverte|Open Government|Apache|ODbL|Re-use allowed|Free to use|Unlicense')
 BY_SA = 'https://creativecommons.org/licenses/by-sa/4.0/'
 words = lambda text: re.findall(r'[a-zà-ÿ0-9]+', text.lower())
 

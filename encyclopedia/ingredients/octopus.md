@@ -63,8 +63,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica animal/octopus-mollusk](https://www.britannica.com/animal/octopus-mollusk) · [GBIF 459](https://www.gbif.org/species/459) · [NCBI taxonomy 6638](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=6638)
 
-## Recipes (1)
+## Recipes (2)
 
+- [Pulpo a la gallega](../../catalogue/public-domain/pulpo-gallega.md)
 - [Bouillabaisse](../../catalogue/recipes/b/bouillabaisse.md)
 
 ---

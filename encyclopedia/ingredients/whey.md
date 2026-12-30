@@ -52,5 +52,9 @@ Source: [Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sou
 
 [AGROVOC c_8376](http://aims.fao.org/aos/agrovoc/c_8376) · [Britannica topic/whey](https://www.britannica.com/topic/whey)
 
+## Recipes (1)
+
+- [Ricotta](../../catalogue/public-domain/ricotta.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

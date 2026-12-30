@@ -21,9 +21,14 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[chile flakes](../ingredients/chile-flakes.md)**: 3 of our 9 recipes with pecorino have it, 24.0 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 9 recipes with pecorino have it, 4.5 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 9 recipes with pecorino have it, 14.0 times as often as by chance
+- **[guanciale](../ingredients/guanciale.md)**: 3 of our 16 recipes with pecorino have it, 289.2 times as often as by chance
+- **[spaghetti](../ingredients/spaghetti.md)**: 4 of our 16 recipes with pecorino have it, 34.0 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 9 of our 16 recipes with pecorino have it, 3.7 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 3 of our 16 recipes with pecorino have it, 18.9 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 16 recipes with pecorino have it, 9.8 times as often as by chance
+- **[chile flakes](../ingredients/chile-flakes.md)**: 3 of our 16 recipes with pecorino have it, 13.0 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 3 of our 16 recipes with pecorino have it, 6.7 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 3 of our 16 recipes with pecorino have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[orecchiette](../ingredients/orecchiette.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[pancetta](../ingredients/pancetta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -34,7 +39,6 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[tomato purée](../ingredients/tomato-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[broccoli rabe](../ingredients/broccoli-rabe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[curly endive](../ingredients/curly-endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[parsley](../ingredients/parsley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
 ## Instead of it
 
@@ -44,8 +48,8 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 4 of 164 recipes
-- [american](../cuisines/american.md): in 3 of 473 recipes
+- [italian](../cuisines/italian.md): in 11 of 211 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -86,16 +90,16 @@ That table has no number for these, so they come from another one: Magnesium: Ch
 
 [FoodOn 00001295](http://purl.obolibrary.org/obo/FOODON_00001295)
 
-## Recipes (9)
+## Recipes (16)
 
+- [Cacio e Pepe](../../catalogue/public-domain/cacio-e-pepe.md)
+- [Carbonara](../../catalogue/public-domain/carbonara.md)
 - [Pasta alla Gricia (Pasta with Guanciale)](../../catalogue/recipes/p/pasta-alla-gricia-pasta-with-guanciale.md)
+- [Ravioli, a fuller recipe](../../catalogue/public-domain/ravioli.md)
+- [Spaghetti all'amatriciana](../../catalogue/public-domain/spaghetti-all-amatriciana.md)
+- [Pasta Arrabbiata](../../catalogue/public-domain/pasta-arrabbiata.md)
 - [Tomato Pizza](../../catalogue/recipes/t/tomato-pizza.md)
 - [Deep Dish Pizza](../../catalogue/recipes/d/deep-dish-pizza.md)
-- [Pasta with Pancetta and Cauliflower](../../catalogue/recipes/p/pasta-with-pancetta-and-cauliflower.md)
-- [Penne alla Casa (Penne in Creamy Tomato Sauce)](../../catalogue/recipes/p/penne-alla-casa-penne-in-creamy-tomato-sauce.md)
-- [Spaghetti alla Carbonara](../../catalogue/recipes/s/spaghetti-alla-carbonara.md)
-- [New York City–Style Pizza](../../catalogue/recipes/n/new-york-citystyle-pizza.md)
-- [Spaghetti and Meatballs](../../catalogue/recipes/s/spaghetti-and-meatballs.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

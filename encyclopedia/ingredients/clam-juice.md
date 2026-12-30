@@ -21,7 +21,7 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
+- **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 1 of our own recipes
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[fish](../ingredients/fish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -68,8 +68,9 @@ Mollusks, clam, mixed species, canned, liquid (as-sold; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171977. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
+- [Clam Chowder](../../catalogue/public-domain/clam-chowder.md)
 - [Seafood Gumbo](../../catalogue/recipes/s/seafood-gumbo.md)
 
 ---

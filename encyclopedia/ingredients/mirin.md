@@ -17,12 +17,12 @@ Essential condiment used in Japanese cuisine. [Wikipedia](https://en.wikipedia.o
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 8 of our 11 recipes with mirin have it, 23.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[sake](../ingredients/sake.md)**: 3 of our 11 recipes with mirin have it, 128.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 11 recipes with mirin have it, 42.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[ginger](../ingredients/ginger.md)**: 5 of our 11 recipes with mirin have it, 10.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 8 of our 11 recipes with mirin have it, 22.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[sake](../ingredients/sake.md)**: 3 of our 11 recipes with mirin have it, 126.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 11 recipes with mirin have it, 45.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[ginger](../ingredients/ginger.md)**: 5 of our 11 recipes with mirin have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[spring onion](../ingredients/spring-onion.md)**: 4 of our 11 recipes with mirin have it, 10.5 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 3 of our 11 recipes with mirin have it, 12.9 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 3 of our 11 recipes with mirin have it, 13.0 times as often as by chance
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 11 recipes with mirin have it, 11.4 times as often as by chance
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
 - **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
@@ -47,7 +47,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mirin), CC 
 
 ## Cuisines that use it most
 
-- [japanese](../cuisines/japanese.md): in 6 of 40 recipes
+- [japanese](../cuisines/japanese.md): in 6 of 46 recipes
 
 ## Nutrition per 100 g
 

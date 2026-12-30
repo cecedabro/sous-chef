@@ -80,13 +80,14 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (5)
+## Recipes (6)
 
 - [Chipotle Maple Glazed Pork Tenderloin](../../catalogue/recipes/c/chipotle-maple-glazed-pork-tenderloin.md)
 - [Steamed Pork With Mustard Greens](../../catalogue/recipes/s/steamed-pork-with-mustard-greens.md)
 - [Pork Tenderloin with Asparagus and Prosciutto](../../catalogue/recipes/p/pork-tenderloin-with-asparagus-and-prosciutto.md)
 - [Lemon Rosemary Pork Tenderloin](../../catalogue/recipes/l/lemon-rosemary-pork-tenderloin.md)
 - [Grilled Pork Tenderloin](../../catalogue/recipes/g/grilled-pork-tenderloin.md)
+- [Ragu Napoletano](../../catalogue/public-domain/ragu-napoletano.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

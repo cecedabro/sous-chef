@@ -17,8 +17,8 @@ piece: about 42 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 12 recipes with corn tortilla have it, 3.7 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 12 recipes with corn tortilla have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 12 recipes with corn tortilla have it, 3.9 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 3 of our 12 recipes with corn tortilla have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[enchilada sauce](../ingredients/enchilada-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[queso fresco](../ingredients/queso-fresco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
@@ -34,8 +34,8 @@ piece: about 42 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 7 of 68 recipes
-- [american](../cuisines/american.md): in 3 of 473 recipes
+- [mexican](../cuisines/mexican.md): in 7 of 83 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 

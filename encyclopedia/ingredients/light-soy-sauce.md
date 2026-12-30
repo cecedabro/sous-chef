@@ -22,23 +22,22 @@ decilitre: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[spring onion](../ingredients/spring-onion.md)**: 11 of our 17 recipes with light soy sauce have it, 18.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[sesame oil](../ingredients/sesame-oil.md)**: 5 of our 17 recipes with light soy sauce have it, 37.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[ginger](../ingredients/ginger.md)**: 7 of our 17 recipes with light soy sauce have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 17 recipes with light soy sauce have it, 75.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 17 recipes with light soy sauce have it, 50.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 17 recipes with light soy sauce have it, 25.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 17 recipes with light soy sauce have it, 19.6 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 17 recipes with light soy sauce have it, 9.8 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 5 of our 17 recipes with light soy sauce have it, 6.8 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 17 recipes with light soy sauce have it, 16.3 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 3 of our 17 recipes with light soy sauce have it, 13.9 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 17 recipes with light soy sauce have it, 2.6 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 11 of our 19 recipes with light soy sauce have it, 16.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[sesame oil](../ingredients/sesame-oil.md)**: 6 of our 19 recipes with light soy sauce have it, 35.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 4 of our 19 recipes with light soy sauce have it, 54.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[ginger](../ingredients/ginger.md)**: 8 of our 19 recipes with light soy sauce have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 19 recipes with light soy sauce have it, 56.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 19 recipes with light soy sauce have it, 22.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 19 recipes with light soy sauce have it, 17.7 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 5 of our 19 recipes with light soy sauce have it, 11.0 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 5 of our 19 recipes with light soy sauce have it, 6.3 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 19 recipes with light soy sauce have it, 14.1 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 3 of our 19 recipes with light soy sauce have it, 12.8 times as often as by chance
 - **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
-- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[doubanjiang](../ingredients/doubanjiang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[wheat starch](../ingredients/wheat-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[peanut oil](../ingredients/peanut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[peanut oil](../ingredients/peanut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[rock sugar](../ingredients/rock-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[yellow bean sauce](../ingredients/yellow-bean-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[fermented black bean](../ingredients/fermented-black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -56,8 +55,8 @@ decilitre: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 7 of 35 recipes
-- [japanese](../cuisines/japanese.md): in 3 of 40 recipes
+- [chinese](../cuisines/chinese.md): in 9 of 41 recipes
+- [japanese](../cuisines/japanese.md): in 3 of 46 recipes
 
 ## Nutrition per 100 g
 
@@ -89,8 +88,9 @@ Soy sauce, light and dark varieties (as-sold; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-721. A nutrient that is not listed is not known.
 
-## Recipes (17)
+## Recipes (19)
 
+- [Yibin Burning Noodles](../../catalogue/public-domain/yibin-burning-noodles.md)
 - [Sweet Pork Condiment](../../catalogue/recipes/s/sweet-pork-condiment.md)
 - [Char Siu (Chinese BBQ pork)](../../catalogue/recipes/c/char-siu-chinese-bbq-pork.md)
 - [Cantonese Roast Duck](../../catalogue/recipes/c/cantonese-roast-duck.md)
@@ -98,7 +98,6 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 - [Agedashi Tofu](../../catalogue/recipes/a/agedashi-tofu.md)
 - [Chinese Rice Porridge (Congee)](../../catalogue/recipes/c/chinese-rice-porridge-congee.md)
 - [Stir Fried Seafood with Noodles](../../catalogue/recipes/s/stir-fried-seafood-with-noodles.md)
-- [Curry Fried Rice](../../catalogue/recipes/c/curry-fried-rice.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

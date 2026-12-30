@@ -21,6 +21,7 @@ decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
+- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 10 recipes with emmental have it, 7.2 times as often as by chance
 - **[thousand island dressing](../ingredients/thousand-island-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[corned beef](../ingredients/corned-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[sauerkraut](../ingredients/sauerkraut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
@@ -43,7 +44,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Emmental_Ch
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 473 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -92,16 +93,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/Emmentaler](https://www.britannica.com/topic/Emmentaler)
 
-## Recipes (9)
+## Recipes (10)
 
 - [Cheese Spaetzle](../../catalogue/recipes/c/cheese-spaetzle.md)
 - [Monte Cristo Sandwich](../../catalogue/recipes/m/monte-cristo-sandwich.md)
 - [Muffuletta Sandwich](../../catalogue/recipes/m/muffuletta-sandwich.md)
+- [Fondue](../../catalogue/public-domain/fondue.md)
 - [Modern Reuben Sandwich](../../catalogue/recipes/m/modern-reuben-sandwich.md)
 - [Reuben Sandwich](../../catalogue/recipes/r/reuben-sandwich.md)
 - [Simple Tarragon Quiche](../../catalogue/recipes/s/simple-tarragon-quiche.md)
 - [Family Pizza](../../catalogue/recipes/f/family-pizza.md)
-- [Adult Macaroni and Cheese](../../catalogue/recipes/a/adult-macaroni-and-cheese.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

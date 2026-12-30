@@ -28,6 +28,10 @@ Italian bacon. [Wikipedia](https://en.wikipedia.org/wiki/Pancetta) · [Nederland
 - **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[curly endive](../ingredients/curly-endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
+## Cuisines that use it most
+
+- [italian](../cuisines/italian.md): in 3 of 211 recipes
+
 ## Nutrition per 100 g
 
 Pancetta (as-sold; same food).
@@ -68,8 +72,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (5)
+## Recipes (6)
 
+- [Fumé sauce](../../catalogue/public-domain/fume-sauce.md)
 - [Pancetta Fusilli with Herb Shallot Cream](../../catalogue/recipes/p/pancetta-fusilli-with-herb-shallot-cream.md)
 - [Pasta with Pancetta and Cauliflower](../../catalogue/recipes/p/pasta-with-pancetta-and-cauliflower.md)
 - [Spaghetti alla Carbonara](../../catalogue/recipes/s/spaghetti-alla-carbonara.md)

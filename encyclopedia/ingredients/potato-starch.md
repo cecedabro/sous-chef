@@ -32,7 +32,7 @@ decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Cuisines that use it most
 
-- [japanese](../cuisines/japanese.md): in 3 of 40 recipes
+- [japanese](../cuisines/japanese.md): in 3 of 46 recipes
 
 ## Nutrition per 100 g
 
@@ -76,16 +76,16 @@ That table has no number for these, so they come from another one: Sugars: Potat
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (9)
+## Recipes (10)
 
 - [Daifuku (Sweet Filled Mochi)](../../catalogue/recipes/d/daifuku-sweet-filled-mochi.md)
 - [Rhubarb Fool](../../catalogue/recipes/r/rhubarb-fool.md)
 - [Creamy Cornstarch Scrambled Eggs](../../catalogue/recipes/c/creamy-cornstarch-scrambled-eggs.md)
 - [Yubeshi (Japanese Walnut Mochi Confection)](../../catalogue/recipes/y/yubeshi-japanese-walnut-mochi-confection.md)
+- [Guobaorou (sweet-and-sour pork)](../../catalogue/public-domain/guobaorou.md)
 - [Agedashi Tofu](../../catalogue/recipes/a/agedashi-tofu.md)
 - [Lemon Meringue Pie (Vegan)](../../catalogue/recipes/l/lemon-meringue-pie-vegan.md)
 - [Mango Atchar](../../catalogue/recipes/m/mango-atchar.md)
-- [Kip in de hoed (prei en rijst)](../../catalogue/recipes/nl/kip-in-de-hoed-prei-en-rijst.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

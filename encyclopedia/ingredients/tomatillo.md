@@ -17,18 +17,24 @@ piece medium: about 34 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[serrano chili](../ingredients/serrano-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
+- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 4 recipes with tomatillo have it, 89.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[cilantro](../ingredients/cilantro.md)**: 3 of our 4 recipes with tomatillo have it, 13.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[serrano chili](../ingredients/serrano-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[poblano](../ingredients/poblano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[salsa verde](../ingredients/salsa-verde.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[queso fresco](../ingredients/queso-fresco.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[jalapeño](../ingredients/jalapeno.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
-- **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[hominy](../ingredients/hominy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[white onion](../ingredients/white-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[guajillo chile](../ingredients/guajillo-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[chipotle](../ingredients/chipotle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[pasilla chile](../ingredients/pasilla-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[masa harina](../ingredients/masa-harina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+
+## In threes
+
+- [cilantro](../ingredients/cilantro.md) + [jalapeño](../ingredients/jalapeno.md) + [tomatillo](../ingredients/tomatillo.md): 3 recipes
 
 ## Choosing and keeping
 
@@ -37,6 +43,10 @@ The condition of the husk is often a good indicator when selecting tomatillos. I
 Canned tomatillos are available at specialty markets and are often used when making sauces. Tomatillos are available year round in supermarkets and specialty markets. Domestically grown tomatillos are available from May through November.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Tomatillo), CC BY-SA 4.0.
+
+## Cuisines that use it most
+
+- [mexican](../cuisines/mexican.md): in 3 of 83 recipes
 
 ## Nutrition per 100 g
 
@@ -76,8 +86,9 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 [Britannica plant/tomatillo](https://www.britannica.com/plant/tomatillo) · [GBIF 8969026](https://www.gbif.org/species/8969026) · [NCBI taxonomy 304130](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=304130) · [World Flora Online wfo-0001024903](https://www.worldfloraonline.org/taxon/wfo-0001024903)
 
-## Recipes (3)
+## Recipes (4)
 
+- [Salsa Verde](../../catalogue/public-domain/salsa-verde.md)
 - [Chilaquiles](../../catalogue/recipes/c/chilaquiles.md)
 - [Roasted Chicken Nachos With Green Chili-Cheese Sauce](../../catalogue/recipes/r/roasted-chicken-nachos-with-green-chili-cheese-sauce.md)
 - [Black Bean Soup with Tomato-Tomatillo Salsa](../../catalogue/recipes/b/black-bean-soup-with-tomato-tomatillo-salsa.md)

@@ -25,20 +25,23 @@ decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[ground ginger](../ingredients/ground-ginger.md)**: 5 of our 25 recipes with pumpkin have it, 11.8 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 5 of our 25 recipes with pumpkin have it, 7.6 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 4 of our 25 recipes with pumpkin have it, 8.4 times as often as by chance
-- **[eggplant](../ingredients/eggplant.md)**: 3 of our 25 recipes with pumpkin have it, 12.1 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 3 of our 25 recipes with pumpkin have it, 7.1 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 25 recipes with pumpkin have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 25 recipes with pumpkin have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ground ginger](../ingredients/ground-ginger.md)**: 5 of our 26 recipes with pumpkin have it, 12.2 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 5 of our 26 recipes with pumpkin have it, 7.4 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 26 recipes with pumpkin have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[curry powder](../ingredients/curry-powder.md)**: 4 of our 26 recipes with pumpkin have it, 8.3 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 4 of our 26 recipes with pumpkin have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[eggplant](../ingredients/eggplant.md)**: 3 of our 26 recipes with pumpkin have it, 11.9 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 26 recipes with pumpkin have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[palm oil](../ingredients/palm-oil.md)**: 3 of our 26 recipes with pumpkin have it, 7.4 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 10 of our 26 recipes with pumpkin have it, 2.2 times as often as by chance
 - **[pumpkin pie spice](../ingredients/pumpkin-pie-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 - **[evaporated milk](../ingredients/evaporated-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
-- **[cloves](../ingredients/cloves.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## In threes
 
+- [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [pumpkin](../ingredients/pumpkin.md): 3 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [ginger](../ingredients/ginger.md) + [pumpkin](../ingredients/pumpkin.md): 3 recipes
 - [paprika](../ingredients/paprika.md) + [pumpkin](../ingredients/pumpkin.md) + [tomato](../ingredients/tomato.md): 3 recipes
 
 ## In season in the Netherlands
@@ -91,7 +94,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/pumpkin](https://www.britannica.com/plant/pumpkin) · [FoodOn 00003486](http://purl.obolibrary.org/obo/FOODON_00003486)
 
-## Recipes (25)
+## Recipes (26)
 
 - [Pompoenpuree](../../catalogue/recipes/nl/pompoenpuree.md)
 - [Mashed Pumpkin](../../catalogue/recipes/m/mashed-pumpkin.md)

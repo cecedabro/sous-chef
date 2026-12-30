@@ -18,9 +18,11 @@ Cut of beef and is part of the sub primal cut known as the chuck. [Wikipedia](ht
 
 ## Goes with
 
-- **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 8 recipes with beef chuck have it, 83.8 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 8 recipes with beef chuck have it, 23.6 times as often as by chance
-- **[stout](../ingredients/stout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 12 recipes with beef chuck have it, 60.9 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 12 recipes with beef chuck have it, 15.3 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 12 recipes with beef chuck have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 12 recipes with beef chuck have it, 3.2 times as often as by chance
+- **[stout](../ingredients/stout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[pork back fat](../ingredients/pork-back-fat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -29,13 +31,13 @@ Cut of beef and is part of the sub primal cut known as the chuck. [Wikipedia](ht
 - **[pepperoncini](../ingredients/pepperoncini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[onion soup mix](../ingredients/onion-soup-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[red wine](../ingredients/red-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[salt pork](../ingredients/salt-pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[salt pork](../ingredients/salt-pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[msg](../ingredients/msg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[stock cube](../ingredients/stock-cube.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 5 of 473 recipes
+- [american](../cuisines/american.md): in 5 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -77,16 +79,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (8)
+## Recipes (12)
 
+- [Traditional beef or lamb stew](../../catalogue/public-domain/beef-stew.md)
+- [Long-cooked Chuck Steak With Vegetables](../../catalogue/public-domain/long-cooked-chuck-steak.md)
 - [Hamburgers Encrusted with Black Pepper](../../catalogue/recipes/h/hamburgers-encrusted-with-black-pepper.md)
 - [Chipotle Sliders](../../catalogue/recipes/c/chipotle-sliders.md)
 - [Crispy Breaded Burgers](../../catalogue/recipes/c/crispy-breaded-burgers.md)
+- [Stoofvlees](../../catalogue/public-domain/stoofvlees.md)
 - [Firecracker Burgers](../../catalogue/recipes/f/firecracker-burgers.md)
 - [Traditional Beef Stroganoff](../../catalogue/recipes/t/traditional-beef-stroganoff.md)
-- [Texas Easy Chili](../../catalogue/recipes/t/texas-easy-chili.md)
-- [Meat and Sausage Ragu with Pasta](../../catalogue/recipes/m/meat-and-sausage-ragu-with-pasta.md)
-- [Soup Joumou (Haitian Beef and Squash Soup)](../../catalogue/recipes/s/soup-joumou-haitian-beef-and-squash-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

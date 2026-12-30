@@ -16,18 +16,18 @@ decilitre: about 52.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[caster sugar](../ingredients/caster-sugar.md)**: 20 of our 56 recipes with self rising flour have it, 20.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
-- **[egg](../ingredients/egg.md)**: 35 of our 56 recipes with self rising flour have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 13 of our 56 recipes with self rising flour have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 17 of our 56 recipes with self rising flour have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[speculaas spice](../ingredients/speculaas-spice.md)**: 3 of our 56 recipes with self rising flour have it, 75.9 times as often as by chance
-- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 56 recipes with self rising flour have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 9 of our 56 recipes with self rising flour have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[margarine](../ingredients/margarine.md)**: 10 of our 56 recipes with self rising flour have it, 5.0 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 12 of our 56 recipes with self rising flour have it, 4.0 times as often as by chance
-- **[cooking apple](../ingredients/cooking-apple.md)**: 3 of our 56 recipes with self rising flour have it, 25.3 times as often as by chance
-- **[baking soda](../ingredients/baking-soda.md)**: 6 of our 56 recipes with self rising flour have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[milk](../ingredients/milk.md)**: 16 of our 56 recipes with self rising flour have it, 2.5 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 21 of our 58 recipes with self rising flour have it, 21.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
+- **[egg](../ingredients/egg.md)**: 35 of our 58 recipes with self rising flour have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 18 of our 58 recipes with self rising flour have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 13 of our 58 recipes with self rising flour have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[speculaas spice](../ingredients/speculaas-spice.md)**: 3 of our 58 recipes with self rising flour have it, 79.8 times as often as by chance
+- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 58 recipes with self rising flour have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 9 of our 58 recipes with self rising flour have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[margarine](../ingredients/margarine.md)**: 10 of our 58 recipes with self rising flour have it, 5.2 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 12 of our 58 recipes with self rising flour have it, 3.9 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 18 of our 58 recipes with self rising flour have it, 2.6 times as often as by chance
+- **[cooking apple](../ingredients/cooking-apple.md)**: 3 of our 58 recipes with self rising flour have it, 26.6 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 6 of our 58 recipes with self rising flour have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
@@ -43,7 +43,7 @@ decilitre: about 52.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Cuisines that use it most
 
-- [british](../cuisines/british.md): in 8 of 82 recipes
+- [british](../cuisines/british.md): in 8 of 87 recipes
 
 ## Nutrition per 100 g
 
@@ -86,16 +86,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/self-rising-flour](https://www.britannica.com/topic/self-rising-flour)
 
-## Recipes (56)
+## Recipes (58)
 
 - [Fried Bread](../../catalogue/recipes/f/fried-bread.md)
 - [Indzjera](../../catalogue/recipes/nl/indzjera.md)
 - [Damper (Australian Campfire Bread)](../../catalogue/recipes/d/damper-australian-campfire-bread.md)
+- [Damper](../../catalogue/public-domain/damper.md)
 - [Brown Butter Biscuits](../../catalogue/recipes/b/brown-butter-biscuits.md)
 - [Cupcakes (Plain)](../../catalogue/recipes/c/cupcakes-plain.md)
 - [Drover's Damper](../../catalogue/recipes/d/drover-s-damper.md)
 - [Canjeero (Somali Pancake)](../../catalogue/recipes/c/canjeero-somali-pancake.md)
-- [Caramel Squares](../../catalogue/recipes/c/caramel-squares.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

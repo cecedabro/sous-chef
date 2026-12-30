@@ -22,22 +22,21 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 17 of our 27 recipes with rice vinegar have it, 20.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[sesame oil](../ingredients/sesame-oil.md)**: 6 of our 27 recipes with rice vinegar have it, 28.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[sesame seed](../ingredients/sesame-seed.md)**: 5 of our 27 recipes with rice vinegar have it, 19.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[ginger](../ingredients/ginger.md)**: 8 of our 27 recipes with rice vinegar have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[mirin](../ingredients/mirin.md)**: 3 of our 27 recipes with rice vinegar have it, 42.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 27 recipes with rice vinegar have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[thai chili](../ingredients/thai-chili.md)**: 3 of our 27 recipes with rice vinegar have it, 78.7 times as often as by chance
-- **[peanut oil](../ingredients/peanut-oil.md)**: 3 of our 27 recipes with rice vinegar have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cornstarch](../ingredients/cornstarch.md)**: 6 of our 27 recipes with rice vinegar have it, 9.3 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 6 of our 27 recipes with rice vinegar have it, 6.5 times as often as by chance
-- **[chile flakes](../ingredients/chile-flakes.md)**: 4 of our 27 recipes with rice vinegar have it, 10.7 times as often as by chance
-- **[peanut](../ingredients/peanut.md)**: 3 of our 27 recipes with rice vinegar have it, 12.4 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 17 of our 28 recipes with rice vinegar have it, 18.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[sesame oil](../ingredients/sesame-oil.md)**: 7 of our 28 recipes with rice vinegar have it, 28.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[ginger](../ingredients/ginger.md)**: 9 of our 28 recipes with rice vinegar have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[sesame seed](../ingredients/sesame-seed.md)**: 5 of our 28 recipes with rice vinegar have it, 19.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[mirin](../ingredients/mirin.md)**: 3 of our 28 recipes with rice vinegar have it, 45.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[peanut oil](../ingredients/peanut-oil.md)**: 4 of our 28 recipes with rice vinegar have it, 17.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 28 recipes with rice vinegar have it, 27.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 28 recipes with rice vinegar have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[thai chili](../ingredients/thai-chili.md)**: 3 of our 28 recipes with rice vinegar have it, 82.6 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 7 of our 28 recipes with rice vinegar have it, 10.4 times as often as by chance
+- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 3 of our 28 recipes with rice vinegar have it, 45.1 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 6 of our 28 recipes with rice vinegar have it, 6.3 times as often as by chance
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[soba](../ingredients/soba.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[chili sauce](../ingredients/chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[chili oil](../ingredients/chili-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[white miso](../ingredients/white-miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -46,20 +45,21 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[pickled ginger](../ingredients/pickled-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[wasabi](../ingredients/wasabi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[sambal](../ingredients/sambal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## In threes
 
 - [ginger](../ingredients/ginger.md) + [rice vinegar](../ingredients/rice-vinegar.md) + [soy sauce](../ingredients/soy-sauce.md): 6 recipes
 - [chile flakes](../ingredients/chile-flakes.md) + [rice vinegar](../ingredients/rice-vinegar.md) + [soy sauce](../ingredients/soy-sauce.md): 3 recipes
 - [cilantro](../ingredients/cilantro.md) + [rice vinegar](../ingredients/rice-vinegar.md) + [soy sauce](../ingredients/soy-sauce.md): 3 recipes
+- [dark soy sauce](../ingredients/dark-soy-sauce.md) + [ginger](../ingredients/ginger.md) + [rice vinegar](../ingredients/rice-vinegar.md): 3 recipes
 - [ketchup](../ingredients/ketchup.md) + [rice vinegar](../ingredients/rice-vinegar.md) + [soy sauce](../ingredients/soy-sauce.md): 3 recipes
 - [peanut](../ingredients/peanut.md) + [rice vinegar](../ingredients/rice-vinegar.md) + [spring onion](../ingredients/spring-onion.md): 3 recipes
-- [red bell pepper](../ingredients/red-bell-pepper.md) + [rice vinegar](../ingredients/rice-vinegar.md) + [soy sauce](../ingredients/soy-sauce.md): 3 recipes
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 3 of 35 recipes
-- [thai](../cuisines/thai.md): in 3 of 40 recipes
+- [chinese](../cuisines/chinese.md): in 4 of 41 recipes
+- [thai](../cuisines/thai.md): in 3 of 44 recipes
 
 ## Nutrition per 100 g
 
@@ -96,7 +96,7 @@ Vinegar (as-sold; the closest food in the table).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11018. A nutrient that is not listed is not known.
 
-## Recipes (27)
+## Recipes (28)
 
 - [Fireweed Vinegar](../../catalogue/recipes/f/fireweed-vinegar.md)
 - [Sweet and Sour Grilled Tuna](../../catalogue/recipes/s/sweet-and-sour-grilled-tuna.md)

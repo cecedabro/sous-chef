@@ -27,7 +27,7 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 3 of 164 recipes
+- [italian](../cuisines/italian.md): in 3 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -64,16 +64,16 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 That table has no number for these, so they come from another one: Selenium: Coffee cream 12% fat ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
-## Recipes (12)
+## Recipes (13)
 
 - [Agnolotti Pasta Soup (Agnolotti in Brodo)](../../catalogue/recipes/a/agnolotti-pasta-soup-agnolotti-in-brodo.md)
 - [Cappelletti Pasta Soup (Cappelletti in Brodo)](../../catalogue/recipes/c/cappelletti-pasta-soup-cappelletti-in-brodo.md)
+- [Beijinho](../../catalogue/public-domain/beijinho.md)
 - [Colcannon](../../catalogue/recipes/c/colcannon.md)
 - [Eierfondue](../../catalogue/recipes/nl/eierfondue.md)
 - [Vitello Tonnato (Veal with Tuna Sauce)](../../catalogue/recipes/v/vitello-tonnato-veal-with-tuna-sauce.md)
 - [Sunglow Motel-Cafe Pickle Pie](../../catalogue/recipes/s/sunglow-motel-cafe-pickle-pie.md)
 - [Chicken Tikka Masala](../../catalogue/recipes/c/chicken-tikka-masala.md)
-- [Fish Pie](../../catalogue/recipes/f/fish-pie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

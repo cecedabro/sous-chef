@@ -26,27 +26,27 @@ piece: about 285 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[eggplant](../ingredients/eggplant.md)**: 6 of our 32 recipes with zucchini have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[bell pepper](../ingredients/bell-pepper.md)**: 8 of our 32 recipes with zucchini have it, 12.1 times as often as by chance
-- **[cherry tomato](../ingredients/cherry-tomato.md)**: 3 of our 32 recipes with zucchini have it, 39.8 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 11 of our 32 recipes with zucchini have it, 3.9 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 8 of our 32 recipes with zucchini have it, 4.1 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 6 of our 32 recipes with zucchini have it, 5.4 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 32 recipes with zucchini have it, 8.8 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 6 of our 32 recipes with zucchini have it, 5.1 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 32 recipes with zucchini have it, 4.8 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 32 recipes with zucchini have it, 5.8 times as often as by chance
-- **[chickpea](../ingredients/chickpea.md)**: 3 of our 32 recipes with zucchini have it, 11.7 times as often as by chance
-- **[pasta](../ingredients/pasta.md)**: 3 of our 32 recipes with zucchini have it, 10.2 times as often as by chance
+- **[eggplant](../ingredients/eggplant.md)**: 6 of our 37 recipes with zucchini have it, 16.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[bell pepper](../ingredients/bell-pepper.md)**: 8 of our 37 recipes with zucchini have it, 9.6 times as often as by chance
+- **[cherry tomato](../ingredients/cherry-tomato.md)**: 4 of our 37 recipes with zucchini have it, 38.5 times as often as by chance
+- **[chickpea](../ingredients/chickpea.md)**: 4 of our 37 recipes with zucchini have it, 12.8 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 11 of our 37 recipes with zucchini have it, 3.4 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 37 recipes with zucchini have it, 6.3 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 6 of our 37 recipes with zucchini have it, 4.8 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 37 recipes with zucchini have it, 7.7 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 8 of our 37 recipes with zucchini have it, 3.4 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 6 of our 37 recipes with zucchini have it, 4.4 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 37 recipes with zucchini have it, 5.2 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 37 recipes with zucchini have it, 4.2 times as often as by chance
 - **[yellow squash](../ingredients/yellow-squash.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 
 ## In threes
 
+- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [zucchini](../ingredients/zucchini.md): 6 recipes
 - [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [zucchini](../ingredients/zucchini.md): 6 recipes
 - [coriander seed](../ingredients/coriander-seed.md) + [turmeric](../ingredients/turmeric.md) + [zucchini](../ingredients/zucchini.md): 6 recipes
 - [cumin](../ingredients/cumin.md) + [turmeric](../ingredients/turmeric.md) + [zucchini](../ingredients/zucchini.md): 6 recipes
 - [cilantro](../ingredients/cilantro.md) + [coriander seed](../ingredients/coriander-seed.md) + [zucchini](../ingredients/zucchini.md): 5 recipes
-- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [zucchini](../ingredients/zucchini.md): 5 recipes
 - [cilantro](../ingredients/cilantro.md) + [turmeric](../ingredients/turmeric.md) + [zucchini](../ingredients/zucchini.md): 5 recipes
 
 ## In season in the Netherlands
@@ -61,8 +61,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Zucchini), 
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 3 of 94 recipes
-- [italian](../cuisines/italian.md): in 3 of 164 recipes
+- [french](../cuisines/french.md): in 3 of 108 recipes
+- [italian](../cuisines/italian.md): in 4 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -111,7 +111,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/zucchini](https://www.britannica.com/plant/zucchini)
 
-## Recipes (32)
+## Recipes (37)
 
 - [Gebakken courgette](../../catalogue/recipes/nl/gebakken-courgette.md)
 - [Ratatouille II](../../catalogue/recipes/r/ratatouille-ii.md)

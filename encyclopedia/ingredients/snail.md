@@ -51,11 +51,12 @@ Snail, raw (raw; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 10008. A nutrient that is not listed is not known.
 
-## Recipes (4)
+## Recipes (5)
 
 - [Snails with Garlic Butter (Escargots à la Bourguignonne)](../../catalogue/recipes/s/snails-with-garlic-butter-escargots-a-la-bourguignonne.md)
 - [Atama Soup](../../catalogue/recipes/a/atama-soup.md)
 - [Abak Atama Soup](../../catalogue/recipes/a/abak-atama-soup.md)
+- [Valencian Paella](../../catalogue/public-domain/paella.md)
 - [Paella Valenciana](../../catalogue/recipes/p/paella-valenciana.md)
 
 ---

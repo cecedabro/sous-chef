@@ -33,7 +33,7 @@ Type of sausage. [Wikipedia](https://en.wikipedia.org/wiki/Andouille) · [Nederl
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[long grain rice](../ingredients/long-grain-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[bay leaf](../ingredients/bay-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[celery](../ingredients/celery.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[celery](../ingredients/celery.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -50,8 +50,9 @@ Smoked sausage, raw (raw; the closest food in the table).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 30102. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
+- [Shrimp and Chicken Jambalaya](../../catalogue/public-domain/shrimp-and-chicken-jambalaya.md)
 - [Seafood Gumbo](../../catalogue/recipes/s/seafood-gumbo.md)
 
 ---

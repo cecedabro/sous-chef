@@ -17,18 +17,18 @@
 
 ## Goes with
 
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 17 of our 29 recipes with mixed vegetables have it, 3.2 times as often as by chance
-- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 29 recipes with mixed vegetables have it, 13.7 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 29 recipes with mixed vegetables have it, 11.0 times as often as by chance
-- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 29 recipes with mixed vegetables have it, 9.8 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 29 recipes with mixed vegetables have it, 7.3 times as often as by chance
-- **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 17 of our 31 recipes with mixed vegetables have it, 3.2 times as often as by chance
+- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 31 recipes with mixed vegetables have it, 14.0 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 31 recipes with mixed vegetables have it, 10.7 times as often as by chance
+- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 31 recipes with mixed vegetables have it, 10.0 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 31 recipes with mixed vegetables have it, 6.9 times as often as by chance
+- **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[cracker](../ingredients/cracker.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[turkey](../ingredients/turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[turkey](../ingredients/turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[potato flakes](../ingredients/potato-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[chicken](../ingredients/chicken.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[chicken](../ingredients/chicken.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## In threes
 
@@ -36,7 +36,7 @@
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 3 of 186 recipes
+- [indian](../cuisines/indian.md): in 3 of 198 recipes
 
 ## Nutrition per 100 g
 
@@ -75,7 +75,7 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 That table has no number for these, so they come from another one: Selenium: Vegetables (average), raw ([Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml)).
 
-## Recipes (29)
+## Recipes (31)
 
 - [Masyaura (Nepali Fermented Vegetable Balls)](../../catalogue/recipes/m/masyaura-nepali-fermented-vegetable-balls.md)
 - [Tuna Casserole](../../catalogue/recipes/t/tuna-casserole.md)
@@ -84,7 +84,7 @@ That table has no number for these, so they come from another one: Selenium: Veg
 - [Chicken Pot Pie I](../../catalogue/recipes/c/chicken-pot-pie-i.md)
 - [Grilled Vegetable Sandwich](../../catalogue/recipes/g/grilled-vegetable-sandwich.md)
 - [Hamburger](../../catalogue/recipes/h/hamburger.md)
-- [Scrambled Eggs with Sausage](../../catalogue/recipes/s/scrambled-eggs-with-sausage.md)
+- [Smoked Turkey](../../catalogue/public-domain/smoked-turkey.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

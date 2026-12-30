@@ -21,7 +21,7 @@ decilitre: about 16.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: 3 of our 6 recipes with egg noodle have it, 212.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: 3 of our 7 recipes with egg noodle have it, 198.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -71,9 +71,10 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 That table has no number for these, so they come from another one: Fibre: Egg noodles dried ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Salt: Egg noodles dried ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
-## Recipes (6)
+## Recipes (7)
 
 - [Tuna Casserole](../../catalogue/recipes/t/tuna-casserole.md)
+- [Beef Stroganoff](../../catalogue/public-domain/stroganoff.md)
 - [Bami](../../catalogue/recipes/nl/bami.md)
 - [Quick and Easy Beef Stroganoff](../../catalogue/recipes/q/quick-and-easy-beef-stroganoff.md)
 - [Tuna Noodle Casserole](../../catalogue/recipes/t/tuna-noodle-casserole.md)

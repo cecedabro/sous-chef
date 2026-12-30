@@ -21,10 +21,10 @@ decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 
 ## Goes with
 
-- **[rosemary](../ingredients/rosemary.md)**: 4 of our 10 recipes with cognac have it, 15.6 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 10 recipes with cognac have it, 11.6 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 4 of our 10 recipes with cognac have it, 9.7 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 10 recipes with cognac have it, 4.0 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 12 recipes with cognac have it, 12.1 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 4 of our 12 recipes with cognac have it, 12.9 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 12 recipes with cognac have it, 3.8 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 4 of our 12 recipes with cognac have it, 8.0 times as often as by chance
 - **[chicken liver](../ingredients/chicken-liver.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[benedictine](../ingredients/benedictine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[bitters](../ingredients/bitters.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -87,7 +87,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/cognac](https://www.britannica.com/topic/cognac)
 
-## Recipes (10)
+## Recipes (12)
 
 - [Grilled Filet Mignon with a Cognac Reduction](../../catalogue/recipes/g/grilled-filet-mignon-with-a-cognac-reduction.md)
 - [Paté](../../catalogue/recipes/nl/pate.md)
@@ -96,7 +96,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Steak au Poivre (Pepper Steak)](../../catalogue/recipes/s/steak-au-poivre-pepper-steak.md)
 - [Peppercorn Strip Steaks with Cognac Cream Sauce](../../catalogue/recipes/p/peppercorn-strip-steaks-with-cognac-cream-sauce.md)
 - [Pan-Seared Filet Mignon](../../catalogue/recipes/p/pan-seared-filet-mignon.md)
-- [Steakhouse Dinner](../../catalogue/recipes/s/steakhouse-dinner.md)
+- [Apple Chicken](../../catalogue/public-domain/apple-chicken.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

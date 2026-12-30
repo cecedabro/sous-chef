@@ -73,8 +73,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica plant/Cinnamomum-cassia](https://www.britannica.com/plant/Cinnamomum-cassia) · [GBIF 7512166](https://www.gbif.org/species/7512166) · [World Flora Online wfo-0000604975](https://www.worldfloraonline.org/taxon/wfo-0000604975)
 
-## Recipes (1)
+## Recipes (2)
 
+- [Yibin Burning Noodles](../../catalogue/public-domain/yibin-burning-noodles.md)
 - [Indian Baked Yoghurt with Saffron and Cardamom](../../catalogue/recipes/i/indian-baked-yoghurt-with-saffron-and-cardamom.md)
 
 ---

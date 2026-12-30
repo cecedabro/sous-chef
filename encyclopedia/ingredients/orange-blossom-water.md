@@ -13,9 +13,9 @@ Clear, perfumed distillation of fresh bitter-orange blossoms. [Wikipedia](https:
 
 ## Goes with
 
-- **[rosewater](../ingredients/rosewater.md)**: 3 of our 11 recipes with orange blossom water have it, 77.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[pistachio](../ingredients/pistachio.md)**: 3 of our 11 recipes with orange blossom water have it, 61.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 11 recipes with orange blossom water have it, 6.7 times as often as by chance
+- **[rosewater](../ingredients/rosewater.md)**: 3 of our 11 recipes with orange blossom water have it, 84.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[pistachio](../ingredients/pistachio.md)**: 3 of our 11 recipes with orange blossom water have it, 66.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 11 recipes with orange blossom water have it, 6.8 times as often as by chance
 - **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 11 recipes with orange blossom water have it, 11.4 times as often as by chance
 - **[candied orange peel](../ingredients/candied-orange-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[semolina](../ingredients/semolina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes

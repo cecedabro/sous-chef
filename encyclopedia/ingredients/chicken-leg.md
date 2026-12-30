@@ -18,7 +18,7 @@ piece: about 170 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[paprika](../ingredients/paprika.md)**: 3 of our 5 recipes with chicken leg have it, 11.1 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 3 of our 5 recipes with chicken leg have it, 11.0 times as often as by chance
 
 ## Nutrition per 100 g
 

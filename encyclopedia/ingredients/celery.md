@@ -21,34 +21,33 @@ decilitre chopped: about 42.7 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 78 of our 148 recipes with celery have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 40 of our 148 recipes with celery have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[thyme](../ingredients/thyme.md)**: 28 of our 148 recipes with celery have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[parsley](../ingredients/parsley.md)**: 33 of our 148 recipes with celery have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[leek](../ingredients/leek.md)**: 18 of our 148 recipes with celery have it, 7.7 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 22 of our 148 recipes with celery have it, 4.4 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 17 of our 148 recipes with celery have it, 4.8 times as often as by chance
-- **[beef stock](../ingredients/beef-stock.md)**: 13 of our 148 recipes with celery have it, 6.4 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 19 of our 148 recipes with celery have it, 3.9 times as often as by chance
-- **[pea](../ingredients/pea.md)**: 11 of our 148 recipes with celery have it, 5.6 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 27 of our 148 recipes with celery have it, 2.6 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 13 of our 148 recipes with celery have it, 4.2 times as often as by chance
-- **[celeriac](../ingredients/celeriac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[carrot](../ingredients/carrot.md)**: 84 of our 160 recipes with celery have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 43 of our 160 recipes with celery have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[thyme](../ingredients/thyme.md)**: 33 of our 160 recipes with celery have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[parsley](../ingredients/parsley.md)**: 38 of our 160 recipes with celery have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[leek](../ingredients/leek.md)**: 19 of our 160 recipes with celery have it, 7.4 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 25 of our 160 recipes with celery have it, 4.5 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 19 of our 160 recipes with celery have it, 4.7 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 21 of our 160 recipes with celery have it, 3.9 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 13 of our 160 recipes with celery have it, 6.1 times as often as by chance
+- **[pea](../ingredients/pea.md)**: 13 of our 160 recipes with celery have it, 5.7 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 16 of our 160 recipes with celery have it, 4.5 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 29 of our 160 recipes with celery have it, 2.5 times as often as by chance
 - **[turkey stock](../ingredients/turkey-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[poultry seasoning](../ingredients/poultry-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[veal shank](../ingredients/veal-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[cornbread](../ingredients/cornbread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
-- [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md): 27 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [parsley](../ingredients/parsley.md): 25 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [potato](../ingredients/potato.md): 22 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [thyme](../ingredients/thyme.md): 19 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [celery](../ingredients/celery.md) + [thyme](../ingredients/thyme.md): 18 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [tomato](../ingredients/tomato.md): 17 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md): 28 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [parsley](../ingredients/parsley.md): 27 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [potato](../ingredients/potato.md): 23 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [thyme](../ingredients/thyme.md): 22 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [celery](../ingredients/celery.md) + [thyme](../ingredients/thyme.md): 19 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [tomato](../ingredients/tomato.md): 18 recipes
 
 ## In spice mixes and flavour bases
 
@@ -62,11 +61,11 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Celery), CC
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 4 of 35 recipes
-- [indonesian](../cuisines/indonesian.md): in 3 of 36 recipes
-- [italian](../cuisines/italian.md): in 13 of 164 recipes
-- [french](../cuisines/french.md): in 7 of 94 recipes
-- [american](../cuisines/american.md): in 32 of 473 recipes
+- [chinese](../cuisines/chinese.md): in 4 of 41 recipes
+- [indonesian](../cuisines/indonesian.md): in 3 of 37 recipes
+- [dutch](../cuisines/dutch.md): in 4 of 53 recipes
+- [italian](../cuisines/italian.md): in 15 of 211 recipes
+- [american](../cuisines/american.md): in 34 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -110,7 +109,7 @@ That table has no number for these, so they come from another one: Selenium: Cel
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (148)
+## Recipes (160)
 
 - [Simple Boiled Chickpeas](../../catalogue/recipes/s/simple-boiled-chickpeas.md)
 - [Ants on a Log](../../catalogue/recipes/a/ants-on-a-log.md)

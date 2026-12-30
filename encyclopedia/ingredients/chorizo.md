@@ -22,9 +22,9 @@ slice: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[tomato](../ingredients/tomato.md)**: 6 of our 9 recipes with chorizo have it, 7.6 times as often as by chance
-- **[pork](../ingredients/pork.md)**: 3 of our 9 recipes with chorizo have it, 32.9 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 4 of our 9 recipes with chorizo have it, 10.3 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 6 of our 10 recipes with chorizo have it, 6.9 times as often as by chance
+- **[pork](../ingredients/pork.md)**: 3 of our 10 recipes with chorizo have it, 32.3 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 4 of our 10 recipes with chorizo have it, 9.5 times as often as by chance
 - **[manchego](../ingredients/manchego.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[oaxaca cheese](../ingredients/oaxaca-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -44,7 +44,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Chorizo), C
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 473 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -80,16 +80,16 @@ Sausage, chorizo (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.363. A nutrient that is not listed is not known.
 
-## Recipes (9)
+## Recipes (10)
 
 - [Spaanse tortilla](../../catalogue/recipes/nl/spaanse-tortilla.md)
+- [Chorizo & Chickpea Soup](../../catalogue/public-domain/chorizo-and-chickpea-soup.md)
 - [Pizza with Peppers](../../catalogue/recipes/p/pizza-with-peppers.md)
 - [Jambalaya](../../catalogue/recipes/nl/jambalaya.md)
 - [Spanish Rice](../../catalogue/recipes/s/spanish-rice.md)
 - [Enchiladas Rojas](../../catalogue/recipes/e/enchiladas-rojas.md)
 - [Rice Tamale (Pastel de Arroz)](../../catalogue/recipes/r/rice-tamale-pastel-de-arroz.md)
 - [Gevulde paprika (mediterraans)](../../catalogue/recipes/nl/gevulde-paprika-mediterraans.md)
-- [Pizza Flandria](../../catalogue/recipes/nl/pizza-flandria.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

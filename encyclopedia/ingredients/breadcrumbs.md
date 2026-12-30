@@ -28,18 +28,18 @@ decilitre: about 45.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 57 of our 95 recipes with breadcrumbs have it, 3.1 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 19 of our 95 recipes with breadcrumbs have it, 7.6 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 25 of our 95 recipes with breadcrumbs have it, 3.2 times as often as by chance
-- **[ground pork](../ingredients/ground-pork.md)**: 4 of our 95 recipes with breadcrumbs have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[ricotta](../ingredients/ricotta.md)**: 6 of our 95 recipes with breadcrumbs have it, 9.3 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 10 of our 95 recipes with breadcrumbs have it, 4.7 times as often as by chance
-- **[mashed potato](../ingredients/mashed-potato.md)**: 3 of our 95 recipes with breadcrumbs have it, 22.4 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 10 of our 95 recipes with breadcrumbs have it, 4.0 times as often as by chance
-- **[puff pastry](../ingredients/puff-pastry.md)**: 5 of our 95 recipes with breadcrumbs have it, 8.6 times as often as by chance
-- **[suet](../ingredients/suet.md)**: 3 of our 95 recipes with breadcrumbs have it, 16.8 times as often as by chance
-- **[gravy](../ingredients/gravy.md)**: 3 of our 95 recipes with breadcrumbs have it, 14.9 times as often as by chance
-- **[ham](../ingredients/ham.md)**: 4 of our 95 recipes with breadcrumbs have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[egg](../ingredients/egg.md)**: 60 of our 102 recipes with breadcrumbs have it, 3.0 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 20 of our 102 recipes with breadcrumbs have it, 6.8 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 26 of our 102 recipes with breadcrumbs have it, 3.1 times as often as by chance
+- **[ground pork](../ingredients/ground-pork.md)**: 4 of our 102 recipes with breadcrumbs have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ground beef](../ingredients/ground-beef.md)**: 12 of our 102 recipes with breadcrumbs have it, 4.5 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 11 of our 102 recipes with breadcrumbs have it, 4.5 times as often as by chance
+- **[ricotta](../ingredients/ricotta.md)**: 6 of our 102 recipes with breadcrumbs have it, 8.5 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 9 of our 102 recipes with breadcrumbs have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[mashed potato](../ingredients/mashed-potato.md)**: 3 of our 102 recipes with breadcrumbs have it, 22.7 times as often as by chance
+- **[puff pastry](../ingredients/puff-pastry.md)**: 5 of our 102 recipes with breadcrumbs have it, 8.1 times as often as by chance
+- **[gravy](../ingredients/gravy.md)**: 3 of our 102 recipes with breadcrumbs have it, 15.1 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 3 of our 102 recipes with breadcrumbs have it, 15.1 times as often as by chance
 - **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[caciocavallo](../ingredients/caciocavallo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -61,9 +61,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bread_Crumb
 
 ## Cuisines that use it most
 
-- [austrian](../cuisines/austrian.md): in 4 of 35 recipes
-- [british](../cuisines/british.md): in 8 of 82 recipes
-- [italian](../cuisines/italian.md): in 8 of 164 recipes
+- [austrian](../cuisines/austrian.md): in 5 of 39 recipes
+- [british](../cuisines/british.md): in 8 of 87 recipes
+- [italian](../cuisines/italian.md): in 10 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -100,7 +100,7 @@ Breadcrumbs (as-sold; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7500. A nutrient that is not listed is not known.
 
-## Recipes (95)
+## Recipes (102)
 
 - [Soup with Supplì](../../catalogue/recipes/s/soup-with-suppli.md)
 - [Christmas Ham](../../catalogue/recipes/c/christmas-ham.md)

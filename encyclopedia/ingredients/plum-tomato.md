@@ -12,12 +12,14 @@ piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[basil](../ingredients/basil.md)**: 7 of our 21 recipes with plum tomato have it, 12.6 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 13 of our 21 recipes with plum tomato have it, 4.1 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 21 recipes with plum tomato have it, 11.1 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 7 of our 21 recipes with plum tomato have it, 5.9 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 5 of our 21 recipes with plum tomato have it, 9.0 times as often as by chance
-- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 21 recipes with plum tomato have it, 10.6 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 16 of our 25 recipes with plum tomato have it, 4.2 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 7 of our 25 recipes with plum tomato have it, 10.0 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 8 of our 25 recipes with plum tomato have it, 5.8 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 6 of our 25 recipes with plum tomato have it, 8.4 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 25 recipes with plum tomato have it, 9.3 times as often as by chance
+- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 25 recipes with plum tomato have it, 9.0 times as often as by chance
+- **[spinach](../ingredients/spinach.md)**: 3 of our 25 recipes with plum tomato have it, 8.0 times as often as by chance
+- **[red onion](../ingredients/red-onion.md)**: 3 of our 25 recipes with plum tomato have it, 7.5 times as often as by chance
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -28,7 +30,7 @@ piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 7 of 164 recipes
+- [italian](../cuisines/italian.md): in 8 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -60,16 +62,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 That table has no number for these, so they come from another one: Saturated fat: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Salt: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Iron: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Calcium: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Magnesium: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Zinc: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Potassium: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Selenium: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Vitamin A: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Vitamin D: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Vitamin B12: Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food; Folate (vitamin B11): Tomato, unspecified, raw ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)), the closest food.
 
-## Recipes (21)
+## Recipes (25)
 
 - [Puerto Rican Sofrito](../../catalogue/recipes/p/puerto-rican-sofrito.md)
 - [Shakshuka II](../../catalogue/recipes/s/shakshuka-ii.md)
+- [Spicy Sausage Pasta](../../catalogue/public-domain/spicy-sausage-pasta.md)
 - [Spaghetti with Clams](../../catalogue/recipes/s/spaghetti-with-clams.md)
 - [Fresh Mozzarella Bruschetta](../../catalogue/recipes/f/fresh-mozzarella-bruschetta.md)
 - [Marinara Sauce](../../catalogue/recipes/m/marinara-sauce.md)
 - [Chicken Tikka Masala](../../catalogue/recipes/c/chicken-tikka-masala.md)
-- [Spaghetti alla Puttanesca](../../catalogue/recipes/s/spaghetti-alla-puttanesca.md)
-- [Tomato Basil Soup with Garlic Toasts](../../catalogue/recipes/t/tomato-basil-soup-with-garlic-toasts.md)
+- [Sopa de Lentejas](../../catalogue/public-domain/lentejas.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

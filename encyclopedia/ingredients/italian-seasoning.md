@@ -8,11 +8,12 @@ Type of seasoning. [Wikipedia](https://en.wikipedia.org/wiki/Italian_seasoning) 
 
 ## Goes with
 
-- **[parmesan](../ingredients/parmesan.md)**: 8 of our 20 recipes with italian seasoning have it, 15.2 times as often as by chance
-- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 20 recipes with italian seasoning have it, 11.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 20 recipes with italian seasoning have it, 8.4 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 20 recipes with italian seasoning have it, 7.5 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 6 of our 20 recipes with italian seasoning have it, 3.4 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 9 of our 21 recipes with italian seasoning have it, 14.9 times as often as by chance
+- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 21 recipes with italian seasoning have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[garlic powder](../ingredients/garlic-powder.md)**: 5 of our 21 recipes with italian seasoning have it, 8.6 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 21 recipes with italian seasoning have it, 7.5 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 4 of our 21 recipes with italian seasoning have it, 6.8 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 6 of our 21 recipes with italian seasoning have it, 3.3 times as often as by chance
 - **[marinara sauce](../ingredients/marinara-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[pepperoni](../ingredients/pepperoni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[italian sausage](../ingredients/italian-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -25,8 +26,8 @@ Type of seasoning. [Wikipedia](https://en.wikipedia.org/wiki/Italian_seasoning) 
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 8 of 164 recipes
-- [american](../cuisines/american.md): in 6 of 473 recipes
+- [italian](../cuisines/italian.md): in 8 of 211 recipes
+- [american](../cuisines/american.md): in 6 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -59,7 +60,7 @@ Herbes de Provence, dried (dried; the closest food in the table).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 11060. A nutrient that is not listed is not known.
 
-## Recipes (20)
+## Recipes (21)
 
 - [Crispy Roast Potatoes](../../catalogue/recipes/c/crispy-roast-potatoes.md)
 - [Italian Marinated Chicken](../../catalogue/recipes/i/italian-marinated-chicken.md)

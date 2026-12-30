@@ -17,14 +17,14 @@ piece: about 830 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
+- **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 2 of our own recipes
 - **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[celeriac](../ingredients/celeriac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[leek](../ingredients/leek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
-- **[carrot](../ingredients/carrot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[carrot](../ingredients/carrot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[savoy cabbage](../ingredients/savoy-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
-- **[potato](../ingredients/potato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
+- **[potato](../ingredients/potato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -64,10 +64,11 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica plant/rutabaga](https://www.britannica.com/plant/rutabaga) · [GBIF 3042637](https://www.gbif.org/species/3042637) · [NCBI taxonomy 3709](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3709)
 
-## Recipes (3)
+## Recipes (4)
 
 - [Pumpkin Substitute](../../catalogue/recipes/p/pumpkin-substitute.md)
 - [Stoofschotel met koolraap](../../catalogue/recipes/nl/stoofschotel-met-koolraap.md)
+- [Scouse](../../catalogue/public-domain/scouse.md)
 - [Ale, Mustard and Winter Vegetable Pie](../../catalogue/recipes/a/ale-mustard-and-winter-vegetable-pie.md)
 
 ---

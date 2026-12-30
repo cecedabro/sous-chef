@@ -16,6 +16,14 @@ Italian cured meat prepared from pork jowl. [Wikipedia](https://en.wikipedia.org
 - heat it to 75 °C in the middle ([Voedingscentrum](https://www.voedingscentrum.nl/nl/gezonde-recepten/kookhulp/braden-hoe-braad-ik-.aspx))
 - pregnant, very young, old or ill: not raw or rosé ([Voedingscentrum](https://www.voedingscentrum.nl/nl/veilig-eten-voedselinfectie-voorkomen/verhitten.aspx))
 
+## Goes with
+
+- **[pecorino](../ingredients/pecorino.md)**: 3 of our 3 recipes with guanciale have it, 289.2 times as often as by chance
+
+## Cuisines that use it most
+
+- [italian](../cuisines/italian.md): in 3 of 211 recipes
+
 ## Nutrition per 100 g
 
 Pancetta (as-sold; the closest food in the table).
@@ -50,9 +58,10 @@ Pancetta (as-sold; the closest food in the table).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 28858. A nutrient that is not listed is not known.
 
-## Recipes (2)
+## Recipes (3)
 
 - [Pasta alla Gricia (Pasta with Guanciale)](../../catalogue/recipes/p/pasta-alla-gricia-pasta-with-guanciale.md)
+- [Spaghetti all'amatriciana](../../catalogue/public-domain/spaghetti-all-amatriciana.md)
 - [Spaghetti alla Carbonara](../../catalogue/recipes/s/spaghetti-alla-carbonara.md)
 
 ---

@@ -14,8 +14,8 @@
 
 ## Goes with
 
-- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 5 recipes with pizza dough have it, 44.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 5 recipes with pizza dough have it, 25.2 times as often as by chance
+- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 6 recipes with pizza dough have it, 37.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 6 recipes with pizza dough have it, 19.6 times as often as by chance
 - **[pizza sauce](../ingredients/pizza-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[pepperoni](../ingredients/pepperoni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[fontina](../ingredients/fontina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -51,8 +51,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (5)
+## Recipes (6)
 
+- [Flammkuchen](../../catalogue/public-domain/flammkuchen.md)
 - [Calzone](../../catalogue/recipes/c/calzone.md)
 - [Chicken Alfredo Pizza](../../catalogue/recipes/c/chicken-alfredo-pizza.md)
 - [Four Cheese Pizza](../../catalogue/recipes/f/four-cheese-pizza.md)

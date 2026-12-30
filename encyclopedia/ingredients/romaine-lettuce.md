@@ -17,21 +17,21 @@ decilitre: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cucumber](../ingredients/cucumber.md)**: 3 of our 6 recipes with romaine lettuce have it, 31.7 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 3 of our 6 recipes with romaine lettuce have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 6 recipes with romaine lettuce have it, 4.5 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 7 recipes with romaine lettuce have it, 12.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[tomato](../ingredients/tomato.md)**: 4 of our 7 recipes with romaine lettuce have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[cucumber](../ingredients/cucumber.md)**: 3 of our 7 recipes with romaine lettuce have it, 27.9 times as often as by chance
 - **[thousand island dressing](../ingredients/thousand-island-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[croutons](../ingredients/croutons.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[anchovy](../ingredients/anchovy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[anchovy paste](../ingredients/anchovy-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
-- **[spring onion](../ingredients/spring-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[rice paper](../ingredients/rice-paper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[chicken breast](../ingredients/chicken-breast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[yogurt](../ingredients/yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[whole wheat bread](../ingredients/whole-wheat-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[avocado](../ingredients/avocado.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[hummus](../ingredients/hummus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -80,10 +80,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/romaine-lettuce](https://www.britannica.com/topic/romaine-lettuce) · [GBIF 6304858](https://www.gbif.org/species/6304858) · [NCBI taxonomy 1759395](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1759395) · [Plants For A Future Lactuca sativa longifolia](https://pfaf.org/user/Plant.aspx?LatinName=Lactuca%20sativa%20longifolia)
 
-## Recipes (6)
+## Recipes (7)
 
 - [Caesar Salad](../../catalogue/recipes/c/caesar-salad.md)
 - [Lamb Sausages and Grilled Potatoes](../../catalogue/recipes/l/lamb-sausages-and-grilled-potatoes.md)
+- [Dianne's Southwestern Cornbread Salad](../../catalogue/public-domain/diannes-southwest-salad.md)
 - [Classic Salad](../../catalogue/recipes/c/classic-salad.md)
 - [Tabbouleh III](../../catalogue/recipes/t/tabbouleh-iii.md)
 - [Cucumber Sprout Sandwich](../../catalogue/recipes/c/cucumber-sprout-sandwich.md)

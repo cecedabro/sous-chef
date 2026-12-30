@@ -17,10 +17,10 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[milk](../ingredients/milk.md)**: 3 of our 4 recipes with rye flour have it, 6.7 times as often as by chance
+- **[sourdough starter](../ingredients/sourdough-starter.md)**: 3 of our 7 recipes with rye flour have it, 283.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[flour](../ingredients/flour.md)**: 5 of our 7 recipes with rye flour have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
-- **[sourdough starter](../ingredients/sourdough-starter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
-- **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
+- **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[dry yeast](../ingredients/dry-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
@@ -30,6 +30,7 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[barley flour](../ingredients/barley-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[anise](../ingredients/anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[fennel seed](../ingredients/fennel-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[cornmeal](../ingredients/cornmeal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## Nutrition per 100 g
 
@@ -74,9 +75,12 @@ That table has no number for these, so they come from another one: Selenium: Flo
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (4)
+## Recipes (7)
 
 - [Rye Bread](../../catalogue/recipes/r/rye-bread.md)
+- [Potato sourdough bread](../../catalogue/public-domain/sourdough-potato-bread.md)
+- [Sourdough Table Loaf](../../catalogue/public-domain/sourdough-loaf.md)
+- [Sourdough bread with seeds and grains](../../catalogue/public-domain/sourdough-bread-with-seeds-and-grains.md)
 - [Karelian Pasties (Karjalanpiirakat)](../../catalogue/recipes/k/karelian-pasties-karjalanpiirakat.md)
 - [Spekdik](../../catalogue/recipes/nl/spekdik.md)
 - [Fleischkrapfen (Austrian Meat Pasties)](../../catalogue/recipes/f/fleischkrapfen-austrian-meat-pasties.md)

@@ -19,7 +19,7 @@ Type of staple food made from some type of unleavened dough. [Wikipedia](https:/
 ## Goes with
 
 - **[beef steak](../ingredients/beef-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[tuna](../ingredients/tuna.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -58,10 +58,11 @@ Noodles, cooked (cooked; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.522. A nutrient that is not listed is not known.
 
-## Recipes (3)
+## Recipes (4)
 
 - [Yerushalmi Kugel (Sweet Noodle Casserole)](../../catalogue/recipes/y/yerushalmi-kugel-sweet-noodle-casserole.md)
 - [Nigerian Noodles](../../catalogue/recipes/n/nigerian-noodles.md)
+- [Teriyaki Beef Wok](../../catalogue/public-domain/teriyaki-beef.md)
 - [Thai Shrimp](../../catalogue/recipes/t/thai-shrimp.md)
 
 ---

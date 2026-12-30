@@ -17,17 +17,17 @@ decilitre: about 121.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 12 recipes with salsa have it, 66.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[avocado](../ingredients/avocado.md)**: 3 of our 12 recipes with salsa have it, 46.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[monterey jack](../ingredients/monterey-jack.md)**: 3 of our 12 recipes with salsa have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[black bean](../ingredients/black-bean.md)**: 3 of our 12 recipes with salsa have it, 42.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[cheddar](../ingredients/cheddar.md)**: 3 of our 12 recipes with salsa have it, 18.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 12 recipes with salsa have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[spinach](../ingredients/spinach.md)**: 4 of our 12 recipes with salsa have it, 22.5 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 6 of our 12 recipes with salsa have it, 8.8 times as often as by chance
-- **[black olive](../ingredients/black-olive.md)**: 3 of our 12 recipes with salsa have it, 37.9 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 4 of our 12 recipes with salsa have it, 14.3 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 12 recipes with salsa have it, 14.0 times as often as by chance
+- **[black bean](../ingredients/black-bean.md)**: 4 of our 13 recipes with salsa have it, 50.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 13 recipes with salsa have it, 62.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[avocado](../ingredients/avocado.md)**: 3 of our 13 recipes with salsa have it, 46.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[monterey jack](../ingredients/monterey-jack.md)**: 3 of our 13 recipes with salsa have it, 44.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cheddar](../ingredients/cheddar.md)**: 3 of our 13 recipes with salsa have it, 16.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 13 recipes with salsa have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[spinach](../ingredients/spinach.md)**: 4 of our 13 recipes with salsa have it, 20.6 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 6 of our 13 recipes with salsa have it, 8.3 times as often as by chance
+- **[black olive](../ingredients/black-olive.md)**: 3 of our 13 recipes with salsa have it, 36.8 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 4 of our 13 recipes with salsa have it, 13.4 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 13 recipes with salsa have it, 12.1 times as often as by chance
 - **[guacamole](../ingredients/guacamole.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
@@ -47,8 +47,8 @@ decilitre: about 121.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 6 of 68 recipes
-- [american](../cuisines/american.md): in 6 of 473 recipes
+- [mexican](../cuisines/mexican.md): in 7 of 83 recipes
+- [american](../cuisines/american.md): in 7 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -84,16 +84,16 @@ Tomato salsa (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.202. A nutrient that is not listed is not known.
 
-## Recipes (12)
+## Recipes (13)
 
 - [Quick Guacamole I](../../catalogue/recipes/q/quick-guacamole-i.md)
+- [Mexican Meat Loaf](../../catalogue/public-domain/mexican-meat-loaf.md)
 - [Spicy Chicken Casserole](../../catalogue/recipes/s/spicy-chicken-casserole.md)
 - [Machacado con Huevo (Eggs with Shredded Beef)](../../catalogue/recipes/m/machacado-con-huevo-eggs-with-shredded-beef.md)
 - [Spicy Chickpea Soup](../../catalogue/recipes/s/spicy-chickpea-soup.md)
 - [Burrito Mix](../../catalogue/recipes/b/burrito-mix.md)
 - [Quesadilla](../../catalogue/recipes/q/quesadilla.md)
 - [Spicy Mexican Omelet](../../catalogue/recipes/s/spicy-mexican-omelet.md)
-- [Microwave Quesadilla](../../catalogue/recipes/m/microwave-quesadilla.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

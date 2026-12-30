@@ -17,35 +17,34 @@ decilitre: about 62.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[tomato](../ingredients/tomato.md)**: 36 of our 88 recipes with bell pepper have it, 4.6 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 25 of our 88 recipes with bell pepper have it, 3.4 times as often as by chance
-- **[zucchini](../ingredients/zucchini.md)**: 8 of our 88 recipes with bell pepper have it, 12.1 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 12 of our 88 recipes with bell pepper have it, 6.4 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 18 of our 88 recipes with bell pepper have it, 3.8 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 19 of our 88 recipes with bell pepper have it, 3.5 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 34 of our 88 recipes with bell pepper have it, 2.1 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 9 of our 88 recipes with bell pepper have it, 6.5 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 13 of our 88 recipes with bell pepper have it, 4.2 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 13 of our 88 recipes with bell pepper have it, 4.0 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 13 of our 88 recipes with bell pepper have it, 3.4 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 16 of our 88 recipes with bell pepper have it, 2.8 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 42 of our 104 recipes with bell pepper have it, 4.6 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 28 of our 104 recipes with bell pepper have it, 3.3 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 21 of our 104 recipes with bell pepper have it, 3.7 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 16 of our 104 recipes with bell pepper have it, 4.5 times as often as by chance
+- **[zucchini](../ingredients/zucchini.md)**: 8 of our 104 recipes with bell pepper have it, 9.6 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 12 of our 104 recipes with bell pepper have it, 5.5 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 21 of our 104 recipes with bell pepper have it, 3.2 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 37 of our 104 recipes with bell pepper have it, 2.1 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 12 of our 104 recipes with bell pepper have it, 4.5 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 15 of our 104 recipes with bell pepper have it, 3.4 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 9 of our 104 recipes with bell pepper have it, 5.4 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 18 of our 104 recipes with bell pepper have it, 2.7 times as often as by chance
 - **[provolone](../ingredients/provolone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[garlic paste](../ingredients/garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[garlic paste](../ingredients/garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[crayfish](../ingredients/crayfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[chile flakes](../ingredients/chile-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
-- **[pea](../ingredients/pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[pizza dough](../ingredients/pizza-dough.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[chili sauce](../ingredients/chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[chili sauce](../ingredients/chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## In threes
 
-- [bell pepper](../ingredients/bell-pepper.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 15 recipes
+- [bell pepper](../ingredients/bell-pepper.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 18 recipes
+- [bell pepper](../ingredients/bell-pepper.md) + [paprika](../ingredients/paprika.md) + [tomato](../ingredients/tomato.md): 12 recipes
 - [bell pepper](../ingredients/bell-pepper.md) + [cilantro](../ingredients/cilantro.md) + [parsley](../ingredients/parsley.md): 11 recipes
 - [bell pepper](../ingredients/bell-pepper.md) + [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md): 11 recipes
-- [bell pepper](../ingredients/bell-pepper.md) + [paprika](../ingredients/paprika.md) + [tomato](../ingredients/tomato.md): 11 recipes
+- [bell pepper](../ingredients/bell-pepper.md) + [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md): 10 recipes
 - [bell pepper](../ingredients/bell-pepper.md) + [cilantro](../ingredients/cilantro.md) + [tomato](../ingredients/tomato.md): 10 recipes
-- [bell pepper](../ingredients/bell-pepper.md) + [cumin](../ingredients/cumin.md) + [parsley](../ingredients/parsley.md): 10 recipes
 
 ## In spice mixes and flavour bases
 
@@ -67,8 +66,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bell_Pepper
 
 ## Cuisines that use it most
 
+- [greek](../cuisines/greek.md): in 3 of 34 recipes
+- [chinese](../cuisines/chinese.md): in 3 of 41 recipes
 - [nigerian](../cuisines/nigerian.md): in 7 of 153 recipes
-- [french](../cuisines/french.md): in 3 of 94 recipes
 
 ## Nutrition per 100 g
 
@@ -117,16 +117,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_14727](http://aims.fao.org/aos/agrovoc/c_14727) · [Britannica plant/bell-pepper](https://www.britannica.com/plant/bell-pepper)
 
-## Recipes (88)
+## Recipes (104)
 
 - [Meat and Rice-Stuffed Bell Peppers](../../catalogue/recipes/m/meat-and-rice-stuffed-bell-peppers.md)
+- [Chimichanga](../../catalogue/public-domain/chimichanga.md)
+- [Frittata](../../catalogue/public-domain/frittata.md)
 - [Ager Soup](../../catalogue/recipes/a/ager-soup.md)
 - [Asun (Goat in Pepper Sauce)](../../catalogue/recipes/a/asun-goat-in-pepper-sauce.md)
 - [Cajun Red Beans and Rice](../../catalogue/recipes/c/cajun-red-beans-and-rice.md)
 - [Cream Cheese-Stuffed Bell Peppers](../../catalogue/recipes/c/cream-cheese-stuffed-bell-peppers.md)
 - [Nigerian Fried Noodles](../../catalogue/recipes/n/nigerian-fried-noodles.md)
-- [Kabeljauw met paprika](../../catalogue/recipes/nl/kabeljauw-met-paprika.md)
-- [Paprikasoep](../../catalogue/recipes/nl/paprikasoep.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

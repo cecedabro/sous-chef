@@ -15,6 +15,13 @@ piece: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Goes with
+
+- **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[radish](../ingredients/radish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[tiger prawn](../ingredients/tiger-prawn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[carrot](../ingredients/carrot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+
 ## Nutrition per 100 g
 
 Peas, sugar-snap, Norwegian, raw (raw; same food).
@@ -52,6 +59,11 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 ## The same in other databases
 
 [Britannica plant/sugar-pea](https://www.britannica.com/plant/sugar-pea)
+
+## Recipes (2)
+
+- [Tofu Stir Fry](../../catalogue/public-domain/tofu-stir-fry.md)
+- [Smoked Salmon Pasta Primavera](../../catalogue/public-domain/smoked-salmon-pasta-primavera.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

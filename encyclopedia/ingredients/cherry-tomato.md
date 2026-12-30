@@ -17,10 +17,12 @@ piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[zucchini](../ingredients/zucchini.md)**: 3 of our 10 recipes with cherry tomato have it, 39.8 times as often as by chance
+- **[zucchini](../ingredients/zucchini.md)**: 4 of our 13 recipes with cherry tomato have it, 38.5 times as often as by chance
+- **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 13 recipes with cherry tomato have it, 10.0 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 3 of our 13 recipes with cherry tomato have it, 6.7 times as often as by chance
 - **[bocconcini](../ingredients/bocconcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[kalamata olive](../ingredients/kalamata-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[feta](../ingredients/feta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[feta](../ingredients/feta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## Nutrition per 100 g
@@ -70,16 +72,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 2930165](https://www.gbif.org/species/2930165) · [NCBI taxonomy 195583](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=195583)
 
-## Recipes (10)
+## Recipes (13)
 
 - [Lamb Sausages and Grilled Potatoes](../../catalogue/recipes/l/lamb-sausages-and-grilled-potatoes.md)
+- [Chipolata Sausage in Balsamic Vinegar](../../catalogue/public-domain/chipolata-in-balsamic-vinegar.md)
 - [Zucchini Salad](../../catalogue/recipes/z/zucchini-salad.md)
 - [Cheese Stuffed Tomatoes](../../catalogue/recipes/c/cheese-stuffed-tomatoes.md)
 - [Chicken with Orange, Spinach and Cherry Tomatoes](../../catalogue/recipes/c/chicken-with-orange-spinach-and-cherry-tomatoes.md)
+- [Baba's Feta Pasta](../../catalogue/public-domain/babas-feta-pasta.md)
 - [Maïssalade](../../catalogue/recipes/nl/maissalade.md)
 - [Tom Yum Gai](../../catalogue/recipes/t/tom-yum-gai.md)
-- [Firire (Senegalese Fried Fish with Sauce)](../../catalogue/recipes/f/firire-senegalese-fried-fish-with-sauce.md)
-- [Roasted Chicken Nachos With Green Chili-Cheese Sauce](../../catalogue/recipes/r/roasted-chicken-nachos-with-green-chili-cheese-sauce.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

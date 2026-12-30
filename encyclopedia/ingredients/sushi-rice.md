@@ -13,8 +13,8 @@ decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[nori](../ingredients/nori.md)**: 4 of our 5 recipes with sushi rice have it, 485.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.70)
-- **[wasabi](../ingredients/wasabi.md)**: 3 of our 5 recipes with sushi rice have it, 509.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[nori](../ingredients/nori.md)**: 4 of our 6 recipes with sushi rice have it, 342.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.70)
+- **[wasabi](../ingredients/wasabi.md)**: 3 of our 6 recipes with sushi rice have it, 462.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
 - **[pickled ginger](../ingredients/pickled-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[tobiko](../ingredients/tobiko.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
@@ -30,7 +30,7 @@ decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Cuisines that use it most
 
-- [japanese](../cuisines/japanese.md): in 4 of 40 recipes
+- [japanese](../cuisines/japanese.md): in 5 of 46 recipes
 
 ## Nutrition per 100 g
 
@@ -66,12 +66,13 @@ Rice, sushi rice, cooked (cooked; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.521. A nutrient that is not listed is not known.
 
-## Recipes (5)
+## Recipes (6)
 
 - [Nigiri Sushi](../../catalogue/recipes/n/nigiri-sushi.md)
 - [Gunkanmaki (Topped Oval Sushi)](../../catalogue/recipes/g/gunkanmaki-topped-oval-sushi.md)
 - [Makizushi (Maki Roll)](../../catalogue/recipes/m/makizushi-maki-roll.md)
 - [Inarizushi (Stuffed Sushi)](../../catalogue/recipes/i/inarizushi-stuffed-sushi.md)
+- [Miso Ginger Pork](../../catalogue/public-domain/miso-ginger-pork.md)
 - [Stewed Vegan Maki](../../catalogue/recipes/s/stewed-vegan-maki.md)
 
 ---

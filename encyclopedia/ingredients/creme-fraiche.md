@@ -29,10 +29,9 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 27 recipes with crème fraîche have it, 12.8 times as often as by chance
-- **[white wine](../ingredients/white-wine.md)**: 4 of our 27 recipes with crème fraîche have it, 8.0 times as often as by chance
-- **[chicken breast](../ingredients/chicken-breast.md)**: 4 of our 27 recipes with crème fraîche have it, 6.7 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 3 of our 27 recipes with crème fraîche have it, 7.0 times as often as by chance
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 30 recipes with crème fraîche have it, 12.2 times as often as by chance
+- **[white wine](../ingredients/white-wine.md)**: 4 of our 30 recipes with crème fraîche have it, 7.1 times as often as by chance
+- **[chicken breast](../ingredients/chicken-breast.md)**: 4 of our 30 recipes with crème fraîche have it, 5.8 times as often as by chance
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[smoked salmon](../ingredients/smoked-salmon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -51,6 +50,10 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cr%C3%A8me_
 
 - **[heavy cream](../ingredients/heavy-cream.md)**: "If you can't get your hands on crème fraîche, you can make it yourself by mixing cultured buttermilk into heavy cream (about 5–20% buttermilk by volume) and letting it sit at room temperature (~70°F/22°C) for 12–36 hours until soured and thickened to your preference." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cr%C3%A8me_Fraiche))
 - **[sour cream](../ingredients/sour-cream.md)**: "Sour cream also makes a reasonable substitute, though you should note that the fat and moisture contents can differ between sour cream and crème fraîche." ([Wikibooks](https://en.wikibooks.org/wiki/Cookbook:Cr%C3%A8me_Fraiche))
+
+## Cuisines that use it most
+
+- [french](../cuisines/french.md): in 3 of 108 recipes
 
 ## Nutrition per 100 g
 
@@ -90,7 +93,7 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/creme-fraiche-food](https://www.britannica.com/topic/creme-fraiche-food)
 
-## Recipes (27)
+## Recipes (30)
 
 - [Dillesaus](../../catalogue/recipes/nl/dillesaus.md)
 - [Crème Fraîche Chocolate Sauce](../../catalogue/recipes/c/creme-fraiche-chocolate-sauce.md)

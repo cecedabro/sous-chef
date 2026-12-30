@@ -21,12 +21,12 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[mint](../ingredients/mint.md)**: 3 of our 9 recipes with bulgur have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[parsley](../ingredients/parsley.md)**: 6 of our 9 recipes with bulgur have it, 8.1 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 9 recipes with bulgur have it, 12.8 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 9 recipes with bulgur have it, 4.5 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 9 recipes with bulgur have it, 5.9 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 4 of our 9 recipes with bulgur have it, 5.0 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 3 of our 10 recipes with bulgur have it, 17.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[parsley](../ingredients/parsley.md)**: 6 of our 10 recipes with bulgur have it, 7.3 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 10 recipes with bulgur have it, 11.6 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 10 recipes with bulgur have it, 3.9 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 10 recipes with bulgur have it, 5.4 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 4 of our 10 recipes with bulgur have it, 4.6 times as often as by chance
 - **[gochujang](../ingredients/gochujang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[red lentil](../ingredients/red-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[ground lamb](../ingredients/ground-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -79,16 +79,16 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (9)
+## Recipes (10)
 
 - [Tabbouleh VI](../../catalogue/recipes/t/tabbouleh-vi.md)
 - [Bulgur Bread](../../catalogue/recipes/b/bulgur-bread.md)
 - [Tabbouleh II](../../catalogue/recipes/t/tabbouleh-ii.md)
 - [Kibbeh](../../catalogue/recipes/k/kibbeh.md)
 - [Tabbouleh IV](../../catalogue/recipes/t/tabbouleh-iv.md)
+- [Za'atar Chicken Bulghur Bowls](../../catalogue/public-domain/zaatar-chicken-bulgur-bowls.md)
 - [Rice and Lentils (Mejadra)](../../catalogue/recipes/r/rice-and-lentils-mejadra.md)
 - [Tabbouleh I](../../catalogue/recipes/t/tabbouleh-i.md)
-- [Tabbouleh III](../../catalogue/recipes/t/tabbouleh-iii.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

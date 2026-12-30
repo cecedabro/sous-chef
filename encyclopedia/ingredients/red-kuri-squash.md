@@ -57,9 +57,10 @@ That table has no number for these, so they come from another one: Vitamin A: Pu
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (1)
+## Recipes (2)
 
 - [Pompoensoep met appel](../../catalogue/recipes/nl/pompoensoep-met-appel.md)
+- [Pumpkin Flatbread](../../catalogue/public-domain/pumpkin-flatbread.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

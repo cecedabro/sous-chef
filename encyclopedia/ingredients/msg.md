@@ -47,9 +47,10 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 [AGROVOC c_12645](http://aims.fao.org/aos/agrovoc/c_12645) · [Britannica topic/monosodium-glutamate](https://www.britannica.com/topic/monosodium-glutamate) · [E number E621](https://en.wikipedia.org/wiki/E_number)
 
-## Recipes (4)
+## Recipes (5)
 
 - [Fried Corn](../../catalogue/recipes/f/fried-corn.md)
+- [Yibin Burning Noodles](../../catalogue/public-domain/yibin-burning-noodles.md)
 - [Bicol Express](../../catalogue/recipes/b/bicol-express.md)
 - [Sinigang (Philippine Sour Soup)](../../catalogue/recipes/s/sinigang-philippine-sour-soup.md)
 - [Khao Pad Gai (Thai Chicken Fried Rice)](../../catalogue/recipes/k/khao-pad-gai-thai-chicken-fried-rice.md)

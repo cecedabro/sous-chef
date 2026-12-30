@@ -18,6 +18,10 @@ British and Irish blood sausage. [Wikipedia](https://en.wikipedia.org/wiki/Black
 - allergen: may contain gluten
 - allergen: may contain milk
 
+## Goes with
+
+- **[sausage](../ingredients/sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
+
 ## Nutrition per 100 g
 
 Black pudding, raw (raw; same food).
@@ -59,6 +63,10 @@ That table has no number for these, so they come from another one: Fibre: Black 
 - 2.1 kg CO2 equivalents per kilo, up to the plate: [Agribalyse 3.1, synthesis](../../data/sources/agribalyse/source.yaml), "Black pudding (blood sausage), sautéed/pan-fried"
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
+
+## Recipes (1)
+
+- [Valencian Baked Rice (Arroz al Horno)](../../catalogue/public-domain/baked-rice.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

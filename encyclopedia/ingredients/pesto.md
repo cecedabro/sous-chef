@@ -26,7 +26,8 @@ Sauce made from basil, pine nuts, Parmigiano Reggiano, olive oil, and garlic. [W
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 6 recipes with pesto have it, 4.5 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 3 of our 7 recipes with pesto have it, 14.9 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 7 recipes with pesto have it, 4.6 times as often as by chance
 - **[mozzarella](../ingredients/mozzarella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[sun dried tomato](../ingredients/sun-dried-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[bocconcini](../ingredients/bocconcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -72,7 +73,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (6)
+## Recipes (7)
 
 - [Pesto pasta](../../catalogue/recipes/nl/pesto-pasta.md)
 - [Pasta with Corn and Tuna](../../catalogue/recipes/p/pasta-with-corn-and-tuna.md)
@@ -80,6 +81,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Pasta met simpele groentensaus](../../catalogue/recipes/nl/pasta-met-simpele-groentensaus.md)
 - [Spinach Mushroom Pesto Spaghetti](../../catalogue/recipes/s/spinach-mushroom-pesto-spaghetti.md)
 - [Spinach Pesto Linguine](../../catalogue/recipes/s/spinach-pesto-linguine.md)
+- [Pesto Chicken Quinoa Bowls](../../catalogue/public-domain/pesto-chicken-quinoa-bowls.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

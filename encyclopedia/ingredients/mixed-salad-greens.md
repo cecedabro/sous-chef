@@ -52,10 +52,11 @@ Salad, green (as-sold; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 15-648. A nutrient that is not listed is not known.
 
-## Recipes (4)
+## Recipes (5)
 
 - [Balsamic Dressing](../../catalogue/recipes/b/balsamic-dressing.md)
 - [Double Hamburgers](../../catalogue/recipes/d/double-hamburgers.md)
+- [Instant Tom Yam Kung noodle soup](../../catalogue/public-domain/instant-tom-yam-kung-noodle-soup.md)
 - [Austrian Meatloaf (Faschierter Braten)](../../catalogue/recipes/a/austrian-meatloaf-faschierter-braten.md)
 - [Döner Kebab](../../catalogue/recipes/d/doner-kebab.md)
 

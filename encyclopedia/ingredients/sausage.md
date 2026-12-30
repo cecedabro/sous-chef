@@ -33,11 +33,12 @@ Food usually made from ground meat with a skin around it. [Wikipedia](https://en
 
 ## Goes with
 
-- **[bacon](../ingredients/bacon.md)**: 4 of our 13 recipes with sausage have it, 12.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[bacon](../ingredients/bacon.md)**: 6 of our 18 recipes with sausage have it, 12.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[ketchup](../ingredients/ketchup.md)**: 3 of our 18 recipes with sausage have it, 11.7 times as often as by chance
 - **[black pudding](../ingredients/black-pudding.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[pepperoni](../ingredients/pepperoni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
-- **[stock cube](../ingredients/stock-cube.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[stock cube](../ingredients/stock-cube.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## Nutrition per 100 g
 
@@ -83,16 +84,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_6824](http://aims.fao.org/aos/agrovoc/c_6824) · [Britannica topic/sausage](https://www.britannica.com/topic/sausage)
 
-## Recipes (13)
+## Recipes (18)
 
 - [Killer Queso Dip](../../catalogue/recipes/k/killer-queso-dip.md)
 - [Nigerian Cheesy Sausage Masa](../../catalogue/recipes/n/nigerian-cheesy-sausage-masa.md)
 - [Toad in the Hole](../../catalogue/recipes/t/toad-in-the-hole.md)
 - [Quick Tomato Noodle Soup](../../catalogue/recipes/q/quick-tomato-noodle-soup.md)
 - [Scrambled Eggs with Sausage](../../catalogue/recipes/s/scrambled-eggs-with-sausage.md)
+- [Breakfast Wrap](../../catalogue/public-domain/breakfast-wrap.md)
+- [Aussie Snags (sausage sizzle)](../../catalogue/public-domain/aussie-snags.md)
 - [Pasta with Sausage](../../catalogue/recipes/p/pasta-with-sausage.md)
-- [Bigos (Polish Cabbage Meat Stew)](../../catalogue/recipes/b/bigos-polish-cabbage-meat-stew.md)
-- [Coddle](../../catalogue/recipes/c/coddle.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -18,18 +18,18 @@ decilitre cooked: about 59.2 g ([USDA FoodData Central, SR Legacy 2018](../../da
 
 ## Goes with
 
-- **[palm oil](../ingredients/palm-oil.md)**: 16 of our 40 recipes with mixed meat have it, 23.6 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 13 of our 40 recipes with mixed meat have it, 34.5 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 14 of our 40 recipes with mixed meat have it, 14.7 times as often as by chance
-- **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 40 recipes with mixed meat have it, 59.0 times as often as by chance
-- **[dried fish](../ingredients/dried-fish.md)**: 4 of our 40 recipes with mixed meat have it, 47.2 times as often as by chance
-- **[dried shrimp](../ingredients/dried-shrimp.md)**: 3 of our 40 recipes with mixed meat have it, 79.7 times as often as by chance
-- **[locust bean](../ingredients/locust-bean.md)**: 4 of our 40 recipes with mixed meat have it, 38.6 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 5 of our 40 recipes with mixed meat have it, 22.1 times as often as by chance
-- **[bitterleaf](../ingredients/bitterleaf.md)**: 3 of our 40 recipes with mixed meat have it, 63.7 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 7 of our 40 recipes with mixed meat have it, 7.5 times as often as by chance
-- **[potash](../ingredients/potash.md)**: 3 of our 40 recipes with mixed meat have it, 31.9 times as often as by chance
-- **[spinach](../ingredients/spinach.md)**: 5 of our 40 recipes with mixed meat have it, 8.4 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 16 of our 42 recipes with mixed meat have it, 24.5 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 13 of our 42 recipes with mixed meat have it, 35.8 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 14 of our 42 recipes with mixed meat have it, 14.8 times as often as by chance
+- **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 42 recipes with mixed meat have it, 61.2 times as often as by chance
+- **[dried fish](../ingredients/dried-fish.md)**: 4 of our 42 recipes with mixed meat have it, 49.0 times as often as by chance
+- **[dried shrimp](../ingredients/dried-shrimp.md)**: 3 of our 42 recipes with mixed meat have it, 82.6 times as often as by chance
+- **[locust bean](../ingredients/locust-bean.md)**: 4 of our 42 recipes with mixed meat have it, 40.1 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 5 of our 42 recipes with mixed meat have it, 23.0 times as often as by chance
+- **[bitterleaf](../ingredients/bitterleaf.md)**: 3 of our 42 recipes with mixed meat have it, 66.1 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 7 of our 42 recipes with mixed meat have it, 7.3 times as often as by chance
+- **[potash](../ingredients/potash.md)**: 3 of our 42 recipes with mixed meat have it, 33.1 times as often as by chance
+- **[spinach](../ingredients/spinach.md)**: 5 of our 42 recipes with mixed meat have it, 8.0 times as often as by chance
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In spice mixes and flavour bases
@@ -80,16 +80,16 @@ Dried meat (Hobel-, Bündner-, Walliser-, Tessiner- dried meat) (dried; same foo
 
 Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 709. A nutrient that is not listed is not known.
 
-## Recipes (40)
+## Recipes (42)
 
 - [Po' Boy](../../catalogue/recipes/p/po-boy.md)
+- [Frittata](../../catalogue/public-domain/frittata.md)
 - [Miyan Karkashi (Nigerian Sesame Leaf Soup)](../../catalogue/recipes/m/miyan-karkashi-nigerian-sesame-leaf-soup.md)
 - [Miyan Lalo (Hausa Jute Leaf Soup)](../../catalogue/recipes/m/miyan-lalo-hausa-jute-leaf-soup.md)
 - [Ora Soup II](../../catalogue/recipes/o/ora-soup-ii.md)
+- [Pilaf](../../catalogue/public-domain/pilaf.md)
 - [Ukazi Soup](../../catalogue/recipes/u/ukazi-soup.md)
 - [Atama Soup](../../catalogue/recipes/a/atama-soup.md)
-- [Liberian Potato Greens](../../catalogue/recipes/l/liberian-potato-greens.md)
-- [Ofe Owerri](../../catalogue/recipes/o/ofe-owerri.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

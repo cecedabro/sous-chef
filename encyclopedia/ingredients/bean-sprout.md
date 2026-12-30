@@ -25,25 +25,25 @@ Sprout of the mung bean. [Wikipedia](https://en.wikipedia.org/wiki/Mung_bean_spr
 
 ## Goes with
 
-- **[spring onion](../ingredients/spring-onion.md)**: 15 of our 29 recipes with bean sprout have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[fish sauce](../ingredients/fish-sauce.md)**: 6 of our 29 recipes with bean sprout have it, 26.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[bok choy](../ingredients/bok-choy.md)**: 3 of our 29 recipes with bean sprout have it, 73.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[sesame oil](../ingredients/sesame-oil.md)**: 4 of our 29 recipes with bean sprout have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[cucumber](../ingredients/cucumber.md)**: 5 of our 29 recipes with bean sprout have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 29 recipes with bean sprout have it, 25.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[rice](../ingredients/rice.md)**: 7 of our 29 recipes with bean sprout have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 29 recipes with bean sprout have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[lime](../ingredients/lime.md)**: 4 of our 29 recipes with bean sprout have it, 11.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[gochujang](../ingredients/gochujang.md)**: 3 of our 29 recipes with bean sprout have it, 87.9 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 16 of our 29 recipes with bean sprout have it, 3.0 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 6 of our 29 recipes with bean sprout have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[spring onion](../ingredients/spring-onion.md)**: 16 of our 32 recipes with bean sprout have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 6 of our 32 recipes with bean sprout have it, 24.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 8 of our 32 recipes with bean sprout have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[bok choy](../ingredients/bok-choy.md)**: 3 of our 32 recipes with bean sprout have it, 62.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[sesame oil](../ingredients/sesame-oil.md)**: 5 of our 32 recipes with bean sprout have it, 17.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[ginger](../ingredients/ginger.md)**: 9 of our 32 recipes with bean sprout have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[rice](../ingredients/rice.md)**: 8 of our 32 recipes with bean sprout have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[cucumber](../ingredients/cucumber.md)**: 5 of our 32 recipes with bean sprout have it, 10.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 32 recipes with bean sprout have it, 22.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[broccoli](../ingredients/broccoli.md)**: 5 of our 32 recipes with bean sprout have it, 23.3 times as often as by chance
+- **[gochujang](../ingredients/gochujang.md)**: 3 of our 32 recipes with bean sprout have it, 86.8 times as often as by chance
+- **[lime](../ingredients/lime.md)**: 4 of our 32 recipes with bean sprout have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 2 of our own recipes
 - **[rice vermicelli](../ingredients/rice-vermicelli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[peanut](../ingredients/peanut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[rice paper](../ingredients/rice-paper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
-- **[water chestnut](../ingredients/water-chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
-- **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[water chestnut](../ingredients/water-chestnut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
+- **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[oxtail](../ingredients/oxtail.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[tamarind paste](../ingredients/tamarind-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -52,12 +52,12 @@ Sprout of the mung bean. [Wikipedia](https://en.wikipedia.org/wiki/Mung_bean_spr
 
 ## In threes
 
+- [bean sprout](../ingredients/bean-sprout.md) + [carrot](../ingredients/carrot.md) + [ginger](../ingredients/ginger.md): 5 recipes
 - [bean sprout](../ingredients/bean-sprout.md) + [fish sauce](../ingredients/fish-sauce.md) + [spring onion](../ingredients/spring-onion.md): 5 recipes
+- [bean sprout](../ingredients/bean-sprout.md) + [ginger](../ingredients/ginger.md) + [spring onion](../ingredients/spring-onion.md): 5 recipes
+- [bean sprout](../ingredients/bean-sprout.md) + [broccoli](../ingredients/broccoli.md) + [soy sauce](../ingredients/soy-sauce.md): 4 recipes
 - [bean sprout](../ingredients/bean-sprout.md) + [cabbage](../ingredients/cabbage.md) + [spring onion](../ingredients/spring-onion.md): 4 recipes
 - [bean sprout](../ingredients/bean-sprout.md) + [carrot](../ingredients/carrot.md) + [mushroom](../ingredients/mushroom.md): 4 recipes
-- [bean sprout](../ingredients/bean-sprout.md) + [cilantro](../ingredients/cilantro.md) + [fish sauce](../ingredients/fish-sauce.md): 4 recipes
-- [bean sprout](../ingredients/bean-sprout.md) + [cilantro](../ingredients/cilantro.md) + [lime](../ingredients/lime.md): 4 recipes
-- [bean sprout](../ingredients/bean-sprout.md) + [fish sauce](../ingredients/fish-sauce.md) + [lime](../ingredients/lime.md): 4 recipes
 
 ## Choosing and keeping
 
@@ -69,8 +69,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bean_Sprout
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 4 of 35 recipes
-- [indonesian](../cuisines/indonesian.md): in 3 of 36 recipes
+- [indonesian](../cuisines/indonesian.md): in 4 of 37 recipes
+- [chinese](../cuisines/chinese.md): in 4 of 41 recipes
 
 ## Nutrition per 100 g
 
@@ -113,7 +113,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (29)
+## Recipes (32)
 
 - [Lo Mein](../../catalogue/recipes/l/lo-mein.md)
 - [Rujak Cingur (Indonesian Cow Snout Salad)](../../catalogue/recipes/r/rujak-cingur-indonesian-cow-snout-salad.md)
@@ -121,8 +121,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Pindasoep (eenvoudige)](../../catalogue/recipes/nl/pindasoep-eenvoudige.md)
 - [Crab Fried Rice](../../catalogue/recipes/c/crab-fried-rice.md)
 - [Simple Ayurvedic Sprout Salad](../../catalogue/recipes/s/simple-ayurvedic-sprout-salad.md)
+- [Beef and Broccoli](../../catalogue/public-domain/beef-and-broccoli.md)
 - [Salted Fish Fried Rice](../../catalogue/recipes/s/salted-fish-fried-rice.md)
-- [Betty's Salad](../../catalogue/recipes/b/betty-s-salad.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

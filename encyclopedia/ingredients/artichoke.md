@@ -13,7 +13,8 @@ Vegetable, a variety of a species of thistle cultivated as food. [Wikipedia](htt
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 4 recipes with artichoke have it, 5.0 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 5 recipes with artichoke have it, 5.2 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 3 of our 5 recipes with artichoke have it, 6.9 times as often as by chance
 - **[marinara sauce](../ingredients/marinara-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[lemon](../ingredients/lemon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[crayfish](../ingredients/crayfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -76,10 +77,11 @@ That table has no number for these, so they come from another one: Selenium: Art
 
 [AGROVOC c_11171](http://aims.fao.org/aos/agrovoc/c_11171) · [Britannica plant/artichoke](https://www.britannica.com/plant/artichoke)
 
-## Recipes (4)
+## Recipes (5)
 
 - [Microwaved Artichoke](../../catalogue/recipes/m/microwaved-artichoke.md)
 - [Steamed Artichoke](../../catalogue/recipes/s/steamed-artichoke.md)
+- [Valencian Paella](../../catalogue/public-domain/paella.md)
 - [Salade niçoise](../../catalogue/recipes/nl/salade-nicoise.md)
 - [Niçoise Salad](../../catalogue/recipes/n/nicoise-salad.md)
 

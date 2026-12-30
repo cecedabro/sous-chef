@@ -26,20 +26,20 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 25 of our 56 recipes with pea have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[corn](../ingredients/corn.md)**: 9 of our 56 recipes with pea have it, 12.6 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 11 of our 56 recipes with pea have it, 5.6 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 15 of our 56 recipes with pea have it, 3.9 times as often as by chance
-- **[chile powder](../ingredients/chile-powder.md)**: 5 of our 56 recipes with pea have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[chicken](../ingredients/chicken.md)**: 9 of our 56 recipes with pea have it, 4.8 times as often as by chance
-- **[tuna](../ingredients/tuna.md)**: 3 of our 56 recipes with pea have it, 22.8 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 8 of our 56 recipes with pea have it, 4.2 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 5 of our 56 recipes with pea have it, 6.1 times as often as by chance
-- **[pasta](../ingredients/pasta.md)**: 4 of our 56 recipes with pea have it, 7.8 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 3 of our 56 recipes with pea have it, 9.1 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 4 of our 56 recipes with pea have it, 5.6 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 29 of our 66 recipes with pea have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[corn](../ingredients/corn.md)**: 10 of our 66 recipes with pea have it, 11.1 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 13 of our 66 recipes with pea have it, 5.7 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 17 of our 66 recipes with pea have it, 3.6 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 11 of our 66 recipes with pea have it, 4.9 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 5 of our 66 recipes with pea have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[tuna](../ingredients/tuna.md)**: 3 of our 66 recipes with pea have it, 19.1 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 8 of our 66 recipes with pea have it, 3.5 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 5 of our 66 recipes with pea have it, 5.3 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 4 of our 66 recipes with pea have it, 6.1 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 6 of our 66 recipes with pea have it, 3.9 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 6 of our 66 recipes with pea have it, 3.8 times as often as by chance
 - **[broad bean](../ingredients/broad-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
-- **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
+- **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[risotto rice](../ingredients/risotto-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -48,16 +48,16 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[beef bone](../ingredients/beef-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[cashew](../ingredients/cashew.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
-- **[bell pepper](../ingredients/bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
 
-- [carrot](../ingredients/carrot.md) + [pea](../ingredients/pea.md) + [potato](../ingredients/potato.md): 11 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [pea](../ingredients/pea.md): 9 recipes
-- [carrot](../ingredients/carrot.md) + [corn](../ingredients/corn.md) + [pea](../ingredients/pea.md): 5 recipes
+- [carrot](../ingredients/carrot.md) + [pea](../ingredients/pea.md) + [potato](../ingredients/potato.md): 13 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [pea](../ingredients/pea.md): 11 recipes
+- [carrot](../ingredients/carrot.md) + [corn](../ingredients/corn.md) + [pea](../ingredients/pea.md): 6 recipes
+- [celery](../ingredients/celery.md) + [pea](../ingredients/pea.md) + [potato](../ingredients/potato.md): 6 recipes
 - [carrot](../ingredients/carrot.md) + [pea](../ingredients/pea.md) + [tomato](../ingredients/tomato.md): 5 recipes
-- [celery](../ingredients/celery.md) + [pea](../ingredients/pea.md) + [potato](../ingredients/potato.md): 5 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [pea](../ingredients/pea.md): 4 recipes
 
 ## In season in the Netherlands
@@ -66,9 +66,9 @@ summer. Source: [Fruit and vegetables calendar of the European Commission](../..
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 6 of 186 recipes
-- [italian](../cuisines/italian.md): in 4 of 164 recipes
-- [american](../cuisines/american.md): in 11 of 473 recipes
+- [indian](../cuisines/indian.md): in 6 of 198 recipes
+- [american](../cuisines/american.md): in 12 of 492 recipes
+- [italian](../cuisines/italian.md): in 5 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -118,16 +118,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/pea](https://www.britannica.com/plant/pea) · [GBIF 5347845](https://www.gbif.org/species/5347845) · [NCBI taxonomy 3888](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3888) · [World Flora Online wfo-0000212718](https://www.worldfloraonline.org/taxon/wfo-0000212718)
 
-## Recipes (56)
+## Recipes (66)
 
 - [Witlofsalade van de nonnen](../../catalogue/recipes/nl/witlofsalade-van-de-nonnen.md)
 - [Soup alla Lombarda](../../catalogue/recipes/s/soup-alla-lombarda.md)
 - [Tuna Rice Casserole](../../catalogue/recipes/t/tuna-rice-casserole.md)
+- [Liver and Onions, a fuller recipe](../../catalogue/public-domain/beef-liver-and-onions.md)
 - [Ensalada Rusa (Uruguayan Potato Salad)](../../catalogue/recipes/e/ensalada-rusa-uruguayan-potato-salad.md)
 - [Irio (Kenyan Mashed Potatoes with Veggies)](../../catalogue/recipes/i/irio-kenyan-mashed-potatoes-with-veggies.md)
 - [Neapolitan Soup](../../catalogue/recipes/n/neapolitan-soup.md)
-- [Russian Salad](../../catalogue/recipes/r/russian-salad.md)
-- [Cazuela Gallega (Egg, Ham, and Cheese Casserole)](../../catalogue/recipes/c/cazuela-gallega-egg-ham-and-cheese-casserole.md)
+- [Loaded Mexican Rice](../../catalogue/public-domain/loaded-mexican-rice.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

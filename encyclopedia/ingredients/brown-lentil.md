@@ -13,7 +13,7 @@ decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 4 recipes with brown lentil have it, 20.3 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 5 recipes with brown lentil have it, 16.2 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Nutrition per 100 g
@@ -46,9 +46,10 @@ Lentils, green and brown, whole, dried, raw (dried; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-089. A nutrient that is not listed is not known.
 
-## Recipes (4)
+## Recipes (5)
 
 - [Lentils and Rice (Mjeddrah)](../../catalogue/recipes/l/lentils-and-rice-mjeddrah.md)
+- [Sopa de Lentejas](../../catalogue/public-domain/lentejas.md)
 - [Koshary (Egyptian Pasta Salad with Rice and Lentils)](../../catalogue/recipes/k/koshary-egyptian-pasta-salad-with-rice-and-lentils.md)
 - [Muskrat Soup](../../catalogue/recipes/m/muskrat-soup.md)
 - [Lentil and Sausage Stew](../../catalogue/recipes/l/lentil-and-sausage-stew.md)

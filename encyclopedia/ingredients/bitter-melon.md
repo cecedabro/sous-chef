@@ -30,6 +30,10 @@ Bitter melons are available fresh from April to September in most Asian markets 
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Bitter_Melon), CC BY-SA 4.0.
 
+## Cuisines that use it most
+
+- [filipino](../cuisines/filipino.md): in 3 of 25 recipes
+
 ## Nutrition per 100 g
 
 Balsam-pear (bitter gourd), pods, raw (raw; same food).

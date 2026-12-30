@@ -29,30 +29,30 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[mint](../ingredients/mint.md)**: 14 of our 96 recipes with yogurt have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 14 of our 96 recipes with yogurt have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[cumin](../ingredients/cumin.md)**: 22 of our 96 recipes with yogurt have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 96 recipes with yogurt have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[dill](../ingredients/dill.md)**: 10 of our 96 recipes with yogurt have it, 8.2 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 15 of our 96 recipes with yogurt have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 12 of our 96 recipes with yogurt have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[turmeric](../ingredients/turmeric.md)**: 10 of our 96 recipes with yogurt have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[chile powder](../ingredients/chile-powder.md)**: 7 of our 96 recipes with yogurt have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 3 of our 96 recipes with yogurt have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 3 of our 96 recipes with yogurt have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[lemon juice](../ingredients/lemon-juice.md)**: 19 of our 96 recipes with yogurt have it, 2.6 times as often as by chance
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 15 of our 108 recipes with yogurt have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[mint](../ingredients/mint.md)**: 14 of our 108 recipes with yogurt have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cumin](../ingredients/cumin.md)**: 24 of our 108 recipes with yogurt have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 108 recipes with yogurt have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[mustard oil](../ingredients/mustard-oil.md)**: 3 of our 108 recipes with yogurt have it, 25.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[dill](../ingredients/dill.md)**: 11 of our 108 recipes with yogurt have it, 7.9 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 13 of our 108 recipes with yogurt have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[turmeric](../ingredients/turmeric.md)**: 12 of our 108 recipes with yogurt have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[cilantro](../ingredients/cilantro.md)**: 16 of our 108 recipes with yogurt have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[cardamom](../ingredients/cardamom.md)**: 8 of our 108 recipes with yogurt have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[chile powder](../ingredients/chile-powder.md)**: 8 of our 108 recipes with yogurt have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 8 of our 108 recipes with yogurt have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[tikka masala paste](../ingredients/tikka-masala-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[thousand island dressing](../ingredients/thousand-island-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
-- **[mustard oil](../ingredients/mustard-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
-- **[garlic paste](../ingredients/garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[curry leaf](../ingredients/curry-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[milk powder](../ingredients/milk-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[curry paste](../ingredients/curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[mixed fruit](../ingredients/mixed-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[white poppy seed](../ingredients/white-poppy-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -60,7 +60,8 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 29 of 186 recipes
+- [turkish](../cuisines/turkish.md): in 5 of 25 recipes
+- [indian](../cuisines/indian.md): in 31 of 198 recipes
 
 ## Nutrition per 100 g
 
@@ -109,16 +110,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/yogurt](https://www.britannica.com/topic/yogurt)
 
-## Recipes (96)
+## Recipes (108)
 
+- [Greek Yogurt](../../catalogue/public-domain/greek-yogurt.md)
+- [Yogurt](../../catalogue/public-domain/yogurt.md)
 - [Cucumber Bits in Yogurt](../../catalogue/recipes/c/cucumber-bits-in-yogurt.md)
 - [Plain Lassi](../../catalogue/recipes/p/plain-lassi.md)
 - [Pumpkin Substitute](../../catalogue/recipes/p/pumpkin-substitute.md)
+- [Cream Cheese](../../catalogue/public-domain/cream-cheese.md)
 - [Yogurt Dip](../../catalogue/recipes/y/yogurt-dip.md)
 - [Ayran (Turkish Yogurt Drink)](../../catalogue/recipes/a/ayran-turkish-yogurt-drink.md)
-- [Mishti Doi (Bengali Sweetened Yogurt)](../../catalogue/recipes/m/mishti-doi-bengali-sweetened-yogurt.md)
-- [Ayran](../../catalogue/recipes/nl/ayran.md)
-- [Yogonaise](../../catalogue/recipes/nl/yogonaise.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -1,30 +1,31 @@
 # Mexican cuisine
 
-Counted in our own 68 open recipes, so this shows what those cooks do, not a whole country. Background: [article](../../catalogue/cuisines/mexican.md).
+Counted in our own 83 open recipes, so this shows what those cooks do, not a whole country. Background: [article](../../catalogue/cuisines/mexican.md).
 
 ## Spices and herbs that stand out
 
-- [mexican oregano](../ingredients/mexican-oregano.md): in 4 recipes, 42 times as often as in all recipes
-- [chili powder](../ingredients/chili-powder.md): in 6 recipes, 8 times as often as in all recipes
-- [cilantro](../ingredients/cilantro.md): in 20 recipes, 5 times as often as in all recipes
-- [chile flakes](../ingredients/chile-flakes.md): in 4 recipes, 4 times as often as in all recipes
-- [cumin](../ingredients/cumin.md): in 12 recipes, 2.7 times as often as in all recipes
-- [cinnamon](../ingredients/cinnamon.md): in 9 recipes, 1.6 times as often as in all recipes
+- [mexican oregano](../ingredients/mexican-oregano.md): in 4 recipes, 37 times as often as in all recipes
+- [chili powder](../ingredients/chili-powder.md): in 7 recipes, 8 times as often as in all recipes
+- [cilantro](../ingredients/cilantro.md): in 25 recipes, 5 times as often as in all recipes
+- [chile flakes](../ingredients/chile-flakes.md): in 4 recipes, 3 times as often as in all recipes
+- [cumin](../ingredients/cumin.md): in 17 recipes, 3 times as often as in all recipes
+- [oregano](../ingredients/oregano.md): in 5 recipes, 2.0 times as often as in all recipes
+- [cinnamon](../ingredients/cinnamon.md): in 10 recipes, 1.5 times as often as in all recipes
 
 ## Other ingredients that stand out
 
-- [guacamole](../ingredients/guacamole.md): in 4 recipes, 42 times as often as in all recipes
-- [refried beans](../ingredients/refried-beans.md): in 3 recipes, 37 times as often as in all recipes
-- [corn tortilla](../ingredients/corn-tortilla.md): in 7 recipes, 36 times as often as in all recipes
-- [flour tortilla](../ingredients/flour-tortilla.md): in 9 recipes, 35 times as often as in all recipes
-- [salsa](../ingredients/salsa.md): in 6 recipes, 31 times as often as in all recipes
-- [tequila](../ingredients/tequila.md): in 5 recipes, 28 times as often as in all recipes
-- [brown bean](../ingredients/brown-bean.md): in 4 recipes, 25 times as often as in all recipes
-- [serrano chili](../ingredients/serrano-chili.md): in 3 recipes, 21 times as often as in all recipes
-- [avocado](../ingredients/avocado.md): in 6 recipes, 16 times as often as in all recipes
-- [cooking spray](../ingredients/cooking-spray.md): in 3 recipes, 12 times as often as in all recipes
-- [monterey jack](../ingredients/monterey-jack.md): in 4 recipes, 10 times as often as in all recipes
-- [habanero](../ingredients/habanero.md): in 5 recipes, 10 times as often as in all recipes
+- [tomatillo](../ingredients/tomatillo.md): in 3 recipes, 42 times as often as in all recipes
+- [guacamole](../ingredients/guacamole.md): in 4 recipes, 37 times as often as in all recipes
+- [refried beans](../ingredients/refried-beans.md): in 3 recipes, 33 times as often as in all recipes
+- [flour tortilla](../ingredients/flour-tortilla.md): in 10 recipes, 33 times as often as in all recipes
+- [corn tortilla](../ingredients/corn-tortilla.md): in 7 recipes, 33 times as often as in all recipes
+- [salsa](../ingredients/salsa.md): in 7 recipes, 30 times as often as in all recipes
+- [tequila](../ingredients/tequila.md): in 5 recipes, 25 times as often as in all recipes
+- [serrano chili](../ingredients/serrano-chili.md): in 4 recipes, 22 times as often as in all recipes
+- [brown bean](../ingredients/brown-bean.md): in 4 recipes, 22 times as often as in all recipes
+- [radish](../ingredients/radish.md): in 3 recipes, 19 times as often as in all recipes
+- [pork shoulder](../ingredients/pork-shoulder.md): in 3 recipes, 19 times as often as in all recipes
+- [avocado](../ingredients/avocado.md): in 6 recipes, 15 times as often as in all recipes
 
 ## Flavours that return in threes
 
@@ -41,12 +42,12 @@ Counted in our own 68 open recipes, so this shows what those cooks do, not a who
 
 ## Methods
 
-- [fry](../methods/fry.md): 34% of the recipes (32% overall)
-- [bake](../methods/bake.md): 29% of the recipes (29% overall)
-- [boil](../methods/boil.md): 22% of the recipes (34% overall)
-- [simmer](../methods/simmer.md): 18% of the recipes (19% overall)
-- [melt](../methods/melt.md): 13% of the recipes (14% overall)
-- [reduce](../methods/reduce.md): 12% of the recipes (15% overall)
+- [fry](../methods/fry.md): 33% of the recipes (32% overall)
+- [bake](../methods/bake.md): 27% of the recipes (29% overall)
+- [boil](../methods/boil.md): 19% of the recipes (34% overall)
+- [simmer](../methods/simmer.md): 17% of the recipes (19% overall)
+- [melt](../methods/melt.md): 12% of the recipes (14% overall)
+- [reduce](../methods/reduce.md): 11% of the recipes (15% overall)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

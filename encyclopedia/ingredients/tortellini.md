@@ -65,8 +65,9 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 [Britannica topic/tortellini](https://www.britannica.com/topic/tortellini) · [FoodOn 00002632](http://purl.obolibrary.org/obo/FOODON_00002632)
 
-## Recipes (1)
+## Recipes (2)
 
+- [Tortellini](../../catalogue/public-domain/tortellini.md)
 - [Tortellini in Sweet Potato Sauce](../../catalogue/recipes/t/tortellini-in-sweet-potato-sauce.md)
 
 ---

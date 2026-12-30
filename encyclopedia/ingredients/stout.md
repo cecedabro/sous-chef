@@ -19,7 +19,7 @@ Dark beer. [Wikipedia](https://en.wikipedia.org/wiki/Stout) · [Nederlands](http
 
 ## Goes with
 
-- **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[bratwurst](../ingredients/bratwurst.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[beef short ribs](../ingredients/beef-short-ribs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
@@ -68,8 +68,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/stout](https://www.britannica.com/topic/stout)
 
-## Recipes (2)
+## Recipes (3)
 
+- [Traditional beef or lamb stew](../../catalogue/public-domain/beef-stew.md)
 - [Stoofvlees (Flemish Beef Stew)](../../catalogue/recipes/s/stoofvlees-flemish-beef-stew.md)
 - [Hachee (Dutch Beef Stew)](../../catalogue/recipes/h/hachee-dutch-beef-stew.md)
 

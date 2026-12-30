@@ -26,18 +26,18 @@ slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[cilantro](../ingredients/cilantro.md)**: 18 of our 91 recipes with red bell pepper have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[tomato](../ingredients/tomato.md)**: 30 of our 91 recipes with red bell pepper have it, 3.7 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 20 of our 91 recipes with red bell pepper have it, 4.1 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 34 of our 91 recipes with red bell pepper have it, 2.5 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 10 of our 91 recipes with red bell pepper have it, 5.8 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 34 of our 91 recipes with red bell pepper have it, 2.1 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 18 of our 91 recipes with red bell pepper have it, 3.1 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 16 of our 91 recipes with red bell pepper have it, 3.3 times as often as by chance
-- **[plum tomato](../ingredients/plum-tomato.md)**: 5 of our 91 recipes with red bell pepper have it, 11.1 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 12 of our 91 recipes with red bell pepper have it, 3.4 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 7 of our 91 recipes with red bell pepper have it, 5.4 times as often as by chance
-- **[red onion](../ingredients/red-onion.md)**: 7 of our 91 recipes with red bell pepper have it, 5.2 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 19 of our 100 recipes with red bell pepper have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[tomato](../ingredients/tomato.md)**: 32 of our 100 recipes with red bell pepper have it, 3.7 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 20 of our 100 recipes with red bell pepper have it, 3.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 36 of our 100 recipes with red bell pepper have it, 2.3 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 10 of our 100 recipes with red bell pepper have it, 5.4 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 35 of our 100 recipes with red bell pepper have it, 2.0 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 10 of our 100 recipes with red bell pepper have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 16 of our 100 recipes with red bell pepper have it, 3.1 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 18 of our 100 recipes with red bell pepper have it, 2.8 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 13 of our 100 recipes with red bell pepper have it, 3.4 times as often as by chance
+- **[plum tomato](../ingredients/plum-tomato.md)**: 5 of our 100 recipes with red bell pepper have it, 9.3 times as often as by chance
+- **[chickpea](../ingredients/chickpea.md)**: 6 of our 100 recipes with red bell pepper have it, 7.1 times as often as by chance
 - **[choy sum](../ingredients/choy-sum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
@@ -111,16 +111,16 @@ That table has no number for these, so they come from another one: Selenium: Swe
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (91)
+## Recipes (100)
 
 - [Kid-Friendly Pizza](../../catalogue/recipes/k/kid-friendly-pizza.md)
 - [Creamed Corn](../../catalogue/recipes/c/creamed-corn.md)
 - [Puerto Rican Sofrito](../../catalogue/recipes/p/puerto-rican-sofrito.md)
 - [Stuffed Peppers](../../catalogue/recipes/s/stuffed-peppers.md)
+- [Tomato and Grilled Bell Pepper soup](../../catalogue/public-domain/tomato-and-grilled-paprika-soup.md)
 - [Red Bell Peppers Stuffed with Cheese and Egg (Chushki Byurek)](../../catalogue/recipes/r/red-bell-peppers-stuffed-with-cheese-and-egg-chushki-byurek.md)
 - [Ratatouille II](../../catalogue/recipes/r/ratatouille-ii.md)
 - [Tofu and Couscous](../../catalogue/recipes/t/tofu-and-couscous.md)
-- [Chicken Fajitas](../../catalogue/recipes/c/chicken-fajitas.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -36,8 +36,8 @@ piece: about 75 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 10 recipes with pita bread have it, 5.3 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 4 of our 10 recipes with pita bread have it, 4.8 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 10 recipes with pita bread have it, 5.4 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 4 of our 10 recipes with pita bread have it, 4.9 times as often as by chance
 - **[ranch dressing](../ingredients/ranch-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[tzatziki](../ingredients/tzatziki.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[hummus](../ingredients/hummus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes

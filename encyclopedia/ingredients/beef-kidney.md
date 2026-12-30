@@ -65,9 +65,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [FoodOn 02020912](http://purl.obolibrary.org/obo/FOODON_02020912)
 
-## Recipes (3)
+## Recipes (4)
 
 - [Steak and Kidney Pudding](../../catalogue/recipes/s/steak-and-kidney-pudding.md)
+- [Beef Kidney](../../catalogue/public-domain/beef-kidney.md)
 - [Taco Soup](../../catalogue/recipes/t/taco-soup.md)
 - [Rassolnik (Russian Barley and Kidney Soup)](../../catalogue/recipes/r/rassolnik-russian-barley-and-kidney-soup.md)
 

@@ -33,8 +33,10 @@ Not known: no clear match in our nutrition tables.
 
 [Britannica plant/sumac](https://www.britannica.com/plant/sumac) · [GBIF 3190534](https://www.gbif.org/species/3190534) · [NCBI taxonomy 4012](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4012) · [World Flora Online wfo-4000033095](https://www.worldfloraonline.org/taxon/wfo-4000033095)
 
-## Recipes (1)
+## Recipes (3)
 
+- [Zaatar](../../catalogue/public-domain/zaatar.md)
+- [Lenten Lentil Curry](../../catalogue/public-domain/lenten-lentil-curry.md)
 - [Musakhan (Palestinian Spiced Chicken)](../../catalogue/recipes/m/musakhan-palestinian-spiced-chicken.md)
 
 ---

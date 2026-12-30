@@ -21,7 +21,7 @@ tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[parmesan](../ingredients/parmesan.md)**: 6 of our 15 recipes with cottage cheese have it, 15.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[parmesan](../ingredients/parmesan.md)**: 6 of our 15 recipes with cottage cheese have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 15 recipes with cottage cheese have it, 19.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[egg](../ingredients/egg.md)**: 10 of our 15 recipes with cottage cheese have it, 3.4 times as often as by chance
 - **[sour cream](../ingredients/sour-cream.md)**: 3 of our 15 recipes with cottage cheese have it, 10.1 times as often as by chance
@@ -49,7 +49,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cottage_Che
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 4 of 164 recipes
+- [italian](../cuisines/italian.md): in 4 of 211 recipes
 
 ## Nutrition per 100 g
 

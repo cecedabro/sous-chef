@@ -17,18 +17,18 @@ clove: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 312 of our 852 recipes with garlic have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[tomato](../ingredients/tomato.md)**: 193 of our 852 recipes with garlic have it, 2.6 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 156 of our 852 recipes with garlic have it, 2.8 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 143 of our 852 recipes with garlic have it, 3.0 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 86 of our 852 recipes with garlic have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[parsley](../ingredients/parsley.md)**: 175 of our 852 recipes with garlic have it, 2.5 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 104 of our 852 recipes with garlic have it, 3.3 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 129 of our 852 recipes with garlic have it, 2.8 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 111 of our 852 recipes with garlic have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[thyme](../ingredients/thyme.md)**: 82 of our 852 recipes with garlic have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 73 of our 852 recipes with garlic have it, 3.2 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 57 of our 852 recipes with garlic have it, 3.1 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 341 of our 941 recipes with garlic have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[tomato](../ingredients/tomato.md)**: 207 of our 941 recipes with garlic have it, 2.5 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 167 of our 941 recipes with garlic have it, 2.8 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 152 of our 941 recipes with garlic have it, 2.9 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 188 of our 941 recipes with garlic have it, 2.4 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 92 of our 941 recipes with garlic have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[carrot](../ingredients/carrot.md)**: 129 of our 941 recipes with garlic have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[tomato paste](../ingredients/tomato-paste.md)**: 111 of our 941 recipes with garlic have it, 3.2 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 138 of our 941 recipes with garlic have it, 2.7 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 87 of our 941 recipes with garlic have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 75 of our 941 recipes with garlic have it, 3.1 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 82 of our 941 recipes with garlic have it, 2.8 times as often as by chance
 
 ## In spice mixes and flavour bases
 
@@ -44,9 +44,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Garlic), CC
 
 - [ethiopian](../cuisines/ethiopian.md): in 26 of 39 recipes
 - [egyptian](../cuisines/egyptian.md): in 15 of 26 recipes
-- [indonesian](../cuisines/indonesian.md): in 19 of 36 recipes
-- [spanish](../cuisines/spanish.md): in 15 of 34 recipes
-- [greek](../cuisines/greek.md): in 13 of 30 recipes
+- [filipino](../cuisines/filipino.md): in 14 of 25 recipes
+- [indonesian](../cuisines/indonesian.md): in 20 of 37 recipes
+- [greek](../cuisines/greek.md): in 15 of 34 recipes
 
 ## Nutrition per 100 g
 
@@ -94,16 +94,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/garlic](https://www.britannica.com/plant/garlic) · [GBIF 2856681](https://www.gbif.org/species/2856681) · [NCBI taxonomy 4682](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4682) · [Plants For A Future Allium sativum](https://pfaf.org/user/Plant.aspx?LatinName=Allium%20sativum) · [World Flora Online wfo-0000757248](https://www.worldfloraonline.org/taxon/wfo-0000757248)
 
-## Recipes (852)
+## Recipes (941)
 
 - [Stoofschotel met wintergroenten](../../catalogue/recipes/nl/stoofschotel-met-wintergroenten.md)
 - [Confederate Cush](../../catalogue/recipes/c/confederate-cush.md)
 - [Garlic Bread](../../catalogue/recipes/g/garlic-bread.md)
+- [Ginataang Kalabasa](../../catalogue/public-domain/ginataang-kalabasa.md)
+- [Lemon juice salad dressing](../../catalogue/public-domain/lemon-juice-salad-dressing.md)
 - [Romanian Grilled Sausages (Mititei)](../../catalogue/recipes/r/romanian-grilled-sausages-mititei.md)
 - [Rosemary Garlic Oil](../../catalogue/recipes/r/rosemary-garlic-oil.md)
 - [Salsa Fresca](../../catalogue/recipes/s/salsa-fresca.md)
-- [Spicy Garlic Oil](../../catalogue/recipes/s/spicy-garlic-oil.md)
-- [Balsamic Vinaigrette Salad Dressing](../../catalogue/recipes/b/balsamic-vinaigrette-salad-dressing.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

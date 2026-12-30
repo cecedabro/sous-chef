@@ -17,14 +17,15 @@ decilitre: about 86.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 14 of our 21 recipes with lard have it, 3.4 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 4 of our 21 recipes with lard have it, 5.4 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 7 of our 21 recipes with lard have it, 3.0 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 20 of our 30 recipes with lard have it, 3.4 times as often as by chance
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 30 recipes with lard have it, 12.2 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 10 of our 30 recipes with lard have it, 2.8 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 30 recipes with lard have it, 4.0 times as often as by chance
 - **[masa harina](../ingredients/masa-harina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[pasilla chile](../ingredients/pasilla-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[speck](../ingredients/speck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[banana leaf](../ingredients/banana-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[banana leaf](../ingredients/banana-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[ancho chile](../ingredients/ancho-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[guajillo chile](../ingredients/guajillo-chile.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -42,7 +43,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Lard), CC B
 
 ## Cuisines that use it most
 
-- [british](../cuisines/british.md): in 3 of 82 recipes
+- [mexican](../cuisines/mexican.md): in 3 of 83 recipes
+- [british](../cuisines/british.md): in 3 of 87 recipes
+- [italian](../cuisines/italian.md): in 4 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -84,16 +87,16 @@ That table has no number for these, so they come from another one: Zinc: Lard ([
 
 [Britannica topic/lard](https://www.britannica.com/topic/lard)
 
-## Recipes (21)
+## Recipes (30)
 
+- [Galinha Caipira](../../catalogue/public-domain/galinha-caipira.md)
 - [Fried Potato Slices](../../catalogue/recipes/f/fried-potato-slices.md)
+- [Torta Frita Criolla (Argentinian frybread)](../../catalogue/public-domain/torta-frita-criolla.md)
 - [Holzknechtnocken (Austrian Boiled Dumplings)](../../catalogue/recipes/h/holzknechtnocken-austrian-boiled-dumplings.md)
 - [Hot Water Crust Pastry](../../catalogue/recipes/h/hot-water-crust-pastry.md)
 - [Barreado](../../catalogue/recipes/nl/barreado.md)
+- [Casio in pastelletto](../../catalogue/public-domain/casio-in-pastelletto.md)
 - [Traditional Pie Crust](../../catalogue/recipes/t/traditional-pie-crust.md)
-- [Baking Powder Biscuits](../../catalogue/recipes/b/baking-powder-biscuits.md)
-- [Dinuguan (Pork Blood Stew)](../../catalogue/recipes/d/dinuguan-pork-blood-stew.md)
-- [Homemade Wheat Tortillas](../../catalogue/recipes/h/homemade-wheat-tortillas.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

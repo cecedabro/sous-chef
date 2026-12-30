@@ -18,14 +18,15 @@ Raw, hard fat of cows or sheep, found around the loins and kidneys. [Wikipedia](
 
 ## Goes with
 
-- **[currant](../ingredients/currant.md)**: 4 of our 8 recipes with suet have it, 92.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[raisin](../ingredients/raisin.md)**: 4 of our 8 recipes with suet have it, 19.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 8 recipes with suet have it, 15.3 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 4 of our 8 recipes with suet have it, 26.9 times as often as by chance
-- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 8 recipes with suet have it, 17.7 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 8 recipes with suet have it, 16.8 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 6 of our 8 recipes with suet have it, 3.9 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 4 of our 8 recipes with suet have it, 4.4 times as often as by chance
+- **[currant](../ingredients/currant.md)**: 5 of our 9 recipes with suet have it, 107.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[raisin](../ingredients/raisin.md)**: 5 of our 9 recipes with suet have it, 22.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[brandy](../ingredients/brandy.md)**: 3 of our 9 recipes with suet have it, 64.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[nutmeg](../ingredients/nutmeg.md)**: 6 of our 9 recipes with suet have it, 16.0 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 4 of our 9 recipes with suet have it, 25.4 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 9 recipes with suet have it, 16.8 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 9 recipes with suet have it, 15.1 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 5 of our 9 recipes with suet have it, 4.7 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 6 of our 9 recipes with suet have it, 3.4 times as often as by chance
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[mace](../ingredients/mace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
@@ -41,7 +42,7 @@ Raw, hard fat of cows or sheep, found around the loins and kidneys. [Wikipedia](
 
 ## Cuisines that use it most
 
-- [british](../cuisines/british.md): in 3 of 82 recipes
+- [british](../cuisines/british.md): in 3 of 87 recipes
 
 ## Nutrition per 100 g
 
@@ -80,16 +81,16 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 [Britannica topic/suet](https://www.britannica.com/topic/suet)
 
-## Recipes (8)
+## Recipes (9)
 
 - [Dr. Kitchener's Pudding](../../catalogue/recipes/d/dr-kitchener-s-pudding.md)
 - [Jam Roly-Poly](../../catalogue/recipes/j/jam-roly-poly.md)
+- [Plum Pudding](../../catalogue/public-domain/plum-pudding.md)
 - [Windsor Pudding](../../catalogue/recipes/w/windsor-pudding.md)
 - [Eve's Pudding (Hartshorne)](../../catalogue/recipes/e/eve-s-pudding-hartshorne.md)
 - [Sausagemeat Pie](../../catalogue/recipes/s/sausagemeat-pie.md)
 - [Classic Mince Pies](../../catalogue/recipes/c/classic-mince-pies.md)
 - [Christmas Pudding II](../../catalogue/recipes/c/christmas-pudding-ii.md)
-- [Mincemeat Tart](../../catalogue/recipes/m/mincemeat-tart.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

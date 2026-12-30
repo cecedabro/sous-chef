@@ -13,23 +13,24 @@
 
 ## Goes with
 
-- **[cheddar](../ingredients/cheddar.md)**: 3 of our 6 recipes with cream of chicken soup have it, 36.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[cheddar](../ingredients/cheddar.md)**: 3 of our 7 recipes with cream of chicken soup have it, 30.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[chicken](../ingredients/chicken.md)**: 3 of our 7 recipes with cream of chicken soup have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.69); in 1 of our own recipes
 - **[cream of celery soup](../ingredients/cream-of-celery-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[hash browns](../ingredients/hash-browns.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
-- **[mixed vegetables](../ingredients/mixed-vegetables.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
+- **[mixed vegetables](../ingredients/mixed-vegetables.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[chicken](../ingredients/chicken.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[milk](../ingredients/milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[cornflakes](../ingredients/cornflakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[chicken breast](../ingredients/chicken-breast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pimiento](../ingredients/pimiento.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[turkey](../ingredients/turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[poultry seasoning](../ingredients/poultry-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[skim milk](../ingredients/skim-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 473 recipes
+- [american](../cuisines/american.md): in 4 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -65,12 +66,13 @@ Cream of chicken soup (as-sold; same food).
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food X458143. A nutrient that is not listed is not known.
 
-## Recipes (6)
+## Recipes (7)
 
 - [Slow-Cooked Chicken in Cream Sauce](../../catalogue/recipes/s/slow-cooked-chicken-in-cream-sauce.md)
 - [Tater Tot Casserole](../../catalogue/recipes/t/tater-tot-casserole.md)
 - [Chicken Pot Pie I](../../catalogue/recipes/c/chicken-pot-pie-i.md)
 - [Turkey Biscuit](../../catalogue/recipes/t/turkey-biscuit.md)
+- [Chicken Biscuit Potpie Recipe](../../catalogue/public-domain/chicken-biscuit-potpie.md)
 - [Spicy Chicken Casserole](../../catalogue/recipes/s/spicy-chicken-casserole.md)
 - [Hashbrown Casserole](../../catalogue/recipes/h/hashbrown-casserole.md)
 

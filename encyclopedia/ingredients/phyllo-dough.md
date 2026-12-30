@@ -21,7 +21,7 @@ piece: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 8 recipes with phyllo dough have it, 6.1 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 8 recipes with phyllo dough have it, 6.3 times as often as by chance
 - **[feta](../ingredients/feta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[orange blossom water](../ingredients/orange-blossom-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[spinach](../ingredients/spinach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
@@ -29,7 +29,8 @@ piece: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Cuisines that use it most
 
-- [greek](../cuisines/greek.md): in 3 of 30 recipes
+- [turkish](../cuisines/turkish.md): in 3 of 25 recipes
+- [greek](../cuisines/greek.md): in 3 of 34 recipes
 
 ## Nutrition per 100 g
 

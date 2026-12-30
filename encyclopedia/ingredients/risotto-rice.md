@@ -17,12 +17,14 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[white wine](../ingredients/white-wine.md)**: 6 of our 10 recipes with risotto rice have it, 32.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[parmesan](../ingredients/parmesan.md)**: 5 of our 10 recipes with risotto rice have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[chicken stock](../ingredients/chicken-stock.md)**: 5 of our 10 recipes with risotto rice have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[stock](../ingredients/stock.md)**: 3 of our 10 recipes with risotto rice have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 10 recipes with risotto rice have it, 3.4 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
+- **[white wine](../ingredients/white-wine.md)**: 7 of our 12 recipes with risotto rice have it, 31.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[parmesan](../ingredients/parmesan.md)**: 7 of our 12 recipes with risotto rice have it, 20.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[chicken stock](../ingredients/chicken-stock.md)**: 6 of our 12 recipes with risotto rice have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 12 recipes with risotto rice have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[stock](../ingredients/stock.md)**: 3 of our 12 recipes with risotto rice have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[shallot](../ingredients/shallot.md)**: 3 of our 12 recipes with risotto rice have it, 13.3 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 12 recipes with risotto rice have it, 10.8 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 12 recipes with risotto rice have it, 3.2 times as often as by chance
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[veal shank](../ingredients/veal-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[squid ink](../ingredients/squid-ink.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -35,7 +37,7 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 9 of 164 recipes
+- [italian](../cuisines/italian.md): in 11 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -71,16 +73,16 @@ Rice, arborio, risotto rice, uncooked (raw; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.384. A nutrient that is not listed is not known.
 
-## Recipes (10)
+## Recipes (12)
 
 - [Risotto (Basic)](../../catalogue/recipes/r/risotto-basic.md)
 - [Beer Cheese Risotto](../../catalogue/recipes/b/beer-cheese-risotto.md)
 - [Risotto II](../../catalogue/recipes/r/risotto-ii.md)
 - [Italian Rice Pudding](../../catalogue/recipes/i/italian-rice-pudding.md)
 - [Italian Rice with Wild Mushrooms](../../catalogue/recipes/i/italian-rice-with-wild-mushrooms.md)
+- [Mushroom risotto](../../catalogue/public-domain/mushroom-risotto.md)
+- [Winter Risotto](../../catalogue/public-domain/winter-risotto.md)
 - [Risotto alla Milanese](../../catalogue/recipes/r/risotto-alla-milanese.md)
-- [Pumpkin Risotto](../../catalogue/recipes/p/pumpkin-risotto.md)
-- [Arancini (Italian Fried Rice Balls)](../../catalogue/recipes/a/arancini-italian-fried-rice-balls.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*
