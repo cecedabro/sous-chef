@@ -10,7 +10,9 @@ gives: What an ingredient is, its Latin name, its Dutch name, and a number that 
 limits: >
   Made by volunteers. A plant and the food from it are often one item, or two that are mixed up. Not a source for safety, allergens or nutrition.
   The file is an extract, made by tools/find_wikidata.py: only the items that are an ingredient of ours, only the English and Dutch names.
+  dishes.json holds those two names of the dishes in knowledge/search-words.yaml, read by hand on 2026-12-31.
 fetch:
   - {file: items.json, step: wikidata}
 files:
   items.json: 3513fc1ceb2c10f20ee004ea9d0f74b6760d71b441aad5d039a4ffe3561a7b1f
+  dishes.json: 9420c8eceda5658b44c1d396aba772464d39c057e13195979bf16c93a2fc79f1
