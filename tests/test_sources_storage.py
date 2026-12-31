@@ -1,38 +1,36 @@
-"""data/fill/storage.csv: which foods have a use-by date, and no days of the Voedingscentrum in the repo"""
+"""data/fill/storage.csv: how long a food keeps, each number with the words it comes from, and which foods have a use-by date"""
 import csv
-import importlib.util
 import unittest
 from pathlib import Path
 
+from engine.knowledge import DB, Knowledge
 from engine.matching import load_list
 
 ROOT = Path(__file__).resolve().parent.parent
-spec = importlib.util.spec_from_file_location('storage', ROOT/'data/fill/storage.py')
-storage = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(storage)
+ROWS = list(csv.DictReader((ROOT/'data/fill/storage.csv').open(encoding='utf-8')))
 
 
 class StorageTest(unittest.TestCase):
-    rows = {r['ingredient']: r for r in csv.DictReader((ROOT/'data/fill/storage.csv').open(encoding='utf-8'))}
+    def test_raw_meat_and_fish_have_a_use_by_date_and_never_days(self):
+        use_by = {r['ingredient'] for r in ROWS if r['use_by']}
+        self.assertLessEqual({'beef', 'ground-beef', 'chicken-breast', 'salmon', 'mussel', 'mixed-minced-meat', 'cod', 'duck'}, use_by)
+        self.assertFalse(use_by & {r['ingredient'] for r in ROWS if r['days']})
+        self.assertNotIn('canned-tuna', use_by)
 
-    def test_raw_meat_and_fish_have_a_use_by_date(self):
-        for i in ('beef', 'ground-beef', 'chicken-breast', 'salmon', 'mussel', 'mixed-minced-meat'):
-            self.assertEqual(self.rows[i]['use_by'], 'yes', i)
+    def test_every_number_has_its_words_and_page(self):
+        self.assertLessEqual({r['ingredient'] for r in ROWS}, {i[0] for i in load_list()[0]})
+        for r in ROWS:
+            if r['days']:
+                self.assertGreater(int(r['days']), 0, r)
+                self.assertIn(r['place'], ('fridge', 'freezer', 'cupboard'), r)
+                self.assertTrue(r['words'] and r['url'].startswith('https://en.wikibooks.org/'), r)
 
-    def test_a_whole_vegetable_has_none(self):
-        for i in ('onion', 'carrot', 'pumpkin', 'cauliflower'):
-            self.assertEqual(self.rows[i]['use_by'], '', i)
-
-    def test_every_ingredient_exists_and_no_days_are_in_git(self):
-        self.assertLessEqual(set(self.rows), {i[0] for i in load_list()[0]})
-        self.assertEqual(list(next(iter(self.rows.values()))), ['ingredient', 'use_by', 'products'])
-
-    def test_of_a_range_the_shortest(self):
-        self.assertEqual(storage.days('3-7 dagen'), 3)
-        self.assertEqual(storage.days('9 maanden tot 1 jaar'), 270)
-        self.assertEqual(storage.days('1 week'), 7)
-        self.assertIsNone(storage.days('minder geschikt voor'))
-        self.assertIsNone(storage.days('Onbepaalde tijd'))
+    @unittest.skipUnless(DB.exists(), 'no database')
+    def test_the_words_stand_in_the_text(self):
+        k = Knowledge()
+        for r in ROWS:
+            if r['words']:
+                self.assertIn(r['words'], k.guides(r['ingredient'])['choose-and-keep'][0], r)
 
 
 if __name__ == '__main__':

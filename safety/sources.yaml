@@ -51,5 +51,3 @@ bfr-cinnamon:
 # Not European: we found no Dutch or European advice for cooks about these two.
 fsanz-cassava:
   {why_not_european: "found no Dutch or European advice for cooks", who: FSANZ (Australia and New Zealand), title: "Cassava and bamboo shoots", kind: official advice, read: 2026-12-27, url: "https://www.foodstandards.gov.au/consumer/chemicals/cassava"}
-vc-storage-guide:
-  {who: Voedingscentrum, title: "Eten bewaren (Bewaarwijzer)", kind: official advice, read: 2026-12-31, url: "https://www.voedingscentrum.nl/bewaarwijzer"}

@@ -122,7 +122,6 @@ The 14 allergens of [EU law](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri
 | BfR | [Escherichia coli in flour and dough (FAQ)](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/escherichia-coli-in-flour-and-dough-what-is-important-for-enjoyment-without-remorse/) | official advice | 2026-12-27 |
 | BfR | [Coumarin in cinnamon and other foods (FAQ)](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/faq-on-coumarin-in-cinnamon-and-other-foods/) | official advice | 2026-12-27 |
 | FSANZ (Australia and New Zealand) | [Cassava and bamboo shoots](https://www.foodstandards.gov.au/consumer/chemicals/cassava) | official advice | 2026-12-27 |
-| Voedingscentrum | [Eten bewaren (Bewaarwijzer)](https://www.voedingscentrum.nl/bewaarwijzer) | official advice | 2026-12-31 |
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*
