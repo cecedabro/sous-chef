@@ -24,10 +24,10 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 - **[soy sauce](../ingredients/soy-sauce.md)**: 9 of our 37 recipes with peanut oil have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[ginger](../ingredients/ginger.md)**: 9 of our 37 recipes with peanut oil have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 4 of our 37 recipes with peanut oil have it, 17.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 37 recipes with peanut oil have it, 20.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[cornmeal](../ingredients/cornmeal.md)**: 4 of our 37 recipes with peanut oil have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 37 recipes with peanut oil have it, 12.5 times as often as by chance
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 4 of our 37 recipes with peanut oil have it, 18.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 37 recipes with peanut oil have it, 21.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[cornmeal](../ingredients/cornmeal.md)**: 4 of our 37 recipes with peanut oil have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 37 recipes with peanut oil have it, 12.6 times as often as by chance
 - **[hot sauce](../ingredients/hot-sauce.md)**: 3 of our 37 recipes with peanut oil have it, 9.9 times as often as by chance
 - **[beef](../ingredients/beef.md)**: 4 of our 37 recipes with peanut oil have it, 5.2 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 4 of our 37 recipes with peanut oil have it, 4.8 times as often as by chance

@@ -21,14 +21,14 @@ clove: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 - **[tomato](../ingredients/tomato.md)**: 207 of our 941 recipes with garlic have it, 2.5 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 167 of our 941 recipes with garlic have it, 2.8 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 152 of our 941 recipes with garlic have it, 2.9 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 188 of our 941 recipes with garlic have it, 2.4 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 92 of our 941 recipes with garlic have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[parsley](../ingredients/parsley.md)**: 188 of our 941 recipes with garlic have it, 2.4 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 129 of our 941 recipes with garlic have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[tomato paste](../ingredients/tomato-paste.md)**: 111 of our 941 recipes with garlic have it, 3.2 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 138 of our 941 recipes with garlic have it, 2.7 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 87 of our 941 recipes with garlic have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 75 of our 941 recipes with garlic have it, 3.1 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 82 of our 941 recipes with garlic have it, 2.8 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 75 of our 941 recipes with garlic have it, 3.0 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 82 of our 941 recipes with garlic have it, 2.9 times as often as by chance
 
 ## In spice mixes and flavour bases
 

@@ -21,7 +21,7 @@ decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[baguette](../ingredients/baguette.md)**: 4 of our 13 recipes with gruyère have it, 67.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[baguette](../ingredients/baguette.md)**: 4 of our 13 recipes with gruyère have it, 68.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[nutmeg](../ingredients/nutmeg.md)**: 6 of our 13 recipes with gruyère have it, 11.1 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 13 recipes with gruyère have it, 6.7 times as often as by chance
 - **[kirsch](../ingredients/kirsch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes

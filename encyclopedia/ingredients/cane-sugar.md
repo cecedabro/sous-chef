@@ -13,7 +13,7 @@ Sugar obtained from sugar cane. [Wikipedia](https://en.wikipedia.org/wiki/Cane_s
 
 ## Goes with
 
-- **[margarine](../ingredients/margarine.md)**: 3 of our 7 recipes with cane sugar have it, 12.9 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 3 of our 7 recipes with cane sugar have it, 13.0 times as often as by chance
 - **[spelt flour](../ingredients/spelt-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[onion powder](../ingredients/onion-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

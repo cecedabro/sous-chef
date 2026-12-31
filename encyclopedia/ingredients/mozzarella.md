@@ -30,15 +30,15 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[basil](../ingredients/basil.md)**: 21 of our 62 recipes with mozzarella have it, 12.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[ricotta](../ingredients/ricotta.md)**: 11 of our 62 recipes with mozzarella have it, 25.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.62)
-- **[pizza sauce](../ingredients/pizza-sauce.md)**: 4 of our 62 recipes with mozzarella have it, 59.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[marinara sauce](../ingredients/marinara-sauce.md)**: 5 of our 62 recipes with mozzarella have it, 28.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[pepperoni](../ingredients/pepperoni.md)**: 4 of our 62 recipes with mozzarella have it, 37.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[pizza dough](../ingredients/pizza-dough.md)**: 3 of our 62 recipes with mozzarella have it, 37.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[cottage cheese](../ingredients/cottage-cheese.md)**: 4 of our 62 recipes with mozzarella have it, 19.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[oregano](../ingredients/oregano.md)**: 13 of our 62 recipes with mozzarella have it, 6.8 times as often as by chance
+- **[ricotta](../ingredients/ricotta.md)**: 11 of our 62 recipes with mozzarella have it, 25.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.62)
+- **[pizza sauce](../ingredients/pizza-sauce.md)**: 4 of our 62 recipes with mozzarella have it, 60.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[marinara sauce](../ingredients/marinara-sauce.md)**: 5 of our 62 recipes with mozzarella have it, 28.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[pepperoni](../ingredients/pepperoni.md)**: 4 of our 62 recipes with mozzarella have it, 37.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[pizza dough](../ingredients/pizza-dough.md)**: 3 of our 62 recipes with mozzarella have it, 37.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[cottage cheese](../ingredients/cottage-cheese.md)**: 4 of our 62 recipes with mozzarella have it, 20.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[oregano](../ingredients/oregano.md)**: 13 of our 62 recipes with mozzarella have it, 6.9 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 8 of our 62 recipes with mozzarella have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[italian sausage](../ingredients/italian-sausage.md)**: 3 of our 62 recipes with mozzarella have it, 20.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[italian sausage](../ingredients/italian-sausage.md)**: 3 of our 62 recipes with mozzarella have it, 20.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[tomato sauce](../ingredients/tomato-sauce.md)**: 8 of our 62 recipes with mozzarella have it, 11.3 times as often as by chance
 - **[italian seasoning](../ingredients/italian-seasoning.md)**: 3 of our 62 recipes with mozzarella have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes

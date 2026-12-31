@@ -26,17 +26,17 @@ cube: about 4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda
 
 ## Goes with
 
-- **[palm oil](../ingredients/palm-oil.md)**: 38 of our 104 recipes with stock cube have it, 23.5 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 23 of our 104 recipes with stock cube have it, 25.6 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 14 of our 104 recipes with stock cube have it, 14.8 times as often as by chance
-- **[habanero](../ingredients/habanero.md)**: 12 of our 104 recipes with stock cube have it, 16.7 times as often as by chance
-- **[dried fish](../ingredients/dried-fish.md)**: 7 of our 104 recipes with stock cube have it, 34.6 times as often as by chance
-- **[potash](../ingredients/potash.md)**: 7 of our 104 recipes with stock cube have it, 31.1 times as often as by chance
-- **[locust bean](../ingredients/locust-bean.md)**: 7 of our 104 recipes with stock cube have it, 28.3 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 9 of our 104 recipes with stock cube have it, 16.7 times as often as by chance
-- **[stockfish](../ingredients/stockfish.md)**: 5 of our 104 recipes with stock cube have it, 37.1 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 38 of our 104 recipes with stock cube have it, 23.6 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 23 of our 104 recipes with stock cube have it, 25.7 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 14 of our 104 recipes with stock cube have it, 14.9 times as often as by chance
+- **[habanero](../ingredients/habanero.md)**: 12 of our 104 recipes with stock cube have it, 16.8 times as often as by chance
+- **[dried fish](../ingredients/dried-fish.md)**: 7 of our 104 recipes with stock cube have it, 34.8 times as often as by chance
+- **[potash](../ingredients/potash.md)**: 7 of our 104 recipes with stock cube have it, 31.3 times as often as by chance
+- **[locust bean](../ingredients/locust-bean.md)**: 7 of our 104 recipes with stock cube have it, 28.5 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 9 of our 104 recipes with stock cube have it, 16.8 times as often as by chance
+- **[stockfish](../ingredients/stockfish.md)**: 5 of our 104 recipes with stock cube have it, 37.3 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 27 of our 104 recipes with stock cube have it, 3.0 times as often as by chance
-- **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 104 recipes with stock cube have it, 24.7 times as often as by chance
+- **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 104 recipes with stock cube have it, 24.9 times as often as by chance
 - **[chili pepper](../ingredients/chili-pepper.md)**: 13 of our 104 recipes with stock cube have it, 5.5 times as often as by chance
 - **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes

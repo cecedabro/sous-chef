@@ -8,7 +8,7 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[paprika](../ingredients/paprika.md)**: 3 of our 3 recipes with paella rice have it, 18.4 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 3 of our 3 recipes with paella rice have it, 18.5 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 3 of our 3 recipes with paella rice have it, 6.5 times as often as by chance
 
 ## Cuisines that use it most

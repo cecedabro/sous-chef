@@ -30,9 +30,9 @@ piece: about 185 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/u
 
 ## Goes with
 
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 7 of our 15 recipes with pork chop have it, 25.7 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 5 of our 15 recipes with pork chop have it, 36.7 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 4 of our 15 recipes with pork chop have it, 7.8 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 7 of our 15 recipes with pork chop have it, 25.9 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 5 of our 15 recipes with pork chop have it, 36.9 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 4 of our 15 recipes with pork chop have it, 7.9 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 15 recipes with pork chop have it, 5.1 times as often as by chance
 
 ## Nutrition per 100 g

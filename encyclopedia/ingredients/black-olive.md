@@ -17,16 +17,16 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[lettuce](../ingredients/lettuce.md)**: 7 of our 29 recipes with black olive have it, 27.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 8 of our 29 recipes with black olive have it, 27.2 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 7 of our 29 recipes with black olive have it, 28.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 8 of our 29 recipes with black olive have it, 27.3 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 17 of our 29 recipes with black olive have it, 3.8 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 13 of our 29 recipes with black olive have it, 5.1 times as often as by chance
-- **[capers](../ingredients/capers.md)**: 3 of our 29 recipes with black olive have it, 17.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[salsa](../ingredients/salsa.md)**: 3 of our 29 recipes with black olive have it, 36.8 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 29 recipes with black olive have it, 8.0 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 8 of our 29 recipes with black olive have it, 3.4 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 3 of our 29 recipes with black olive have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[salsa](../ingredients/salsa.md)**: 3 of our 29 recipes with black olive have it, 37.0 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 29 recipes with black olive have it, 7.8 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 8 of our 29 recipes with black olive have it, 3.3 times as often as by chance
 - **[rice](../ingredients/rice.md)**: 5 of our 29 recipes with black olive have it, 4.1 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 3 of our 29 recipes with black olive have it, 6.7 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 3 of our 29 recipes with black olive have it, 6.8 times as often as by chance
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[artichoke heart](../ingredients/artichoke-heart.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[tortilla chips](../ingredients/tortilla-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

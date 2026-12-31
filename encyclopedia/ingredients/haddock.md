@@ -24,6 +24,8 @@ fillet: about 193 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/
 
 ## Goes with
 
+- **[potato](../ingredients/potato.md)**: 3 of our 4 recipes with haddock have it, 10.4 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 3 of our 4 recipes with haddock have it, 9.1 times as often as by chance
 - **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[salt pork](../ingredients/salt-pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -80,10 +82,12 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/haddock](https://www.britannica.com/animal/haddock) · [GBIF 2415822](https://www.gbif.org/species/2415822) · [NCBI taxonomy 8056](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8056)
 
-## Recipes (2)
+## Recipes (4)
 
 - [Stoofpot met schelvis](../../catalogue/recipes/nl/stoofpot-met-schelvis.md)
+- [Fish Chowder](../../catalogue/boston/fish-chowder.md)
 - [Fish and Chips](../../catalogue/recipes/f/fish-and-chips.md)
+- [German Chowder](../../catalogue/boston/german-chowder.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

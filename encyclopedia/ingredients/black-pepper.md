@@ -17,18 +17,18 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[parsley](../ingredients/parsley.md)**: 232 of our 1364 recipes with black pepper have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[thyme](../ingredients/thyme.md)**: 131 of our 1364 recipes with black pepper have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[olive oil](../ingredients/olive-oil.md)**: 393 of our 1364 recipes with black pepper have it, 1.9 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 123 of our 1364 recipes with black pepper have it, 2.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[cumin](../ingredients/cumin.md)**: 145 of our 1364 recipes with black pepper have it, 1.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[paprika](../ingredients/paprika.md)**: 151 of our 1364 recipes with black pepper have it, 2.0 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 133 of our 1364 recipes with black pepper have it, 1.9 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 80 of our 1364 recipes with black pepper have it, 2.3 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 96 of our 1364 recipes with black pepper have it, 2.0 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 87 of our 1364 recipes with black pepper have it, 2.1 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 150 of our 1364 recipes with black pepper have it, 1.7 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 96 of our 1364 recipes with black pepper have it, 1.9 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 236 of our 1385 recipes with black pepper have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[thyme](../ingredients/thyme.md)**: 131 of our 1385 recipes with black pepper have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[olive oil](../ingredients/olive-oil.md)**: 393 of our 1385 recipes with black pepper have it, 1.9 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 127 of our 1385 recipes with black pepper have it, 2.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[cumin](../ingredients/cumin.md)**: 145 of our 1385 recipes with black pepper have it, 1.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[paprika](../ingredients/paprika.md)**: 151 of our 1385 recipes with black pepper have it, 2.0 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 134 of our 1385 recipes with black pepper have it, 1.9 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 80 of our 1385 recipes with black pepper have it, 2.2 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 96 of our 1385 recipes with black pepper have it, 2.0 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 154 of our 1385 recipes with black pepper have it, 1.7 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 87 of our 1385 recipes with black pepper have it, 2.1 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 96 of our 1385 recipes with black pepper have it, 1.9 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 23 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 11 of our own recipes
 - **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 11 of our own recipes
@@ -94,7 +94,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/black-pepper-plant](https://www.britannica.com/plant/black-pepper-plant) · [GBIF 3086357](https://www.gbif.org/species/3086357) · [NCBI taxonomy 13216](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=13216) · [World Flora Online wfo-0000486494](https://www.worldfloraonline.org/taxon/wfo-0000486494)
 
-## Recipes (1364)
+## Recipes (1385)
 
 - [Char Sui (Asian Barbecued Pork)](../../catalogue/recipes/c/char-sui-asian-barbecued-pork.md)
 - [Long Island Roast Duckling](../../catalogue/recipes/l/long-island-roast-duckling.md)

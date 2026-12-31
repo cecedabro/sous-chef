@@ -17,18 +17,18 @@ piece large: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 202
 
 ## Goes with
 
-- **[white wine](../ingredients/white-wine.md)**: 18 of our 87 recipes with shallot have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[galangal](../ingredients/galangal.md)**: 6 of our 87 recipes with shallot have it, 39.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[lemongrass](../ingredients/lemongrass.md)**: 7 of our 87 recipes with shallot have it, 21.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[candlenut](../ingredients/candlenut.md)**: 4 of our 87 recipes with shallot have it, 42.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[tarragon](../ingredients/tarragon.md)**: 6 of our 87 recipes with shallot have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[shrimp paste](../ingredients/shrimp-paste.md)**: 4 of our 87 recipes with shallot have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[white wine](../ingredients/white-wine.md)**: 18 of our 87 recipes with shallot have it, 11.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[galangal](../ingredients/galangal.md)**: 6 of our 87 recipes with shallot have it, 40.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[lemongrass](../ingredients/lemongrass.md)**: 7 of our 87 recipes with shallot have it, 22.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[candlenut](../ingredients/candlenut.md)**: 4 of our 87 recipes with shallot have it, 42.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[tarragon](../ingredients/tarragon.md)**: 6 of our 87 recipes with shallot have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[shrimp paste](../ingredients/shrimp-paste.md)**: 4 of our 87 recipes with shallot have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 87 recipes with shallot have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[parsley](../ingredients/parsley.md)**: 20 of our 87 recipes with shallot have it, 2.8 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 12 of our 87 recipes with shallot have it, 4.0 times as often as by chance
 - **[mushroom](../ingredients/mushroom.md)**: 7 of our 87 recipes with shallot have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 7 of our 87 recipes with shallot have it, 6.8 times as often as by chance
-- **[bouquet garni](../ingredients/bouquet-garni.md)**: 3 of our 87 recipes with shallot have it, 22.8 times as often as by chance
+- **[bouquet garni](../ingredients/bouquet-garni.md)**: 3 of our 87 recipes with shallot have it, 22.9 times as often as by chance
 - **[champagne vinegar](../ingredients/champagne-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[demi-glace](../ingredients/demi-glace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -106,11 +106,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Asparagus Soup](../../catalogue/recipes/a/asparagus-soup.md)
 - [Hartshorne Catsup for Sea-stores](../../catalogue/recipes/h/hartshorne-catsup-for-sea-stores.md)
 - [Mock Béarnaise Sauce](../../catalogue/recipes/m/mock-bearnaise-sauce.md)
-- [French mustard sauce porkchops (Côtes de porc charcutières)](../../catalogue/public-domain/french-mustard-sauce-porkchops.md)
 - [Seared Duck Breast with Pinot Noir Reduction](../../catalogue/recipes/s/seared-duck-breast-with-pinot-noir-reduction.md)
 - [Wilted Greens](../../catalogue/recipes/w/wilted-greens.md)
 - [Beurre à la Bourguignonne (Garlic Scallion Butter)](../../catalogue/recipes/b/beurre-a-la-bourguignonne-garlic-scallion-butter.md)
 - [Garlic Butter Sauce](../../catalogue/recipes/g/garlic-butter-sauce.md)
+- [Kousenband voor Surinaamse roti](../../catalogue/recipes/nl/kousenband-voor-surinaamse-roti.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

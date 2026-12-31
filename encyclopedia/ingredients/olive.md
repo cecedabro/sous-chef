@@ -21,12 +21,13 @@ Fruit of the olive tree. [Wikipedia](https://en.wikipedia.org/wiki/Olive) · [Wi
 
 ## Goes with
 
-- **[capers](../ingredients/capers.md)**: 4 of our 17 recipes with olive have it, 40.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[feta](../ingredients/feta.md)**: 3 of our 17 recipes with olive have it, 34.0 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 4 of our 17 recipes with olive have it, 40.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[feta](../ingredients/feta.md)**: 3 of our 17 recipes with olive have it, 34.2 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 5 of our 17 recipes with olive have it, 10.5 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 4 of our 17 recipes with olive have it, 7.7 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 6 of our 17 recipes with olive have it, 4.1 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 6 of our 17 recipes with olive have it, 4.0 times as often as by chance
 - **[cheese](../ingredients/cheese.md)**: 3 of our 17 recipes with olive have it, 7.4 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 17 recipes with olive have it, 2.7 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[cumin](../ingredients/cumin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[caper berry](../ingredients/caper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

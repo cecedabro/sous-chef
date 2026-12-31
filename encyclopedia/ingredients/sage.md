@@ -16,9 +16,9 @@ Latin: *Salvia officinalis*. [Wikipedia](https://en.wikipedia.org/wiki/Salvia_of
 - **[rosemary](../ingredients/rosemary.md)**: 7 of our 21 recipes with sage have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[thyme](../ingredients/thyme.md)**: 5 of our 21 recipes with sage have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[oregano](../ingredients/oregano.md)**: 4 of our 21 recipes with sage have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[parmesan](../ingredients/parmesan.md)**: 4 of our 21 recipes with sage have it, 6.6 times as often as by chance
-- **[cream cheese](../ingredients/cream-cheese.md)**: 3 of our 21 recipes with sage have it, 10.0 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 4 of our 21 recipes with sage have it, 5.5 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 4 of our 21 recipes with sage have it, 6.7 times as often as by chance
+- **[cream cheese](../ingredients/cream-cheese.md)**: 3 of our 21 recipes with sage have it, 10.1 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 4 of our 21 recipes with sage have it, 5.3 times as often as by chance
 - **[savory](../ingredients/savory.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
 - **[marjoram](../ingredients/marjoram.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 2 of our own recipes
 - **[cornbread](../ingredients/cornbread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes

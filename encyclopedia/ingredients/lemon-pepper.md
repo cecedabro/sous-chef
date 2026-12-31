@@ -19,16 +19,16 @@ Seasoning made from granulated lemon zest and cracked black peppercorns. [Wikipe
 
 ## Goes with
 
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 12 of our 17 recipes with lemon pepper have it, 13.6 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 8 of our 17 recipes with lemon pepper have it, 18.1 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 7 of our 17 recipes with lemon pepper have it, 14.9 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 5 of our 17 recipes with lemon pepper have it, 24.7 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 8 of our 17 recipes with lemon pepper have it, 8.6 times as often as by chance
-- **[chili powder](../ingredients/chili-powder.md)**: 3 of our 17 recipes with lemon pepper have it, 15.7 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 12 of our 17 recipes with lemon pepper have it, 13.5 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 8 of our 17 recipes with lemon pepper have it, 18.3 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 7 of our 17 recipes with lemon pepper have it, 15.0 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 5 of our 17 recipes with lemon pepper have it, 24.9 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 8 of our 17 recipes with lemon pepper have it, 8.7 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 3 of our 17 recipes with lemon pepper have it, 15.8 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 17 recipes with lemon pepper have it, 6.8 times as often as by chance
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 17 recipes with lemon pepper have it, 9.1 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 4 of our 17 recipes with lemon pepper have it, 5.6 times as often as by chance
-- **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 17 recipes with lemon pepper have it, 7.6 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 4 of our 17 recipes with lemon pepper have it, 5.7 times as often as by chance
+- **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 17 recipes with lemon pepper have it, 7.7 times as often as by chance
 - **[dill](../ingredients/dill.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes

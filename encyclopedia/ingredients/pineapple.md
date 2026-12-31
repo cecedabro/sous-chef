@@ -26,10 +26,10 @@ piece: about 665 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[orange](../ingredients/orange.md)**: 4 of our 24 recipes with pineapple have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[banana](../ingredients/banana.md)**: 4 of our 24 recipes with pineapple have it, 10.0 times as often as by chance
-- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 24 recipes with pineapple have it, 16.5 times as often as by chance
-- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 24 recipes with pineapple have it, 7.1 times as often as by chance
+- **[orange](../ingredients/orange.md)**: 4 of our 24 recipes with pineapple have it, 16.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[banana](../ingredients/banana.md)**: 4 of our 24 recipes with pineapple have it, 10.1 times as often as by chance
+- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 24 recipes with pineapple have it, 16.6 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 24 recipes with pineapple have it, 7.2 times as often as by chance
 - **[dried mango](../ingredients/dried-mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); not in our own recipes
 - **[banana chips](../ingredients/banana-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes

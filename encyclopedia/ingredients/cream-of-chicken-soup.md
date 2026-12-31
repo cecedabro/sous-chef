@@ -13,7 +13,7 @@
 
 ## Goes with
 
-- **[cheddar](../ingredients/cheddar.md)**: 3 of our 7 recipes with cream of chicken soup have it, 30.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[cheddar](../ingredients/cheddar.md)**: 3 of our 7 recipes with cream of chicken soup have it, 30.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[chicken](../ingredients/chicken.md)**: 3 of our 7 recipes with cream of chicken soup have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.69); in 1 of our own recipes
 - **[cream of celery soup](../ingredients/cream-of-celery-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes

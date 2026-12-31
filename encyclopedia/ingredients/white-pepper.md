@@ -24,7 +24,7 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[dill](../ingredients/dill.md)**: 4 of our 47 recipes with white pepper have it, 6.6 times as often as by chance
 - **[yogurt](../ingredients/yogurt.md)**: 5 of our 47 recipes with white pepper have it, 4.6 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 6 of our 47 recipes with white pepper have it, 3.7 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 4 of our 47 recipes with white pepper have it, 5.3 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 4 of our 47 recipes with white pepper have it, 5.4 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 6 of our 47 recipes with white pepper have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[cumin](../ingredients/cumin.md)**: 5 of our 47 recipes with white pepper have it, 1.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[green peppercorn](../ingredients/green-peppercorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
@@ -101,8 +101,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Romanian Grilled Sausages (Mititei)](../../catalogue/recipes/r/romanian-grilled-sausages-mititei.md)
 - [Basic Lasagna](../../catalogue/recipes/b/basic-lasagna.md)
 - [Cauliflower Rice](../../catalogue/recipes/c/cauliflower-rice.md)
-- [Velouté Sauce](../../catalogue/recipes/v/veloute-sauce.md)
 - [Quiche Batter](../../catalogue/recipes/q/quiche-batter.md)
+- [Velouté Sauce](../../catalogue/recipes/v/veloute-sauce.md)
 - [Chicken Barbecue Sauce](../../catalogue/recipes/c/chicken-barbecue-sauce.md)
 - [Potato Stew](../../catalogue/recipes/p/potato-stew.md)
 - [Swedish Cabbage Soup (Kålsoppa)](../../catalogue/recipes/s/swedish-cabbage-soup-kalsoppa.md)

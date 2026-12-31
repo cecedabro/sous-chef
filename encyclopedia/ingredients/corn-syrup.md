@@ -17,15 +17,15 @@ decilitre: about 138.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[pecan](../ingredients/pecan.md)**: 5 of our 20 recipes with corn syrup have it, 39.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[pecan](../ingredients/pecan.md)**: 5 of our 20 recipes with corn syrup have it, 40.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 20 recipes with corn syrup have it, 7.4 times as often as by chance
-- **[peanut](../ingredients/peanut.md)**: 3 of our 20 recipes with corn syrup have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 20 recipes with corn syrup have it, 22.6 times as often as by chance
+- **[peanut](../ingredients/peanut.md)**: 3 of our 20 recipes with corn syrup have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 20 recipes with corn syrup have it, 22.7 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 20 recipes with corn syrup have it, 7.1 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 5 of our 20 recipes with corn syrup have it, 7.5 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 5 of our 20 recipes with corn syrup have it, 7.6 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 11 of our 20 recipes with corn syrup have it, 2.8 times as often as by chance
-- **[peanut butter](../ingredients/peanut-butter.md)**: 3 of our 20 recipes with corn syrup have it, 12.4 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 20 recipes with corn syrup have it, 6.8 times as often as by chance
+- **[peanut butter](../ingredients/peanut-butter.md)**: 3 of our 20 recipes with corn syrup have it, 12.5 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 20 recipes with corn syrup have it, 6.7 times as often as by chance
 - **[popcorn](../ingredients/popcorn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[horseradish](../ingredients/horseradish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes

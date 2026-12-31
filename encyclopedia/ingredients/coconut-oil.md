@@ -18,7 +18,7 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Goes with
 
 - **[turmeric](../ingredients/turmeric.md)**: 4 of our 17 recipes with coconut oil have it, 7.0 times as often as by chance
-- **[chile powder](../ingredients/chile-powder.md)**: 3 of our 17 recipes with coconut oil have it, 9.6 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 3 of our 17 recipes with coconut oil have it, 9.7 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 5 of our 17 recipes with coconut oil have it, 3.7 times as often as by chance
 - **[coconut flour](../ingredients/coconut-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); in 1 of our own recipes
 - **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes

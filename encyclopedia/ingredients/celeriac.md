@@ -29,12 +29,12 @@ decilitre: about 65.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[leek](../ingredients/leek.md)**: 9 of our 12 recipes with celeriac have it, 46.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[carrot](../ingredients/carrot.md)**: 9 of our 12 recipes with celeriac have it, 11.7 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 12 recipes with celeriac have it, 13.0 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 3 of our 12 recipes with celeriac have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[leek](../ingredients/leek.md)**: 9 of our 12 recipes with celeriac have it, 47.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[carrot](../ingredients/carrot.md)**: 9 of our 12 recipes with celeriac have it, 11.6 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 12 recipes with celeriac have it, 12.7 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 12 recipes with celeriac have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[potato](../ingredients/potato.md)**: 5 of our 12 recipes with celeriac have it, 5.8 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 12 recipes with celeriac have it, 13.5 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 12 recipes with celeriac have it, 13.4 times as often as by chance
 - **[parsley root](../ingredients/parsley-root.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); in 1 of our own recipes
 - **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[jerusalem artichoke](../ingredients/jerusalem-artichoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes

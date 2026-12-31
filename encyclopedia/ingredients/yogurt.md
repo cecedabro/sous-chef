@@ -33,13 +33,13 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[mint](../ingredients/mint.md)**: 14 of our 108 recipes with yogurt have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[cumin](../ingredients/cumin.md)**: 24 of our 108 recipes with yogurt have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[garam masala](../ingredients/garam-masala.md)**: 7 of our 108 recipes with yogurt have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[mustard oil](../ingredients/mustard-oil.md)**: 3 of our 108 recipes with yogurt have it, 25.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[mustard oil](../ingredients/mustard-oil.md)**: 3 of our 108 recipes with yogurt have it, 25.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[dill](../ingredients/dill.md)**: 11 of our 108 recipes with yogurt have it, 7.9 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 13 of our 108 recipes with yogurt have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[turmeric](../ingredients/turmeric.md)**: 12 of our 108 recipes with yogurt have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[cilantro](../ingredients/cilantro.md)**: 16 of our 108 recipes with yogurt have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[cardamom](../ingredients/cardamom.md)**: 8 of our 108 recipes with yogurt have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[chile powder](../ingredients/chile-powder.md)**: 8 of our 108 recipes with yogurt have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[chile powder](../ingredients/chile-powder.md)**: 8 of our 108 recipes with yogurt have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 8 of our 108 recipes with yogurt have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[tikka masala paste](../ingredients/tikka-masala-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes

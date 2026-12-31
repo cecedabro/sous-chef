@@ -2,7 +2,7 @@
 
 No heat.
 
-Words we look for: rest, stand, rise, prove, proof. Named in 703 of 4627 recipes.
+Words we look for: rest, stand, rise, prove, proof. Named in 703 of 4654 recipes.
 
 ## Ingredients that get this most
 

@@ -123,6 +123,7 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 | 116 | 2026-12-28 | The new filter, the calmer recipe page and cooking one step at a time are built like mock-up 23 | Cédric: "put it all live and I trust your judgement" | Agreed |
 | 117 | 2026-12-28 | A model may look for wrong ingredient pictures, but only makes a list. A person judges it, and only then a picture is painted again | Cédric: "Don't let the pc re-design the ingredients on its own" | Agreed |
 | 118 | 2026-12-28 | One painter for all pictures: Z-Image Turbo | He looked at two painters without knowing which was which, and chose this one in five of six dishes; the sixth was a tie | Proposed |
+| 119 | 2026-12-31 | After a photo of groceries or a receipt, the app asks about every food one by one. Nothing goes into the kitchen without a tap, and there is no "yes to all" | Cédric: "human in the loop principle" | Agreed |
 
 ## Still open
 
@@ -138,11 +139,11 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 
 ## Where we are
 
-*31 December 2026, version 0.15.0. The steps are those of the [build plan](05-build-plan.md).*
+*31 December 2026, version 0.16.0. The steps are those of the [build plan](05-build-plan.md).*
 
 | Part | State |
 |---|---|
-| Mock-ups | [29 rounds](../mockup/journey/README.md). The look is fixed: Dutch master |
+| Mock-ups | [30 rounds](../mockup/journey/README.md). The look is fixed: Dutch master |
 | Foundation | 1,734 ingredients, linked to real sources ([the counts](data-report.md)). 88% of the recipe lines matched with confidence, goal 95% |
 | Engine | Built: matching, amounts, taste, nutrition with what is lost by cooking, safety rules, tools, effort, unusual ideas, the [encyclopedia](../encyclopedia/README.md) |
 | [The app](08-app.md) | Live at home: kitchen, cook with filters, recipe, cooking step by step, shopping, learn, week, accounts |

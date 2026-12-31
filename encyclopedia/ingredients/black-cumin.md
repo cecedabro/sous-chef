@@ -13,7 +13,7 @@ Species of annual flowering plant in the family Ranunculaceae. Latin: *Nigella s
 
 ## Goes with
 
-- **[yeast](../ingredients/yeast.md)**: 3 of our 4 recipes with black cumin have it, 62.0 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 3 of our 4 recipes with black cumin have it, 62.3 times as often as by chance
 
 ## In spice mixes and flavour bases
 

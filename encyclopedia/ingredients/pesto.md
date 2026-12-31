@@ -26,8 +26,8 @@ Sauce made from basil, pine nuts, Parmigiano Reggiano, olive oil, and garlic. [W
 
 ## Goes with
 
-- **[parmesan](../ingredients/parmesan.md)**: 3 of our 7 recipes with pesto have it, 14.9 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 7 recipes with pesto have it, 4.6 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 3 of our 7 recipes with pesto have it, 15.0 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 7 recipes with pesto have it, 4.7 times as often as by chance
 - **[mozzarella](../ingredients/mozzarella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[sun dried tomato](../ingredients/sun-dried-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[bocconcini](../ingredients/bocconcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

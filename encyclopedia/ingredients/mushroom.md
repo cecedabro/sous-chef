@@ -29,7 +29,7 @@ decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../da
 
 ## Goes with
 
-- **[shiitake](../ingredients/shiitake.md)**: 3 of our 107 recipes with mushroom have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[shiitake](../ingredients/shiitake.md)**: 3 of our 107 recipes with mushroom have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[cheese](../ingredients/cheese.md)**: 12 of our 107 recipes with mushroom have it, 4.7 times as often as by chance
 - **[ham](../ingredients/ham.md)**: 8 of our 107 recipes with mushroom have it, 7.2 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 12 of our 107 recipes with mushroom have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
@@ -37,10 +37,10 @@ decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../da
 - **[bacon](../ingredients/bacon.md)**: 12 of our 107 recipes with mushroom have it, 4.3 times as often as by chance
 - **[leek](../ingredients/leek.md)**: 9 of our 107 recipes with mushroom have it, 5.3 times as often as by chance
 - **[shallot](../ingredients/shallot.md)**: 7 of our 107 recipes with mushroom have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[bean sprout](../ingredients/bean-sprout.md)**: 6 of our 107 recipes with mushroom have it, 8.1 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 6 of our 107 recipes with mushroom have it, 8.2 times as often as by chance
 - **[white wine](../ingredients/white-wine.md)**: 9 of our 107 recipes with mushroom have it, 4.5 times as often as by chance
-- **[cream](../ingredients/cream.md)**: 9 of our 107 recipes with mushroom have it, 4.1 times as often as by chance
-- **[raw meat](../ingredients/raw-meat.md)**: 3 of our 107 recipes with mushroom have it, 16.2 times as often as by chance
+- **[raw meat](../ingredients/raw-meat.md)**: 3 of our 107 recipes with mushroom have it, 16.3 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 20 of our 107 recipes with mushroom have it, 2.3 times as often as by chance
 - **[mushroom stock](../ingredients/mushroom-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[dried porcini](../ingredients/dried-porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes

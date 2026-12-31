@@ -25,9 +25,9 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[cardamom](../ingredients/cardamom.md)**: 4 of our 13 recipes with tea have it, 17.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[cloves](../ingredients/cloves.md)**: 3 of our 13 recipes with tea have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 13 recipes with tea have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[cardamom](../ingredients/cardamom.md)**: 4 of our 13 recipes with tea have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[cloves](../ingredients/cloves.md)**: 3 of our 13 recipes with tea have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 13 recipes with tea have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[lemonade](../ingredients/lemonade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[orange juice](../ingredients/orange-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

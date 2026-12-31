@@ -17,15 +17,15 @@ decilitre: about 48.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[garlic powder](../ingredients/garlic-powder.md)**: 24 of our 34 recipes with onion powder have it, 25.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.74)
-- **[paprika](../ingredients/paprika.md)**: 11 of our 34 recipes with onion powder have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[garlic powder](../ingredients/garlic-powder.md)**: 24 of our 34 recipes with onion powder have it, 25.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.74)
+- **[paprika](../ingredients/paprika.md)**: 11 of our 34 recipes with onion powder have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 10 of our 34 recipes with onion powder have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[thyme](../ingredients/thyme.md)**: 7 of our 34 recipes with onion powder have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[thyme](../ingredients/thyme.md)**: 7 of our 34 recipes with onion powder have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 5 of our 34 recipes with onion powder have it, 12.4 times as often as by chance
-- **[seasoned salt](../ingredients/seasoned-salt.md)**: 4 of our 34 recipes with onion powder have it, 18.8 times as often as by chance
-- **[buttermilk](../ingredients/buttermilk.md)**: 4 of our 34 recipes with onion powder have it, 11.3 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 4 of our 34 recipes with onion powder have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[mustard powder](../ingredients/mustard-powder.md)**: 3 of our 34 recipes with onion powder have it, 12.0 times as often as by chance
+- **[seasoned salt](../ingredients/seasoned-salt.md)**: 4 of our 34 recipes with onion powder have it, 18.9 times as often as by chance
+- **[buttermilk](../ingredients/buttermilk.md)**: 4 of our 34 recipes with onion powder have it, 11.4 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 4 of our 34 recipes with onion powder have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[mustard powder](../ingredients/mustard-powder.md)**: 3 of our 34 recipes with onion powder have it, 12.1 times as often as by chance
 - **[allspice](../ingredients/allspice.md)**: 3 of our 34 recipes with onion powder have it, 7.9 times as often as by chance
 - **[chili powder](../ingredients/chili-powder.md)**: 3 of our 34 recipes with onion powder have it, 7.9 times as often as by chance
 - **[tomato sauce](../ingredients/tomato-sauce.md)**: 3 of our 34 recipes with onion powder have it, 7.7 times as often as by chance

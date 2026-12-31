@@ -30,12 +30,12 @@ piece: about 65 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 
 ## Goes with
 
-- **[dried apple](../ingredients/dried-apple.md)**: 5 of our 10 recipes with cornbread have it, 231.3 times as often as by chance
-- **[dried cranberry](../ingredients/dried-cranberry.md)**: 3 of our 10 recipes with cornbread have it, 231.3 times as often as by chance
-- **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 10 recipes with cornbread have it, 77.1 times as often as by chance
-- **[jam](../ingredients/jam.md)**: 4 of our 10 recipes with cornbread have it, 66.1 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 4 of our 10 recipes with cornbread have it, 27.6 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 10 recipes with cornbread have it, 14.1 times as often as by chance
+- **[dried apple](../ingredients/dried-apple.md)**: 5 of our 10 recipes with cornbread have it, 232.7 times as often as by chance
+- **[dried cranberry](../ingredients/dried-cranberry.md)**: 3 of our 10 recipes with cornbread have it, 232.7 times as often as by chance
+- **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 10 recipes with cornbread have it, 77.6 times as often as by chance
+- **[jam](../ingredients/jam.md)**: 4 of our 10 recipes with cornbread have it, 66.5 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 4 of our 10 recipes with cornbread have it, 27.8 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 4 of our 10 recipes with cornbread have it, 14.2 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 3 of our 10 recipes with cornbread have it, 8.8 times as often as by chance
 - **[poultry seasoning](../ingredients/poultry-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes

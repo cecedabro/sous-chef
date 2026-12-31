@@ -17,7 +17,7 @@ Food powder. [Wikipedia](https://en.wikipedia.org/wiki/Custard_powder) · [Wikid
 
 ## Goes with
 
-- **[milk](../ingredients/milk.md)**: 3 of our 4 recipes with custard powder have it, 6.4 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 3 of our 4 recipes with custard powder have it, 6.2 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[sponge cake](../ingredients/sponge-cake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
@@ -25,7 +25,6 @@ Food powder. [Wikipedia](https://en.wikipedia.org/wiki/Custard_powder) · [Wikid
 - **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[cream](../ingredients/cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
 ## Choosing and keeping
 

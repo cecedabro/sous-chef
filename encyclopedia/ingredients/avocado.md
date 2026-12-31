@@ -17,11 +17,12 @@ piece large: about 220 g ([Norwegian Food Composition Table (Matvaretabellen) 20
 
 ## Goes with
 
-- **[lime juice](../ingredients/lime-juice.md)**: 7 of our 23 recipes with avocado have it, 17.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[salsa](../ingredients/salsa.md)**: 3 of our 23 recipes with avocado have it, 46.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[lime](../ingredients/lime.md)**: 4 of our 23 recipes with avocado have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[lime juice](../ingredients/lime-juice.md)**: 7 of our 23 recipes with avocado have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[salsa](../ingredients/salsa.md)**: 3 of our 23 recipes with avocado have it, 46.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[lime](../ingredients/lime.md)**: 4 of our 23 recipes with avocado have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[cilantro](../ingredients/cilantro.md)**: 7 of our 23 recipes with avocado have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[red onion](../ingredients/red-onion.md)**: 4 of our 23 recipes with avocado have it, 10.9 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 23 recipes with avocado have it, 6.6 times as often as by chance
 - **[alfalfa](../ingredients/alfalfa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes

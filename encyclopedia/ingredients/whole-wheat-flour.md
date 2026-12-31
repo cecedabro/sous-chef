@@ -21,14 +21,13 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[baking powder](../ingredients/baking-powder.md)**: 9 of our 27 recipes with whole wheat flour have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[rolled oats](../ingredients/rolled-oats.md)**: 4 of our 27 recipes with whole wheat flour have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[baking soda](../ingredients/baking-soda.md)**: 5 of our 27 recipes with whole wheat flour have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[buttermilk](../ingredients/buttermilk.md)**: 3 of our 27 recipes with whole wheat flour have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[baking powder](../ingredients/baking-powder.md)**: 9 of our 27 recipes with whole wheat flour have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[rolled oats](../ingredients/rolled-oats.md)**: 4 of our 27 recipes with whole wheat flour have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[baking soda](../ingredients/baking-soda.md)**: 5 of our 27 recipes with whole wheat flour have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[buttermilk](../ingredients/buttermilk.md)**: 3 of our 27 recipes with whole wheat flour have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[yeast](../ingredients/yeast.md)**: 3 of our 27 recipes with whole wheat flour have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[milk](../ingredients/milk.md)**: 10 of our 27 recipes with whole wheat flour have it, 3.2 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 10 of our 27 recipes with whole wheat flour have it, 3.1 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 27 recipes with whole wheat flour have it, 2.4 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 8 of our 27 recipes with whole wheat flour have it, 1.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[wheat bran](../ingredients/wheat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes

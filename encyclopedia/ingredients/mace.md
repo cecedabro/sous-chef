@@ -17,18 +17,18 @@ decilitre: about 35.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[cloves](../ingredients/cloves.md)**: 13 of our 23 recipes with mace have it, 18.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[cider](../ingredients/cider.md)**: 3 of our 23 recipes with mace have it, 86.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[oyster](../ingredients/oyster.md)**: 5 of our 23 recipes with mace have it, 83.8 times as often as by chance
-- **[allspice](../ingredients/allspice.md)**: 4 of our 23 recipes with mace have it, 15.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[cardamom](../ingredients/cardamom.md)**: 4 of our 23 recipes with mace have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 23 recipes with mace have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 23 recipes with mace have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 23 recipes with mace have it, 46.4 times as often as by chance
-- **[wine](../ingredients/wine.md)**: 3 of our 23 recipes with mace have it, 46.4 times as often as by chance
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 23 recipes with mace have it, 30.2 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 23 recipes with mace have it, 12.8 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 23 recipes with mace have it, 4.8 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 15 of our 28 recipes with mace have it, 17.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[oyster](../ingredients/oyster.md)**: 6 of our 28 recipes with mace have it, 76.7 times as often as by chance
+- **[cider](../ingredients/cider.md)**: 3 of our 28 recipes with mace have it, 71.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[allspice](../ingredients/allspice.md)**: 4 of our 28 recipes with mace have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[cardamom](../ingredients/cardamom.md)**: 4 of our 28 recipes with mace have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[fennel seed](../ingredients/fennel-seed.md)**: 3 of our 28 recipes with mace have it, 38.4 times as often as by chance
+- **[wine](../ingredients/wine.md)**: 3 of our 28 recipes with mace have it, 38.4 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 28 recipes with mace have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 28 recipes with mace have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 28 recipes with mace have it, 24.9 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 28 recipes with mace have it, 5.5 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 28 recipes with mace have it, 10.6 times as often as by chance
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[savory](../ingredients/savory.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
@@ -44,9 +44,9 @@ decilitre: about 35.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## In threes
 
+- [bay leaf](../ingredients/bay-leaf.md) + [cloves](../ingredients/cloves.md) + [mace](../ingredients/mace.md): 5 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [mace](../ingredients/mace.md): 5 recipes
 - [allspice](../ingredients/allspice.md) + [cloves](../ingredients/cloves.md) + [mace](../ingredients/mace.md): 4 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [cloves](../ingredients/cloves.md) + [mace](../ingredients/mace.md): 4 recipes
 - [cardamom](../ingredients/cardamom.md) + [cloves](../ingredients/cloves.md) + [mace](../ingredients/mace.md): 4 recipes
 - [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [mace](../ingredients/mace.md): 3 recipes
 - [cardamom](../ingredients/cardamom.md) + [coriander seed](../ingredients/coriander-seed.md) + [mace](../ingredients/mace.md): 3 recipes
@@ -85,16 +85,16 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 [Britannica topic/mace-spice](https://www.britannica.com/topic/mace-spice)
 
-## Recipes (23)
+## Recipes (28)
 
 - [Hartshorne Catsup for Sea-stores](../../catalogue/recipes/h/hartshorne-catsup-for-sea-stores.md)
 - [Stewed Oysters I](../../catalogue/recipes/s/stewed-oysters-i.md)
 - [Pickled Oysters](../../catalogue/recipes/p/pickled-oysters.md)
 - [Scalloped Oysters](../../catalogue/recipes/s/scalloped-oysters.md)
 - [Sweetened Mulling Spice Mix](../../catalogue/recipes/s/sweetened-mulling-spice-mix.md)
+- [Halibut Soup](../../catalogue/boston/halibut-soup.md)
 - [Colcannon](../../catalogue/recipes/c/colcannon.md)
 - [Slemp](../../catalogue/recipes/nl/slemp.md)
-- [Tex Mex kruidenmix](../../catalogue/recipes/nl/tex-mex-kruidenmix.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

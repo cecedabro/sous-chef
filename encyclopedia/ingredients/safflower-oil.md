@@ -23,7 +23,6 @@ decilitre: about 92 g ([Swiss Food Composition Database 7.1](../../data/sources/
 ## Goes with
 
 - **[tamari](../ingredients/tamari.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 
 ## Nutrition per 100 g
 

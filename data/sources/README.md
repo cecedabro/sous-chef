@@ -35,6 +35,7 @@ The licence of each source, with a link, is on its card. The app shows them all 
 | Apache 2.0 | [flavorgraph](flavorgraph/source.yaml) | Keep the licence file; it is next to the data. The makers counted in recipes of others; whether those agreed is **not clear**. We only show the counts |
 | ODbL 1.0 | [open-food-facts](open-food-facts/source.yaml) | Who offers a database made with it, also through a website, shares that database. We do: everything to build ours is in this repo |
 | Unlicense (public domain) | [public-domain-recipes](public-domain-recipes/source.yaml) | Nothing. We name it anyway, on every recipe |
+| Public domain (an old book) | [boston-cooking-school](boston-cooking-school/source.yaml) | Nothing. We name the book and its year on every recipe |
 | Public domain, CC0 | [usda-sr-legacy](usda-sr-legacy/source.yaml), [usda-retention](usda-retention/source.yaml), [wikidata](wikidata/source.yaml) | Nothing |
 
 What we changed in the tables: other names, one unit per nutrient, and an average or a filled place is marked. The original files are never changed.
@@ -46,6 +47,7 @@ What we changed in the tables: other names, one unit per nutrient, and an averag
 | Recipes, also the exact ones | Wikibooks | Yes, CC BY-SA. The name and the link were on the page | The licence is a link now |
 | Recipes of Public Domain Recipes | [the collection](public-domain-recipes/source.yaml) | Yes, its writers give them to everyone. What is copied from elsewhere we left out, as far as we could see it | The page names it |
 | Our own recipes, in `catalogue/own/` | Written by us, with the source of each number | Yes | None |
+| Soups of an old book | [The Boston Cooking-School Cook Book](boston-cooking-school/source.yaml) | Yes, public domain, also in Europe: the writer died in 1915 | The page names the book and the year |
 | Text on top of a cuisine, a method and a mix | Copied from Wikipedia and Wikibooks | Yes, but **the page named no source and no licence** | It does now |
 | Articles | The same | Yes, but most named only the address. An article made from more pages already named each page and the licence | Licence and what we changed added |
 | Paintings of food and dishes | Made by AI on our own computer from words | Yes. Photos of others were only looked at; they are not in the app or in git | Said on the page Sources too |

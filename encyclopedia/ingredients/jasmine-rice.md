@@ -17,7 +17,7 @@ decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 7 recipes with jasmine rice have it, 13.2 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 7 recipes with jasmine rice have it, 13.3 times as often as by chance
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[red curry paste](../ingredients/red-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes

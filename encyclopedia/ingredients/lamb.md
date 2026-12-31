@@ -14,15 +14,15 @@
 
 ## Goes with
 
-- **[cumin](../ingredients/cumin.md)**: 11 of our 22 recipes with lamb have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[paprika](../ingredients/paprika.md)**: 10 of our 22 recipes with lamb have it, 8.3 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 8 of our 22 recipes with lamb have it, 9.8 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 11 of our 22 recipes with lamb have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[paprika](../ingredients/paprika.md)**: 10 of our 22 recipes with lamb have it, 8.4 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 8 of our 22 recipes with lamb have it, 9.9 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 8 of our 22 recipes with lamb have it, 7.0 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 7 of our 22 recipes with lamb have it, 8.2 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 11 of our 22 recipes with lamb have it, 3.2 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 7 of our 22 recipes with lamb have it, 8.3 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 11 of our 22 recipes with lamb have it, 3.3 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 8 of our 22 recipes with lamb have it, 4.4 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 8 of our 22 recipes with lamb have it, 4.2 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 6 of our 22 recipes with lamb have it, 4.9 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 6 of our 22 recipes with lamb have it, 5.0 times as often as by chance
 - **[bell pepper](../ingredients/bell-pepper.md)**: 4 of our 22 recipes with lamb have it, 8.1 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 6 of our 22 recipes with lamb have it, 3.8 times as often as by chance
 - **[mint](../ingredients/mint.md)**: 3 of our 22 recipes with lamb have it, 8.0 times as often as by chance

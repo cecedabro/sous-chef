@@ -26,7 +26,7 @@ Smoked food. [Wikipedia](https://en.wikipedia.org/wiki/Smoked_salmon) · [Wikida
 
 ## Goes with
 
-- **[chives](../ingredients/chives.md)**: 3 of our 10 recipes with smoked salmon have it, 37.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[chives](../ingredients/chives.md)**: 3 of our 10 recipes with smoked salmon have it, 37.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[basil](../ingredients/basil.md)**: 3 of our 10 recipes with smoked salmon have it, 10.7 times as often as by chance
 - **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes

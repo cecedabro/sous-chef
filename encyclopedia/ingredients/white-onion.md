@@ -17,11 +17,11 @@ piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[capers](../ingredients/capers.md)**: 3 of our 31 recipes with white onion have it, 16.6 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 3 of our 31 recipes with white onion have it, 16.7 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 8 of our 31 recipes with white onion have it, 3.6 times as often as by chance
-- **[green bean](../ingredients/green-bean.md)**: 3 of our 31 recipes with white onion have it, 12.4 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 12 of our 31 recipes with white onion have it, 2.5 times as often as by chance
-- **[red wine](../ingredients/red-wine.md)**: 3 of our 31 recipes with white onion have it, 7.2 times as often as by chance
+- **[green bean](../ingredients/green-bean.md)**: 3 of our 31 recipes with white onion have it, 11.9 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 3 of our 31 recipes with white onion have it, 7.3 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 5 of our 31 recipes with white onion have it, 3.9 times as often as by chance
 - **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

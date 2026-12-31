@@ -18,7 +18,7 @@ teaspoon: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Goes with
 
 - **[cinnamon](../ingredients/cinnamon.md)**: 26 of our 73 recipes with ground ginger have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[cloves](../ingredients/cloves.md)**: 16 of our 73 recipes with ground ginger have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[cloves](../ingredients/cloves.md)**: 16 of our 73 recipes with ground ginger have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 14 of our 73 recipes with ground ginger have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[cardamom](../ingredients/cardamom.md)**: 9 of our 73 recipes with ground ginger have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[molasses](../ingredients/molasses.md)**: 7 of our 73 recipes with ground ginger have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
@@ -26,8 +26,8 @@ teaspoon: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[allspice](../ingredients/allspice.md)**: 5 of our 73 recipes with ground ginger have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[sambal](../ingredients/sambal.md)**: 6 of our 73 recipes with ground ginger have it, 12.3 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 12 of our 73 recipes with ground ginger have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[anise](../ingredients/anise.md)**: 4 of our 73 recipes with ground ginger have it, 19.5 times as often as by chance
-- **[pumpkin](../ingredients/pumpkin.md)**: 5 of our 73 recipes with ground ginger have it, 12.2 times as often as by chance
+- **[anise](../ingredients/anise.md)**: 4 of our 73 recipes with ground ginger have it, 19.6 times as often as by chance
+- **[pumpkin](../ingredients/pumpkin.md)**: 5 of our 73 recipes with ground ginger have it, 12.3 times as often as by chance
 - **[baking soda](../ingredients/baking-soda.md)**: 9 of our 73 recipes with ground ginger have it, 4.1 times as often as by chance
 - **[pumpkin puree](../ingredients/pumpkin-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[dill seed](../ingredients/dill-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

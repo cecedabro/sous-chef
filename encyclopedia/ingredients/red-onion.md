@@ -21,13 +21,13 @@ piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 - **[cilantro](../ingredients/cilantro.md)**: 15 of our 74 recipes with red onion have it, 3.7 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: 8 of our 74 recipes with red onion have it, 6.2 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 18 of our 74 recipes with red onion have it, 2.8 times as often as by chance
-- **[mango](../ingredients/mango.md)**: 4 of our 74 recipes with red onion have it, 13.9 times as often as by chance
+- **[mango](../ingredients/mango.md)**: 4 of our 74 recipes with red onion have it, 14.0 times as often as by chance
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: 8 of our 74 recipes with red onion have it, 5.0 times as often as by chance
-- **[mint](../ingredients/mint.md)**: 7 of our 74 recipes with red onion have it, 5.5 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 7 of our 74 recipes with red onion have it, 5.6 times as often as by chance
 - **[avocado](../ingredients/avocado.md)**: 4 of our 74 recipes with red onion have it, 10.9 times as often as by chance
-- **[red lentil](../ingredients/red-lentil.md)**: 3 of our 74 recipes with red onion have it, 14.4 times as often as by chance
+- **[red lentil](../ingredients/red-lentil.md)**: 3 of our 74 recipes with red onion have it, 14.5 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 6 of our 74 recipes with red onion have it, 5.3 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 8 of our 74 recipes with red onion have it, 3.8 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 8 of our 74 recipes with red onion have it, 3.9 times as often as by chance
 - **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 74 recipes with red onion have it, 7.4 times as often as by chance
 - **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 

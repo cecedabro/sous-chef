@@ -27,8 +27,8 @@ decilitre whole: about 36.8 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 - **[porcini](../ingredients/porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[sunflower oil](../ingredients/sunflower-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[marsala](../ingredients/marsala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+- **[thyme](../ingredients/thyme.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## Nutrition per 100 g
 

@@ -18,9 +18,9 @@ Alcoholic beverage from fermented rice. [Wikipedia](https://en.wikipedia.org/wik
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 5 recipes with rice wine have it, 24.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 5 recipes with rice wine have it, 17.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[ginger](../ingredients/ginger.md)**: 3 of our 5 recipes with rice wine have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 5 recipes with rice wine have it, 24.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 5 recipes with rice wine have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[ginger](../ingredients/ginger.md)**: 3 of our 5 recipes with rice wine have it, 12.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[doubanjiang](../ingredients/doubanjiang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes

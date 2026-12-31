@@ -21,16 +21,16 @@ decilitre: about 104.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[mozzarella](../ingredients/mozzarella.md)**: 11 of our 32 recipes with ricotta have it, 25.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.62)
-- **[parmesan](../ingredients/parmesan.md)**: 13 of our 32 recipes with ricotta have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[spinach](../ingredients/spinach.md)**: 6 of our 32 recipes with ricotta have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[mozzarella](../ingredients/mozzarella.md)**: 11 of our 32 recipes with ricotta have it, 25.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.62)
+- **[parmesan](../ingredients/parmesan.md)**: 13 of our 32 recipes with ricotta have it, 14.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[spinach](../ingredients/spinach.md)**: 6 of our 32 recipes with ricotta have it, 12.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[egg](../ingredients/egg.md)**: 23 of our 32 recipes with ricotta have it, 3.6 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 10 of our 32 recipes with ricotta have it, 11.1 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 7 of our 32 recipes with ricotta have it, 7.1 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 6 of our 32 recipes with ricotta have it, 8.5 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 10 of our 32 recipes with ricotta have it, 11.2 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 7 of our 32 recipes with ricotta have it, 7.2 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 6 of our 32 recipes with ricotta have it, 8.4 times as often as by chance
 - **[cream cheese](../ingredients/cream-cheese.md)**: 3 of our 32 recipes with ricotta have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[tomato paste](../ingredients/tomato-paste.md)**: 6 of our 32 recipes with ricotta have it, 5.1 times as often as by chance
-- **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 32 recipes with ricotta have it, 11.4 times as often as by chance
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 3 of our 32 recipes with ricotta have it, 11.5 times as often as by chance
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 1 of our own recipes
 - **[cannelloni](../ingredients/cannelloni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[shell pasta](../ingredients/shell-pasta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes

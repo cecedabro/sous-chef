@@ -30,8 +30,8 @@ Genus of fishes. Latin: *Thunnus*. [Wikipedia](https://en.wikipedia.org/wiki/Thu
 
 ## Goes with
 
-- **[pea](../ingredients/pea.md)**: 3 of our 11 recipes with tuna have it, 19.1 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 11 recipes with tuna have it, 12.5 times as often as by chance
+- **[pea](../ingredients/pea.md)**: 3 of our 11 recipes with tuna have it, 18.9 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 11 recipes with tuna have it, 12.6 times as often as by chance
 - **[wasabi](../ingredients/wasabi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[relish](../ingredients/relish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[noodle](../ingredients/noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

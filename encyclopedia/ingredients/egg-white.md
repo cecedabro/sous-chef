@@ -22,16 +22,16 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[cream of tartar](../ingredients/cream-of-tartar.md)**: 7 of our 76 recipes with egg white have it, 15.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[caster sugar](../ingredients/caster-sugar.md)**: 15 of our 76 recipes with egg white have it, 11.7 times as often as by chance
+- **[cream of tartar](../ingredients/cream-of-tartar.md)**: 7 of our 76 recipes with egg white have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[caster sugar](../ingredients/caster-sugar.md)**: 15 of our 76 recipes with egg white have it, 11.8 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 13 of our 76 recipes with egg white have it, 5.8 times as often as by chance
-- **[almond flour](../ingredients/almond-flour.md)**: 5 of our 76 recipes with egg white have it, 16.9 times as often as by chance
-- **[mixed berries](../ingredients/mixed-berries.md)**: 3 of our 76 recipes with egg white have it, 30.4 times as often as by chance
-- **[gelatin](../ingredients/gelatin.md)**: 4 of our 76 recipes with egg white have it, 13.5 times as often as by chance
+- **[almond flour](../ingredients/almond-flour.md)**: 5 of our 76 recipes with egg white have it, 17.0 times as often as by chance
+- **[mixed berries](../ingredients/mixed-berries.md)**: 3 of our 76 recipes with egg white have it, 30.6 times as often as by chance
+- **[gelatin](../ingredients/gelatin.md)**: 4 of our 76 recipes with egg white have it, 13.6 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 11 of our 76 recipes with egg white have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[hazelnut](../ingredients/hazelnut.md)**: 3 of our 76 recipes with egg white have it, 13.0 times as often as by chance
+- **[hazelnut](../ingredients/hazelnut.md)**: 3 of our 76 recipes with egg white have it, 13.1 times as often as by chance
 - **[condensed milk](../ingredients/condensed-milk.md)**: 4 of our 76 recipes with egg white have it, 6.8 times as often as by chance
-- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 4 of our 76 recipes with egg white have it, 6.2 times as often as by chance
+- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 4 of our 76 recipes with egg white have it, 6.3 times as often as by chance
 - **[lemon zest](../ingredients/lemon-zest.md)**: 6 of our 76 recipes with egg white have it, 4.0 times as often as by chance
 - **[food coloring](../ingredients/food-coloring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[cake flour](../ingredients/cake-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes

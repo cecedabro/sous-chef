@@ -26,18 +26,18 @@ floret: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 13 of our 25 recipes with cauliflower have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[broccoli](../ingredients/broccoli.md)**: 4 of our 25 recipes with cauliflower have it, 23.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[green bean](../ingredients/green-bean.md)**: 3 of our 25 recipes with cauliflower have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[potato](../ingredients/potato.md)**: 9 of our 25 recipes with cauliflower have it, 5.0 times as often as by chance
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 25 recipes with cauliflower have it, 19.8 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 4 of our 25 recipes with cauliflower have it, 10.0 times as often as by chance
-- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 25 recipes with cauliflower have it, 15.9 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 5 of our 25 recipes with cauliflower have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[bell pepper](../ingredients/bell-pepper.md)**: 4 of our 25 recipes with cauliflower have it, 7.1 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 25 recipes with cauliflower have it, 10.7 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 7 of our 25 recipes with cauliflower have it, 3.4 times as often as by chance
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 25 recipes with cauliflower have it, 8.5 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 13 of our 26 recipes with cauliflower have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[broccoli](../ingredients/broccoli.md)**: 4 of our 26 recipes with cauliflower have it, 23.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[green bean](../ingredients/green-bean.md)**: 3 of our 26 recipes with cauliflower have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[potato](../ingredients/potato.md)**: 9 of our 26 recipes with cauliflower have it, 4.8 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 26 recipes with cauliflower have it, 19.2 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 4 of our 26 recipes with cauliflower have it, 9.7 times as often as by chance
+- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 26 recipes with cauliflower have it, 15.3 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 5 of our 26 recipes with cauliflower have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[bell pepper](../ingredients/bell-pepper.md)**: 4 of our 26 recipes with cauliflower have it, 6.9 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 26 recipes with cauliflower have it, 10.3 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 7 of our 26 recipes with cauliflower have it, 3.3 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 26 recipes with cauliflower have it, 8.3 times as often as by chance
 
 ## In threes
 
@@ -110,7 +110,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [FoodOn 03411094](http://purl.obolibrary.org/obo/FOODON_03411094) · [GBIF 3042854](https://www.gbif.org/species/3042854) · [NCBI taxonomy 3715](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3715) · [World Flora Online wfo-0000571367](https://www.worldfloraonline.org/taxon/wfo-0000571367)
 
-## Recipes (25)
+## Recipes (26)
 
 - [Polish Cauliflower with Breadcrumbs](../../catalogue/recipes/p/polish-cauliflower-with-breadcrumbs.md)
 - [Couscous met bloemkool](../../catalogue/recipes/nl/couscous-met-bloemkool.md)
@@ -118,8 +118,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Long-cooked Chuck Steak With Vegetables](../../catalogue/public-domain/long-cooked-chuck-steak.md)
 - [Cauliflower Cheese](../../catalogue/recipes/c/cauliflower-cheese.md)
 - [Bloemkool met witte saus](../../catalogue/recipes/nl/bloemkool-met-witte-saus.md)
+- [Cream of Cauliflower Soup](../../catalogue/boston/cream-of-cauliflower-soup.md)
 - [Tofu Stir Fry](../../catalogue/public-domain/tofu-stir-fry.md)
-- [Tomatengroentesoep](../../catalogue/recipes/nl/tomatengroentesoep.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

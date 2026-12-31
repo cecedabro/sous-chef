@@ -20,13 +20,15 @@ NO_SOUP = ('abula',                      # three soups and stews to eat together
            'dibi', 'eru', 'mergballetjes', 'pappa al pomodoro',   # grilled meat, a vegetable dish, dumplings, bread in tomato
            'broth', 'stock', 'noodles for soup')                  # what a soup is made with, and 'Brodo' by itself
 
+SOUPS_ANYWAY = ('scotch broth',)           # a whole soup, though "broth" says otherwise
+
 
 def is_soup(category, title):
     """Also a soup that does not say so: a borscht, a chowder, a tomatensoep. A stock or the noodles for a soup are none."""
     said, plain = words(title), lambda some: (' '.join(words(x)) for x in some)     # the lists, read as a title is read
     text, named = f' {" ".join(said)} ', SOUP_WORDS & set(said) or any(w.endswith('soep') for w in said)
     there = lambda some: any(f' {x} ' in text for x in plain(some))
-    if there(NO_SOUP) or said == ['brodo']:                  # "Cappelletti in Brodo" is a soup
+    if there(NO_SOUP) and not there(SOUPS_ANYWAY) or said == ['brodo']:                  # "Cappelletti in Brodo" is a soup
         return False
     return bool(named) or there(SOUP_NAMES) or category == 'Soup recipes' and not re.search(r'(?i)\bsauce\b', title)
 

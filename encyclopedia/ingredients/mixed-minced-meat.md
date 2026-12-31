@@ -23,14 +23,14 @@
 ## Goes with
 
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 18 of our 35 recipes with mixed minced meat have it, 3.0 times as often as by chance
-- **[brown bean](../ingredients/brown-bean.md)**: 3 of our 35 recipes with mixed minced meat have it, 39.7 times as often as by chance
+- **[brown bean](../ingredients/brown-bean.md)**: 3 of our 35 recipes with mixed minced meat have it, 39.9 times as often as by chance
 - **[curry powder](../ingredients/curry-powder.md)**: 6 of our 35 recipes with mixed minced meat have it, 9.2 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 10 of our 35 recipes with mixed minced meat have it, 3.3 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 6 of our 35 recipes with mixed minced meat have it, 4.6 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 4 of our 35 recipes with mixed minced meat have it, 7.1 times as often as by chance
-- **[pasta](../ingredients/pasta.md)**: 3 of our 35 recipes with mixed minced meat have it, 8.6 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 6 of our 35 recipes with mixed minced meat have it, 4.7 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 4 of our 35 recipes with mixed minced meat have it, 7.2 times as often as by chance
+- **[pasta](../ingredients/pasta.md)**: 3 of our 35 recipes with mixed minced meat have it, 8.7 times as often as by chance
 - **[tomato sauce](../ingredients/tomato-sauce.md)**: 3 of our 35 recipes with mixed minced meat have it, 7.5 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 35 recipes with mixed minced meat have it, 5.2 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 35 recipes with mixed minced meat have it, 5.1 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

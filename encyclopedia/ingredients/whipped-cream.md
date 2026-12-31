@@ -21,11 +21,11 @@ tablespoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[ice cream](../ingredients/ice-cream.md)**: 4 of our 23 recipes with whipped cream have it, 53.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[chocolate syrup](../ingredients/chocolate-syrup.md)**: 3 of our 23 recipes with whipped cream have it, 75.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[strawberry](../ingredients/strawberry.md)**: 5 of our 23 recipes with whipped cream have it, 28.7 times as often as by chance
-- **[raspberry jam](../ingredients/raspberry-jam.md)**: 3 of our 23 recipes with whipped cream have it, 67.1 times as often as by chance
-- **[hazelnut](../ingredients/hazelnut.md)**: 3 of our 23 recipes with whipped cream have it, 43.1 times as often as by chance
+- **[ice cream](../ingredients/ice-cream.md)**: 4 of our 23 recipes with whipped cream have it, 54.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[chocolate syrup](../ingredients/chocolate-syrup.md)**: 3 of our 23 recipes with whipped cream have it, 75.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[strawberry](../ingredients/strawberry.md)**: 5 of our 23 recipes with whipped cream have it, 28.9 times as often as by chance
+- **[raspberry jam](../ingredients/raspberry-jam.md)**: 3 of our 23 recipes with whipped cream have it, 67.4 times as often as by chance
+- **[hazelnut](../ingredients/hazelnut.md)**: 3 of our 23 recipes with whipped cream have it, 43.4 times as often as by chance
 - **[banana](../ingredients/banana.md)**: 4 of our 23 recipes with whipped cream have it, 10.5 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 23 recipes with whipped cream have it, 5.9 times as often as by chance
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes

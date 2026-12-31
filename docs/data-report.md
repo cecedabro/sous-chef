@@ -19,15 +19,15 @@
 | with a measured taste | 134 | 8% |
 | with vegan or vegetarian known | 1,304 | 75% |
 | with an allergen that a source confirms | 237 | 14% |
-| recipes | 4,650 |  |
-| recipes with steps we can read | 4,639 |  |
-| recipes that name a kitchen tool | 2,516 |  |
+| recipes | 4,677 |  |
+| recipes with steps we can read | 4,666 |  |
+| recipes that name a kitchen tool | 2,518 |  |
 | recipes that name a pan or tray that matters | 1,506 |  |
 | recipes with nutrition in one serving | 984 |  |
 | cuisines on the map | 132 |  |
 | claims with a source | 13,452 |  |
 
-Of the 40,013 ingredient lines in the recipes we understand 88% with confidence.
+Of the 40,269 ingredient lines in the recipes we understand 88% with confidence.
 
 ## Where the nutrition comes from
 
@@ -50,6 +50,7 @@ A profile always comes from one table. The first table that has the food wins; w
 | AGES: pyrrolizidine alkaloids | written |  | 2026-12-27 | Only with written permission |
 | Agribalyse 3.1, synthesis | calculated | 3.1 | 2026-12-27 | Licence Ouverte (Open Licence, Etalab) |
 | BfR: poisonous plants, herbs, flour and cinnamon | written |  | 2026-12-27 | CC BY 4.0 (not the pictures) |
+| The Boston Cooking-School Cook Book (1896, edition of 1910) | written |  | 2026-12-31 | Free to use (public domain) |
 | Ciqual French food composition table 2025 | measured | 2025 | 2026-12-27 | CC BY 4.0, where we got the file (Zenodo). Anses itself: Licence Ouverte (Open Licence, Etalab) |
 | McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID) | measured | 2021 | 2026-12-26 | Open Government Licence v3.0. Contains public sector information licensed under it |
 | Wikibooks Kookboek (Dutch) | written |  | 2026-12-27 | CC BY-SA 4.0 |
@@ -93,7 +94,7 @@ Nothing.
 
 **No nutrition:** barbecue-rub (43), food-coloring (29), berbere (23), rosewater (19), star-anise (19), lemon-pepper (18), shrimp-paste (18), pandan-leaf (16), ginger-garlic-paste (14), almond-extract (12), banana-leaf (12), locust-bean (12), orange-blossom-water (12), adobo-sauce (11), beef-bone (11), chipotle-in-adobo (11), kaffir-lime-leaf (11), maggi-seasoning (11), mirin (11), bouquet-garni (10), liquid-smoke (10), annatto (9), juniper-berry (8), dashi (7), five-spice-powder (7), gum-arabic (7), sourdough-starter (7), bonito-flakes (6), cajun-seasoning (6), hickory-smoke-powder (6).
 
-**No weight:** water (1145), oregano (157), beef (146), ground-beef (140), fish (78), red-onion (78), mixed-herbs (72), mozzarella (68), pork (65), chocolate (64), seasoned-salt (64), mixed-vegetables (62), ice (59), dijon-mustard (58), smoked-paprika (58), sausage (49), sambal (44), barbecue-rub (43), ground-crayfish (41), mixed-fruit (41), mixed-minced-meat (39), white-onion (39), bean-sprout (38), beer (38), spaghetti (37), shortcrust-pastry (36), habanero (35), lamb (35), curry-leaf (33), dark-chocolate (32).
+**No weight:** water (1152), oregano (157), beef (146), ground-beef (140), fish (78), red-onion (78), mixed-herbs (72), mozzarella (68), pork (65), chocolate (64), seasoned-salt (64), mixed-vegetables (62), ice (59), dijon-mustard (58), smoked-paprika (58), sausage (49), sambal (44), barbecue-rub (43), ground-crayfish (41), mixed-fruit (41), mixed-minced-meat (39), white-onion (39), bean-sprout (38), beer (38), spaghetti (37), shortcrust-pastry (36), habanero (35), lamb (35), curry-leaf (33), dark-chocolate (32).
 
 **No wikidata number:** mixed-meat (98), dry-yeast (93), mixed-herbs (72), chile-flakes (70), red-chili-pepper (60), smoked-paprika (58), barbecue-rub (43), ground-crayfish (41), mixed-minced-meat (39), lamb (35), sweet-soy-sauce (31), ginger-paste (18), raw-meat (18), sliced-almond (17), bacon-fat (15), endive (14), stewing-beef (14), hot-dog (13), chipotle-powder (12), yellow-bell-pepper (12), adobo-sauce (11), chipotle-in-adobo (11), greek-yogurt (11), mixed-berries (11), brown-bean (10), whipped-topping (10), fresh-yeast (9), sultana (9), chana-dal (8), cream-of-chicken-soup (8).
 

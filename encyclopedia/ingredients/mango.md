@@ -17,11 +17,11 @@ piece: about 335 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[lime juice](../ingredients/lime-juice.md)**: 4 of our 18 recipes with mango have it, 12.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 18 recipes with mango have it, 22.8 times as often as by chance
-- **[red onion](../ingredients/red-onion.md)**: 4 of our 18 recipes with mango have it, 13.9 times as often as by chance
-- **[chile powder](../ingredients/chile-powder.md)**: 4 of our 18 recipes with mango have it, 12.1 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 18 recipes with mango have it, 14.0 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 4 of our 18 recipes with mango have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 18 recipes with mango have it, 23.0 times as often as by chance
+- **[red onion](../ingredients/red-onion.md)**: 4 of our 18 recipes with mango have it, 14.0 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 4 of our 18 recipes with mango have it, 12.2 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 18 recipes with mango have it, 14.1 times as often as by chance
 - **[mint](../ingredients/mint.md)**: 3 of our 18 recipes with mango have it, 9.8 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 5 of our 18 recipes with mango have it, 4.4 times as often as by chance
 - **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.67); not in our own recipes

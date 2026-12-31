@@ -17,9 +17,9 @@ decilitre: about 30 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 7 recipes with romaine lettuce have it, 12.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 7 recipes with romaine lettuce have it, 12.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[tomato](../ingredients/tomato.md)**: 4 of our 7 recipes with romaine lettuce have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[cucumber](../ingredients/cucumber.md)**: 3 of our 7 recipes with romaine lettuce have it, 27.9 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 3 of our 7 recipes with romaine lettuce have it, 28.1 times as often as by chance
 - **[thousand island dressing](../ingredients/thousand-island-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[croutons](../ingredients/croutons.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[pita bread](../ingredients/pita-bread.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes

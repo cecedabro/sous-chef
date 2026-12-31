@@ -17,7 +17,7 @@ Mixture of table salt and ground celery seeds. [Wikipedia](https://en.wikipedia.
 
 ## Goes with
 
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 5 recipes with celery salt have it, 30.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 7 recipes with celery salt have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[tomato juice](../ingredients/tomato-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[garlic salt](../ingredients/garlic-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[onion powder](../ingredients/onion-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -51,10 +51,12 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (5)
+## Recipes (7)
 
 - [Tartar Sauce](../../catalogue/recipes/t/tartar-sauce.md)
+- [Chestnut Soup (Chestnut Purée)](../../catalogue/boston/chestnut-soup-chestnut-puree.md)
 - [Bloody Mary Mix](../../catalogue/public-domain/bloody-mary-mix.md)
+- [Turkish Soup](../../catalogue/boston/turkish-soup.md)
 - [Bloody Mary](../../catalogue/recipes/nl/bloody-mary.md)
 - [Imitation Cheese (Vegan)](../../catalogue/recipes/i/imitation-cheese-vegan.md)
 - [Ukrainian Cabbage Soup (Kapusniak)](../../catalogue/recipes/u/ukrainian-cabbage-soup-kapusniak.md)

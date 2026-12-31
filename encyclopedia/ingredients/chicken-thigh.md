@@ -22,10 +22,10 @@ piece: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 16 recipes with chicken thigh have it, 15.8 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 4 of our 16 recipes with chicken thigh have it, 7.3 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 16 recipes with chicken thigh have it, 7.2 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 16 recipes with chicken thigh have it, 2.8 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 3 of our 16 recipes with chicken thigh have it, 15.9 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 4 of our 16 recipes with chicken thigh have it, 7.4 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 16 recipes with chicken thigh have it, 7.3 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 16 recipes with chicken thigh have it, 2.9 times as often as by chance
 - **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

@@ -18,10 +18,10 @@ Unsalted fish preserved by drying in cold air and wind. [Wikipedia](https://en.w
 
 ## Goes with
 
-- **[stock cube](../ingredients/stock-cube.md)**: 5 of our 6 recipes with stockfish have it, 37.1 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 6 recipes with stockfish have it, 77.1 times as often as by chance
-- **[dried fish](../ingredients/dried-fish.md)**: 3 of our 6 recipes with stockfish have it, 257.1 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 6 recipes with stockfish have it, 42.8 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 5 of our 6 recipes with stockfish have it, 37.3 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 6 recipes with stockfish have it, 77.6 times as often as by chance
+- **[dried fish](../ingredients/dried-fish.md)**: 3 of our 6 recipes with stockfish have it, 258.6 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 6 recipes with stockfish have it, 43.1 times as often as by chance
 
 ## Cuisines that use it most
 

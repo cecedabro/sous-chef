@@ -8,9 +8,9 @@ Type of seasoning. [Wikipedia](https://en.wikipedia.org/wiki/Italian_seasoning) 
 
 ## Goes with
 
-- **[parmesan](../ingredients/parmesan.md)**: 9 of our 21 recipes with italian seasoning have it, 14.9 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 9 of our 21 recipes with italian seasoning have it, 15.0 times as often as by chance
 - **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 21 recipes with italian seasoning have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[garlic powder](../ingredients/garlic-powder.md)**: 5 of our 21 recipes with italian seasoning have it, 8.6 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 5 of our 21 recipes with italian seasoning have it, 8.7 times as often as by chance
 - **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 21 recipes with italian seasoning have it, 7.5 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 4 of our 21 recipes with italian seasoning have it, 6.8 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 6 of our 21 recipes with italian seasoning have it, 3.3 times as often as by chance

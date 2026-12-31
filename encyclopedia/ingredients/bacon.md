@@ -31,18 +31,18 @@ slice: about 28 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 
 ## Goes with
 
-- **[pearl onion](../ingredients/pearl-onion.md)**: 4 of our 121 recipes with bacon have it, 38.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[sausage](../ingredients/sausage.md)**: 6 of our 121 recipes with bacon have it, 12.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[pearl onion](../ingredients/pearl-onion.md)**: 4 of our 121 recipes with bacon have it, 38.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[sausage](../ingredients/sausage.md)**: 6 of our 121 recipes with bacon have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[potato](../ingredients/potato.md)**: 27 of our 121 recipes with bacon have it, 3.1 times as often as by chance
 - **[mushroom](../ingredients/mushroom.md)**: 12 of our 121 recipes with bacon have it, 4.3 times as often as by chance
 - **[cheddar](../ingredients/cheddar.md)**: 8 of our 121 recipes with bacon have it, 4.7 times as often as by chance
 - **[cheese](../ingredients/cheese.md)**: 10 of our 121 recipes with bacon have it, 3.5 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 8 of our 121 recipes with bacon have it, 4.1 times as often as by chance
-- **[smoked sausage](../ingredients/smoked-sausage.md)**: 3 of our 121 recipes with bacon have it, 12.7 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 8 of our 121 recipes with bacon have it, 4.2 times as often as by chance
+- **[smoked sausage](../ingredients/smoked-sausage.md)**: 3 of our 121 recipes with bacon have it, 12.8 times as often as by chance
 - **[molasses](../ingredients/molasses.md)**: 6 of our 121 recipes with bacon have it, 5.1 times as often as by chance
 - **[red wine](../ingredients/red-wine.md)**: 7 of our 121 recipes with bacon have it, 4.3 times as often as by chance
 - **[jalapeño](../ingredients/jalapeno.md)**: 5 of our 121 recipes with bacon have it, 4.9 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 11 of our 121 recipes with bacon have it, 2.6 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 11 of our 121 recipes with bacon have it, 2.5 times as often as by chance
 - **[chestnut mushroom](../ingredients/chestnut-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[beef steak](../ingredients/beef-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[curly endive](../ingredients/curly-endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes

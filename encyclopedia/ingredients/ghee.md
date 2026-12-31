@@ -21,18 +21,18 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[cardamom](../ingredients/cardamom.md)**: 22 of our 66 recipes with ghee have it, 18.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[cashew](../ingredients/cashew.md)**: 14 of our 66 recipes with ghee have it, 37.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[jaggery](../ingredients/jaggery.md)**: 6 of our 66 recipes with ghee have it, 42.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[turmeric](../ingredients/turmeric.md)**: 15 of our 66 recipes with ghee have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 6 of our 66 recipes with ghee have it, 30.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[cardamom](../ingredients/cardamom.md)**: 22 of our 66 recipes with ghee have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[cashew](../ingredients/cashew.md)**: 14 of our 66 recipes with ghee have it, 38.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[jaggery](../ingredients/jaggery.md)**: 6 of our 66 recipes with ghee have it, 42.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[turmeric](../ingredients/turmeric.md)**: 15 of our 66 recipes with ghee have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 6 of our 66 recipes with ghee have it, 30.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[chile powder](../ingredients/chile-powder.md)**: 11 of our 66 recipes with ghee have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[asafoetida](../ingredients/asafoetida.md)**: 7 of our 66 recipes with ghee have it, 18.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 7 of our 66 recipes with ghee have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[cumin](../ingredients/cumin.md)**: 17 of our 66 recipes with ghee have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[toor dal](../ingredients/toor-dal.md)**: 4 of our 66 recipes with ghee have it, 35.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 7 of our 66 recipes with ghee have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 9 of our 66 recipes with ghee have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[asafoetida](../ingredients/asafoetida.md)**: 7 of our 66 recipes with ghee have it, 18.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 7 of our 66 recipes with ghee have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[cumin](../ingredients/cumin.md)**: 17 of our 66 recipes with ghee have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[toor dal](../ingredients/toor-dal.md)**: 4 of our 66 recipes with ghee have it, 35.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 7 of our 66 recipes with ghee have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 9 of our 66 recipes with ghee have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[khoya](../ingredients/khoya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 1 of our own recipes
 - **[moong dal](../ingredients/moong-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -44,7 +44,7 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[white poppy seed](../ingredients/white-poppy-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[semolina](../ingredients/semolina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 12 of our own recipes
+- **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
 ## In spice mixes and flavour bases
 

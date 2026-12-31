@@ -17,12 +17,12 @@ decilitre: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cumin](../ingredients/cumin.md)**: 7 of our 13 recipes with red lentil have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 13 recipes with red lentil have it, 21.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[cumin](../ingredients/cumin.md)**: 7 of our 13 recipes with red lentil have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 13 recipes with red lentil have it, 22.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[olive oil](../ingredients/olive-oil.md)**: 10 of our 13 recipes with red lentil have it, 5.0 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 13 recipes with red lentil have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 13 recipes with red lentil have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 13 recipes with red lentil have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[red onion](../ingredients/red-onion.md)**: 3 of our 13 recipes with red lentil have it, 14.4 times as often as by chance
+- **[red onion](../ingredients/red-onion.md)**: 3 of our 13 recipes with red lentil have it, 14.5 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 4 of our 13 recipes with red lentil have it, 5.6 times as often as by chance
 - **[berbere](../ingredients/berbere.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

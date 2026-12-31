@@ -17,19 +17,19 @@ decilitre: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 209 of our 2438 recipes with salt have it, 1.6 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 505 of our 2438 recipes with salt have it, 1.3 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 621 of our 2438 recipes with salt have it, 1.3 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 540 of our 2438 recipes with salt have it, 1.3 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 231 of our 2438 recipes with salt have it, 1.5 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 196 of our 2438 recipes with salt have it, 1.5 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 276 of our 2438 recipes with salt have it, 1.4 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 129 of our 2438 recipes with salt have it, 1.6 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 187 of our 2438 recipes with salt have it, 1.5 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 193 of our 2438 recipes with salt have it, 1.4 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 67 of our 2438 recipes with salt have it, 1.8 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 283 of our 2438 recipes with salt have it, 1.3 times as often as by chance
-- **[oyster](../ingredients/oyster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 7 of our own recipes
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 211 of our 2462 recipes with salt have it, 1.6 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 505 of our 2462 recipes with salt have it, 1.3 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 540 of our 2462 recipes with salt have it, 1.3 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 231 of our 2462 recipes with salt have it, 1.5 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 281 of our 2462 recipes with salt have it, 1.4 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 196 of our 2462 recipes with salt have it, 1.5 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 129 of our 2462 recipes with salt have it, 1.6 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 187 of our 2462 recipes with salt have it, 1.4 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 193 of our 2462 recipes with salt have it, 1.4 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 67 of our 2462 recipes with salt have it, 1.8 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 286 of our 2462 recipes with salt have it, 1.3 times as often as by chance
+- **[dry yeast](../ingredients/dry-yeast.md)**: 78 of our 2462 recipes with salt have it, 1.6 times as often as by chance
+- **[oyster](../ingredients/oyster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 8 of our own recipes
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 150 of our own recipes
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 24 of our own recipes
 - **[agave syrup](../ingredients/agave-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
@@ -93,7 +93,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica science/salt](https://www.britannica.com/science/salt)
 
-## Recipes (2438)
+## Recipes (2462)
 
 - [Eastern North Carolina Barbecued Pig](../../catalogue/recipes/e/eastern-north-carolina-barbecued-pig.md)
 - [Homemade Tomato Paste](../../catalogue/recipes/h/homemade-tomato-paste.md)

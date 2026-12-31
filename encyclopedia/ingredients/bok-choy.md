@@ -13,9 +13,9 @@ Subspecies of plant. Latin: *Brassica rapa subsp. chinensis*. [Wikipedia](https:
 
 ## Goes with
 
-- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 7 recipes with bok choy have it, 62.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 7 recipes with bok choy have it, 48.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 7 recipes with bok choy have it, 13.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 7 recipes with bok choy have it, 62.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 7 recipes with bok choy have it, 48.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 7 recipes with bok choy have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[rice](../ingredients/rice.md)**: 3 of our 7 recipes with bok choy have it, 10.2 times as often as by chance
 - **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[shiitake](../ingredients/shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes

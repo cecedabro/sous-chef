@@ -24,16 +24,16 @@ decilitre: about 93.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 - **[cilantro](../ingredients/cilantro.md)**: 20 of our 65 recipes with vegetable stock have it, 5.6 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 21 of our 65 recipes with vegetable stock have it, 5.1 times as often as by chance
-- **[red lentil](../ingredients/red-lentil.md)**: 4 of our 65 recipes with vegetable stock have it, 21.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[red lentil](../ingredients/red-lentil.md)**: 4 of our 65 recipes with vegetable stock have it, 22.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[parsley](../ingredients/parsley.md)**: 22 of our 65 recipes with vegetable stock have it, 4.1 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 19 of our 65 recipes with vegetable stock have it, 4.6 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 13 of our 65 recipes with vegetable stock have it, 5.9 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 19 of our 65 recipes with vegetable stock have it, 4.5 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 13 of our 65 recipes with vegetable stock have it, 6.0 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 27 of our 65 recipes with vegetable stock have it, 2.7 times as often as by chance
-- **[risotto rice](../ingredients/risotto-rice.md)**: 3 of our 65 recipes with vegetable stock have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 15 of our 65 recipes with vegetable stock have it, 4.4 times as often as by chance
+- **[risotto rice](../ingredients/risotto-rice.md)**: 3 of our 65 recipes with vegetable stock have it, 17.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 13 of our 65 recipes with vegetable stock have it, 5.2 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 15 of our 65 recipes with vegetable stock have it, 4.4 times as often as by chance
 - **[sweet potato](../ingredients/sweet-potato.md)**: 7 of our 65 recipes with vegetable stock have it, 12.5 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 15 of our 65 recipes with vegetable stock have it, 4.2 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 15 of our 65 recipes with vegetable stock have it, 4.3 times as often as by chance
 - **[seitan](../ingredients/seitan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[pearl barley](../ingredients/pearl-barley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[cooking spray](../ingredients/cooking-spray.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

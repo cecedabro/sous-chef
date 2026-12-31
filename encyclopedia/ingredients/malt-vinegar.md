@@ -23,7 +23,7 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[adobo sauce](../ingredients/adobo-sauce.md)**: 3 of our 11 recipes with malt vinegar have it, 140.2 times as often as by chance
+- **[adobo sauce](../ingredients/adobo-sauce.md)**: 3 of our 11 recipes with malt vinegar have it, 141.0 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 11 recipes with malt vinegar have it, 7.4 times as often as by chance
 - **[tartar sauce](../ingredients/tartar-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

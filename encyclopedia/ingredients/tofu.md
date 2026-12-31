@@ -22,8 +22,8 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Goes with
 
 - **[soy sauce](../ingredients/soy-sauce.md)**: 10 of our 24 recipes with tofu have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 24 recipes with tofu have it, 7.2 times as often as by chance
-- **[broccoli](../ingredients/broccoli.md)**: 3 of our 24 recipes with tofu have it, 18.7 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 24 recipes with tofu have it, 7.3 times as often as by chance
+- **[broccoli](../ingredients/broccoli.md)**: 3 of our 24 recipes with tofu have it, 18.8 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 6 of our 24 recipes with tofu have it, 3.9 times as often as by chance
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[wood ear](../ingredients/wood-ear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes

@@ -18,13 +18,13 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Goes with
 
 - **[oregano](../ingredients/oregano.md)**: 7 of our 29 recipes with tomato purée have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 9 of our 29 recipes with tomato purée have it, 6.9 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 5 of our 29 recipes with tomato purée have it, 6.1 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 5 of our 29 recipes with tomato purée have it, 5.0 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 9 of our 29 recipes with tomato purée have it, 6.8 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 5 of our 29 recipes with tomato purée have it, 6.2 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 5 of our 29 recipes with tomato purée have it, 4.8 times as often as by chance
 - **[yogurt](../ingredients/yogurt.md)**: 4 of our 29 recipes with tomato purée have it, 5.9 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 3 of our 29 recipes with tomato purée have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[lemon](../ingredients/lemon.md)**: 5 of our 29 recipes with tomato purée have it, 4.4 times as often as by chance
-- **[red wine](../ingredients/red-wine.md)**: 3 of our 29 recipes with tomato purée have it, 7.7 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 3 of our 29 recipes with tomato purée have it, 7.8 times as often as by chance
 - **[parmesan](../ingredients/parmesan.md)**: 4 of our 29 recipes with tomato purée have it, 4.8 times as often as by chance
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
@@ -34,6 +34,7 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[mixed herbs](../ingredients/mixed-herbs.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pecorino](../ingredients/pecorino.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+- **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[chili powder](../ingredients/chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[garlic paste](../ingredients/garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[cream](../ingredients/cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes

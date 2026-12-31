@@ -17,9 +17,9 @@ decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[kidney bean](../ingredients/kidney-bean.md)**: 6 of our 63 recipes with corn have it, 19.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[pea](../ingredients/pea.md)**: 10 of our 63 recipes with corn have it, 11.1 times as often as by chance
-- **[black bean](../ingredients/black-bean.md)**: 4 of our 63 recipes with corn have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[kidney bean](../ingredients/kidney-bean.md)**: 6 of our 63 recipes with corn have it, 19.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[pea](../ingredients/pea.md)**: 10 of our 63 recipes with corn have it, 11.0 times as often as by chance
+- **[black bean](../ingredients/black-bean.md)**: 4 of our 63 recipes with corn have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 4 of our 63 recipes with corn have it, 6.3 times as often as by chance
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 63 recipes with corn have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[spring onion](../ingredients/spring-onion.md)**: 4 of our 63 recipes with corn have it, 1.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)

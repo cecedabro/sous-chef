@@ -30,17 +30,17 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[cinnamon](../ingredients/cinnamon.md)**: 42 of our 117 recipes with raisin have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[almond](../ingredients/almond.md)**: 12 of our 117 recipes with raisin have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[suet](../ingredients/suet.md)**: 5 of our 117 recipes with raisin have it, 22.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[almond](../ingredients/almond.md)**: 12 of our 117 recipes with raisin have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[suet](../ingredients/suet.md)**: 5 of our 117 recipes with raisin have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[walnut](../ingredients/walnut.md)**: 10 of our 117 recipes with raisin have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cashew](../ingredients/cashew.md)**: 10 of our 117 recipes with raisin have it, 15.2 times as often as by chance
+- **[cashew](../ingredients/cashew.md)**: 10 of our 117 recipes with raisin have it, 15.3 times as often as by chance
 - **[apple](../ingredients/apple.md)**: 15 of our 117 recipes with raisin have it, 7.3 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 37 of our 117 recipes with raisin have it, 2.7 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 37 of our 117 recipes with raisin have it, 2.6 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: 11 of our 117 recipes with raisin have it, 5.3 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 44 of our 117 recipes with raisin have it, 1.9 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 18 of our 117 recipes with raisin have it, 3.1 times as often as by chance
 - **[brandy](../ingredients/brandy.md)**: 6 of our 117 recipes with raisin have it, 9.9 times as often as by chance
-- **[sliced almond](../ingredients/sliced-almond.md)**: 5 of our 117 recipes with raisin have it, 11.6 times as often as by chance
+- **[sliced almond](../ingredients/sliced-almond.md)**: 5 of our 117 recipes with raisin have it, 11.7 times as often as by chance
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes

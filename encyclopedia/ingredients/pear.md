@@ -25,8 +25,7 @@ piece large: about 205 g ([Norwegian Food Composition Table (Matvaretabellen) 20
 
 ## Goes with
 
-- **[apple](../ingredients/apple.md)**: 3 of our 11 recipes with pear have it, 15.6 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 7 of our 11 recipes with pear have it, 3.2 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 3 of our 11 recipes with pear have it, 15.5 times as often as by chance
 - **[margarine](../ingredients/margarine.md)**: 3 of our 11 recipes with pear have it, 8.2 times as often as by chance
 - **[apricot](../ingredients/apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes

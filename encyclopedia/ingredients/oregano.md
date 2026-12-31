@@ -13,10 +13,10 @@ Latin: *Origanum vulgare*. [Wikipedia](https://en.wikipedia.org/wiki/Oregano) ·
 
 ## Goes with
 
-- **[basil](../ingredients/basil.md)**: 38 of our 142 recipes with oregano have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[thyme](../ingredients/thyme.md)**: 28 of our 142 recipes with oregano have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
-- **[cumin](../ingredients/cumin.md)**: 33 of our 142 recipes with oregano have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[rosemary](../ingredients/rosemary.md)**: 20 of our 142 recipes with oregano have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[basil](../ingredients/basil.md)**: 38 of our 142 recipes with oregano have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
+- **[thyme](../ingredients/thyme.md)**: 28 of our 142 recipes with oregano have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
+- **[cumin](../ingredients/cumin.md)**: 33 of our 142 recipes with oregano have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[rosemary](../ingredients/rosemary.md)**: 20 of our 142 recipes with oregano have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[canned tomato](../ingredients/canned-tomato.md)**: 18 of our 142 recipes with oregano have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[olive oil](../ingredients/olive-oil.md)**: 61 of our 142 recipes with oregano have it, 2.8 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 33 of our 142 recipes with oregano have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)

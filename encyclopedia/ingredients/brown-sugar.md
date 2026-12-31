@@ -17,18 +17,18 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[baking soda](../ingredients/baking-soda.md)**: 41 of our 228 recipes with brown sugar have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 56 of our 228 recipes with brown sugar have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[baking soda](../ingredients/baking-soda.md)**: 41 of our 228 recipes with brown sugar have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 56 of our 228 recipes with brown sugar have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[cinnamon](../ingredients/cinnamon.md)**: 62 of our 228 recipes with brown sugar have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[flour](../ingredients/flour.md)**: 93 of our 228 recipes with brown sugar have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[rolled oats](../ingredients/rolled-oats.md)**: 22 of our 228 recipes with brown sugar have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[molasses](../ingredients/molasses.md)**: 14 of our 228 recipes with brown sugar have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[mixed spice](../ingredients/mixed-spice.md)**: 7 of our 228 recipes with brown sugar have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[rolled oats](../ingredients/rolled-oats.md)**: 22 of our 228 recipes with brown sugar have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[molasses](../ingredients/molasses.md)**: 14 of our 228 recipes with brown sugar have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[mixed spice](../ingredients/mixed-spice.md)**: 7 of our 228 recipes with brown sugar have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[egg](../ingredients/egg.md)**: 89 of our 228 recipes with brown sugar have it, 2.0 times as often as by chance
 - **[margarine](../ingredients/margarine.md)**: 30 of our 228 recipes with brown sugar have it, 4.0 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 35 of our 228 recipes with brown sugar have it, 2.9 times as often as by chance
 - **[pecan](../ingredients/pecan.md)**: 11 of our 228 recipes with brown sugar have it, 7.7 times as often as by chance
 - **[mixed fruit](../ingredients/mixed-fruit.md)**: 5 of our 228 recipes with brown sugar have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 14 of our 228 recipes with brown sugar have it, 5.2 times as often as by chance
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes

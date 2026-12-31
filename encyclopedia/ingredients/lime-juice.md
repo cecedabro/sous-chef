@@ -21,18 +21,18 @@ decilitre: about 102.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[simple syrup](../ingredients/simple-syrup.md)**: 5 of our 81 recipes with lime juice have it, 57.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[avocado](../ingredients/avocado.md)**: 7 of our 81 recipes with lime juice have it, 17.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[sparkling water](../ingredients/sparkling-water.md)**: 7 of our 81 recipes with lime juice have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[simple syrup](../ingredients/simple-syrup.md)**: 5 of our 81 recipes with lime juice have it, 57.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[avocado](../ingredients/avocado.md)**: 7 of our 81 recipes with lime juice have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[cilantro](../ingredients/cilantro.md)**: 18 of our 81 recipes with lime juice have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[tequila](../ingredients/tequila.md)**: 5 of our 81 recipes with lime juice have it, 26.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[sparkling water](../ingredients/sparkling-water.md)**: 7 of our 81 recipes with lime juice have it, 14.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[tequila](../ingredients/tequila.md)**: 5 of our 81 recipes with lime juice have it, 26.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[ice](../ingredients/ice.md)**: 7 of our 81 recipes with lime juice have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[vodka](../ingredients/vodka.md)**: 4 of our 81 recipes with lime juice have it, 15.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[mango](../ingredients/mango.md)**: 4 of our 81 recipes with lime juice have it, 12.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[vodka](../ingredients/vodka.md)**: 4 of our 81 recipes with lime juice have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[mango](../ingredients/mango.md)**: 4 of our 81 recipes with lime juice have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 81 recipes with lime juice have it, 10.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[red onion](../ingredients/red-onion.md)**: 8 of our 81 recipes with lime juice have it, 6.2 times as often as by chance
-- **[hot sauce](../ingredients/hot-sauce.md)**: 6 of our 81 recipes with lime juice have it, 9.0 times as often as by chance
-- **[adobo sauce](../ingredients/adobo-sauce.md)**: 3 of our 81 recipes with lime juice have it, 19.0 times as often as by chance
+- **[hot sauce](../ingredients/hot-sauce.md)**: 6 of our 81 recipes with lime juice have it, 9.1 times as often as by chance
+- **[adobo sauce](../ingredients/adobo-sauce.md)**: 3 of our 81 recipes with lime juice have it, 19.2 times as often as by chance
 - **[orange juice](../ingredients/orange-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes

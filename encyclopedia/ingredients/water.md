@@ -21,18 +21,18 @@ Chemical compound whose molecules are formed by two hydrogen atoms and one oxyge
 
 ## Goes with
 
-- **[dry yeast](../ingredients/dry-yeast.md)**: 71 of our 1079 recipes with water have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
-- **[yeast](../ingredients/yeast.md)**: 31 of our 1079 recipes with water have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[bread flour](../ingredients/bread-flour.md)**: 13 of our 1079 recipes with water have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[flour](../ingredients/flour.md)**: 260 of our 1079 recipes with water have it, 1.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[sourdough starter](../ingredients/sourdough-starter.md)**: 6 of our 1079 recipes with water have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[ghee](../ingredients/ghee.md)**: 33 of our 1079 recipes with water have it, 2.1 times as often as by chance
-- **[wheat gluten](../ingredients/wheat-gluten.md)**: 3 of our 1079 recipes with water have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[red lentil](../ingredients/red-lentil.md)**: 10 of our 1079 recipes with water have it, 3.3 times as often as by chance
-- **[chickpea flour](../ingredients/chickpea-flour.md)**: 15 of our 1079 recipes with water have it, 2.6 times as often as by chance
-- **[sparkling water](../ingredients/sparkling-water.md)**: 16 of our 1079 recipes with water have it, 2.5 times as often as by chance
-- **[barley](../ingredients/barley.md)**: 5 of our 1079 recipes with water have it, 4.3 times as often as by chance
-- **[brown lentil](../ingredients/brown-lentil.md)**: 5 of our 1079 recipes with water have it, 4.3 times as often as by chance
+- **[dry yeast](../ingredients/dry-yeast.md)**: 71 of our 1086 recipes with water have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
+- **[yeast](../ingredients/yeast.md)**: 31 of our 1086 recipes with water have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[bread flour](../ingredients/bread-flour.md)**: 13 of our 1086 recipes with water have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[sourdough starter](../ingredients/sourdough-starter.md)**: 6 of our 1086 recipes with water have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[ghee](../ingredients/ghee.md)**: 33 of our 1086 recipes with water have it, 2.1 times as often as by chance
+- **[barley](../ingredients/barley.md)**: 6 of our 1086 recipes with water have it, 4.3 times as often as by chance
+- **[wheat gluten](../ingredients/wheat-gluten.md)**: 3 of our 1086 recipes with water have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[red lentil](../ingredients/red-lentil.md)**: 10 of our 1086 recipes with water have it, 3.3 times as often as by chance
+- **[chickpea flour](../ingredients/chickpea-flour.md)**: 15 of our 1086 recipes with water have it, 2.6 times as often as by chance
+- **[sparkling water](../ingredients/sparkling-water.md)**: 16 of our 1086 recipes with water have it, 2.4 times as often as by chance
+- **[brown lentil](../ingredients/brown-lentil.md)**: 5 of our 1086 recipes with water have it, 4.3 times as often as by chance
+- **[milk powder](../ingredients/milk-powder.md)**: 5 of our 1086 recipes with water have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[jelly powder](../ingredients/jelly-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[tea](../ingredients/tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 3 of our own recipes
 - **[malt extract](../ingredients/malt-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -90,7 +90,7 @@ That table has no number for these, so they come from another one: Folate (vitam
 
 [Britannica science/water](https://www.britannica.com/science/water)
 
-## Recipes (1079)
+## Recipes (1086)
 
 - [Amala (Yoruba Yam Swallow)](../../catalogue/recipes/a/amala-yoruba-yam-swallow.md)
 - [Eba (Cassava Flake Swallow)](../../catalogue/recipes/e/eba-cassava-flake-swallow.md)

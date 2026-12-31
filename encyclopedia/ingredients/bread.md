@@ -28,9 +28,9 @@ slice: about 29 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 
 ## Goes with
 
-- **[mustard](../ingredients/mustard.md)**: 8 of our 64 recipes with bread have it, 8.6 times as often as by chance
-- **[ham](../ingredients/ham.md)**: 5 of our 64 recipes with bread have it, 7.5 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 4 of our 64 recipes with bread have it, 7.2 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 8 of our 64 recipes with bread have it, 8.7 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 5 of our 64 recipes with bread have it, 7.6 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 4 of our 64 recipes with bread have it, 7.3 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 16 of our 64 recipes with bread have it, 2.1 times as often as by chance
 - **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 64 recipes with bread have it, 5.2 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 9 of our 64 recipes with bread have it, 1.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)

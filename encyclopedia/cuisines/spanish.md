@@ -12,7 +12,7 @@ Counted in our own 43 open recipes, so this shows what those cooks do, not a who
 ## Other ingredients that stand out
 
 - [paella rice](../ingredients/paella-rice.md): in 3 recipes, and in no other cuisine we have
-- [rabbit](../ingredients/rabbit.md): in 3 recipes, 29 times as often as in all recipes
+- [rabbit](../ingredients/rabbit.md): in 3 recipes, 30 times as often as in all recipes
 - [white onion](../ingredients/white-onion.md): in 3 recipes, 10 times as often as in all recipes
 - [chickpea](../ingredients/chickpea.md): in 3 recipes, 8 times as often as in all recipes
 - [red wine](../ingredients/red-wine.md): in 3 recipes, 5 times as often as in all recipes
@@ -31,7 +31,7 @@ Counted in our own 43 open recipes, so this shows what those cooks do, not a who
 ## Methods
 
 - [fry](../methods/fry.md): 56% of the recipes (32% overall)
-- [boil](../methods/boil.md): 33% of the recipes (34% overall)
+- [boil](../methods/boil.md): 33% of the recipes (35% overall)
 - [reduce](../methods/reduce.md): 23% of the recipes (15% overall)
 - [simmer](../methods/simmer.md): 21% of the recipes (19% overall)
 - [grill](../methods/grill.md): 19% of the recipes (9% overall)

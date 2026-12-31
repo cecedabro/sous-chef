@@ -14,15 +14,15 @@ decilitre: about 46.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 35 of our 55 recipes with smoked paprika have it, 12.2 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 21 of our 55 recipes with smoked paprika have it, 13.8 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 18 of our 55 recipes with smoked paprika have it, 12.6 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 11 of our 55 recipes with smoked paprika have it, 11.0 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 21 of our 55 recipes with smoked paprika have it, 13.9 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 18 of our 55 recipes with smoked paprika have it, 12.7 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 11 of our 55 recipes with smoked paprika have it, 11.1 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 14 of our 55 recipes with smoked paprika have it, 5.2 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 5 of our 55 recipes with smoked paprika have it, 24.7 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 12 of our 55 recipes with smoked paprika have it, 5.2 times as often as by chance
-- **[dijon mustard](../ingredients/dijon-mustard.md)**: 7 of our 55 recipes with smoked paprika have it, 10.7 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 5 of our 55 recipes with smoked paprika have it, 24.9 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 12 of our 55 recipes with smoked paprika have it, 5.3 times as often as by chance
+- **[dijon mustard](../ingredients/dijon-mustard.md)**: 7 of our 55 recipes with smoked paprika have it, 10.8 times as often as by chance
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 8 of our 55 recipes with smoked paprika have it, 7.5 times as often as by chance
-- **[chili powder](../ingredients/chili-powder.md)**: 6 of our 55 recipes with smoked paprika have it, 9.7 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 6 of our 55 recipes with smoked paprika have it, 9.8 times as often as by chance
 - **[onion powder](../ingredients/onion-powder.md)**: 5 of our 55 recipes with smoked paprika have it, 12.4 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 9 of our 55 recipes with smoked paprika have it, 4.8 times as often as by chance
 - **[chipotle powder](../ingredients/chipotle-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes

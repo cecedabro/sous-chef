@@ -21,15 +21,15 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: 3 of our 65 recipes with cheddar have it, 30.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[tortilla chips](../ingredients/tortilla-chips.md)**: 3 of our 65 recipes with cheddar have it, 26.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[salsa](../ingredients/salsa.md)**: 3 of our 65 recipes with cheddar have it, 16.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[garlic salt](../ingredients/garlic-salt.md)**: 4 of our 65 recipes with cheddar have it, 19.0 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 20 of our 65 recipes with cheddar have it, 2.6 times as often as by chance
+- **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: 3 of our 65 recipes with cheddar have it, 30.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[tortilla chips](../ingredients/tortilla-chips.md)**: 3 of our 65 recipes with cheddar have it, 26.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[salsa](../ingredients/salsa.md)**: 3 of our 65 recipes with cheddar have it, 16.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[garlic salt](../ingredients/garlic-salt.md)**: 4 of our 65 recipes with cheddar have it, 19.1 times as often as by chance
 - **[sour cream](../ingredients/sour-cream.md)**: 8 of our 65 recipes with cheddar have it, 6.2 times as often as by chance
-- **[chili powder](../ingredients/chili-powder.md)**: 6 of our 65 recipes with cheddar have it, 8.2 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 20 of our 65 recipes with cheddar have it, 2.6 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 6 of our 65 recipes with cheddar have it, 8.3 times as often as by chance
 - **[bacon](../ingredients/bacon.md)**: 8 of our 65 recipes with cheddar have it, 4.7 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 7 of our 65 recipes with cheddar have it, 4.9 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 7 of our 65 recipes with cheddar have it, 5.0 times as often as by chance
 - **[dijon mustard](../ingredients/dijon-mustard.md)**: 4 of our 65 recipes with cheddar have it, 5.2 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 11 of our 65 recipes with cheddar have it, 2.4 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 7 of our 65 recipes with cheddar have it, 3.1 times as often as by chance

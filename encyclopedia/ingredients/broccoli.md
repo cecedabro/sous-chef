@@ -26,18 +26,18 @@ floret: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[cauliflower](../ingredients/cauliflower.md)**: 4 of our 31 recipes with broccoli have it, 23.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 31 recipes with broccoli have it, 23.3 times as often as by chance
+- **[cauliflower](../ingredients/cauliflower.md)**: 4 of our 31 recipes with broccoli have it, 23.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 31 recipes with broccoli have it, 23.5 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 11 of our 31 recipes with broccoli have it, 5.5 times as often as by chance
 - **[ginger](../ingredients/ginger.md)**: 9 of our 31 recipes with broccoli have it, 6.1 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 7 of our 31 recipes with broccoli have it, 7.0 times as often as by chance
-- **[green bean](../ingredients/green-bean.md)**: 4 of our 31 recipes with broccoli have it, 16.6 times as often as by chance
+- **[green bean](../ingredients/green-bean.md)**: 4 of our 31 recipes with broccoli have it, 15.8 times as often as by chance
 - **[sesame oil](../ingredients/sesame-oil.md)**: 4 of our 31 recipes with broccoli have it, 14.6 times as often as by chance
-- **[tofu](../ingredients/tofu.md)**: 3 of our 31 recipes with broccoli have it, 18.7 times as often as by chance
+- **[tofu](../ingredients/tofu.md)**: 3 of our 31 recipes with broccoli have it, 18.8 times as often as by chance
 - **[mushroom](../ingredients/mushroom.md)**: 5 of our 31 recipes with broccoli have it, 7.0 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 31 recipes with broccoli have it, 9.2 times as often as by chance
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 31 recipes with broccoli have it, 5.9 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 31 recipes with broccoli have it, 8.6 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 31 recipes with broccoli have it, 8.7 times as often as by chance
 - **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 

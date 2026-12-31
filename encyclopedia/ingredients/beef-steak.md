@@ -30,7 +30,7 @@ piece top sirloin: about 594 g ([USDA FoodData Central, SR Legacy 2018](../../da
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 8 of our 19 recipes with beef steak have it, 2.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 8 of our 19 recipes with beef steak have it, 2.8 times as often as by chance
 - **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[noodle](../ingredients/noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

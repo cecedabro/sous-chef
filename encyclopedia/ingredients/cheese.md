@@ -21,18 +21,18 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[ham](../ingredients/ham.md)**: 9 of our 110 recipes with cheese have it, 7.9 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 12 of our 110 recipes with cheese have it, 4.7 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 11 of our 110 recipes with cheese have it, 4.5 times as often as by chance
-- **[macaroni](../ingredients/macaroni.md)**: 5 of our 110 recipes with cheese have it, 12.4 times as often as by chance
-- **[endive](../ingredients/endive.md)**: 4 of our 110 recipes with cheese have it, 15.3 times as often as by chance
-- **[guacamole](../ingredients/guacamole.md)**: 3 of our 110 recipes with cheese have it, 21.0 times as often as by chance
-- **[caraway](../ingredients/caraway.md)**: 5 of our 110 recipes with cheese have it, 8.8 times as often as by chance
-- **[mixed herbs](../ingredients/mixed-herbs.md)**: 6 of our 110 recipes with cheese have it, 6.6 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 19 of our 110 recipes with cheese have it, 2.4 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 21 of our 110 recipes with cheese have it, 2.2 times as often as by chance
-- **[bacon](../ingredients/bacon.md)**: 10 of our 110 recipes with cheese have it, 3.5 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 10 of our 110 recipes with cheese have it, 3.4 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 9 of our 111 recipes with cheese have it, 7.9 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 12 of our 111 recipes with cheese have it, 4.7 times as often as by chance
+- **[macaroni](../ingredients/macaroni.md)**: 5 of our 111 recipes with cheese have it, 12.3 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 11 of our 111 recipes with cheese have it, 4.4 times as often as by chance
+- **[endive](../ingredients/endive.md)**: 4 of our 111 recipes with cheese have it, 15.2 times as often as by chance
+- **[guacamole](../ingredients/guacamole.md)**: 3 of our 111 recipes with cheese have it, 21.0 times as often as by chance
+- **[caraway](../ingredients/caraway.md)**: 5 of our 111 recipes with cheese have it, 8.7 times as often as by chance
+- **[mixed herbs](../ingredients/mixed-herbs.md)**: 6 of our 111 recipes with cheese have it, 6.6 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 19 of our 111 recipes with cheese have it, 2.4 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 10 of our 111 recipes with cheese have it, 3.5 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 21 of our 111 recipes with cheese have it, 2.2 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 10 of our 111 recipes with cheese have it, 3.4 times as often as by chance
 
 ## Choosing and keeping
 
@@ -91,7 +91,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_1507](http://aims.fao.org/aos/agrovoc/c_1507) · [Britannica topic/cheese](https://www.britannica.com/topic/cheese) · [FoodOn 00001013](http://purl.obolibrary.org/obo/FOODON_00001013)
 
-## Recipes (110)
+## Recipes (111)
 
 - [Cheese and Crackers](../../catalogue/recipes/c/cheese-and-crackers.md)
 - [Fruity Cheese Dogs](../../catalogue/recipes/f/fruity-cheese-dogs.md)

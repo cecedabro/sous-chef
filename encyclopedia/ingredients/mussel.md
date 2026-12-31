@@ -23,8 +23,8 @@ piece: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[scallop](../ingredients/scallop.md)**: 3 of our 8 recipes with mussel have it, 192.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 8 recipes with mussel have it, 8.3 times as often as by chance
+- **[scallop](../ingredients/scallop.md)**: 3 of our 8 recipes with mussel have it, 193.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 8 recipes with mussel have it, 8.2 times as often as by chance
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes

@@ -21,8 +21,8 @@ decilitre: about 94.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 5 recipes with mustard oil have it, 32.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[yogurt](../ingredients/yogurt.md)**: 3 of our 5 recipes with mustard oil have it, 25.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 5 recipes with mustard oil have it, 32.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[yogurt](../ingredients/yogurt.md)**: 3 of our 5 recipes with mustard oil have it, 25.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[cilantro](../ingredients/cilantro.md)**: 4 of our 5 recipes with mustard oil have it, 14.5 times as often as by chance
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes

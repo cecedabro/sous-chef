@@ -21,7 +21,7 @@ decilitre: about 106.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 10 of our 34 recipes with evaporated milk have it, 4.8 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 10 of our 34 recipes with evaporated milk have it, 4.9 times as often as by chance
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 3 of our 34 recipes with evaporated milk have it, 8.7 times as often as by chance
 - **[caramel](../ingredients/caramel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes

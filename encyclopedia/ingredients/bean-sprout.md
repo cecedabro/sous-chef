@@ -26,17 +26,17 @@ Sprout of the mung bean. [Wikipedia](https://en.wikipedia.org/wiki/Mung_bean_spr
 ## Goes with
 
 - **[spring onion](../ingredients/spring-onion.md)**: 16 of our 32 recipes with bean sprout have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[fish sauce](../ingredients/fish-sauce.md)**: 6 of our 32 recipes with bean sprout have it, 24.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 8 of our 32 recipes with bean sprout have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[bok choy](../ingredients/bok-choy.md)**: 3 of our 32 recipes with bean sprout have it, 62.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[sesame oil](../ingredients/sesame-oil.md)**: 5 of our 32 recipes with bean sprout have it, 17.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 6 of our 32 recipes with bean sprout have it, 24.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 8 of our 32 recipes with bean sprout have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[bok choy](../ingredients/bok-choy.md)**: 3 of our 32 recipes with bean sprout have it, 62.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[sesame oil](../ingredients/sesame-oil.md)**: 5 of our 32 recipes with bean sprout have it, 17.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[ginger](../ingredients/ginger.md)**: 9 of our 32 recipes with bean sprout have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[rice](../ingredients/rice.md)**: 8 of our 32 recipes with bean sprout have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[cucumber](../ingredients/cucumber.md)**: 5 of our 32 recipes with bean sprout have it, 10.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 32 recipes with bean sprout have it, 22.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[broccoli](../ingredients/broccoli.md)**: 5 of our 32 recipes with bean sprout have it, 23.3 times as often as by chance
-- **[gochujang](../ingredients/gochujang.md)**: 3 of our 32 recipes with bean sprout have it, 86.8 times as often as by chance
-- **[lime](../ingredients/lime.md)**: 4 of our 32 recipes with bean sprout have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 32 recipes with bean sprout have it, 23.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[broccoli](../ingredients/broccoli.md)**: 5 of our 32 recipes with bean sprout have it, 23.5 times as often as by chance
+- **[gochujang](../ingredients/gochujang.md)**: 3 of our 32 recipes with bean sprout have it, 87.3 times as often as by chance
+- **[lime](../ingredients/lime.md)**: 4 of our 32 recipes with bean sprout have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 2 of our own recipes
 - **[rice vermicelli](../ingredients/rice-vermicelli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes

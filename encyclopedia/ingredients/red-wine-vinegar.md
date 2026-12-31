@@ -22,13 +22,13 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 12 of our 18 recipes with red wine vinegar have it, 4.3 times as often as by chance
-- **[dijon mustard](../ingredients/dijon-mustard.md)**: 3 of our 18 recipes with red wine vinegar have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 18 recipes with red wine vinegar have it, 30.2 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 12 of our 18 recipes with red wine vinegar have it, 4.4 times as often as by chance
+- **[dijon mustard](../ingredients/dijon-mustard.md)**: 3 of our 18 recipes with red wine vinegar have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 18 recipes with red wine vinegar have it, 30.4 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 5 of our 18 recipes with red wine vinegar have it, 9.1 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 4 of our 18 recipes with red wine vinegar have it, 8.6 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 4 of our 18 recipes with red wine vinegar have it, 8.4 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 3 of our 18 recipes with red wine vinegar have it, 10.9 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 4 of our 18 recipes with red wine vinegar have it, 6.4 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 4 of our 18 recipes with red wine vinegar have it, 6.2 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 6 of our 18 recipes with red wine vinegar have it, 3.8 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 5 of our 18 recipes with red wine vinegar have it, 4.4 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 18 recipes with red wine vinegar have it, 4.9 times as often as by chance

@@ -21,18 +21,18 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cashew](../ingredients/cashew.md)**: 7 of our 60 recipes with almond have it, 20.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[raisin](../ingredients/raisin.md)**: 12 of our 60 recipes with almond have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[date](../ingredients/date.md)**: 5 of our 60 recipes with almond have it, 19.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[pistachio](../ingredients/pistachio.md)**: 7 of our 60 recipes with almond have it, 28.4 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 7 of our 60 recipes with almond have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[ghee](../ingredients/ghee.md)**: 8 of our 60 recipes with almond have it, 9.3 times as often as by chance
-- **[rosewater](../ingredients/rosewater.md)**: 3 of our 60 recipes with almond have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[currant](../ingredients/currant.md)**: 5 of our 60 recipes with almond have it, 16.1 times as often as by chance
-- **[sultana](../ingredients/sultana.md)**: 3 of our 60 recipes with almond have it, 28.9 times as often as by chance
-- **[saffron](../ingredients/saffron.md)**: 3 of our 60 recipes with almond have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[cinnamon](../ingredients/cinnamon.md)**: 14 of our 60 recipes with almond have it, 2.9 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 17 of our 60 recipes with almond have it, 2.4 times as often as by chance
+- **[cashew](../ingredients/cashew.md)**: 7 of our 61 recipes with almond have it, 20.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[raisin](../ingredients/raisin.md)**: 12 of our 61 recipes with almond have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[date](../ingredients/date.md)**: 5 of our 61 recipes with almond have it, 19.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[pistachio](../ingredients/pistachio.md)**: 7 of our 61 recipes with almond have it, 28.1 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 7 of our 61 recipes with almond have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ghee](../ingredients/ghee.md)**: 8 of our 61 recipes with almond have it, 9.2 times as often as by chance
+- **[rosewater](../ingredients/rosewater.md)**: 3 of our 61 recipes with almond have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[currant](../ingredients/currant.md)**: 5 of our 61 recipes with almond have it, 15.9 times as often as by chance
+- **[sultana](../ingredients/sultana.md)**: 3 of our 61 recipes with almond have it, 28.6 times as often as by chance
+- **[saffron](../ingredients/saffron.md)**: 3 of our 61 recipes with almond have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[milk](../ingredients/milk.md)**: 18 of our 61 recipes with almond have it, 2.5 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 14 of our 61 recipes with almond have it, 2.9 times as often as by chance
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[candied orange peel](../ingredients/candied-orange-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -117,7 +117,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 3020980](https://www.gbif.org/species/3020980) · [World Flora Online wfo-0001015846](https://www.worldfloraonline.org/taxon/wfo-0001015846)
 
-## Recipes (60)
+## Recipes (61)
 
 - [Almond Milk II](../../catalogue/recipes/a/almond-milk-ii.md)
 - [Candied Almonds (Brända mandlar)](../../catalogue/recipes/c/candied-almonds-branda-mandlar.md)

@@ -14,16 +14,16 @@ Spice mixture in Ethiopia and Eritrea. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Goes with
 
-- **[cilantro](../ingredients/cilantro.md)**: 19 of our 22 recipes with berbere have it, 15.6 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 17 of our 22 recipes with berbere have it, 9.4 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 13 of our 22 recipes with berbere have it, 17.5 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 15 of our 22 recipes with berbere have it, 10.7 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 14 of our 22 recipes with berbere have it, 11.7 times as often as by chance
-- **[injera](../ingredients/injera.md)**: 5 of our 22 recipes with berbere have it, 175.3 times as often as by chance
-- **[niter kibbeh](../ingredients/niter-kibbeh.md)**: 5 of our 22 recipes with berbere have it, 150.2 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 19 of our 22 recipes with berbere have it, 15.7 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 17 of our 22 recipes with berbere have it, 9.3 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 13 of our 22 recipes with berbere have it, 17.6 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 15 of our 22 recipes with berbere have it, 10.8 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 14 of our 22 recipes with berbere have it, 11.8 times as often as by chance
+- **[injera](../ingredients/injera.md)**: 5 of our 22 recipes with berbere have it, 176.3 times as often as by chance
+- **[niter kibbeh](../ingredients/niter-kibbeh.md)**: 5 of our 22 recipes with berbere have it, 151.1 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 11 of our 22 recipes with berbere have it, 9.6 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 15 of our 22 recipes with berbere have it, 4.4 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 6 of our 22 recipes with berbere have it, 13.0 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 15 of our 22 recipes with berbere have it, 4.5 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 6 of our 22 recipes with berbere have it, 13.1 times as often as by chance
 - **[ginger](../ingredients/ginger.md)**: 7 of our 22 recipes with berbere have it, 6.7 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: 3 of our 22 recipes with berbere have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[red lentil](../ingredients/red-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes

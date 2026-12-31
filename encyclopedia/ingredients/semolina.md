@@ -21,7 +21,7 @@ decilitre: about 70.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[yeast](../ingredients/yeast.md)**: 3 of our 27 recipes with semolina have it, 9.2 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 3 of our 28 recipes with semolina have it, 8.9 times as often as by chance
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[ghee](../ingredients/ghee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
@@ -82,16 +82,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/semolina](https://www.britannica.com/topic/semolina)
 
-## Recipes (27)
+## Recipes (28)
 
 - [Semo (Nigerian Cooked Semolina)](../../catalogue/recipes/s/semo-nigerian-cooked-semolina.md)
 - [Ghee III](../../catalogue/recipes/g/ghee-iii.md)
 - [Semolina Minestrone](../../catalogue/recipes/s/semolina-minestrone.md)
 - [Kesra (Algerian Semolina Flatbread)](../../catalogue/recipes/k/kesra-algerian-semolina-flatbread.md)
+- [Farina Soup](../../catalogue/boston/farina-soup.md)
 - [Malpua (South Asian Sweet Pancake)](../../catalogue/recipes/m/malpua-south-asian-sweet-pancake.md)
 - [Pasta Marinata](../../catalogue/recipes/p/pasta-marinata.md)
 - [Puri (Indian Fried Flatbread)](../../catalogue/recipes/p/puri-indian-fried-flatbread.md)
-- [Tamina (Algerian Semolina Honey Dessert)](../../catalogue/recipes/t/tamina-algerian-semolina-honey-dessert.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

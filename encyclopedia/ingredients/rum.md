@@ -21,11 +21,11 @@ decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 
 ## Goes with
 
-- **[ice](../ingredients/ice.md)**: 4 of our 22 recipes with rum have it, 15.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[ice](../ingredients/ice.md)**: 4 of our 22 recipes with rum have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 5 of our 22 recipes with rum have it, 7.7 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 22 recipes with rum have it, 7.8 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: 3 of our 22 recipes with rum have it, 7.8 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 10 of our 22 recipes with rum have it, 2.3 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 3 of our 22 recipes with rum have it, 7.7 times as often as by chance
 - **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 22 recipes with rum have it, 6.9 times as often as by chance
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[sparkling water](../ingredients/sparkling-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

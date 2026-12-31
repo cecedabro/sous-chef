@@ -22,7 +22,7 @@ decilitre: about 100.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[relish](../ingredients/relish.md)**: 3 of our 36 recipes with white vinegar have it, 96.4 times as often as by chance
+- **[relish](../ingredients/relish.md)**: 3 of our 36 recipes with white vinegar have it, 97.0 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 5 of our 36 recipes with white vinegar have it, 9.1 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: 4 of our 36 recipes with white vinegar have it, 7.8 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 5 of our 36 recipes with white vinegar have it, 5.0 times as often as by chance

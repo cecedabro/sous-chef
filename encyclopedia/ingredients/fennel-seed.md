@@ -17,16 +17,16 @@ decilitre whole: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[star anise](../ingredients/star-anise.md)**: 5 of our 13 recipes with fennel seed have it, 98.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 13 recipes with fennel seed have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[cumin](../ingredients/cumin.md)**: 7 of our 13 recipes with fennel seed have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[cardamom](../ingredients/cardamom.md)**: 4 of our 13 recipes with fennel seed have it, 17.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[cloves](../ingredients/cloves.md)**: 7 of our 13 recipes with fennel seed have it, 17.9 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 13 recipes with fennel seed have it, 6.7 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 3 of our 13 recipes with fennel seed have it, 46.4 times as often as by chance
-- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 13 recipes with fennel seed have it, 30.5 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 13 recipes with fennel seed have it, 8.6 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 13 recipes with fennel seed have it, 9.1 times as often as by chance
+- **[star anise](../ingredients/star-anise.md)**: 5 of our 13 recipes with fennel seed have it, 99.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 13 recipes with fennel seed have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[cumin](../ingredients/cumin.md)**: 7 of our 13 recipes with fennel seed have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[cardamom](../ingredients/cardamom.md)**: 4 of our 13 recipes with fennel seed have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[cloves](../ingredients/cloves.md)**: 7 of our 13 recipes with fennel seed have it, 17.8 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 13 recipes with fennel seed have it, 6.8 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 3 of our 13 recipes with fennel seed have it, 38.4 times as often as by chance
+- **[garam masala](../ingredients/garam-masala.md)**: 3 of our 13 recipes with fennel seed have it, 30.7 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 13 recipes with fennel seed have it, 8.4 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 13 recipes with fennel seed have it, 9.2 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 3 of our 13 recipes with fennel seed have it, 6.8 times as often as by chance
 - **[savory](../ingredients/savory.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

@@ -8,13 +8,12 @@ Purée made from cooked pumpkins. [Wikidata Q125130558](https://www.wikidata.org
 
 ## Goes with
 
-- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 8 recipes with pumpkin puree have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 8 recipes with pumpkin puree have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[baking soda](../ingredients/baking-soda.md)**: 6 of our 8 recipes with pumpkin puree have it, 24.8 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 3 of our 8 recipes with pumpkin puree have it, 12.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[flour](../ingredients/flour.md)**: 7 of our 8 recipes with pumpkin puree have it, 4.4 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 8 recipes with pumpkin puree have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 8 recipes with pumpkin puree have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[baking soda](../ingredients/baking-soda.md)**: 6 of our 8 recipes with pumpkin puree have it, 24.9 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 8 recipes with pumpkin puree have it, 12.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[egg](../ingredients/egg.md)**: 7 of our 8 recipes with pumpkin puree have it, 4.4 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 8 recipes with pumpkin puree have it, 7.1 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 8 recipes with pumpkin puree have it, 7.2 times as often as by chance
 - **[pumpkin pie spice](../ingredients/pumpkin-pie-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); not in our own recipes
 - **[ground ginger](../ingredients/ground-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes

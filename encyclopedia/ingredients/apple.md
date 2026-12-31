@@ -25,18 +25,18 @@ piece medium: about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2
 
 ## Goes with
 
-- **[cinnamon](../ingredients/cinnamon.md)**: 34 of our 81 recipes with apple have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[raisin](../ingredients/raisin.md)**: 15 of our 81 recipes with apple have it, 7.3 times as often as by chance
-- **[cider](../ingredients/cider.md)**: 4 of our 81 recipes with apple have it, 32.6 times as often as by chance
-- **[suet](../ingredients/suet.md)**: 4 of our 81 recipes with apple have it, 25.4 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 13 of our 81 recipes with apple have it, 3.8 times as often as by chance
-- **[currant](../ingredients/currant.md)**: 5 of our 81 recipes with apple have it, 11.9 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 7 of our 81 recipes with apple have it, 6.0 times as often as by chance
-- **[pear](../ingredients/pear.md)**: 3 of our 81 recipes with apple have it, 15.6 times as often as by chance
-- **[wine](../ingredients/wine.md)**: 3 of our 81 recipes with apple have it, 13.2 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 9 of our 81 recipes with apple have it, 3.3 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 7 of our 81 recipes with apple have it, 3.9 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 11 of our 81 recipes with apple have it, 2.8 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 34 of our 82 recipes with apple have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[raisin](../ingredients/raisin.md)**: 15 of our 82 recipes with apple have it, 7.3 times as often as by chance
+- **[cider](../ingredients/cider.md)**: 4 of our 82 recipes with apple have it, 32.4 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 4 of our 82 recipes with apple have it, 25.2 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 13 of our 82 recipes with apple have it, 3.8 times as often as by chance
+- **[currant](../ingredients/currant.md)**: 5 of our 82 recipes with apple have it, 11.8 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 7 of our 82 recipes with apple have it, 5.9 times as often as by chance
+- **[pear](../ingredients/pear.md)**: 3 of our 82 recipes with apple have it, 15.5 times as often as by chance
+- **[wine](../ingredients/wine.md)**: 3 of our 82 recipes with apple have it, 13.1 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 9 of our 82 recipes with apple have it, 3.3 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 11 of our 82 recipes with apple have it, 2.7 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 7 of our 82 recipes with apple have it, 3.8 times as often as by chance
 - **[calvados](../ingredients/calvados.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[carambola](../ingredients/carambola.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -122,7 +122,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_541](http://aims.fao.org/aos/agrovoc/c_541) · [Britannica plant/apple-fruit-and-tree](https://www.britannica.com/plant/apple-fruit-and-tree) · [FoodOn 00002473](http://purl.obolibrary.org/obo/FOODON_00002473)
 
-## Recipes (81)
+## Recipes (82)
 
 - [Homemade Cider Vinegar](../../catalogue/recipes/h/homemade-cider-vinegar.md)
 - [Chapman (Nigerian Party Drink)](../../catalogue/recipes/c/chapman-nigerian-party-drink.md)

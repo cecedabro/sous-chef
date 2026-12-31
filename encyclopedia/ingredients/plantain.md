@@ -13,9 +13,9 @@ Banana cultivars commonly used in cooking. [Wikipedia](https://en.wikipedia.org/
 
 ## Goes with
 
-- **[culantro](../ingredients/culantro.md)**: 3 of our 26 recipes with plantain have it, 133.5 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 6 of our 26 recipes with plantain have it, 14.8 times as often as by chance
-- **[fish](../ingredients/fish.md)**: 3 of our 26 recipes with plantain have it, 11.6 times as often as by chance
+- **[culantro](../ingredients/culantro.md)**: 3 of our 26 recipes with plantain have it, 134.2 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 6 of our 26 recipes with plantain have it, 14.9 times as often as by chance
+- **[fish](../ingredients/fish.md)**: 3 of our 26 recipes with plantain have it, 11.7 times as often as by chance
 - **[rapeseed oil](../ingredients/rapeseed-oil.md)**: 3 of our 26 recipes with plantain have it, 11.4 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 26 recipes with plantain have it, 2.5 times as often as by chance
 - **[annatto](../ingredients/annatto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

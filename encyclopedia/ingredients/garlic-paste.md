@@ -13,18 +13,18 @@ Ingredient. [Wikidata Q57328617](https://www.wikidata.org/wiki/Q57328617)
 
 ## Goes with
 
-- **[ginger paste](../ingredients/ginger-paste.md)**: 11 of our 16 recipes with garlic paste have it, 198.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.85)
-- **[turmeric](../ingredients/turmeric.md)**: 12 of our 16 recipes with garlic paste have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[chile powder](../ingredients/chile-powder.md)**: 9 of our 16 recipes with garlic paste have it, 30.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 16 recipes with garlic paste have it, 57.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[ginger paste](../ingredients/ginger-paste.md)**: 11 of our 16 recipes with garlic paste have it, 200.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.85)
+- **[turmeric](../ingredients/turmeric.md)**: 12 of our 16 recipes with garlic paste have it, 22.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[chile powder](../ingredients/chile-powder.md)**: 9 of our 16 recipes with garlic paste have it, 30.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 16 recipes with garlic paste have it, 58.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
 - **[cumin](../ingredients/cumin.md)**: 11 of our 16 recipes with garlic paste have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[cilantro](../ingredients/cilantro.md)**: 8 of our 16 recipes with garlic paste have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 7 of our 16 recipes with garlic paste have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 16 recipes with garlic paste have it, 108.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[cardamom](../ingredients/cardamom.md)**: 5 of our 16 recipes with garlic paste have it, 17.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[ghee](../ingredients/ghee.md)**: 4 of our 16 recipes with garlic paste have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cilantro](../ingredients/cilantro.md)**: 8 of our 16 recipes with garlic paste have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 7 of our 16 recipes with garlic paste have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: 3 of our 16 recipes with garlic paste have it, 109.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[cardamom](../ingredients/cardamom.md)**: 5 of our 16 recipes with garlic paste have it, 17.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[ghee](../ingredients/ghee.md)**: 4 of our 16 recipes with garlic paste have it, 17.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[chicken](../ingredients/chicken.md)**: 4 of our 16 recipes with garlic paste have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 16 recipes with garlic paste have it, 25.7 times as often as by chance
+- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 16 recipes with garlic paste have it, 25.9 times as often as by chance
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[mustard oil](../ingredients/mustard-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes

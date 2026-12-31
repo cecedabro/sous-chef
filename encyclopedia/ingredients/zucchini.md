@@ -26,17 +26,17 @@ piece: about 285 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[eggplant](../ingredients/eggplant.md)**: 6 of our 37 recipes with zucchini have it, 16.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[bell pepper](../ingredients/bell-pepper.md)**: 8 of our 37 recipes with zucchini have it, 9.6 times as often as by chance
-- **[cherry tomato](../ingredients/cherry-tomato.md)**: 4 of our 37 recipes with zucchini have it, 38.5 times as often as by chance
-- **[chickpea](../ingredients/chickpea.md)**: 4 of our 37 recipes with zucchini have it, 12.8 times as often as by chance
+- **[eggplant](../ingredients/eggplant.md)**: 6 of our 37 recipes with zucchini have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[bell pepper](../ingredients/bell-pepper.md)**: 8 of our 37 recipes with zucchini have it, 9.7 times as often as by chance
+- **[cherry tomato](../ingredients/cherry-tomato.md)**: 4 of our 37 recipes with zucchini have it, 38.7 times as often as by chance
+- **[chickpea](../ingredients/chickpea.md)**: 4 of our 37 recipes with zucchini have it, 12.9 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 11 of our 37 recipes with zucchini have it, 3.4 times as often as by chance
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 37 recipes with zucchini have it, 6.3 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 6 of our 37 recipes with zucchini have it, 4.8 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 4 of our 37 recipes with zucchini have it, 7.7 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 8 of our 37 recipes with zucchini have it, 3.4 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 6 of our 37 recipes with zucchini have it, 4.4 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 37 recipes with zucchini have it, 5.2 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 8 of our 37 recipes with zucchini have it, 3.3 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 37 recipes with zucchini have it, 5.1 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 37 recipes with zucchini have it, 4.2 times as often as by chance
 - **[yellow squash](../ingredients/yellow-squash.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 

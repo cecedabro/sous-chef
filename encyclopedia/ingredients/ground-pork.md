@@ -18,11 +18,11 @@ Food made from minced pork products. [Wikidata Q54962305](https://www.wikidata.o
 
 ## Goes with
 
-- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 20 recipes with ground pork have it, 231.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 20 recipes with ground pork have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ground veal](../ingredients/ground-veal.md)**: 3 of our 20 recipes with ground pork have it, 232.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 20 recipes with ground pork have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[ground beef](../ingredients/ground-beef.md)**: 4 of our 20 recipes with ground pork have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[spring onion](../ingredients/spring-onion.md)**: 4 of our 20 recipes with ground pork have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[parsley](../ingredients/parsley.md)**: 6 of our 20 recipes with ground pork have it, 3.7 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 6 of our 20 recipes with ground pork have it, 3.6 times as often as by chance
 - **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

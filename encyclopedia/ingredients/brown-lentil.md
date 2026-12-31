@@ -13,7 +13,7 @@ decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 5 recipes with brown lentil have it, 16.2 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 5 recipes with brown lentil have it, 16.3 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Nutrition per 100 g

@@ -17,9 +17,8 @@ decilitre: about 62.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 4 of our 8 recipes with blueberry have it, 8.2 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 6 of our 8 recipes with blueberry have it, 3.8 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 8 recipes with blueberry have it, 7.1 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 4 of our 8 recipes with blueberry have it, 8.3 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 8 recipes with blueberry have it, 7.2 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 5 of our 8 recipes with blueberry have it, 3.2 times as often as by chance
 - **[raspberry](../ingredients/raspberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 1 of our own recipes
 - **[blackberry](../ingredients/blackberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes

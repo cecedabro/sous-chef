@@ -18,7 +18,7 @@
 ## Goes with
 
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 17 of our 31 recipes with mixed vegetables have it, 3.2 times as often as by chance
-- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 31 recipes with mixed vegetables have it, 14.0 times as often as by chance
+- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 31 recipes with mixed vegetables have it, 14.1 times as often as by chance
 - **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 31 recipes with mixed vegetables have it, 10.7 times as often as by chance
 - **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 31 recipes with mixed vegetables have it, 10.0 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 31 recipes with mixed vegetables have it, 6.9 times as often as by chance

@@ -17,7 +17,7 @@ tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[dry yeast](../ingredients/dry-yeast.md)**: 8 of our 18 recipes with bread flour have it, 22.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[dry yeast](../ingredients/dry-yeast.md)**: 8 of our 18 recipes with bread flour have it, 23.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
 - **[yeast](../ingredients/yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
 - **[fresh yeast](../ingredients/fresh-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes

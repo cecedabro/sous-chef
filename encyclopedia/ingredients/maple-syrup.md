@@ -18,7 +18,7 @@ decilitre: about 132 g ([Swiss Food Composition Database 7.1](../../data/sources
 ## Goes with
 
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 32 recipes with maple syrup have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 5 of our 32 recipes with maple syrup have it, 8.6 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 5 of our 32 recipes with maple syrup have it, 8.7 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 6 of our 32 recipes with maple syrup have it, 3.6 times as often as by chance
 - **[almond](../ingredients/almond.md)**: 3 of our 32 recipes with maple syrup have it, 7.2 times as often as by chance
 - **[rolled oats](../ingredients/rolled-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

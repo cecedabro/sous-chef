@@ -9,7 +9,7 @@
 
 ## Goes with
 
-- **[egg yolk](../ingredients/egg-yolk.md)**: 3 of our 5 recipes with vanilla powder have it, 21.2 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 3 of our 5 recipes with vanilla powder have it, 21.3 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 5 recipes with vanilla powder have it, 7.5 times as often as by chance
 - **[milk powder](../ingredients/milk-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 

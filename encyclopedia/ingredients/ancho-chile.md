@@ -14,7 +14,7 @@ piece: about 17 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 ## Goes with
 
 - **[cumin](../ingredients/cumin.md)**: 3 of our 4 recipes with ancho chile have it, 11.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[oregano](../ingredients/oregano.md)**: 3 of our 4 recipes with ancho chile have it, 24.4 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 3 of our 4 recipes with ancho chile have it, 24.6 times as often as by chance
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[plantain](../ingredients/plantain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[masa harina](../ingredients/masa-harina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

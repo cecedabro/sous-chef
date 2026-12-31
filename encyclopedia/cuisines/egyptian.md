@@ -11,14 +11,14 @@ Counted in our own 26 open recipes, so this shows what those cooks do, not a who
 - [parsley](../ingredients/parsley.md): in 11 recipes, 5 times as often as in all recipes
 - [cinnamon](../ingredients/cinnamon.md): in 9 recipes, 4 times as often as in all recipes
 - [cilantro](../ingredients/cilantro.md): in 5 recipes, 3 times as often as in all recipes
-- [cayenne pepper](../ingredients/cayenne-pepper.md): in 4 recipes, 3.0 times as often as in all recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md): in 4 recipes, 2.9 times as often as in all recipes
 - [black pepper](../ingredients/black-pepper.md): in 17 recipes, 2.2 times as often as in all recipes
 - [vanilla extract](../ingredients/vanilla-extract.md): in 3 recipes, 1.9 times as often as in all recipes
 
 ## Other ingredients that stand out
 
-- [lamb](../ingredients/lamb.md): in 5 recipes, 40 times as often as in all recipes
-- [pistachio](../ingredients/pistachio.md): in 4 recipes, 37 times as often as in all recipes
+- [lamb](../ingredients/lamb.md): in 5 recipes, 41 times as often as in all recipes
+- [pistachio](../ingredients/pistachio.md): in 4 recipes, 38 times as often as in all recipes
 - [vegetable stock](../ingredients/vegetable-stock.md): in 5 recipes, 14 times as often as in all recipes
 - [almond](../ingredients/almond.md): in 4 recipes, 12 times as often as in all recipes
 - [rice](../ingredients/rice.md): in 9 recipes, 8 times as often as in all recipes
@@ -27,7 +27,7 @@ Counted in our own 26 open recipes, so this shows what those cooks do, not a who
 - [lemon juice](../ingredients/lemon-juice.md): in 11 recipes, 6 times as often as in all recipes
 - [tomato paste](../ingredients/tomato-paste.md): in 4 recipes, 4 times as often as in all recipes
 - [olive oil](../ingredients/olive-oil.md): in 16 recipes, 4 times as often as in all recipes
-- [garlic](../ingredients/garlic.md): in 15 recipes, 2.8 times as often as in all recipes
+- [garlic](../ingredients/garlic.md): in 15 recipes, 2.9 times as often as in all recipes
 - [onion](../ingredients/onion.md): in 12 recipes, 1.8 times as often as in all recipes
 
 ## Flavours that return in threes
@@ -46,7 +46,7 @@ Counted in our own 26 open recipes, so this shows what those cooks do, not a who
 ## Methods
 
 - [simmer](../methods/simmer.md): 58% of the recipes (19% overall)
-- [boil](../methods/boil.md): 46% of the recipes (34% overall)
+- [boil](../methods/boil.md): 46% of the recipes (35% overall)
 - [reduce](../methods/reduce.md): 46% of the recipes (15% overall)
 - [bake](../methods/bake.md): 35% of the recipes (29% overall)
 - [fry](../methods/fry.md): 31% of the recipes (32% overall)

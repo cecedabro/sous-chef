@@ -23,11 +23,10 @@ piece: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[mace](../ingredients/mace.md)**: 5 of our 12 recipes with oyster have it, 83.8 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 5 of our 12 recipes with oyster have it, 8.0 times as often as by chance
-- **[cream](../ingredients/cream.md)**: 3 of our 12 recipes with oyster have it, 12.2 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 3 of our 12 recipes with oyster have it, 8.3 times as often as by chance
-- **[lemon](../ingredients/lemon.md)**: 3 of our 12 recipes with oyster have it, 6.3 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 6 of our 13 recipes with oyster have it, 76.7 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 5 of our 13 recipes with oyster have it, 7.4 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 3 of our 13 recipes with oyster have it, 10.5 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 13 recipes with oyster have it, 7.6 times as often as by chance
 - **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[hollandaise](../ingredients/hollandaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -83,7 +82,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/oyster](https://www.britannica.com/animal/oyster)
 
-## Recipes (12)
+## Recipes (13)
 
 - [Simple Roasted Oysters](../../catalogue/recipes/s/simple-roasted-oysters.md)
 - [Stewed Oysters II](../../catalogue/recipes/s/stewed-oysters-ii.md)

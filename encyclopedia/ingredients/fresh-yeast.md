@@ -13,7 +13,6 @@ piece: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 6 of our 8 recipes with fresh yeast have it, 3.8 times as often as by chance
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[fontina](../ingredients/fontina.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

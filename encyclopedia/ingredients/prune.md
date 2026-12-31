@@ -21,7 +21,7 @@ decilitre: about 75 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 3 recipes with prune have it, 25.8 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 3 recipes with prune have it, 26.0 times as often as by chance
 - **[armagnac](../ingredients/armagnac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[dried apricot](../ingredients/dried-apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes

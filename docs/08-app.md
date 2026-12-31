@@ -1,6 +1,6 @@
 # The app
 
-Written for version 0.15.0, 31 December 2026. Started like this, only your own computer can open it. For a home server see [below](#on-a-home-server).
+Written for version 0.16.0, 31 December 2026. Started like this, only your own computer can open it. For a home server see [below](#on-a-home-server).
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt

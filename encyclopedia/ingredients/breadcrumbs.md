@@ -28,18 +28,18 @@ decilitre: about 45.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[egg](../ingredients/egg.md)**: 60 of our 102 recipes with breadcrumbs have it, 3.0 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 20 of our 102 recipes with breadcrumbs have it, 6.8 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 26 of our 102 recipes with breadcrumbs have it, 3.1 times as often as by chance
-- **[ground pork](../ingredients/ground-pork.md)**: 4 of our 102 recipes with breadcrumbs have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[ground beef](../ingredients/ground-beef.md)**: 12 of our 102 recipes with breadcrumbs have it, 4.5 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 11 of our 102 recipes with breadcrumbs have it, 4.5 times as often as by chance
-- **[ricotta](../ingredients/ricotta.md)**: 6 of our 102 recipes with breadcrumbs have it, 8.5 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 9 of our 102 recipes with breadcrumbs have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[mashed potato](../ingredients/mashed-potato.md)**: 3 of our 102 recipes with breadcrumbs have it, 22.7 times as often as by chance
-- **[puff pastry](../ingredients/puff-pastry.md)**: 5 of our 102 recipes with breadcrumbs have it, 8.1 times as often as by chance
-- **[gravy](../ingredients/gravy.md)**: 3 of our 102 recipes with breadcrumbs have it, 15.1 times as often as by chance
-- **[suet](../ingredients/suet.md)**: 3 of our 102 recipes with breadcrumbs have it, 15.1 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 60 of our 104 recipes with breadcrumbs have it, 2.9 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 20 of our 104 recipes with breadcrumbs have it, 6.7 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 28 of our 104 recipes with breadcrumbs have it, 3.3 times as often as by chance
+- **[ground pork](../ingredients/ground-pork.md)**: 4 of our 104 recipes with breadcrumbs have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ground beef](../ingredients/ground-beef.md)**: 12 of our 104 recipes with breadcrumbs have it, 4.4 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 11 of our 104 recipes with breadcrumbs have it, 4.4 times as often as by chance
+- **[ricotta](../ingredients/ricotta.md)**: 6 of our 104 recipes with breadcrumbs have it, 8.4 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 9 of our 104 recipes with breadcrumbs have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[mashed potato](../ingredients/mashed-potato.md)**: 3 of our 104 recipes with breadcrumbs have it, 22.4 times as often as by chance
+- **[puff pastry](../ingredients/puff-pastry.md)**: 5 of our 104 recipes with breadcrumbs have it, 8.0 times as often as by chance
+- **[gravy](../ingredients/gravy.md)**: 3 of our 104 recipes with breadcrumbs have it, 14.9 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 3 of our 104 recipes with breadcrumbs have it, 14.9 times as often as by chance
 - **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[caciocavallo](../ingredients/caciocavallo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -100,7 +100,7 @@ Breadcrumbs (as-sold; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 7500. A nutrient that is not listed is not known.
 
-## Recipes (102)
+## Recipes (104)
 
 - [Soup with Supplì](../../catalogue/recipes/s/soup-with-suppli.md)
 - [Christmas Ham](../../catalogue/recipes/c/christmas-ham.md)

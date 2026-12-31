@@ -2,7 +2,7 @@
 
 No heat.
 
-Words we look for: chill, refrigerate, freeze. Named in 656 of 4627 recipes.
+Words we look for: chill, refrigerate, freeze. Named in 656 of 4654 recipes.
 
 ## Ingredients that get this most
 

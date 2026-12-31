@@ -17,8 +17,7 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[sourdough starter](../ingredients/sourdough-starter.md)**: 3 of our 7 recipes with rye flour have it, 283.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[flour](../ingredients/flour.md)**: 5 of our 7 recipes with rye flour have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[sourdough starter](../ingredients/sourdough-starter.md)**: 3 of our 7 recipes with rye flour have it, 284.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes

@@ -12,10 +12,10 @@ Sourdough flatbread. [Wikipedia](https://en.wikipedia.org/wiki/Injera) · [Neder
 
 ## Goes with
 
-- **[berbere](../ingredients/berbere.md)**: 5 of our 6 recipes with injera have it, 175.3 times as often as by chance
+- **[berbere](../ingredients/berbere.md)**: 5 of our 6 recipes with injera have it, 176.3 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 5 of our 6 recipes with injera have it, 15.1 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 4 of our 6 recipes with injera have it, 8.1 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 6 recipes with injera have it, 4.3 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 4 of our 6 recipes with injera have it, 4.4 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 3 of our 6 recipes with injera have it, 5.7 times as often as by chance
 
 ## Cuisines that use it most

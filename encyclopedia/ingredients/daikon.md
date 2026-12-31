@@ -13,8 +13,8 @@ Subspecies of plant. Latin: *Raphanus sativus subsp. acanthiformis*. [Wikipedia]
 
 ## Goes with
 
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 5 recipes with daikon have it, 17.4 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 5 recipes with daikon have it, 9.4 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 5 recipes with daikon have it, 17.5 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 5 recipes with daikon have it, 9.3 times as often as by chance
 - **[konjac](../ingredients/konjac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes

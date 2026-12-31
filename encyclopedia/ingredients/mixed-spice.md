@@ -17,16 +17,15 @@ decilitre: about 34.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 13 recipes with mixed spice have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[mixed fruit](../ingredients/mixed-fruit.md)**: 3 of our 13 recipes with mixed spice have it, 89.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 13 recipes with mixed spice have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 13 recipes with mixed spice have it, 13.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 13 recipes with mixed spice have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[mixed fruit](../ingredients/mixed-fruit.md)**: 3 of our 13 recipes with mixed spice have it, 89.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 13 recipes with mixed spice have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 13 recipes with mixed spice have it, 13.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[egg](../ingredients/egg.md)**: 10 of our 13 recipes with mixed spice have it, 3.9 times as often as by chance
-- **[baking soda](../ingredients/baking-soda.md)**: 3 of our 13 recipes with mixed spice have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[margarine](../ingredients/margarine.md)**: 4 of our 13 recipes with mixed spice have it, 9.2 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 13 recipes with mixed spice have it, 10.5 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 6 of our 13 recipes with mixed spice have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[baking powder](../ingredients/baking-powder.md)**: 4 of our 13 recipes with mixed spice have it, 5.8 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 3 of our 13 recipes with mixed spice have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[margarine](../ingredients/margarine.md)**: 4 of our 13 recipes with mixed spice have it, 9.3 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 13 recipes with mixed spice have it, 10.3 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 4 of our 13 recipes with mixed spice have it, 5.9 times as often as by chance
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 1 of our own recipes
 - **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); in 1 of our own recipes
 - **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes

@@ -21,11 +21,11 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[mint](../ingredients/mint.md)**: 3 of our 10 recipes with bulgur have it, 17.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[mint](../ingredients/mint.md)**: 3 of our 10 recipes with bulgur have it, 17.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[parsley](../ingredients/parsley.md)**: 6 of our 10 recipes with bulgur have it, 7.3 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 4 of our 10 recipes with bulgur have it, 11.6 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 10 recipes with bulgur have it, 3.9 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 10 recipes with bulgur have it, 5.4 times as often as by chance
+- **[lemon juice](../ingredients/lemon-juice.md)**: 4 of our 10 recipes with bulgur have it, 5.5 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 4 of our 10 recipes with bulgur have it, 4.6 times as often as by chance
 - **[gochujang](../ingredients/gochujang.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[red lentil](../ingredients/red-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

@@ -18,18 +18,17 @@ decilitre: about 6.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sourc
 ## Goes with
 
 - **[cumin](../ingredients/cumin.md)**: 101 of our 256 recipes with cilantro have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[turmeric](../ingredients/turmeric.md)**: 58 of our 256 recipes with cilantro have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[turmeric](../ingredients/turmeric.md)**: 58 of our 256 recipes with cilantro have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 37 of our 256 recipes with cilantro have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 51 of our 256 recipes with cilantro have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 51 of our 256 recipes with cilantro have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[ginger](../ingredients/ginger.md)**: 49 of our 256 recipes with cilantro have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[chile powder](../ingredients/chile-powder.md)**: 30 of our 256 recipes with cilantro have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[lime](../ingredients/lime.md)**: 22 of our 256 recipes with cilantro have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[lime](../ingredients/lime.md)**: 22 of our 256 recipes with cilantro have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[tomato](../ingredients/tomato.md)**: 78 of our 256 recipes with cilantro have it, 3.5 times as often as by chance
 - **[garam masala](../ingredients/garam-masala.md)**: 16 of our 256 recipes with cilantro have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[berbere](../ingredients/berbere.md)**: 19 of our 256 recipes with cilantro have it, 15.6 times as often as by chance
+- **[berbere](../ingredients/berbere.md)**: 19 of our 256 recipes with cilantro have it, 15.7 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 54 of our 256 recipes with cilantro have it, 3.9 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 102 of our 256 recipes with cilantro have it, 2.3 times as often as by chance
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 11 of our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
@@ -41,6 +40,7 @@ decilitre: about 6.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sourc
 - **[moong dal](../ingredients/moong-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[rice paper](../ingredients/rice-paper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[jaggery](../ingredients/jaggery.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 
 ## In threes
 

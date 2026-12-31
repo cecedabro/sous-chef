@@ -13,9 +13,9 @@ Water containing dissolved carbon dioxide gas and intended for drinking. [Wikipe
 
 ## Goes with
 
-- **[lime juice](../ingredients/lime-juice.md)**: 7 of our 28 recipes with sparkling water have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[orange](../ingredients/orange.md)**: 5 of our 28 recipes with sparkling water have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[lemon](../ingredients/lemon.md)**: 7 of our 28 recipes with sparkling water have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[lime juice](../ingredients/lime-juice.md)**: 7 of our 28 recipes with sparkling water have it, 14.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[orange](../ingredients/orange.md)**: 5 of our 28 recipes with sparkling water have it, 17.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[lemon](../ingredients/lemon.md)**: 7 of our 28 recipes with sparkling water have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[mint](../ingredients/mint.md)**: 4 of our 28 recipes with sparkling water have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[lime](../ingredients/lime.md)**: 3 of our 28 recipes with sparkling water have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes

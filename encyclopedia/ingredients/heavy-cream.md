@@ -21,30 +21,30 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[egg yolk](../ingredients/egg-yolk.md)**: 28 of our 159 recipes with heavy cream have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[gelatin](../ingredients/gelatin.md)**: 8 of our 159 recipes with heavy cream have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 19 of our 159 recipes with heavy cream have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[vanilla bean](../ingredients/vanilla-bean.md)**: 7 of our 159 recipes with heavy cream have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[caster sugar](../ingredients/caster-sugar.md)**: 12 of our 159 recipes with heavy cream have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[mascarpone](../ingredients/mascarpone.md)**: 9 of our 159 recipes with heavy cream have it, 11.9 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 30 of our 159 recipes with heavy cream have it, 3.1 times as often as by chance
-- **[chocolate](../ingredients/chocolate.md)**: 7 of our 159 recipes with heavy cream have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 11 of our 159 recipes with heavy cream have it, 4.9 times as often as by chance
-- **[cognac](../ingredients/cognac.md)**: 5 of our 159 recipes with heavy cream have it, 12.1 times as often as by chance
-- **[shallot](../ingredients/shallot.md)**: 12 of our 159 recipes with heavy cream have it, 4.0 times as often as by chance
-- **[dark rum](../ingredients/dark-rum.md)**: 5 of our 159 recipes with heavy cream have it, 9.1 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 28 of our 160 recipes with heavy cream have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[gelatin](../ingredients/gelatin.md)**: 8 of our 160 recipes with heavy cream have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 19 of our 160 recipes with heavy cream have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[vanilla bean](../ingredients/vanilla-bean.md)**: 7 of our 160 recipes with heavy cream have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[caster sugar](../ingredients/caster-sugar.md)**: 12 of our 160 recipes with heavy cream have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[mascarpone](../ingredients/mascarpone.md)**: 9 of our 160 recipes with heavy cream have it, 11.9 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 30 of our 160 recipes with heavy cream have it, 3.1 times as often as by chance
+- **[chocolate](../ingredients/chocolate.md)**: 7 of our 160 recipes with heavy cream have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 11 of our 160 recipes with heavy cream have it, 4.9 times as often as by chance
+- **[cognac](../ingredients/cognac.md)**: 5 of our 160 recipes with heavy cream have it, 12.1 times as often as by chance
+- **[shallot](../ingredients/shallot.md)**: 12 of our 160 recipes with heavy cream have it, 4.0 times as often as by chance
+- **[dark rum](../ingredients/dark-rum.md)**: 5 of our 160 recipes with heavy cream have it, 9.1 times as often as by chance
 - **[digestive biscuit](../ingredients/digestive-biscuit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[smoked haddock](../ingredients/smoked-haddock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[cider](../ingredients/cider.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[chestnut mushroom](../ingredients/chestnut-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 35 of our own recipes
 - **[demerara sugar](../ingredients/demerara-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 3 of our own recipes
 - **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[custard](../ingredients/custard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[meringue](../ingredients/meringue.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[passion fruit](../ingredients/passion-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## Cuisines that use it most
 
@@ -88,7 +88,7 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 That table has no number for these, so they come from another one: Selenium: Cream, whipping, 37 % fat ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
-## Recipes (159)
+## Recipes (160)
 
 - [Hazelnut Cream Soda](../../catalogue/recipes/h/hazelnut-cream-soda.md)
 - [Crème Chantilly](../../catalogue/recipes/c/creme-chantilly.md)

@@ -8,7 +8,6 @@ Plant milk made from rice. [Wikipedia](https://en.wikipedia.org/wiki/Rice_milk) 
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 3 of our 3 recipes with rice milk have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[xanthan gum](../ingredients/xanthan-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[seasoned salt](../ingredients/seasoned-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[coffee creamer](../ingredients/coffee-creamer.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

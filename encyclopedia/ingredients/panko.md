@@ -28,8 +28,8 @@ decilitre: about 45.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 10 recipes with panko have it, 18.3 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 10 recipes with panko have it, 15.4 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 10 recipes with panko have it, 18.4 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 10 recipes with panko have it, 15.5 times as often as by chance
 - **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g

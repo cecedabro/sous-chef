@@ -4,9 +4,9 @@
 
 ## Goes with
 
-- **[rosemary](../ingredients/rosemary.md)**: 7 of our 12 recipes with chipotle powder have it, 22.5 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 6 of our 12 recipes with chipotle powder have it, 18.1 times as often as by chance
-- **[lemon zest](../ingredients/lemon-zest.md)**: 4 of our 12 recipes with chipotle powder have it, 16.8 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 7 of our 12 recipes with chipotle powder have it, 22.6 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 6 of our 12 recipes with chipotle powder have it, 18.2 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 4 of our 12 recipes with chipotle powder have it, 16.9 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 12 recipes with chipotle powder have it, 8.5 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 5 of our 12 recipes with chipotle powder have it, 8.0 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 5 of our 12 recipes with chipotle powder have it, 7.7 times as often as by chance

@@ -29,14 +29,14 @@ tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[vinegar](../ingredients/vinegar.md)**: 12 of our 67 recipes with mustard have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[ketchup](../ingredients/ketchup.md)**: 9 of our 67 recipes with mustard have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[vinegar](../ingredients/vinegar.md)**: 12 of our 67 recipes with mustard have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[ketchup](../ingredients/ketchup.md)**: 9 of our 67 recipes with mustard have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 14 of our 67 recipes with mustard have it, 9.6 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 4 of our 67 recipes with mustard have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 5 of our 67 recipes with mustard have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[bread](../ingredients/bread.md)**: 8 of our 67 recipes with mustard have it, 8.6 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 6 of our 67 recipes with mustard have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[lettuce](../ingredients/lettuce.md)**: 5 of our 67 recipes with mustard have it, 8.6 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 4 of our 67 recipes with mustard have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 5 of our 67 recipes with mustard have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[bread](../ingredients/bread.md)**: 8 of our 67 recipes with mustard have it, 8.7 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 6 of our 67 recipes with mustard have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[lettuce](../ingredients/lettuce.md)**: 5 of our 67 recipes with mustard have it, 8.7 times as often as by chance
 - **[mixed herbs](../ingredients/mixed-herbs.md)**: 4 of our 67 recipes with mustard have it, 7.3 times as often as by chance
 - **[ham](../ingredients/ham.md)**: 4 of our 67 recipes with mustard have it, 5.8 times as often as by chance
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 4 of our 67 recipes with mustard have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)

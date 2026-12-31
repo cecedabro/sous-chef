@@ -2,7 +2,7 @@
 
 No heat.
 
-Words we look for: wash, rinse. Named in 542 of 4627 recipes.
+Words we look for: wash, rinse. Named in 543 of 4654 recipes.
 
 ## Ingredients that get this most
 

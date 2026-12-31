@@ -2,7 +2,7 @@
 
 A kitchen app for the phone and the laptop. It knows what you have at home, finds real recipes for it, takes you through the cooking one step at a time, and shows where every fact comes from.
 
-**Status, 31 December 2026: version 0.15.0.** It runs at home on a small home server. It is made for one household and its friends, not as a product. The AI helper is built, but not connected to a real model yet: everything below works with plain code.
+**Status, 31 December 2026: version 0.16.0.** It runs at home on a small home server. It is made for one household and its friends, not as a product. The AI helper is built, but not connected to a real model yet: everything below works with plain code.
 
 ![Cook, and the filter, on a phone](mockup/journey/28-the-filter-with-four-parts/phone.png)
 
@@ -11,7 +11,7 @@ A kitchen app for the phone and the laptop. It knows what you have at home, find
 | | |
 |---|---|
 | **Kitchen** | What you have, and whether that is enough, medium, low or gone. What must be used first stands on top. You type "3 uien" or "500 g gehakt" and it understands |
-| **Cook** | 4,650 recipes, 568 of them in Dutch. Sorted by what you have at home. Filter on time, diet, effort, cuisine, tools, allergies and nutrition per 100 g, with the number of dishes behind most choices |
+| **Cook** | 4,677 recipes, 568 of them in Dutch. Sorted by what you have at home. Filter on time, diet, effort, cuisine, tools, allergies and nutrition per 100 g, with the number of dishes behind most choices |
 | **Recipe** | What you still need first, with one button to put it on the shopping list. More or fewer people, Celsius and grams, safety, nutrition and where those numbers come from |
 | **Cooking** | One step at a time in big letters, with the food for that step, a timer and the safe temperature. It remembers where you were |
 | **Shop** | What you plan to cook, and the list for it in the order of a shop |

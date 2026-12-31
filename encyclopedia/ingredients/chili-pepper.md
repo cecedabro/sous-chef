@@ -19,16 +19,16 @@ decilitre chopped: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 - **[tomato](../ingredients/tomato.md)**: 36 of our 106 recipes with chili pepper have it, 3.9 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 21 of our 106 recipes with chili pepper have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[lemongrass](../ingredients/lemongrass.md)**: 6 of our 106 recipes with chili pepper have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[lemongrass](../ingredients/lemongrass.md)**: 6 of our 106 recipes with chili pepper have it, 15.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[fish sauce](../ingredients/fish-sauce.md)**: 6 of our 106 recipes with chili pepper have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[palm oil](../ingredients/palm-oil.md)**: 12 of our 106 recipes with chili pepper have it, 7.3 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 13 of our 106 recipes with chili pepper have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[stock cube](../ingredients/stock-cube.md)**: 13 of our 106 recipes with chili pepper have it, 5.5 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 39 of our 106 recipes with chili pepper have it, 2.1 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 39 of our 106 recipes with chili pepper have it, 2.2 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 15 of our 106 recipes with chili pepper have it, 4.2 times as often as by chance
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 106 recipes with chili pepper have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 106 recipes with chili pepper have it, 8.7 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 12 of our 106 recipes with chili pepper have it, 4.4 times as often as by chance
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 106 recipes with chili pepper have it, 13.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 106 recipes with chili pepper have it, 8.8 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 12 of our 106 recipes with chili pepper have it, 4.5 times as often as by chance
 - **[candlenut](../ingredients/candlenut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[tamarind](../ingredients/tamarind.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[galangal](../ingredients/galangal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes

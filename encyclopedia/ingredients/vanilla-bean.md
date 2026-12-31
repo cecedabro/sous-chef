@@ -15,7 +15,7 @@ Seed pod of Vanilla planifolia. [Wikidata Q12008959](https://www.wikidata.org/wi
 
 - **[heavy cream](../ingredients/heavy-cream.md)**: 7 of our 18 recipes with vanilla bean have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[egg yolk](../ingredients/egg-yolk.md)**: 6 of our 18 recipes with vanilla bean have it, 11.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[milk](../ingredients/milk.md)**: 7 of our 18 recipes with vanilla bean have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[milk](../ingredients/milk.md)**: 7 of our 18 recipes with vanilla bean have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 18 recipes with vanilla bean have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[egg](../ingredients/egg.md)**: 5 of our 18 recipes with vanilla bean have it, 1.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
@@ -29,7 +29,7 @@ Seed pod of Vanilla planifolia. [Wikidata Q12008959](https://www.wikidata.org/wi
 - **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
+- **[goat milk](../ingredients/goat-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Nutrition per 100 g
 

@@ -18,17 +18,17 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## Goes with
 
 - **[cinnamon](../ingredients/cinnamon.md)**: 66 of our 193 recipes with nutmeg have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[cloves](../ingredients/cloves.md)**: 34 of our 193 recipes with nutmeg have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[allspice](../ingredients/allspice.md)**: 17 of our 193 recipes with nutmeg have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 5 of our 193 recipes with nutmeg have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 9 of our 193 recipes with nutmeg have it, 10.8 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 34 of our 193 recipes with nutmeg have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[allspice](../ingredients/allspice.md)**: 17 of our 193 recipes with nutmeg have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 5 of our 193 recipes with nutmeg have it, 15.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 9 of our 193 recipes with nutmeg have it, 10.9 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 70 of our 193 recipes with nutmeg have it, 1.8 times as often as by chance
-- **[suet](../ingredients/suet.md)**: 6 of our 193 recipes with nutmeg have it, 16.0 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 68 of our 193 recipes with nutmeg have it, 1.8 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 6 of our 193 recipes with nutmeg have it, 16.1 times as often as by chance
 - **[ground ginger](../ingredients/ground-ginger.md)**: 10 of our 193 recipes with nutmeg have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[gruyère](../ingredients/gruyere.md)**: 6 of our 193 recipes with nutmeg have it, 11.1 times as often as by chance
 - **[orange zest](../ingredients/orange-zest.md)**: 8 of our 193 recipes with nutmeg have it, 7.4 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 5 of our 193 recipes with nutmeg have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[coffee](../ingredients/coffee.md)**: 5 of our 193 recipes with nutmeg have it, 12.1 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 10 of our 193 recipes with nutmeg have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[bay leaf](../ingredients/bay-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 10 of our own recipes
 - **[apple cider](../ingredients/apple-cider.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[cake flour](../ingredients/cake-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes

@@ -15,15 +15,15 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 - **[spring onion](../ingredients/spring-onion.md)**: 14 of our 55 recipes with red chili pepper have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[mustard seed](../ingredients/mustard-seed.md)**: 8 of our 55 recipes with red chili pepper have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 7 of our 55 recipes with red chili pepper have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[turmeric](../ingredients/turmeric.md)**: 11 of our 55 recipes with red chili pepper have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 7 of our 55 recipes with red chili pepper have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[turmeric](../ingredients/turmeric.md)**: 11 of our 55 recipes with red chili pepper have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[ginger](../ingredients/ginger.md)**: 12 of our 55 recipes with red chili pepper have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[asafoetida](../ingredients/asafoetida.md)**: 5 of our 55 recipes with red chili pepper have it, 15.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[asafoetida](../ingredients/asafoetida.md)**: 5 of our 55 recipes with red chili pepper have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 23 of our 55 recipes with red chili pepper have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 55 recipes with red chili pepper have it, 84.1 times as often as by chance
-- **[fish sauce](../ingredients/fish-sauce.md)**: 5 of our 55 recipes with red chili pepper have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[chana dal](../ingredients/chana-dal.md)**: 3 of our 55 recipes with red chili pepper have it, 31.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[galangal](../ingredients/galangal.md)**: 3 of our 55 recipes with red chili pepper have it, 31.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[fried egg](../ingredients/fried-egg.md)**: 4 of our 55 recipes with red chili pepper have it, 84.6 times as often as by chance
+- **[fish sauce](../ingredients/fish-sauce.md)**: 5 of our 55 recipes with red chili pepper have it, 12.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[chana dal](../ingredients/chana-dal.md)**: 3 of our 55 recipes with red chili pepper have it, 31.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[galangal](../ingredients/galangal.md)**: 3 of our 55 recipes with red chili pepper have it, 31.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[rice](../ingredients/rice.md)**: 14 of our 55 recipes with red chili pepper have it, 6.1 times as often as by chance
 - **[black lentil](../ingredients/black-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.64); not in our own recipes
 - **[urad dal](../ingredients/urad-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); not in our own recipes

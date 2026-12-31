@@ -21,17 +21,17 @@ decilitre: about 102 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Goes with
 
-- **[pandan leaf](../ingredients/pandan-leaf.md)**: 7 of our 67 recipes with coconut milk have it, 43.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[lemongrass](../ingredients/lemongrass.md)**: 6 of our 67 recipes with coconut milk have it, 24.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 5 of our 67 recipes with coconut milk have it, 34.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[palm sugar](../ingredients/palm-sugar.md)**: 5 of our 67 recipes with coconut milk have it, 24.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[fish sauce](../ingredients/fish-sauce.md)**: 6 of our 67 recipes with coconut milk have it, 11.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[cassava](../ingredients/cassava.md)**: 3 of our 67 recipes with coconut milk have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[ginger](../ingredients/ginger.md)**: 10 of our 67 recipes with coconut milk have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[rice flour](../ingredients/rice-flour.md)**: 5 of our 67 recipes with coconut milk have it, 13.8 times as often as by chance
-- **[glutinous rice flour](../ingredients/glutinous-rice-flour.md)**: 3 of our 67 recipes with coconut milk have it, 23.0 times as often as by chance
+- **[pandan leaf](../ingredients/pandan-leaf.md)**: 7 of our 67 recipes with coconut milk have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[lemongrass](../ingredients/lemongrass.md)**: 6 of our 67 recipes with coconut milk have it, 24.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 5 of our 67 recipes with coconut milk have it, 34.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[palm sugar](../ingredients/palm-sugar.md)**: 5 of our 67 recipes with coconut milk have it, 24.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 6 of our 67 recipes with coconut milk have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[cassava](../ingredients/cassava.md)**: 3 of our 67 recipes with coconut milk have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[ginger](../ingredients/ginger.md)**: 10 of our 67 recipes with coconut milk have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[rice flour](../ingredients/rice-flour.md)**: 5 of our 67 recipes with coconut milk have it, 13.9 times as often as by chance
+- **[glutinous rice flour](../ingredients/glutinous-rice-flour.md)**: 3 of our 67 recipes with coconut milk have it, 23.2 times as often as by chance
 - **[curry powder](../ingredients/curry-powder.md)**: 5 of our 67 recipes with coconut milk have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cilantro](../ingredients/cilantro.md)**: 12 of our 67 recipes with coconut milk have it, 3.2 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 12 of our 67 recipes with coconut milk have it, 3.3 times as often as by chance
 - **[peanut](../ingredients/peanut.md)**: 3 of our 67 recipes with coconut milk have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[red curry paste](../ingredients/red-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
 - **[green curry paste](../ingredients/green-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes

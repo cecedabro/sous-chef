@@ -17,7 +17,7 @@ piece medium: about 34 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 4 recipes with tomatillo have it, 89.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 4 recipes with tomatillo have it, 89.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[cilantro](../ingredients/cilantro.md)**: 3 of our 4 recipes with tomatillo have it, 13.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[serrano chili](../ingredients/serrano-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[poblano](../ingredients/poblano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes

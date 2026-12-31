@@ -17,18 +17,18 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[coriander seed](../ingredients/coriander-seed.md)**: 110 of our 295 recipes with cumin have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 110 of our 295 recipes with cumin have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
 - **[cilantro](../ingredients/cilantro.md)**: 101 of our 295 recipes with cumin have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[turmeric](../ingredients/turmeric.md)**: 79 of our 295 recipes with cumin have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
+- **[turmeric](../ingredients/turmeric.md)**: 79 of our 295 recipes with cumin have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
 - **[paprika](../ingredients/paprika.md)**: 80 of our 295 recipes with cumin have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[chile powder](../ingredients/chile-powder.md)**: 36 of our 295 recipes with cumin have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[chile powder](../ingredients/chile-powder.md)**: 36 of our 295 recipes with cumin have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 57 of our 295 recipes with cumin have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[chili powder](../ingredients/chili-powder.md)**: 21 of our 295 recipes with cumin have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[chili powder](../ingredients/chili-powder.md)**: 21 of our 295 recipes with cumin have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 26 of our 295 recipes with cumin have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[cardamom](../ingredients/cardamom.md)**: 25 of our 295 recipes with cumin have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[oregano](../ingredients/oregano.md)**: 33 of our 295 recipes with cumin have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[oregano](../ingredients/oregano.md)**: 33 of our 295 recipes with cumin have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[garlic paste](../ingredients/garlic-paste.md)**: 11 of our 295 recipes with cumin have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 17 of our 295 recipes with cumin have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 17 of our 295 recipes with cumin have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes

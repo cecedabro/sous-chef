@@ -33,16 +33,16 @@ piece large: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 202
 ## Goes with
 
 - **[spring onion](../ingredients/spring-onion.md)**: 12 of our 57 recipes with shrimp have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[squid](../ingredients/squid.md)**: 3 of our 57 recipes with shrimp have it, 48.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[squid](../ingredients/squid.md)**: 3 of our 57 recipes with shrimp have it, 49.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[rice](../ingredients/rice.md)**: 12 of our 57 recipes with shrimp have it, 5.0 times as often as by chance
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 57 recipes with shrimp have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[pork](../ingredients/pork.md)**: 5 of our 57 recipes with shrimp have it, 9.4 times as often as by chance
-- **[habanero](../ingredients/habanero.md)**: 4 of our 57 recipes with shrimp have it, 10.1 times as often as by chance
+- **[pork](../ingredients/pork.md)**: 5 of our 57 recipes with shrimp have it, 9.5 times as often as by chance
+- **[habanero](../ingredients/habanero.md)**: 4 of our 57 recipes with shrimp have it, 10.2 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 13 of our 57 recipes with shrimp have it, 2.8 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 20 of our 57 recipes with shrimp have it, 2.0 times as often as by chance
-- **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 57 recipes with shrimp have it, 13.5 times as often as by chance
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 57 recipes with shrimp have it, 13.5 times as often as by chance
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 57 recipes with shrimp have it, 12.8 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 20 of our 57 recipes with shrimp have it, 2.1 times as often as by chance
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 57 recipes with shrimp have it, 13.6 times as often as by chance
+- **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 57 recipes with shrimp have it, 12.9 times as often as by chance
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 57 recipes with shrimp have it, 12.9 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 6 of our 57 recipes with shrimp have it, 4.7 times as often as by chance
 - **[italian sausage](../ingredients/italian-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes

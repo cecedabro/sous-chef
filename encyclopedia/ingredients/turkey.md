@@ -22,7 +22,7 @@ decilitre cooked: about 59.2 g ([USDA FoodData Central, SR Legacy 2018](../../da
 
 ## Goes with
 
-- **[celery](../ingredients/celery.md)**: 3 of our 11 recipes with turkey have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[celery](../ingredients/celery.md)**: 3 of our 11 recipes with turkey have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[chicken stock](../ingredients/chicken-stock.md)**: 3 of our 11 recipes with turkey have it, 7.9 times as often as by chance
 - **[turkey stock](../ingredients/turkey-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[stuffing mix](../ingredients/stuffing-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes

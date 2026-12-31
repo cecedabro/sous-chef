@@ -17,7 +17,7 @@ Confection consisting primarily of sugar or honey and almond meal (ground almond
 
 ## Goes with
 
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 5 recipes with marzipan have it, 20.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 5 recipes with marzipan have it, 20.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[food coloring](../ingredients/food-coloring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[frosting](../ingredients/frosting.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

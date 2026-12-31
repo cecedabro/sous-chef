@@ -31,17 +31,17 @@ slice: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 ## Goes with
 
 - **[cheese](../ingredients/cheese.md)**: 9 of our 48 recipes with ham have it, 7.9 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 7 of our 48 recipes with ham have it, 9.1 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 7 of our 48 recipes with ham have it, 9.2 times as often as by chance
 - **[mushroom](../ingredients/mushroom.md)**: 8 of our 48 recipes with ham have it, 7.2 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 8 of our 48 recipes with ham have it, 6.4 times as often as by chance
-- **[endive](../ingredients/endive.md)**: 3 of our 48 recipes with ham have it, 26.3 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 8 of our 48 recipes with ham have it, 4.8 times as often as by chance
-- **[bread](../ingredients/bread.md)**: 5 of our 48 recipes with ham have it, 7.5 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 48 recipes with ham have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[puff pastry](../ingredients/puff-pastry.md)**: 3 of our 48 recipes with ham have it, 10.3 times as often as by chance
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 48 recipes with ham have it, 10.3 times as often as by chance
-- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 48 recipes with ham have it, 6.2 times as often as by chance
-- **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 48 recipes with ham have it, 8.5 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 8 of our 48 recipes with ham have it, 6.3 times as often as by chance
+- **[endive](../ingredients/endive.md)**: 3 of our 48 recipes with ham have it, 26.4 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 8 of our 48 recipes with ham have it, 4.6 times as often as by chance
+- **[bread](../ingredients/bread.md)**: 5 of our 48 recipes with ham have it, 7.6 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 48 recipes with ham have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[puff pastry](../ingredients/puff-pastry.md)**: 3 of our 48 recipes with ham have it, 10.4 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 48 recipes with ham have it, 10.4 times as often as by chance
+- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 48 recipes with ham have it, 6.3 times as often as by chance
+- **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 48 recipes with ham have it, 8.6 times as often as by chance
 - **[emmental](../ingredients/emmental.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[tomato soup](../ingredients/tomato-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes

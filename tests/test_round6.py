@@ -48,7 +48,7 @@ class Search(unittest.TestCase):
     def test_a_cuisine_is_a_word_too(self):
         web = app()[2]
         self.assertIn('data-here="/cook?cuisine=indian"', web.get('/cook?q=indiaas').text)
-        self.assertIn('Did you mean', web.get('/cook?q=brocoli').text)
+        self.assertIn('Showing &#34;broccoli&#34; for &#34;brocoli&#34;', web.get('/cook?q=brocoli').text)
 
     def test_words(self):
         find = Words(K).find

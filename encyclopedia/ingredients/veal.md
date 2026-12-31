@@ -18,7 +18,7 @@ Meat of calves (young cattle). [Wikipedia](https://en.wikipedia.org/wiki/Veal) Â
 
 ## Goes with
 
-- **[cloves](../ingredients/cloves.md)**: 3 of our 9 recipes with veal have it, 11.1 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 9 recipes with veal have it, 11.0 times as often as by chance
 - **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 9 recipes with veal have it, 8.0 times as often as by chance
 - **[pork](../ingredients/pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 2 of our own recipes
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

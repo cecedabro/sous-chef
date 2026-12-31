@@ -13,16 +13,16 @@ Latin: *Illicium verum*. [Wikipedia](https://en.wikipedia.org/wiki/Illicium_veru
 
 ## Goes with
 
-- **[cloves](../ingredients/cloves.md)**: 10 of our 18 recipes with star anise have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[fennel seed](../ingredients/fennel-seed.md)**: 5 of our 18 recipes with star anise have it, 98.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cinnamon](../ingredients/cinnamon.md)**: 11 of our 18 recipes with star anise have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[cardamom](../ingredients/cardamom.md)**: 5 of our 18 recipes with star anise have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[ginger](../ingredients/ginger.md)**: 6 of our 18 recipes with star anise have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[orange](../ingredients/orange.md)**: 3 of our 18 recipes with star anise have it, 16.1 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 10 of our 18 recipes with star anise have it, 18.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[fennel seed](../ingredients/fennel-seed.md)**: 5 of our 18 recipes with star anise have it, 99.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cinnamon](../ingredients/cinnamon.md)**: 11 of our 18 recipes with star anise have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[cardamom](../ingredients/cardamom.md)**: 5 of our 18 recipes with star anise have it, 15.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[ginger](../ingredients/ginger.md)**: 6 of our 18 recipes with star anise have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[orange](../ingredients/orange.md)**: 3 of our 18 recipes with star anise have it, 16.2 times as often as by chance
 - **[lime](../ingredients/lime.md)**: 3 of our 18 recipes with star anise have it, 12.9 times as often as by chance
 - **[ground ginger](../ingredients/ground-ginger.md)**: 3 of our 18 recipes with star anise have it, 10.6 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 18 recipes with star anise have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 18 recipes with star anise have it, 6.4 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 18 recipes with star anise have it, 6.5 times as often as by chance
 - **[fennel](../ingredients/fennel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[rock sugar](../ingredients/rock-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[tea](../ingredients/tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

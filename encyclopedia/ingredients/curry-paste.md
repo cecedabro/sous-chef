@@ -25,7 +25,7 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 5 recipes with curry paste have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[cilantro](../ingredients/cilantro.md)**: 3 of our 5 recipes with curry paste have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[mango chutney](../ingredients/mango-chutney.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[naan](../ingredients/naan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

@@ -21,10 +21,10 @@ Edible seaweed species of the red algae genus Pyropia. [Wikipedia](https://en.wi
 
 ## Goes with
 
-- **[sushi rice](../ingredients/sushi-rice.md)**: 4 of our 9 recipes with nori have it, 342.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.70)
-- **[wasabi](../ingredients/wasabi.md)**: 3 of our 9 recipes with nori have it, 308.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[bonito flakes](../ingredients/bonito-flakes.md)**: 3 of our 9 recipes with nori have it, 257.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 9 recipes with nori have it, 9.6 times as often as by chance
+- **[sushi rice](../ingredients/sushi-rice.md)**: 4 of our 9 recipes with nori have it, 344.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.70)
+- **[wasabi](../ingredients/wasabi.md)**: 3 of our 9 recipes with nori have it, 310.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[bonito flakes](../ingredients/bonito-flakes.md)**: 3 of our 9 recipes with nori have it, 258.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 9 recipes with nori have it, 9.7 times as often as by chance
 - **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); not in our own recipes
 - **[pickled ginger](../ingredients/pickled-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[takuan](../ingredients/takuan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes

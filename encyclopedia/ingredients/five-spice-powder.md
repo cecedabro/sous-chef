@@ -8,8 +8,8 @@ Spice mixture used in Chinese cuisine. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 7 recipes with five spice powder have it, 13.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 7 recipes with five spice powder have it, 16.5 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 7 recipes with five spice powder have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 7 recipes with five spice powder have it, 16.6 times as often as by chance
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes

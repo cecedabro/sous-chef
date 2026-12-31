@@ -13,13 +13,13 @@ Rhizome of several plants from the ginger family (Zingiberaceae). [Wikipedia](ht
 
 ## Goes with
 
-- **[shallot](../ingredients/shallot.md)**: 6 of our 8 recipes with galangal have it, 39.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[lemongrass](../ingredients/lemongrass.md)**: 4 of our 8 recipes with galangal have it, 136.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
-- **[candlenut](../ingredients/candlenut.md)**: 3 of our 8 recipes with galangal have it, 347.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 8 recipes with galangal have it, 173.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[turmeric](../ingredients/turmeric.md)**: 5 of our 8 recipes with galangal have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 8 recipes with galangal have it, 31.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[ginger](../ingredients/ginger.md)**: 6 of our 8 recipes with galangal have it, 15.8 times as often as by chance
+- **[shallot](../ingredients/shallot.md)**: 6 of our 8 recipes with galangal have it, 40.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[lemongrass](../ingredients/lemongrass.md)**: 4 of our 8 recipes with galangal have it, 136.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[candlenut](../ingredients/candlenut.md)**: 3 of our 8 recipes with galangal have it, 349.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 8 recipes with galangal have it, 174.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
+- **[turmeric](../ingredients/turmeric.md)**: 5 of our 8 recipes with galangal have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 8 recipes with galangal have it, 31.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[ginger](../ingredients/ginger.md)**: 6 of our 8 recipes with galangal have it, 15.9 times as often as by chance
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.72); in 2 of our own recipes
 - **[fresh turmeric](../ingredients/fresh-turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); not in our own recipes
 - **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes

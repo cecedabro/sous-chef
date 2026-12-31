@@ -18,8 +18,8 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 5 recipes with lasagna sheet have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 5 recipes with lasagna sheet have it, 22.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 5 recipes with lasagna sheet have it, 21.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 5 recipes with lasagna sheet have it, 22.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[ricotta](../ingredients/ricotta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 1 of our own recipes
 - **[mozzarella](../ingredients/mozzarella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 2 of our own recipes
 - **[marinara sauce](../ingredients/marinara-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes

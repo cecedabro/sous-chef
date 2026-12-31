@@ -17,18 +17,18 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 134 of our 379 recipes with parsley have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[paprika](../ingredients/paprika.md)**: 73 of our 379 recipes with parsley have it, 3.5 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 46 of our 379 recipes with parsley have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[lemon juice](../ingredients/lemon-juice.md)**: 65 of our 379 recipes with parsley have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[celery](../ingredients/celery.md)**: 38 of our 379 recipes with parsley have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[berbere](../ingredients/berbere.md)**: 17 of our 379 recipes with parsley have it, 9.4 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 33 of our 379 recipes with parsley have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[tomato](../ingredients/tomato.md)**: 80 of our 379 recipes with parsley have it, 2.4 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 62 of our 379 recipes with parsley have it, 2.6 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 54 of our 379 recipes with parsley have it, 2.7 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 29 of our 379 recipes with parsley have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[carrot](../ingredients/carrot.md)**: 61 of our 379 recipes with parsley have it, 2.5 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 134 of our 385 recipes with parsley have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[paprika](../ingredients/paprika.md)**: 73 of our 385 recipes with parsley have it, 3.5 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 46 of our 385 recipes with parsley have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[lemon juice](../ingredients/lemon-juice.md)**: 65 of our 385 recipes with parsley have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[celery](../ingredients/celery.md)**: 41 of our 385 recipes with parsley have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[berbere](../ingredients/berbere.md)**: 17 of our 385 recipes with parsley have it, 9.3 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 81 of our 385 recipes with parsley have it, 2.4 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 33 of our 385 recipes with parsley have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 41 of our 385 recipes with parsley have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[carrot](../ingredients/carrot.md)**: 64 of our 385 recipes with parsley have it, 2.6 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 55 of our 385 recipes with parsley have it, 2.7 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 62 of our 385 recipes with parsley have it, 2.5 times as often as by chance
 - **[caciocavallo](../ingredients/caciocavallo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[lobster](../ingredients/lobster.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -110,7 +110,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/parsley](https://www.britannica.com/plant/parsley) · [GBIF 7828157](https://www.gbif.org/species/7828157) · [NCBI taxonomy 4043](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4043) · [World Flora Online wfo-0000745326](https://www.worldfloraonline.org/taxon/wfo-0000745326)
 
-## Recipes (379)
+## Recipes (385)
 
 - [Chicken Broth II](../../catalogue/recipes/c/chicken-broth-ii.md)
 - [Fried Potato Wedges](../../catalogue/recipes/f/fried-potato-wedges.md)

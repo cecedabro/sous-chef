@@ -26,15 +26,15 @@ slice: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[celeriac](../ingredients/celeriac.md)**: 9 of our 74 recipes with leek have it, 46.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[carrot](../ingredients/carrot.md)**: 32 of our 74 recipes with leek have it, 6.8 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 19 of our 74 recipes with leek have it, 7.4 times as often as by chance
-- **[turnip](../ingredients/turnip.md)**: 4 of our 74 recipes with leek have it, 16.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 17 of our 74 recipes with leek have it, 5.1 times as often as by chance
+- **[celeriac](../ingredients/celeriac.md)**: 9 of our 74 recipes with leek have it, 47.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[carrot](../ingredients/carrot.md)**: 32 of our 74 recipes with leek have it, 6.7 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 19 of our 74 recipes with leek have it, 7.2 times as often as by chance
+- **[turnip](../ingredients/turnip.md)**: 4 of our 74 recipes with leek have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 17 of our 74 recipes with leek have it, 5.0 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 21 of our 74 recipes with leek have it, 3.9 times as often as by chance
-- **[parsnip](../ingredients/parsnip.md)**: 3 of our 74 recipes with leek have it, 15.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[brown bean](../ingredients/brown-bean.md)**: 4 of our 74 recipes with leek have it, 25.0 times as often as by chance
-- **[ham](../ingredients/ham.md)**: 7 of our 74 recipes with leek have it, 9.1 times as often as by chance
+- **[parsnip](../ingredients/parsnip.md)**: 3 of our 74 recipes with leek have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[brown bean](../ingredients/brown-bean.md)**: 4 of our 74 recipes with leek have it, 25.2 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 7 of our 74 recipes with leek have it, 9.2 times as often as by chance
 - **[bell pepper](../ingredients/bell-pepper.md)**: 9 of our 74 recipes with leek have it, 5.4 times as often as by chance
 - **[mushroom](../ingredients/mushroom.md)**: 9 of our 74 recipes with leek have it, 5.3 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 5 of our 74 recipes with leek have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
