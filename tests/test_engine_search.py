@@ -1,0 +1,99 @@
+"""The search box of Cook against the list in searches.txt: what somebody types, and what must be in the first five.
+
+    .venv/bin/python -m tests.test_engine_search        how many are right now, and which are not
+"""
+import re
+import unittest
+from html import unescape
+from pathlib import Path
+
+from app.logic.find import Finder
+from app.logic.kitchen import Kitchen
+from app.web import create
+from engine.answer import YES
+from engine.knowledge import Knowledge
+from fastapi.testclient import TestClient
+
+LIST = Path(__file__).with_name('searches.txt')
+GOOD = {'all': .97, 'typed with a mistake, English': .9, 'typed with a mistake, Dutch': .9, 'dishes by their Dutch name': .9, 'food in the kitchen, as it works now': 1,
+        'a mistake in what must not be in it: say it, never guess': 1}      # the least that must be right, and per part of the list
+
+
+def cases():
+    part = ''
+    for line in LIST.read_text(encoding='utf-8').splitlines():
+        if line.startswith('## '):
+            part = line[3:].strip()
+        elif '|' in line and not line.startswith('#'):
+            typed, checks = line.split('|', 1)
+            yield part, typed.strip(), [c.strip() for c in checks.split(' & ')]
+
+
+class Page:
+    def __init__(self):
+        self.finder = Finder(Knowledge())
+        self.web = TestClient(create(Kitchen(':memory:')), base_url='http://localhost', headers={'origin': 'http://localhost'})
+        self.cuisines = self.finder.k.every_cuisine
+
+    def get(self, typed):
+        """-> (the first five dishes, the words of the page)"""
+        page = self.web.get('/cook', params={'q': typed}).text
+        return re.findall(r'class="dish" data-key="([^"]+)"', page)[:5], unescape(page)
+
+    def holds(self, check, five, page):
+        f, kind, x = self.finder, check[0], check[1:]
+        titles = [f.info[r]['title'] for r in five]
+        if check == 'none':
+            return not five
+        if kind == '~':
+            return any(re.search(x, t, re.I) for t in titles)
+        if kind == '"':
+            return check[1:-1] in page
+        if kind == '=':
+            return bool(five) and all(re.search(x, t, re.I) for t in titles)
+        if kind in '+-':
+            found = [f.contains(r, x) for r in five]
+            return bool(five) and (all(found) if kind == '+' else not any(found))
+        name, x = check.split(':')
+        is_ = {'c': lambda r: r in self.cuisines.get(x, ()), 't': lambda r: f.minutes[r] and f.minutes[r] <= int(x),
+               'm': lambda r: f.meal[r] == x, 'd': lambda r: f.suits(r, x).says == YES}[name]
+        return bool(five) and all(map(is_, five))
+
+    def score(self):
+        """-> {part: [(typed, right?, the titles that came)]}"""
+        out = {}
+        for part, typed, checks in cases():
+            five, page = self.get(typed)
+            out.setdefault(part, []).append((typed, all(self.holds(c, five, page) for c in checks), [self.finder.info[r]['title'] for r in five]))
+        return out
+
+
+def share(rows):
+    return sum(right for _, right, _ in rows) / len(rows)
+
+
+class Search(unittest.TestCase):
+    def test_the_list(self):
+        out = Page().score()
+        out['all'] = [row for rows in out.values() for row in rows]
+        for part, least in GOOD.items():
+            with self.subTest(part):
+                self.assertGreaterEqual(share(out[part]), least, [typed for typed, right, _ in out[part] if not right])
+
+    def test_what_the_page_says(self):
+        page = Page()
+        self.assertIn('Showing "risotto" for "risoto"', page.get('risoto')[1])
+        self.assertEqual(page.get('curry zondr pinda')[0], [])                  # never dishes with what may be the thing to leave out
+        self.assertIn('curry%20zonder%20pinda', page.get('curry zondr pinda')[1])
+        self.assertIn('risoto', page.web.get('/cook', params={'q': 'risoto', 'exact': '1'}).text)
+
+
+if __name__ == '__main__':
+    scores = Page().score()
+    for part, rows in scores.items():
+        print(f'\n{part}: {sum(r for _, r, _ in rows)} of {len(rows)}')
+        for typed, right, titles in rows:
+            if not right:
+                print(f'   {typed!r}: {titles[:5]}')
+    every = [row for rows in scores.values() for row in rows]
+    print(f'\nall: {sum(r for _, r, _ in every)} of {len(every)} = {share(every):.0%}')

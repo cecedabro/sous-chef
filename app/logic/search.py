@@ -1,0 +1,166 @@
+"""Reading what somebody types in the search box of Cook. Plain code, no AI. In this order:
+
+1. The name of a dish comes first: a title with all the words is found, and words that stand together in a title are that dish.
+2. Other names of the same dish, in Dutch and English: search-words.yaml.
+3. A word that is a fact becomes the filter that we already have: snel, italiaans, ontbijt, vegan.
+4. A word that we do not know at all is compared with the words we do know. What must not be in a dish is never guessed.
+"""
+import collections
+import re
+from dataclasses import dataclass
+from pathlib import Path
+
+import yaml
+
+from engine import dutch
+from engine.matching import words
+from engine.recipe_text import SOUP_WORDS
+from .find import NOISE
+
+WORDS = yaml.safe_load(Path(__file__).with_name('search-words.yaml').read_text(encoding='utf-8'))
+JOIN = {'with', 'and', 'alla', 'al', 'ai', 'met', 'en', 'con', 'de', 'the', 'a', 'an', 'la', 'le', 'in', 'van'}      # these do not part the words of a name
+NEGATE = ('zonder', 'without')
+TOKEN = re.compile(r"[^\W\d_]+(?:'[^\W\d_]+)?")
+MINUTES = re.compile(r'(?i)\b(\d{1,3})\s*(?:min|mins|minutes|minuten)\b\.?')
+
+
+@dataclass(frozen=True)
+class Tag:
+    word: str                   # as typed
+    name: str                   # the filter: 'minutes', 'meal', 'cuisine', 'diet'
+    value: object
+
+
+@dataclass(frozen=True)
+class Asked:
+    """What we understood, and what we did with it. See docs/areas/engine.md"""
+    typed: str
+    left: str                   # what stays in the box: without the words that became a filter
+    corrected: tuple = ()       # ((typed, used instead), ...)
+    tags: tuple = ()
+    out: tuple = ()             # ingredients that must not be in it
+    allergens: tuple = ()
+    unknown: tuple = ()         # words after "zonder" that we do not know
+    meant: str = ''             # a word looks like "zonder" or "without": the text as we think it was meant. Ask, never guess, and show no dishes
+    want: tuple = ()
+    words: tuple = ()
+    either: bool = False
+    names: tuple = ()           # the words as the name of a dish: these titles come first
+    only: bool = False          # the words stand together in a title: only that dish
+
+    def tag(self, name):
+        return next((t.value for t in self.tags if t.name == name), None)
+
+
+class Search:
+    def __init__(self, finder):
+        self.finder, self.k = finder, finder.k
+        shown = [(r, [w.removesuffix("'s") for w in words(x['title'])]) for r, x in finder.info.items() if x['quality'] != 'C']
+        self.titles = [(r, ' '.join(w for w in t if w not in JOIN)) for r, t in shown]
+        self.count = collections.Counter(w for _, t in shown for w in set(t))
+        self.same = [[tuple(words(x)) for x in row] for row in WORDS['same']]
+        self.tags = {w: (name, value) for name, some in WORDS['tags'].items() for value, typed in some.items() for w in typed}
+        self.spelled = set(self.count) | {w for name, _ in self.k.aliases for w in name.split()} | {w for row in self.same for x in row for w in x} | {w for x in self.tags for w in words(x)}
+        self.known = self.spelled | NOISE | JOIN | SOUP_WORDS | {w for part in ('cuisines', 'diets', 'leave out', 'dishes') for x in dutch.WORDS[part] for w in words(x)} | {w for c in self.k.every_cuisine for w in words(c)} | set(NEGATE) | {'geen', 'no', 'or', 'of', 'free', 'vrij', 'minute', 'minutes', 'minuten', 'mins'}
+        self.ends = {w[-n:] for w in self.count for n in range(4, len(w) + 1)}      # soep in tomatensoep
+
+    # ---- spelling
+    def strange(self, word):
+        return len(word) >= 4 and word not in self.known and word not in self.ends and not self.finder.words.find(word)
+
+    def guess(self, word):
+        """The known word that is closest: one letter off, or two in a long word. A short word must begin the same. None = no idea"""
+        most, best = 1 if len(word) <= 5 else 2, None
+        for other in self.spelled:
+            if abs(len(other) - len(word)) <= most and (len(word) > 5 or other[0] == word[0]) and other not in NEGATE:
+                off = distance(word, other, most)
+                if off <= most and (best is None or (off, -self.count[other], other) < best):
+                    best = off, -self.count[other], other
+        return best and best[2]
+
+    def spell(self, text):
+        """-> (the text with the unknown words put right, what was changed, the text with "zonder" put right when a word looks like it)"""
+        changed, meant = [], ''
+
+        def one(m):
+            nonlocal meant
+            said = words(m[0])
+            if len(said) != 1 or not self.strange(said[0]):
+                return m[0]
+            if near := next((x for x in NEGATE if distance(said[0], x, 1) <= 1), None):
+                meant = f'{m.string[:m.start()]}{near}{m.string[m.end():]}'
+                return m[0]
+            if not (other := self.guess(said[0])):
+                return m[0]
+            changed.append((m[0], other))
+            return other
+        return TOKEN.sub(one, text), tuple(changed), meant
+
+    # ---- the name of a dish
+    def variants(self, said):
+        """The words, and the same with another name for a part of them"""
+        out = [said]
+        for row in self.same:
+            for name in row:
+                for at in range(len(said) - len(name) + 1):
+                    if said[at:at + len(name)] == name:
+                        out += [said[:at] + other + said[at + len(name):] for other in row if other != name]
+        return tuple(dict.fromkeys(out))
+
+    def together(self, names):
+        """The names that stand, two words or more, side by side in a title"""
+        return [n for n in names if len(n) > 1 and any(f' {" ".join(n)} ' in f' {t} ' for _, t in self.titles)]
+
+    # ---- all of it
+    def read(self, text, exact=False):
+        """text: as typed. exact: do not touch the spelling. -> Asked"""
+        rest, out, allergens, unknown = self.finder.without(text)
+        rest, changed, meant = (rest, (), '') if exact else self.spell(rest)
+        said = tuple(w for w in words(rest) if w not in JOIN)
+        named = bool(self.together(self.variants(said)))                       # "french toast" is a dish, not something French
+        tags, used = [], []
+
+        def tag(typed, name, value):
+            tags.append(Tag(typed, name, value))
+            used.append(typed)
+        for typed in TOKEN.findall(rest):
+            low = typed.lower()
+            if low in dutch.WORDS['diets']:
+                tag(typed, 'diet', dutch.WORDS['diets'][low])
+            elif named:
+                continue
+            elif low in self.tags:
+                tag(typed, *self.tags[low])
+            elif (found := dutch.cuisine(low) or ' '.join(words(low))) in self.k.every_cuisine and not any(t.name == 'cuisine' for t in tags):
+                tag(typed, 'cuisine', found)
+        if not named and (m := MINUTES.search(rest)):
+            tag(m[0], 'minutes', int(m[1]))
+        left = text
+        for typed in used:
+            rest, left = (re.sub(rf'(?i)\b{re.escape(typed)}(?!\w)', ' ', x) for x in (rest, left))
+            left = next((re.sub(rf'(?i)\b{re.escape(was)}\b', ' ', left) for was, now in changed if now == typed), left)
+        want, other, either = self.finder.asked(rest)
+        content = tuple(w for w in words(rest) if w not in JOIN and (w not in NOISE))
+        names = () if either or not content else self.variants(content)
+        soup = bool(SOUP_WORDS & set(content)) or 'soup' in other          # "tomato soup" stays every soup with tomato
+        only = bool(names) and not soup and bool(self.together(names))
+        meals = [self.finder.meal[r] for r, _ in self.titles if any(all(self.finder.in_title(w, r) for w in n) for n in names)]
+        if (not want or len(names) > 1) and meals and 2 * meals.count('dinner') < len(meals) and not any(t.name == 'meal' for t in tags):
+            tags.append(Tag('', 'meal', ''))                                    # a dish that is mostly eaten at another time: look everywhere
+        return Asked(text, ' '.join(left.split()), changed, tuple(tags), tuple(out), tuple(allergens), tuple(unknown), meant, tuple(want), tuple(other), either, names, only)
+
+
+def distance(a, b, most):
+    """How many letters off: left out, added, changed, or two swapped. More than `most`: most + 1"""
+    before, last = None, list(range(len(b) + 1))
+    for i, x in enumerate(a, 1):
+        now = [i]
+        for j, y in enumerate(b, 1):
+            cost = min(last[j] + 1, now[j - 1] + 1, last[j - 1] + (x != y))
+            if i > 1 and j > 1 and x == b[j - 2] and a[i - 2] == y:
+                cost = min(cost, before[j - 2] + 1)
+            now.append(cost)
+        if min(now) > most:
+            return most + 1
+        before, last = last, now
+    return last[-1]

@@ -1,0 +1,31 @@
+# The words of the search box, read by app/logic/search.py. A small start of our own; the list of the sources chat comes beside it.
+# same: names of one dish or food. Typing one also finds the titles with the others. Only names that mean the same.
+same:
+  - [pancake, pannenkoek, pannenkoeken, pannekoek]
+  - [french toast, wentelteefje]
+  - [apple pie, appeltaart]
+  - [pea soup, erwtensoep, ertesuppe, snert]
+  - [meatball, gehaktbal, gehaktballen]
+  - [apple sauce, appelmoes]
+  - [rice pudding, rijstepap]
+  - [meatloaf, meat loaf, gehaktbrood]
+  - [mashed potato, aardappelpuree]
+  - [casserole, ovenschotel]
+  - [cookie, koekje, koekjes]
+  - [spring roll, loempia, lumpia]
+  - [chicken curry, kipcurry, kip kerrie]
+  - [red cabbage, rodekool]
+  - [babi panggang, babi pangang]
+  - [boerenkoolstamppot, stamppot boerenkool]
+  - [satay, sate]
+  - [ragout, kippenragout, ragu]
+  - [fried rice, nasi goreng]
+  - [chocolate mousse, chocolademousse]
+  - [cheesecake, kwarktaart]
+# tags: a word that is a fact we can filter on. It becomes the filter, with its label.
+tags:
+  minutes:
+    30: [snel, snelle, quick, fast]
+  meal:
+    breakfast: [ontbijt, breakfast]
+    sweet: [toetje, dessert, nagerecht]

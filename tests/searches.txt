@@ -1,0 +1,239 @@
+# What somebody types on Cook, and what must be in the first five dishes. Read by tests/test_engine_search.py and tools/search_score.py.
+# typed | checks, all of them must hold
+#   ~words   one of the five titles matches (a regular expression, capitals do not count)
+#   =words   all five titles match, and there is at least one
+#   +food    all five have it          -food   none of them has it
+#   c:x      all five are of this cuisine      t:30   all five take at most 30 minutes, as the recipe says
+#   m:sweet  all five are this kind of dish    d:vegan   all five surely are it
+#   "text"   the page says this        none    no dish at all
+# Written before the search was changed, so it was not made to fit.
+
+## dishes by their name, English
+spaghetti bolognese | ~bolognese
+spaghetti carbonara | ~carbonara
+carbonara | =carbonara
+lasagne bolognese | ~lasagne bolognese
+bolognese sauce | ~bolognese sauce
+chili con carne | ~chili con carne
+chicken curry | ~chicken curry
+chicken biryani | ~chicken biryani
+biryani | ~biryani
+pad thai | ~pad thai
+boeuf bourguignon | ~bourguignon
+beef stroganoff | ~stroganoff
+irish stew | ~irish stew
+greek moussaka | ~moussaka
+moussaka | =moussaka
+ratatouille | =ratatouille
+risotto | =risotto
+mushroom risotto | ~mushroom risotto|risotto ai funghi
+pumpkin risotto | ~pumpkin risotto
+paella | =paella
+apple pie | ~apple pie
+cheesecake | =cheesecake
+chocolate cheesecake | ~chocolate cheesecake
+brownies | =brownie
+pancakes | =pancake
+banana pancakes | ~banana.*pancake
+waffles | =waffle
+tiramisu | ~tiramisu
+guacamole | =guacamole
+hummus | =hummus
+falafel | ~falafel
+quiche lorraine | ~quiche lorraine
+spanish omelette | ~spanish.*omel
+omelette | ~omelet
+french toast | ~french toast|wentelteefje
+potato gnocchi | ~gnocchi
+gnocchi | ~gnocchi
+tzatziki | ~tzatziki
+naan | ~naan
+pizza dough | ~pizza dough
+pizza | =pizza
+hamburger | ~hamburger
+meatballs | =meatball|gehaktbal
+swedish meatballs | ~swedish meatballs
+thai green curry | ~green.*curry
+green curry | ~green.*curry|groene kipcurry
+rendang | ~rendang
+nasi goreng | ~nasi goreng
+fried rice | ~fried rice|nasi goreng
+goulash | ~goulash
+tacos | ~taco
+chicken satay | ~satay
+doner kebab | ~d[oö]ner
+minestrone | ~minestrone
+french onion soup | ~french onion soup
+pumpkin soup | ~pumpkin soup|pompoensoep
+tomato soup | =tomat
+miso soup | ~miso
+ramen | ~ramen
+tonkotsu ramen | ~tonkotsu
+caesar salad | ~caesar
+greek salad | ~greek salad|horiatiki
+potato salad | ~potato salad|aardappelsalade
+banana bread | ~banana bread
+chocolate mousse | ~chocolate mousse
+crepes | ~crepe|palatschinken|pancake
+shakshuka | ~shakshuka
+pesto pasta | ~pesto
+mac and cheese | ~macaroni.*cheese|mac.*cheese
+shepherds pie | ~shepherd
+fish and chips | ~fish and chips|fish.*chips
+
+## dishes by their Dutch name
+pannenkoek | =pan ?cake|pannenkoek|pannenkoekje
+pannenkoeken | =pan ?cake|pannenkoek
+appeltaart | ~appeltaart|apple pie
+erwtensoep | =erwtensoep|pea soup|ertesuppe
+snert | ~erwtensoep|pea soup
+stamppot | =stamppot
+boerenkool | ~boerenkool|kale
+boerenkoolstamppot | ~boerenkool
+hutspot | ~hutspot
+hachee | ~hachee
+oliebollen | ~oliebol
+poffertjes | ~poffertjes
+wentelteefjes | ~wentelteefje|french toast
+hete bliksem | ~hete bliksem
+kroketten | ~kroket
+bitterballen | ~bitterbal
+speculaas | ~speculaas
+nasi | ~nasi
+bami | ~bami
+babi pangang | ~babi panggang
+gehaktballen | ~gehaktbal|meatball
+kippensoep | =kippensoep|chicken.*soup|chicken sopas|soto
+tomatensoep | =tomat
+uiensoep | ~uiensoep|onion soup
+linzensoep | =lentil|linzen
+pompoensoep | =pompoen|pumpkin
+champignonsoep | =champignon|mushroom
+pindasoep | ~pindasoep|peanut soup
+groentesoep | ~groentesoep|vegetable soup
+kippenragout | ~ragout|ragu
+pasta pesto | ~pesto
+kipcurry | ~kipcurry|chicken curry
+kip kerrie | ~curry|kerrie
+rodekool | ~rodekool|red cabbage
+appelmoes | ~appelmoes|apple sauce
+rijstepap | ~rijstepap|rice pudding
+chocolademousse | ~chocolate mousse|chocolademousse
+kwarktaart | ~kwarktaart|cheesecake
+cake | ~cake
+koekjes | ~koekje|cookie|biscuit
+gehaktbrood | ~gehaktbrood|meatloaf|meat loaf
+aardappelpuree | ~puree|mashed potato
+ovenschotel | ~ovenschotel|casserole
+kaasfondue | ~fondue
+loempia | ~loempia|lumpia|spring roll
+
+## typed with a mistake, English
+risoto | =risotto
+lasanga | =lasagn
+lasagna | =lasagn
+gnocci | ~gnocchi
+ratatouile | =ratatouille
+spagetti bolognese | ~bolognese
+spagehtti carbonara | ~carbonara
+carbonarra | ~carbonara
+guacemole | =guacamole
+humus | =hummus
+tiramasu | ~tiramisu
+cheescake | =cheesecake
+pancaks | =pancake
+browny | ~brownie
+chiken curry | ~chicken curry
+chicken currry | ~chicken curry
+biriani | ~biryani
+moussaka | ~moussaka
+mousaka | ~moussaka
+stroganof | ~stroganoff
+minestrne | ~minestrone
+gaspacho | ~gazpacho
+borsch | ~borscht|borsjtsj
+tzaziki | ~tzatziki
+falafal | ~falafel
+quishe | ~quiche
+ommelet | ~omelet
+brocoli soup | ~broccoli
+mushrom soup | ~mushroom
+bananna bread | ~banana bread
+meetballs | ~meatball
+
+## typed with a mistake, Dutch
+panenkoeken | =pan ?cake|pannenkoek
+pannekoek | =pan ?cake|pannenkoek
+apeltaart | ~appeltaart|apple pie
+erwtesoep | ~erwtensoep|pea soup
+tomatesoep | =tomat
+stampot | =stamppot
+huttspot | ~hutspot
+oliebolen | ~oliebol
+wentelteefie | ~wentelteefje
+bitterbalen | ~bitterbal
+speculas | ~speculaas
+hachée | ~hachee
+kipensoep | =kippensoep|chicken|soto
+
+## tags that are facts
+snel | t:30
+snelle pasta | t:30 & +pasta
+quick dinner | t:30
+italiaans | c:italian
+italian | c:italian
+grieks | c:greek
+indiaas | c:indian
+thais | c:thai
+mexican | c:mexican
+japans | c:japanese
+franse soep | =soup|soep|bouillabaisse|vichyssoise|potage & c:french
+italiaanse soep | c:italian
+ontbijt | m:breakfast
+breakfast | m:breakfast
+toetje | m:sweet
+dessert | m:sweet
+nagerecht | m:sweet
+vegetarisch | d:vegetarian
+vegan curry | ~curry & d:vegan
+vegetarische lasagne | ~lasagn
+veggie soup | d:vegetarian
+snelle vegetarische pasta | t:30 & d:vegetarian
+makkelijk | ~.
+
+## food in the kitchen, as it works now
+salmon | +salmon
+zalm | +salmon
+kip | +chicken
+chicken rice | +chicken & +rice
+kip met rijst | +chicken & +rice
+zalm of kip | ~.
+aardappel prei | +potato & +leek
+pompoen | +pumpkin
+linzen | +lentil
+tofu | +tofu
+mushroom | +mushroom
+gehakt | ~.
+chocolate | +chocolate
+chickpea curry | ~chickpea.*curry|cholley & +chickpea
+beef stew | ~beef.*stew
+
+## what must not be in it
+kip zonder ui | +chicken & -onion
+pasta zonder tomaat | -tomato
+curry without coconut | ~curry & -coconut
+pancakes without egg | -egg
+soep zonder ui | -onion
+chocolate cake no nuts | ~cake
+brownies zonder noten | ~brownie
+glutenvrije brownies | ~brownie
+
+## a mistake in what must not be in it: say it, never guess
+kip zonder uie | "NOT leave that out" & +chicken
+soep zonder pnda | "NOT leave that out"
+brownies without wallnutz | "NOT leave that out"
+pasta zonder tomaad | "NOT leave that out"
+
+## nothing to find
+xqzvw | none
+auto | none

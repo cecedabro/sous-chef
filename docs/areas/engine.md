@@ -137,6 +137,42 @@ Always show the state and the name of the food: soybeans are "raw" in the table 
 
 "ramen" typed alone is the dish: a title with the word, or ramen noodles in it. Titles first.
 
+## The search box: what the page gets back
+
+`app/logic/search.py` reads what is typed. `Search(finder).read(text, exact=False)` gives an `Asked`, the only thing the page needs.
+
+| Field | Example for "snelle risoto zonder ui" | What the page does with it |
+|---|---|---|
+| `typed` | `'snelle risoto zonder ui'` | keeps it |
+| `corrected` | `(('risoto', 'risotto'),)` | says "Showing risotto" and offers "Search for risoto instead": the same address with `exact=1` |
+| `tags` | `(Tag(word='snelle', name='minutes', value=30),)` | the word leaves the search box and the filter is on, with its label and cross, as "vegan" already did |
+| `left` | `'risoto'` | the words that stay in the box |
+| `out`, `allergens` | `['onion']`, `[]` | as before: what must not be in it |
+| `unknown` | `()`, or `('uie',)` | words after "zonder" that we do not know: say it, never guess |
+| `meant` | `''`, or `'curry zonder pinda'` | a word looks like "zonder" or "without". It is never corrected by itself: ask "Did you mean …?" and show no dishes |
+| `want`, `words`, `either`, `names`, `only` | `[]`, `['risotto']`, `False`, `(('risotto',),)`, `False` | only to pass on to `filters.find` |
+
+`names`: the words as a name of a dish. A dish with them all in its title comes first, also without the food that the words would mean. `only`: the words stand together in a title ("chili con carne"), so it is that dish and not everything with chilli pepper. No dish left after the filters: the page searches again without `only`.
+
+## A third kind of date, "estimate". Not built
+
+For the photo of groceries (part 2 of [wave 4](wave-4.md)). Today `event.date_kind` may be `use_by` or `best_before`, by a `CHECK` in the table, and SQLite cannot change that.
+
+**The change**, as `_renew_levels` did for "medium": one transaction with `BEGIN IMMEDIATE`; build `event_new` from the old table's own text with only the rule changed, so columns that we do not know stay; copy every row; compare both, row by row; only then drop and rename; anything wrong = roll back. Recognise a new table by `'estimate'` in its text, so it runs once. One method for both rules would be better than a second copy. Test on a file made by 0.15.0 in `tests/old/`. An older version of the app can still read the new table, but not write "estimate" back: that only matters when somebody goes back a version.
+
+**Who reads `date_kind`**, and what an estimate must do there:
+
+| Where | Today | With an estimate |
+|---|---|---|
+| `kitchen.put` | a date without a kind is `best_before` | never turn an estimate into `use_by` |
+| `kitchen.use` and `pages/shopping.py` | copy the kind to the next row | nothing to change |
+| `logic/nudges.py` | `use_by`, or else "best before" | a third sentence: "about", and never "at the latest" |
+| `pages/kitchen.py`, add and update | only the two words are let in; meat and fish without a date get `use_by` | let the word in; meat and fish keep asking for the date on the pack |
+| `pages/kitchen.py`, `passed` | the warning "do not eat it", only `use_by` | no warning from an estimate |
+| `templates/kitchen.html` | a choice of two kinds, and the same warning | UX: show "about ... (estimate)". A typed date replaces it |
+
+`Item.days` works for all three. The soonest-first order treats an estimate like a date; the word beside it must say that it is one.
+
 ## Decisions
 
 | # | Date | Decision | Status |
