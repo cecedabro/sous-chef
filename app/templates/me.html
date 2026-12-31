@@ -1,6 +1,7 @@
 {% extends 'base.html' %}{% from 'parts.html' import field, icon %}{% block title %}Me{% endblock %}
 {% block main %}
 <h1>Me</h1><p class="soft">This stays in your own kitchen{{ ', on your own server' if me.owner }}. Other people here never see it.</p>
+{% if judge is not none %}<div class="rows"><a href="/judge"><b>Pictures to judge</b><small>{{ judge ~ ' left' if judge else 'all judged' }}</small></a></div>{% endif %}
 <form method="post">
 <h2>I cook for</h2><label class="row"><input type="number" name="people" min="0" max="30" value="{{ people or '' }}" class="short" placeholder="?"> people</label><p class="soft">Recipes then open with the amounts for you. Leave it empty to see them as they were written.</p>
 <h2>I must not have</h2><div class="boxes">{% for a in allergens %}<label class="row"><input type="checkbox" name="allergy" value="{{ a }}"{{ ' checked' if a in mine }}> {{ a }}</label>{% endfor %}</div><p class="warn">This list is our own draft and not complete. Always read the label.</p>

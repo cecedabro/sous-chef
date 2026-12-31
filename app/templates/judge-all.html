@@ -1,0 +1,11 @@
+{% extends 'base.html' %}{% block title %}{{ round.title }}{% endblock %}
+{% block main %}
+{% set kept = round.items.values()|selectattr('verdict', 'equalto', 'keep')|list|length %}
+<h1>{{ round.title }}</h1>{% if round.note %}<p>{{ round.note }}</p>{% endif %}
+<p><b class="have">{{ kept }} kept</b> · <b class="low">{{ round.items|length - kept - round.left }} paint again</b> · {{ round.left }} left</p>
+{% if round.absent %}<p class="soft">{{ round.absent }} more {{ 'has' if round.absent == 1 else 'have' }} no picture here yet.</p>{% endif %}
+{% if round.left %}<p><a class="btn main" href="/judge/{{ round.name }}">Go on judging</a></p>{% endif %}
+<p class="soft">Tap a picture to change your answer.</p>
+{% for g in round.groups %}{% if g.title %}<h2>{{ g.title }}</h2>{% endif %}{% if g.note %}<p class="soft">{{ g.note }}</p>{% endif %}
+<div class="tiles">{% for x in g.items %}<a class="tile" href="/judge/{{ round.name }}?item={{ x.id }}"><span class="pic"><img src="/judge/picture/{{ round.name }}/{{ x.id }}" alt="" width="400" height="400" loading="lazy"></span><b class="first">{{ x.name }}</b><small{% if x.verdict %} class="{{ 'have' if x.verdict == 'keep' else 'low' }}"{% endif %}>{{ {'keep': 'Kept', 'again': 'Paint again'}.get(x.verdict, 'Not judged yet') }}</small></a>{% endfor %}</div>{% endfor %}
+{% endblock %}

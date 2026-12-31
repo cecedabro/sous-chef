@@ -17,7 +17,7 @@ from .logic.kitchens import serving
 # What a guest may open. 'x/' = everything below it too
 GUESTS = ('/start', '/join', '/cook', '/recipe/', '/learn', '/learn/', '/read/', '/exact/', '/surprise/', '/suggest', '/sources')
 GUESTS_SEND = ('/sign-in', '/join', '/join/look', '/passkeys/ask', '/passkeys/sign-in')
-OWNER = ('/ask', '/idea/', '/elements', '/invites', '/invites/', '/members/')
+OWNER = ('/ask', '/idea/', '/elements', '/invites', '/invites/', '/members/', '/judge', '/judge/')
 FOR_A_SCRIPT = ('/cooking/tick', '/ask', '/suggest', '/join/look', '/passkeys/')          # these want an answer, not another page
 ROOT = Path(__file__).resolve().parent.parent
 OPEN_NOTES = ('docs/01-what-makes-a-great-cook.md', 'docs/06-engine.md')      # of our own notes, what the pages Sources and Taste lead to. The rest of docs/ is for the owner

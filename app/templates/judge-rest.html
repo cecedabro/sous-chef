@@ -1,0 +1,7 @@
+{% extends 'base.html' %}{% block title %}Keep the rest?{% endblock %}
+{% block main %}
+<h1>Keep {{ 'these ' ~ rest|length ~ ' pictures' if rest|length > 1 else 'this picture' }}?</h1>
+<p>{{ 'All that you did not judge yet' if rest|length > 1 else 'The only one that you did not judge yet' }}{% if rest[0].group.title %} in "{{ rest[0].group.title }}"{% endif %}. You can undo it.</p>
+<div class="tiles">{% for x in rest %}<div class="tile"><span class="pic"><img src="/judge/picture/{{ round.name }}/{{ x.id }}" alt="" width="400" height="400" loading="lazy"></span><b class="first">{{ x.name }}</b></div>{% endfor %}</div>
+<div class="turn"><a class="btn" href="/judge/{{ round.name }}?item={{ rest[0].id }}">No</a><form method="post" action="/judge/{{ round.name }}/rest">{% for x in rest %}<input type="hidden" name="item" value="{{ x.id }}">{% endfor %}<button class="main">Keep {{ 'all ' ~ rest|length if rest|length > 1 else 'it' }}</button></form></div>
+{% endblock %}

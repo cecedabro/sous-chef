@@ -1,0 +1,21 @@
+{% extends 'base.html' %}{% block title %}{{ now.name if now else round.title }}{% endblock %}
+{# One picture at a time. "Paint again" is a link to the same page with change=1, so it works without the script too #}
+{% block main %}{% set at = '/judge/' ~ round.name %}
+<h1 class="cooking">{{ round.title }} · {{ round.left }} of {{ round.items|length }} left</h1>
+{% if now %}
+<section class="one-step" data-key="{{ now.id }}{{ '-change' if change }}"><h2 class="display first" tabindex="-1">{{ now.name }}</h2>
+{% if now.verdict and not change %}<p>{% if now.verdict == 'keep' %}<b class="have">You keep this one</b>{% else %}<b class="low">Paint again</b>{{ ': ' ~ now.text if now.text }}{% endif %}</p>{% endif %}
+<div class="canvas{{ ' less' if change }}"><img src="/judge/picture/{{ round.name }}/{{ now.id }}" alt="The picture of {{ now.name }}"></div>
+{% if change %}<form method="post" action="{{ at }}" id="again"><input type="hidden" name="item" value="{{ now.id }}"><input type="hidden" name="verdict" value="again"><label class="field"><span>What must change?</span><textarea name="text" rows="4" maxlength="{{ most }}">{{ now.text if now.verdict == 'again' else now.idea }}</textarea>{% if now.idea and now.verdict != 'again' %}<small>This is a proposal. Change it as you like.</small>{% endif %}</label></form>
+{% endif %}</section>
+{% else %}<section class="one-step" data-key="end"><h2 tabindex="-1">Ready</h2><p class="big">You judged all {{ round.items|length }} pictures of this round.</p></section>{% endif %}
+{# Straight below the picture: then Keep stays in the same place, whatever else there is to say #}
+{% if now %}<div class="turn">{% if change %}<a class="btn" data-swap href="{{ at }}?item={{ now.id }}">Not now</a><button class="main" form="again">Save: paint again</button>
+{% else %}<a class="btn" data-swap href="{{ at }}?item={{ now.id }}&amp;change=1">{{ 'Change text' if now.verdict == 'again' else 'Paint again' }}</a>{% if now.verdict != 'keep' %}<form method="post" action="{{ at }}"><input type="hidden" name="item" value="{{ now.id }}"><input type="hidden" name="verdict" value="keep"><button class="main">Keep</button></form>{% endif %}{% endif %}</div>{% endif %}
+{% if last and not change %}<form method="post" action="{{ at }}/undo" class="row"><input type="hidden" name="step" value="{{ last[0] }}"><button class="small">Undo</button><span class="soft fill first" role="status">{{ last[1] }}</span></form>{% endif %}
+{% if now and not change %}{% if now.idea and not now.verdict %}<p class="soft">Proposal: {{ now.idea }}</p>{% endif %}
+<p class="soft">{% if recipe %}<a href="/recipe/{{ recipe }}">Open the recipe</a>{{ ' · ' if now.group.title }}{% endif %}{{ now.group.title }}{{ ': ' if now.group.title and now.group.note }}{{ now.group.note }}</p>{% endif %}
+{% if not change %}
+<div class="row gap"><a class="btn small" href="{{ at }}/all">All pictures</a>{% if now and now.verdict %}<form method="post" action="{{ at }}"><input type="hidden" name="item" value="{{ now.id }}"><button class="small">Take back</button></form>{% if round.left %}<a class="btn small" data-swap href="{{ at }}?after={{ now.id }}">Go on judging</a>{% endif %}{% elif rest > 1 %}<a class="btn small" href="{{ at }}/rest?group={{ now.group.n }}">Keep all the rest of this group</a>{% endif %}</div>{% endif %}
+{% if coming and not change %}<img hidden src="/judge/picture/{{ round.name }}/{{ coming.id }}" alt="">{% endif %}
+{% endblock %}
