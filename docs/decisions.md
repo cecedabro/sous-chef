@@ -138,7 +138,7 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 
 ## Where we are
 
-*31 December 2026, version 0.15.0. The steps are those of the [build plan](05-build-plan.md).*
+*31 December 2026, version 0.16.0. The steps are those of the [build plan](05-build-plan.md).*
 
 | Part | State |
 |---|---|
