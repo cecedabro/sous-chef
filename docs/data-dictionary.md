@@ -48,11 +48,11 @@ No row here means UNKNOWN, not safe. Only ingredient.status = 'checked' makes "n
 
 ## recipe
 
-4,678 rows. Columns: `id`, `title`, `file`, `category`, `servings`, `time`, `quality`, `source_id`, `source_url`, `language`.
+4,677 rows. Columns: `id`, `title`, `file`, `category`, `servings`, `time`, `quality`, `source_id`, `source_url`, `language`.
 
 ## recipe_word
 
-11,280 rows. Columns: `recipe_id`, `points_to`.
+11,275 rows. Columns: `recipe_id`, `points_to`.
 
 ## recipe_cuisine
 
@@ -60,31 +60,31 @@ No row here means UNKNOWN, not safe. Only ingredient.status = 'checked' makes "n
 
 ## recipe_line
 
-40,283 rows. Columns: `recipe_id`, `pos`, `text`, `match`.
+40,269 rows. Columns: `recipe_id`, `pos`, `text`, `match`.
 
 ## recipe_line_ingredient
 
 More than one row for a line means "or": butter OR margarine.
 
-41,403 rows. Columns: `recipe_id`, `pos`, `ingredient_id`.
+41,389 rows. Columns: `recipe_id`, `pos`, `ingredient_id`.
 
 ## pairing
 
 What goes together, with the evidence kept apart per source.
 
-39,300 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`, `record`.
+39,295 rows. Columns: `a_id`, `b_id`, `source_id`, `score`, `recipes`, `record`.
 
 ## recipe_method
 
 Which cooking methods a recipe names. Found by word, see knowledge/methods.yaml.
 
-21,007 rows. Columns: `recipe_id`, `method`.
+21,000 rows. Columns: `recipe_id`, `method`.
 
 ## recipe_work
 
 How much work the text of a recipe is, for engine/effort.py. No row = no steps that we can read: work and tools are UNKNOWN.
 
-4,667 rows. Columns: `recipe_id`, `steps`, `sentences`, `longest`.
+4,666 rows. Columns: `recipe_id`, `steps`, `sentences`, `longest`.
 
 ## recipe_tool
 
@@ -102,7 +102,7 @@ The pans, trays and dishes of a size or kind that not every dish needs, see engi
 
 What is in one serving, counted by engine/portion.py from the raw food, times what is left after cooking where a table says it. One row for every recipe; `why` says why there are no numbers, NULL = there are.
 
-4,678 rows. Columns: `recipe_id`, `servings`, `pieces`, `piece`, `why`, `lines`, `left_out`, `grams`, `unweighed`, `no_grams`.
+4,677 rows. Columns: `recipe_id`, `servings`, `pieces`, `piece`, `why`, `lines`, `left_out`, `grams`, `unweighed`, `no_grams`.
 
 ## cooking_kind
 

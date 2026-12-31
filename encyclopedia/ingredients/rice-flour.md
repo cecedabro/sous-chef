@@ -20,7 +20,7 @@ decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[chickpea flour](../ingredients/chickpea-flour.md)**: 3 of our 25 recipes with rice flour have it, 22.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[coconut](../ingredients/coconut.md)**: 5 of our 25 recipes with rice flour have it, 23.9 times as often as by chance
 - **[coconut cream](../ingredients/coconut-cream.md)**: 3 of our 25 recipes with rice flour have it, 69.8 times as often as by chance
-- **[jaggery](../ingredients/jaggery.md)**: 3 of our 25 recipes with rice flour have it, 55.9 times as often as by chance
+- **[jaggery](../ingredients/jaggery.md)**: 3 of our 25 recipes with rice flour have it, 55.8 times as often as by chance
 - **[coconut milk](../ingredients/coconut-milk.md)**: 5 of our 25 recipes with rice flour have it, 13.9 times as often as by chance
 - **[ghee](../ingredients/ghee.md)**: 4 of our 25 recipes with rice flour have it, 11.3 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 12 of our 25 recipes with rice flour have it, 2.8 times as often as by chance

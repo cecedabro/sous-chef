@@ -27,7 +27,7 @@ decilitre: about 36.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[parsley](../ingredients/parsley.md)**: 55 of our 243 recipes with cayenne pepper have it, 2.7 times as often as by chance
 - **[onion powder](../ingredients/onion-powder.md)**: 10 of our 243 recipes with cayenne pepper have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 22 of our 243 recipes with cayenne pepper have it, 5.0 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 26 of our 243 recipes with cayenne pepper have it, 4.2 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 26 of our 243 recipes with cayenne pepper have it, 4.1 times as often as by chance
 - **[berbere](../ingredients/berbere.md)**: 11 of our 243 recipes with cayenne pepper have it, 9.6 times as often as by chance
 - **[crayfish](../ingredients/crayfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 

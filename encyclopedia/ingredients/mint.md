@@ -20,7 +20,7 @@ decilitre: about 38.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[cucumber](../ingredients/cucumber.md)**: 12 of our 79 recipes with mint have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[yogurt](../ingredients/yogurt.md)**: 14 of our 79 recipes with mint have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[cumin](../ingredients/cumin.md)**: 22 of our 79 recipes with mint have it, 4.4 times as often as by chance
-- **[simple syrup](../ingredients/simple-syrup.md)**: 3 of our 79 recipes with mint have it, 35.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[simple syrup](../ingredients/simple-syrup.md)**: 3 of our 79 recipes with mint have it, 35.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[bulgur](../ingredients/bulgur.md)**: 3 of our 79 recipes with mint have it, 17.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[sparkling water](../ingredients/sparkling-water.md)**: 4 of our 79 recipes with mint have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[parsley](../ingredients/parsley.md)**: 20 of our 79 recipes with mint have it, 3.1 times as often as by chance

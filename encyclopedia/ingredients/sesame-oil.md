@@ -26,10 +26,10 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[spring onion](../ingredients/spring-onion.md)**: 16 of our 41 recipes with sesame oil have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[sesame seed](../ingredients/sesame-seed.md)**: 8 of our 41 recipes with sesame oil have it, 21.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: 7 of our 41 recipes with sesame oil have it, 28.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 6 of our 41 recipes with sesame oil have it, 35.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 6 of our 41 recipes with sesame oil have it, 35.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 5 of our 41 recipes with sesame oil have it, 31.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 41 recipes with sesame oil have it, 17.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[bok choy](../ingredients/bok-choy.md)**: 3 of our 41 recipes with sesame oil have it, 48.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[bok choy](../ingredients/bok-choy.md)**: 3 of our 41 recipes with sesame oil have it, 48.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 3 of our 41 recipes with sesame oil have it, 31.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[cornstarch](../ingredients/cornstarch.md)**: 10 of our 41 recipes with sesame oil have it, 10.2 times as often as by chance
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 41 recipes with sesame oil have it, 26.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)

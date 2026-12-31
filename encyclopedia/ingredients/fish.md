@@ -20,7 +20,7 @@ Vertebrate animal that lives in water and (typically) has gills. Latin: *Pisces*
 
 ## Goes with
 
-- **[fish stock](../ingredients/fish-stock.md)**: 3 of our 46 recipes with fish have it, 23.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[fish stock](../ingredients/fish-stock.md)**: 3 of our 46 recipes with fish have it, 23.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[palm oil](../ingredients/palm-oil.md)**: 8 of our 46 recipes with fish have it, 11.2 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 10 of our 46 recipes with fish have it, 4.0 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 10 of our 46 recipes with fish have it, 4.0 times as often as by chance

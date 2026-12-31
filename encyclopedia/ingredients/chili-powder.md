@@ -20,7 +20,7 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[cumin](../ingredients/cumin.md)**: 21 of our 52 recipes with chili powder have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[ground beef](../ingredients/ground-beef.md)**: 13 of our 52 recipes with chili powder have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[canned tomato](../ingredients/canned-tomato.md)**: 11 of our 52 recipes with chili powder have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[kidney bean](../ingredients/kidney-bean.md)**: 6 of our 52 recipes with chili powder have it, 23.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[kidney bean](../ingredients/kidney-bean.md)**: 6 of our 52 recipes with chili powder have it, 23.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[black bean](../ingredients/black-bean.md)**: 5 of our 52 recipes with chili powder have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[garlic powder](../ingredients/garlic-powder.md)**: 13 of our 52 recipes with chili powder have it, 9.1 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 16 of our 52 recipes with chili powder have it, 5.9 times as often as by chance

@@ -26,8 +26,8 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[smoked fish](../ingredients/smoked-fish.md)**: 6 of our 72 recipes with palm oil have it, 43.1 times as often as by chance
 - **[habanero](../ingredients/habanero.md)**: 9 of our 72 recipes with palm oil have it, 18.2 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 25 of our 72 recipes with palm oil have it, 4.0 times as often as by chance
-- **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 72 recipes with palm oil have it, 64.7 times as often as by chance
-- **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 72 recipes with palm oil have it, 64.7 times as often as by chance
+- **[dried shrimp](../ingredients/dried-shrimp.md)**: 4 of our 72 recipes with palm oil have it, 64.6 times as often as by chance
+- **[utazi leaf](../ingredients/utazi-leaf.md)**: 4 of our 72 recipes with palm oil have it, 64.6 times as often as by chance
 - **[chili pepper](../ingredients/chili-pepper.md)**: 12 of our 72 recipes with palm oil have it, 7.3 times as often as by chance
 
 ## Cuisines that use it most

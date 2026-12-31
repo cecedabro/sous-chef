@@ -28,8 +28,8 @@ slice: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 - **[celeriac](../ingredients/celeriac.md)**: 9 of our 74 recipes with leek have it, 47.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[carrot](../ingredients/carrot.md)**: 32 of our 74 recipes with leek have it, 6.7 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 19 of our 74 recipes with leek have it, 7.1 times as often as by chance
-- **[turnip](../ingredients/turnip.md)**: 4 of our 74 recipes with leek have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[celery](../ingredients/celery.md)**: 19 of our 74 recipes with leek have it, 7.2 times as often as by chance
+- **[turnip](../ingredients/turnip.md)**: 4 of our 74 recipes with leek have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[bay leaf](../ingredients/bay-leaf.md)**: 17 of our 74 recipes with leek have it, 5.0 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 21 of our 74 recipes with leek have it, 3.9 times as often as by chance
 - **[parsnip](../ingredients/parsnip.md)**: 3 of our 74 recipes with leek have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)

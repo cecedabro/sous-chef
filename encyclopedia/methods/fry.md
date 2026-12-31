@@ -2,7 +2,7 @@
 
 Dry heat: pan, oven, grill or hot fat. It can brown food.
 
-Words we look for: fry, saute, sauté, sear. Named in 1496 of 4655 recipes.
+Words we look for: fry, saute, sauté, sear. Named in 1495 of 4654 recipes.
 
 ## Ingredients that get this most
 

@@ -31,7 +31,7 @@ decilitre pieces: about 29.6 g ([USDA FoodData Central, SR Legacy 2018](../../da
 
 - **[shiitake](../ingredients/shiitake.md)**: 3 of our 107 recipes with mushroom have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[cheese](../ingredients/cheese.md)**: 12 of our 107 recipes with mushroom have it, 4.7 times as often as by chance
-- **[ham](../ingredients/ham.md)**: 8 of our 107 recipes with mushroom have it, 7.3 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 8 of our 107 recipes with mushroom have it, 7.2 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 12 of our 107 recipes with mushroom have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[carrot](../ingredients/carrot.md)**: 20 of our 107 recipes with mushroom have it, 2.9 times as often as by chance
 - **[bacon](../ingredients/bacon.md)**: 12 of our 107 recipes with mushroom have it, 4.3 times as often as by chance

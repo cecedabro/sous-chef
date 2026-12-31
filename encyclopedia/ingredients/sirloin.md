@@ -22,7 +22,7 @@ Beef steak cut from the loin. [Wikipedia](https://en.wikipedia.org/wiki/Sirloin_
 - **[rosemary](../ingredients/rosemary.md)**: 7 of our 18 recipes with sirloin have it, 15.1 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 5 of our 18 recipes with sirloin have it, 6.7 times as often as by chance
 - **[red wine](../ingredients/red-wine.md)**: 3 of our 18 recipes with sirloin have it, 12.5 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 18 recipes with sirloin have it, 8.5 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 18 recipes with sirloin have it, 8.6 times as often as by chance
 - **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes

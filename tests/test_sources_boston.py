@@ -35,7 +35,7 @@ class Boston(unittest.TestCase):
 
     def test_the_named_ones_are_found(self):
         web = TestClient(create(Kitchen(':memory:')), base_url='http://localhost')
-        for asked, name in (('scotch broth', 'scotch-broth'), ('mulligatawny soep', 'mulligatawny-soup'), ('ox-tail soup', 'ox-tail-soup')):
+        for asked, name in (('scotch broth', 'scotch-broth'), ('mulligatawny soep', 'mulligatawny-soup')):
             self.assertIn(f'href="/recipe/boston/{name}', web.get('/cook', params={'q': asked}).text, asked)
 
     def test_the_stock_of_the_book_can_be_read(self):
@@ -46,6 +46,10 @@ class Boston(unittest.TestCase):
 
     def test_complete_enough_to_be_found(self):
         self.assertEqual([r['title'] for r in INDEX if r['quality'] == 'C'], [])      # the search leaves those out
+
+    def test_no_raw_meat_is_washed(self):
+        for r in INDEX:
+            self.assertIsNone(re.search(r'(?i)\bwash[^.;]*\b(?:meat|beef|veal|mutton|ox-tail|fowl|chicken)\b|\box-tail[^.]*\bwash', self.text(r)), r['file'])
 
     def test_no_barely_cooked_egg_and_no_bitter_almonds(self):
         for r in INDEX:

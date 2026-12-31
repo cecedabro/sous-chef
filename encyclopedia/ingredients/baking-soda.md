@@ -20,7 +20,7 @@ teaspoon: about 6 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[cinnamon](../ingredients/cinnamon.md)**: 44 of our 140 recipes with baking soda have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[rolled oats](../ingredients/rolled-oats.md)**: 15 of our 140 recipes with baking soda have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: 11 of our 140 recipes with baking soda have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[molasses](../ingredients/molasses.md)**: 9 of our 140 recipes with baking soda have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[molasses](../ingredients/molasses.md)**: 9 of our 140 recipes with baking soda have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
 - **[cream of tartar](../ingredients/cream-of-tartar.md)**: 10 of our 140 recipes with baking soda have it, 11.9 times as often as by chance
 - **[pumpkin puree](../ingredients/pumpkin-puree.md)**: 6 of our 140 recipes with baking soda have it, 24.9 times as often as by chance
 - **[mixed nuts](../ingredients/mixed-nuts.md)**: 7 of our 140 recipes with baking soda have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)

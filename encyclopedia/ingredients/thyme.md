@@ -19,7 +19,7 @@ teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 - **[rosemary](../ingredients/rosemary.md)**: 54 of our 193 recipes with thyme have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[bay leaf](../ingredients/bay-leaf.md)**: 56 of our 193 recipes with thyme have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[celery](../ingredients/celery.md)**: 33 of our 193 recipes with thyme have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[celery](../ingredients/celery.md)**: 33 of our 193 recipes with thyme have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[oregano](../ingredients/oregano.md)**: 28 of our 193 recipes with thyme have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
 - **[parsley](../ingredients/parsley.md)**: 46 of our 193 recipes with thyme have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[paprika](../ingredients/paprika.md)**: 33 of our 193 recipes with thyme have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)

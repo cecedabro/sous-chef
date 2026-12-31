@@ -14,7 +14,7 @@
 
 ## Goes with
 
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 3 recipes with smoked haddock have it, 21.9 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 3 recipes with smoked haddock have it, 21.8 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes

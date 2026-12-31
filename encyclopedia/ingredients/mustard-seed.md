@@ -21,7 +21,7 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[curry leaf](../ingredients/curry-leaf.md)**: 23 of our 45 recipes with mustard seed have it, 74.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 23 of our 45 recipes with mustard seed have it, 74.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
 - **[turmeric](../ingredients/turmeric.md)**: 25 of our 45 recipes with mustard seed have it, 16.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[asafoetida](../ingredients/asafoetida.md)**: 15 of our 45 recipes with mustard seed have it, 57.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[chile powder](../ingredients/chile-powder.md)**: 11 of our 45 recipes with mustard seed have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)

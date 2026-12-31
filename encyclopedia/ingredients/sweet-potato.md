@@ -17,9 +17,9 @@ piece: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[pecan](../ingredients/pecan.md)**: 4 of our 40 recipes with sweet potato have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[pecan](../ingredients/pecan.md)**: 4 of our 40 recipes with sweet potato have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 7 of our 40 recipes with sweet potato have it, 12.5 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 11 of our 40 recipes with sweet potato have it, 3.5 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 11 of our 40 recipes with sweet potato have it, 3.4 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 8 of our 40 recipes with sweet potato have it, 4.1 times as often as by chance
 - **[orange zest](../ingredients/orange-zest.md)**: 3 of our 40 recipes with sweet potato have it, 13.4 times as often as by chance
 - **[okra](../ingredients/okra.md)**: 3 of our 40 recipes with sweet potato have it, 12.9 times as often as by chance

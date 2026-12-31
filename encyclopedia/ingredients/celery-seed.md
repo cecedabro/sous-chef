@@ -22,11 +22,11 @@ decilitre: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 13 recipes with celery seed have it, 42.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 4 of our 13 recipes with celery seed have it, 17.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 4 of our 13 recipes with celery seed have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[paprika](../ingredients/paprika.md)**: 6 of our 13 recipes with celery seed have it, 8.5 times as often as by chance
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 13 recipes with celery seed have it, 14.2 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 13 recipes with celery seed have it, 11.2 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 5 of our 13 recipes with celery seed have it, 4.7 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 5 of our 13 recipes with celery seed have it, 4.6 times as often as by chance
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
 - **[dill seed](../ingredients/dill-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[green tomato](../ingredients/green-tomato.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

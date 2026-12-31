@@ -14,7 +14,7 @@ Latin: *Illicium verum*. [Wikipedia](https://en.wikipedia.org/wiki/Illicium_veru
 ## Goes with
 
 - **[cloves](../ingredients/cloves.md)**: 10 of our 18 recipes with star anise have it, 18.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[fennel seed](../ingredients/fennel-seed.md)**: 5 of our 18 recipes with star anise have it, 99.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[fennel seed](../ingredients/fennel-seed.md)**: 5 of our 18 recipes with star anise have it, 99.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[cinnamon](../ingredients/cinnamon.md)**: 11 of our 18 recipes with star anise have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[cardamom](../ingredients/cardamom.md)**: 5 of our 18 recipes with star anise have it, 15.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[ginger](../ingredients/ginger.md)**: 6 of our 18 recipes with star anise have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)

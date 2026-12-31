@@ -29,7 +29,7 @@ decilitre: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[black olive](../ingredients/black-olive.md)**: 7 of our 40 recipes with lettuce have it, 28.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 14 of our 40 recipes with lettuce have it, 16.1 times as often as by chance
 - **[refried beans](../ingredients/refried-beans.md)**: 3 of our 40 recipes with lettuce have it, 69.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[cucumber](../ingredients/cucumber.md)**: 9 of our 40 recipes with lettuce have it, 14.8 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 9 of our 40 recipes with lettuce have it, 14.7 times as often as by chance
 - **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 40 recipes with lettuce have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[mustard](../ingredients/mustard.md)**: 5 of our 40 recipes with lettuce have it, 8.7 times as often as by chance
 - **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 3 of our 40 recipes with lettuce have it, 21.8 times as often as by chance

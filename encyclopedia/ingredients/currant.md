@@ -21,7 +21,7 @@ decilitre: about 60.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[suet](../ingredients/suet.md)**: 5 of our 24 recipes with currant have it, 107.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[suet](../ingredients/suet.md)**: 5 of our 24 recipes with currant have it, 107.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[brandy](../ingredients/brandy.md)**: 6 of our 24 recipes with currant have it, 48.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[sultana](../ingredients/sultana.md)**: 3 of our 24 recipes with currant have it, 72.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[lemon zest](../ingredients/lemon-zest.md)**: 7 of our 24 recipes with currant have it, 14.8 times as often as by chance

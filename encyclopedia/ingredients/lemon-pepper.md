@@ -26,7 +26,7 @@ Seasoning made from granulated lemon zest and cracked black peppercorns. [Wikipe
 - **[paprika](../ingredients/paprika.md)**: 8 of our 17 recipes with lemon pepper have it, 8.7 times as often as by chance
 - **[chili powder](../ingredients/chili-powder.md)**: 3 of our 17 recipes with lemon pepper have it, 15.8 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 4 of our 17 recipes with lemon pepper have it, 6.8 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 17 recipes with lemon pepper have it, 9.0 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 17 recipes with lemon pepper have it, 9.1 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 4 of our 17 recipes with lemon pepper have it, 5.7 times as often as by chance
 - **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 17 recipes with lemon pepper have it, 7.7 times as often as by chance
 - **[dill](../ingredients/dill.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

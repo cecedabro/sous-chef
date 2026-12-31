@@ -31,7 +31,7 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[vanilla ice cream](../ingredients/vanilla-ice-cream.md)**: 3 of our 35 recipes with strawberry have it, 33.2 times as often as by chance
 - **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 4 of our 35 recipes with strawberry have it, 13.6 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 35 recipes with strawberry have it, 5.8 times as often as by chance
-- **[ice](../ingredients/ice.md)**: 4 of our 35 recipes with strawberry have it, 9.9 times as often as by chance
+- **[ice](../ingredients/ice.md)**: 4 of our 35 recipes with strawberry have it, 9.8 times as often as by chance
 - **[yogurt](../ingredients/yogurt.md)**: 5 of our 35 recipes with strawberry have it, 6.2 times as often as by chance
 - **[orange](../ingredients/orange.md)**: 3 of our 35 recipes with strawberry have it, 8.3 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 5 of our 35 recipes with strawberry have it, 4.2 times as often as by chance

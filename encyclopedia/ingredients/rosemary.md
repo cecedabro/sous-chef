@@ -23,7 +23,7 @@ teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 18 of our 120 recipes with rosemary have it, 12.7 times as often as by chance
 - **[sage](../ingredients/sage.md)**: 7 of our 120 recipes with rosemary have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[lemon zest](../ingredients/lemon-zest.md)**: 17 of our 120 recipes with rosemary have it, 7.2 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 26 of our 120 recipes with rosemary have it, 4.2 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 26 of our 120 recipes with rosemary have it, 4.1 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 19 of our 120 recipes with rosemary have it, 5.8 times as often as by chance
 - **[lemon pepper](../ingredients/lemon-pepper.md)**: 8 of our 120 recipes with rosemary have it, 18.3 times as often as by chance
 - **[chipotle powder](../ingredients/chipotle-powder.md)**: 7 of our 120 recipes with rosemary have it, 22.6 times as often as by chance

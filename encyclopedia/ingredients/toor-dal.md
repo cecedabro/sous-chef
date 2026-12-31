@@ -19,7 +19,7 @@ decilitre: about 86.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 - **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 8 recipes with toor dal have it, 51.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[ghee](../ingredients/ghee.md)**: 4 of our 8 recipes with toor dal have it, 35.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 8 recipes with toor dal have it, 54.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 8 recipes with toor dal have it, 54.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
 - **[chile powder](../ingredients/chile-powder.md)**: 3 of our 8 recipes with toor dal have it, 20.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[turmeric](../ingredients/turmeric.md)**: 3 of our 8 recipes with toor dal have it, 11.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 8 recipes with toor dal have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)

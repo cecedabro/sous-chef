@@ -8,7 +8,7 @@ converted by a script, not written by an AI. Only the README pages, [safety.md](
 | Recipes in Dutch | 568, in [recipes/nl/](recipes/nl/). Made by `python3 -m pipeline build` from [the Dutch cookbook](../data/sources/dutch-cookbook/source.yaml); never edit them by hand |
 | Recipes in English | 3,699: 1,500 quality A, 1,736 B, 463 C |
 | Recipes of [Public Domain Recipes](../data/sources/public-domain-recipes/source.yaml) | 382, in [public-domain/](public-domain/); what we [left out](public-domain/left-out.md), and why. Made by `data/fill/public_domain.py`. We shortened some introductions: slang and jokes are cut out, and six titles that said too little got a clearer name |
-| Soups of [The Boston Cooking-School Cook Book](../data/sources/boston-cooking-school/source.yaml), an old book | 28, in [boston/](boston/); what we [left out](boston/left-out.md), and why. Made by `data/fill/boston.py`. The words and amounts of the book |
+| Soups of [The Boston Cooking-School Cook Book](../data/sources/boston-cooking-school/source.yaml), an old book | 27, in [boston/](boston/); what we [left out](boston/left-out.md), and why. Made by `data/fill/boston.py`. The words and amounts of the book |
 | Dishes | 5,138 described, 2,207 of them with a longer text |
 | Cuisines | 135, 128 with background text |
 | Ingredients | 661 pages |

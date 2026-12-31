@@ -18,7 +18,7 @@ Gum resin used in cooking and in various systems of herbal medicine. [Wikipedia]
 ## Goes with
 
 - **[mustard seed](../ingredients/mustard-seed.md)**: 15 of our 27 recipes with asafoetida have it, 57.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 12 of our 27 recipes with asafoetida have it, 64.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 12 of our 27 recipes with asafoetida have it, 64.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
 - **[turmeric](../ingredients/turmeric.md)**: 14 of our 27 recipes with asafoetida have it, 15.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
 - **[chile powder](../ingredients/chile-powder.md)**: 9 of our 27 recipes with asafoetida have it, 18.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[fenugreek](../ingredients/fenugreek.md)**: 5 of our 27 recipes with asafoetida have it, 57.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)

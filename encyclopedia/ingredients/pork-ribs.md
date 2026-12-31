@@ -28,7 +28,7 @@ Pieces of meat from the ribcage of a pig. [Wikipedia](https://en.wikipedia.org/w
 
 - **[barbecue rub](../ingredients/barbecue-rub.md)**: 6 of our 12 recipes with pork ribs have it, 55.4 times as often as by chance
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 7 of our 12 recipes with pork ribs have it, 32.3 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 7 of our 12 recipes with pork ribs have it, 29.8 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 7 of our 12 recipes with pork ribs have it, 30.2 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 12 recipes with pork ribs have it, 15.5 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 5 of our 12 recipes with pork ribs have it, 12.3 times as often as by chance
 - **[molasses](../ingredients/molasses.md)**: 3 of our 12 recipes with pork ribs have it, 25.9 times as often as by chance

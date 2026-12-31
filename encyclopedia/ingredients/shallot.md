@@ -23,7 +23,7 @@ piece large: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 202
 - **[candlenut](../ingredients/candlenut.md)**: 4 of our 87 recipes with shallot have it, 42.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[tarragon](../ingredients/tarragon.md)**: 6 of our 87 recipes with shallot have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: 4 of our 87 recipes with shallot have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 87 recipes with shallot have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: 3 of our 87 recipes with shallot have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[parsley](../ingredients/parsley.md)**: 20 of our 87 recipes with shallot have it, 2.8 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 12 of our 87 recipes with shallot have it, 4.0 times as often as by chance
 - **[mushroom](../ingredients/mushroom.md)**: 7 of our 87 recipes with shallot have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)

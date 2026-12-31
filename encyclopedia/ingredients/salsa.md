@@ -17,7 +17,7 @@ decilitre: about 121.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[black bean](../ingredients/black-bean.md)**: 4 of our 13 recipes with salsa have it, 51.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[black bean](../ingredients/black-bean.md)**: 4 of our 13 recipes with salsa have it, 51.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 13 recipes with salsa have it, 63.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[avocado](../ingredients/avocado.md)**: 3 of our 13 recipes with salsa have it, 46.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[monterey jack](../ingredients/monterey-jack.md)**: 3 of our 13 recipes with salsa have it, 44.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)

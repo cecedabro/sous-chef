@@ -30,7 +30,7 @@ decilitre: about 42.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 ## Goes with
 
 - **[ricotta](../ingredients/ricotta.md)**: 13 of our 133 recipes with parmesan have it, 14.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[italian sausage](../ingredients/italian-sausage.md)**: 8 of our 133 recipes with parmesan have it, 25.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[italian sausage](../ingredients/italian-sausage.md)**: 8 of our 133 recipes with parmesan have it, 25.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[basil](../ingredients/basil.md)**: 27 of our 133 recipes with parmesan have it, 7.3 times as often as by chance
 - **[risotto rice](../ingredients/risotto-rice.md)**: 7 of our 133 recipes with parmesan have it, 20.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[olive oil](../ingredients/olive-oil.md)**: 57 of our 133 recipes with parmesan have it, 2.8 times as often as by chance

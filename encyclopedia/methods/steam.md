@@ -2,7 +2,7 @@
 
 Wet heat: water or steam. Not hotter than about 100 °C, so nothing browns.
 
-Words we look for: steam. Named in 172 of 4655 recipes.
+Words we look for: steam. Named in 172 of 4654 recipes.
 
 ## Ingredients that get this most
 

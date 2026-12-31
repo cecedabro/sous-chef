@@ -22,18 +22,18 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[beef](../ingredients/beef.md)**: 15 of our 68 recipes with beef stock have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[tomato paste](../ingredients/tomato-paste.md)**: 16 of our 68 recipes with beef stock have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[carrot](../ingredients/carrot.md)**: 23 of our 68 recipes with beef stock have it, 5.2 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 14 of our 68 recipes with beef stock have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[red wine](../ingredients/red-wine.md)**: 8 of our 68 recipes with beef stock have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[parsley](../ingredients/parsley.md)**: 18 of our 68 recipes with beef stock have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[potato](../ingredients/potato.md)**: 20 of our 68 recipes with beef stock have it, 4.1 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 14 of our 68 recipes with beef stock have it, 5.7 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 10 of our 68 recipes with beef stock have it, 5.8 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 7 of our 68 recipes with beef stock have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[bell pepper](../ingredients/bell-pepper.md)**: 7 of our 68 recipes with beef stock have it, 4.6 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 21 of our 68 recipes with beef stock have it, 2.0 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 15 of our 67 recipes with beef stock have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[tomato paste](../ingredients/tomato-paste.md)**: 16 of our 67 recipes with beef stock have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 14 of our 67 recipes with beef stock have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[red wine](../ingredients/red-wine.md)**: 8 of our 67 recipes with beef stock have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[carrot](../ingredients/carrot.md)**: 22 of our 67 recipes with beef stock have it, 5.1 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 18 of our 67 recipes with beef stock have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[potato](../ingredients/potato.md)**: 20 of our 67 recipes with beef stock have it, 4.1 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 13 of our 67 recipes with beef stock have it, 5.4 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 10 of our 67 recipes with beef stock have it, 5.9 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 7 of our 67 recipes with beef stock have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[bell pepper](../ingredients/bell-pepper.md)**: 7 of our 67 recipes with beef stock have it, 4.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 21 of our 67 recipes with beef stock have it, 2.0 times as often as by chance
 - **[beef steak](../ingredients/beef-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[bouquet garni](../ingredients/bouquet-garni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
@@ -97,7 +97,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (68)
+## Recipes (67)
 
 - [Demi-glace](../../catalogue/recipes/d/demi-glace.md)
 - [Espagnole Sauce (Escoffier)](../../catalogue/recipes/e/espagnole-sauce-escoffier.md)

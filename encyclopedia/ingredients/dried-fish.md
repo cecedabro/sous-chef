@@ -20,9 +20,9 @@ Fish preserved by drying. [Wikipedia](https://en.wikipedia.org/wiki/Dried_fish) 
 
 - **[palm oil](../ingredients/palm-oil.md)**: 8 of our 9 recipes with dried fish have it, 57.5 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 7 of our 9 recipes with dried fish have it, 34.8 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 5 of our 9 recipes with dried fish have it, 64.7 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 5 of our 9 recipes with dried fish have it, 64.6 times as often as by chance
 - **[stockfish](../ingredients/stockfish.md)**: 3 of our 9 recipes with dried fish have it, 258.6 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 9 recipes with dried fish have it, 49.3 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 9 recipes with dried fish have it, 49.2 times as often as by chance
 
 ## Choosing and keeping
 

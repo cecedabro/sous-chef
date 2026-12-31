@@ -19,7 +19,7 @@ piece: about 270 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 - **[jaggery](../ingredients/jaggery.md)**: 3 of our 39 recipes with coconut have it, 35.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[rice flour](../ingredients/rice-flour.md)**: 5 of our 39 recipes with coconut have it, 23.9 times as often as by chance
-- **[tamarind paste](../ingredients/tamarind-paste.md)**: 3 of our 39 recipes with coconut have it, 51.2 times as often as by chance
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: 3 of our 39 recipes with coconut have it, 51.1 times as often as by chance
 - **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 39 recipes with coconut have it, 11.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 39 recipes with coconut have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[cassava](../ingredients/cassava.md)**: 3 of our 39 recipes with coconut have it, 27.5 times as often as by chance

@@ -8,8 +8,8 @@ Subtropical tree with leaves used culinarily. Latin: *Murraya koenigii*. [Wikipe
 
 ## Goes with
 
-- **[mustard seed](../ingredients/mustard-seed.md)**: 23 of our 32 recipes with curry leaf have it, 74.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[asafoetida](../ingredients/asafoetida.md)**: 12 of our 32 recipes with curry leaf have it, 64.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 23 of our 32 recipes with curry leaf have it, 74.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[asafoetida](../ingredients/asafoetida.md)**: 12 of our 32 recipes with curry leaf have it, 64.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
 - **[turmeric](../ingredients/turmeric.md)**: 18 of our 32 recipes with curry leaf have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
 - **[chile powder](../ingredients/chile-powder.md)**: 13 of our 32 recipes with curry leaf have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 13 of our 32 recipes with curry leaf have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)

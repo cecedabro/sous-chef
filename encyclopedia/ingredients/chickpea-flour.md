@@ -23,7 +23,7 @@ decilitre: about 38.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[cilantro](../ingredients/cilantro.md)**: 8 of our 25 recipes with chickpea flour have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[chile powder](../ingredients/chile-powder.md)**: 5 of our 25 recipes with chickpea flour have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 5 of our 25 recipes with chickpea flour have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 25 recipes with chickpea flour have it, 16.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 25 recipes with chickpea flour have it, 16.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[rice flour](../ingredients/rice-flour.md)**: 3 of our 25 recipes with chickpea flour have it, 22.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[ghee](../ingredients/ghee.md)**: 4 of our 25 recipes with chickpea flour have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[cumin](../ingredients/cumin.md)**: 6 of our 25 recipes with chickpea flour have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)

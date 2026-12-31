@@ -34,7 +34,7 @@ tablespoon: about 22 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[barbecue rub](../ingredients/barbecue-rub.md)**: 12 of our 158 recipes with honey have it, 8.4 times as often as by chance
 - **[pork loin](../ingredients/pork-loin.md)**: 8 of our 158 recipes with honey have it, 13.1 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 20 of our 158 recipes with honey have it, 3.9 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 14 of our 158 recipes with honey have it, 4.5 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 14 of our 158 recipes with honey have it, 4.6 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 17 of our 158 recipes with honey have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[pork ribs](../ingredients/pork-ribs.md)**: 5 of our 158 recipes with honey have it, 12.3 times as often as by chance
 - **[smoked paprika](../ingredients/smoked-paprika.md)**: 9 of our 158 recipes with honey have it, 4.8 times as often as by chance

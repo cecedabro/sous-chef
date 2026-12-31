@@ -23,7 +23,7 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[cashew](../ingredients/cashew.md)**: 12 of our 82 recipes with cardamom have it, 26.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 21 of our 82 recipes with cardamom have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[cumin](../ingredients/cumin.md)**: 25 of our 82 recipes with cardamom have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[turmeric](../ingredients/turmeric.md)**: 18 of our 82 recipes with cardamom have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[turmeric](../ingredients/turmeric.md)**: 18 of our 82 recipes with cardamom have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[jaggery](../ingredients/jaggery.md)**: 6 of our 82 recipes with cardamom have it, 34.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
 - **[garam masala](../ingredients/garam-masala.md)**: 8 of our 82 recipes with cardamom have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[black cardamom](../ingredients/black-cardamom.md)**: 4 of our 82 recipes with cardamom have it, 37.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)

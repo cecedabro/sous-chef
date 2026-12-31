@@ -8,7 +8,7 @@ Counted in our own 39 open recipes, so this shows what those cooks do, not a who
 - [cinnamon](../ingredients/cinnamon.md): in 6 recipes, 1.9 times as often as in all recipes
 - [paprika](../ingredients/paprika.md): in 4 recipes, 1.9 times as often as in all recipes
 - [vanilla extract](../ingredients/vanilla-extract.md): in 4 recipes, 1.7 times as often as in all recipes
-- [parsley](../ingredients/parsley.md): in 5 recipes, 1.6 times as often as in all recipes
+- [parsley](../ingredients/parsley.md): in 5 recipes, 1.5 times as often as in all recipes
 
 ## Other ingredients that stand out
 

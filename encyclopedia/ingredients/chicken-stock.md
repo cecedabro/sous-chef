@@ -24,7 +24,7 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 - **[chicken](../ingredients/chicken.md)**: 31 of our 160 recipes with chicken stock have it, 5.7 times as often as by chance
 - **[risotto rice](../ingredients/risotto-rice.md)**: 6 of our 160 recipes with chicken stock have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[celery](../ingredients/celery.md)**: 25 of our 160 recipes with chicken stock have it, 4.3 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 25 of our 160 recipes with chicken stock have it, 4.4 times as often as by chance
 - **[chicken breast](../ingredients/chicken-breast.md)**: 18 of our 160 recipes with chicken stock have it, 4.9 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 24 of our 160 recipes with chicken stock have it, 3.6 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 19 of our 160 recipes with chicken stock have it, 3.5 times as often as by chance

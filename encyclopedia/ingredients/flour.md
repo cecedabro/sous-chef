@@ -22,18 +22,18 @@ tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[baking powder](../ingredients/baking-powder.md)**: 193 of our 936 recipes with flour have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[egg](../ingredients/egg.md)**: 416 of our 936 recipes with flour have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[baking soda](../ingredients/baking-soda.md)**: 116 of our 936 recipes with flour have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 142 of our 936 recipes with flour have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[milk](../ingredients/milk.md)**: 273 of our 936 recipes with flour have it, 2.4 times as often as by chance
-- **[shortening](../ingredients/shortening.md)**: 51 of our 936 recipes with flour have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[dry yeast](../ingredients/dry-yeast.md)**: 71 of our 936 recipes with flour have it, 3.9 times as often as by chance
-- **[yeast](../ingredients/yeast.md)**: 38 of our 936 recipes with flour have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 93 of our 936 recipes with flour have it, 2.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 65 of our 936 recipes with flour have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[margarine](../ingredients/margarine.md)**: 82 of our 936 recipes with flour have it, 2.6 times as often as by chance
-- **[buttermilk](../ingredients/buttermilk.md)**: 34 of our 936 recipes with flour have it, 3.5 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 193 of our 935 recipes with flour have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[egg](../ingredients/egg.md)**: 416 of our 935 recipes with flour have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[baking soda](../ingredients/baking-soda.md)**: 116 of our 935 recipes with flour have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 142 of our 935 recipes with flour have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[milk](../ingredients/milk.md)**: 273 of our 935 recipes with flour have it, 2.4 times as often as by chance
+- **[shortening](../ingredients/shortening.md)**: 51 of our 935 recipes with flour have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[dry yeast](../ingredients/dry-yeast.md)**: 71 of our 935 recipes with flour have it, 3.9 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 38 of our 935 recipes with flour have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 93 of our 935 recipes with flour have it, 2.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 65 of our 935 recipes with flour have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[margarine](../ingredients/margarine.md)**: 82 of our 935 recipes with flour have it, 2.7 times as often as by chance
+- **[buttermilk](../ingredients/buttermilk.md)**: 34 of our 935 recipes with flour have it, 3.5 times as often as by chance
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 18 of our own recipes
 - **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 11 of our own recipes
 - **[chile powder](../ingredients/chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
@@ -106,7 +106,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/all-purpose-flour](https://www.britannica.com/topic/all-purpose-flour)
 
-## Recipes (936)
+## Recipes (935)
 
 - [Simple Creamy Pasta Sauce](../../catalogue/public-domain/simple-pasta-cream-sauce.md)
 - [Beurre Manié](../../catalogue/recipes/b/beurre-manie.md)

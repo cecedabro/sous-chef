@@ -23,7 +23,7 @@ decilitre: about 86.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 - **[baking powder](../ingredients/baking-powder.md)**: 26 of our 63 recipes with shortening have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[egg](../ingredients/egg.md)**: 36 of our 63 recipes with shortening have it, 2.9 times as often as by chance
-- **[baking soda](../ingredients/baking-soda.md)**: 9 of our 63 recipes with shortening have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[baking soda](../ingredients/baking-soda.md)**: 9 of our 63 recipes with shortening have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[milk](../ingredients/milk.md)**: 24 of our 63 recipes with shortening have it, 3.2 times as often as by chance
 - **[cream of tartar](../ingredients/cream-of-tartar.md)**: 6 of our 63 recipes with shortening have it, 15.8 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 14 of our 63 recipes with shortening have it, 3.7 times as often as by chance

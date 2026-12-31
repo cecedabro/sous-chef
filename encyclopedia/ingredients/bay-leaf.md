@@ -24,7 +24,7 @@ decilitre crumbled: about 12.2 g ([USDA FoodData Central, SR Legacy 2018](../../
 - **[red wine](../ingredients/red-wine.md)**: 17 of our 213 recipes with bay leaf have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[tomato paste](../ingredients/tomato-paste.md)**: 28 of our 213 recipes with bay leaf have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[parsley](../ingredients/parsley.md)**: 41 of our 213 recipes with bay leaf have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[beef stock](../ingredients/beef-stock.md)**: 14 of our 213 recipes with bay leaf have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[beef stock](../ingredients/beef-stock.md)**: 14 of our 213 recipes with bay leaf have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[savory](../ingredients/savory.md)**: 6 of our 213 recipes with bay leaf have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[leek](../ingredients/leek.md)**: 17 of our 213 recipes with bay leaf have it, 5.0 times as often as by chance
 - **[pearl onion](../ingredients/pearl-onion.md)**: 3 of our 213 recipes with bay leaf have it, 16.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)

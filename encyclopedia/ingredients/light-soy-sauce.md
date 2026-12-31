@@ -23,7 +23,7 @@ decilitre: about 115 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Goes with
 
 - **[spring onion](../ingredients/spring-onion.md)**: 11 of our 19 recipes with light soy sauce have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[sesame oil](../ingredients/sesame-oil.md)**: 6 of our 19 recipes with light soy sauce have it, 35.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[sesame oil](../ingredients/sesame-oil.md)**: 6 of our 19 recipes with light soy sauce have it, 35.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 4 of our 19 recipes with light soy sauce have it, 54.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[ginger](../ingredients/ginger.md)**: 8 of our 19 recipes with light soy sauce have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 19 recipes with light soy sauce have it, 56.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)

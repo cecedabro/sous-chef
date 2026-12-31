@@ -13,7 +13,7 @@ Culinary liquid made from condensed wood smoke. [Wikipedia](https://en.wikipedia
 
 ## Goes with
 
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 6 recipes with liquid smoke have it, 25.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 6 recipes with liquid smoke have it, 25.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 6 recipes with liquid smoke have it, 15.5 times as often as by chance
 - **[curing salt](../ingredients/curing-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[beef brisket](../ingredients/beef-brisket.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes

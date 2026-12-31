@@ -28,7 +28,7 @@ ABOUT = ('From an old book: *The Boston Cooking-School Cook Book* by Fannie Merr
 
 # Read by the AI (31 December 2026) and not checked by a person. {heading in the book: title}; a new name says what it is
 KEEP = {name: name for name in (
-    'Turkish Soup', 'Creole Soup', 'Julienne Soup', 'Ox-tail Soup', 'Farina Soup', 'Spring Soup', 'Duchess Soup', 'Imperial Soup', 'Cream of Celery Soup', 'Spinach Soup',
+    'Turkish Soup', 'Creole Soup', 'Julienne Soup', 'Farina Soup', 'Spring Soup', 'Duchess Soup', 'Imperial Soup', 'Cream of Celery Soup', 'Spinach Soup',
     'Cream of Cauliflower Soup', 'String Bean Soup', 'Philadelphia Pepper Pot', 'Mulligatawny Soup', 'Oyster Soup', 'Baked Bean Soup', 'Cream of Lima Bean Soup', 'Halibut Soup',
     'Salmon Soup', 'Cream of Tomato Soup', 'Tapioca Wine Soup', 'Fish Chowder', 'German Chowder', 'Scotch Broth', 'Crab Soup')}
 KEEP |= {'Hygienic Soup': 'Oatmeal Soup (Hygienic Soup)', 'Soup à la Soubise': 'Onion Soup à la Soubise', 'Chestnut Purée': 'Chestnut Soup (Chestnut Purée)'}
@@ -57,14 +57,13 @@ LEFT_OUT = {
                      'Claret Consommé', 'Bortchock Consommé'], CONSOMME),
     'Clam Consommé': CONSOMME, 'Clam and Chicken Frappé': 'half frozen clam liquor: a variant, and frozen shellfish broth needs tested guidance',
     'Mock Turtle Soup': "needs a calf's head and garnishes made from other recipes, and gives no amount of wine", 'Turkey Soup': 'no amounts',
+    'Ox-tail Soup': 'says to wash the raw meat, one hour is too short for ox-tail, and we have the Dutch ossenstaartsoep',
     'Almond Soup': 'bitter almonds, which can poison', 'Lobster Chowder': 'does not say that the lobster is cooked before', 'Kornlet Soup': 'made of a tinned product that is not sold here',
 }
 
 # Written out by hand, where the book has a table with brackets or says it all in running text
 HAND = {
     'Julienne Soup': ['one quart clear Brown Soup Stock', 'one-fourth cup carrot, cut in thin strips', 'one-fourth cup turnip, cut in thin strips', 'two tablespoons cooked peas', 'two tablespoons string beans'],
-    'Ox-tail Soup': ['1 small ox-tail', '6 cups Brown Stock', '½ cup carrot, cut in fancy shapes', '½ cup turnip, cut in fancy shapes', '½ cup onion, cut in small pieces', '½ cup celery, cut in small pieces',
-                     '½ teaspoon salt', 'Few grains cayenne', '¼ cup Madeira wine', '1 teaspoon Worcestershire Sauce', '1 teaspoon lemon juice', 'pepper', 'flour', 'butter'],
     'Philadelphia Pepper Pot': ['¼ cup Sliced onion', '¼ cup Chopped celery', '¼ cup Chopped green peppers', '4 tablespoons butter', '3½ tablespoons flour', '5 cups hot White Stock III',
                                 '½ lb. honeycomb tripe, cut in cubes', '1½ cups potato cubes', '½ teaspoon peppercorns, finely pounded', '¾ tablespoon salt', '½ cup heavy cream'],
     'Mulligatawny Soup': ['5 cups White Stock II', '1 cup tomatoes', '¼ cup Onion, cut in slices', '¼ cup Carrot, cut in cubes', '¼ cup Celery, cut in cubes', '1 pepper, finely chopped', '1 apple, sliced',

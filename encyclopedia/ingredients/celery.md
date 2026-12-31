@@ -21,18 +21,18 @@ decilitre chopped: about 42.7 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 87 of our 168 recipes with celery have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 46 of our 168 recipes with celery have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[thyme](../ingredients/thyme.md)**: 33 of our 168 recipes with celery have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[parsley](../ingredients/parsley.md)**: 41 of our 168 recipes with celery have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[leek](../ingredients/leek.md)**: 19 of our 168 recipes with celery have it, 7.1 times as often as by chance
-- **[chicken stock](../ingredients/chicken-stock.md)**: 25 of our 168 recipes with celery have it, 4.3 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 19 of our 168 recipes with celery have it, 4.5 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 22 of our 168 recipes with celery have it, 3.9 times as often as by chance
-- **[beef stock](../ingredients/beef-stock.md)**: 14 of our 168 recipes with celery have it, 5.7 times as often as by chance
-- **[pea](../ingredients/pea.md)**: 13 of our 168 recipes with celery have it, 5.4 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 16 of our 168 recipes with celery have it, 4.3 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 16 of our 168 recipes with celery have it, 3.6 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 86 of our 167 recipes with celery have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 46 of our 167 recipes with celery have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[thyme](../ingredients/thyme.md)**: 33 of our 167 recipes with celery have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[parsley](../ingredients/parsley.md)**: 41 of our 167 recipes with celery have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[leek](../ingredients/leek.md)**: 19 of our 167 recipes with celery have it, 7.2 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 25 of our 167 recipes with celery have it, 4.4 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 19 of our 167 recipes with celery have it, 4.5 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 22 of our 167 recipes with celery have it, 3.9 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 13 of our 167 recipes with celery have it, 5.4 times as often as by chance
+- **[pea](../ingredients/pea.md)**: 13 of our 167 recipes with celery have it, 5.4 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 16 of our 167 recipes with celery have it, 4.3 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 16 of our 167 recipes with celery have it, 3.6 times as often as by chance
 - **[turkey stock](../ingredients/turkey-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
@@ -109,7 +109,7 @@ That table has no number for these, so they come from another one: Selenium: Cel
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (168)
+## Recipes (167)
 
 - [Simple Boiled Chickpeas](../../catalogue/recipes/s/simple-boiled-chickpeas.md)
 - [Ants on a Log](../../catalogue/recipes/a/ants-on-a-log.md)

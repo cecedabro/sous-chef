@@ -23,7 +23,7 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 ## Goes with
 
 - **[dill](../ingredients/dill.md)**: 3 of our 13 recipes with horseradish have it, 17.9 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 13 recipes with horseradish have it, 11.8 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 13 recipes with horseradish have it, 11.9 times as often as by chance
 - **[vinegar](../ingredients/vinegar.md)**: 3 of our 13 recipes with horseradish have it, 9.6 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 13 recipes with horseradish have it, 5.9 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 13 recipes with horseradish have it, 6.7 times as often as by chance

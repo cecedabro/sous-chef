@@ -21,7 +21,7 @@ decilitre: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cornbread](../ingredients/cornbread.md)**: 5 of our 10 recipes with dried apple have it, 232.8 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: 5 of our 10 recipes with dried apple have it, 232.7 times as often as by chance
 - **[walnut](../ingredients/walnut.md)**: 5 of our 10 recipes with dried apple have it, 34.7 times as often as by chance
 - **[jam](../ingredients/jam.md)**: 4 of our 10 recipes with dried apple have it, 66.5 times as often as by chance
 - **[egg yolk](../ingredients/egg-yolk.md)**: 3 of our 10 recipes with dried apple have it, 10.7 times as often as by chance

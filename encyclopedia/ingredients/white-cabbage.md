@@ -18,7 +18,7 @@ head: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 ## Goes with
 
 - **[carrot](../ingredients/carrot.md)**: 8 of our 18 recipes with white cabbage have it, 6.9 times as often as by chance
-- **[turnip](../ingredients/turnip.md)**: 3 of our 18 recipes with white cabbage have it, 48.5 times as often as by chance
+- **[turnip](../ingredients/turnip.md)**: 3 of our 18 recipes with white cabbage have it, 51.7 times as often as by chance
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 3 of our 18 recipes with white cabbage have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 18 recipes with white cabbage have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[leek](../ingredients/leek.md)**: 3 of our 18 recipes with white cabbage have it, 10.5 times as often as by chance

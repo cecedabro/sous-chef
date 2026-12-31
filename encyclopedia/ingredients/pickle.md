@@ -31,8 +31,8 @@ slice: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[fried egg](../ingredients/fried-egg.md)**: 3 of our 26 recipes with pickle have it, 134.3 times as often as by chance
-- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 3 of our 26 recipes with pickle have it, 134.3 times as often as by chance
+- **[fried egg](../ingredients/fried-egg.md)**: 3 of our 26 recipes with pickle have it, 134.2 times as often as by chance
+- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 3 of our 26 recipes with pickle have it, 134.2 times as often as by chance
 - **[mustard](../ingredients/mustard.md)**: 4 of our 26 recipes with pickle have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
 - **[ketchup](../ingredients/ketchup.md)**: 6 of our 26 recipes with pickle have it, 16.3 times as often as by chance
 - **[rice](../ingredients/rice.md)**: 8 of our 26 recipes with pickle have it, 7.3 times as often as by chance

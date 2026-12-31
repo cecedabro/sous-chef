@@ -18,7 +18,7 @@ Meat from cattle. [Wikipedia](https://en.wikipedia.org/wiki/Beef) · [Nederlands
 
 ## Goes with
 
-- **[beef stock](../ingredients/beef-stock.md)**: 15 of our 97 recipes with beef have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[beef stock](../ingredients/beef-stock.md)**: 15 of our 97 recipes with beef have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[tomato paste](../ingredients/tomato-paste.md)**: 18 of our 97 recipes with beef have it, 5.1 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 24 of our 97 recipes with beef have it, 3.0 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 19 of our 97 recipes with beef have it, 3.6 times as often as by chance

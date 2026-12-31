@@ -18,7 +18,7 @@
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[red wine](../ingredients/red-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[bay leaf](../ingredients/bay-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
@@ -58,10 +58,9 @@ That table has no number for these, so they come from another one: Calcium: Oxta
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (3)
+## Recipes (2)
 
 - [Kare-Kare (Oxtail and Vegetables in Peanut Sauce)](../../catalogue/recipes/k/kare-kare-oxtail-and-vegetables-in-peanut-sauce.md)
-- [Ox-tail Soup](../../catalogue/boston/ox-tail-soup.md)
 - [Ossenstaartsoep](../../catalogue/recipes/nl/ossenstaartsoep.md)
 
 ---

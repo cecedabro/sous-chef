@@ -23,7 +23,7 @@ decilitre: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 - **[bourbon](../ingredients/bourbon.md)**: 4 of our 29 recipes with pecan have it, 107.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[corn syrup](../ingredients/corn-syrup.md)**: 5 of our 29 recipes with pecan have it, 40.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[sweet potato](../ingredients/sweet-potato.md)**: 4 of our 29 recipes with pecan have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[sweet potato](../ingredients/sweet-potato.md)**: 4 of our 29 recipes with pecan have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[brown sugar](../ingredients/brown-sugar.md)**: 11 of our 29 recipes with pecan have it, 7.7 times as often as by chance
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 29 recipes with pecan have it, 24.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 11 of our 29 recipes with pecan have it, 6.3 times as often as by chance

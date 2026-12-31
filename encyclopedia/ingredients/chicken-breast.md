@@ -35,7 +35,7 @@ piece: about 272 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/u
 - **[honey](../ingredients/honey.md)**: 12 of our 107 recipes with chicken breast have it, 3.3 times as often as by chance
 - **[rapeseed oil](../ingredients/rapeseed-oil.md)**: 6 of our 107 recipes with chicken breast have it, 5.6 times as often as by chance
 - **[parmesan](../ingredients/parmesan.md)**: 10 of our 107 recipes with chicken breast have it, 3.3 times as often as by chance
-- **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 107 recipes with chicken breast have it, 7.3 times as often as by chance
+- **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 107 recipes with chicken breast have it, 7.2 times as often as by chance
 - **[cherry tomato](../ingredients/cherry-tomato.md)**: 3 of our 107 recipes with chicken breast have it, 10.0 times as often as by chance
 - **[croutons](../ingredients/croutons.md)**: 3 of our 107 recipes with chicken breast have it, 9.3 times as often as by chance
 - **[curry powder](../ingredients/curry-powder.md)**: 7 of our 107 recipes with chicken breast have it, 3.5 times as often as by chance

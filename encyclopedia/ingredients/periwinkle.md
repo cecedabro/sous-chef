@@ -15,7 +15,7 @@
 
 ## Goes with
 
-- **[smoked fish](../ingredients/smoked-fish.md)**: 3 of our 4 recipes with periwinkle have it, 387.9 times as often as by chance
+- **[smoked fish](../ingredients/smoked-fish.md)**: 3 of our 4 recipes with periwinkle have it, 387.8 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 3 of our 4 recipes with periwinkle have it, 33.6 times as often as by chance
 
 ## Cuisines that use it most

@@ -21,7 +21,7 @@ Water frozen into the solid state. [Wikipedia](https://en.wikipedia.org/wiki/Ice
 - **[rum](../ingredients/rum.md)**: 4 of our 54 recipes with ice have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[instant coffee](../ingredients/instant-coffee.md)**: 3 of our 54 recipes with ice have it, 23.5 times as often as by chance
 - **[mint](../ingredients/mint.md)**: 4 of our 54 recipes with ice have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[strawberry](../ingredients/strawberry.md)**: 4 of our 54 recipes with ice have it, 9.9 times as often as by chance
+- **[strawberry](../ingredients/strawberry.md)**: 4 of our 54 recipes with ice have it, 9.8 times as often as by chance
 - **[banana](../ingredients/banana.md)**: 5 of our 54 recipes with ice have it, 5.6 times as often as by chance
 - **[lime](../ingredients/lime.md)**: 3 of our 54 recipes with ice have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[yogurt](../ingredients/yogurt.md)**: 5 of our 54 recipes with ice have it, 4.0 times as often as by chance

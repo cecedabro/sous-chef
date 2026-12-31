@@ -24,7 +24,7 @@ decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 - **[salsa](../ingredients/salsa.md)**: 3 of our 24 recipes with monterey jack have it, 44.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 24 recipes with monterey jack have it, 34.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[cornbread](../ingredients/cornbread.md)**: 4 of our 24 recipes with monterey jack have it, 77.6 times as often as by chance
-- **[chicken breast](../ingredients/chicken-breast.md)**: 4 of our 24 recipes with monterey jack have it, 7.3 times as often as by chance
+- **[chicken breast](../ingredients/chicken-breast.md)**: 4 of our 24 recipes with monterey jack have it, 7.2 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 6 of our 24 recipes with monterey jack have it, 3.9 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 9 of our 24 recipes with monterey jack have it, 2.5 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: 3 of our 24 recipes with monterey jack have it, 7.2 times as often as by chance

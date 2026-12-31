@@ -14,7 +14,7 @@ One of the most famous varieties of huangjiu, or traditional Chinese wines. [Wik
 
 ## Goes with
 
-- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 3 of our 6 recipes with shaoxing wine have it, 211.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 3 of our 6 recipes with shaoxing wine have it, 211.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[ginger](../ingredients/ginger.md)**: 4 of our 6 recipes with shaoxing wine have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[fermented black bean](../ingredients/fermented-black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[black vinegar](../ingredients/black-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes

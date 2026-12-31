@@ -21,7 +21,7 @@ decilitre: about 77.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[chili powder](../ingredients/chili-powder.md)**: 6 of our 23 recipes with kidney bean have it, 23.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[chili powder](../ingredients/chili-powder.md)**: 6 of our 23 recipes with kidney bean have it, 23.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[black bean](../ingredients/black-bean.md)**: 5 of our 23 recipes with kidney bean have it, 36.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
 - **[corn](../ingredients/corn.md)**: 6 of our 23 recipes with kidney bean have it, 19.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[canned tomato](../ingredients/canned-tomato.md)**: 6 of our 23 recipes with kidney bean have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
@@ -29,7 +29,7 @@ decilitre: about 77.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[carrot](../ingredients/carrot.md)**: 6 of our 23 recipes with kidney bean have it, 4.0 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 23 recipes with kidney bean have it, 4.7 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 4 of our 23 recipes with kidney bean have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 23 recipes with kidney bean have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 23 recipes with kidney bean have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 2 of our own recipes
 - **[great northern bean](../ingredients/great-northern-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[wax bean](../ingredients/wax-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes

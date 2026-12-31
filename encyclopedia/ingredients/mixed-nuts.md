@@ -30,7 +30,7 @@ decilitre: about 57.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[egg](../ingredients/egg.md)**: 18 of our 34 recipes with mixed nuts have it, 2.7 times as often as by chance
 - **[cocoa mass](../ingredients/cocoa-mass.md)**: 3 of our 34 recipes with mixed nuts have it, 45.6 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 34 recipes with mixed nuts have it, 6.0 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 5 of our 34 recipes with mixed nuts have it, 5.9 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 5 of our 34 recipes with mixed nuts have it, 5.8 times as often as by chance
 - **[yeast](../ingredients/yeast.md)**: 3 of our 34 recipes with mixed nuts have it, 7.3 times as often as by chance
 - **[pretzel](../ingredients/pretzel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes

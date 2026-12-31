@@ -19,7 +19,7 @@ decilitre: about 46.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 83 of our 252 recipes with paprika have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[cumin](../ingredients/cumin.md)**: 80 of our 252 recipes with paprika have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 47 of our 252 recipes with paprika have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 47 of our 252 recipes with paprika have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[garlic powder](../ingredients/garlic-powder.md)**: 31 of our 252 recipes with paprika have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[parsley](../ingredients/parsley.md)**: 73 of our 252 recipes with paprika have it, 3.5 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 33 of our 252 recipes with paprika have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)

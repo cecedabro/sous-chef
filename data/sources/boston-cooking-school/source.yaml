@@ -12,4 +12,4 @@ limits: >
   Never cooked by us. We left out soups we have already, near copies, those with a barely cooked egg or shellfish and those that need something we could not check (left-out.md).
 files: {}
 folders:                  # the recipes made from catalogue/books by data/fill/boston.py, with their index
-  catalogue/boston: c04e9d0e4c1c3834d72a3cad89a49e5811d3e66ba45a6b2c6f752deeaf5fcf72
+  catalogue/boston: 6be36b983621d346f170be4ca088a2ee37afa0fd933b657292d3e5fbbf26a6ca

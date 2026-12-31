@@ -32,7 +32,7 @@ slice: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 - **[cheese](../ingredients/cheese.md)**: 9 of our 48 recipes with ham have it, 7.9 times as often as by chance
 - **[leek](../ingredients/leek.md)**: 7 of our 48 recipes with ham have it, 9.2 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 8 of our 48 recipes with ham have it, 7.3 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 8 of our 48 recipes with ham have it, 7.2 times as often as by chance
 - **[stock](../ingredients/stock.md)**: 8 of our 48 recipes with ham have it, 6.3 times as often as by chance
 - **[endive](../ingredients/endive.md)**: 3 of our 48 recipes with ham have it, 26.4 times as often as by chance
 - **[celery](../ingredients/celery.md)**: 8 of our 48 recipes with ham have it, 4.6 times as often as by chance

@@ -18,8 +18,8 @@ Counted in our own 39 open recipes, so this shows what those cooks do, not a who
 
 ## Other ingredients that stand out
 
-- [injera](../ingredients/injera.md): in 6 recipes, and in no other cuisine we have
 - [niter kibbeh](../ingredients/niter-kibbeh.md): in 7 recipes, and in no other cuisine we have
+- [injera](../ingredients/injera.md): in 6 recipes, and in no other cuisine we have
 - [red lentil](../ingredients/red-lentil.md): in 3 recipes, 28 times as often as in all recipes
 - [collard greens](../ingredients/collard-greens.md): in 3 recipes, 28 times as often as in all recipes
 - [cauliflower](../ingredients/cauliflower.md): in 3 recipes, 14 times as often as in all recipes

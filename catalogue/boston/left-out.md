@@ -1,6 +1,6 @@
 # Soups of the Boston Cooking-School Cook Book that we left out
 
-Made by `data/fill/boston.py` from [the book](../books/the-boston-cooking-school-cook-book.txt). 28 are in, 77 are out. The soup garnishes and force-meats of the book are not soups and not counted.
+Made by `data/fill/boston.py` from [the book](../books/the-boston-cooking-school-cook-book.txt). 27 are in, 78 are out. The soup garnishes and force-meats of the book are not soups and not counted.
 
 | Soup | Why |
 |---|---|
@@ -78,6 +78,7 @@ Made by `data/fill/boston.py` from [the book](../books/the-boston-cooking-school
 | Clam and Chicken Frappé | half frozen clam liquor: a variant, and frozen shellfish broth needs tested guidance |
 | Mock Turtle Soup | needs a calf's head and garnishes made from other recipes, and gives no amount of wine |
 | Turkey Soup | no amounts |
+| Ox-tail Soup | says to wash the raw meat, one hour is too short for ox-tail, and we have the Dutch ossenstaartsoep |
 | Almond Soup | bitter almonds, which can poison |
 | Lobster Chowder | does not say that the lobster is cooked before |
 | Kornlet Soup | made of a tinned product that is not sold here |

@@ -25,7 +25,7 @@ decilitre: about 12.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[parsley](../ingredients/parsley.md)**: 10 of our 30 recipes with marjoram have it, 4.0 times as often as by chance
 - **[beef](../ingredients/beef.md)**: 4 of our 30 recipes with marjoram have it, 6.4 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 3 of our 30 recipes with marjoram have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[beef stock](../ingredients/beef-stock.md)**: 3 of our 30 recipes with marjoram have it, 6.8 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 3 of our 30 recipes with marjoram have it, 6.9 times as often as by chance
 - **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 30 recipes with marjoram have it, 4.8 times as often as by chance
 - **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 2 of our own recipes
 - **[fennel seed](../ingredients/fennel-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

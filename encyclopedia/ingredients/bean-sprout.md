@@ -30,7 +30,7 @@ Sprout of the mung bean. [Wikipedia](https://en.wikipedia.org/wiki/Mung_bean_spr
 - **[soy sauce](../ingredients/soy-sauce.md)**: 8 of our 32 recipes with bean sprout have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[bok choy](../ingredients/bok-choy.md)**: 3 of our 32 recipes with bean sprout have it, 62.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[sesame oil](../ingredients/sesame-oil.md)**: 5 of our 32 recipes with bean sprout have it, 17.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[ginger](../ingredients/ginger.md)**: 9 of our 32 recipes with bean sprout have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[ginger](../ingredients/ginger.md)**: 9 of our 32 recipes with bean sprout have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[rice](../ingredients/rice.md)**: 8 of our 32 recipes with bean sprout have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[cucumber](../ingredients/cucumber.md)**: 5 of our 32 recipes with bean sprout have it, 10.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 32 recipes with bean sprout have it, 23.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)

@@ -28,10 +28,10 @@ piece: about 325 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 - **[tomato](../ingredients/tomato.md)**: 34 of our 71 recipes with cucumber have it, 5.5 times as often as by chance
 - **[mint](../ingredients/mint.md)**: 12 of our 71 recipes with cucumber have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[dill](../ingredients/dill.md)**: 8 of our 71 recipes with cucumber have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[lettuce](../ingredients/lettuce.md)**: 9 of our 71 recipes with cucumber have it, 14.8 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 9 of our 71 recipes with cucumber have it, 14.7 times as often as by chance
 - **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 71 recipes with cucumber have it, 10.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[spring onion](../ingredients/spring-onion.md)**: 14 of our 71 recipes with cucumber have it, 5.7 times as often as by chance
-- **[greek yogurt](../ingredients/greek-yogurt.md)**: 3 of our 71 recipes with cucumber have it, 21.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[greek yogurt](../ingredients/greek-yogurt.md)**: 3 of our 71 recipes with cucumber have it, 21.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[feta](../ingredients/feta.md)**: 4 of our 71 recipes with cucumber have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[lemon juice](../ingredients/lemon-juice.md)**: 17 of our 71 recipes with cucumber have it, 3.3 times as often as by chance
 - **[pickle](../ingredients/pickle.md)**: 5 of our 71 recipes with cucumber have it, 12.6 times as often as by chance

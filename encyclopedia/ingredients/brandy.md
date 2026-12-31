@@ -22,7 +22,7 @@ decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 ## Goes with
 
 - **[currant](../ingredients/currant.md)**: 6 of our 24 recipes with brandy have it, 48.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[suet](../ingredients/suet.md)**: 3 of our 24 recipes with brandy have it, 64.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[suet](../ingredients/suet.md)**: 3 of our 24 recipes with brandy have it, 64.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[lemon zest](../ingredients/lemon-zest.md)**: 6 of our 24 recipes with brandy have it, 12.6 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 10 of our 24 recipes with brandy have it, 5.2 times as often as by chance
 - **[raisin](../ingredients/raisin.md)**: 6 of our 24 recipes with brandy have it, 9.9 times as often as by chance

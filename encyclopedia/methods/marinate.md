@@ -2,7 +2,7 @@
 
 No heat.
 
-Words we look for: marinate, brine. Named in 149 of 4655 recipes.
+Words we look for: marinate, brine. Named in 149 of 4654 recipes.
 
 ## Ingredients that get this most
 

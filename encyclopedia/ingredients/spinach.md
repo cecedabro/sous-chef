@@ -33,9 +33,9 @@ decilitre: about 12 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 70 recipes with spinach have it, 11.1 times as often as by chance
 - **[mixed meat](../ingredients/mixed-meat.md)**: 5 of our 70 recipes with spinach have it, 7.9 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 7 of our 70 recipes with spinach have it, 4.5 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 7 of our 70 recipes with spinach have it, 4.4 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 7 of our 70 recipes with spinach have it, 4.3 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 21 of our 70 recipes with spinach have it, 2.0 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 70 recipes with spinach have it, 6.7 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 70 recipes with spinach have it, 6.6 times as often as by chance
 - **[plum tomato](../ingredients/plum-tomato.md)**: 3 of our 70 recipes with spinach have it, 8.0 times as often as by chance
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[artichoke heart](../ingredients/artichoke-heart.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes

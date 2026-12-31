@@ -16,7 +16,7 @@ Traditional non-centrifugal cane sugar consumed in Asia and Africa. [Wikipedia](
 - **[ghee](../ingredients/ghee.md)**: 6 of our 10 recipes with jaggery have it, 42.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[cardamom](../ingredients/cardamom.md)**: 6 of our 10 recipes with jaggery have it, 34.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
 - **[coconut](../ingredients/coconut.md)**: 3 of our 10 recipes with jaggery have it, 35.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[rice flour](../ingredients/rice-flour.md)**: 3 of our 10 recipes with jaggery have it, 55.9 times as often as by chance
+- **[rice flour](../ingredients/rice-flour.md)**: 3 of our 10 recipes with jaggery have it, 55.8 times as often as by chance
 - **[cashew](../ingredients/cashew.md)**: 3 of our 10 recipes with jaggery have it, 53.7 times as often as by chance
 - **[raisin](../ingredients/raisin.md)**: 3 of our 10 recipes with jaggery have it, 11.9 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 10 recipes with jaggery have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)

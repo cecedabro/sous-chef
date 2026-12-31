@@ -8,7 +8,7 @@ Latin: *Eryngium foetidum*. [Wikipedia](https://en.wikipedia.org/wiki/Eryngium_f
 
 ## Goes with
 
-- **[plantain](../ingredients/plantain.md)**: 3 of our 4 recipes with culantro have it, 134.3 times as often as by chance
+- **[plantain](../ingredients/plantain.md)**: 3 of our 4 recipes with culantro have it, 134.2 times as often as by chance
 - **[pimiento](../ingredients/pimiento.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); not in our own recipes
 
 ## In spice mixes and flavour bases

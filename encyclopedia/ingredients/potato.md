@@ -29,10 +29,10 @@ decilitre diced: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 88 of our 335 recipes with potato have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[carrot](../ingredients/carrot.md)**: 88 of our 335 recipes with potato have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[cabbage](../ingredients/cabbage.md)**: 19 of our 335 recipes with potato have it, 5.1 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 21 of our 335 recipes with potato have it, 3.9 times as often as by chance
 - **[beef stock](../ingredients/beef-stock.md)**: 20 of our 335 recipes with potato have it, 4.1 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 21 of our 335 recipes with potato have it, 3.9 times as often as by chance
 - **[bacon](../ingredients/bacon.md)**: 27 of our 335 recipes with potato have it, 3.1 times as often as by chance
 - **[caraway](../ingredients/caraway.md)**: 11 of our 335 recipes with potato have it, 6.4 times as often as by chance
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 15 of our 335 recipes with potato have it, 4.4 times as often as by chance

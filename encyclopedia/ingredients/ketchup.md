@@ -29,7 +29,7 @@ decilitre: about 110 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 20 of our 66 recipes with ketchup have it, 15.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 20 of our 66 recipes with ketchup have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[mustard](../ingredients/mustard.md)**: 9 of our 66 recipes with ketchup have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 8 of our 66 recipes with ketchup have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 12 of our 66 recipes with ketchup have it, 8.4 times as often as by chance

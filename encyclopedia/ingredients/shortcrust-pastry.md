@@ -22,7 +22,7 @@ Base used for a tart, quiche or pie. [Wikipedia](https://en.wikipedia.org/wiki/S
 
 - **[nutmeg](../ingredients/nutmeg.md)**: 9 of our 20 recipes with shortcrust pastry have it, 10.9 times as often as by chance
 - **[pecan](../ingredients/pecan.md)**: 3 of our 20 recipes with shortcrust pastry have it, 24.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cider](../ingredients/cider.md)**: 3 of our 20 recipes with shortcrust pastry have it, 99.8 times as often as by chance
+- **[cider](../ingredients/cider.md)**: 3 of our 20 recipes with shortcrust pastry have it, 99.7 times as often as by chance
 - **[wine](../ingredients/wine.md)**: 3 of our 20 recipes with shortcrust pastry have it, 53.7 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 8 of our 20 recipes with shortcrust pastry have it, 5.0 times as often as by chance
 - **[mace](../ingredients/mace.md)**: 3 of our 20 recipes with shortcrust pastry have it, 24.9 times as often as by chance

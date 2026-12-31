@@ -19,7 +19,7 @@ Dried shrimp used as seasoning. [Wikipedia](https://en.wikipedia.org/wiki/Dried_
 
 ## Goes with
 
-- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 4 recipes with dried shrimp have it, 64.7 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 4 of our 4 recipes with dried shrimp have it, 64.6 times as often as by chance
 - **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 4 recipes with dried shrimp have it, 87.3 times as often as by chance
 - **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 4 recipes with dried shrimp have it, 83.1 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 4 of our 4 recipes with dried shrimp have it, 11.5 times as often as by chance

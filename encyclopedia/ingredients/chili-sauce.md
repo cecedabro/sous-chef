@@ -21,7 +21,7 @@ Condiment prepared with chili peppers. [Wikipedia](https://en.wikipedia.org/wiki
 ## Goes with
 
 - **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 19 recipes with chili sauce have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 19 recipes with chili sauce have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 19 recipes with chili sauce have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[spring onion](../ingredients/spring-onion.md)**: 5 of our 19 recipes with chili sauce have it, 7.7 times as often as by chance
 - **[green bell pepper](../ingredients/green-bell-pepper.md)**: 4 of our 19 recipes with chili sauce have it, 8.0 times as often as by chance
 - **[shrimp](../ingredients/shrimp.md)**: 3 of our 19 recipes with chili sauce have it, 12.9 times as often as by chance

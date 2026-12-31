@@ -2,7 +2,7 @@
 
 Dry heat: pan, oven, grill or hot fat. It can brown food.
 
-Words we look for: grill, broil, toast, barbecue. Named in 425 of 4655 recipes.
+Words we look for: grill, broil, toast, barbecue. Named in 425 of 4654 recipes.
 
 ## Ingredients that get this most
 

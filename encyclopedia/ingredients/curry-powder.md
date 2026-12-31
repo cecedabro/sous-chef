@@ -30,7 +30,7 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[stock](../ingredients/stock.md)**: 13 of our 87 recipes with curry powder have it, 5.7 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 19 of our 87 recipes with curry powder have it, 3.4 times as often as by chance
 - **[caraway](../ingredients/caraway.md)**: 6 of our 87 recipes with curry powder have it, 13.4 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 10 of our 87 recipes with curry powder have it, 5.4 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 10 of our 87 recipes with curry powder have it, 5.3 times as often as by chance
 - **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: 6 of our 87 recipes with curry powder have it, 9.2 times as often as by chance
 - **[bay leaf](../ingredients/bay-leaf.md)**: 14 of our 87 recipes with curry powder have it, 3.5 times as often as by chance
 - **[leek](../ingredients/leek.md)**: 8 of our 87 recipes with curry powder have it, 5.8 times as often as by chance

@@ -36,7 +36,7 @@ decilitre: about 98 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 - **[chocolate](../ingredients/chocolate.md)**: 5 of our 66 recipes with cream cheese have it, 9.5 times as often as by chance
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 66 recipes with cream cheese have it, 8.6 times as often as by chance
 - **[ricotta](../ingredients/ricotta.md)**: 3 of our 66 recipes with cream cheese have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 66 recipes with cream cheese have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 66 recipes with cream cheese have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[heavy cream](../ingredients/heavy-cream.md)**: 9 of our 66 recipes with cream cheese have it, 4.0 times as often as by chance
 - **[sour cream](../ingredients/sour-cream.md)**: 6 of our 66 recipes with cream cheese have it, 4.6 times as often as by chance
 - **[sage](../ingredients/sage.md)**: 3 of our 66 recipes with cream cheese have it, 10.1 times as often as by chance

@@ -8,7 +8,7 @@ decilitre: about 34.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 3 recipes with speculaas spice have it, 80.3 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 3 recipes with speculaas spice have it, 80.2 times as often as by chance
 
 ## Nutrition per 100 g
 

@@ -25,8 +25,8 @@ decilitre: about 98.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[fish](../ingredients/fish.md)**: 3 of our 13 recipes with fish stock have it, 23.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[carrot](../ingredients/carrot.md)**: 4 of our 13 recipes with fish stock have it, 4.7 times as often as by chance
+- **[fish](../ingredients/fish.md)**: 3 of our 13 recipes with fish stock have it, 23.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[carrot](../ingredients/carrot.md)**: 4 of our 13 recipes with fish stock have it, 4.8 times as often as by chance
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[monkfish](../ingredients/monkfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes

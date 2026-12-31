@@ -18,7 +18,7 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Goes with
 
 - **[red wine](../ingredients/red-wine.md)**: 16 of our 171 recipes with tomato paste have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[beef stock](../ingredients/beef-stock.md)**: 16 of our 171 recipes with tomato paste have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[beef stock](../ingredients/beef-stock.md)**: 16 of our 171 recipes with tomato paste have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[bay leaf](../ingredients/bay-leaf.md)**: 28 of our 171 recipes with tomato paste have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[oregano](../ingredients/oregano.md)**: 21 of our 171 recipes with tomato paste have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[carrot](../ingredients/carrot.md)**: 38 of our 171 recipes with tomato paste have it, 3.4 times as often as by chance

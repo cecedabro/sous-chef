@@ -17,7 +17,7 @@ Mixture of table salt and ground celery seeds. [Wikipedia](https://en.wikipedia.
 
 ## Goes with
 
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 7 recipes with celery salt have it, 21.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 7 recipes with celery salt have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[tomato juice](../ingredients/tomato-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[garlic salt](../ingredients/garlic-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[onion powder](../ingredients/onion-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

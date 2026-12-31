@@ -22,7 +22,7 @@ decilitre cooked: about 59.2 g ([USDA FoodData Central, SR Legacy 2018](../../da
 - **[ground crayfish](../ingredients/ground-crayfish.md)**: 13 of our 42 recipes with mixed meat have it, 36.0 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 14 of our 42 recipes with mixed meat have it, 14.9 times as often as by chance
 - **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 42 recipes with mixed meat have it, 61.6 times as often as by chance
-- **[dried fish](../ingredients/dried-fish.md)**: 4 of our 42 recipes with mixed meat have it, 49.3 times as often as by chance
+- **[dried fish](../ingredients/dried-fish.md)**: 4 of our 42 recipes with mixed meat have it, 49.2 times as often as by chance
 - **[dried shrimp](../ingredients/dried-shrimp.md)**: 3 of our 42 recipes with mixed meat have it, 83.1 times as often as by chance
 - **[locust bean](../ingredients/locust-bean.md)**: 4 of our 42 recipes with mixed meat have it, 40.3 times as often as by chance
 - **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 5 of our 42 recipes with mixed meat have it, 23.1 times as often as by chance

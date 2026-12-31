@@ -21,7 +21,7 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 19 recipes with white bean have it, 8.1 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 19 recipes with white bean have it, 8.0 times as often as by chance
 - **[savory](../ingredients/savory.md)**: 3 of our 19 recipes with white bean have it, 43.2 times as often as by chance
 - **[salt pork](../ingredients/salt-pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

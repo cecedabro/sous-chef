@@ -31,7 +31,7 @@ piece small: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 - **[almond](../ingredients/almond.md)**: 5 of our 20 recipes with date have it, 19.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[walnut](../ingredients/walnut.md)**: 3 of our 20 recipes with date have it, 10.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[baking soda](../ingredients/baking-soda.md)**: 4 of our 20 recipes with date have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[baking soda](../ingredients/baking-soda.md)**: 4 of our 20 recipes with date have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[ghee](../ingredients/ghee.md)**: 3 of our 20 recipes with date have it, 10.6 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 5 of our 20 recipes with date have it, 4.1 times as often as by chance
 - **[cream](../ingredients/cream.md)**: 3 of our 20 recipes with date have it, 6.8 times as often as by chance

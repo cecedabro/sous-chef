@@ -36,7 +36,7 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[basmati rice](../ingredients/basmati-rice.md)**: 4 of our 26 recipes with cashew have it, 31.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[raisin](../ingredients/raisin.md)**: 10 of our 26 recipes with cashew have it, 15.3 times as often as by chance
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 3 of our 26 recipes with cashew have it, 38.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 8 of our 26 recipes with cashew have it, 16.9 times as often as by chance
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 8 of our 26 recipes with cashew have it, 16.8 times as often as by chance
 - **[chile powder](../ingredients/chile-powder.md)**: 6 of our 26 recipes with cashew have it, 12.6 times as often as by chance
 - **[turmeric](../ingredients/turmeric.md)**: 5 of our 26 recipes with cashew have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[jaggery](../ingredients/jaggery.md)**: 3 of our 26 recipes with cashew have it, 53.7 times as often as by chance

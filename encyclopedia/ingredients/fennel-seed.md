@@ -17,7 +17,7 @@ decilitre whole: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[star anise](../ingredients/star-anise.md)**: 5 of our 13 recipes with fennel seed have it, 99.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[star anise](../ingredients/star-anise.md)**: 5 of our 13 recipes with fennel seed have it, 99.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 13 recipes with fennel seed have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
 - **[cumin](../ingredients/cumin.md)**: 7 of our 13 recipes with fennel seed have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[cardamom](../ingredients/cardamom.md)**: 4 of our 13 recipes with fennel seed have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)

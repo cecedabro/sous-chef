@@ -20,7 +20,7 @@ Cow bones, used in cooking. [Wikidata Q104420412](https://www.wikidata.org/wiki/
 
 - **[carrot](../ingredients/carrot.md)**: 4 of our 8 recipes with beef bone have it, 7.7 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 3 of our 8 recipes with beef bone have it, 12.4 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 3 of our 8 recipes with beef bone have it, 10.4 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 8 recipes with beef bone have it, 10.5 times as often as by chance
 - **[nutmeg](../ingredients/nutmeg.md)**: 3 of our 8 recipes with beef bone have it, 9.0 times as often as by chance
 - **[barley](../ingredients/barley.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

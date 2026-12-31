@@ -17,12 +17,11 @@ piece: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 11 of our 16 recipes with turnip have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[leek](../ingredients/leek.md)**: 4 of our 16 recipes with turnip have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[white cabbage](../ingredients/white-cabbage.md)**: 3 of our 16 recipes with turnip have it, 48.5 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 6 of our 16 recipes with turnip have it, 5.2 times as often as by chance
-- **[beef stock](../ingredients/beef-stock.md)**: 3 of our 16 recipes with turnip have it, 12.8 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 16 recipes with turnip have it, 7.4 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 10 of our 15 recipes with turnip have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[leek](../ingredients/leek.md)**: 4 of our 15 recipes with turnip have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[white cabbage](../ingredients/white-cabbage.md)**: 3 of our 15 recipes with turnip have it, 51.7 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 6 of our 15 recipes with turnip have it, 5.6 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 15 recipes with turnip have it, 7.9 times as often as by chance
 - **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[celeriac](../ingredients/celeriac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
@@ -40,7 +39,6 @@ piece: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 - [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md) + [turnip](../ingredients/turnip.md): 5 recipes
 - [carrot](../ingredients/carrot.md) + [leek](../ingredients/leek.md) + [turnip](../ingredients/turnip.md): 4 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [turnip](../ingredients/turnip.md): 3 recipes
 - [carrot](../ingredients/carrot.md) + [turnip](../ingredients/turnip.md) + [white cabbage](../ingredients/white-cabbage.md): 3 recipes
 - [leek](../ingredients/leek.md) + [potato](../ingredients/potato.md) + [turnip](../ingredients/turnip.md): 3 recipes
 
@@ -91,7 +89,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/turnip](https://www.britannica.com/plant/turnip)
 
-## Recipes (16)
+## Recipes (15)
 
 - [Mutton Broth](../../catalogue/recipes/m/mutton-broth.md)
 - [Rice and Turnip Minestrone](../../catalogue/recipes/r/rice-and-turnip-minestrone.md)

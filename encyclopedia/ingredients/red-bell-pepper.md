@@ -31,7 +31,7 @@ slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 - **[olive oil](../ingredients/olive-oil.md)**: 36 of our 100 recipes with red bell pepper have it, 2.4 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 20 of our 100 recipes with red bell pepper have it, 3.7 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 35 of our 100 recipes with red bell pepper have it, 2.0 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 10 of our 100 recipes with red bell pepper have it, 5.4 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 10 of our 100 recipes with red bell pepper have it, 5.3 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 10 of our 100 recipes with red bell pepper have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[cumin](../ingredients/cumin.md)**: 18 of our 100 recipes with red bell pepper have it, 2.8 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 16 of our 100 recipes with red bell pepper have it, 3.1 times as often as by chance
