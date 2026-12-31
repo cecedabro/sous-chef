@@ -144,6 +144,22 @@ class Search(unittest.TestCase):
             five, text = page.get(typed)
             self.assertTrue(five or f'/cook?q={way_on}' in text, typed)
 
+    def test_every_way_of_saying_no(self):
+        finder = Finder(Knowledge())
+        search = Reader(finder)
+        for typed in ("can't eat nuts", 'can\u2019t eat nuts', 'cannot have nuts', 'no nuts please', 'ik eet geen noten', 'mag geen melk', 'kan niet tegen noten', 'niet met pinda curry', 'avoid peanuts', 'hate onions', 'i don\'t like onions'):
+            a = search.read(typed)
+            self.assertTrue(a.stop or a.allergens or a.out, typed)
+        for typed in ('nuts not allowed', 'pinda mag niet', 'never any peanuts', 'curry but not with peanuts', 'not too much garlic'):
+            a = search.read(typed)
+            self.assertTrue(a.stop or a.allergens or a.out, typed)
+
+    def test_ordinary_searches_are_not_suspected(self):
+        search = Reader(Finder(Knowledge()))
+        for typed in ('green curry', 'green fish curry', 'groene curry', 'nut roast', 'not too spicy curry', 'free range chicken', 'nothing fancy pasta', 'no bake cheesecake', 'peanut butter cookies', 'fried rice', 'egg fried rice',
+                      'french onion soup', 'tree nut brownies', 'vrije uitloop ei', 'coffee cake', 'green beans with almonds', 'no knead bread', 'something quick with fish'):
+            self.assertFalse(search.read(typed).stop, typed)
+
 
 if __name__ == '__main__':
     scores = Page().score()

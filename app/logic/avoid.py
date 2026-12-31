@@ -15,7 +15,17 @@ ALONE = re.compile(r'(?i)free|vrij|vry|allerg|intoler|(?<!\S)-\w')          # sa
 FINE = {('free', 'range'), ('vrije', 'uitloop'), ('tree', 'nut'), ('tree', 'nuts')}
 WORD = re.compile(r"[^\W\d_]+(?:'[^\W\d_]+)?")
 ONE_OF = '|'.join(sorted(map(re.escape, LEAVE), key=len, reverse=True))
+DENY = {'not', 'never', 'niet', 'nooit', 'avoid', 'avoiding', 'vermijd', 'vermijden', 'hate', 'hates', 'haat', 'dislike', 'dislikes', 'cannot', 'cant', 'dont', 'doesnt', 'wont'}      # and every "...n't"
+EAT = r'(?:eat|have|like|take|stand)'
 PLAIN = (
+    (r'\b(?:please|pls|alsjeblieft|aub|graag|thanks)\b', ' '),                                      # "no nuts please"
+    (r'\b(?:not (?:too|so)|niet (?:te|zo))\s+(?!(?:much|many|veel)\b)\w+', ' '),                     # "not too spicy curry" leaves nothing out
+    (r'\b(?:what (?:can|should) (?:i|we) (?:make|cook|do) with|wat (?:kan|moet) (?:ik|we) (?:maken|koken|doen) met)\b', ' '),
+    (r'\b(?:nothing fancy|niets bijzonders)\b', ' '),
+    (rf"\b(?:i )?(?:can'?t|cannot|can not|don'?t|do not|won'?t|must not|mustn'?t|may not) {EAT}\b", 'without'),
+    (r'\b(?:ik )?(?:(?:eet|mag|lust|wil|kan) (?:geen|niet tegen)|niet tegen|niet met)\b', 'zonder'),
+    (r'\b(?:avoid(?:ing)?|hates?|dislikes?)\b', 'without'),
+    (r'\b(?:vermijd(?:en)?|haat)\b', 'zonder'),
     (r'(?<!\S)-(?=[^\W\d_])', 'zonder '),                                                          # curry -pinda
     (r'\b(?:free (?:of|from)|allergic to|allergy to|except|minus)\b', 'without'),
     (r'\b(?:vrij van|allergisch voor|allergie voor|behalve)\b', 'zonder'),
@@ -25,12 +35,19 @@ PLAIN = (
 
 
 def plain(text):
+    text = text.replace('\u2019', "'")                                                              # a phone types can’t
     for was, now in PLAIN:
         text = re.sub(rf'(?i){was}', now, text)
     return text
 
 
-def doubt(rest, known, titled, near):
+def denies(rest, titled):
+    """Is there still a word that says no to something? "nuts not allowed", "pinda mag niet". With a food beside it we show nothing"""
+    said = [m[0].lower().replace('\u2019', "'") for m in WORD.finditer(rest)]
+    return any((w in DENY or w.endswith("n't")) and not titled(w, said[n + 1] if n + 1 < len(said) else '') for n, w in enumerate(said))
+
+
+def doubt(rest, known, titled, near, ordinary):
     """rest: what finder.without left. known(word), titled(two words side by side in a title), near(a, b): at most one letter off.
     -> [(start, end, what it should probably be)] of the words that sound like "leave out" """
     said = [(m.start(), m.end(), m[0].lower()) for m in WORD.finditer(rest)]
@@ -48,7 +65,7 @@ def doubt(rest, known, titled, near):
         cut = next(((food, x) for food, x in ends if left(food)), None) or next(((food, x) for food, x in ends if w.endswith(x) or len(food) > 3 and known(food)), None)      # "currry" ends like "vry", but has no food in front
         if w in SAID or w.startswith(('allerg', 'intoler')) or 'intoleran' in w or allergy:
             out.append((a, b, allergy or w))
-        elif meant and (not known(w) or left(before) or left(after)):
+        elif meant and (not known(w) or (left(before) or left(after)) and not ordinary(w)):
             out.append((a, b, meant))
         elif cut and (not known(w) or w.endswith(SUFFIX)):
             out.append((a, b, cut[0] + cut[1]))

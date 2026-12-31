@@ -130,6 +130,10 @@ class Search:
         said = words(word)
         return all(w in self.known or w in self.ends for w in said) or bool(self.finder.words.find(word))
 
+    def ordinary(self, word):
+        """A word that stands in many of our titles: "green". Spelled right, so never taken for a mistake in "geen"."""
+        return all(self.count[w] >= 5 for w in words(word))
+
     def beside(self, first, second):
         """Do these two stand side by side in one of our titles?"""
         said = words(f'{first} {second}') if first and second else []
@@ -138,8 +142,9 @@ class Search:
     def doubtful(self, text, typed):
         """text: after avoid.plain. typed: as it was. -> None when what must be left out is clear, else what we think was meant ('' = no idea)"""
         rest, out, allergens, unknown = self.finder.without(text)
-        marks = avoid.doubt(rest, self.known_word, self.beside, lambda a, b: distance(a, b, 1) <= 1)
-        if not (marks or unknown and avoid.ALONE.search(typed)) and not (WITHOUT.search(text) and rest != text.strip() and not (out or allergens or unknown)):     # "zonder i": read, and nothing came of it
+        marks = avoid.doubt(rest, self.known_word, self.beside, lambda a, b: distance(a, b, 1) <= 1, self.ordinary)
+        food = self.finder.read(rest)[0] or any(w in avoid.LEAVE for w in TOKEN.findall(rest.lower()))
+        if not (marks or food and avoid.denies(rest, self.beside) or unknown and avoid.ALONE.search(typed)) and not (WITHOUT.search(text) and rest != text.strip() and not (out or allergens or unknown)):     # "zonder i": read, and nothing came of it
             return None
         better = rest
         for a, b, now in reversed(marks):
@@ -153,7 +158,7 @@ class Search:
                 return m[0]
             return (self.guess(food, avoid.LEAVE) or self.guess(food) or food) + end
         better = TOKEN.sub(one, better)
-        return better if marks and better != rest and not (WITHOUT.search(better) is None and avoid.doubt(better, self.known_word, self.beside, lambda a, b: False)) else ''
+        return better if marks and better != rest and not (WITHOUT.search(better) is None and avoid.doubt(better, self.known_word, self.beside, lambda a, b: False, self.ordinary)) else ''
 
     # ---- the name of a dish
     def variants(self, said):
