@@ -319,7 +319,7 @@ class Finder:
         for r, info in self.info.items():
             if info['quality'] == 'C' or (meal and self.meal[r] != meal):
                 continue
-            by_name = next((n for n, name in enumerate(names) if all(self.in_title(w, r) for w in name)), None)      # 0: the words as typed
+            by_name = next((n for n, name in enumerate(names) if self.called(r, name)), None)      # 0: the words as typed
             by_name, place = by_name is not None, by_name
             if not by_name and (named_only or not all(self.in_title(w, r) for w in asked)):
                 continue
@@ -339,6 +339,10 @@ class Finder:
         dishes = DISH_WORDS.keys() & asked                                  # "ramen": the dish itself before what only has its noodles
         first = (lambda r: not dishes <= self.title_words[r]) if dishes else (lambda r: not named(r)) if soup and want else (lambda r: False)
         return sorted(out, key=lambda h: (titled.get(h.id, 2), first(h.id), self.order(h)))[:limit]
+
+    def called(self, recipe, name):
+        """name: words that must all be in the title, or the recipes of a dish from the list of app/logic/search.py"""
+        return recipe in name if isinstance(name, frozenset) else all(self.in_title(w, recipe) for w in name)
 
     def in_title(self, word, recipe):
         """A word of the title. In Dutch also the end of one: soep in tomatensoep. And what an English cook calls it: soup.

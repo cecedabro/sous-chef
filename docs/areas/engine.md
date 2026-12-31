@@ -154,6 +154,8 @@ Always show the state and the name of the food: soybeans are "raw" in the table 
 
 `names`: the words as a name of a dish. A dish with them all in its title comes first, also without the food that the words would mean. `only`: the words stand together in a title ("chili con carne"), so it is that dish and not everything with chilli pepper. No dish left after the filters: the page searches again without `only`.
 
+Lists: our small one is `app/logic/search-words.yaml`. The list of the sources chat, `knowledge/search-words.yaml`, is read when it is there: `dishes` (names, the titles that are that dish, and `not`) and `words` (`is`: a filter or the meal; or `titles`). The longest name in what is typed wins.
+
 ## A third kind of date, "estimate". Not built
 
 For the photo of groceries (part 2 of [wave 4](wave-4.md)). Today `event.date_kind` may be `use_by` or `best_before`, by a `CHECK` in the table, and SQLite cannot change that.

@@ -9,6 +9,7 @@ from pathlib import Path
 
 from app.logic.find import Finder
 from app.logic.kitchen import Kitchen
+from app.logic.search import Search as Reader
 from app.web import create
 from engine.answer import YES
 from engine.knowledge import Knowledge
@@ -86,6 +87,17 @@ class Search(unittest.TestCase):
         self.assertEqual(page.get('curry zondr pinda')[0], [])                  # never dishes with what may be the thing to leave out
         self.assertIn('curry%20zonder%20pinda', page.get('curry zondr pinda')[1])
         self.assertIn('risoto', page.web.get('/cook', params={'q': 'risoto', 'exact': '1'}).text)
+
+    def test_the_list_of_sources(self):
+        finder = Finder(Knowledge())
+        some = {'dishes': [{'id': 'x', 'names': ['beef burgundy'], 'titles': ['boeuf bourguignon'], 'not': ['julia']}],
+                'words': [{'names': ['doordeweeks'], 'is': {'minutes': 30}}, {'names': ['zondagse hap'], 'titles': ['lasagne']}]}
+        search = Reader(finder, some)
+        asked = search.read('beef burgundy')
+        titles = [h.title for h in finder.find({}, want=asked.want, text=' '.join(asked.words), names=asked.names, named_only=asked.only, limit=None)]
+        self.assertEqual(set(titles), {'Boeuf Bourguignon'})
+        self.assertEqual(search.read('doordeweeks pasta').tag('minutes'), 30)
+        self.assertTrue(search.read('zondagse hap').only)
 
 
 if __name__ == '__main__':

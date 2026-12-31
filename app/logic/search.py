@@ -18,6 +18,8 @@ from engine.recipe_text import SOUP_WORDS
 from .find import NOISE
 
 WORDS = yaml.safe_load(Path(__file__).with_name('search-words.yaml').read_text(encoding='utf-8'))
+SOURCED = Path(__file__).resolve().parents[2]/'knowledge/search-words.yaml'       # the list of the sources chat: dishes with their names, and everyday words
+FACTS = ('minutes', 'meal', 'cuisine', 'diet', 'effort', 'dish')                # what a word can say: a filter of Wish, or the meal
 JOIN = {'with', 'and', 'alla', 'al', 'ai', 'met', 'en', 'con', 'de', 'the', 'a', 'an', 'la', 'le', 'in', 'van'}      # these do not part the words of a name
 NEGATE = ('zonder', 'without')
 TOKEN = re.compile(r"[^\W\d_]+(?:'[^\W\d_]+)?")
@@ -53,16 +55,36 @@ class Asked:
 
 
 class Search:
-    def __init__(self, finder):
+    def __init__(self, finder, sourced=None):
+        """sourced: what knowledge/search-words.yaml says, or nothing when we do not have it"""
         self.finder, self.k = finder, finder.k
+        if sourced is None:
+            sourced = yaml.safe_load(SOURCED.read_text(encoding='utf-8')) if SOURCED.exists() else {}
         shown = [(r, [w.removesuffix("'s").rstrip("'") for w in words(x['title'])]) for r, x in finder.info.items() if x['quality'] != 'C']
         self.titles = [(r, ' '.join(w for w in t if w not in JOIN)) for r, t in shown]
         self.count = collections.Counter(w for _, t in shown for w in set(t))
         self.same = [[tuple(words(x)) for x in row] for row in WORDS['same']]
         self.tags = {w: (name, value) for name, some in WORDS['tags'].items() for value, typed in some.items() for w in typed}
-        self.spelled = set(self.count) | {w for name, _ in self.k.aliases for w in name.split()} | {w for row in self.same for x in row for w in x} | {w for x in self.tags for w in words(x)}
+        every = [*sourced.get('dishes', ()), *sourced.get('words', ())]
+        self.facts, self.dishes = [], {}            # [(name as typed, filter, value)], {words of a name: the recipes that are that}
+        for entry in every:
+            if 'is' in entry:
+                self.facts += [(n, key, value) for n in entry['names'] for key, value in entry['is'].items() if key in FACTS]
+            else:
+                found = self.titled(entry['titles'], entry.get('not', ()))
+                for n in entry['names']:
+                    self.dishes[tuple(words(n))] = self.dishes.get(tuple(words(n)), frozenset()) | found
+        self.facts.sort(key=lambda x: -len(x[0]))                              # "snelle hap" before "snel"
+        self.spelled = set(self.count) | {w for name, _ in self.k.aliases for w in name.split()} | {w for row in self.same for x in row for w in x} | {w for x in self.tags for w in words(x)} | {w for e in every for n in e['names'] for w in words(n)}
         self.known = self.spelled | NOISE | JOIN | SOUP_WORDS | {w for part in ('cuisines', 'diets', 'leave out', 'dishes') for x in dutch.WORDS[part] for w in words(x)} | {w for c in self.k.every_cuisine for w in words(c)} | set(NEGATE) | {'geen', 'no', 'or', 'of', 'free', 'vrij', 'minute', 'minutes', 'minuten', 'mins'}
         self.ends = {w[-n:] for w in self.count for n in range(4, len(w) + 1)}      # soep in tomatensoep
+
+    def titled(self, titles, but):
+        """The recipes with all words of one of these in their title, without those with all words of one of `but`"""
+        said = lambda some: [words(x) for x in some]
+        titles, but = said(titles), said(but)
+        has = lambda r, some: any(x and all(self.finder.in_title(w, r) for w in x) for x in some)
+        return frozenset(r for r, _ in self.titles if has(r, titles) and not has(r, but))
 
     # ---- spelling
     def strange(self, word):
@@ -123,7 +145,13 @@ class Search:
         def tag(typed, name, value):
             tags.append(Tag(typed, name, value))
             used.append(typed)
-        for typed in TOKEN.findall(rest):
+        seen = rest
+        for name, key, value in ([] if named else self.facts):
+            if m := re.search(rf'(?i)(?<!\w){r"[\s-]+".join(map(re.escape, name.split()))}(?!\w)', seen):
+                if not any(t.name == key for t in tags):
+                    tag(m[0], key, value)
+                    seen = seen[:m.start()] + ' ' + seen[m.end():]
+        for typed in TOKEN.findall(seen):
             low = typed.lower()
             if low in dutch.WORDS['diets']:
                 tag(typed, 'diet', dutch.WORDS['diets'][low])
@@ -144,7 +172,11 @@ class Search:
         names = () if either or not content else self.variants(content)
         soup = bool(SOUP_WORDS & set(content)) or 'soup' in other          # "tomato soup" stays every soup with tomato
         only = bool(names) and not soup and bool(self.together(names))
-        meals = [self.finder.meal[r] for r, _ in self.titles if any(all(self.finder.in_title(w, r) for w in n) for n in names)]
+        for size in range(len(content), 0, -1):                                # a dish of the list, the longest run of words first
+            if found := next((self.dishes[x] for at in range(len(content) - size + 1) if (x := content[at:at + size]) in self.dishes), None):
+                names, only = (*names, found), only or size == len(content) and not either
+                break
+        meals = [self.finder.meal[r] for r, _ in self.titles if any(self.finder.called(r, n) for n in names)]
         if (not want or len(names) > 1) and meals and 2 * meals.count('dinner') < len(meals) and not any(t.name == 'meal' for t in tags):
             tags.append(Tag('', 'meal', ''))                                    # a dish that is mostly eaten at another time: look everywhere
         return Asked(text, ' '.join(left.split()), changed, tuple(tags), tuple(out), tuple(allergens), tuple(unknown), meant, tuple(want), tuple(other), either, names, only)
