@@ -21,14 +21,15 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[tomato](../ingredients/tomato.md)**: 15 of our 30 recipes with bean have it, 5.7 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 6 of our 30 recipes with bean have it, 11.8 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 30 recipes with bean have it, 7.4 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 7 of our 30 recipes with bean have it, 4.1 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 6 of our 30 recipes with bean have it, 4.6 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 30 recipes with bean have it, 10.6 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 12 of our 30 recipes with bean have it, 2.2 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 4 of our 30 recipes with bean have it, 5.6 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 15 of our 31 recipes with bean have it, 5.6 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 6 of our 31 recipes with bean have it, 12.4 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 31 recipes with bean have it, 7.5 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 13 of our 31 recipes with bean have it, 2.4 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 7 of our 31 recipes with bean have it, 4.1 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 6 of our 31 recipes with bean have it, 4.6 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 31 recipes with bean have it, 11.2 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 4 of our 31 recipes with bean have it, 5.7 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 6 of our 31 recipes with bean have it, 3.6 times as often as by chance
 - **[ham hock](../ingredients/ham-hock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[salt pork](../ingredients/salt-pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 
@@ -74,7 +75,7 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/pulse-seed](https://www.britannica.com/topic/pulse-seed)
 
-## Recipes (30)
+## Recipes (31)
 
 - [Soaking Beans](../../catalogue/recipes/s/soaking-beans.md)
 - [Rice an' Peas](../../catalogue/recipes/r/rice-an-peas.md)
@@ -82,8 +83,8 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 - [Ewa Aganyin (Togolese Mashed Beans and Special Sauce)](../../catalogue/recipes/e/ewa-aganyin-togolese-mashed-beans-and-special-sauce.md)
 - [Instant Pot Beans](../../catalogue/recipes/i/instant-pot-beans.md)
 - [Hopping John with Pinto or Great Northern Beans](../../catalogue/recipes/h/hopping-john-with-pinto-or-great-northern-beans.md)
+- [Refried Beans, a fuller recipe](../../catalogue/public-domain/refried-beans.md)
 - [Bean Spelt Oat Spread](../../catalogue/recipes/b/bean-spelt-oat-spread.md)
-- [Liberian Country Beans Torborgee](../../catalogue/recipes/l/liberian-country-beans-torborgee.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

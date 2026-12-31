@@ -17,16 +17,14 @@ head: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[turnip](../ingredients/turnip.md)**: 3 of our 16 recipes with white cabbage have it, 53.1 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 7 of our 16 recipes with white cabbage have it, 7.2 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 3 of our 16 recipes with white cabbage have it, 11.9 times as often as by chance
-- **[bacon](../ingredients/bacon.md)**: 3 of our 16 recipes with white cabbage have it, 7.4 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 5 of our 16 recipes with white cabbage have it, 3.8 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
+- **[carrot](../ingredients/carrot.md)**: 8 of our 18 recipes with white cabbage have it, 6.9 times as often as by chance
+- **[turnip](../ingredients/turnip.md)**: 3 of our 18 recipes with white cabbage have it, 51.4 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 3 of our 18 recipes with white cabbage have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 18 recipes with white cabbage have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[leek](../ingredients/leek.md)**: 3 of our 18 recipes with white cabbage have it, 10.4 times as often as by chance
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
-- **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[celery seed](../ingredients/celery-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[catfish](../ingredients/catfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## In threes
 
@@ -34,7 +32,7 @@ head: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Cuisines that use it most
 
-- [indonesian](../cuisines/indonesian.md): in 3 of 36 recipes
+- [indonesian](../cuisines/indonesian.md): in 3 of 37 recipes
 
 ## Nutrition per 100 g
 
@@ -78,16 +76,16 @@ That table has no number for these, so they come from another one: Folate (vitam
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (16)
+## Recipes (18)
 
 - [Gestoofde witte kool](../../catalogue/recipes/nl/gestoofde-witte-kool.md)
 - [Fårikål (Norwegian Lamb and Cabbage Stew)](../../catalogue/recipes/f/farikal-norwegian-lamb-and-cabbage-stew.md)
 - [Cabbage Salad](../../catalogue/recipes/c/cabbage-salad.md)
 - [Coleslaw I](../../catalogue/recipes/c/coleslaw-i.md)
 - [Koolsla](../../catalogue/recipes/nl/koolsla.md)
+- [Collard Greens with Smoked Duck and Parsnips](../../catalogue/public-domain/collard-greens-with-smoked-duck-and-parnips.md)
 - [Baked Cabbage and Bacon](../../catalogue/recipes/b/baked-cabbage-and-bacon.md)
 - [Pot-au-feu (Boiled Meat and Vegetables)](../../catalogue/recipes/p/pot-au-feu-boiled-meat-and-vegetables.md)
-- [Montreal Russian Borscht](../../catalogue/recipes/m/montreal-russian-borscht.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

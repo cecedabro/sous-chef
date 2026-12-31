@@ -17,18 +17,18 @@ piece: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 22 of our 46 recipes with cabbage have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[potato](../ingredients/potato.md)**: 16 of our 46 recipes with cabbage have it, 5.0 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 8 of our 46 recipes with cabbage have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[spring onion](../ingredients/spring-onion.md)**: 10 of our 46 recipes with cabbage have it, 6.3 times as often as by chance
-- **[bonito flakes](../ingredients/bonito-flakes.md)**: 3 of our 46 recipes with cabbage have it, 55.4 times as often as by chance
-- **[gochujang](../ingredients/gochujang.md)**: 3 of our 46 recipes with cabbage have it, 55.4 times as often as by chance
-- **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 46 recipes with cabbage have it, 15.9 times as often as by chance
-- **[beetroot](../ingredients/beetroot.md)**: 4 of our 46 recipes with cabbage have it, 24.6 times as often as by chance
-- **[pork](../ingredients/pork.md)**: 3 of our 46 recipes with cabbage have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 46 recipes with cabbage have it, 16.3 times as often as by chance
-- **[tabasco](../ingredients/tabasco.md)**: 3 of our 46 recipes with cabbage have it, 16.3 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 6 of our 46 recipes with cabbage have it, 5.5 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 25 of our 52 recipes with cabbage have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[potato](../ingredients/potato.md)**: 19 of our 52 recipes with cabbage have it, 5.1 times as often as by chance
+- **[bonito flakes](../ingredients/bonito-flakes.md)**: 4 of our 52 recipes with cabbage have it, 59.3 times as often as by chance
+- **[beetroot](../ingredients/beetroot.md)**: 5 of our 52 recipes with cabbage have it, 26.2 times as often as by chance
+- **[gochujang](../ingredients/gochujang.md)**: 3 of our 52 recipes with cabbage have it, 53.4 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 8 of our 52 recipes with cabbage have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[spring onion](../ingredients/spring-onion.md)**: 10 of our 52 recipes with cabbage have it, 5.6 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 52 recipes with cabbage have it, 13.9 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 7 of our 52 recipes with cabbage have it, 5.3 times as often as by chance
+- **[pork](../ingredients/pork.md)**: 3 of our 52 recipes with cabbage have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[sour cream](../ingredients/sour-cream.md)**: 6 of our 52 recipes with cabbage have it, 5.8 times as often as by chance
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 52 recipes with cabbage have it, 14.0 times as often as by chance
 - **[corned beef](../ingredients/corned-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[beef bone](../ingredients/beef-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -38,12 +38,12 @@ piece: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## In threes
 
-- [cabbage](../ingredients/cabbage.md) + [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md): 12 recipes
+- [cabbage](../ingredients/cabbage.md) + [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md): 14 recipes
 - [cabbage](../ingredients/cabbage.md) + [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md): 7 recipes
 - [cabbage](../ingredients/cabbage.md) + [celery](../ingredients/celery.md) + [potato](../ingredients/potato.md): 6 recipes
-- [cabbage](../ingredients/cabbage.md) + [potato](../ingredients/potato.md) + [tomato](../ingredients/tomato.md): 5 recipes
-- [bean sprout](../ingredients/bean-sprout.md) + [cabbage](../ingredients/cabbage.md) + [spring onion](../ingredients/spring-onion.md): 4 recipes
-- [beetroot](../ingredients/beetroot.md) + [cabbage](../ingredients/cabbage.md) + [carrot](../ingredients/carrot.md): 4 recipes
+- [beetroot](../ingredients/beetroot.md) + [cabbage](../ingredients/cabbage.md) + [carrot](../ingredients/carrot.md): 5 recipes
+- [cabbage](../ingredients/cabbage.md) + [carrot](../ingredients/carrot.md) + [cumin](../ingredients/cumin.md): 5 recipes
+- [cabbage](../ingredients/cabbage.md) + [cumin](../ingredients/cumin.md) + [potato](../ingredients/potato.md): 5 recipes
 
 ## Choosing and keeping
 
@@ -58,6 +58,7 @@ winter. Source: [Fruit and vegetables calendar of the European Commission](../..
 ## Cuisines that use it most
 
 - [ethiopian](../cuisines/ethiopian.md): in 3 of 39 recipes
+- [japanese](../cuisines/japanese.md): in 3 of 46 recipes
 
 ## Nutrition per 100 g
 
@@ -97,8 +98,9 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica plant/cabbage](https://www.britannica.com/plant/cabbage) · [FoodOn 00001016](http://purl.obolibrary.org/obo/FOODON_00001016) · [GBIF 3042846](https://www.gbif.org/species/3042846) · [NCBI taxonomy 3716](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3716) · [World Flora Online wfo-0000571369](https://www.worldfloraonline.org/taxon/wfo-0000571369)
 
-## Recipes (46)
+## Recipes (52)
 
+- [Sauerkraut](../../catalogue/public-domain/sauerkraut.md)
 - [Sauerkraut I](../../catalogue/recipes/s/sauerkraut-i.md)
 - [Cabbage Fufu](../../catalogue/recipes/c/cabbage-fufu.md)
 - [Nigerian Coleslaw](../../catalogue/recipes/n/nigerian-coleslaw.md)
@@ -106,7 +108,6 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 - [Swedish Cabbage Soup (Kålsoppa)](../../catalogue/recipes/s/swedish-cabbage-soup-kalsoppa.md)
 - [Nilagang Baka (Boiled Beef and Vegetables in Broth)](../../catalogue/recipes/n/nilagang-baka-boiled-beef-and-vegetables-in-broth.md)
 - [Bigos (Polish Cabbage Meat Stew)](../../catalogue/recipes/b/bigos-polish-cabbage-meat-stew.md)
-- [Egg with Cabbage and Turkish Sausage](../../catalogue/recipes/e/egg-with-cabbage-and-turkish-sausage.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -22,28 +22,28 @@ tablespoon: about 9 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[baking powder](../ingredients/baking-powder.md)**: 180 of our 831 recipes with flour have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[egg](../ingredients/egg.md)**: 379 of our 831 recipes with flour have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[baking soda](../ingredients/baking-soda.md)**: 110 of our 831 recipes with flour have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 136 of our 831 recipes with flour have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[shortening](../ingredients/shortening.md)**: 51 of our 831 recipes with flour have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[milk](../ingredients/milk.md)**: 232 of our 831 recipes with flour have it, 2.5 times as often as by chance
-- **[dry yeast](../ingredients/dry-yeast.md)**: 60 of our 831 recipes with flour have it, 4.0 times as often as by chance
-- **[yeast](../ingredients/yeast.md)**: 37 of our 831 recipes with flour have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 89 of our 831 recipes with flour have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 61 of our 831 recipes with flour have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[margarine](../ingredients/margarine.md)**: 81 of our 831 recipes with flour have it, 2.7 times as often as by chance
-- **[buttermilk](../ingredients/buttermilk.md)**: 33 of our 831 recipes with flour have it, 3.7 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 17 of our own recipes
-- **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 10 of our own recipes
+- **[baking powder](../ingredients/baking-powder.md)**: 193 of our 912 recipes with flour have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[egg](../ingredients/egg.md)**: 415 of our 912 recipes with flour have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[baking soda](../ingredients/baking-soda.md)**: 116 of our 912 recipes with flour have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 142 of our 912 recipes with flour have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[milk](../ingredients/milk.md)**: 257 of our 912 recipes with flour have it, 2.4 times as often as by chance
+- **[shortening](../ingredients/shortening.md)**: 51 of our 912 recipes with flour have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[dry yeast](../ingredients/dry-yeast.md)**: 71 of our 912 recipes with flour have it, 4.0 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 38 of our 912 recipes with flour have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[brown sugar](../ingredients/brown-sugar.md)**: 93 of our 912 recipes with flour have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 65 of our 912 recipes with flour have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[margarine](../ingredients/margarine.md)**: 82 of our 912 recipes with flour have it, 2.7 times as often as by chance
+- **[buttermilk](../ingredients/buttermilk.md)**: 34 of our 912 recipes with flour have it, 3.6 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 18 of our own recipes
+- **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 11 of our own recipes
 - **[chile powder](../ingredients/chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[ghee](../ingredients/ghee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 12 of our own recipes
-- **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[seasoned salt](../ingredients/seasoned-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 4 of our own recipes
+- **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
+- **[seasoned salt](../ingredients/seasoned-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 6 of our own recipes
 - **[milk powder](../ingredients/milk-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
-- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 32 of our own recipes
-- **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 23 of our own recipes
+- **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 35 of our own recipes
+- **[cornstarch](../ingredients/cornstarch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 26 of our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 7 of our own recipes
 - **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 6 of our own recipes
 
@@ -55,9 +55,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Flour), CC 
 
 ## Cuisines that use it most
 
-- [austrian](../cuisines/austrian.md): in 24 of 35 recipes
-- [german](../cuisines/german.md): in 14 of 26 recipes
-- [french](../cuisines/french.md): in 31 of 94 recipes
+- [austrian](../cuisines/austrian.md): in 26 of 39 recipes
+- [german](../cuisines/german.md): in 17 of 31 recipes
+- [french](../cuisines/french.md): in 37 of 108 recipes
 
 ## Nutrition per 100 g
 
@@ -106,8 +106,9 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/all-purpose-flour](https://www.britannica.com/topic/all-purpose-flour)
 
-## Recipes (831)
+## Recipes (912)
 
+- [Simple Creamy Pasta Sauce](../../catalogue/public-domain/simple-pasta-cream-sauce.md)
 - [Beurre Manié](../../catalogue/recipes/b/beurre-manie.md)
 - [Cake Pan Goop](../../catalogue/recipes/c/cake-pan-goop.md)
 - [Communion Wafers](../../catalogue/recipes/c/communion-wafers.md)
@@ -115,7 +116,6 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Nigerian Wheat Swallow](../../catalogue/recipes/n/nigerian-wheat-swallow.md)
 - [Noodles for Soup](../../catalogue/recipes/n/noodles-for-soup.md)
 - [Roux](../../catalogue/recipes/nl/roux.md)
-- [Sourdough Starter (recipe)](../../catalogue/recipes/s/sourdough-starter-recipe.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

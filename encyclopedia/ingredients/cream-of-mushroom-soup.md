@@ -19,8 +19,8 @@ Type of soup. [Wikipedia](https://en.wikipedia.org/wiki/Cream_of_mushroom_soup) 
 
 ## Goes with
 
-- **[egg noodle](../ingredients/egg-noodle.md)**: 3 of our 10 recipes with cream of mushroom soup have it, 212.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 10 recipes with cream of mushroom soup have it, 15.2 times as often as by chance
+- **[egg noodle](../ingredients/egg-noodle.md)**: 3 of our 10 recipes with cream of mushroom soup have it, 198.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 10 recipes with cream of mushroom soup have it, 15.1 times as often as by chance
 - **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.69); in 1 of our own recipes
 - **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[cream of celery soup](../ingredients/cream-of-celery-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
@@ -36,7 +36,7 @@ Type of soup. [Wikipedia](https://en.wikipedia.org/wiki/Cream_of_mushroom_soup) 
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 473 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 

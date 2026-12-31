@@ -47,8 +47,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 That table has no number for these, so they come from another one: Iron: Nonpareil ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Calcium: Nonpareil ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Magnesium: Nonpareil ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Zinc: Nonpareil ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)); Potassium: Nonpareil ([Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml)).
 
-## Recipes (2)
+## Recipes (3)
 
+- [Brigadeiro](../../catalogue/public-domain/brigadeiro.md)
 - [Rainbow Cake](../../catalogue/recipes/r/rainbow-cake.md)
 - [Sugar cookies](../../catalogue/recipes/s/sugar-cookies.md)
 

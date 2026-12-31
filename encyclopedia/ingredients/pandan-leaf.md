@@ -8,9 +8,13 @@ Latin: *Pandanus amaryllifolius*. [Wikipedia](https://en.wikipedia.org/wiki/Pand
 
 ## Goes with
 
-- **[coconut milk](../ingredients/coconut-milk.md)**: 7 of our 10 recipes with pandan leaf have it, 49.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[coconut milk](../ingredients/coconut-milk.md)**: 7 of our 11 recipes with pandan leaf have it, 43.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
 - **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+
+## Cuisines that use it most
+
+- [indonesian](../cuisines/indonesian.md): in 3 of 37 recipes
 
 ## Nutrition per 100 g
 
@@ -20,7 +24,7 @@ Not known: no clear match in our nutrition tables.
 
 [GBIF 5327986](https://www.gbif.org/species/5327986) · [NCBI taxonomy 260201](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=260201) · [World Flora Online wfo-0000726629](https://www.worldfloraonline.org/taxon/wfo-0000726629)
 
-## Recipes (10)
+## Recipes (11)
 
 - [Coconut Rice (Indonesian)](../../catalogue/recipes/c/coconut-rice-indonesian.md)
 - [Palm Fruit with Syrup](../../catalogue/recipes/p/palm-fruit-with-syrup.md)

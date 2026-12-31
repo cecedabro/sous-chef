@@ -25,10 +25,10 @@ piece: about 150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[strawberry](../ingredients/strawberry.md)**: 3 of our 21 recipes with peach have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[orange](../ingredients/orange.md)**: 3 of our 21 recipes with peach have it, 14.1 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 21 recipes with peach have it, 3.5 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 3 of our 21 recipes with peach have it, 7.7 times as often as by chance
+- **[strawberry](../ingredients/strawberry.md)**: 3 of our 21 recipes with peach have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[orange](../ingredients/orange.md)**: 3 of our 21 recipes with peach have it, 13.8 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 3 of our 21 recipes with peach have it, 8.2 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 21 recipes with peach have it, 3.6 times as often as by chance
 - **[dried pear](../ingredients/dried-pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.64); not in our own recipes
 - **[dried apple](../ingredients/dried-apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[dried apricot](../ingredients/dried-apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -44,7 +44,7 @@ piece: about 150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 5 of 473 recipes
+- [american](../cuisines/american.md): in 5 of 492 recipes
 
 ## Nutrition per 100 g
 

@@ -29,18 +29,18 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 81 of our 151 recipes with margarine have it, 2.7 times as often as by chance
-- **[rolled oats](../ingredients/rolled-oats.md)**: 11 of our 151 recipes with margarine have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[brown sugar](../ingredients/brown-sugar.md)**: 30 of our 151 recipes with margarine have it, 3.9 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 59 of our 151 recipes with margarine have it, 2.0 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 33 of our 151 recipes with margarine have it, 1.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[baking powder](../ingredients/baking-powder.md)**: 25 of our 151 recipes with margarine have it, 3.1 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 27 of our 151 recipes with margarine have it, 2.8 times as often as by chance
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 11 of our 151 recipes with margarine have it, 4.9 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 10 of our 151 recipes with margarine have it, 5.0 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 8 of our 151 recipes with margarine have it, 5.5 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 27 of our 151 recipes with margarine have it, 2.2 times as often as by chance
-- **[cocoa mass](../ingredients/cocoa-mass.md)**: 4 of our 151 recipes with margarine have it, 12.5 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 82 of our 154 recipes with margarine have it, 2.7 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 30 of our 154 recipes with margarine have it, 4.0 times as often as by chance
+- **[rolled oats](../ingredients/rolled-oats.md)**: 11 of our 154 recipes with margarine have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[egg](../ingredients/egg.md)**: 61 of our 154 recipes with margarine have it, 2.0 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 25 of our 154 recipes with margarine have it, 3.1 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 27 of our 154 recipes with margarine have it, 2.9 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 33 of our 154 recipes with margarine have it, 1.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 11 of our 154 recipes with margarine have it, 5.1 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 10 of our 154 recipes with margarine have it, 5.2 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 8 of our 154 recipes with margarine have it, 5.9 times as often as by chance
+- **[cocoa mass](../ingredients/cocoa-mass.md)**: 4 of our 154 recipes with margarine have it, 13.4 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 27 of our 154 recipes with margarine have it, 2.2 times as often as by chance
 - **[waffle](../ingredients/waffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
@@ -66,8 +66,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Margarine),
 
 ## Cuisines that use it most
 
-- [british](../cuisines/british.md): in 7 of 82 recipes
-- [dutch](../cuisines/dutch.md): in 3 of 50 recipes
+- [british](../cuisines/british.md): in 7 of 87 recipes
+- [dutch](../cuisines/dutch.md): in 3 of 53 recipes
 
 ## Nutrition per 100 g
 
@@ -107,7 +107,7 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/margarine](https://www.britannica.com/topic/margarine) · [FoodOn 03301672](http://purl.obolibrary.org/obo/FOODON_03301672)
 
-## Recipes (151)
+## Recipes (154)
 
 - [Browned Rice](../../catalogue/recipes/b/browned-rice.md)
 - [Flapjacks](../../catalogue/recipes/f/flapjacks.md)

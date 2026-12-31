@@ -27,7 +27,6 @@ Alcoholic beverage obtained by fermenting starchy materials and not distilled. [
 
 ## Goes with
 
-- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 18 recipes with beer have it, 6.9 times as often as by chance
 - **[bratwurst](../ingredients/bratwurst.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[beef brisket](../ingredients/beef-brisket.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
@@ -39,7 +38,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Beer), CC B
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 5 of 473 recipes
+- [american](../cuisines/american.md): in 5 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -86,7 +85,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/beer](https://www.britannica.com/topic/beer)
 
-## Recipes (18)
+## Recipes (21)
 
 - [Øllebrød](../../catalogue/recipes/nl/llebrd.md)
 - [Beer-can Chicken](../../catalogue/recipes/b/beer-can-chicken.md)
@@ -94,8 +93,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Drunken Shrimp](../../catalogue/recipes/d/drunken-shrimp.md)
 - [Plank-Grilled Salmon](../../catalogue/recipes/p/plank-grilled-salmon.md)
 - [Beer Bread](../../catalogue/recipes/b/beer-bread.md)
-- [Beer Batter](../../catalogue/recipes/b/beer-batter.md)
-- [Beer Cheese Risotto](../../catalogue/recipes/b/beer-cheese-risotto.md)
+- [French Crêpes](../../catalogue/public-domain/french-crepes.md)
+- [Hangover Eggs](../../catalogue/public-domain/hangover-eggs.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

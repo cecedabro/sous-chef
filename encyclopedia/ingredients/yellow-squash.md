@@ -6,6 +6,12 @@
 
 decilitre sliced: about 47.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Squash, summer, all varieties, raw"); piece large: about 323 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Squash, summer, all varieties, raw"); piece medium: about 196 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Squash, summer, all varieties, raw"); slice: about 9.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Squash, summer, all varieties, raw"); piece small: about 118 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), "Squash, summer, all varieties, raw").
 
+## Goes with
+
+- **[zucchini](../ingredients/zucchini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
+- **[eggplant](../ingredients/eggplant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
+
 ## Nutrition per 100 g
 
 Squash, summer, all varieties, raw (raw; same food).
@@ -39,6 +45,10 @@ Squash, summer, all varieties, raw (raw; same food).
 | Vitamin K1 | 3 µg |
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170487. A nutrient that is not listed is not known.
+
+## Recipes (1)
+
+- [Grilled Mackerel with Miso Soup and Squash](../../catalogue/public-domain/grilled-mackerel-with-miso-soup-and-squash.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

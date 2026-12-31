@@ -19,9 +19,13 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 - allergen: contains milk
 
+## Goes with
+
+- **[turmeric](../ingredients/turmeric.md)**: 3 of our 4 recipes with paneer have it, 22.2 times as often as by chance
+
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 3 of 186 recipes
+- [indian](../cuisines/indian.md): in 4 of 198 recipes
 
 ## Nutrition per 100 g
 
@@ -59,9 +63,10 @@ That table has no number for these, so they come from another one: Selenium: Pan
 
 [FoodOn 03601045](http://purl.obolibrary.org/obo/FOODON_03601045)
 
-## Recipes (3)
+## Recipes (4)
 
 - [Baingan Bartha (South Indian Eggplant with Coconut and Chili) I](../../catalogue/recipes/b/baingan-bartha-south-indian-eggplant-with-coconut-and-chili-i.md)
+- [Potato and Eggplant (Aubergine) Curry](../../catalogue/public-domain/potato-and-eggplant-curry.md)
 - [Matar Paneer](../../catalogue/recipes/m/matar-paneer.md)
 - [Paneer Butter Masala](../../catalogue/recipes/p/paneer-butter-masala.md)
 

@@ -21,18 +21,18 @@ decilitre: about 60.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[suet](../ingredients/suet.md)**: 4 of our 23 recipes with currant have it, 92.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[brandy](../ingredients/brandy.md)**: 5 of our 23 recipes with currant have it, 40.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[sultana](../ingredients/sultana.md)**: 3 of our 23 recipes with currant have it, 79.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[lemon zest](../ingredients/lemon-zest.md)**: 7 of our 23 recipes with currant have it, 14.4 times as often as by chance
-- **[almond](../ingredients/almond.md)**: 5 of our 23 recipes with currant have it, 16.2 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 14 of our 23 recipes with currant have it, 3.1 times as often as by chance
-- **[sliced almond](../ingredients/sliced-almond.md)**: 3 of our 23 recipes with currant have it, 36.9 times as often as by chance
-- **[apple](../ingredients/apple.md)**: 5 of our 23 recipes with currant have it, 11.7 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 23 recipes with currant have it, 7.8 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 23 recipes with currant have it, 3.7 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 23 recipes with currant have it, 5.3 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 23 recipes with currant have it, 9.9 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 5 of our 24 recipes with currant have it, 107.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[brandy](../ingredients/brandy.md)**: 6 of our 24 recipes with currant have it, 48.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[sultana](../ingredients/sultana.md)**: 3 of our 24 recipes with currant have it, 72.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[lemon zest](../ingredients/lemon-zest.md)**: 7 of our 24 recipes with currant have it, 14.7 times as often as by chance
+- **[almond](../ingredients/almond.md)**: 5 of our 24 recipes with currant have it, 16.1 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 14 of our 24 recipes with currant have it, 2.9 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 5 of our 24 recipes with currant have it, 11.9 times as often as by chance
+- **[sliced almond](../ingredients/sliced-almond.md)**: 3 of our 24 recipes with currant have it, 34.0 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 6 of our 24 recipes with currant have it, 6.0 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 4 of our 24 recipes with currant have it, 7.6 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 7 of our 24 recipes with currant have it, 3.6 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 24 recipes with currant have it, 10.0 times as often as by chance
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 1 of our own recipes
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
@@ -54,7 +54,7 @@ decilitre: about 60.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Cuisines that use it most
 
-- [british](../cuisines/british.md): in 3 of 82 recipes
+- [british](../cuisines/british.md): in 3 of 87 recipes
 
 ## Nutrition per 100 g
 
@@ -90,16 +90,16 @@ Currant (grape dried) (as-sold; same food).
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food F840300. A nutrient that is not listed is not known.
 
-## Recipes (23)
+## Recipes (24)
 
 - [Krentjebrij](../../catalogue/recipes/nl/krentjebrij.md)
 - [Venkel-appelsalade](../../catalogue/recipes/nl/venkel-appelsalade.md)
 - [Persian Rice with Pistachio Sauce](../../catalogue/recipes/p/persian-rice-with-pistachio-sauce.md)
 - [Saffron Sweet Rice](../../catalogue/recipes/s/saffron-sweet-rice.md)
 - [Potato Pudding](../../catalogue/recipes/p/potato-pudding.md)
+- [Plum Pudding](../../catalogue/public-domain/plum-pudding.md)
 - [Windsor Pudding](../../catalogue/recipes/w/windsor-pudding.md)
 - [Eve's Pudding (Hartshorne)](../../catalogue/recipes/e/eve-s-pudding-hartshorne.md)
-- [Poffert](../../catalogue/recipes/nl/poffert.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -17,15 +17,16 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[lettuce](../ingredients/lettuce.md)**: 6 of our 28 recipes with black olive have it, 23.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 8 of our 28 recipes with black olive have it, 27.6 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 16 of our 28 recipes with black olive have it, 3.8 times as often as by chance
-- **[capers](../ingredients/capers.md)**: 3 of our 28 recipes with black olive have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[tomato](../ingredients/tomato.md)**: 12 of our 28 recipes with black olive have it, 4.9 times as often as by chance
-- **[salsa](../ingredients/salsa.md)**: 3 of our 28 recipes with black olive have it, 37.9 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 28 recipes with black olive have it, 7.9 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 5 of our 28 recipes with black olive have it, 4.1 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 7 of our 28 recipes with black olive have it, 3.0 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 7 of our 29 recipes with black olive have it, 27.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 8 of our 29 recipes with black olive have it, 27.2 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 17 of our 29 recipes with black olive have it, 3.8 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 13 of our 29 recipes with black olive have it, 5.1 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 3 of our 29 recipes with black olive have it, 17.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[salsa](../ingredients/salsa.md)**: 3 of our 29 recipes with black olive have it, 36.8 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 6 of our 29 recipes with black olive have it, 8.0 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 8 of our 29 recipes with black olive have it, 3.4 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 5 of our 29 recipes with black olive have it, 4.1 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 3 of our 29 recipes with black olive have it, 6.7 times as often as by chance
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[artichoke heart](../ingredients/artichoke-heart.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[tortilla chips](../ingredients/tortilla-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -35,23 +36,23 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[italian dressing](../ingredients/italian-dressing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[anchovy](../ingredients/anchovy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 - **[guacamole](../ingredients/guacamole.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
-- **[feta](../ingredients/feta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[feta](../ingredients/feta.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[pepperoncini](../ingredients/pepperoncini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
+- [black olive](../ingredients/black-olive.md) + [lemon juice](../ingredients/lemon-juice.md) + [tomato](../ingredients/tomato.md): 5 recipes
+- [black olive](../ingredients/black-olive.md) + [lettuce](../ingredients/lettuce.md) + [tomato](../ingredients/tomato.md): 5 recipes
+- [black olive](../ingredients/black-olive.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 5 recipes
 - [black olive](../ingredients/black-olive.md) + [green bell pepper](../ingredients/green-bell-pepper.md) + [tomato](../ingredients/tomato.md): 4 recipes
-- [black olive](../ingredients/black-olive.md) + [lemon juice](../ingredients/lemon-juice.md) + [tomato](../ingredients/tomato.md): 4 recipes
-- [black olive](../ingredients/black-olive.md) + [lettuce](../ingredients/lettuce.md) + [tomato](../ingredients/tomato.md): 4 recipes
-- [black olive](../ingredients/black-olive.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 4 recipes
 - [basil](../ingredients/basil.md) + [black olive](../ingredients/black-olive.md) + [green bell pepper](../ingredients/green-bell-pepper.md): 3 recipes
 - [black olive](../ingredients/black-olive.md) + [cilantro](../ingredients/cilantro.md) + [lettuce](../ingredients/lettuce.md): 3 recipes
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 4 of 68 recipes
-- [american](../cuisines/american.md): in 5 of 473 recipes
+- [mexican](../cuisines/mexican.md): in 4 of 83 recipes
+- [american](../cuisines/american.md): in 5 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -88,7 +89,7 @@ Olives, black (average food) (as-sold; same food).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 13186. A nutrient that is not listed is not known.
 
-## Recipes (28)
+## Recipes (29)
 
 - [Tapenade](../../catalogue/recipes/t/tapenade.md)
 - [Turkey Wrap](../../catalogue/recipes/t/turkey-wrap.md)

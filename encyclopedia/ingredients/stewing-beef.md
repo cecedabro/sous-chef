@@ -14,18 +14,18 @@
 
 ## Goes with
 
-- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 13 recipes with stewing beef have it, 12.2 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 4 of our 13 recipes with stewing beef have it, 8.3 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 4 of our 13 recipes with stewing beef have it, 7.5 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 3 of our 13 recipes with stewing beef have it, 8.8 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 3 of our 13 recipes with stewing beef have it, 7.5 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 3 of our 13 recipes with stewing beef have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 14 recipes with stewing beef have it, 11.1 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 3 of our 14 recipes with stewing beef have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[tomato paste](../ingredients/tomato-paste.md)**: 5 of our 14 recipes with stewing beef have it, 9.7 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 4 of our 14 recipes with stewing beef have it, 6.8 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 3 of our 14 recipes with stewing beef have it, 8.3 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 14 recipes with stewing beef have it, 7.1 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 3 of our 14 recipes with stewing beef have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[stock cube](../ingredients/stock-cube.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[sirloin](../ingredients/sirloin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[noodle](../ingredients/noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[onion soup mix](../ingredients/onion-soup-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[red wine](../ingredients/red-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[stout](../ingredients/stout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 - **[bouquet garni](../ingredients/bouquet-garni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -69,7 +69,7 @@ That table has no number for these, so they come from another one: Magnesium: Be
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (13)
+## Recipes (14)
 
 - [Cheeseburgers](../../catalogue/recipes/c/cheeseburgers.md)
 - [Maffé (West African Peanut Stew) III](../../catalogue/recipes/m/maffe-west-african-peanut-stew-iii.md)

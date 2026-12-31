@@ -9,8 +9,8 @@
 
 ## Goes with
 
-- **[egg white](../ingredients/egg-white.md)**: 3 of our 5 recipes with mixed berries have it, 33.5 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 5 recipes with mixed berries have it, 17.3 times as often as by chance
+- **[egg white](../ingredients/egg-white.md)**: 3 of our 6 recipes with mixed berries have it, 30.4 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 6 recipes with mixed berries have it, 14.6 times as often as by chance
 
 ## Nutrition per 100 g
 
@@ -46,10 +46,11 @@ Berries, mixed, frozen (raw; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.844. A nutrient that is not listed is not known.
 
-## Recipes (5)
+## Recipes (6)
 
 - [Strawberry Fromage Frais](../../catalogue/recipes/s/strawberry-fromage-frais.md)
 - [Panna Cotta with Red Fruit Sauce](../../catalogue/recipes/p/panna-cotta-with-red-fruit-sauce.md)
+- [Oat porridge with toppings](../../catalogue/public-domain/oats.md)
 - [Honey Mug Cake](../../catalogue/recipes/h/honey-mug-cake.md)
 - [Pavlova](../../catalogue/recipes/p/pavlova.md)
 - [Green Tea and Berry Pavlovas](../../catalogue/recipes/g/green-tea-and-berry-pavlovas.md)

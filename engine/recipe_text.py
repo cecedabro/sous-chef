@@ -12,8 +12,29 @@ ROOT = Path(__file__).resolve().parent.parent
 MEALS = yaml.safe_load((ROOT/'knowledge/meals.yaml').read_text(encoding='utf-8'))
 
 
+# ---- is it a soup? The category and the words of the title, checked by hand against our own recipes
+SOUP_WORDS = frozenset({'soup', 'soups', 'soep', 'soepen'})
+SOUP_NAMES = ('bisque', 'borscht', 'borsjtsj', 'bouillabaisse', 'caldo', 'chorba', 'chowder', 'consomme', 'consommé', 'gazpacho', 'minestrone', 'minestronesoep', 'pho', 'phở', 'pozole', 'ramen', 'shorba', 'stracciatella', 'tom kha', 'tom yum')
+NO_SOUP = ('abula',                      # three soups and stews to eat together with a swallow
+           'chanterelle goulash',        # the recipe calls it a main dish
+           'dibi', 'eru', 'mergballetjes', 'pappa al pomodoro',   # grilled meat, a vegetable dish, dumplings, bread in tomato
+           'broth', 'stock', 'noodles for soup')                  # what a soup is made with, and 'Brodo' by itself
+
+
+def is_soup(category, title):
+    """Also a soup that does not say so: a borscht, a chowder, a tomatensoep. A stock or the noodles for a soup are none."""
+    said, plain = words(title), lambda some: (' '.join(words(x)) for x in some)     # the lists, read as a title is read
+    text, named = f' {" ".join(said)} ', SOUP_WORDS & set(said) or any(w.endswith('soep') for w in said)
+    there = lambda some: any(f' {x} ' in text for x in plain(some))
+    if there(NO_SOUP) or said == ['brodo']:                  # "Cappelletti in Brodo" is a soup
+        return False
+    return bool(named) or there(SOUP_NAMES) or category == 'Soup recipes' and not re.search(r'(?i)\bsauce\b', title)
+
+
 def meal_of(category, title=''):
-    """'Cake recipes' -> sweet. What is in no list is dinner; without a category we do not know."""
+    """'Cake recipes' -> sweet. What is in no list is dinner; without a category we do not know. A soup is always dinner."""
+    if is_soup(category, title):
+        return 'dinner'
     name = words(re.sub(r'\(.*|\b[IVX]+$', '', title).strip())
     if name and len(name) <= 3 and name[-1] in MEALS['not dinner by name']:
         return 'extra'

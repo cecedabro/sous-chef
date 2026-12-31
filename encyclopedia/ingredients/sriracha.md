@@ -52,9 +52,10 @@ Sauce, hot chile, sriracha (as-sold; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171186. A nutrient that is not listed is not known.
 
-## Recipes (2)
+## Recipes (3)
 
 - [Sriracha Oatmeal and Lentils](../../catalogue/recipes/s/sriracha-oatmeal-and-lentils.md)
+- [Sardine Cakes](../../catalogue/public-domain/sardine-cakes.md)
 - [Sweet and Spicy Shrimp](../../catalogue/recipes/s/sweet-and-spicy-shrimp.md)
 
 ---

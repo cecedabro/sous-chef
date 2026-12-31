@@ -29,10 +29,11 @@ Not known: no clear match in our nutrition tables.
 
 [E number E415](https://en.wikipedia.org/wiki/E_number)
 
-## Recipes (4)
+## Recipes (5)
 
 - [Cabbage Fufu](../../catalogue/recipes/c/cabbage-fufu.md)
 - [Carrot Fufu](../../catalogue/recipes/c/carrot-fufu.md)
+- [Keto Coconut Bread](../../catalogue/public-domain/coconut-flour-bread.md)
 - [Chocolate Chip Cookies (Gluten-Free)](../../catalogue/recipes/c/chocolate-chip-cookies-gluten-free.md)
 - [Tahini Goddess Dressing](../../catalogue/recipes/t/tahini-goddess-dressing.md)
 

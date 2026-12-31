@@ -14,8 +14,8 @@
 
 ## Goes with
 
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 5 recipes with venison have it, 13.6 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 5 recipes with venison have it, 9.8 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 6 recipes with venison have it, 11.1 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 6 recipes with venison have it, 7.8 times as often as by chance
 - **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[liquid smoke](../ingredients/liquid-smoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -57,8 +57,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 That table has no number for these, so they come from another one: Selenium: Venison, meat only, raw ([McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml)).
 
-## Recipes (5)
+## Recipes (6)
 
+- [Broiled Venison Steaks](../../catalogue/public-domain/broiled-venison-steaks.md)
 - [Bigos (Polish Cabbage Meat Stew)](../../catalogue/recipes/b/bigos-polish-cabbage-meat-stew.md)
 - [Hartshorne Cream Sauce for a Hare](../../catalogue/recipes/h/hartshorne-cream-sauce-for-a-hare.md)
 - [Chili con Bambi](../../catalogue/recipes/c/chili-con-bambi.md)

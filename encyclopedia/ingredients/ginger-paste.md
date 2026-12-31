@@ -9,18 +9,18 @@
 
 ## Goes with
 
-- **[garlic paste](../ingredients/garlic-paste.md)**: 11 of our 16 recipes with ginger paste have it, 194.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.85)
-- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 16 recipes with ginger paste have it, 54.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[turmeric](../ingredients/turmeric.md)**: 9 of our 16 recipes with ginger paste have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[chile powder](../ingredients/chile-powder.md)**: 7 of our 16 recipes with ginger paste have it, 22.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[cumin](../ingredients/cumin.md)**: 9 of our 16 recipes with ginger paste have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[cilantro](../ingredients/cilantro.md)**: 7 of our 16 recipes with ginger paste have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 16 recipes with ginger paste have it, 23.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 16 recipes with ginger paste have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[ghee](../ingredients/ghee.md)**: 4 of our 16 recipes with ginger paste have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[chicken](../ingredients/chicken.md)**: 4 of our 16 recipes with ginger paste have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 16 recipes with ginger paste have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 16 recipes with ginger paste have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[garlic paste](../ingredients/garlic-paste.md)**: 11 of our 16 recipes with ginger paste have it, 198.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.85)
+- **[garam masala](../ingredients/garam-masala.md)**: 7 of our 16 recipes with ginger paste have it, 57.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[turmeric](../ingredients/turmeric.md)**: 9 of our 16 recipes with ginger paste have it, 16.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[chile powder](../ingredients/chile-powder.md)**: 7 of our 16 recipes with ginger paste have it, 23.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[cumin](../ingredients/cumin.md)**: 9 of our 16 recipes with ginger paste have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[cilantro](../ingredients/cilantro.md)**: 7 of our 16 recipes with ginger paste have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 16 recipes with ginger paste have it, 25.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 6 of our 16 recipes with ginger paste have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[ghee](../ingredients/ghee.md)**: 4 of our 16 recipes with ginger paste have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[chicken](../ingredients/chicken.md)**: 4 of our 16 recipes with ginger paste have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[cardamom](../ingredients/cardamom.md)**: 3 of our 16 recipes with ginger paste have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 16 recipes with ginger paste have it, 10.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[mustard oil](../ingredients/mustard-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
@@ -45,7 +45,7 @@
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 10 of 186 recipes
+- [indian](../cuisines/indian.md): in 10 of 198 recipes
 
 ## Nutrition per 100 g
 

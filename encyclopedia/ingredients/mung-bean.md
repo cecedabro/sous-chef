@@ -17,9 +17,9 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 5 recipes with mung bean have it, 56.6 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 3 of our 5 recipes with mung bean have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 5 recipes with mung bean have it, 4.4 times as often as by chance
+- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 5 recipes with mung bean have it, 61.7 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 3 of our 5 recipes with mung bean have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 5 recipes with mung bean have it, 4.7 times as often as by chance
 - **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[ghee](../ingredients/ghee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[turmeric](../ingredients/turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
@@ -32,7 +32,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mung_Bean),
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 3 of 186 recipes
+- [indian](../cuisines/indian.md): in 3 of 198 recipes
 
 ## Nutrition per 100 g
 

@@ -17,8 +17,9 @@ decilitre ground: about 32.5 g ([USDA FoodData Central, SR Legacy 2018](../../da
 
 ## Goes with
 
-- **[shallot](../ingredients/shallot.md)**: 6 of our 18 recipes with tarragon have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[parsley](../ingredients/parsley.md)**: 4 of our 18 recipes with tarragon have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[shallot](../ingredients/shallot.md)**: 6 of our 19 recipes with tarragon have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[olive oil](../ingredients/olive-oil.md)**: 8 of our 19 recipes with tarragon have it, 2.7 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 4 of our 19 recipes with tarragon have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[basil](../ingredients/basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
 - **[tarragon vinegar](../ingredients/tarragon-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
@@ -74,16 +75,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/tarragon](https://www.britannica.com/plant/tarragon) · [GBIF 3121581](https://www.gbif.org/species/3121581) · [NCBI taxonomy 72341](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=72341) · [Plants For A Future Artemisia dracunculus](https://pfaf.org/user/Plant.aspx?LatinName=Artemisia%20dracunculus) · [World Flora Online wfo-0000078900](https://www.worldfloraonline.org/taxon/wfo-0000078900)
 
-## Recipes (18)
+## Recipes (19)
 
 - [Homemade Fines Herbes](../../catalogue/recipes/h/homemade-fines-herbes.md)
 - [Garlic and Tarragon Dressing](../../catalogue/recipes/g/garlic-and-tarragon-dressing.md)
 - [Mock Béarnaise Sauce](../../catalogue/recipes/m/mock-bearnaise-sauce.md)
 - [Mediterranean Grilled Tuna](../../catalogue/recipes/m/mediterranean-grilled-tuna.md)
 - [Kanachi (Armenian Herb Salad)](../../catalogue/recipes/k/kanachi-armenian-herb-salad.md)
+- [Spatchcock Chicken](../../catalogue/public-domain/spatchcock-chicken.md)
 - [Cucumber and Buttermilk Soup](../../catalogue/recipes/c/cucumber-and-buttermilk-soup.md)
 - [Duxelles (Minced Mushrooms with Herbs)](../../catalogue/recipes/d/duxelles-minced-mushrooms-with-herbs.md)
-- [Simple Tarragon Quiche](../../catalogue/recipes/s/simple-tarragon-quiche.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

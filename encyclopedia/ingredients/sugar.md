@@ -17,24 +17,24 @@ decilitre: about 85.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 189 of our 989 recipes with sugar have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[flour](../ingredients/flour.md)**: 364 of our 989 recipes with sugar have it, 1.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[baking soda](../ingredients/baking-soda.md)**: 84 of our 989 recipes with sugar have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[baking powder](../ingredients/baking-powder.md)**: 150 of our 989 recipes with sugar have it, 2.8 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 343 of our 989 recipes with sugar have it, 1.8 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 235 of our 989 recipes with sugar have it, 2.1 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 180 of our 989 recipes with sugar have it, 2.2 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 68 of our 989 recipes with sugar have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[dry yeast](../ingredients/dry-yeast.md)**: 54 of our 989 recipes with sugar have it, 3.1 times as often as by chance
-- **[yeast](../ingredients/yeast.md)**: 40 of our 989 recipes with sugar have it, 3.1 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 60 of our 989 recipes with sugar have it, 2.5 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 62 of our 989 recipes with sugar have it, 2.4 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 197 of our 1058 recipes with sugar have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[flour](../ingredients/flour.md)**: 389 of our 1058 recipes with sugar have it, 1.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[baking soda](../ingredients/baking-soda.md)**: 90 of our 1058 recipes with sugar have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[baking powder](../ingredients/baking-powder.md)**: 162 of our 1058 recipes with sugar have it, 2.9 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 375 of our 1058 recipes with sugar have it, 1.8 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 257 of our 1058 recipes with sugar have it, 2.1 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 190 of our 1058 recipes with sugar have it, 2.2 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 70 of our 1058 recipes with sugar have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[dry yeast](../ingredients/dry-yeast.md)**: 62 of our 1058 recipes with sugar have it, 3.0 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 67 of our 1058 recipes with sugar have it, 2.5 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 63 of our 1058 recipes with sugar have it, 2.5 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 40 of our 1058 recipes with sugar have it, 3.1 times as often as by chance
 - **[absinthe](../ingredients/absinthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[bitters](../ingredients/bitters.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[champagne](../ingredients/champagne.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[sparkling wine](../ingredients/sparkling-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[cognac](../ingredients/cognac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[brown sugar](../ingredients/brown-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 54 of our own recipes
+- **[brown sugar](../ingredients/brown-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 56 of our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -54,9 +54,11 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Sugar), CC 
 
 ## Cuisines that use it most
 
-- [thai](../cuisines/thai.md): in 22 of 40 recipes
-- [german](../cuisines/german.md): in 14 of 26 recipes
-- [austrian](../cuisines/austrian.md): in 15 of 35 recipes
+- [german](../cuisines/german.md): in 17 of 31 recipes
+- [thai](../cuisines/thai.md): in 23 of 44 recipes
+- [austrian](../cuisines/austrian.md): in 16 of 39 recipes
+- [turkish](../cuisines/turkish.md): in 10 of 25 recipes
+- [chinese](../cuisines/chinese.md): in 15 of 41 recipes
 
 ## Nutrition per 100 g
 
@@ -106,7 +108,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/sugar-chemical-compound](https://www.britannica.com/topic/sugar-chemical-compound)
 
-## Recipes (989)
+## Recipes (1058)
 
 - [Nigerian Pito](../../catalogue/recipes/n/nigerian-pito.md)
 - [Appelstroop](../../catalogue/recipes/nl/appelstroop.md)

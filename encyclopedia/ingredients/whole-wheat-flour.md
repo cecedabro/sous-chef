@@ -21,14 +21,14 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[baking powder](../ingredients/baking-powder.md)**: 9 of our 26 recipes with whole wheat flour have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[rolled oats](../ingredients/rolled-oats.md)**: 4 of our 26 recipes with whole wheat flour have it, 11.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[baking soda](../ingredients/baking-soda.md)**: 5 of our 26 recipes with whole wheat flour have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[buttermilk](../ingredients/buttermilk.md)**: 3 of our 26 recipes with whole wheat flour have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[yeast](../ingredients/yeast.md)**: 3 of our 26 recipes with whole wheat flour have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[milk](../ingredients/milk.md)**: 10 of our 26 recipes with whole wheat flour have it, 3.4 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 26 recipes with whole wheat flour have it, 2.3 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 7 of our 26 recipes with whole wheat flour have it, 1.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[baking powder](../ingredients/baking-powder.md)**: 9 of our 27 recipes with whole wheat flour have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[rolled oats](../ingredients/rolled-oats.md)**: 4 of our 27 recipes with whole wheat flour have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[baking soda](../ingredients/baking-soda.md)**: 5 of our 27 recipes with whole wheat flour have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[buttermilk](../ingredients/buttermilk.md)**: 3 of our 27 recipes with whole wheat flour have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[yeast](../ingredients/yeast.md)**: 3 of our 27 recipes with whole wheat flour have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[milk](../ingredients/milk.md)**: 10 of our 27 recipes with whole wheat flour have it, 3.2 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 27 recipes with whole wheat flour have it, 2.4 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 8 of our 27 recipes with whole wheat flour have it, 1.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[wheat bran](../ingredients/wheat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[wheat germ](../ingredients/wheat-germ.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -36,7 +36,7 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 - **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[oat bran](../ingredients/oat-bran.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[dry yeast](../ingredients/dry-yeast.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[whey powder](../ingredients/whey-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[soy flour](../ingredients/soy-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -80,7 +80,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/whole-wheat-flour](https://www.britannica.com/topic/whole-wheat-flour)
 
-## Recipes (26)
+## Recipes (27)
 
 - [Tuwo Alkama (Wheat Swallow)](../../catalogue/recipes/t/tuwo-alkama-wheat-swallow.md)
 - [Chapati](../../catalogue/recipes/c/chapati.md)

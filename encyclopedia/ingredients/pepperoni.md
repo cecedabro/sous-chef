@@ -22,8 +22,8 @@ slice: about 2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usd
 
 ## Goes with
 
-- **[pizza sauce](../ingredients/pizza-sauce.md)**: 3 of our 7 recipes with pepperoni have it, 364.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
-- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 7 recipes with pepperoni have it, 42.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[pizza sauce](../ingredients/pizza-sauce.md)**: 3 of our 8 recipes with pepperoni have it, 347.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.65)
+- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 8 recipes with pepperoni have it, 37.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[provolone](../ingredients/provolone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[coppa](../ingredients/coppa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
@@ -39,7 +39,7 @@ slice: about 2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usd
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 5 of 473 recipes
+- [american](../cuisines/american.md): in 5 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -74,12 +74,13 @@ Pepperoni (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.475. A nutrient that is not listed is not known.
 
-## Recipes (7)
+## Recipes (8)
 
 - [Pizza Rollups](../../catalogue/recipes/p/pizza-rollups.md)
 - [Mini English Muffin Pizzas](../../catalogue/recipes/m/mini-english-muffin-pizzas.md)
 - [Chicken Alfredo Pizza](../../catalogue/recipes/c/chicken-alfredo-pizza.md)
 - [Pepperoni Pasta Salad](../../catalogue/recipes/p/pepperoni-pasta-salad.md)
+- [Pan pizza](../../catalogue/public-domain/pan-pizza.md)
 - [Cheese-Stuffed Crust Pizza](../../catalogue/recipes/c/cheese-stuffed-crust-pizza.md)
 - [Pizza Vanegas](../../catalogue/recipes/p/pizza-vanegas.md)
 - [Four in One Pizza](../../catalogue/recipes/f/four-in-one-pizza.md)

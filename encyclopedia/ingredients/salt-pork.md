@@ -18,9 +18,11 @@ Salt-cured pork, usually prepared from pork belly, or, more rarely, fatback.. [W
 
 ## Goes with
 
-- **[clam](../ingredients/clam.md)**: 3 of our 6 recipes with salt pork have it, 265.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 6 recipes with salt pork have it, 11.4 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 3 of our 6 recipes with salt pork have it, 7.2 times as often as by chance
+- **[clam](../ingredients/clam.md)**: 3 of our 7 recipes with salt pork have it, 198.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 7 recipes with salt pork have it, 12.7 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 7 recipes with salt pork have it, 11.6 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 7 recipes with salt pork have it, 6.7 times as often as by chance
+- **[potato](../ingredients/potato.md)**: 3 of our 7 recipes with salt pork have it, 6.0 times as often as by chance
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[turnip greens](../ingredients/turnip-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[white bean](../ingredients/white-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -30,13 +32,13 @@ Salt-cured pork, usually prepared from pork belly, or, more rarely, fatback.. [W
 - **[great northern bean](../ingredients/great-northern-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[bean](../ingredients/bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[collard greens](../ingredients/collard-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
-- **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[savory](../ingredients/savory.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 473 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -72,11 +74,12 @@ Pork, cured, salt pork, raw (raw; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 168287. A nutrient that is not listed is not known.
 
-## Recipes (6)
+## Recipes (7)
 
 - [Hopping John with Pinto or Great Northern Beans](../../catalogue/recipes/h/hopping-john-with-pinto-or-great-northern-beans.md)
 - [Southern Clam Chowder](../../catalogue/recipes/s/southern-clam-chowder.md)
 - [New England Clam Chowder](../../catalogue/recipes/n/new-england-clam-chowder.md)
+- [Red Sauce (Ragu all'Italiana)](../../catalogue/public-domain/red-sauce.md)
 - [Manhattan Clam Chowder II](../../catalogue/recipes/m/manhattan-clam-chowder-ii.md)
 - [Cachupa (Cape Verdean Corn Stew)](../../catalogue/recipes/c/cachupa-cape-verdean-corn-stew.md)
 - [Coq au Vin II](../../catalogue/recipes/c/coq-au-vin-ii.md)

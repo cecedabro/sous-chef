@@ -12,7 +12,7 @@ from engine import cuisines
 from engine.effort import LEVELS
 from engine.tools import NEEDED, ONE_OF, TOOLS
 from ..logic import goals
-from ..logic.filters import ALL, Wish
+from ..logic.filters import ALL, DISHES, Wish
 from ..logic.kitchen import PER_100, PER_SERVING
 
 KINDS = {'dinner': 'Dinner', 'breakfast': 'Breakfast', 'small': 'Small dishes', 'bread': 'Bread', 'sweet': 'Sweet', 'drink': 'Drinks', 'extra': 'Sauces and extras', '': 'Every kind'}
@@ -20,13 +20,13 @@ HOMES = {'': 'Any', 'all': 'All in stock', 'few': 'Buy up to 3'}
 DIETS = {'': 'Everything', 'no meat': 'No meat', 'vegetarian': 'Vegetarian', 'vegan': 'Vegan'}
 EFFORT = {'easy': 'Easy', 'some work': 'Some work', 'project': 'A project'}
 SECTIONS = {'basics': 'Basics', 'nutrition': 'Nutrition', 'cuisine': 'Cuisine', 'allergies': 'Leave out'}
-IN = {'minutes': 'basics', 'diet': 'basics', 'effort': 'basics', 'meal': 'basics', 'cuisine': 'cuisine', 'nutrition': 'nutrition', 'allergies': 'allergies'}      # what can be chosen -> its section
+IN = {'minutes': 'basics', 'diet': 'basics', 'effort': 'basics', 'meal': 'basics', 'dish': 'basics', 'cuisine': 'cuisine', 'nutrition': 'nutrition', 'allergies': 'allergies'}      # what can be chosen -> its section
 ALSO = {'new': 'basics', 'map': 'cuisine'}                                  # a page inside a section
 MINUTES = (5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 75, 90, 120, 180)   # small steps where most dishes are. All the way to the left is "any", as with every slider
 MARKS = (15, 30, 45, 60)
 LONGEST = 1440
 ALLERGENS = {'crustacean': ('Crustaceans', 'shrimp, crab'), 'mollusc': ('Molluscs', 'mussel, squid'), 'nut': ('Nuts', ''), 'sulphite': ('Sulphites', '')}
-READY = {'Ready in 30 min': ({'minutes': 30}, 'spaghetti'), 'All in stock': ({'home': 'all'}, 'egg'), 'No meat': ({'diet': 'no meat'}, 'eggplant'), 'Easy to make': ({'effort': ['easy']}, 'potato')}
+READY = {'Ready in 30 min': ({'minutes': 30}, 'spaghetti'), 'All in stock': ({'home': 'all'}, 'egg'), 'No meat': ({'diet': 'no meat'}, 'eggplant'), 'Easy to make': ({'effort': ['easy']}, 'potato'), 'Soup': ({'dish': 'soup'}, 'cream-of-mushroom-soup')}
 ART = ('salmon', 'spinach', 'lemon', 'chicken', 'rice', 'chickpea', 'tomato', 'cheddar')
 MACROS = {                                                                  # name, unit, what a limit usually is, the steps of the slider. Most dishes with numbers are inside them
     'energy-kcal': ('Calories', 'kcal', 'most', tuple(range(100, 1000, 50)) + tuple(range(1000, 1501, 100))),
@@ -101,7 +101,7 @@ class Chooser:
                 i = self.c.by_name(word.strip())
                 without, unknown = ((*without, i), unknown) if i else (without, [*unknown, word.strip()])
         wish = Wish(per_serving=self.read_macros(query, {} if full else me.per_serving), per_100=self.read_100(query, {} if full else me.per_100), of_day=self.read_micros(query), you=me.you,
-                    maybe=[n for n in ALL if n != 'allergies' and (n in query.getlist('maybe') or not full and n in me.maybe and n not in query.getlist('sure'))], cuisine=self.widest(x for x in query.getlist('cuisine') if not self.filters.strange(Wish(cuisine=(x,)))), home=one('home', HOMES, ''),
+                    maybe=[n for n in ALL if n != 'allergies' and (n in query.getlist('maybe') or not full and n in me.maybe and n not in query.getlist('sure'))], cuisine=self.widest(x for x in query.getlist('cuisine') if not self.filters.strange(Wish(cuisine=(x,)))), home=one('home', HOMES, ''), dish=one('dish', DISHES, ''),
                     minutes=min(int(minutes[:6]), LONGEST) if minutes.isascii() and minutes.isdecimal() else 0, effort=some('effort', LEVELS),
                     diet='' if diet == 'any' else diet if diet in DIETS and diet else '' if full else me.diet,
                     tools=self.read_tools(query, me.tools), allergies=allergies, without=without)
@@ -169,7 +169,7 @@ class Chooser:
         me = self.filters.standard(kitchen)
         w = self.tidy(choice.wish, me)
         lack, mine = ({t for t, yes in x.items() if not yes} for x in (w.tools, me.tools))
-        return [*([('q', choice.q)] if choice.q else []), *([('meal', choice.meal)] if choice.meal != 'dinner' else []), *([('home', w.home)] if w.home else []),
+        return [*([('q', choice.q)] if choice.q else []), *([('meal', choice.meal)] if choice.meal != 'dinner' else []), *([('home', w.home)] if w.home else []), *([('dish', w.dish)] if w.dish else []),
                 *([('minutes', w.minutes)] if w.minutes else []), *([('diet', w.diet or 'any')] if w.diet != me.diet else []),
                 *(('cuisine', x) for x in w.cuisine), *(('effort', x) for x in w.effort),
                 *((n, f'least-{lo}' if lo is not None else f'most-{hi}') for n, (lo, hi) in w.per_serving.items() if me.per_serving.get(n) != (lo, hi)), *((n, 'any') for n in me.per_serving if n not in w.per_serving),
@@ -188,6 +188,8 @@ class Chooser:
         """One filter in a few words. '' = it is off"""
         if name == 'home':
             return HOMES.get(value, '') if value else ''
+        if name == 'dish':
+            return value.capitalize()
         if name == 'minutes':
             return f'Up to {value} min' if value else ''
         if name == 'diet':
@@ -257,10 +259,10 @@ class Chooser:
         to = lambda **new: self.url(dataclasses.replace(choice, wish=dataclasses.replace(w, **new)), kitchen)
         lack = [t for t, yes in w.tools.items() if not yes]
         tool = lambda t: TOOLS[t]['en'].split(' (')[0].split(', ')[0]
-        says = {'meal': KINDS[choice.meal], 'minutes': self.words('minutes', w.minutes), 'diet': self.words('diet', w.diet), 'cuisine': self.words('cuisine', w.cuisine), 'allergies': self.leaves_out(w),
+        says = {'meal': KINDS[choice.meal], 'dish': self.words('dish', w.dish), 'minutes': self.words('minutes', w.minutes), 'diet': self.words('diet', w.diet), 'cuisine': self.words('cuisine', w.cuisine), 'allergies': self.leaves_out(w),
                 'nutrition': (self.words('per_100', w.per_100) or self.words('per_serving', w.per_serving) or self.words('of_day', w.of_day)).split(' +')[0] + (f' +{n - 1}' if (n := len(w.per_100) + len(w.per_serving) + len(w.of_day)) > 1 else ''),
                 'effort': ', '.join(x for x in (self.words('effort', w.effort), self.first('no', [tool(t) for t in lack])) if x)}
-        off = {'meal': self.url(dataclasses.replace(choice, meal='dinner'), kitchen), 'minutes': to(minutes=0), 'diet': to(diet=''), 'cuisine': to(cuisine=()), 'nutrition': to(per_serving={}, per_100={}, of_day={}), 'effort': to(effort=(), tools=me.tools)}
+        off = {'meal': self.url(dataclasses.replace(choice, meal='dinner'), kitchen), 'dish': to(dish=''), 'minutes': to(minutes=0), 'diet': to(diet=''), 'cuisine': to(cuisine=()), 'nutrition': to(per_serving={}, per_100={}, of_day={}), 'effort': to(effort=(), tools=me.tools)}
         labels = [(name, says[name], off.get(name)) for name in IN if says.get(name) and not (name == 'meal' and choice.meal == 'dinner')]
         if asleep := [a for a in me.allergies if a not in w.allergies]:            # never in silence
             labels.append(('allergies', f'{self.allergen(asleep[0])[0]}{" +" + str(len(asleep) - 1) if len(asleep) > 1 else ""} not left out now', to(allergies=tuple(dict.fromkeys((*me.allergies, *w.allergies))))))
@@ -299,7 +301,7 @@ class Chooser:
         return dict(
             choice=choice, wish=w, me=me, open=(at := IN.get(open, open if open in SECTIONS or open in ALSO else '')), at=ALSO.get(at, at), into=IN, count=count, counts={g: functools.partial(count, g) for g in ('diet', 'effort', 'meal', 'home')}, sections=SECTIONS, says=says, labels=labels, sure=len(found.hits) - found.unsure if found else 0, unsure=found.unsure if found else 0, doubtful=self.doubtful(w),
             reset=self.url(Choice(filters.standard(kitchen, home=w.home), choice.q, 'dinner'), kitchen), here=self.url(choice, kitchen),
-            homes=HOMES, kinds=KINDS, diets=DIETS, efforts=EFFORT, minutes=MINUTES, marks=MARKS, step=self.step(MINUTES, w.minutes), sliders=sliders, older=older, add=add(MACROS), add_more=add(need), sides=SIDES,
+            homes=HOMES, kinds=KINDS, dishes_of=[(x, x.capitalize()) for x in DISHES], diets=DIETS, efforts=EFFORT, minutes=MINUTES, marks=MARKS, step=self.step(MINUTES, w.minutes), sliders=sliders, older=older, add=add(MACROS), add_more=add(need), sides=SIDES,
             tree=self.tree, dishes=dishes, elsewhere=self.elsewhere, chosen=chosen, some=some, nice=nice, named=len(set().union(*self.k.dishes_of.values())), all_dishes=len(self.k.titles),
             lands=[(r.name, n, LANDS[r.name], round((n / most) ** .5 * 100)) for g in self.tree for r in g.inside if r.name in LANDS for n in [dishes(r)]],
             allergens=[(a, *self.allergen(a), a in w.allergies, a in me.allergies) for a in sorted(self.c.finder.all_allergens, key=lambda a: (a not in me.allergies, a))],

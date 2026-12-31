@@ -17,19 +17,19 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 20 of our 75 recipes with caster sugar have it, 20.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 20 of our 75 recipes with caster sugar have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 14 of our 75 recipes with caster sugar have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[egg white](../ingredients/egg-white.md)**: 15 of our 75 recipes with caster sugar have it, 11.2 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 32 of our 75 recipes with caster sugar have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[heavy cream](../ingredients/heavy-cream.md)**: 12 of our 75 recipes with caster sugar have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[golden syrup](../ingredients/golden-syrup.md)**: 4 of our 75 recipes with caster sugar have it, 20.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[baking soda](../ingredients/baking-soda.md)**: 9 of our 75 recipes with caster sugar have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 75 recipes with caster sugar have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cake flour](../ingredients/cake-flour.md)**: 4 of our 75 recipes with caster sugar have it, 22.7 times as often as by chance
-- **[condensed milk](../ingredients/condensed-milk.md)**: 6 of our 75 recipes with caster sugar have it, 10.6 times as often as by chance
-- **[gelatin](../ingredients/gelatin.md)**: 3 of our 75 recipes with caster sugar have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 17 of our own recipes
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 21 of our 78 recipes with caster sugar have it, 21.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.59)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 22 of our 78 recipes with caster sugar have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 14 of our 78 recipes with caster sugar have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[egg white](../ingredients/egg-white.md)**: 15 of our 78 recipes with caster sugar have it, 11.7 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 33 of our 78 recipes with caster sugar have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[heavy cream](../ingredients/heavy-cream.md)**: 12 of our 78 recipes with caster sugar have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[golden syrup](../ingredients/golden-syrup.md)**: 4 of our 78 recipes with caster sugar have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[baking soda](../ingredients/baking-soda.md)**: 10 of our 78 recipes with caster sugar have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[mixed spice](../ingredients/mixed-spice.md)**: 3 of our 78 recipes with caster sugar have it, 13.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cake flour](../ingredients/cake-flour.md)**: 4 of our 78 recipes with caster sugar have it, 23.7 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 11 of our 78 recipes with caster sugar have it, 5.0 times as often as by chance
+- **[condensed milk](../ingredients/condensed-milk.md)**: 6 of our 78 recipes with caster sugar have it, 9.9 times as often as by chance
+- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 18 of our own recipes
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[passion fruit juice](../ingredients/passion-fruit-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
@@ -44,7 +44,7 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Cuisines that use it most
 
-- [british](../cuisines/british.md): in 11 of 82 recipes
+- [british](../cuisines/british.md): in 11 of 87 recipes
 
 ## Nutrition per 100 g
 
@@ -89,7 +89,7 @@ That table has no number for these, so they come from another one: Folate (vitam
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (75)
+## Recipes (78)
 
 - [Crystallised Orange Peel](../../catalogue/recipes/c/crystallised-orange-peel.md)
 - [Swiss Meringue](../../catalogue/recipes/s/swiss-meringue.md)

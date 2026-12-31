@@ -1,6 +1,6 @@
 # The app
 
-Written for version 0.14.0, 29 December 2026. Started like this, only your own computer can open it. For a home server see [below](#on-a-home-server).
+Written for version 0.15.0, 31 December 2026. Started like this, only your own computer can open it. For a home server see [below](#on-a-home-server).
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
@@ -24,6 +24,7 @@ Only looking around? `.venv/bin/python tools/try.py` starts it with a pretend ki
 | Sources | Where everything comes from, with the licence. Each ingredient page ends with every claim on it, with the record it came from |
 | Week | What you ate next to the [Dutch food advice](../knowledge/guidelines.yaml), and nutrients next to [EFSA's amounts for a day](../knowledge/reference-intakes.yaml), or the [EU label amounts](../knowledge/daily-intake.yaml) where EFSA has none |
 | Me | For how many you cook, what you must not have, your diet, tools and account, and stricter safety when somebody is pregnant, very young, old or ill. The owner makes the invites here |
+| Pictures to judge | Only for the owner, from Me, and only when there is a round. One new picture at a time: keep it, or paint it again with what must change. Undo, all pictures together, and the rest of a group in one go |
 
 ## How it is built
 
@@ -37,6 +38,7 @@ Who works on which part: [docs/areas/](areas/README.md). Try it with a pretend k
 | `app/templates/` | The pages. `parts.html` has what they share: a picture, a dish on a card. No thinking here |
 | `app/static/app.css` | The one stylesheet. Part 1 has every colour, size, corner and speed; a change there changes the whole site |
 | `/elements`, `app/templates/elements.html` | Every element of the app on one page, with the real look. A test fails when one is missing |
+| `app/judge.py`, `app/pages/judge.py` | The pictures to judge. Each round is a folder `private/judge/<round>/` that somebody puts there: `round.json` and the pictures. The app only writes `verdicts.json` in it, so it must be allowed to write in that folder |
 | `app/pictures.py`, `app/static/art/` | The pictures, see [art/](../art/README.md). No picture: the first letter |
 | `app/logic/` | What the app knows and calculates for you, without any HTML. The files below |
 | `app/logic/kitchen.py` | Personal data in `private/` (never in git): `kitchen.db`, or one file per person when there are accounts. The stock is a list of events; the newest one counts |

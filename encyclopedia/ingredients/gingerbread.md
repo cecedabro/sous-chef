@@ -60,9 +60,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/gingerbread-cake](https://www.britannica.com/topic/gingerbread-cake)
 
-## Recipes (2)
+## Recipes (3)
 
 - [Oost-Vlaamse vlaai](../../catalogue/recipes/nl/oost-vlaamse-vlaai.md)
+- [Carbonade Flamande (Traditional Flemish beef stew)](../../catalogue/public-domain/carbonade.md)
 - [Zuurvlees](../../catalogue/recipes/nl/zuurvlees.md)
 
 ---

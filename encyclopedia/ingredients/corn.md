@@ -17,12 +17,12 @@ decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[kidney bean](../ingredients/kidney-bean.md)**: 5 of our 54 recipes with corn have it, 19.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[pea](../ingredients/pea.md)**: 9 of our 54 recipes with corn have it, 12.6 times as often as by chance
-- **[black bean](../ingredients/black-bean.md)**: 3 of our 54 recipes with corn have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[ketchup](../ingredients/ketchup.md)**: 4 of our 54 recipes with corn have it, 5.1 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 54 recipes with corn have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 54 recipes with corn have it, 1.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[kidney bean](../ingredients/kidney-bean.md)**: 6 of our 63 recipes with corn have it, 19.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[pea](../ingredients/pea.md)**: 10 of our 63 recipes with corn have it, 11.1 times as often as by chance
+- **[black bean](../ingredients/black-bean.md)**: 4 of our 63 recipes with corn have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 4 of our 63 recipes with corn have it, 6.3 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 3 of our 63 recipes with corn have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 63 recipes with corn have it, 1.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[green bean](../ingredients/green-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[plantain](../ingredients/plantain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
@@ -38,7 +38,8 @@ decilitre: about 70 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## In threes
 
-- [carrot](../ingredients/carrot.md) + [corn](../ingredients/corn.md) + [pea](../ingredients/pea.md): 5 recipes
+- [carrot](../ingredients/carrot.md) + [corn](../ingredients/corn.md) + [pea](../ingredients/pea.md): 6 recipes
+- [carrot](../ingredients/carrot.md) + [corn](../ingredients/corn.md) + [mayonnaise](../ingredients/mayonnaise.md): 3 recipes
 - [corn](../ingredients/corn.md) + [lemon juice](../ingredients/lemon-juice.md) + [potato](../ingredients/potato.md): 3 recipes
 - [corn](../ingredients/corn.md) + [pea](../ingredients/pea.md) + [potato](../ingredients/potato.md): 3 recipes
 
@@ -54,8 +55,8 @@ summer. Source: [Fruit and vegetables calendar of the European Commission](../..
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 3 of 68 recipes
-- [american](../cuisines/american.md): in 16 of 473 recipes
+- [mexican](../cuisines/mexican.md): in 6 of 83 recipes
+- [american](../cuisines/american.md): in 18 of 492 recipes
 - [nigerian](../cuisines/nigerian.md): in 4 of 153 recipes
 
 ## Nutrition per 100 g
@@ -103,7 +104,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_8504](http://aims.fao.org/aos/agrovoc/c_8504) · [Britannica plant/corn-plant](https://www.britannica.com/plant/corn-plant) · [GBIF 5290052](https://www.gbif.org/species/5290052) · [NCBI taxonomy 4577](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4577) · [Plants For A Future Zea mays](https://pfaf.org/user/Plant.aspx?LatinName=Zea%20mays) · [World Flora Online wfo-0000907754](https://www.worldfloraonline.org/taxon/wfo-0000907754)
 
-## Recipes (54)
+## Recipes (63)
 
 - [Liberian Roasted Corn](../../catalogue/recipes/l/liberian-roasted-corn.md)
 - [Egbo (Nigerian Cornmeal Porridge)](../../catalogue/recipes/e/egbo-nigerian-cornmeal-porridge.md)
@@ -112,7 +113,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Homemade Hominy](../../catalogue/recipes/h/homemade-hominy.md)
 - [Pasta with Corn and Tuna](../../catalogue/recipes/p/pasta-with-corn-and-tuna.md)
 - [Azteca (Aztec-inspired Bean Soup)](../../catalogue/recipes/a/azteca-aztec-inspired-bean-soup.md)
-- [Bagel Toast](../../catalogue/recipes/b/bagel-toast.md)
+- [Liver and Onions, a fuller recipe](../../catalogue/public-domain/beef-liver-and-onions.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

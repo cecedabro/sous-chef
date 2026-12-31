@@ -21,13 +21,13 @@ decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[salsa](../ingredients/salsa.md)**: 3 of our 24 recipes with monterey jack have it, 44.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 24 recipes with monterey jack have it, 33.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[cornbread](../ingredients/cornbread.md)**: 4 of our 24 recipes with monterey jack have it, 70.8 times as often as by chance
-- **[chicken breast](../ingredients/chicken-breast.md)**: 4 of our 24 recipes with monterey jack have it, 7.5 times as often as by chance
+- **[salsa](../ingredients/salsa.md)**: 3 of our 24 recipes with monterey jack have it, 44.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 24 recipes with monterey jack have it, 34.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[cornbread](../ingredients/cornbread.md)**: 4 of our 24 recipes with monterey jack have it, 77.1 times as often as by chance
+- **[chicken breast](../ingredients/chicken-breast.md)**: 4 of our 24 recipes with monterey jack have it, 7.2 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 6 of our 24 recipes with monterey jack have it, 3.9 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 9 of our 24 recipes with monterey jack have it, 2.5 times as often as by chance
-- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 24 recipes with monterey jack have it, 7.0 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 24 recipes with monterey jack have it, 7.1 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 9 of our 24 recipes with monterey jack have it, 2.4 times as often as by chance
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[corn tortilla](../ingredients/corn-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
@@ -49,8 +49,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Monterey_Ja
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 4 of 68 recipes
-- [american](../cuisines/american.md): in 9 of 473 recipes
+- [mexican](../cuisines/mexican.md): in 4 of 83 recipes
+- [american](../cuisines/american.md): in 9 of 492 recipes
 
 ## Nutrition per 100 g
 

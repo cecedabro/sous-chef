@@ -21,12 +21,14 @@ Edible seaweed species of the red algae genus Pyropia. [Wikipedia](https://en.wi
 
 ## Goes with
 
-- **[sushi rice](../ingredients/sushi-rice.md)**: 4 of our 7 recipes with nori have it, 485.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.70)
-- **[wasabi](../ingredients/wasabi.md)**: 3 of our 7 recipes with nori have it, 364.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[sushi rice](../ingredients/sushi-rice.md)**: 4 of our 9 recipes with nori have it, 342.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.70)
+- **[wasabi](../ingredients/wasabi.md)**: 3 of our 9 recipes with nori have it, 308.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[bonito flakes](../ingredients/bonito-flakes.md)**: 3 of our 9 recipes with nori have it, 257.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 9 recipes with nori have it, 9.6 times as often as by chance
 - **[surimi](../ingredients/surimi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); not in our own recipes
 - **[pickled ginger](../ingredients/pickled-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[takuan](../ingredients/takuan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
-- **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
+- **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[shiso](../ingredients/shiso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[tobiko](../ingredients/tobiko.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -34,11 +36,11 @@ Edible seaweed species of the red algae genus Pyropia. [Wikipedia](https://en.wi
 - **[kombu](../ingredients/kombu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
-- **[bonito flakes](../ingredients/bonito-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
+- **[umeboshi](../ingredients/umeboshi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 
 ## Cuisines that use it most
 
-- [japanese](../cuisines/japanese.md): in 5 of 40 recipes
+- [japanese](../cuisines/japanese.md): in 7 of 46 recipes
 
 ## Nutrition per 100 g
 
@@ -70,13 +72,14 @@ Seaweed, nori, dried, raw (dried; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-340. A nutrient that is not listed is not known.
 
-## Recipes (7)
+## Recipes (9)
 
 - [Nigiri Sushi](../../catalogue/recipes/n/nigiri-sushi.md)
 - [Gunkanmaki (Topped Oval Sushi)](../../catalogue/recipes/g/gunkanmaki-topped-oval-sushi.md)
 - [Makizushi (Maki Roll)](../../catalogue/recipes/m/makizushi-maki-roll.md)
 - [Onigiri](../../catalogue/recipes/o/onigiri.md)
 - [Taro Fish](../../catalogue/recipes/t/taro-fish.md)
+- [Okonomiyaki](../../catalogue/public-domain/okonomiyaki.md)
 - [Okonomiyaki (Japanese Savory Pancake)](../../catalogue/recipes/o/okonomiyaki-japanese-savory-pancake.md)
 - [Stewed Vegan Maki](../../catalogue/recipes/s/stewed-vegan-maki.md)
 

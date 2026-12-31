@@ -21,12 +21,12 @@ decilitre diced: about 55.8 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[hamburger bun](../ingredients/hamburger-bun.md)**: 4 of our 7 recipes with pepper jack have it, 127.8 times as often as by chance
+- **[hamburger bun](../ingredients/hamburger-bun.md)**: 4 of our 7 recipes with pepper jack have it, 139.2 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 3 of our 7 recipes with pepper jack have it, 16.3 times as often as by chance
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 4 of 473 recipes
+- [american](../cuisines/american.md): in 4 of 492 recipes
 
 ## Nutrition per 100 g
 

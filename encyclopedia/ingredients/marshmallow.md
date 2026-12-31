@@ -28,9 +28,9 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[graham cracker](../ingredients/graham-cracker.md)**: 3 of our 17 recipes with marshmallow have it, 107.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[chocolate](../ingredients/chocolate.md)**: 3 of our 17 recipes with marshmallow have it, 21.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 17 recipes with marshmallow have it, 6.5 times as often as by chance
+- **[graham cracker](../ingredients/graham-cracker.md)**: 3 of our 17 recipes with marshmallow have it, 116.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[chocolate](../ingredients/chocolate.md)**: 3 of our 17 recipes with marshmallow have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 17 recipes with marshmallow have it, 6.8 times as often as by chance
 - **[puffed rice](../ingredients/puffed-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[liquorice root](../ingredients/liquorice-root.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[fruit cocktail](../ingredients/fruit-cocktail.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

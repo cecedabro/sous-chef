@@ -25,9 +25,9 @@ piece large: about 205 g ([Norwegian Food Composition Table (Matvaretabellen) 20
 
 ## Goes with
 
-- **[apple](../ingredients/apple.md)**: 3 of our 10 recipes with pear have it, 16.1 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 3 of our 10 recipes with pear have it, 8.4 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 6 of our 10 recipes with pear have it, 3.1 times as often as by chance
+- **[apple](../ingredients/apple.md)**: 3 of our 11 recipes with pear have it, 15.6 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 7 of our 11 recipes with pear have it, 3.2 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 3 of our 11 recipes with pear have it, 8.2 times as often as by chance
 - **[apricot](../ingredients/apricot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[grape](../ingredients/grape.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 - **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -84,16 +84,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/pear](https://www.britannica.com/plant/pear) · [GBIF 2986532](https://www.gbif.org/species/2986532) · [NCBI taxonomy 3766](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3766) · [World Flora Online wfo-4000032328](https://www.worldfloraonline.org/taxon/wfo-4000032328)
 
-## Recipes (10)
+## Recipes (11)
 
 - [Peersalade met blauwschimmelkaas](../../catalogue/recipes/nl/peersalade-met-blauwschimmelkaas.md)
 - [Fruit Ice Pops](../../catalogue/recipes/f/fruit-ice-pops.md)
 - [Nigerian Fruit Skewer](../../catalogue/recipes/n/nigerian-fruit-skewer.md)
+- [Pumpkin Flatbread](../../catalogue/public-domain/pumpkin-flatbread.md)
 - [Chocolate Pear Bake](../../catalogue/recipes/c/chocolate-pear-bake.md)
 - [Pear-Cranberry Crisp](../../catalogue/recipes/p/pear-cranberry-crisp.md)
 - [Apple-Pear Crumble](../../catalogue/recipes/a/apple-pear-crumble.md)
 - [Peertjes met aardappelkoekjes en biefstuk](../../catalogue/recipes/nl/peertjes-met-aardappelkoekjes-en-biefstuk.md)
-- [Banana and Pear Cake (Vegan)](../../catalogue/recipes/b/banana-and-pear-cake-vegan.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

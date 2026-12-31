@@ -18,7 +18,7 @@
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 4 recipes with leg of lamb have it, 5.0 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 4 recipes with leg of lamb have it, 4.9 times as often as by chance
 - **[mint sauce](../ingredients/mint-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[lamb stock](../ingredients/lamb-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[rosemary](../ingredients/rosemary.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes

@@ -17,28 +17,28 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[beef stock](../ingredients/beef-stock.md)**: 15 of our 157 recipes with tomato paste have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[red wine](../ingredients/red-wine.md)**: 15 of our 157 recipes with tomato paste have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 25 of our 157 recipes with tomato paste have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[oregano](../ingredients/oregano.md)**: 17 of our 157 recipes with tomato paste have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[lasagna sheet](../ingredients/lasagna-sheet.md)**: 4 of our 157 recipes with tomato paste have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[carrot](../ingredients/carrot.md)**: 32 of our 157 recipes with tomato paste have it, 3.3 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 37 of our 157 recipes with tomato paste have it, 2.9 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 29 of our 157 recipes with tomato paste have it, 3.4 times as often as by chance
-- **[beef](../ingredients/beef.md)**: 17 of our 157 recipes with tomato paste have it, 5.1 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 27 of our 157 recipes with tomato paste have it, 3.2 times as often as by chance
-- **[lamb](../ingredients/lamb.md)**: 8 of our 157 recipes with tomato paste have it, 10.3 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 26 of our 157 recipes with tomato paste have it, 2.9 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 16 of our 171 recipes with tomato paste have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 28 of our 171 recipes with tomato paste have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[beef stock](../ingredients/beef-stock.md)**: 15 of our 171 recipes with tomato paste have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[oregano](../ingredients/oregano.md)**: 21 of our 171 recipes with tomato paste have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[carrot](../ingredients/carrot.md)**: 38 of our 171 recipes with tomato paste have it, 3.5 times as often as by chance
+- **[lasagna sheet](../ingredients/lasagna-sheet.md)**: 4 of our 171 recipes with tomato paste have it, 21.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[parsley](../ingredients/parsley.md)**: 41 of our 171 recipes with tomato paste have it, 2.9 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 31 of our 171 recipes with tomato paste have it, 3.3 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 18 of our 171 recipes with tomato paste have it, 5.0 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 28 of our 171 recipes with tomato paste have it, 3.1 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 18 of our 171 recipes with tomato paste have it, 4.0 times as often as by chance
+- **[lamb](../ingredients/lamb.md)**: 8 of our 171 recipes with tomato paste have it, 9.8 times as often as by chance
 - **[veal bone](../ingredients/veal-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
 
-- [cilantro](../ingredients/cilantro.md) + [parsley](../ingredients/parsley.md) + [tomato paste](../ingredients/tomato-paste.md): 17 recipes
+- [cilantro](../ingredients/cilantro.md) + [parsley](../ingredients/parsley.md) + [tomato paste](../ingredients/tomato-paste.md): 18 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [paprika](../ingredients/paprika.md) + [tomato paste](../ingredients/tomato-paste.md): 15 recipes
-- [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md) + [tomato paste](../ingredients/tomato-paste.md): 14 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [tomato paste](../ingredients/tomato-paste.md): 13 recipes
-- [cilantro](../ingredients/cilantro.md) + [paprika](../ingredients/paprika.md) + [tomato paste](../ingredients/tomato-paste.md): 13 recipes
-- [carrot](../ingredients/carrot.md) + [potato](../ingredients/potato.md) + [tomato paste](../ingredients/tomato-paste.md): 12 recipes
+- [paprika](../ingredients/paprika.md) + [parsley](../ingredients/parsley.md) + [tomato paste](../ingredients/tomato-paste.md): 15 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [tomato paste](../ingredients/tomato-paste.md): 14 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [tomato paste](../ingredients/tomato-paste.md): 14 recipes
+- [cilantro](../ingredients/cilantro.md) + [paprika](../ingredients/paprika.md) + [tomato paste](../ingredients/tomato-paste.md): 14 recipes
 
 ## In spice mixes and flavour bases
 
@@ -48,7 +48,8 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 - [egyptian](../cuisines/egyptian.md): in 4 of 26 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 4 of 39 recipes
-- [italian](../cuisines/italian.md): in 16 of 164 recipes
+- [italian](../cuisines/italian.md): in 20 of 211 recipes
+- [greek](../cuisines/greek.md): in 3 of 34 recipes
 
 ## Nutrition per 100 g
 
@@ -88,16 +89,16 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/tomato-paste](https://www.britannica.com/topic/tomato-paste)
 
-## Recipes (157)
+## Recipes (171)
 
 - [Espagnole Sauce (Escoffier)](../../catalogue/recipes/e/espagnole-sauce-escoffier.md)
 - [Smoky Chipotle Hot Sauce](../../catalogue/recipes/s/smoky-chipotle-hot-sauce.md)
 - [Eärgon Salsa](../../catalogue/recipes/e/eargon-salsa.md)
+- [Demi-glace, a fuller recipe](../../catalogue/public-domain/demi-glace.md)
+- [Spaghetti Sauce, a fuller recipe](../../catalogue/public-domain/spaghetti-sauce.md)
 - [Tomato Juice](../../catalogue/recipes/t/tomato-juice.md)
 - [Turkey Wrap](../../catalogue/recipes/t/turkey-wrap.md)
 - [Barbecue Ribs](../../catalogue/recipes/b/barbecue-ribs.md)
-- [Mexican Habanero Hot Sauce](../../catalogue/recipes/m/mexican-habanero-hot-sauce.md)
-- [Patatas bravas](../../catalogue/recipes/nl/patatas-bravas.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -22,16 +22,16 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[chicken breast](../ingredients/chicken-breast.md)**: 6 of our 47 recipes with rapeseed oil have it, 5.8 times as often as by chance
-- **[plantain](../ingredients/plantain.md)**: 3 of our 47 recipes with rapeseed oil have it, 10.4 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 47 recipes with rapeseed oil have it, 4.1 times as often as by chance
+- **[chicken breast](../ingredients/chicken-breast.md)**: 6 of our 47 recipes with rapeseed oil have it, 5.5 times as often as by chance
+- **[plantain](../ingredients/plantain.md)**: 3 of our 47 recipes with rapeseed oil have it, 11.4 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 47 recipes with rapeseed oil have it, 3.9 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 47 recipes with rapeseed oil have it, 4.1 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 17 of our 47 recipes with rapeseed oil have it, 1.8 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 47 recipes with rapeseed oil have it, 3.9 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 47 recipes with rapeseed oil have it, 7.0 times as often as by chance
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 13 of 473 recipes
-- [italian](../cuisines/italian.md): in 3 of 164 recipes
+- [american](../cuisines/american.md): in 13 of 492 recipes
 
 ## Nutrition per 100 g
 

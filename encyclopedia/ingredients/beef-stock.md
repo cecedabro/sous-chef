@@ -22,18 +22,18 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[beef](../ingredients/beef.md)**: 15 of our 58 recipes with beef stock have it, 12.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[tomato paste](../ingredients/tomato-paste.md)**: 15 of our 58 recipes with beef stock have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[red wine](../ingredients/red-wine.md)**: 8 of our 58 recipes with beef stock have it, 10.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[carrot](../ingredients/carrot.md)**: 19 of our 58 recipes with beef stock have it, 5.4 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 11 of our 58 recipes with beef stock have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[potato](../ingredients/potato.md)**: 18 of our 58 recipes with beef stock have it, 4.5 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 13 of our 58 recipes with beef stock have it, 6.4 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 18 of our 58 recipes with beef stock have it, 3.8 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 9 of our 58 recipes with beef stock have it, 6.5 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 6 of our 58 recipes with beef stock have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[bell pepper](../ingredients/bell-pepper.md)**: 7 of our 58 recipes with beef stock have it, 5.8 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 23 of our 58 recipes with beef stock have it, 2.0 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 15 of our 62 recipes with beef stock have it, 11.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[tomato paste](../ingredients/tomato-paste.md)**: 15 of our 62 recipes with beef stock have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[red wine](../ingredients/red-wine.md)**: 8 of our 62 recipes with beef stock have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[carrot](../ingredients/carrot.md)**: 22 of our 62 recipes with beef stock have it, 5.5 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 13 of our 62 recipes with beef stock have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[potato](../ingredients/potato.md)**: 20 of our 62 recipes with beef stock have it, 4.5 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 13 of our 62 recipes with beef stock have it, 6.1 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 18 of our 62 recipes with beef stock have it, 3.5 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 10 of our 62 recipes with beef stock have it, 6.3 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 7 of our 62 recipes with beef stock have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[bell pepper](../ingredients/bell-pepper.md)**: 7 of our 62 recipes with beef stock have it, 5.0 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 20 of our 62 recipes with beef stock have it, 2.1 times as often as by chance
 - **[beef steak](../ingredients/beef-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[beef brisket](../ingredients/beef-brisket.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
@@ -45,7 +45,7 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[rump steak](../ingredients/rump-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[madeira](../ingredients/madeira.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
-- **[beef tenderloin](../ingredients/beef-tenderloin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[beef tenderloin](../ingredients/beef-tenderloin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -53,10 +53,9 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Cuisines that use it most
 
+- [british](../cuisines/british.md): in 7 of 87 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 3 of 39 recipes
-- [british](../cuisines/british.md): in 5 of 82 recipes
-- [french](../cuisines/french.md): in 3 of 94 recipes
-- [italian](../cuisines/italian.md): in 4 of 164 recipes
+- [french](../cuisines/french.md): in 3 of 108 recipes
 
 ## Nutrition per 100 g
 
@@ -98,7 +97,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (58)
+## Recipes (62)
 
 - [Beef Gravy Soup](../../catalogue/recipes/b/beef-gravy-soup.md)
 - [Komle (Norwegian Potato Dumplings)](../../catalogue/recipes/k/komle-norwegian-potato-dumplings.md)

@@ -17,7 +17,7 @@ piece medium: about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2
 
 ## Goes with
 
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 9 recipes with cooking apple have it, 25.3 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 3 of our 9 recipes with cooking apple have it, 26.6 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 6 of our 9 recipes with cooking apple have it, 3.4 times as often as by chance
 - **[mixed spice](../ingredients/mixed-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[demerara sugar](../ingredients/demerara-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

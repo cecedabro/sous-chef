@@ -14,10 +14,10 @@ Korean red chilli paste. [Wikipedia](https://en.wikipedia.org/wiki/Gochujang) ·
 
 ## Goes with
 
-- **[tabasco](../ingredients/tabasco.md)**: 3 of our 5 recipes with gochujang have it, 149.9 times as often as by chance
-- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 5 recipes with gochujang have it, 87.9 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 5 recipes with gochujang have it, 55.4 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 4 of our 5 recipes with gochujang have it, 4.1 times as often as by chance
+- **[tabasco](../ingredients/tabasco.md)**: 3 of our 5 recipes with gochujang have it, 146.1 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 5 recipes with gochujang have it, 86.8 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 5 recipes with gochujang have it, 53.4 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 4 of our 5 recipes with gochujang have it, 4.0 times as often as by chance
 - **[sesame seed](../ingredients/sesame-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
 - **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes

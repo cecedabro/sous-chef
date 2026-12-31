@@ -60,13 +60,15 @@ Pineapple, canned, in syrup (tinned; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.519. A nutrient that is not listed is not known.
 
-## Recipes (6)
+## Recipes (8)
 
 - [Frog's Eye Salad](../../catalogue/recipes/f/frog-s-eye-salad.md)
 - [Mandarin Orange Cake](../../catalogue/recipes/m/mandarin-orange-cake.md)
 - [Pineapple Side Dish](../../catalogue/recipes/p/pineapple-side-dish.md)
 - [Quick and Delicious Pineapple Upside-Down Cake](../../catalogue/recipes/q/quick-and-delicious-pineapple-upside-down-cake.md)
 - [Tropical Squares](../../catalogue/recipes/t/tropical-squares.md)
+- [Pineapple Lentil Curry](../../catalogue/public-domain/pineapple-lentil-curry.md)
+- [Pininyahang Manok](../../catalogue/public-domain/pininyahang-manok.md)
 - [Kesari (South Indian Semolina Pudding)](../../catalogue/recipes/k/kesari-south-indian-semolina-pudding.md)
 
 ---

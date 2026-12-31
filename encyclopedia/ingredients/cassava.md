@@ -21,8 +21,8 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[coconut milk](../ingredients/coconut-milk.md)**: 3 of our 13 recipes with cassava have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[coconut](../ingredients/coconut.md)**: 3 of our 13 recipes with cassava have it, 26.5 times as often as by chance
+- **[coconut milk](../ingredients/coconut-milk.md)**: 3 of our 13 recipes with cassava have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[coconut](../ingredients/coconut.md)**: 3 of our 13 recipes with cassava have it, 27.4 times as often as by chance
 
 ## In threes
 

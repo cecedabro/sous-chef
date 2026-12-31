@@ -23,8 +23,8 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 8 recipes with linguine have it, 5.9 times as often as by chance
-- **[white wine](../ingredients/white-wine.md)**: 3 of our 8 recipes with linguine have it, 20.2 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 7 of our 9 recipes with linguine have it, 5.1 times as often as by chance
+- **[white wine](../ingredients/white-wine.md)**: 3 of our 9 recipes with linguine have it, 17.7 times as often as by chance
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[chile flakes](../ingredients/chile-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
@@ -66,7 +66,7 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 [Britannica topic/linguini](https://www.britannica.com/topic/linguini)
 
-## Recipes (8)
+## Recipes (9)
 
 - [Buttery Noodles with Cheese](../../catalogue/recipes/b/buttery-noodles-with-cheese.md)
 - [Kale and Garlic Pasta](../../catalogue/recipes/k/kale-and-garlic-pasta.md)
@@ -74,8 +74,8 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 - [Spinach Pesto Linguine](../../catalogue/recipes/s/spinach-pesto-linguine.md)
 - [Pork Tenderloin with Asparagus and Prosciutto](../../catalogue/recipes/p/pork-tenderloin-with-asparagus-and-prosciutto.md)
 - [Italian-American Spaghetti alla Puttanesca](../../catalogue/recipes/i/italian-american-spaghetti-alla-puttanesca.md)
+- [Smoked Salmon Pasta Primavera](../../catalogue/public-domain/smoked-salmon-pasta-primavera.md)
 - [Lemon Chicken Pasta](../../catalogue/recipes/l/lemon-chicken-pasta.md)
-- [Linguine Primavera Mediterranean](../../catalogue/recipes/l/linguine-primavera-mediterranean.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

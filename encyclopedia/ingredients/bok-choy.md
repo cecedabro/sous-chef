@@ -13,9 +13,10 @@ Subspecies of plant. Latin: *Brassica rapa subsp. chinensis*. [Wikipedia](https:
 
 ## Goes with
 
-- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 6 recipes with bok choy have it, 73.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 6 recipes with bok choy have it, 16.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[rice](../ingredients/rice.md)**: 3 of our 6 recipes with bok choy have it, 11.6 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 3 of our 7 recipes with bok choy have it, 62.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 7 recipes with bok choy have it, 48.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 7 recipes with bok choy have it, 13.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[rice](../ingredients/rice.md)**: 3 of our 7 recipes with bok choy have it, 10.2 times as often as by chance
 - **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[shiitake](../ingredients/shiitake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
@@ -24,10 +25,10 @@ Subspecies of plant. Latin: *Brassica rapa subsp. chinensis*. [Wikipedia](https:
 - **[baby corn](../ingredients/baby-corn.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
-- **[spring onion](../ingredients/spring-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[spring onion](../ingredients/spring-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[udon](../ingredients/udon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 
 ## In threes
 
@@ -87,11 +88,12 @@ That table has no number for these, so they come from another one: Selenium: Pak
 
 [Britannica plant/Chinese-cabbage](https://www.britannica.com/plant/Chinese-cabbage) · [GBIF 3042702](https://www.gbif.org/species/3042702) · [NCBI taxonomy 93385](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=93385) · [Plants For A Future Brassica rapa chinensis](https://pfaf.org/user/Plant.aspx?LatinName=Brassica%20rapa%20chinensis) · [World Flora Online wfo-0000571556](https://www.worldfloraonline.org/taxon/wfo-0000571556)
 
-## Recipes (6)
+## Recipes (7)
 
 - [Pan-Fried Shanghai Noodles](../../catalogue/recipes/p/pan-fried-shanghai-noodles.md)
 - [Rijst met paksoi](../../catalogue/recipes/nl/rijst-met-paksoi.md)
 - [Pineapple Fried Rice](../../catalogue/recipes/p/pineapple-fried-rice.md)
+- [Miso Ginger Pork](../../catalogue/public-domain/miso-ginger-pork.md)
 - [Egg Roll](../../catalogue/recipes/e/egg-roll.md)
 - [Chow Mein](../../catalogue/recipes/c/chow-mein.md)
 - [Fried Rice](../../catalogue/recipes/f/fried-rice.md)

@@ -17,8 +17,10 @@ decilitre: about 62.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 5 of our 6 recipes with blueberry have it, 4.3 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 3 of our 6 recipes with blueberry have it, 7.9 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 4 of our 8 recipes with blueberry have it, 8.2 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 6 of our 8 recipes with blueberry have it, 3.8 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 3 of our 8 recipes with blueberry have it, 7.1 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 5 of our 8 recipes with blueberry have it, 3.2 times as often as by chance
 - **[raspberry](../ingredients/raspberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 1 of our own recipes
 - **[blackberry](../ingredients/blackberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
 - **[strawberry](../ingredients/strawberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
@@ -30,7 +32,7 @@ decilitre: about 62.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[cherry](../ingredients/cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[flax seed](../ingredients/flax-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[mango](../ingredients/mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
-- **[rolled oats](../ingredients/rolled-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
+- **[rolled oats](../ingredients/rolled-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 
 ## Choosing and keeping
 
@@ -46,7 +48,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Blueberry),
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 473 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -91,11 +93,13 @@ That table has no number for these, so they come from another one: Folate (vitam
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (6)
+## Recipes (8)
 
+- [Blueberry Smoothie](../../catalogue/public-domain/blueberry-smoothie.md)
 - [Blueberry Muffin](../../catalogue/recipes/b/blueberry-muffin.md)
 - [Blueberry Cream Pie](../../catalogue/recipes/b/blueberry-cream-pie.md)
 - [Granola](../../catalogue/recipes/g/granola.md)
+- [Blueberry Muffins](../../catalogue/public-domain/blueberry-muffins.md)
 - [Cherry-Berry Jumble Fruit Pie](../../catalogue/recipes/c/cherry-berry-jumble-fruit-pie.md)
 - [Blueberry Pancakes](../../catalogue/recipes/b/blueberry-pancakes.md)
 - [Lemon Blueberry Pancakes](../../catalogue/recipes/l/lemon-blueberry-pancakes.md)

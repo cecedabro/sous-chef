@@ -59,9 +59,11 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica science/Saccharomyces-cerevisiae](https://www.britannica.com/science/Saccharomyces-cerevisiae) · [GBIF 2599166](https://www.gbif.org/species/2599166) · [NCBI taxonomy 4932](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4932)
 
-## Recipes (1)
+## Recipes (3)
 
 - [Popcorn](../../catalogue/recipes/p/popcorn.md)
+- [Limoncini](../../catalogue/public-domain/limoncini.md)
+- [Herbs pizza](../../catalogue/public-domain/herbs-pizza.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

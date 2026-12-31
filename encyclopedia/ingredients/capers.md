@@ -17,17 +17,17 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[anchovy](../ingredients/anchovy.md)**: 5 of our 27 recipes with capers have it, 60.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[olive](../ingredients/olive.md)**: 4 of our 27 recipes with capers have it, 45.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[olive oil](../ingredients/olive-oil.md)**: 19 of our 27 recipes with capers have it, 4.7 times as often as by chance
-- **[black olive](../ingredients/black-olive.md)**: 3 of our 27 recipes with capers have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[basil](../ingredients/basil.md)**: 7 of our 27 recipes with capers have it, 9.8 times as often as by chance
-- **[white onion](../ingredients/white-onion.md)**: 3 of our 27 recipes with capers have it, 18.9 times as often as by chance
-- **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 27 recipes with capers have it, 16.9 times as often as by chance
+- **[anchovy](../ingredients/anchovy.md)**: 5 of our 27 recipes with capers have it, 65.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[olive](../ingredients/olive.md)**: 4 of our 27 recipes with capers have it, 40.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[olive oil](../ingredients/olive-oil.md)**: 19 of our 27 recipes with capers have it, 4.6 times as often as by chance
+- **[black olive](../ingredients/black-olive.md)**: 3 of our 27 recipes with capers have it, 17.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[basil](../ingredients/basil.md)**: 7 of our 27 recipes with capers have it, 9.2 times as often as by chance
+- **[white onion](../ingredients/white-onion.md)**: 3 of our 27 recipes with capers have it, 16.6 times as often as by chance
+- **[spaghetti](../ingredients/spaghetti.md)**: 3 of our 27 recipes with capers have it, 15.1 times as often as by chance
 - **[green bean](../ingredients/green-bean.md)**: 3 of our 27 recipes with capers have it, 14.3 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 6 of our 27 recipes with capers have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[red onion](../ingredients/red-onion.md)**: 3 of our 27 recipes with capers have it, 7.5 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 4 of our 27 recipes with capers have it, 5.2 times as often as by chance
+- **[red onion](../ingredients/red-onion.md)**: 3 of our 27 recipes with capers have it, 6.9 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 4 of our 27 recipes with capers have it, 4.8 times as often as by chance
 - **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[kalamata olive](../ingredients/kalamata-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[green olive](../ingredients/green-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
@@ -56,7 +56,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Caper), CC 
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 6 of 164 recipes
+- [italian](../cuisines/italian.md): in 6 of 211 recipes
 
 ## Nutrition per 100 g
 

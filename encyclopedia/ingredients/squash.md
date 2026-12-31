@@ -12,10 +12,16 @@ decilitre cubes: about 49 g ([USDA FoodData Central, SR Legacy 2018](../../data/
 
 ## Goes with
 
-- **[stock](../ingredients/stock.md)**: 4 of our 7 recipes with squash have it, 21.7 times as often as by chance
-- **[eggplant](../ingredients/eggplant.md)**: 3 of our 7 recipes with squash have it, 43.3 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 7 recipes with squash have it, 11.6 times as often as by chance
+- **[eggplant](../ingredients/eggplant.md)**: 4 of our 10 recipes with squash have it, 41.1 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 4 of our 10 recipes with squash have it, 15.4 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 4 of our 10 recipes with squash have it, 6.3 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 10 recipes with squash have it, 8.1 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 4 of our 10 recipes with squash have it, 4.6 times as often as by chance
 - **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
+## In threes
+
+- [eggplant](../ingredients/eggplant.md) + [squash](../ingredients/squash.md) + [tomato](../ingredients/tomato.md): 3 recipes
 
 ## Nutrition per 100 g
 
@@ -55,15 +61,16 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 [Britannica plant/Cucurbita](https://www.britannica.com/plant/Cucurbita) · [GBIF 2874506](https://www.gbif.org/species/2874506) · [NCBI taxonomy 3660](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3660) · [World Flora Online wfo-4000010008](https://www.worldfloraonline.org/taxon/wfo-4000010008)
 
-## Recipes (7)
+## Recipes (10)
 
+- [Stuffed Round Squash](../../catalogue/public-domain/stuffed-round-squash.md)
+- [Autumn Soup](../../catalogue/public-domain/autumn-soup.md)
 - [Brown Rice with Other Starches and Vegetables (Pandora's Feast)](../../catalogue/recipes/b/brown-rice-with-other-starches-and-vegetables-pandora-s-feast.md)
 - [Pumpkin Risotto](../../catalogue/recipes/p/pumpkin-risotto.md)
+- [Broiled Trevally](../../catalogue/public-domain/broiled-trevally.md)
 - [Stuffed Squash](../../catalogue/recipes/s/stuffed-squash.md)
 - [Gambian Superkanja Soup](../../catalogue/recipes/g/gambian-superkanja-soup.md)
 - [Dolma (Stuffed Grape Leaves)](../../catalogue/recipes/d/dolma-stuffed-grape-leaves.md)
-- [Gambian Mbamba Soup](../../catalogue/recipes/g/gambian-mbamba-soup.md)
-- [Entula (Ugandan Eggplant Stew)](../../catalogue/recipes/e/entula-ugandan-eggplant-stew.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -22,7 +22,7 @@ slice: about 28 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/us
 
 ## Goes with
 
-- **[english muffin](../ingredients/english-muffin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
+- **[english muffin](../ingredients/english-muffin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[hollandaise](../ingredients/hollandaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 
 ## Nutrition per 100 g
@@ -66,8 +66,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (1)
+## Recipes (2)
 
+- [Eggs Benedict](../../catalogue/public-domain/eggs-benedict.md)
 - [Four in One Pizza](../../catalogue/recipes/f/four-in-one-pizza.md)
 
 ---

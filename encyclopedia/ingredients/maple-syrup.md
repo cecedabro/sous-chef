@@ -17,9 +17,10 @@ decilitre: about 132 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 29 recipes with maple syrup have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 5 of our 29 recipes with maple syrup have it, 8.9 times as often as by chance
-- **[almond](../ingredients/almond.md)**: 3 of our 29 recipes with maple syrup have it, 7.7 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 32 recipes with maple syrup have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 5 of our 32 recipes with maple syrup have it, 8.6 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 6 of our 32 recipes with maple syrup have it, 3.6 times as often as by chance
+- **[almond](../ingredients/almond.md)**: 3 of our 32 recipes with maple syrup have it, 7.2 times as often as by chance
 - **[rolled oats](../ingredients/rolled-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[skim milk](../ingredients/skim-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[waffle](../ingredients/waffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
@@ -27,7 +28,7 @@ decilitre: about 132 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 6 of 473 recipes
+- [american](../cuisines/american.md): in 6 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -75,7 +76,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/maple-syrup](https://www.britannica.com/topic/maple-syrup)
 
-## Recipes (29)
+## Recipes (32)
 
 - [Maple Cream](../../catalogue/recipes/m/maple-cream.md)
 - [Cocoa-Coconut Bites](../../catalogue/recipes/c/cocoa-coconut-bites.md)
@@ -84,7 +85,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Switchel (Ginger Water)](../../catalogue/recipes/s/switchel-ginger-water.md)
 - [Grilled Peaches with Vanilla Maple Sauce](../../catalogue/recipes/g/grilled-peaches-with-vanilla-maple-sauce.md)
 - [Imitation Caramel Sauce (vegan)](../../catalogue/recipes/i/imitation-caramel-sauce-vegan.md)
-- [Supercharger Tea](../../catalogue/recipes/s/supercharger-tea.md)
+- [Basic yeast bread](../../catalogue/public-domain/bread.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

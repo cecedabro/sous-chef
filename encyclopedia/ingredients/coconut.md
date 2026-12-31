@@ -17,16 +17,17 @@ piece: about 270 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[jaggery](../ingredients/jaggery.md)**: 3 of our 37 recipes with coconut have it, 34.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[rice flour](../ingredients/rice-flour.md)**: 5 of our 37 recipes with coconut have it, 23.9 times as often as by chance
-- **[tamarind paste](../ingredients/tamarind-paste.md)**: 3 of our 37 recipes with coconut have it, 49.2 times as often as by chance
-- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 37 recipes with coconut have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[cassava](../ingredients/cassava.md)**: 3 of our 37 recipes with coconut have it, 26.5 times as often as by chance
-- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 37 recipes with coconut have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[ginger paste](../ingredients/ginger-paste.md)**: 3 of our 37 recipes with coconut have it, 21.5 times as often as by chance
-- **[ghee](../ingredients/ghee.md)**: 3 of our 37 recipes with coconut have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[turmeric](../ingredients/turmeric.md)**: 4 of our 37 recipes with coconut have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[cilantro](../ingredients/cilantro.md)**: 5 of our 37 recipes with coconut have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[jaggery](../ingredients/jaggery.md)**: 3 of our 39 recipes with coconut have it, 35.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[rice flour](../ingredients/rice-flour.md)**: 5 of our 39 recipes with coconut have it, 23.7 times as often as by chance
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: 3 of our 39 recipes with coconut have it, 50.8 times as often as by chance
+- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 39 recipes with coconut have it, 11.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 39 recipes with coconut have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[cassava](../ingredients/cassava.md)**: 3 of our 39 recipes with coconut have it, 27.4 times as often as by chance
+- **[ginger paste](../ingredients/ginger-paste.md)**: 3 of our 39 recipes with coconut have it, 22.2 times as often as by chance
+- **[rolled oats](../ingredients/rolled-oats.md)**: 3 of our 39 recipes with coconut have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[ghee](../ingredients/ghee.md)**: 3 of our 39 recipes with coconut have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[turmeric](../ingredients/turmeric.md)**: 4 of our 39 recipes with coconut have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cilantro](../ingredients/cilantro.md)**: 5 of our 39 recipes with coconut have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 2 of our own recipes
 - **[agave syrup](../ingredients/agave-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[coconut oil](../ingredients/coconut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -62,8 +63,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Coconut), C
 
 ## Cuisines that use it most
 
-- [thai](../cuisines/thai.md): in 4 of 40 recipes
-- [indian](../cuisines/indian.md): in 13 of 186 recipes
+- [thai](../cuisines/thai.md): in 4 of 44 recipes
+- [indian](../cuisines/indian.md): in 13 of 198 recipes
 - [nigerian](../cuisines/nigerian.md): in 4 of 153 recipes
 
 ## Nutrition per 100 g
@@ -113,7 +114,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_25470](http://aims.fao.org/aos/agrovoc/c_25470) · [Britannica topic/coconut](https://www.britannica.com/topic/coconut)
 
-## Recipes (37)
+## Recipes (39)
 
 - [Homemade Coconut Milk](../../catalogue/recipes/h/homemade-coconut-milk.md)
 - [Gurudi (Nigerian Coconut Biscuit)](../../catalogue/recipes/g/gurudi-nigerian-coconut-biscuit.md)

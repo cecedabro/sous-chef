@@ -21,16 +21,18 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 36 recipes with whole milk have it, 3.9 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 15 of our 36 recipes with whole milk have it, 2.2 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 15 of our 36 recipes with whole milk have it, 2.1 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 10 of our 43 recipes with whole milk have it, 3.8 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 19 of our 43 recipes with whole milk have it, 2.2 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 18 of our 43 recipes with whole milk have it, 2.1 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 6 of our 43 recipes with whole milk have it, 3.3 times as often as by chance
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
-- **[egg yolk](../ingredients/egg-yolk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
+- **[egg yolk](../ingredients/egg-yolk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[challah](../ingredients/challah.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 3 of 94 recipes
+- [french](../cuisines/french.md): in 4 of 108 recipes
+- [italian](../cuisines/italian.md): in 3 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -75,7 +77,7 @@ That table has no number for these, so they come from another one: Folate (vitam
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (36)
+## Recipes (43)
 
 - [Eshabwe (Ugandan Milk Cream)](../../catalogue/recipes/e/eshabwe-ugandan-milk-cream.md)
 - [Ayib (Ethiopian Fresh Cheese)](../../catalogue/recipes/a/ayib-ethiopian-fresh-cheese.md)
@@ -83,8 +85,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Classic Vanilla Milkshake](../../catalogue/recipes/c/classic-vanilla-milkshake.md)
 - [Hot Chocolate with Cayenne](../../catalogue/recipes/h/hot-chocolate-with-cayenne.md)
 - [Mishti Doi (Bengali Sweetened Yogurt)](../../catalogue/recipes/m/mishti-doi-bengali-sweetened-yogurt.md)
+- [Southern Biscuits](../../catalogue/public-domain/southern-biscuits.md)
 - [Creamy Cornstarch Scrambled Eggs](../../catalogue/recipes/c/creamy-cornstarch-scrambled-eggs.md)
-- [Hazelnut and Black Raspberry Panna Cotta](../../catalogue/recipes/h/hazelnut-and-black-raspberry-panna-cotta.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

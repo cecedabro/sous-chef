@@ -17,17 +17,16 @@ decilitre: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[cinnamon](../ingredients/cinnamon.md)**: 11 of our 25 recipes with orange zest have it, 5.4 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 8 of our 25 recipes with orange zest have it, 7.8 times as often as by chance
-- **[allspice](../ingredients/allspice.md)**: 5 of our 25 recipes with orange zest have it, 17.0 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 6 of our 25 recipes with orange zest have it, 7.8 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 25 recipes with orange zest have it, 5.4 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 7 of our 25 recipes with orange zest have it, 5.2 times as often as by chance
-- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 25 recipes with orange zest have it, 14.2 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 11 of our 25 recipes with orange zest have it, 2.3 times as often as by chance
-- **[shortening](../ingredients/shortening.md)**: 3 of our 25 recipes with orange zest have it, 8.4 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 25 recipes with orange zest have it, 6.6 times as often as by chance
-- **[lemon zest](../ingredients/lemon-zest.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
+- **[cinnamon](../ingredients/cinnamon.md)**: 11 of our 26 recipes with orange zest have it, 5.3 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 8 of our 26 recipes with orange zest have it, 7.4 times as often as by chance
+- **[allspice](../ingredients/allspice.md)**: 5 of our 26 recipes with orange zest have it, 17.1 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 8 of our 26 recipes with orange zest have it, 5.8 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 6 of our 26 recipes with orange zest have it, 7.7 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 7 of our 26 recipes with orange zest have it, 5.5 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 3 of our 26 recipes with orange zest have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 26 recipes with orange zest have it, 13.3 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 12 of our 26 recipes with orange zest have it, 2.3 times as often as by chance
+- **[shortening](../ingredients/shortening.md)**: 3 of our 26 recipes with orange zest have it, 8.5 times as often as by chance
 - **[orange extract](../ingredients/orange-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[cranberry](../ingredients/cranberry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[lime zest](../ingredients/lime-zest.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -50,7 +49,7 @@ decilitre: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 8 of 473 recipes
+- [american](../cuisines/american.md): in 8 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -85,7 +84,7 @@ Orange peel, raw (raw; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.628. A nutrient that is not listed is not known.
 
-## Recipes (25)
+## Recipes (26)
 
 - [Basic Mulling Spice](../../catalogue/recipes/b/basic-mulling-spice.md)
 - [Mulling Spice with Anise](../../catalogue/recipes/m/mulling-spice-with-anise.md)

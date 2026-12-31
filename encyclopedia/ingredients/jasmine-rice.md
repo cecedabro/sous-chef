@@ -17,12 +17,13 @@ decilitre: about 78.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 7 recipes with jasmine rice have it, 13.2 times as often as by chance
 - **[thai basil](../ingredients/thai-basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
-- **[red curry paste](../ingredients/red-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
+- **[red curry paste](../ingredients/red-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[green curry paste](../ingredients/green-curry-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
-- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[lemongrass](../ingredients/lemongrass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[palm sugar](../ingredients/palm-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -65,13 +66,15 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 That table has no number for these, so they come from another one: Folate (vitamin B11): Rice, Jasmin, uncooked ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
-## Recipes (5)
+## Recipes (7)
 
 - [Waakyne (Ghanaian Rice and Beans)](../../catalogue/recipes/w/waakyne-ghanaian-rice-and-beans.md)
+- [Grilled Mackerel with Miso Soup and Squash](../../catalogue/public-domain/grilled-mackerel-with-miso-soup-and-squash.md)
 - [Salmon with Rice and Sauce](../../catalogue/recipes/s/salmon-with-rice-and-sauce.md)
 - [Stuffed Kabocha Squash](../../catalogue/recipes/s/stuffed-kabocha-squash.md)
 - [Salted Fish Fried Rice](../../catalogue/recipes/s/salted-fish-fried-rice.md)
 - [Yeung Chow Fried Rice](../../catalogue/recipes/y/yeung-chow-fried-rice.md)
+- [Panang-Style Beef Curry](../../catalogue/public-domain/panang-style-beef-curry.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -25,10 +25,10 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[basil](../ingredients/basil.md)**: 4 of our 18 recipes with pine nut have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[raisin](../ingredients/raisin.md)**: 5 of our 18 recipes with pine nut have it, 10.6 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 10 of our 18 recipes with pine nut have it, 3.7 times as often as by chance
-- **[mint](../ingredients/mint.md)**: 3 of our 18 recipes with pine nut have it, 9.7 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 4 of our 18 recipes with pine nut have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[raisin](../ingredients/raisin.md)**: 5 of our 18 recipes with pine nut have it, 11.0 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 10 of our 18 recipes with pine nut have it, 3.6 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 3 of our 18 recipes with pine nut have it, 9.8 times as often as by chance
 - **[grape leaf](../ingredients/grape-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[currant](../ingredients/currant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[sardine](../ingredients/sardine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -41,7 +41,7 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 6 of 164 recipes
+- [italian](../cuisines/italian.md): in 6 of 211 recipes
 
 ## Nutrition per 100 g
 

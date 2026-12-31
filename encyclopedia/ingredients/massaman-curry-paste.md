@@ -48,5 +48,9 @@ Curry paste (as-sold; borrowed from curry paste).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 10.131. A nutrient that is not listed is not known.
 
+## Recipes (1)
+
+- [Chicken Satay with Peanut Sauce](../../catalogue/public-domain/chicken-satay.md)
+
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

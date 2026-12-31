@@ -29,30 +29,30 @@ decilitre: about 65.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[leek](../ingredients/leek.md)**: 8 of our 11 recipes with celeriac have it, 46.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[carrot](../ingredients/carrot.md)**: 8 of our 11 recipes with celeriac have it, 11.9 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 11 recipes with celeriac have it, 14.5 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 11 recipes with celeriac have it, 14.3 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 4 of our 11 recipes with celeriac have it, 5.2 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 9 of our 12 recipes with celeriac have it, 46.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[carrot](../ingredients/carrot.md)**: 9 of our 12 recipes with celeriac have it, 11.7 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 7 of our 12 recipes with celeriac have it, 13.0 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 12 recipes with celeriac have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[potato](../ingredients/potato.md)**: 5 of our 12 recipes with celeriac have it, 5.8 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 12 recipes with celeriac have it, 13.5 times as often as by chance
 - **[parsley root](../ingredients/parsley-root.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); in 1 of our own recipes
 - **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[jerusalem artichoke](../ingredients/jerusalem-artichoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[kohlrabi](../ingredients/kohlrabi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[celery](../ingredients/celery.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
 ## In threes
 
+- [carrot](../ingredients/carrot.md) + [celeriac](../ingredients/celeriac.md) + [leek](../ingredients/leek.md): 8 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [celeriac](../ingredients/celeriac.md): 7 recipes
-- [carrot](../ingredients/carrot.md) + [celeriac](../ingredients/celeriac.md) + [leek](../ingredients/leek.md): 7 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [celeriac](../ingredients/celeriac.md) + [leek](../ingredients/leek.md): 6 recipes
-- [carrot](../ingredients/carrot.md) + [celeriac](../ingredients/celeriac.md) + [potato](../ingredients/potato.md): 4 recipes
-- [celeriac](../ingredients/celeriac.md) + [leek](../ingredients/leek.md) + [potato](../ingredients/potato.md): 4 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [celeriac](../ingredients/celeriac.md) + [celery](../ingredients/celery.md): 3 recipes
+- [carrot](../ingredients/carrot.md) + [celeriac](../ingredients/celeriac.md) + [potato](../ingredients/potato.md): 5 recipes
+- [celeriac](../ingredients/celeriac.md) + [leek](../ingredients/leek.md) + [potato](../ingredients/potato.md): 5 recipes
+- [carrot](../ingredients/carrot.md) + [celeriac](../ingredients/celeriac.md) + [celery](../ingredients/celery.md): 4 recipes
 
 ## In spice mixes and flavour bases
 
@@ -73,6 +73,10 @@ spring. Source: [Fruit and vegetables calendar of the European Commission](../..
 Celery roots are available year-round with a peak in the fall and winter.
 
 From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Celery_Root), CC BY-SA 4.0.
+
+## Cuisines that use it most
+
+- [dutch](../cuisines/dutch.md): in 3 of 53 recipes
 
 ## Nutrition per 100 g
 
@@ -120,7 +124,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/celeriac](https://www.britannica.com/plant/celeriac) · [GBIF 5539782](https://www.gbif.org/species/5539782) · [World Flora Online wfo-0000750851](https://www.worldfloraonline.org/taxon/wfo-0000750851)
 
-## Recipes (11)
+## Recipes (12)
 
 - [Selderijsalade](../../catalogue/recipes/nl/selderijsalade.md)
 - [Erwtensoep (Split Pea Soup)](../../catalogue/recipes/e/erwtensoep-split-pea-soup.md)

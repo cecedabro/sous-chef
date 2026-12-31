@@ -21,11 +21,11 @@ Brewed beverage made from seeds of Coffea genus. [Wikipedia](https://en.wikipedi
 
 ## Goes with
 
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 3 of our 7 recipes with coffee have it, 28.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[nutmeg](../ingredients/nutmeg.md)**: 4 of our 7 recipes with coffee have it, 14.0 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 7 recipes with coffee have it, 7.0 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 4 of our 10 recipes with coffee have it, 28.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[nutmeg](../ingredients/nutmeg.md)**: 5 of our 10 recipes with coffee have it, 12.0 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 10 recipes with coffee have it, 5.0 times as often as by chance
 - **[cream liqueur](../ingredients/cream-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
-- **[whipped cream](../ingredients/whipped-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[whipped cream](../ingredients/whipped-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[coffee liqueur](../ingredients/coffee-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[ladyfinger](../ingredients/ladyfinger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[chocolate syrup](../ingredients/chocolate-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -87,15 +87,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/coffee](https://www.britannica.com/topic/coffee)
 
-## Recipes (7)
+## Recipes (10)
 
+- [Coconut Oil Coffee](../../catalogue/public-domain/coconut-oil-coffee.md)
+- [Irish Coffee](../../catalogue/public-domain/irish-coffee.md)
+- [Chocolate Cake](../../catalogue/public-domain/chocolate-cake.md)
 - [Cola de Mono](../../catalogue/recipes/c/cola-de-mono.md)
 - [Gingerbread Pancakes II](../../catalogue/recipes/g/gingerbread-pancakes-ii.md)
 - [Instant Chocolate Mousse](../../catalogue/recipes/i/instant-chocolate-mousse.md)
 - [Chokladboll (Swedish Chocolate Balls)](../../catalogue/recipes/c/chokladboll-swedish-chocolate-balls.md)
 - [Fred Steak Marinade](../../catalogue/recipes/f/fred-steak-marinade.md)
-- [Mincemeat](../../catalogue/recipes/m/mincemeat.md)
-- [Soft Spice Cookie](../../catalogue/recipes/s/soft-spice-cookie.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -22,19 +22,22 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[dijon mustard](../ingredients/dijon-mustard.md)**: 3 of our 16 recipes with red wine vinegar have it, 16.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 16 recipes with red wine vinegar have it, 34.3 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 10 of our 16 recipes with red wine vinegar have it, 4.2 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 4 of our 16 recipes with red wine vinegar have it, 9.2 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 4 of our 16 recipes with red wine vinegar have it, 8.7 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 4 of our 16 recipes with red wine vinegar have it, 7.2 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 5 of our 16 recipes with red wine vinegar have it, 4.8 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 16 recipes with red wine vinegar have it, 5.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 12 of our 18 recipes with red wine vinegar have it, 4.3 times as often as by chance
+- **[dijon mustard](../ingredients/dijon-mustard.md)**: 3 of our 18 recipes with red wine vinegar have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 18 recipes with red wine vinegar have it, 30.2 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 5 of our 18 recipes with red wine vinegar have it, 9.1 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 4 of our 18 recipes with red wine vinegar have it, 8.6 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 3 of our 18 recipes with red wine vinegar have it, 10.9 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 4 of our 18 recipes with red wine vinegar have it, 6.4 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 6 of our 18 recipes with red wine vinegar have it, 3.8 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 5 of our 18 recipes with red wine vinegar have it, 4.4 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 18 recipes with red wine vinegar have it, 4.9 times as often as by chance
 - **[red onion](../ingredients/red-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 
 ## In threes
 
 - [bay leaf](../ingredients/bay-leaf.md) + [cumin](../ingredients/cumin.md) + [red wine vinegar](../ingredients/red-wine-vinegar.md): 3 recipes
+- [cucumber](../ingredients/cucumber.md) + [red wine vinegar](../ingredients/red-wine-vinegar.md) + [tomato](../ingredients/tomato.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -75,16 +78,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 That table has no number for these, so they come from another one: Saturated fat: Vinegar, red wine ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
-## Recipes (16)
+## Recipes (18)
 
 - [Basic Vinaigrette](../../catalogue/recipes/b/basic-vinaigrette.md)
 - [Sprout Salad](../../catalogue/recipes/s/sprout-salad.md)
 - [Steak, Bacon, and Arugula Salad](../../catalogue/recipes/s/steak-bacon-and-arugula-salad.md)
 - [Grilled Radicchio with Bacon Dressing](../../catalogue/recipes/g/grilled-radicchio-with-bacon-dressing.md)
+- [Chicken in Red Wine Vinegar Sauce](../../catalogue/public-domain/chicken-in-red-wine-vinegar-sauce.md)
 - [Middle Eastern Lamb Kabobs](../../catalogue/recipes/m/middle-eastern-lamb-kabobs.md)
 - [Sweet and Sour Sauce](../../catalogue/recipes/s/sweet-and-sour-sauce.md)
 - [Cuban Picadillo](../../catalogue/recipes/c/cuban-picadillo.md)
-- [Spinach Salad](../../catalogue/recipes/s/spinach-salad.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

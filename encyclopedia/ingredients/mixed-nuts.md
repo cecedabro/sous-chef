@@ -22,17 +22,17 @@ decilitre: about 57.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 18 of our 33 recipes with mixed nuts have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[baking soda](../ingredients/baking-soda.md)**: 7 of our 33 recipes with mixed nuts have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[baking powder](../ingredients/baking-powder.md)**: 12 of our 33 recipes with mixed nuts have it, 6.8 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 33 recipes with mixed nuts have it, 12.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cinnamon](../ingredients/cinnamon.md)**: 13 of our 33 recipes with mixed nuts have it, 4.8 times as often as by chance
-- **[cocoa mass](../ingredients/cocoa-mass.md)**: 3 of our 33 recipes with mixed nuts have it, 42.9 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 17 of our 33 recipes with mixed nuts have it, 2.7 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 17 of our 33 recipes with mixed nuts have it, 2.6 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 33 recipes with mixed nuts have it, 5.9 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 5 of our 33 recipes with mixed nuts have it, 5.8 times as often as by chance
-- **[yeast](../ingredients/yeast.md)**: 3 of our 33 recipes with mixed nuts have it, 7.0 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 19 of our 34 recipes with mixed nuts have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[baking soda](../ingredients/baking-soda.md)**: 7 of our 34 recipes with mixed nuts have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[baking powder](../ingredients/baking-powder.md)**: 12 of our 34 recipes with mixed nuts have it, 6.7 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 14 of our 34 recipes with mixed nuts have it, 5.1 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 4 of our 34 recipes with mixed nuts have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[flour](../ingredients/flour.md)**: 18 of our 34 recipes with mixed nuts have it, 2.7 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 18 of our 34 recipes with mixed nuts have it, 2.7 times as often as by chance
+- **[cocoa mass](../ingredients/cocoa-mass.md)**: 3 of our 34 recipes with mixed nuts have it, 45.4 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 6 of our 34 recipes with mixed nuts have it, 6.0 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 5 of our 34 recipes with mixed nuts have it, 5.8 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 3 of our 34 recipes with mixed nuts have it, 7.3 times as often as by chance
 - **[pretzel](../ingredients/pretzel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[mixed fruit](../ingredients/mixed-fruit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -44,13 +44,14 @@ decilitre: about 57.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## In threes
 
-- [cinnamon](../ingredients/cinnamon.md) + [mixed nuts](../ingredients/mixed-nuts.md) + [vanilla extract](../ingredients/vanilla-extract.md): 6 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [mixed nuts](../ingredients/mixed-nuts.md) + [raisin](../ingredients/raisin.md): 5 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [mixed nuts](../ingredients/mixed-nuts.md) + [vanilla extract](../ingredients/vanilla-extract.md): 7 recipes
+- [cinnamon](../ingredients/cinnamon.md) + [mixed nuts](../ingredients/mixed-nuts.md) + [raisin](../ingredients/raisin.md): 6 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [mixed nuts](../ingredients/mixed-nuts.md): 3 recipes
+- [mixed nuts](../ingredients/mixed-nuts.md) + [raisin](../ingredients/raisin.md) + [vanilla extract](../ingredients/vanilla-extract.md): 3 recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 10 of 473 recipes
+- [american](../cuisines/american.md): in 10 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -94,7 +95,7 @@ That table has no number for these, so they come from another one: Fibre: Mixed 
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (33)
+## Recipes (34)
 
 - [Choco-koekjescake](../../catalogue/recipes/nl/choco-koekjescake.md)
 - [Cherry Cobbler in a Crock Pot](../../catalogue/recipes/c/cherry-cobbler-in-a-crock-pot.md)

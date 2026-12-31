@@ -76,8 +76,9 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [AGROVOC c_10115](http://aims.fao.org/aos/agrovoc/c_10115) · [Britannica topic/cornflake](https://www.britannica.com/topic/cornflake)
 
-## Recipes (3)
+## Recipes (4)
 
+- [Desert roses](../../catalogue/public-domain/desert-roses.md)
 - [Jamaican Chicken Fingers with Honey-Mustard Sauce](../../catalogue/recipes/j/jamaican-chicken-fingers-with-honey-mustard-sauce.md)
 - [Breaded Potato Wedges](../../catalogue/recipes/b/breaded-potato-wedges.md)
 - [Oven-Fried Chicken Breasts](../../catalogue/recipes/o/oven-fried-chicken-breasts.md)

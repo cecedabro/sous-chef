@@ -17,14 +17,14 @@ decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 37 of our 55 recipes with yeast have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[milk](../ingredients/milk.md)**: 23 of our 55 recipes with yeast have it, 3.7 times as often as by chance
-- **[black cumin](../ingredients/black-cumin.md)**: 3 of our 55 recipes with yeast have it, 57.9 times as often as by chance
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 3 of our 55 recipes with yeast have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[raisin](../ingredients/raisin.md)**: 7 of our 55 recipes with yeast have it, 4.9 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 7 of our 55 recipes with yeast have it, 3.6 times as often as by chance
-- **[semolina](../ingredients/semolina.md)**: 3 of our 55 recipes with yeast have it, 8.6 times as often as by chance
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 55 recipes with yeast have it, 7.0 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 38 of our 56 recipes with yeast have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[milk](../ingredients/milk.md)**: 23 of our 56 recipes with yeast have it, 3.5 times as often as by chance
+- **[black cumin](../ingredients/black-cumin.md)**: 3 of our 56 recipes with yeast have it, 62.0 times as often as by chance
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 3 of our 56 recipes with yeast have it, 9.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[raisin](../ingredients/raisin.md)**: 7 of our 56 recipes with yeast have it, 4.9 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 7 of our 56 recipes with yeast have it, 3.8 times as often as by chance
+- **[semolina](../ingredients/semolina.md)**: 3 of our 56 recipes with yeast have it, 9.2 times as often as by chance
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 56 recipes with yeast have it, 7.3 times as often as by chance
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
@@ -77,7 +77,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica science/yeast-fungus](https://www.britannica.com/science/yeast-fungus)
 
-## Recipes (55)
+## Recipes (56)
 
 - [Preparing Yeast](../../catalogue/recipes/p/preparing-yeast.md)
 - [Duonos Gira (Lithuanian Rye Drink)](../../catalogue/recipes/d/duonos-gira-lithuanian-rye-drink.md)

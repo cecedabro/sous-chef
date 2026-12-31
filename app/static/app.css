@@ -649,6 +649,12 @@ dialog h2 {
   display: block;
   line-height: 1.35;
 }
+.tile small.have {
+  color: var(--ok);
+}
+.tile small.low {
+  color: var(--low);
+}
 .tile .pic, .dish .faces {
   transition: transform var(--quick);
 }
@@ -2019,6 +2025,31 @@ button.time.done {
 .turn .btn.main {
   flex: 2;
 }
+/* A picture to judge: whole and as large as fits, with the buttons still in sight */
+.canvas {
+  display: grid;
+  place-items: center;
+  height: min(100vw - 28px, 100dvh - 280px, 560px);
+  min-height: 230px;
+  margin: 8px 0;
+  border-radius: var(--r);
+  background: var(--tile);
+  overflow: hidden;
+}
+.canvas img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+.canvas.less {
+  height: 200px;
+  min-height: 0;
+}
+.one-step .display {
+  font-size: var(--t-h2);
+  margin: 4px 0;
+}
 .btn.wide {
   width: 100%;
   max-width: 420px;
@@ -2429,7 +2460,7 @@ input.short {
   color: var(--soft);
   font-size: var(--t-small);
 }
-.field input {
+.field input, .field textarea {
   width: 100%;
 }
 .wide {

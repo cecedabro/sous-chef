@@ -63,8 +63,9 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 [GBIF 5568446](https://www.gbif.org/species/5568446) · [NCBI taxonomy 330163](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=330163) · [World Flora Online wfo-0000658867](https://www.worldfloraonline.org/taxon/wfo-0000658867)
 
-## Recipes (1)
+## Recipes (2)
 
+- [Frijol con puerco](../../catalogue/public-domain/frijol-con-puerco.md)
 - [Enchiladas Rojas](../../catalogue/recipes/e/enchiladas-rojas.md)
 
 ---

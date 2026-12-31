@@ -21,15 +21,15 @@ tablespoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[ice cream](../ingredients/ice-cream.md)**: 4 of our 22 recipes with whipped cream have it, 51.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[chocolate syrup](../ingredients/chocolate-syrup.md)**: 3 of our 22 recipes with whipped cream have it, 72.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[strawberry](../ingredients/strawberry.md)**: 5 of our 22 recipes with whipped cream have it, 28.4 times as often as by chance
-- **[raspberry jam](../ingredients/raspberry-jam.md)**: 3 of our 22 recipes with whipped cream have it, 72.4 times as often as by chance
-- **[hazelnut](../ingredients/hazelnut.md)**: 3 of our 22 recipes with whipped cream have it, 44.6 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 4 of our 22 recipes with whipped cream have it, 11.2 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 22 recipes with whipped cream have it, 5.9 times as often as by chance
+- **[ice cream](../ingredients/ice-cream.md)**: 4 of our 23 recipes with whipped cream have it, 53.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[chocolate syrup](../ingredients/chocolate-syrup.md)**: 3 of our 23 recipes with whipped cream have it, 75.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[strawberry](../ingredients/strawberry.md)**: 5 of our 23 recipes with whipped cream have it, 28.7 times as often as by chance
+- **[raspberry jam](../ingredients/raspberry-jam.md)**: 3 of our 23 recipes with whipped cream have it, 67.1 times as often as by chance
+- **[hazelnut](../ingredients/hazelnut.md)**: 3 of our 23 recipes with whipped cream have it, 43.1 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 4 of our 23 recipes with whipped cream have it, 10.5 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 23 recipes with whipped cream have it, 5.9 times as often as by chance
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
-- **[coffee](../ingredients/coffee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[coffee](../ingredients/coffee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[espresso](../ingredients/espresso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[vanilla ice cream](../ingredients/vanilla-ice-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
@@ -87,8 +87,9 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (22)
+## Recipes (23)
 
+- [Irish Coffee](../../catalogue/public-domain/irish-coffee.md)
 - [Banana Split I](../../catalogue/recipes/b/banana-split-i.md)
 - [Banana Split II](../../catalogue/recipes/b/banana-split-ii.md)
 - [Ultimate Kahlua Brownies](../../catalogue/recipes/u/ultimate-kahlua-brownies.md)
@@ -96,7 +97,6 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Strawberry Milkshake](../../catalogue/recipes/s/strawberry-milkshake.md)
 - [Strawberry Pie](../../catalogue/recipes/s/strawberry-pie.md)
 - [Ambrosia Fruit Salad](../../catalogue/recipes/a/ambrosia-fruit-salad.md)
-- [Chocolate Pear Bake](../../catalogue/recipes/c/chocolate-pear-bake.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

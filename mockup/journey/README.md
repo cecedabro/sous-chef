@@ -223,3 +223,9 @@ The app itself, with a pretend kitchen: the last part of mock-up 23. Quick picks
 
 ![Phone](28-the-filter-with-four-parts/phone.png)
 ![Laptop](28-the-filter-with-four-parts/laptop.png)
+
+## 29. Pictures to judge (31 December 2026)
+
+The app itself, with a made-up round of pictures that are in the app already. From left to right: the link on Me, one picture, "paint again" with the proposal filled in, the next picture with Undo, all pictures, and the question before the rest of a group is kept.
+
+![Phone](29-pictures-to-judge/phone.png)

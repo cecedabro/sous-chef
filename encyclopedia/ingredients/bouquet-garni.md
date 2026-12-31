@@ -17,7 +17,7 @@ Herb mixture used in cooking. [Wikipedia](https://en.wikipedia.org/wiki/Bouquet_
 
 ## Goes with
 
-- **[shallot](../ingredients/shallot.md)**: 3 of our 7 recipes with bouquet garni have it, 22.5 times as often as by chance
+- **[shallot](../ingredients/shallot.md)**: 3 of our 7 recipes with bouquet garni have it, 22.8 times as often as by chance
 - **[pork rind](../ingredients/pork-rind.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[duck leg](../ingredients/duck-leg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -33,7 +33,7 @@ Herb mixture used in cooking. [Wikipedia](https://en.wikipedia.org/wiki/Bouquet_
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 6 of 94 recipes
+- [french](../cuisines/french.md): in 6 of 108 recipes
 
 ## Nutrition per 100 g
 

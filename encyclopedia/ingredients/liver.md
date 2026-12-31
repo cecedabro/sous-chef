@@ -53,8 +53,9 @@ Liver (average of beef, veal, pork), raw (raw; same food).
 
 Source: [Swiss Food Composition Database 7.1](../../data/sources/swiss-food-table/source.yaml), food 10377. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
+- [Liver Pate](../../catalogue/public-domain/liverpate.md)
 - [Liver Kebabs](../../catalogue/recipes/l/liver-kebabs.md)
 
 ---

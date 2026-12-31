@@ -29,8 +29,8 @@ decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 
 ## Goes with
 
-- **[ketchup](../ingredients/ketchup.md)**: 3 of our 9 recipes with whisky have it, 22.8 times as often as by chance
-- **[lemon](../ingredients/lemon.md)**: 3 of our 9 recipes with whisky have it, 8.5 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 3 of our 9 recipes with whisky have it, 23.4 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 3 of our 9 recipes with whisky have it, 8.4 times as often as by chance
 
 ## Nutrition per 100 g
 

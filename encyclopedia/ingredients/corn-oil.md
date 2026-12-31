@@ -62,8 +62,9 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/corn-oil](https://www.britannica.com/topic/corn-oil)
 
-## Recipes (6)
+## Recipes (7)
 
+- [Chicharrones](../../catalogue/public-domain/chicharrones.md)
 - [Afghan Bread](../../catalogue/recipes/a/afghan-bread.md)
 - [Yeung Chow Fried Rice](../../catalogue/recipes/y/yeung-chow-fried-rice.md)
 - [Fried Rice (Vegetarian)](../../catalogue/recipes/f/fried-rice-vegetarian.md)

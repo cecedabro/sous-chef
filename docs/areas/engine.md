@@ -126,6 +126,17 @@ Always show the state and the name of the food: soybeans are "raw" in the table 
 - `filters.warm(steps)` works out once what each choice says of every dish, about a second. Call it in the background when the app starts. After that all groups together take about 1 ms on the Mac, and 4 to 6 ms for a new choice, a new search or a change in the kitchen.
 - `Wish(per_100={'iron': (2, None)})`: per 100 g also takes the vitamins and minerals of the filter, in the unit of `k.nutrients[n]`, compared with 2 decimals. Not in `kitchen.PER_100`, so nobody can make it a standard. Never call a dish a "source of" or "rich in" something.
 
+## Soup, a kind of dish: the names
+
+| Name | Input | Example answer |
+|---|---|---|
+| `Wish(dish='soup')` | `''` or one of `filters.DISHES` | every soup, also a borscht or a chowder. For a quick pick: `({'dish': 'soup'}, picture)` |
+| `filters.counts(...)['dish']` | as the other groups | `{'': Count(...), 'soup': Count(shown=231, ...)}` |
+| `finder.asked(text)` | the search box | `'tomatensoep'` and `'tomato soup'` → `(['tomato'], ['soup'], False)`. `read` stays for the lines of a recipe, where a can of tomato soup is one thing |
+| `finder.soups` | | the recipes that are a soup, from `engine.recipe_text.is_soup(category, title)`. A new wrong one goes in `NO_SOUP` |
+
+"ramen" typed alone is the dish: a title with the word, or ramen noodles in it. Titles first.
+
 ## Decisions
 
 | # | Date | Decision | Status |
@@ -168,3 +179,4 @@ Always show the state and the name of the food: soybeans are "raw" in the table 
 | E36 | 2026-12-28 | One serving over 1,000 kcal (half a day on the EU food label) or over 1 kg is doubtful: shown with that sentence, and unknown for the filters per serving | Proposed. 41 recipes, 37 by energy and 4 by weight |
 | E37 | 2026-12-28 | One normal portion uses the same weight as the numbers per 100 g. Changes E29, which asked a weight for everything that matters | Proposed |
 | E38 | 2026-12-28 | A fourth stock level: have, medium, low, gone. Cédric asked for medium. Cooking with something takes one step, so a full pack is gone after three dishes instead of two. Only low and gone go to the shopping list; medium counts as in stock | Proposed |
+| E39 | 2026-12-30 | A soup is what the category or a known name says, without stock, broth and what goes into a soup. "soup" and "soep" find all of them, and a soup counts as dinner. With a food in front, soups with that food, the ones named after it first | Proposed |

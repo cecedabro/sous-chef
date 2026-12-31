@@ -23,18 +23,18 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 379 of our 823 recipes with egg have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[baking powder](../ingredients/baking-powder.md)**: 148 of our 823 recipes with egg have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 163 of our 823 recipes with egg have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[baking soda](../ingredients/baking-soda.md)**: 87 of our 823 recipes with egg have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[milk](../ingredients/milk.md)**: 218 of our 823 recipes with egg have it, 2.4 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 35 of our 823 recipes with egg have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 70 of our 823 recipes with egg have it, 2.8 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 57 of our 823 recipes with egg have it, 3.1 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 85 of our 823 recipes with egg have it, 2.0 times as often as by chance
-- **[shortening](../ingredients/shortening.md)**: 35 of our 823 recipes with egg have it, 3.0 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 32 of our 823 recipes with egg have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[ricotta](../ingredients/ricotta.md)**: 21 of our 823 recipes with egg have it, 3.7 times as often as by chance
+- **[flour](../ingredients/flour.md)**: 415 of our 916 recipes with egg have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[baking powder](../ingredients/baking-powder.md)**: 160 of our 916 recipes with egg have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 169 of our 916 recipes with egg have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[baking soda](../ingredients/baking-soda.md)**: 94 of our 916 recipes with egg have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[milk](../ingredients/milk.md)**: 248 of our 916 recipes with egg have it, 2.3 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 35 of our 916 recipes with egg have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 75 of our 916 recipes with egg have it, 2.8 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 60 of our 916 recipes with egg have it, 3.0 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 89 of our 916 recipes with egg have it, 2.0 times as often as by chance
+- **[shortening](../ingredients/shortening.md)**: 36 of our 916 recipes with egg have it, 2.9 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 33 of our 916 recipes with egg have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[ricotta](../ingredients/ricotta.md)**: 23 of our 916 recipes with egg have it, 3.6 times as often as by chance
 - **[muscovado sugar](../ingredients/muscovado-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[serrano chili](../ingredients/serrano-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
@@ -50,9 +50,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Egg), CC BY
 
 ## Cuisines that use it most
 
-- [german](../cuisines/german.md): in 17 of 26 recipes
-- [austrian](../cuisines/austrian.md): in 22 of 35 recipes
-- [spanish](../cuisines/spanish.md): in 12 of 34 recipes
+- [austrian](../cuisines/austrian.md): in 26 of 39 recipes
+- [german](../cuisines/german.md): in 20 of 31 recipes
+- [spanish](../cuisines/spanish.md): in 15 of 43 recipes
 
 ## Nutrition per 100 g
 
@@ -100,7 +100,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/egg-food](https://www.britannica.com/topic/egg-food) · [FoodOn 00001274](http://purl.obolibrary.org/obo/FOODON_00001274)
 
-## Recipes (823)
+## Recipes (916)
 
 - [Hard Cooked Eggs](../../catalogue/recipes/h/hard-cooked-eggs.md)
 - [Surinaamse roti](../../catalogue/recipes/nl/surinaamse-roti.md)

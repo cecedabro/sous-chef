@@ -32,36 +32,36 @@ piece large: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 202
 
 ## Goes with
 
-- **[spring onion](../ingredients/spring-onion.md)**: 11 of our 54 recipes with shrimp have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[rice](../ingredients/rice.md)**: 11 of our 54 recipes with shrimp have it, 4.7 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 54 recipes with shrimp have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[pork](../ingredients/pork.md)**: 5 of our 54 recipes with shrimp have it, 9.1 times as often as by chance
-- **[habanero](../ingredients/habanero.md)**: 4 of our 54 recipes with shrimp have it, 10.2 times as often as by chance
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 54 recipes with shrimp have it, 15.7 times as often as by chance
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 54 recipes with shrimp have it, 13.9 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 6 of our 54 recipes with shrimp have it, 4.7 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 19 of our 54 recipes with shrimp have it, 1.9 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 3 of our 54 recipes with shrimp have it, 9.4 times as often as by chance
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 3 of our 54 recipes with shrimp have it, 8.4 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 11 of our 54 recipes with shrimp have it, 2.5 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 12 of our 57 recipes with shrimp have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[squid](../ingredients/squid.md)**: 3 of our 57 recipes with shrimp have it, 48.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[rice](../ingredients/rice.md)**: 12 of our 57 recipes with shrimp have it, 5.0 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 57 recipes with shrimp have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[pork](../ingredients/pork.md)**: 5 of our 57 recipes with shrimp have it, 9.4 times as often as by chance
+- **[habanero](../ingredients/habanero.md)**: 4 of our 57 recipes with shrimp have it, 10.1 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 13 of our 57 recipes with shrimp have it, 2.8 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 20 of our 57 recipes with shrimp have it, 2.0 times as often as by chance
+- **[chili sauce](../ingredients/chili-sauce.md)**: 3 of our 57 recipes with shrimp have it, 13.5 times as often as by chance
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 57 recipes with shrimp have it, 13.5 times as often as by chance
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 57 recipes with shrimp have it, 12.8 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 6 of our 57 recipes with shrimp have it, 4.7 times as often as by chance
 - **[italian sausage](../ingredients/italian-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[cocktail sauce](../ingredients/cocktail-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
-- **[squid](../ingredients/squid.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
-- **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
+- **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 5 of 35 recipes
-- [indonesian](../cuisines/indonesian.md): in 3 of 36 recipes
-- [japanese](../cuisines/japanese.md): in 3 of 40 recipes
+- [chinese](../cuisines/chinese.md): in 5 of 41 recipes
+- [indonesian](../cuisines/indonesian.md): in 3 of 37 recipes
+- [japanese](../cuisines/japanese.md): in 3 of 46 recipes
 
 ## Nutrition per 100 g
 
@@ -103,7 +103,7 @@ That table has no number for these, so they come from another one: Iron: Shrimps
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (54)
+## Recipes (57)
 
 - [Firecracker Grilled Shrimp](../../catalogue/recipes/f/firecracker-grilled-shrimp.md)
 - [Sieuw mai](../../catalogue/recipes/nl/sieuw-mai.md)

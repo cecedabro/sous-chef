@@ -17,18 +17,17 @@ decilitre: about 12.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[oregano](../ingredients/oregano.md)**: 8 of our 26 recipes with marjoram have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[thyme](../ingredients/thyme.md)**: 9 of our 26 recipes with marjoram have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[savory](../ingredients/savory.md)**: 3 of our 26 recipes with marjoram have it, 28.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[parsley](../ingredients/parsley.md)**: 10 of our 26 recipes with marjoram have it, 4.7 times as often as by chance
-- **[potato](../ingredients/potato.md)**: 9 of our 26 recipes with marjoram have it, 5.0 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 4 of our 26 recipes with marjoram have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[beef](../ingredients/beef.md)**: 4 of our 26 recipes with marjoram have it, 7.3 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 3 of our 26 recipes with marjoram have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[beef stock](../ingredients/beef-stock.md)**: 3 of our 26 recipes with marjoram have it, 8.5 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 26 recipes with marjoram have it, 5.7 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 5 of our 26 recipes with marjoram have it, 4.4 times as often as by chance
-- **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes
+- **[oregano](../ingredients/oregano.md)**: 9 of our 30 recipes with marjoram have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[thyme](../ingredients/thyme.md)**: 10 of our 30 recipes with marjoram have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[savory](../ingredients/savory.md)**: 3 of our 30 recipes with marjoram have it, 27.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[rosemary](../ingredients/rosemary.md)**: 5 of our 30 recipes with marjoram have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[potato](../ingredients/potato.md)**: 10 of our 30 recipes with marjoram have it, 4.6 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 10 of our 30 recipes with marjoram have it, 4.1 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 4 of our 30 recipes with marjoram have it, 6.4 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 3 of our 30 recipes with marjoram have it, 7.5 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 3 of our 30 recipes with marjoram have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 30 recipes with marjoram have it, 4.8 times as often as by chance
+- **[sage](../ingredients/sage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 2 of our own recipes
 - **[fennel seed](../ingredients/fennel-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[split pea](../ingredients/split-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[sausage casing](../ingredients/sausage-casing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
@@ -39,12 +38,12 @@ decilitre: about 12.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## In threes
 
+- [marjoram](../ingredients/marjoram.md) + [oregano](../ingredients/oregano.md) + [thyme](../ingredients/thyme.md): 6 recipes
 - [marjoram](../ingredients/marjoram.md) + [parsley](../ingredients/parsley.md) + [potato](../ingredients/potato.md): 6 recipes
-- [marjoram](../ingredients/marjoram.md) + [oregano](../ingredients/oregano.md) + [thyme](../ingredients/thyme.md): 5 recipes
 - [carrot](../ingredients/carrot.md) + [marjoram](../ingredients/marjoram.md) + [potato](../ingredients/potato.md): 4 recipes
+- [marjoram](../ingredients/marjoram.md) + [oregano](../ingredients/oregano.md) + [rosemary](../ingredients/rosemary.md): 4 recipes
 - [garlic powder](../ingredients/garlic-powder.md) + [marjoram](../ingredients/marjoram.md) + [thyme](../ingredients/thyme.md): 3 recipes
 - [marjoram](../ingredients/marjoram.md) + [oregano](../ingredients/oregano.md) + [parsley](../ingredients/parsley.md): 3 recipes
-- [marjoram](../ingredients/marjoram.md) + [oregano](../ingredients/oregano.md) + [rosemary](../ingredients/rosemary.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -62,7 +61,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Marjoram), 
 
 ## Cuisines that use it most
 
-- [austrian](../cuisines/austrian.md): in 4 of 35 recipes
+- [austrian](../cuisines/austrian.md): in 5 of 39 recipes
 
 ## Nutrition per 100 g
 
@@ -110,16 +109,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_34636](http://aims.fao.org/aos/agrovoc/c_34636) · [Britannica plant/marjoram](https://www.britannica.com/plant/marjoram) · [GBIF 2926615](https://www.gbif.org/species/2926615) · [NCBI taxonomy 268884](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=268884) · [World Flora Online wfo-0000260658](https://www.worldfloraonline.org/taxon/wfo-0000260658)
 
-## Recipes (26)
+## Recipes (30)
 
+- [Fried Anglerfish fillet](../../catalogue/public-domain/fried-anglerfish-fillet.md)
+- [Tiroler Gröstl](../../catalogue/public-domain/tiroler-groestl.md)
 - [Yemenite Charoset I](../../catalogue/recipes/y/yemenite-charoset-i.md)
 - [Grilled Steak](../../catalogue/recipes/g/grilled-steak.md)
 - [Chicken Soup with Rice and Potatoes](../../catalogue/recipes/c/chicken-soup-with-rice-and-potatoes.md)
 - [Italian Seasoning](../../catalogue/recipes/i/italian-seasoning.md)
 - [Neapolitan Anchovy Sauce](../../catalogue/recipes/n/neapolitan-anchovy-sauce.md)
 - [Aardappelpannenkoekje](../../catalogue/recipes/nl/aardappelpannenkoekje.md)
-- [Courgette op de barbecue](../../catalogue/recipes/nl/courgette-op-de-barbecue.md)
-- [Tomaten op de barbecue](../../catalogue/recipes/nl/tomaten-op-de-barbecue.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

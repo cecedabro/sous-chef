@@ -15,9 +15,13 @@ piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
+## Goes with
+
+- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 9 recipes with sweet onion have it, 9.0 times as often as by chance
+
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 473 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -50,15 +54,16 @@ Onions, sweet, raw (raw; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 170008. A nutrient that is not listed is not known.
 
-## Recipes (7)
+## Recipes (9)
 
 - [Reuben Sandwich](../../catalogue/recipes/r/reuben-sandwich.md)
+- [Baba's Feta Pasta](../../catalogue/public-domain/babas-feta-pasta.md)
 - [Maple Beans](../../catalogue/recipes/m/maple-beans.md)
 - [Pumpkin Soup with Curry](../../catalogue/recipes/p/pumpkin-soup-with-curry.md)
 - [Shrimp and Cheese Grits](../../catalogue/recipes/s/shrimp-and-cheese-grits.md)
 - [Chipotle Chili](../../catalogue/recipes/c/chipotle-chili.md)
+- [Red Sauce (Ragu all'Italiana)](../../catalogue/public-domain/red-sauce.md)
 - [Liberian Jollof Rice](../../catalogue/recipes/l/liberian-jollof-rice.md)
-- [Hamburger Deluxe](../../catalogue/recipes/h/hamburger-deluxe.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

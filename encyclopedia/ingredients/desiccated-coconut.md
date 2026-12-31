@@ -21,17 +21,17 @@ decilitre: about 39.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[mustard seed](../ingredients/mustard-seed.md)**: 5 of our 33 recipes with desiccated coconut have it, 14.3 times as often as by chance
-- **[cashew](../ingredients/cashew.md)**: 4 of our 33 recipes with desiccated coconut have it, 20.6 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 33 recipes with desiccated coconut have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 33 recipes with desiccated coconut have it, 16.1 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 8 of our 33 recipes with desiccated coconut have it, 4.5 times as often as by chance
-- **[rice flour](../ingredients/rice-flour.md)**: 3 of our 33 recipes with desiccated coconut have it, 16.1 times as often as by chance
-- **[asafoetida](../ingredients/asafoetida.md)**: 3 of our 33 recipes with desiccated coconut have it, 14.3 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 33 recipes with desiccated coconut have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[ghee](../ingredients/ghee.md)**: 4 of our 33 recipes with desiccated coconut have it, 7.9 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 4 of our 33 recipes with desiccated coconut have it, 6.7 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 33 recipes with desiccated coconut have it, 7.6 times as often as by chance
+- **[mustard seed](../ingredients/mustard-seed.md)**: 5 of our 34 recipes with desiccated coconut have it, 15.1 times as often as by chance
+- **[cashew](../ingredients/cashew.md)**: 4 of our 34 recipes with desiccated coconut have it, 20.9 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 34 recipes with desiccated coconut have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 34 recipes with desiccated coconut have it, 17.0 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 8 of our 34 recipes with desiccated coconut have it, 4.5 times as often as by chance
+- **[rice flour](../ingredients/rice-flour.md)**: 3 of our 34 recipes with desiccated coconut have it, 16.3 times as often as by chance
+- **[asafoetida](../ingredients/asafoetida.md)**: 3 of our 34 recipes with desiccated coconut have it, 15.1 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 34 recipes with desiccated coconut have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[ghee](../ingredients/ghee.md)**: 4 of our 34 recipes with desiccated coconut have it, 8.2 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 4 of our 34 recipes with desiccated coconut have it, 6.6 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 34 recipes with desiccated coconut have it, 7.4 times as often as by chance
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
@@ -39,7 +39,7 @@ decilitre: about 39.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[baking soda](../ingredients/baking-soda.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[passion fruit juice](../ingredients/passion-fruit-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[condensed milk](../ingredients/condensed-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[condensed milk](../ingredients/condensed-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[almond butter](../ingredients/almond-butter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[sunflower seed](../ingredients/sunflower-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
@@ -52,7 +52,7 @@ decilitre: about 39.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 6 of 186 recipes
+- [indian](../cuisines/indian.md): in 6 of 198 recipes
 
 ## Nutrition per 100 g
 
@@ -93,7 +93,7 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (33)
+## Recipes (34)
 
 - [Coconut Biscuits](../../catalogue/recipes/c/coconut-biscuits.md)
 - [Coconut Pyramids](../../catalogue/recipes/c/coconut-pyramids.md)

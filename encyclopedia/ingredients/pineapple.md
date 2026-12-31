@@ -26,10 +26,10 @@ piece: about 665 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[orange](../ingredients/orange.md)**: 4 of our 23 recipes with pineapple have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[banana](../ingredients/banana.md)**: 4 of our 23 recipes with pineapple have it, 10.7 times as often as by chance
-- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 23 recipes with pineapple have it, 16.8 times as often as by chance
-- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 23 recipes with pineapple have it, 7.3 times as often as by chance
+- **[orange](../ingredients/orange.md)**: 4 of our 24 recipes with pineapple have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[banana](../ingredients/banana.md)**: 4 of our 24 recipes with pineapple have it, 10.0 times as often as by chance
+- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 24 recipes with pineapple have it, 16.5 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 24 recipes with pineapple have it, 7.1 times as often as by chance
 - **[dried mango](../ingredients/dried-mango.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); not in our own recipes
 - **[banana chips](../ingredients/banana-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[mandarin](../ingredients/mandarin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
@@ -51,7 +51,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Pineapple),
 
 ## Cuisines that use it most
 
-- [thai](../cuisines/thai.md): in 3 of 40 recipes
+- [thai](../cuisines/thai.md): in 3 of 44 recipes
 
 ## Nutrition per 100 g
 
@@ -100,16 +100,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/pineapple](https://www.britannica.com/plant/pineapple) · [GBIF 5288819](https://www.gbif.org/species/5288819) · [NCBI taxonomy 4615](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4615) · [Plants For A Future Ananas comosus](https://pfaf.org/user/Plant.aspx?LatinName=Ananas%20comosus) · [World Flora Online wfo-0000339432](https://www.worldfloraonline.org/taxon/wfo-0000339432)
 
-## Recipes (23)
+## Recipes (24)
 
 - [Pineapple Juice](../../catalogue/recipes/p/pineapple-juice.md)
 - [Adoyo (Nigerian Ogi Beverage)](../../catalogue/recipes/a/adoyo-nigerian-ogi-beverage.md)
 - [Chapman (Nigerian Party Drink)](../../catalogue/recipes/c/chapman-nigerian-party-drink.md)
 - [Caramelized Pineapple](../../catalogue/recipes/c/caramelized-pineapple.md)
 - [Nigerian Fruit Skewer](../../catalogue/recipes/n/nigerian-fruit-skewer.md)
+- [Pan pizza](../../catalogue/public-domain/pan-pizza.md)
 - [Ambrosia Fruit Salad](../../catalogue/recipes/a/ambrosia-fruit-salad.md)
 - [Green Leaf Juice](../../catalogue/recipes/g/green-leaf-juice.md)
-- [Tandoorikip](../../catalogue/recipes/nl/tandoorikip.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

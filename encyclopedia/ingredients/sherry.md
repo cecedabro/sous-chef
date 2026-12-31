@@ -22,13 +22,12 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 5 of our 20 recipes with sherry have it, 8.1 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 20 recipes with sherry have it, 19.3 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 4 of our 20 recipes with sherry have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 20 recipes with sherry have it, 8.3 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 3 of our 20 recipes with sherry have it, 10.3 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 20 recipes with sherry have it, 5.8 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 20 recipes with sherry have it, 7.1 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 5 of our 21 recipes with sherry have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 21 recipes with sherry have it, 8.8 times as often as by chance
+- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 21 recipes with sherry have it, 16.1 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 21 recipes with sherry have it, 7.9 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 3 of our 21 recipes with sherry have it, 10.0 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 21 recipes with sherry have it, 5.5 times as often as by chance
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[pork](../ingredients/pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[chile flakes](../ingredients/chile-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
@@ -44,8 +43,8 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 3 of 94 recipes
-- [american](../cuisines/american.md): in 4 of 473 recipes
+- [french](../cuisines/french.md): in 3 of 108 recipes
+- [american](../cuisines/american.md): in 4 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -85,16 +84,16 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 [Britannica topic/sherry](https://www.britannica.com/topic/sherry)
 
-## Recipes (20)
+## Recipes (21)
 
 - [Demi-glace](../../catalogue/recipes/d/demi-glace.md)
 - [Trifle](../../catalogue/recipes/t/trifle.md)
 - [Babi Panggang Sauce](../../catalogue/recipes/b/babi-panggang-sauce.md)
 - [Gambas al Ajillo (Garlic Shrimp)](../../catalogue/recipes/g/gambas-al-ajillo-garlic-shrimp.md)
+- [Broccoli with Ginger and Garlic Sauce](../../catalogue/public-domain/ginger-garlic-broccoli.md)
 - [Crab Dip](../../catalogue/recipes/c/crab-dip.md)
 - [Rumaki (Bacon-wrapped Chicken Liver and Water Chestnut)](../../catalogue/recipes/r/rumaki-bacon-wrapped-chicken-liver-and-water-chestnut.md)
 - [Mushroom Soup](../../catalogue/recipes/m/mushroom-soup.md)
-- [Mussels in Onion and Butter Sauce (Moules Mariniere)](../../catalogue/recipes/m/mussels-in-onion-and-butter-sauce-moules-mariniere.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

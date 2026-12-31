@@ -17,19 +17,18 @@ decilitre: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[rosemary](../ingredients/rosemary.md)**: 17 of our 90 recipes with lemon zest have it, 7.4 times as often as by chance
-- **[currant](../ingredients/currant.md)**: 7 of our 90 recipes with lemon zest have it, 14.4 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 23 of our 90 recipes with lemon zest have it, 3.1 times as often as by chance
-- **[brandy](../ingredients/brandy.md)**: 6 of our 90 recipes with lemon zest have it, 12.3 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 16 of our 90 recipes with lemon zest have it, 3.3 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 16 of our 90 recipes with lemon zest have it, 3.3 times as often as by chance
-- **[chipotle powder](../ingredients/chipotle-powder.md)**: 4 of our 90 recipes with lemon zest have it, 15.7 times as often as by chance
-- **[hickory smoke powder](../ingredients/hickory-smoke-powder.md)**: 3 of our 90 recipes with lemon zest have it, 23.6 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 10 of our 90 recipes with lemon zest have it, 3.8 times as often as by chance
-- **[suet](../ingredients/suet.md)**: 3 of our 90 recipes with lemon zest have it, 17.7 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 10 of our 90 recipes with lemon zest have it, 3.6 times as often as by chance
-- **[poppy seed](../ingredients/poppy-seed.md)**: 3 of our 90 recipes with lemon zest have it, 15.7 times as often as by chance
-- **[orange zest](../ingredients/orange-zest.md)**: a strong pair in FlavorGraph, from about a million recipes (0.61); in 2 of our own recipes
+- **[rosemary](../ingredients/rosemary.md)**: 17 of our 92 recipes with lemon zest have it, 7.1 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 24 of our 92 recipes with lemon zest have it, 3.3 times as often as by chance
+- **[currant](../ingredients/currant.md)**: 7 of our 92 recipes with lemon zest have it, 14.7 times as often as by chance
+- **[brandy](../ingredients/brandy.md)**: 6 of our 92 recipes with lemon zest have it, 12.6 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 17 of our 92 recipes with lemon zest have it, 3.5 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 16 of our 92 recipes with lemon zest have it, 3.3 times as often as by chance
+- **[chipotle powder](../ingredients/chipotle-powder.md)**: 4 of our 92 recipes with lemon zest have it, 16.8 times as often as by chance
+- **[hickory smoke powder](../ingredients/hickory-smoke-powder.md)**: 3 of our 92 recipes with lemon zest have it, 25.1 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 10 of our 92 recipes with lemon zest have it, 3.8 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 10 of our 92 recipes with lemon zest have it, 3.7 times as often as by chance
+- **[suet](../ingredients/suet.md)**: 3 of our 92 recipes with lemon zest have it, 16.8 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 9 of our 92 recipes with lemon zest have it, 3.9 times as often as by chance
 - **[cooking spray](../ingredients/cooking-spray.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
 
 ## In threes
@@ -47,8 +46,8 @@ decilitre: about 40.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 8 of 164 recipes
-- [british](../cuisines/british.md): in 3 of 82 recipes
+- [italian](../cuisines/italian.md): in 8 of 211 recipes
+- [british](../cuisines/british.md): in 3 of 87 recipes
 
 ## Nutrition per 100 g
 
@@ -90,7 +89,7 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (90)
+## Recipes (92)
 
 - [Almond Gambols](../../catalogue/recipes/a/almond-gambols.md)
 - [Baked Chicken Breasts](../../catalogue/recipes/b/baked-chicken-breasts.md)

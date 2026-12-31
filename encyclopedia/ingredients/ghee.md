@@ -21,18 +21,18 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[cardamom](../ingredients/cardamom.md)**: 22 of our 65 recipes with ghee have it, 18.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[cashew](../ingredients/cashew.md)**: 14 of our 65 recipes with ghee have it, 36.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[jaggery](../ingredients/jaggery.md)**: 6 of our 65 recipes with ghee have it, 39.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[turmeric](../ingredients/turmeric.md)**: 15 of our 65 recipes with ghee have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 6 of our 65 recipes with ghee have it, 28.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[chile powder](../ingredients/chile-powder.md)**: 11 of our 65 recipes with ghee have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[asafoetida](../ingredients/asafoetida.md)**: 7 of our 65 recipes with ghee have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 7 of our 65 recipes with ghee have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[cumin](../ingredients/cumin.md)**: 17 of our 65 recipes with ghee have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[toor dal](../ingredients/toor-dal.md)**: 4 of our 65 recipes with ghee have it, 32.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[saffron](../ingredients/saffron.md)**: 6 of our 65 recipes with ghee have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 9 of our 65 recipes with ghee have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[cardamom](../ingredients/cardamom.md)**: 22 of our 66 recipes with ghee have it, 18.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[cashew](../ingredients/cashew.md)**: 14 of our 66 recipes with ghee have it, 37.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[jaggery](../ingredients/jaggery.md)**: 6 of our 66 recipes with ghee have it, 42.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[turmeric](../ingredients/turmeric.md)**: 15 of our 66 recipes with ghee have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 6 of our 66 recipes with ghee have it, 30.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[chile powder](../ingredients/chile-powder.md)**: 11 of our 66 recipes with ghee have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[asafoetida](../ingredients/asafoetida.md)**: 7 of our 66 recipes with ghee have it, 18.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 7 of our 66 recipes with ghee have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[cumin](../ingredients/cumin.md)**: 17 of our 66 recipes with ghee have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[toor dal](../ingredients/toor-dal.md)**: 4 of our 66 recipes with ghee have it, 35.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 7 of our 66 recipes with ghee have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 9 of our 66 recipes with ghee have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[khoya](../ingredients/khoya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.58); in 1 of our own recipes
 - **[moong dal](../ingredients/moong-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -52,7 +52,7 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 46 of 186 recipes
+- [indian](../cuisines/indian.md): in 46 of 198 recipes
 
 ## Nutrition per 100 g
 
@@ -100,7 +100,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/ghee](https://www.britannica.com/topic/ghee)
 
-## Recipes (65)
+## Recipes (66)
 
 - [South Indian Millet Swallow (Mudde)](../../catalogue/recipes/s/south-indian-millet-swallow-mudde.md)
 - [Eshabwe (Ugandan Milk Cream)](../../catalogue/recipes/e/eshabwe-ugandan-milk-cream.md)

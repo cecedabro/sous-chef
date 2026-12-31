@@ -17,11 +17,15 @@ Blend of table salt, herbs, spices, etc.. [Wikipedia](https://en.wikipedia.org/w
 
 ## Goes with
 
-- **[onion powder](../ingredients/onion-powder.md)**: 3 of our 26 recipes with seasoned salt have it, 18.9 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 4 of our 26 recipes with seasoned salt have it, 5.7 times as often as by chance
+- **[onion powder](../ingredients/onion-powder.md)**: 4 of our 29 recipes with seasoned salt have it, 18.8 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 5 of our 29 recipes with seasoned salt have it, 6.2 times as often as by chance
 - **[rice milk](../ingredients/rice-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[coffee creamer](../ingredients/coffee-creamer.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 4 of our own recipes
+- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 6 of our own recipes
+
+## In threes
+
+- [garlic powder](../ingredients/garlic-powder.md) + [onion powder](../ingredients/onion-powder.md) + [seasoned salt](../ingredients/seasoned-salt.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -30,7 +34,7 @@ Blend of table salt, herbs, spices, etc.. [Wikipedia](https://en.wikipedia.org/w
 ## Cuisines that use it most
 
 - [nigerian](../cuisines/nigerian.md): in 3 of 153 recipes
-- [american](../cuisines/american.md): in 6 of 473 recipes
+- [american](../cuisines/american.md): in 6 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -66,16 +70,16 @@ Seasoned salt/herb salt (as-sold; same food).
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food R115000. A nutrient that is not listed is not known.
 
-## Recipes (26)
+## Recipes (29)
 
 - [Beurre Monté](../../catalogue/recipes/b/beurre-monte.md)
+- [Roasted chicken breast](../../catalogue/public-domain/roasted-chicken-breast.md)
 - [Homemade Tortilla Chips](../../catalogue/recipes/h/homemade-tortilla-chips.md)
 - [Quick Risotto](../../catalogue/recipes/q/quick-risotto.md)
 - [Air Fried Zucchini](../../catalogue/recipes/a/air-fried-zucchini.md)
 - [Fried Chicken](../../catalogue/recipes/f/fried-chicken.md)
 - [Brown Rice with Ground Turkey](../../catalogue/recipes/b/brown-rice-with-ground-turkey.md)
 - [Fry Bread II](../../catalogue/recipes/f/fry-bread-ii.md)
-- [Chili Mix](../../catalogue/recipes/c/chili-mix.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -18,12 +18,11 @@ Beef steak cut from the loin. [Wikipedia](https://en.wikipedia.org/wiki/Sirloin_
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 14 of our 17 recipes with sirloin have it, 5.5 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 7 of our 17 recipes with sirloin have it, 16.0 times as often as by chance
-- **[thyme](../ingredients/thyme.md)**: 5 of our 17 recipes with sirloin have it, 7.1 times as often as by chance
-- **[red wine](../ingredients/red-wine.md)**: 3 of our 17 recipes with sirloin have it, 12.9 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 17 recipes with sirloin have it, 9.0 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 17 recipes with sirloin have it, 6.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 14 of our 18 recipes with sirloin have it, 5.1 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 7 of our 18 recipes with sirloin have it, 15.0 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 5 of our 18 recipes with sirloin have it, 6.7 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 3 of our 18 recipes with sirloin have it, 12.4 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 18 recipes with sirloin have it, 8.6 times as often as by chance
 - **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
@@ -33,7 +32,7 @@ Beef steak cut from the loin. [Wikipedia](https://en.wikipedia.org/wiki/Sirloin_
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 473 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -69,16 +68,16 @@ Beef, striploin, raw (raw; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.066. A nutrient that is not listed is not known.
 
-## Recipes (17)
+## Recipes (18)
 
 - [Steak Melts](../../catalogue/recipes/s/steak-melts.md)
 - [Cheeseburgers](../../catalogue/recipes/c/cheeseburgers.md)
+- [Bitoque - Portuguese Steak with Beer Sauce](../../catalogue/public-domain/portuguese-steak-with-beer-sauce.md)
 - [Rosemary Garlic Strip Steak](../../catalogue/recipes/r/rosemary-garlic-strip-steak.md)
 - [Slow-Roasted Strip Steak](../../catalogue/recipes/s/slow-roasted-strip-steak.md)
 - [Tequila Lime Strip Steak](../../catalogue/recipes/t/tequila-lime-strip-steak.md)
 - [Chicago Sirloin with Cabernet Balsamic Reduction](../../catalogue/recipes/c/chicago-sirloin-with-cabernet-balsamic-reduction.md)
 - [Grilled Sliders](../../catalogue/recipes/g/grilled-sliders.md)
-- [Herb Grilled Strip Steaks](../../catalogue/recipes/h/herb-grilled-strip-steaks.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -54,8 +54,9 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 [Britannica topic/sweetener](https://www.britannica.com/topic/sweetener)
 
-## Recipes (5)
+## Recipes (6)
 
+- [Tanzania Tea with Milk](../../catalogue/public-domain/tanzania-tea-with-milk.md)
 - [Rosehip Tea](../../catalogue/recipes/r/rosehip-tea.md)
 - [Beer and Rye Bread Porridge (Øllebrød)](../../catalogue/recipes/b/beer-and-rye-bread-porridge-llebrd.md)
 - [Ginger Tea](../../catalogue/recipes/g/ginger-tea.md)

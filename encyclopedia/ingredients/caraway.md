@@ -17,13 +17,13 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[potato](../ingredients/potato.md)**: 10 of our 23 recipes with caraway have it, 6.3 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 6 of our 23 recipes with caraway have it, 13.7 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 6 of our 23 recipes with caraway have it, 9.9 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 5 of our 23 recipes with caraway have it, 9.7 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 5 of our 23 recipes with caraway have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 23 recipes with caraway have it, 2.6 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 23 recipes with caraway have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[potato](../ingredients/potato.md)**: 11 of our 24 recipes with caraway have it, 6.4 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 6 of our 24 recipes with caraway have it, 13.5 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 6 of our 24 recipes with caraway have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[stock](../ingredients/stock.md)**: 6 of our 24 recipes with caraway have it, 9.6 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 5 of our 24 recipes with caraway have it, 8.8 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 24 recipes with caraway have it, 2.7 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 24 recipes with caraway have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[rye flour](../ingredients/rye-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[sauerkraut](../ingredients/sauerkraut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); not in our own recipes
 - **[bratwurst](../ingredients/bratwurst.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
@@ -40,11 +40,11 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 ## In threes
 
 - [caraway](../ingredients/caraway.md) + [curry powder](../ingredients/curry-powder.md) + [potato](../ingredients/potato.md): 5 recipes
+- [caraway](../ingredients/caraway.md) + [paprika](../ingredients/paprika.md) + [tomato paste](../ingredients/tomato-paste.md): 4 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [caraway](../ingredients/caraway.md) + [paprika](../ingredients/paprika.md): 3 recipes
 - [caraway](../ingredients/caraway.md) + [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md): 3 recipes
+- [caraway](../ingredients/caraway.md) + [cilantro](../ingredients/cilantro.md) + [parsley](../ingredients/parsley.md): 3 recipes
 - [caraway](../ingredients/caraway.md) + [cumin](../ingredients/cumin.md) + [paprika](../ingredients/paprika.md): 3 recipes
-- [caraway](../ingredients/caraway.md) + [cumin](../ingredients/cumin.md) + [parsley](../ingredients/parsley.md): 3 recipes
-- [caraway](../ingredients/caraway.md) + [cumin](../ingredients/cumin.md) + [tomato](../ingredients/tomato.md): 3 recipes
-- [caraway](../ingredients/caraway.md) + [paprika](../ingredients/paprika.md) + [tomato](../ingredients/tomato.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -108,7 +108,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_1347](http://aims.fao.org/aos/agrovoc/c_1347) · [Britannica plant/caraway](https://www.britannica.com/plant/caraway) · [GBIF 3034714](https://www.gbif.org/species/3034714) · [NCBI taxonomy 48032](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=48032) · [Plants For A Future Carum carvi](https://pfaf.org/user/Plant.aspx?LatinName=Carum%20carvi) · [World Flora Online wfo-0000588460](https://www.worldfloraonline.org/taxon/wfo-0000588460)
 
-## Recipes (23)
+## Recipes (24)
 
 - [Baked Pork Chops](../../catalogue/recipes/b/baked-pork-chops.md)
 - [Biscuit Cake](../../catalogue/recipes/b/biscuit-cake.md)

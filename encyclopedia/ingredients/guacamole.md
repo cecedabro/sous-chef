@@ -12,11 +12,11 @@ Mexican avocado-based dip, spread, or salad. [Wikipedia](https://en.wikipedia.or
 
 ## Goes with
 
-- **[sour cream](../ingredients/sour-cream.md)**: 4 of our 6 recipes with guacamole have it, 33.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 6 recipes with guacamole have it, 57.4 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 4 of our 6 recipes with guacamole have it, 11.8 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 3 of our 6 recipes with guacamole have it, 22.4 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 6 recipes with guacamole have it, 21.5 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 4 of our 6 recipes with guacamole have it, 33.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[jalapeño](../ingredients/jalapeno.md)**: 3 of our 6 recipes with guacamole have it, 59.3 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 4 of our 6 recipes with guacamole have it, 12.0 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 6 recipes with guacamole have it, 21.8 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 3 of our 6 recipes with guacamole have it, 21.0 times as often as by chance
 - **[salsa](../ingredients/salsa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[flour tortilla](../ingredients/flour-tortilla.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
@@ -32,8 +32,8 @@ Mexican avocado-based dip, spread, or salad. [Wikipedia](https://en.wikipedia.or
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 4 of 68 recipes
-- [american](../cuisines/american.md): in 5 of 473 recipes
+- [mexican](../cuisines/mexican.md): in 4 of 83 recipes
+- [american](../cuisines/american.md): in 5 of 492 recipes
 
 ## Nutrition per 100 g
 

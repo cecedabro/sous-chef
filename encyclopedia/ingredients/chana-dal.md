@@ -13,13 +13,13 @@ decilitre: about 84.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 8 recipes with chana dal have it, 66.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 8 recipes with chana dal have it, 47.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 8 recipes with chana dal have it, 31.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 8 recipes with chana dal have it, 5.5 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 3 of our 8 recipes with chana dal have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 8 recipes with chana dal have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[ginger](../ingredients/ginger.md)**: 3 of our 8 recipes with chana dal have it, 8.3 times as often as by chance
+- **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 8 recipes with chana dal have it, 72.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 4 of our 8 recipes with chana dal have it, 51.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 8 recipes with chana dal have it, 31.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 8 recipes with chana dal have it, 5.8 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 3 of our 8 recipes with chana dal have it, 11.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[cilantro](../ingredients/cilantro.md)**: 3 of our 8 recipes with chana dal have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[ginger](../ingredients/ginger.md)**: 3 of our 8 recipes with chana dal have it, 7.9 times as often as by chance
 - **[urad dal](../ingredients/urad-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.74); in 1 of our own recipes
 - **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 2 of our own recipes
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); not in our own recipes
@@ -35,7 +35,7 @@ decilitre: about 84.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 5 of 186 recipes
+- [indian](../cuisines/indian.md): in 5 of 198 recipes
 
 ## Nutrition per 100 g
 

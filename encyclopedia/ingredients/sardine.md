@@ -79,10 +79,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/sardine](https://www.britannica.com/animal/sardine)
 
-## Recipes (4)
+## Recipes (5)
 
 - [Dashi (Japanese Soup Stock)](../../catalogue/recipes/d/dashi-japanese-soup-stock.md)
 - [Nigerian Sardine Bread](../../catalogue/recipes/n/nigerian-sardine-bread.md)
+- [Sardine Cakes](../../catalogue/public-domain/sardine-cakes.md)
 - [Spicy Miso Udon](../../catalogue/recipes/s/spicy-miso-udon.md)
 - [Bánh Mì](../../catalogue/recipes/b/banh-mi.md)
 

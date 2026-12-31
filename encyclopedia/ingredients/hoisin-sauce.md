@@ -23,34 +23,36 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 4 of our 15 recipes with hoisin sauce have it, 113.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 15 recipes with hoisin sauce have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 3 of our 15 recipes with hoisin sauce have it, 85.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 15 recipes with hoisin sauce have it, 50.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[ginger](../ingredients/ginger.md)**: 5 of our 15 recipes with hoisin sauce have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 15 recipes with hoisin sauce have it, 9.6 times as often as by chance
-- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 15 recipes with hoisin sauce have it, 25.7 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 3 of our 15 recipes with hoisin sauce have it, 15.7 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 4 of our 15 recipes with hoisin sauce have it, 7.8 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 15 recipes with hoisin sauce have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[cloves](../ingredients/cloves.md)**: 3 of our 15 recipes with hoisin sauce have it, 6.5 times as often as by chance
+- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 4 of our 18 recipes with hoisin sauce have it, 93.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 4 of our 18 recipes with hoisin sauce have it, 79.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[sesame oil](../ingredients/sesame-oil.md)**: 5 of our 18 recipes with hoisin sauce have it, 31.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 4 of our 18 recipes with hoisin sauce have it, 54.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[ginger](../ingredients/ginger.md)**: 8 of our 18 recipes with hoisin sauce have it, 9.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 7 of our 18 recipes with hoisin sauce have it, 12.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 18 recipes with hoisin sauce have it, 27.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[peanut oil](../ingredients/peanut-oil.md)**: 3 of our 18 recipes with hoisin sauce have it, 20.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 18 recipes with hoisin sauce have it, 9.6 times as often as by chance
+- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 18 recipes with hoisin sauce have it, 22.0 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 5 of our 18 recipes with hoisin sauce have it, 8.1 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 3 of our 18 recipes with hoisin sauce have it, 13.5 times as often as by chance
 - **[five spice powder](../ingredients/five-spice-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[plum sauce](../ingredients/plum-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
-- **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[chili sauce](../ingredients/chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
-- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
+- **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[rice wine](../ingredients/rice-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[rice paper](../ingredients/rice-paper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[yellow bean sauce](../ingredients/yellow-bean-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[sambal](../ingredients/sambal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[rice vermicelli](../ingredients/rice-vermicelli.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[sherry](../ingredients/sherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 
 ## In threes
 
+- [ginger](../ingredients/ginger.md) + [hoisin sauce](../ingredients/hoisin-sauce.md) + [spring onion](../ingredients/spring-onion.md): 4 recipes
 - [cloves](../ingredients/cloves.md) + [fish sauce](../ingredients/fish-sauce.md) + [hoisin sauce](../ingredients/hoisin-sauce.md): 3 recipes
-- [ginger](../ingredients/ginger.md) + [hoisin sauce](../ingredients/hoisin-sauce.md) + [spring onion](../ingredients/spring-onion.md): 3 recipes
+- [ginger](../ingredients/ginger.md) + [hoisin sauce](../ingredients/hoisin-sauce.md) + [soy sauce](../ingredients/soy-sauce.md): 3 recipes
 
 ## Choosing and keeping
 
@@ -60,7 +62,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Hoisin_Sauc
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 4 of 35 recipes
+- [chinese](../cuisines/chinese.md): in 6 of 41 recipes
 
 ## Nutrition per 100 g
 
@@ -100,16 +102,16 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/hoisin-sauce](https://www.britannica.com/topic/hoisin-sauce)
 
-## Recipes (15)
+## Recipes (18)
 
 - [Asian Barbecue Ribs](../../catalogue/recipes/a/asian-barbecue-ribs.md)
 - [Soy Ginger Barbecue Sauce](../../catalogue/recipes/s/soy-ginger-barbecue-sauce.md)
 - [Char Siu (Chinese BBQ pork)](../../catalogue/recipes/c/char-siu-chinese-bbq-pork.md)
 - [Cheesy Chicken Pasta](../../catalogue/recipes/c/cheesy-chicken-pasta.md)
+- [Egg Roll in a Bowl](../../catalogue/public-domain/eggroll-in-a-bowl.md)
+- [Hoisin Pork Belly](../../catalogue/public-domain/hoisin-pork-belly.md)
 - [Cantonese Roast Duck](../../catalogue/recipes/c/cantonese-roast-duck.md)
 - [Chicken Wings Asian Style](../../catalogue/recipes/c/chicken-wings-asian-style.md)
-- [Bò bía](../../catalogue/recipes/b/bo-bia.md)
-- [Sweet and Spicy Shrimp](../../catalogue/recipes/s/sweet-and-spicy-shrimp.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

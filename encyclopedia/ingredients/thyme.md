@@ -17,18 +17,18 @@ teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[rosemary](../ingredients/rosemary.md)**: 51 of our 175 recipes with thyme have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 53 of our 175 recipes with thyme have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[oregano](../ingredients/oregano.md)**: 26 of our 175 recipes with thyme have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
-- **[celery](../ingredients/celery.md)**: 28 of our 175 recipes with thyme have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[parsley](../ingredients/parsley.md)**: 43 of our 175 recipes with thyme have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[paprika](../ingredients/paprika.md)**: 30 of our 175 recipes with thyme have it, 3.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[red wine](../ingredients/red-wine.md)**: 14 of our 175 recipes with thyme have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[marjoram](../ingredients/marjoram.md)**: 9 of our 175 recipes with thyme have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[olive oil](../ingredients/olive-oil.md)**: 62 of our 175 recipes with thyme have it, 2.4 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 34 of our 175 recipes with thyme have it, 3.2 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 23 of our 175 recipes with thyme have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[chicken stock](../ingredients/chicken-stock.md)**: 22 of our 175 recipes with thyme have it, 3.7 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 54 of our 193 recipes with thyme have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 56 of our 193 recipes with thyme have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[celery](../ingredients/celery.md)**: 33 of our 193 recipes with thyme have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[oregano](../ingredients/oregano.md)**: 28 of our 193 recipes with thyme have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
+- **[parsley](../ingredients/parsley.md)**: 46 of our 193 recipes with thyme have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[paprika](../ingredients/paprika.md)**: 33 of our 193 recipes with thyme have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[olive oil](../ingredients/olive-oil.md)**: 71 of our 193 recipes with thyme have it, 2.4 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 14 of our 193 recipes with thyme have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[marjoram](../ingredients/marjoram.md)**: 10 of our 193 recipes with thyme have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[carrot](../ingredients/carrot.md)**: 39 of our 193 recipes with thyme have it, 3.2 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 25 of our 193 recipes with thyme have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[basil](../ingredients/basil.md)**: 17 of our 193 recipes with thyme have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.67)
 - **[duck leg](../ingredients/duck-leg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[tarragon](../ingredients/tarragon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[borlotti bean](../ingredients/borlotti-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
@@ -37,19 +37,19 @@ teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 - **[beef shank](../ingredients/beef-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[pale ale](../ingredients/pale-ale.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[turkey stock](../ingredients/turkey-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[chestnut mushroom](../ingredients/chestnut-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[turkey leg](../ingredients/turkey-leg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 
 ## In threes
 
-- [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [thyme](../ingredients/thyme.md): 20 recipes
-- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [thyme](../ingredients/thyme.md): 19 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [celery](../ingredients/celery.md) + [thyme](../ingredients/thyme.md): 18 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [thyme](../ingredients/thyme.md): 22 recipes
+- [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [thyme](../ingredients/thyme.md): 22 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [celery](../ingredients/celery.md) + [thyme](../ingredients/thyme.md): 19 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [parsley](../ingredients/parsley.md) + [thyme](../ingredients/thyme.md): 17 recipes
-- [carrot](../ingredients/carrot.md) + [parsley](../ingredients/parsley.md) + [thyme](../ingredients/thyme.md): 15 recipes
-- [oregano](../ingredients/oregano.md) + [rosemary](../ingredients/rosemary.md) + [thyme](../ingredients/thyme.md): 12 recipes
+- [carrot](../ingredients/carrot.md) + [parsley](../ingredients/parsley.md) + [thyme](../ingredients/thyme.md): 16 recipes
+- [celery](../ingredients/celery.md) + [parsley](../ingredients/parsley.md) + [thyme](../ingredients/thyme.md): 14 recipes
 
 ## In spice mixes and flavour bases
 
@@ -57,9 +57,10 @@ teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Cuisines that use it most
 
-- [french](../cuisines/french.md): in 13 of 94 recipes
-- [greek](../cuisines/greek.md): in 3 of 30 recipes
-- [italian](../cuisines/italian.md): in 11 of 164 recipes
+- [french](../cuisines/french.md): in 13 of 108 recipes
+- [turkish](../cuisines/turkish.md): in 3 of 25 recipes
+- [greek](../cuisines/greek.md): in 3 of 34 recipes
+- [italian](../cuisines/italian.md): in 14 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -102,16 +103,16 @@ That table has no number for these, so they come from another one: Sugars: Thyme
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (175)
+## Recipes (193)
 
 - [Cream of Duck and Mushroom Soup](../../catalogue/recipes/c/cream-of-duck-and-mushroom-soup.md)
 - [Quiche Lorraine](../../catalogue/recipes/q/quiche-lorraine.md)
+- [Traditional beef or lamb stew](../../catalogue/public-domain/beef-stew.md)
 - [Anchovy Herb Salsa Verde](../../catalogue/recipes/a/anchovy-herb-salsa-verde.md)
 - [Country Roast Chicken](../../catalogue/recipes/c/country-roast-chicken.md)
 - [Ertesuppe (Pea Soup)](../../catalogue/recipes/e/ertesuppe-pea-soup.md)
 - [Mini Herb Baguettes](../../catalogue/recipes/m/mini-herb-baguettes.md)
 - [Mutton Broth](../../catalogue/recipes/m/mutton-broth.md)
-- [Oven-Roasted Potatoes](../../catalogue/recipes/o/oven-roasted-potatoes.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

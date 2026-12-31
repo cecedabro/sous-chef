@@ -21,10 +21,10 @@ decilitre: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cornbread](../ingredients/cornbread.md)**: 5 of our 10 recipes with dried apple have it, 212.4 times as often as by chance
-- **[walnut](../ingredients/walnut.md)**: 5 of our 10 recipes with dried apple have it, 34.3 times as often as by chance
-- **[jam](../ingredients/jam.md)**: 4 of our 10 recipes with dried apple have it, 65.4 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 3 of our 10 recipes with dried apple have it, 10.4 times as often as by chance
+- **[cornbread](../ingredients/cornbread.md)**: 5 of our 10 recipes with dried apple have it, 231.3 times as often as by chance
+- **[walnut](../ingredients/walnut.md)**: 5 of our 10 recipes with dried apple have it, 34.5 times as often as by chance
+- **[jam](../ingredients/jam.md)**: 4 of our 10 recipes with dried apple have it, 66.1 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 3 of our 10 recipes with dried apple have it, 10.6 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 3 of our 10 recipes with dried apple have it, 8.8 times as often as by chance
 - **[dried pear](../ingredients/dried-pear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[peach](../ingredients/peach.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes

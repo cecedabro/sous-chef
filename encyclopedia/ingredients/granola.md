@@ -50,8 +50,9 @@ Granola, home-made (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.483. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
+- [Blueberry Smoothie](../../catalogue/public-domain/blueberry-smoothie.md)
 - [Chocolate Chip Pumpkin Cookies](../../catalogue/recipes/c/chocolate-chip-pumpkin-cookies.md)
 
 ---

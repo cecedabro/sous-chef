@@ -21,9 +21,10 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 9 of our 21 recipes with tofu have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 21 recipes with tofu have it, 8.3 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 9 of our 21 recipes with tofu have it, 2.4 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 10 of our 24 recipes with tofu have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 24 recipes with tofu have it, 7.2 times as often as by chance
+- **[broccoli](../ingredients/broccoli.md)**: 3 of our 24 recipes with tofu have it, 18.7 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 6 of our 24 recipes with tofu have it, 3.9 times as often as by chance
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[wood ear](../ingredients/wood-ear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[miso](../ingredients/miso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
@@ -83,7 +84,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/tofu](https://www.britannica.com/topic/tofu)
 
-## Recipes (21)
+## Recipes (24)
 
 - [Mayonnaise (Vegan)](../../catalogue/recipes/m/mayonnaise-vegan.md)
 - [Seitan Bratwurst](../../catalogue/recipes/s/seitan-bratwurst.md)

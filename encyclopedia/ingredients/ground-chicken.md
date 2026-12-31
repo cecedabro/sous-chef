@@ -57,8 +57,9 @@ Chicken, minced meat, 8 % fat, raw (raw; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 03.366. A nutrient that is not listed is not known.
 
-## Recipes (4)
+## Recipes (5)
 
+- [Pozharskiye Cutlets](../../catalogue/public-domain/pozharskiye-cutlets.md)
 - [Crispy Chicken Burgers](../../catalogue/recipes/c/crispy-chicken-burgers.md)
 - [Pad Kra Pao Gai (Thai Basil Chicken Stir Fry)](../../catalogue/recipes/p/pad-kra-pao-gai-thai-basil-chicken-stir-fry.md)
 - [Lumpia (Fried Filipino Spring Rolls)](../../catalogue/recipes/l/lumpia-fried-filipino-spring-rolls.md)

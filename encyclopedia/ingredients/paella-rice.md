@@ -6,6 +6,15 @@
 
 decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), "Rice, white, short-grain, for porridge, uncooked").
 
+## Goes with
+
+- **[paprika](../ingredients/paprika.md)**: 3 of our 3 recipes with paella rice have it, 18.4 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 3 recipes with paella rice have it, 6.5 times as often as by chance
+
+## Cuisines that use it most
+
+- [spanish](../cuisines/spanish.md): in 3 of 43 recipes
+
 ## Nutrition per 100 g
 
 Rice, white, short-grain, for porridge, uncooked (raw; the closest food in the table).
@@ -40,8 +49,10 @@ Rice, white, short-grain, for porridge, uncooked (raw; the closest food in the t
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.023. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (3)
 
+- [Valencian Paella](../../catalogue/public-domain/paella.md)
+- [Valencian Baked Rice (Arroz al Horno)](../../catalogue/public-domain/baked-rice.md)
 - [Paella Valenciana](../../catalogue/recipes/p/paella-valenciana.md)
 
 ---

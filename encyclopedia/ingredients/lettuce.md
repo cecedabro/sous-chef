@@ -25,18 +25,18 @@ decilitre: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[tomato](../ingredients/tomato.md)**: 17 of our 39 recipes with lettuce have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 14 of our 39 recipes with lettuce have it, 16.9 times as often as by chance
-- **[black olive](../ingredients/black-olive.md)**: 6 of our 39 recipes with lettuce have it, 23.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[refried beans](../ingredients/refried-beans.md)**: 3 of our 39 recipes with lettuce have it, 65.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[cucumber](../ingredients/cucumber.md)**: 8 of our 39 recipes with lettuce have it, 13.0 times as often as by chance
-- **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 39 recipes with lettuce have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[mustard](../ingredients/mustard.md)**: 5 of our 39 recipes with lettuce have it, 9.6 times as often as by chance
-- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 3 of our 39 recipes with lettuce have it, 20.4 times as often as by chance
-- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 4 of our 39 recipes with lettuce have it, 9.9 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 5 of our 39 recipes with lettuce have it, 6.5 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 3 of our 39 recipes with lettuce have it, 13.1 times as often as by chance
-- **[bread](../ingredients/bread.md)**: 4 of our 39 recipes with lettuce have it, 8.2 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 18 of our 40 recipes with lettuce have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[black olive](../ingredients/black-olive.md)**: 7 of our 40 recipes with lettuce have it, 27.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 14 of our 40 recipes with lettuce have it, 16.0 times as often as by chance
+- **[refried beans](../ingredients/refried-beans.md)**: 3 of our 40 recipes with lettuce have it, 69.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[cucumber](../ingredients/cucumber.md)**: 9 of our 40 recipes with lettuce have it, 14.7 times as often as by chance
+- **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 40 recipes with lettuce have it, 18.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[mustard](../ingredients/mustard.md)**: 5 of our 40 recipes with lettuce have it, 8.6 times as often as by chance
+- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 3 of our 40 recipes with lettuce have it, 21.7 times as often as by chance
+- **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 4 of our 40 recipes with lettuce have it, 9.8 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 5 of our 40 recipes with lettuce have it, 6.3 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 40 recipes with lettuce have it, 13.3 times as often as by chance
+- **[bread](../ingredients/bread.md)**: 4 of our 40 recipes with lettuce have it, 7.2 times as often as by chance
 - **[taco shell](../ingredients/taco-shell.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
@@ -52,8 +52,8 @@ decilitre: about 25 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## In threes
 
-- [black olive](../ingredients/black-olive.md) + [lettuce](../ingredients/lettuce.md) + [tomato](../ingredients/tomato.md): 4 recipes
-- [cucumber](../ingredients/cucumber.md) + [lettuce](../ingredients/lettuce.md) + [tomato](../ingredients/tomato.md): 4 recipes
+- [black olive](../ingredients/black-olive.md) + [lettuce](../ingredients/lettuce.md) + [tomato](../ingredients/tomato.md): 5 recipes
+- [cucumber](../ingredients/cucumber.md) + [lettuce](../ingredients/lettuce.md) + [tomato](../ingredients/tomato.md): 5 recipes
 - [lettuce](../ingredients/lettuce.md) + [mayonnaise](../ingredients/mayonnaise.md) + [tomato](../ingredients/tomato.md): 4 recipes
 - [lettuce](../ingredients/lettuce.md) + [mushroom](../ingredients/mushroom.md) + [tomato](../ingredients/tomato.md): 4 recipes
 - [black olive](../ingredients/black-olive.md) + [cilantro](../ingredients/cilantro.md) + [lettuce](../ingredients/lettuce.md): 3 recipes
@@ -73,8 +73,8 @@ spring. Source: [Fruit and vegetables calendar of the European Commission](../..
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 4 of 68 recipes
-- [american](../cuisines/american.md): in 7 of 473 recipes
+- [mexican](../cuisines/mexican.md): in 4 of 83 recipes
+- [american](../cuisines/american.md): in 7 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -123,7 +123,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/lettuce](https://www.britannica.com/plant/lettuce) · [GBIF 7403263](https://www.gbif.org/species/7403263) · [NCBI taxonomy 4236](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4236) · [Plants For A Future Lactuca sativa](https://pfaf.org/user/Plant.aspx?LatinName=Lactuca%20sativa) · [World Flora Online wfo-0000128816](https://www.worldfloraonline.org/taxon/wfo-0000128816)
 
-## Recipes (39)
+## Recipes (40)
 
 - [BLT Sandwich](../../catalogue/recipes/b/blt-sandwich.md)
 - [Choripán (Argentine Chorizo Sandwich)](../../catalogue/recipes/c/choripan-argentine-chorizo-sandwich.md)

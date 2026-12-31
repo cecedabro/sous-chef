@@ -29,18 +29,17 @@ tablespoon: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[puffed rice](../ingredients/puffed-rice.md)**: 3 of our 50 recipes with peanut butter have it, 51.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 50 recipes with peanut butter have it, 10.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[sambal](../ingredients/sambal.md)**: 5 of our 50 recipes with peanut butter have it, 13.7 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 4 of our 50 recipes with peanut butter have it, 12.6 times as often as by chance
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 4 of our 50 recipes with peanut butter have it, 12.1 times as often as by chance
-- **[corn syrup](../ingredients/corn-syrup.md)**: 3 of our 50 recipes with peanut butter have it, 12.7 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 7 of our 50 recipes with peanut butter have it, 4.2 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 18 of our 50 recipes with peanut butter have it, 2.0 times as often as by chance
-- **[bread](../ingredients/bread.md)**: 4 of our 50 recipes with peanut butter have it, 6.4 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 9 of our 50 recipes with peanut butter have it, 3.0 times as often as by chance
-- **[sweet potato](../ingredients/sweet-potato.md)**: 3 of our 50 recipes with peanut butter have it, 7.1 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 4 of our 50 recipes with peanut butter have it, 4.9 times as often as by chance
+- **[puffed rice](../ingredients/puffed-rice.md)**: 3 of our 56 recipes with peanut butter have it, 49.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 56 recipes with peanut butter have it, 10.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[sambal](../ingredients/sambal.md)**: 5 of our 56 recipes with peanut butter have it, 13.3 times as often as by chance
+- **[okra](../ingredients/okra.md)**: 4 of our 56 recipes with peanut butter have it, 12.2 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 4 of our 56 recipes with peanut butter have it, 11.8 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 6 of our 56 recipes with peanut butter have it, 6.4 times as often as by chance
+- **[corn syrup](../ingredients/corn-syrup.md)**: 3 of our 56 recipes with peanut butter have it, 12.4 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 7 of our 56 recipes with peanut butter have it, 3.7 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 18 of our 56 recipes with peanut butter have it, 1.9 times as often as by chance
+- **[bread](../ingredients/bread.md)**: 4 of our 56 recipes with peanut butter have it, 5.2 times as often as by chance
+- **[rolled oats](../ingredients/rolled-oats.md)**: 4 of our 56 recipes with peanut butter have it, 5.2 times as often as by chance
 - **[wheat berry](../ingredients/wheat-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[ice cream](../ingredients/ice-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -57,6 +56,10 @@ tablespoon: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - [parsley](../ingredients/parsley.md) + [peanut butter](../ingredients/peanut-butter.md) + [tomato](../ingredients/tomato.md): 4 recipes
 - [parsley](../ingredients/parsley.md) + [peanut butter](../ingredients/peanut-butter.md) + [tomato paste](../ingredients/tomato-paste.md): 4 recipes
 - [bell pepper](../ingredients/bell-pepper.md) + [cilantro](../ingredients/cilantro.md) + [peanut butter](../ingredients/peanut-butter.md): 3 recipes
+
+## Cuisines that use it most
+
+- [thai](../cuisines/thai.md): in 3 of 44 recipes
 
 ## Nutrition per 100 g
 
@@ -106,7 +109,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/peanut-butter](https://www.britannica.com/topic/peanut-butter)
 
-## Recipes (50)
+## Recipes (56)
 
 - [Monkey Butter](../../catalogue/recipes/m/monkey-butter.md)
 - [Ants on a Log](../../catalogue/recipes/a/ants-on-a-log.md)

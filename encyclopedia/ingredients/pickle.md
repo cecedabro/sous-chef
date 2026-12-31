@@ -31,18 +31,18 @@ slice: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[fried egg](../ingredients/fried-egg.md)**: 3 of our 25 recipes with pickle have it, 127.4 times as often as by chance
-- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 3 of our 25 recipes with pickle have it, 127.4 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 6 of our 25 recipes with pickle have it, 16.4 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 8 of our 25 recipes with pickle have it, 7.4 times as often as by chance
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 25 recipes with pickle have it, 51.0 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 5 of our 25 recipes with pickle have it, 12.7 times as often as by chance
-- **[mustard](../ingredients/mustard.md)**: 3 of our 25 recipes with pickle have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[chicken](../ingredients/chicken.md)**: 6 of our 25 recipes with pickle have it, 7.2 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 25 recipes with pickle have it, 13.3 times as often as by chance
-- **[dill](../ingredients/dill.md)**: 4 of our 25 recipes with pickle have it, 12.6 times as often as by chance
-- **[vinegar](../ingredients/vinegar.md)**: 5 of our 25 recipes with pickle have it, 8.0 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 25 recipes with pickle have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[fried egg](../ingredients/fried-egg.md)**: 3 of our 26 recipes with pickle have it, 133.5 times as often as by chance
+- **[shrimp cracker](../ingredients/shrimp-cracker.md)**: 3 of our 26 recipes with pickle have it, 133.5 times as often as by chance
+- **[mustard](../ingredients/mustard.md)**: 4 of our 26 recipes with pickle have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[ketchup](../ingredients/ketchup.md)**: 6 of our 26 recipes with pickle have it, 16.2 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 8 of our 26 recipes with pickle have it, 7.3 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 4 of our 26 recipes with pickle have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 26 recipes with pickle have it, 41.1 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 5 of our 26 recipes with pickle have it, 12.5 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 6 of our 26 recipes with pickle have it, 6.8 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 26 recipes with pickle have it, 12.9 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 9 of our 26 recipes with pickle have it, 4.0 times as often as by chance
+- **[dill](../ingredients/dill.md)**: 4 of our 26 recipes with pickle have it, 11.9 times as often as by chance
 - **[hamburger bun](../ingredients/hamburger-bun.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[bread roll](../ingredients/bread-roll.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[american cheese](../ingredients/american-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -99,16 +99,16 @@ Cucumber, pickled (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.076. A nutrient that is not listed is not known.
 
-## Recipes (25)
+## Recipes (26)
 
 - [Cuban Sandwich II](../../catalogue/recipes/c/cuban-sandwich-ii.md)
 - [Smeuïge zalmmousse](../../catalogue/recipes/nl/smeuige-zalmmousse.md)
+- [Tuna Sub](../../catalogue/public-domain/tuna-sub.md)
 - [Nonpareil Sauce (Hartshorne)](../../catalogue/recipes/n/nonpareil-sauce-hartshorne.md)
 - [Augurkenrelish](../../catalogue/recipes/nl/augurkenrelish.md)
 - [Parson's Sauce (Hartshorne)](../../catalogue/recipes/p/parson-s-sauce-hartshorne.md)
 - [Wow-Wow Sauce](../../catalogue/recipes/w/wow-wow-sauce.md)
 - [Bietenstamppot](../../catalogue/recipes/nl/bietenstamppot.md)
-- [Smoske](../../catalogue/recipes/nl/smoske.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

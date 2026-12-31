@@ -17,15 +17,16 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[oregano](../ingredients/oregano.md)**: 7 of our 26 recipes with tomato purée have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 8 of our 26 recipes with tomato purée have it, 7.0 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 5 of our 26 recipes with tomato purée have it, 7.3 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 5 of our 26 recipes with tomato purée have it, 5.5 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 26 recipes with tomato purée have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[lemon](../ingredients/lemon.md)**: 5 of our 26 recipes with tomato purée have it, 4.9 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 4 of our 26 recipes with tomato purée have it, 5.8 times as often as by chance
-- **[red wine](../ingredients/red-wine.md)**: 3 of our 26 recipes with tomato purée have it, 8.5 times as often as by chance
-- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[oregano](../ingredients/oregano.md)**: 7 of our 29 recipes with tomato purée have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 9 of our 29 recipes with tomato purée have it, 6.9 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 5 of our 29 recipes with tomato purée have it, 6.1 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 5 of our 29 recipes with tomato purée have it, 5.0 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 4 of our 29 recipes with tomato purée have it, 5.9 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 29 recipes with tomato purée have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[lemon](../ingredients/lemon.md)**: 5 of our 29 recipes with tomato purée have it, 4.4 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 3 of our 29 recipes with tomato purée have it, 7.7 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 4 of our 29 recipes with tomato purée have it, 4.8 times as often as by chance
+- **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[chile flakes](../ingredients/chile-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
@@ -34,15 +35,15 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - **[pecorino](../ingredients/pecorino.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[chili powder](../ingredients/chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[garlic paste](../ingredients/garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
-- **[cream](../ingredients/cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[garlic paste](../ingredients/garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[cream](../ingredients/cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 
 ## In threes
 
 - [basil](../ingredients/basil.md) + [oregano](../ingredients/oregano.md) + [tomato purée](../ingredients/tomato-puree.md): 4 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [tomato purée](../ingredients/tomato-puree.md): 4 recipes
 - [carrot](../ingredients/carrot.md) + [celery](../ingredients/celery.md) + [tomato purée](../ingredients/tomato-puree.md): 4 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [cumin](../ingredients/cumin.md) + [tomato purée](../ingredients/tomato-puree.md): 4 recipes
-- [bay leaf](../ingredients/bay-leaf.md) + [carrot](../ingredients/carrot.md) + [tomato purée](../ingredients/tomato-puree.md): 3 recipes
 - [bay leaf](../ingredients/bay-leaf.md) + [thyme](../ingredients/thyme.md) + [tomato purée](../ingredients/tomato-puree.md): 3 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [oregano](../ingredients/oregano.md) + [tomato purée](../ingredients/tomato-puree.md): 3 recipes
 
@@ -52,7 +53,7 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Cuisines that use it most
 
-- [italian](../cuisines/italian.md): in 6 of 164 recipes
+- [italian](../cuisines/italian.md): in 7 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -88,16 +89,16 @@ Tomato puree (as-sold; same food).
 
 Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-table/source.yaml), food R161200. A nutrient that is not listed is not known.
 
-## Recipes (26)
+## Recipes (29)
 
 - [Spaghetti Sauce](../../catalogue/recipes/s/spaghetti-sauce.md)
 - [Ham Sauce (Modern)](../../catalogue/recipes/h/ham-sauce-modern.md)
 - [Pasta Romanov](../../catalogue/recipes/p/pasta-romanov.md)
+- [Korv Stroganoff](../../catalogue/public-domain/korv-stroganoff.md)
 - [Beef Curry](../../catalogue/recipes/b/beef-curry.md)
 - [Chicken Parmigiana](../../catalogue/recipes/c/chicken-parmigiana.md)
 - [Chorba Frik (Freekeh Soup)](../../catalogue/recipes/c/chorba-frik-freekeh-soup.md)
 - [Babi panggang](../../catalogue/recipes/nl/babi-panggang.md)
-- [Egyptian Okra Stew](../../catalogue/recipes/e/egyptian-okra-stew.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

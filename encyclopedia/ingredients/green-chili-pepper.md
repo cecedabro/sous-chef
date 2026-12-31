@@ -17,20 +17,19 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[cilantro](../ingredients/cilantro.md)**: 36 of our 83 recipes with green chili pepper have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[chile powder](../ingredients/chile-powder.md)**: 22 of our 83 recipes with green chili pepper have it, 13.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[turmeric](../ingredients/turmeric.md)**: 26 of our 83 recipes with green chili pepper have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 13 of our 83 recipes with green chili pepper have it, 20.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[cumin](../ingredients/cumin.md)**: 26 of our 83 recipes with green chili pepper have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[ginger](../ingredients/ginger.md)**: 22 of our 83 recipes with green chili pepper have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[garam masala](../ingredients/garam-masala.md)**: 11 of our 83 recipes with green chili pepper have it, 16.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 8 of our 83 recipes with green chili pepper have it, 29.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 11 of our 83 recipes with green chili pepper have it, 12.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[yogurt](../ingredients/yogurt.md)**: 14 of our 83 recipes with green chili pepper have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 15 of our 83 recipes with green chili pepper have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 43 of our 83 recipes with green chili pepper have it, 2.9 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 37 of our 85 recipes with green chili pepper have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[chile powder](../ingredients/chile-powder.md)**: 22 of our 85 recipes with green chili pepper have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[turmeric](../ingredients/turmeric.md)**: 26 of our 85 recipes with green chili pepper have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 13 of our 85 recipes with green chili pepper have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[ginger](../ingredients/ginger.md)**: 24 of our 85 recipes with green chili pepper have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cumin](../ingredients/cumin.md)**: 26 of our 85 recipes with green chili pepper have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[garam masala](../ingredients/garam-masala.md)**: 11 of our 85 recipes with green chili pepper have it, 17.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 8 of our 85 recipes with green chili pepper have it, 31.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 11 of our 85 recipes with green chili pepper have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[yogurt](../ingredients/yogurt.md)**: 15 of our 85 recipes with green chili pepper have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 16 of our 85 recipes with green chili pepper have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 43 of our 85 recipes with green chili pepper have it, 2.9 times as often as by chance
 - **[white poppy seed](../ingredients/white-poppy-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
-- **[mustard oil](../ingredients/mustard-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes
 - **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[monterey jack](../ingredients/monterey-jack.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
@@ -39,8 +38,9 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 - **[enchilada sauce](../ingredients/enchilada-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[moong dal](../ingredients/moong-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 2 of our own recipes
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
-- **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[eggplant](../ingredients/eggplant.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
+- **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 
 ## In threes
 
@@ -48,8 +48,8 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 - [cumin](../ingredients/cumin.md) + [green chili pepper](../ingredients/green-chili-pepper.md) + [turmeric](../ingredients/turmeric.md): 12 recipes
 - [chile powder](../ingredients/chile-powder.md) + [cilantro](../ingredients/cilantro.md) + [green chili pepper](../ingredients/green-chili-pepper.md): 11 recipes
 - [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [green chili pepper](../ingredients/green-chili-pepper.md): 11 recipes
+- [cilantro](../ingredients/cilantro.md) + [ginger](../ingredients/ginger.md) + [green chili pepper](../ingredients/green-chili-pepper.md): 11 recipes
 - [green chili pepper](../ingredients/green-chili-pepper.md) + [tomato](../ingredients/tomato.md) + [turmeric](../ingredients/turmeric.md): 11 recipes
-- [cilantro](../ingredients/cilantro.md) + [ginger](../ingredients/ginger.md) + [green chili pepper](../ingredients/green-chili-pepper.md): 10 recipes
 
 ## In spice mixes and flavour bases
 
@@ -57,7 +57,7 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 49 of 186 recipes
+- [indian](../cuisines/indian.md): in 51 of 198 recipes
 
 ## Nutrition per 100 g
 
@@ -93,7 +93,7 @@ Pepper, chili, green, raw (raw; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.146. A nutrient that is not listed is not known.
 
-## Recipes (83)
+## Recipes (85)
 
 - [Easy Nachos](../../catalogue/recipes/e/easy-nachos.md)
 - [Nachos](../../catalogue/recipes/n/nachos.md)

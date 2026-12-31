@@ -22,7 +22,7 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 ## Goes with
 
 - **[parmesan](../ingredients/parmesan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[chicken stock](../ingredients/chicken-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[chicken stock](../ingredients/chicken-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[cheddar](../ingredients/cheddar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[margarine](../ingredients/margarine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[milk](../ingredients/milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
@@ -61,7 +61,7 @@ Cream, fluid, half and half (as-sold; same food).
 
 Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml), food 171255. A nutrient that is not listed is not known.
 
-## Recipes (9)
+## Recipes (10)
 
 - [Leben (Middle Eastern Sour Milk)](../../catalogue/recipes/l/leben-middle-eastern-sour-milk.md)
 - [Chicken with Paprika and Cream](../../catalogue/recipes/c/chicken-with-paprika-and-cream.md)

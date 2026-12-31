@@ -13,13 +13,13 @@ Latin: *Amomum subulatum*. [Wikipedia](https://en.wikipedia.org/wiki/Black_carda
 
 ## Goes with
 
-- **[cardamom](../ingredients/cardamom.md)**: 3 of our 5 recipes with black cardamom have it, 33.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
-- **[cumin](../ingredients/cumin.md)**: 4 of our 5 recipes with black cardamom have it, 12.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[cloves](../ingredients/cloves.md)**: 3 of our 5 recipes with black cardamom have it, 19.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 5 recipes with black cardamom have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[cardamom](../ingredients/cardamom.md)**: 4 of our 6 recipes with black cardamom have it, 37.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
+- **[cumin](../ingredients/cumin.md)**: 5 of our 6 recipes with black cardamom have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[cloves](../ingredients/cloves.md)**: 4 of our 6 recipes with black cardamom have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 6 recipes with black cardamom have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[cinnamon](../ingredients/cinnamon.md)**: 3 of our 6 recipes with black cardamom have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[cassia](../ingredients/cassia.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
-- **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[chile powder](../ingredients/chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[ginger paste](../ingredients/ginger-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 1 of our own recipes
 - **[garlic paste](../ingredients/garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
@@ -29,15 +29,16 @@ Latin: *Amomum subulatum*. [Wikipedia](https://en.wikipedia.org/wiki/Black_carda
 - **[basmati rice](../ingredients/basmati-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[mustard oil](../ingredients/mustard-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
+- **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 
 ## In threes
 
+- [black cardamom](../ingredients/black-cardamom.md) + [cardamom](../ingredients/cardamom.md) + [cloves](../ingredients/cloves.md): 4 recipes
+- [black cardamom](../ingredients/black-cardamom.md) + [cardamom](../ingredients/cardamom.md) + [cumin](../ingredients/cumin.md): 4 recipes
+- [black cardamom](../ingredients/black-cardamom.md) + [cloves](../ingredients/cloves.md) + [cumin](../ingredients/cumin.md): 4 recipes
 - [black cardamom](../ingredients/black-cardamom.md) + [cardamom](../ingredients/cardamom.md) + [cinnamon](../ingredients/cinnamon.md): 3 recipes
-- [black cardamom](../ingredients/black-cardamom.md) + [cardamom](../ingredients/cardamom.md) + [cloves](../ingredients/cloves.md): 3 recipes
-- [black cardamom](../ingredients/black-cardamom.md) + [cardamom](../ingredients/cardamom.md) + [cumin](../ingredients/cumin.md): 3 recipes
+- [black cardamom](../ingredients/black-cardamom.md) + [cardamom](../ingredients/cardamom.md) + [coriander seed](../ingredients/coriander-seed.md): 3 recipes
 - [black cardamom](../ingredients/black-cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md): 3 recipes
-- [black cardamom](../ingredients/black-cardamom.md) + [cinnamon](../ingredients/cinnamon.md) + [cumin](../ingredients/cumin.md): 3 recipes
-- [black cardamom](../ingredients/black-cardamom.md) + [cloves](../ingredients/cloves.md) + [cumin](../ingredients/cumin.md): 3 recipes
 
 ## In spice mixes and flavour bases
 
@@ -51,7 +52,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Black_Carda
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 3 of 186 recipes
+- [indian](../cuisines/indian.md): in 4 of 198 recipes
 
 ## Nutrition per 100 g
 
@@ -84,8 +85,9 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [GBIF 5301632](https://www.gbif.org/species/5301632) · [NCBI taxonomy 1008370](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1008370) · [World Flora Online wfo-0000339263](https://www.worldfloraonline.org/taxon/wfo-0000339263)
 
-## Recipes (5)
+## Recipes (6)
 
+- [Garam Masala](../../catalogue/public-domain/garam-masala.md)
 - [Quorn Pitta](../../catalogue/recipes/q/quorn-pitta.md)
 - [Homemade Garam Masala](../../catalogue/recipes/h/homemade-garam-masala.md)
 - [Katchi Biryani](../../catalogue/recipes/k/katchi-biryani.md)

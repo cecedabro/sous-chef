@@ -25,7 +25,7 @@ decilitre: about 96.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 6 recipes with mashed potato have it, 22.4 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 3 of our 6 recipes with mashed potato have it, 22.7 times as often as by chance
 - **[gravy](../ingredients/gravy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[stuffing mix](../ingredients/stuffing-mix.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[turkey](../ingredients/turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

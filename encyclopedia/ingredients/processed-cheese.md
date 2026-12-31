@@ -31,7 +31,7 @@ Type of cheese. [Wikipedia](https://en.wikipedia.org/wiki/Processed_cheese) · [
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 473 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 

@@ -66,13 +66,14 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (7)
+## Recipes (8)
 
 - [Stamppot rauwe andijvie](../../catalogue/recipes/nl/stamppot-rauwe-andijvie.md)
 - [Hete bliksem](../../catalogue/recipes/nl/hete-bliksem.md)
 - [Bruine bonen met rijst](../../catalogue/recipes/nl/bruine-bonen-met-rijst.md)
 - [Witlofsoep](../../catalogue/recipes/nl/witlofsoep.md)
 - [Doperwtjessalade met kapucijners](../../catalogue/recipes/nl/doperwtjessalade-met-kapucijners.md)
+- [Lemon and oregano chicken traybake](../../catalogue/public-domain/lemon-and-oregano-chicken-traybake.md)
 - [Italiaanse boerenschotel](../../catalogue/recipes/nl/italiaanse-boerenschotel.md)
 - [Gevulde paprika (mediterraans)](../../catalogue/recipes/nl/gevulde-paprika-mediterraans.md)
 

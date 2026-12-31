@@ -21,6 +21,21 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 - allergen: may contain sulphite
 - allergen: contains sulphite
 
+## Goes with
+
+- **[crème de cassis](../ingredients/creme-de-cassis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
+- **[pineapple juice](../ingredients/pineapple-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
+- **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
+- **[bitters](../ingredients/bitters.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[benedictine](../ingredients/benedictine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
+- **[cranberry juice](../ingredients/cranberry-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[ginger ale](../ingredients/ginger-ale.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
+- **[elderflower liqueur](../ingredients/elderflower-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[peach schnapps](../ingredients/peach-schnapps.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[simple syrup](../ingredients/simple-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[pomegranate juice](../ingredients/pomegranate-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
+- **[peach nectar](../ingredients/peach-nectar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
+
 ## Nutrition per 100 g
 
 Champagne (as-sold; same food).
@@ -64,6 +79,10 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 ## The same in other databases
 
 [Britannica topic/champagne-alcoholic-beverage](https://www.britannica.com/topic/champagne-alcoholic-beverage)
+
+## Recipes (1)
+
+- [Party Mimosa](../../catalogue/public-domain/party-mimosa.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

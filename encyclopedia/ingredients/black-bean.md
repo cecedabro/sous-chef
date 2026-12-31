@@ -21,18 +21,17 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[kidney bean](../ingredients/kidney-bean.md)**: 5 of our 25 recipes with black bean have it, 42.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[canned tomato](../ingredients/canned-tomato.md)**: 8 of our 25 recipes with black bean have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[cumin](../ingredients/cumin.md)**: 11 of our 25 recipes with black bean have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[chili powder](../ingredients/chili-powder.md)**: 5 of our 25 recipes with black bean have it, 17.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[salsa](../ingredients/salsa.md)**: 3 of our 25 recipes with black bean have it, 42.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[cilantro](../ingredients/cilantro.md)**: 6 of our 25 recipes with black bean have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[corn](../ingredients/corn.md)**: 3 of our 25 recipes with black bean have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 25 recipes with black bean have it, 7.4 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 4 of our 25 recipes with black bean have it, 8.1 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 5 of our 25 recipes with black bean have it, 4.6 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 4 of our 25 recipes with black bean have it, 5.6 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 9 of our 25 recipes with black bean have it, 2.4 times as often as by chance
+- **[kidney bean](../ingredients/kidney-bean.md)**: 5 of our 28 recipes with black bean have it, 35.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
+- **[canned tomato](../ingredients/canned-tomato.md)**: 8 of our 28 recipes with black bean have it, 11.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[cumin](../ingredients/cumin.md)**: 11 of our 28 recipes with black bean have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[salsa](../ingredients/salsa.md)**: 4 of our 28 recipes with black bean have it, 50.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[chili powder](../ingredients/chili-powder.md)**: 5 of our 28 recipes with black bean have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[corn](../ingredients/corn.md)**: 4 of our 28 recipes with black bean have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[cilantro](../ingredients/cilantro.md)**: 7 of our 28 recipes with black bean have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 28 recipes with black bean have it, 6.9 times as often as by chance
+- **[sour cream](../ingredients/sour-cream.md)**: 4 of our 28 recipes with black bean have it, 7.2 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 5 of our 28 recipes with black bean have it, 4.3 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 28 recipes with black bean have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 2 of our own recipes
 - **[great northern bean](../ingredients/great-northern-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[ham hock](../ingredients/ham-hock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -48,8 +47,8 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 4 of 68 recipes
-- [american](../cuisines/american.md): in 12 of 473 recipes
+- [mexican](../cuisines/mexican.md): in 7 of 83 recipes
+- [american](../cuisines/american.md): in 13 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -85,16 +84,16 @@ Beans, black, canned (as-sold; same food).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 06.132. A nutrient that is not listed is not known.
 
-## Recipes (25)
+## Recipes (28)
 
 - [Refried Beans](../../catalogue/recipes/r/refried-beans.md)
 - [Black Bean Soup and Salsa Verde](../../catalogue/recipes/b/black-bean-soup-and-salsa-verde.md)
 - [Azteca (Aztec-inspired Bean Soup)](../../catalogue/recipes/a/azteca-aztec-inspired-bean-soup.md)
 - [Bean and Green Chili Soup](../../catalogue/recipes/b/bean-and-green-chili-soup.md)
+- [Dianne's Southwestern Cornbread Salad](../../catalogue/public-domain/diannes-southwest-salad.md)
+- [Frijol con puerco](../../catalogue/public-domain/frijol-con-puerco.md)
 - [Southwestern Black Beans and Rice](../../catalogue/recipes/s/southwestern-black-beans-and-rice.md)
-- [Spicy Black Beans](../../catalogue/recipes/s/spicy-black-beans.md)
-- [Three Bean Confetti Salad](../../catalogue/recipes/t/three-bean-confetti-salad.md)
-- [Burrito Mix](../../catalogue/recipes/b/burrito-mix.md)
+- [Mexican Meat Loaf](../../catalogue/public-domain/mexican-meat-loaf.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

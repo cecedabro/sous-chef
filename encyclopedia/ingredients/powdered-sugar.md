@@ -17,18 +17,18 @@ decilitre: about 50.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 49 of our 131 recipes with powdered sugar have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[flour](../ingredients/flour.md)**: 61 of our 131 recipes with powdered sugar have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 15 of our 131 recipes with powdered sugar have it, 7.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[egg](../ingredients/egg.md)**: 70 of our 131 recipes with powdered sugar have it, 2.8 times as often as by chance
-- **[almond flour](../ingredients/almond-flour.md)**: 9 of our 131 recipes with powdered sugar have it, 16.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 13 of our 131 recipes with powdered sugar have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[caster sugar](../ingredients/caster-sugar.md)**: 14 of our 131 recipes with powdered sugar have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[heavy cream](../ingredients/heavy-cream.md)**: 19 of our 131 recipes with powdered sugar have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[cream cheese](../ingredients/cream-cheese.md)**: 11 of our 131 recipes with powdered sugar have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[baking powder](../ingredients/baking-powder.md)**: 24 of our 131 recipes with powdered sugar have it, 3.4 times as often as by chance
-- **[marzipan](../ingredients/marzipan.md)**: 3 of our 131 recipes with powdered sugar have it, 19.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[egg white](../ingredients/egg-white.md)**: 13 of our 131 recipes with powdered sugar have it, 5.5 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 49 of our 137 recipes with powdered sugar have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[flour](../ingredients/flour.md)**: 65 of our 137 recipes with powdered sugar have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[egg](../ingredients/egg.md)**: 75 of our 137 recipes with powdered sugar have it, 2.8 times as often as by chance
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 15 of our 137 recipes with powdered sugar have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[almond flour](../ingredients/almond-flour.md)**: 9 of our 137 recipes with powdered sugar have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 13 of our 137 recipes with powdered sugar have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[caster sugar](../ingredients/caster-sugar.md)**: 14 of our 137 recipes with powdered sugar have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[heavy cream](../ingredients/heavy-cream.md)**: 19 of our 137 recipes with powdered sugar have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[cream cheese](../ingredients/cream-cheese.md)**: 11 of our 137 recipes with powdered sugar have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[baking powder](../ingredients/baking-powder.md)**: 25 of our 137 recipes with powdered sugar have it, 3.5 times as often as by chance
+- **[marzipan](../ingredients/marzipan.md)**: 3 of our 137 recipes with powdered sugar have it, 20.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[egg yolk](../ingredients/egg-yolk.md)**: 17 of our 137 recipes with powdered sugar have it, 4.4 times as often as by chance
 - **[custard powder](../ingredients/custard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
 - **[desiccated coconut](../ingredients/desiccated-coconut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
@@ -44,11 +44,11 @@ decilitre: about 50.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Cuisines that use it most
 
-- [austrian](../cuisines/austrian.md): in 10 of 35 recipes
-- [german](../cuisines/german.md): in 5 of 26 recipes
-- [dutch](../cuisines/dutch.md): in 3 of 50 recipes
-- [french](../cuisines/french.md): in 5 of 94 recipes
-- [british](../cuisines/british.md): in 4 of 82 recipes
+- [austrian](../cuisines/austrian.md): in 10 of 39 recipes
+- [german](../cuisines/german.md): in 6 of 31 recipes
+- [dutch](../cuisines/dutch.md): in 3 of 53 recipes
+- [french](../cuisines/french.md): in 5 of 108 recipes
+- [british](../cuisines/british.md): in 4 of 87 recipes
 
 ## Nutrition per 100 g
 
@@ -88,7 +88,7 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 [Britannica topic/powdered-sugar](https://www.britannica.com/topic/powdered-sugar)
 
-## Recipes (131)
+## Recipes (137)
 
 - [Chocolate Icing](../../catalogue/recipes/c/chocolate-icing.md)
 - [Christmas Mince Pies (Meat-Free)](../../catalogue/recipes/c/christmas-mince-pies-meat-free.md)

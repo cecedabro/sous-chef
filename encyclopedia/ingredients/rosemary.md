@@ -17,18 +17,18 @@ teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[thyme](../ingredients/thyme.md)**: 51 of our 109 recipes with rosemary have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 18 of our 109 recipes with rosemary have it, 14.3 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 51 of our 109 recipes with rosemary have it, 3.1 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 16 of our 109 recipes with rosemary have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[sage](../ingredients/sage.md)**: 6 of our 109 recipes with rosemary have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 26 of our 109 recipes with rosemary have it, 4.4 times as often as by chance
-- **[lemon zest](../ingredients/lemon-zest.md)**: 17 of our 109 recipes with rosemary have it, 7.4 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 18 of our 109 recipes with rosemary have it, 6.2 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 8 of our 109 recipes with rosemary have it, 18.3 times as often as by chance
-- **[chipotle powder](../ingredients/chipotle-powder.md)**: 7 of our 109 recipes with rosemary have it, 22.7 times as often as by chance
-- **[sirloin](../ingredients/sirloin.md)**: 7 of our 109 recipes with rosemary have it, 16.0 times as often as by chance
-- **[red wine](../ingredients/red-wine.md)**: 11 of our 109 recipes with rosemary have it, 7.4 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 54 of our 120 recipes with rosemary have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[oregano](../ingredients/oregano.md)**: 20 of our 120 recipes with rosemary have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[olive oil](../ingredients/olive-oil.md)**: 56 of our 120 recipes with rosemary have it, 3.0 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 18 of our 120 recipes with rosemary have it, 12.6 times as often as by chance
+- **[sage](../ingredients/sage.md)**: 7 of our 120 recipes with rosemary have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[lemon zest](../ingredients/lemon-zest.md)**: 17 of our 120 recipes with rosemary have it, 7.1 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 26 of our 120 recipes with rosemary have it, 4.2 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 19 of our 120 recipes with rosemary have it, 5.7 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 8 of our 120 recipes with rosemary have it, 18.1 times as often as by chance
+- **[chipotle powder](../ingredients/chipotle-powder.md)**: 7 of our 120 recipes with rosemary have it, 22.5 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 12 of our 120 recipes with rosemary have it, 7.5 times as often as by chance
+- **[sirloin](../ingredients/sirloin.md)**: 7 of our 120 recipes with rosemary have it, 15.0 times as often as by chance
 - **[leg of lamb](../ingredients/leg-of-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[lamb shank](../ingredients/lamb-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[rabbit](../ingredients/rabbit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
@@ -39,12 +39,12 @@ teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## In threes
 
+- [oregano](../ingredients/oregano.md) + [rosemary](../ingredients/rosemary.md) + [thyme](../ingredients/thyme.md): 14 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [rosemary](../ingredients/rosemary.md) + [smoked paprika](../ingredients/smoked-paprika.md): 13 recipes
-- [oregano](../ingredients/oregano.md) + [rosemary](../ingredients/rosemary.md) + [thyme](../ingredients/thyme.md): 12 recipes
+- [carrot](../ingredients/carrot.md) + [rosemary](../ingredients/rosemary.md) + [thyme](../ingredients/thyme.md): 11 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [rosemary](../ingredients/rosemary.md) + [thyme](../ingredients/thyme.md): 11 recipes
+- [bay leaf](../ingredients/bay-leaf.md) + [rosemary](../ingredients/rosemary.md) + [thyme](../ingredients/thyme.md): 10 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [rosemary](../ingredients/rosemary.md): 10 recipes
-- [cayenne pepper](../ingredients/cayenne-pepper.md) + [paprika](../ingredients/paprika.md) + [rosemary](../ingredients/rosemary.md): 10 recipes
-- [rosemary](../ingredients/rosemary.md) + [smoked paprika](../ingredients/smoked-paprika.md) + [thyme](../ingredients/thyme.md): 10 recipes
 
 ## In spice mixes and flavour bases
 
@@ -52,9 +52,9 @@ teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Cuisines that use it most
 
-- [greek](../cuisines/greek.md): in 3 of 30 recipes
-- [spanish](../cuisines/spanish.md): in 3 of 34 recipes
-- [italian](../cuisines/italian.md): in 11 of 164 recipes
+- [greek](../cuisines/greek.md): in 3 of 34 recipes
+- [italian](../cuisines/italian.md): in 15 of 211 recipes
+- [spanish](../cuisines/spanish.md): in 3 of 43 recipes
 
 ## Nutrition per 100 g
 
@@ -101,16 +101,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/rosemary](https://www.britannica.com/plant/rosemary) · [GBIF 10902460](https://www.gbif.org/species/10902460) · [NCBI taxonomy 39367](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39367) · [World Flora Online wfo-0000302167](https://www.worldfloraonline.org/taxon/wfo-0000302167)
 
-## Recipes (109)
+## Recipes (120)
 
+- [Basic Sweet Potato Fries Recipe](../../catalogue/public-domain/sweet-potato-fries.md)
 - [Rosemary Garlic Oil](../../catalogue/recipes/r/rosemary-garlic-oil.md)
 - [Hawthorn Tea](../../catalogue/recipes/h/hawthorn-tea.md)
+- [Parmesan potatoes](../../catalogue/public-domain/parmesan-potatoes.md)
 - [Rosemary Grilled Salmon Steaks](../../catalogue/recipes/r/rosemary-grilled-salmon-steaks.md)
 - [Anchovy Herb Salsa Verde](../../catalogue/recipes/a/anchovy-herb-salsa-verde.md)
 - [Country Roast Chicken](../../catalogue/recipes/c/country-roast-chicken.md)
 - [Garlic and Lemon Dressing](../../catalogue/recipes/g/garlic-and-lemon-dressing.md)
-- [Garlic Lemon Dressing](../../catalogue/recipes/g/garlic-lemon-dressing.md)
-- [Roast Chicken on Salt](../../catalogue/recipes/r/roast-chicken-on-salt.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

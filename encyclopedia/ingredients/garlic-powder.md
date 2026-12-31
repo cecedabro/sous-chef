@@ -17,30 +17,30 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[onion powder](../ingredients/onion-powder.md)**: 19 of our 114 recipes with garlic powder have it, 27.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.74)
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 38 of our 114 recipes with garlic powder have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[paprika](../ingredients/paprika.md)**: 26 of our 114 recipes with garlic powder have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 18 of our 114 recipes with garlic powder have it, 13.7 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 18 of our 114 recipes with garlic powder have it, 6.2 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 12 of our 114 recipes with garlic powder have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 7 of our 114 recipes with garlic powder have it, 15.3 times as often as by chance
-- **[chipotle powder](../ingredients/chipotle-powder.md)**: 6 of our 114 recipes with garlic powder have it, 18.6 times as often as by chance
-- **[chile flakes](../ingredients/chile-flakes.md)**: 11 of our 114 recipes with garlic powder have it, 6.9 times as often as by chance
-- **[chili powder](../ingredients/chili-powder.md)**: 10 of our 114 recipes with garlic powder have it, 7.8 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 12 of our 114 recipes with garlic powder have it, 5.5 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 12 of our 114 recipes with garlic powder have it, 4.0 times as often as by chance
+- **[onion powder](../ingredients/onion-powder.md)**: 24 of our 128 recipes with garlic powder have it, 25.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.74)
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 41 of our 128 recipes with garlic powder have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[paprika](../ingredients/paprika.md)**: 31 of our 128 recipes with garlic powder have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 21 of our 128 recipes with garlic powder have it, 13.8 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 19 of our 128 recipes with garlic powder have it, 5.7 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 13 of our 128 recipes with garlic powder have it, 9.0 times as often as by chance
+- **[chile flakes](../ingredients/chile-flakes.md)**: 14 of our 128 recipes with garlic powder have it, 7.6 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 14 of our 128 recipes with garlic powder have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 7 of our 128 recipes with garlic powder have it, 14.9 times as often as by chance
+- **[chipotle powder](../ingredients/chipotle-powder.md)**: 6 of our 128 recipes with garlic powder have it, 18.1 times as often as by chance
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 13 of our 128 recipes with garlic powder have it, 5.6 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 14 of our 128 recipes with garlic powder have it, 3.9 times as often as by chance
 - **[chile powder](../ingredients/chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[pork shoulder](../ingredients/pork-shoulder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## In threes
 
-- [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [paprika](../ingredients/paprika.md): 18 recipes
-- [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [smoked paprika](../ingredients/smoked-paprika.md): 12 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [paprika](../ingredients/paprika.md): 21 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [smoked paprika](../ingredients/smoked-paprika.md): 14 recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [rosemary](../ingredients/rosemary.md): 10 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [onion powder](../ingredients/onion-powder.md): 9 recipes
+- [garlic powder](../ingredients/garlic-powder.md) + [onion powder](../ingredients/onion-powder.md) + [paprika](../ingredients/paprika.md): 9 recipes
 - [garlic powder](../ingredients/garlic-powder.md) + [rosemary](../ingredients/rosemary.md) + [smoked paprika](../ingredients/smoked-paprika.md): 9 recipes
-- [apple cider vinegar](../ingredients/apple-cider-vinegar.md) + [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md): 8 recipes
-- [cayenne pepper](../ingredients/cayenne-pepper.md) + [garlic powder](../ingredients/garlic-powder.md) + [onion powder](../ingredients/onion-powder.md): 7 recipes
 
 ## In spice mixes and flavour bases
 
@@ -48,8 +48,8 @@ teaspoon: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 30 of 473 recipes
-- [italian](../cuisines/italian.md): in 7 of 164 recipes
+- [american](../cuisines/american.md): in 32 of 492 recipes
+- [italian](../cuisines/italian.md): in 9 of 211 recipes
 
 ## Nutrition per 100 g
 
@@ -94,16 +94,16 @@ That table has no number for these, so they come from another one: Selenium: Spi
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (114)
+## Recipes (128)
 
 - [Garlic Salt](../../catalogue/recipes/g/garlic-salt.md)
 - [Garlic Croutons II](../../catalogue/recipes/g/garlic-croutons-ii.md)
+- [Air Fryer Zucchini](../../catalogue/public-domain/air-fryer-zucchini.md)
 - [Air Fried Zucchini](../../catalogue/recipes/a/air-fried-zucchini.md)
 - [Chili Powder I](../../catalogue/recipes/c/chili-powder-i.md)
 - [Garlic Croutons III](../../catalogue/recipes/g/garlic-croutons-iii.md)
-- [Garlic Parsley Dressing](../../catalogue/recipes/g/garlic-parsley-dressing.md)
-- [Plank-Grilled Salmon](../../catalogue/recipes/p/plank-grilled-salmon.md)
-- [Poultry Shake](../../catalogue/recipes/p/poultry-shake.md)
+- [Shrimp Fettuccine Alfredo](../../catalogue/public-domain/shrimp-fettuccine-alfredo.md)
+- [Smoked Turkey](../../catalogue/public-domain/smoked-turkey.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

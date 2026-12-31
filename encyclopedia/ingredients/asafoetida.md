@@ -17,18 +17,18 @@ Gum resin used in cooking and in various systems of herbal medicine. [Wikipedia]
 
 ## Goes with
 
-- **[mustard seed](../ingredients/mustard-seed.md)**: 15 of our 27 recipes with asafoetida have it, 52.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 12 of our 27 recipes with asafoetida have it, 59.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
-- **[turmeric](../ingredients/turmeric.md)**: 14 of our 27 recipes with asafoetida have it, 15.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
-- **[chile powder](../ingredients/chile-powder.md)**: 9 of our 27 recipes with asafoetida have it, 17.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[fenugreek](../ingredients/fenugreek.md)**: 5 of our 27 recipes with asafoetida have it, 52.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[tamarind paste](../ingredients/tamarind-paste.md)**: 4 of our 27 recipes with asafoetida have it, 89.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[cilantro](../ingredients/cilantro.md)**: 11 of our 27 recipes with asafoetida have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[ghee](../ingredients/ghee.md)**: 7 of our 27 recipes with asafoetida have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[cumin](../ingredients/cumin.md)**: 10 of our 27 recipes with asafoetida have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 6 of our 27 recipes with asafoetida have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[chickpea flour](../ingredients/chickpea-flour.md)**: 4 of our 27 recipes with asafoetida have it, 25.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 5 of our 27 recipes with asafoetida have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 15 of our 27 recipes with asafoetida have it, 57.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 12 of our 27 recipes with asafoetida have it, 64.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
+- **[turmeric](../ingredients/turmeric.md)**: 14 of our 27 recipes with asafoetida have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[chile powder](../ingredients/chile-powder.md)**: 9 of our 27 recipes with asafoetida have it, 18.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[fenugreek](../ingredients/fenugreek.md)**: 5 of our 27 recipes with asafoetida have it, 57.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: 4 of our 27 recipes with asafoetida have it, 97.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[ghee](../ingredients/ghee.md)**: 7 of our 27 recipes with asafoetida have it, 18.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[cilantro](../ingredients/cilantro.md)**: 11 of our 27 recipes with asafoetida have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[cumin](../ingredients/cumin.md)**: 10 of our 27 recipes with asafoetida have it, 5.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 6 of our 27 recipes with asafoetida have it, 12.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[chickpea flour](../ingredients/chickpea-flour.md)**: 4 of our 27 recipes with asafoetida have it, 27.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[urad dal](../ingredients/urad-dal.md)**: 3 of our 27 recipes with asafoetida have it, 57.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.65); in 2 of our own recipes
 - **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 2 of our own recipes
 - **[jaggery](../ingredients/jaggery.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
@@ -57,7 +57,7 @@ Gum resin used in cooking and in various systems of herbal medicine. [Wikipedia]
 
 ## Cuisines that use it most
 
-- [indian](../cuisines/indian.md): in 19 of 186 recipes
+- [indian](../cuisines/indian.md): in 19 of 198 recipes
 
 ## Nutrition per 100 g
 

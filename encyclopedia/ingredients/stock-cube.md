@@ -26,18 +26,18 @@ cube: about 4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda
 
 ## Goes with
 
-- **[palm oil](../ingredients/palm-oil.md)**: 38 of our 101 recipes with stock cube have it, 22.2 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 23 of our 101 recipes with stock cube have it, 24.2 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 14 of our 101 recipes with stock cube have it, 14.7 times as often as by chance
-- **[habanero](../ingredients/habanero.md)**: 12 of our 101 recipes with stock cube have it, 16.3 times as often as by chance
-- **[dried fish](../ingredients/dried-fish.md)**: 7 of our 101 recipes with stock cube have it, 32.7 times as often as by chance
-- **[potash](../ingredients/potash.md)**: 7 of our 101 recipes with stock cube have it, 29.4 times as often as by chance
-- **[locust bean](../ingredients/locust-bean.md)**: 7 of our 101 recipes with stock cube have it, 26.8 times as often as by chance
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 9 of our 101 recipes with stock cube have it, 15.8 times as often as by chance
-- **[stockfish](../ingredients/stockfish.md)**: 5 of our 101 recipes with stock cube have it, 35.0 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 27 of our 101 recipes with stock cube have it, 3.0 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 13 of our 101 recipes with stock cube have it, 5.5 times as often as by chance
-- **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 101 recipes with stock cube have it, 23.4 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 38 of our 104 recipes with stock cube have it, 23.5 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 23 of our 104 recipes with stock cube have it, 25.6 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 14 of our 104 recipes with stock cube have it, 14.8 times as often as by chance
+- **[habanero](../ingredients/habanero.md)**: 12 of our 104 recipes with stock cube have it, 16.7 times as often as by chance
+- **[dried fish](../ingredients/dried-fish.md)**: 7 of our 104 recipes with stock cube have it, 34.6 times as often as by chance
+- **[potash](../ingredients/potash.md)**: 7 of our 104 recipes with stock cube have it, 31.1 times as often as by chance
+- **[locust bean](../ingredients/locust-bean.md)**: 7 of our 104 recipes with stock cube have it, 28.3 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 9 of our 104 recipes with stock cube have it, 16.7 times as often as by chance
+- **[stockfish](../ingredients/stockfish.md)**: 5 of our 104 recipes with stock cube have it, 37.1 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 27 of our 104 recipes with stock cube have it, 3.0 times as often as by chance
+- **[smoked fish](../ingredients/smoked-fish.md)**: 5 of our 104 recipes with stock cube have it, 24.7 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 13 of our 104 recipes with stock cube have it, 5.5 times as often as by chance
 - **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[beef bone](../ingredients/beef-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
@@ -47,12 +47,12 @@ cube: about 4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda
 - **[split pea](../ingredients/split-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[beef steak](../ingredients/beef-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 - **[egg noodle](../ingredients/egg-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
-- **[sausage](../ingredients/sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[sausage](../ingredients/sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## Cuisines that use it most
 
 - [nigerian](../cuisines/nigerian.md): in 49 of 153 recipes
-- [dutch](../cuisines/dutch.md): in 4 of 50 recipes
+- [dutch](../cuisines/dutch.md): in 5 of 53 recipes
 
 ## Nutrition per 100 g
 
@@ -93,7 +93,7 @@ Source: [USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legac
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (101)
+## Recipes (104)
 
 - [Atyever Soup](../../catalogue/recipes/a/atyever-soup.md)
 - [Au Jus Sandwich](../../catalogue/recipes/a/au-jus-sandwich.md)

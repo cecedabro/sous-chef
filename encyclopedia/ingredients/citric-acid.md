@@ -55,16 +55,16 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 [AGROVOC c_1631](http://aims.fao.org/aos/agrovoc/c_1631) · [Britannica science/citric-acid](https://www.britannica.com/science/citric-acid) · [E number E330](https://en.wikipedia.org/wiki/E_number)
 
-## Recipes (10)
+## Recipes (12)
 
 - [Leben (Middle Eastern Sour Milk)](../../catalogue/recipes/l/leben-middle-eastern-sour-milk.md)
 - [Lemon-Lime Soda II](../../catalogue/recipes/l/lemon-lime-soda-ii.md)
 - [Orange Soda III](../../catalogue/recipes/o/orange-soda-iii.md)
+- [Cream Cheese](../../catalogue/public-domain/cream-cheese.md)
+- [Ricotta](../../catalogue/public-domain/ricotta.md)
 - [Acid Drops](../../catalogue/recipes/a/acid-drops.md)
 - [Rosogulla (Bengali Milk Balls in Syrup)](../../catalogue/recipes/r/rosogulla-bengali-milk-balls-in-syrup.md)
 - [Zhug III](../../catalogue/recipes/z/zhug-iii.md)
-- [Cola II](../../catalogue/recipes/c/cola-ii.md)
-- [Hilbah (Fenugreek Condiment)](../../catalogue/recipes/h/hilbah-fenugreek-condiment.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -1,0 +1,17 @@
+id: public-domain-recipes
+name: Public Domain Recipes (ronaldl29)
+makers: the writers of Public Domain Recipes and of based.cooking
+url: https://github.com/ronaldl29/public-domain-recipes
+licence: Unlicense (public domain)
+licence_url: https://github.com/ronaldl29/public-domain-recipes/blob/main/LICENSE.md
+retrieved: 2026-12-30
+kind: written
+gives: home recipes, among them soups and stews, in the words of their writers
+limits: >
+  Written by volunteers, never tested by us, mostly American and European and often in cups. Writers give away their rights when they add a recipe (the readme says so);
+  nobody checks that the words are their own, so we left out what says it comes from elsewhere and what repeats a Wikibooks recipe. The photos and names of writers are not taken; slang and jokes are cut out of introductions and a few steps.
+  Old habits are in it: for safety our own rules stand on the page.
+files:
+  pages.json.gz: 96fec9b093766e9d4728bad9a337f74847adfff3cb3566ca9251e39c02440539
+folders:                  # the recipes made from it by data/fill/public_domain.py, with their index
+  catalogue/public-domain: 73bd7bd0b13414c04702b6896928589e211117ff92c0e29beb0b351f3a31976b

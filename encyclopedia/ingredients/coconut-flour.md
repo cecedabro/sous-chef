@@ -9,7 +9,7 @@
 
 ## Goes with
 
-- **[coconut oil](../ingredients/coconut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
+- **[coconut oil](../ingredients/coconut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); in 1 of our own recipes
 - **[almond flour](../ingredients/almond-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[erythritol](../ingredients/erythritol.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[agave syrup](../ingredients/agave-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
@@ -56,8 +56,9 @@ Coconut flour (as-sold; the closest food in the table).
 
 Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml), food 05.445. A nutrient that is not listed is not known.
 
-## Recipes (1)
+## Recipes (2)
 
+- [Keto Coconut Bread](../../catalogue/public-domain/coconut-flour-bread.md)
 - [High-Protein Pancakes](../../catalogue/recipes/h/high-protein-pancakes.md)
 
 ---

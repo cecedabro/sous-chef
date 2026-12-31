@@ -22,22 +22,22 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 41 of our 81 recipes with curry powder have it, 2.8 times as often as by chance
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 8 of our 81 recipes with curry powder have it, 15.0 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 24 of our 81 recipes with curry powder have it, 3.4 times as often as by chance
-- **[sambal](../ingredients/sambal.md)**: 8 of our 81 recipes with curry powder have it, 13.5 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 13 of our 81 recipes with curry powder have it, 6.1 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 19 of our 81 recipes with curry powder have it, 3.6 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 10 of our 81 recipes with curry powder have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[caraway](../ingredients/caraway.md)**: 6 of our 81 recipes with curry powder have it, 13.7 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 10 of our 81 recipes with curry powder have it, 5.8 times as often as by chance
-- **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: 6 of our 81 recipes with curry powder have it, 9.3 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 8 of our 81 recipes with curry powder have it, 6.3 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 13 of our 81 recipes with curry powder have it, 3.6 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 42 of our 86 recipes with curry powder have it, 2.8 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 8 of our 86 recipes with curry powder have it, 15.4 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 25 of our 86 recipes with curry powder have it, 3.3 times as often as by chance
+- **[sambal](../ingredients/sambal.md)**: 8 of our 86 recipes with curry powder have it, 13.9 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 11 of our 86 recipes with curry powder have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[stock](../ingredients/stock.md)**: 13 of our 86 recipes with curry powder have it, 5.8 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 19 of our 86 recipes with curry powder have it, 3.5 times as often as by chance
+- **[caraway](../ingredients/caraway.md)**: 6 of our 86 recipes with curry powder have it, 13.5 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 10 of our 86 recipes with curry powder have it, 5.4 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 14 of our 86 recipes with curry powder have it, 3.6 times as often as by chance
+- **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: 6 of our 86 recipes with curry powder have it, 9.2 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 8 of our 86 recipes with curry powder have it, 5.8 times as often as by chance
 - **[mango chutney](../ingredients/mango-chutney.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[chutney](../ingredients/chutney.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[goat](../ingredients/goat.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
-- **[red lentil](../ingredients/red-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
+- **[red lentil](../ingredients/red-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## In threes
 
@@ -60,8 +60,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Curry_Powde
 
 ## Cuisines that use it most
 
-- [dutch](../cuisines/dutch.md): in 3 of 50 recipes
-- [indian](../cuisines/indian.md): in 7 of 186 recipes
+- [dutch](../cuisines/dutch.md): in 3 of 53 recipes
+- [indian](../cuisines/indian.md): in 10 of 198 recipes
 
 ## Nutrition per 100 g
 
@@ -106,7 +106,7 @@ That table has no number for these, so they come from another one: Selenium: Cur
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (81)
+## Recipes (86)
 
 - [Curryworst op de barbecue](../../catalogue/recipes/nl/curryworst-op-de-barbecue.md)
 - [Bachelor Fish Stew](../../catalogue/recipes/b/bachelor-fish-stew.md)
@@ -114,8 +114,8 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Chicken and Broccoli Casserole](../../catalogue/recipes/c/chicken-and-broccoli-casserole.md)
 - [Preisoep](../../catalogue/recipes/nl/preisoep.md)
 - [Stamppot boerenkool](../../catalogue/recipes/nl/stamppot-boerenkool.md)
+- [Lenten Lentil Curry](../../catalogue/public-domain/lenten-lentil-curry.md)
 - [Curried Rice](../../catalogue/recipes/c/curried-rice.md)
-- [Rijst met kip en groenten](../../catalogue/recipes/nl/rijst-met-kip-en-groenten.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

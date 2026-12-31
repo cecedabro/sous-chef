@@ -19,17 +19,17 @@ Condiment. [Wikipedia](https://en.wikipedia.org/wiki/Oyster_sauce) · [Nederland
 
 ## Goes with
 
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 4 of our 10 recipes with oyster sauce have it, 113.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 10 recipes with oyster sauce have it, 75.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 10 recipes with oyster sauce have it, 14.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 10 recipes with oyster sauce have it, 12.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[pickle](../ingredients/pickle.md)**: 3 of our 10 recipes with oyster sauce have it, 51.0 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 10 recipes with oyster sauce have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 10 recipes with oyster sauce have it, 25.0 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 3 of our 10 recipes with oyster sauce have it, 19.0 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 3 of our 10 recipes with oyster sauce have it, 9.0 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 3 of our 10 recipes with oyster sauce have it, 7.0 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 4 of our 13 recipes with oyster sauce have it, 79.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 13 recipes with oyster sauce have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 13 recipes with oyster sauce have it, 56.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 13 recipes with oyster sauce have it, 26.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 13 recipes with oyster sauce have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 13 recipes with oyster sauce have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[pickle](../ingredients/pickle.md)**: 3 of our 13 recipes with oyster sauce have it, 41.1 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 13 recipes with oyster sauce have it, 19.4 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 3 of our 13 recipes with oyster sauce have it, 15.0 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 3 of our 13 recipes with oyster sauce have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[chicken](../ingredients/chicken.md)**: 3 of our 13 recipes with oyster sauce have it, 6.8 times as often as by chance
 - **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes
 - **[choy sum](../ingredients/choy-sum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[gai lan](../ingredients/gai-lan.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
@@ -40,7 +40,8 @@ Condiment. [Wikipedia](https://en.wikipedia.org/wiki/Oyster_sauce) · [Nederland
 - **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[garlic chives](../ingredients/garlic-chives.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[bok choy](../ingredients/bok-choy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
-- **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
+- **[rice noodle](../ingredients/rice-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
+- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 
 ## In threes
 
@@ -52,7 +53,8 @@ Condiment. [Wikipedia](https://en.wikipedia.org/wiki/Oyster_sauce) · [Nederland
 
 ## Cuisines that use it most
 
-- [chinese](../cuisines/chinese.md): in 3 of 35 recipes
+- [chinese](../cuisines/chinese.md): in 3 of 41 recipes
+- [thai](../cuisines/thai.md): in 3 of 44 recipes
 
 ## Nutrition per 100 g
 
@@ -91,16 +93,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 [Britannica topic/oyster-sauce](https://www.britannica.com/topic/oyster-sauce)
 
-## Recipes (10)
+## Recipes (13)
 
+- [Chicken Satay with Peanut Sauce](../../catalogue/public-domain/chicken-satay.md)
 - [Char Siu (Chinese BBQ pork)](../../catalogue/recipes/c/char-siu-chinese-bbq-pork.md)
 - [Pad Kra Pao Gai (Thai Basil Chicken Stir Fry)](../../catalogue/recipes/p/pad-kra-pao-gai-thai-basil-chicken-stir-fry.md)
 - [Stir-Fried Shrimp with Broccoli](../../catalogue/recipes/s/stir-fried-shrimp-with-broccoli.md)
+- [Tofu and Cashew Chow Mein](../../catalogue/public-domain/tofu-and-cashew-chow-mein.md)
 - [Fuk-Thong Pad Khai (Thai Stir-Fried Pumpkin)](../../catalogue/recipes/f/fuk-thong-pad-khai-thai-stir-fried-pumpkin.md)
 - [Leong's Cashew Chicken](../../catalogue/recipes/l/leong-s-cashew-chicken.md)
 - [Beef Yakiniku Pizza](../../catalogue/recipes/b/beef-yakiniku-pizza.md)
-- [Chicken Fried Rice](../../catalogue/recipes/c/chicken-fried-rice.md)
-- [Mushroom Fried Rice](../../catalogue/recipes/m/mushroom-fried-rice.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

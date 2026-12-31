@@ -17,28 +17,28 @@ piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 26 of our 63 recipes with red onion have it, 2.8 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 17 of our 63 recipes with red onion have it, 3.1 times as often as by chance
-- **[mango](../ingredients/mango.md)**: 4 of our 63 recipes with red onion have it, 15.0 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 12 of our 63 recipes with red onion have it, 3.4 times as often as by chance
-- **[avocado](../ingredients/avocado.md)**: 4 of our 63 recipes with red onion have it, 11.7 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 7 of our 63 recipes with red onion have it, 5.2 times as often as by chance
-- **[mint](../ingredients/mint.md)**: 6 of our 63 recipes with red onion have it, 5.5 times as often as by chance
-- **[lime juice](../ingredients/lime-juice.md)**: 6 of our 63 recipes with red onion have it, 5.3 times as often as by chance
-- **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 63 recipes with red onion have it, 8.7 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 7 of our 63 recipes with red onion have it, 4.2 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 5 of our 63 recipes with red onion have it, 5.0 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 8 of our 63 recipes with red onion have it, 3.2 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 28 of our 74 recipes with red onion have it, 2.5 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 15 of our 74 recipes with red onion have it, 3.7 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 8 of our 74 recipes with red onion have it, 6.2 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 18 of our 74 recipes with red onion have it, 2.8 times as often as by chance
+- **[mango](../ingredients/mango.md)**: 4 of our 74 recipes with red onion have it, 13.9 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 8 of our 74 recipes with red onion have it, 5.0 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 7 of our 74 recipes with red onion have it, 5.5 times as often as by chance
+- **[avocado](../ingredients/avocado.md)**: 4 of our 74 recipes with red onion have it, 10.9 times as often as by chance
+- **[red lentil](../ingredients/red-lentil.md)**: 3 of our 74 recipes with red onion have it, 14.4 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 6 of our 74 recipes with red onion have it, 5.3 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 8 of our 74 recipes with red onion have it, 3.8 times as often as by chance
+- **[mustard powder](../ingredients/mustard-powder.md)**: 4 of our 74 recipes with red onion have it, 7.4 times as often as by chance
 - **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 1 of our own recipes
 
 ## In threes
 
+- [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [red onion](../ingredients/red-onion.md): 6 recipes
 - [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [red onion](../ingredients/red-onion.md): 6 recipes
 - [coriander seed](../ingredients/coriander-seed.md) + [red onion](../ingredients/red-onion.md) + [tomato](../ingredients/tomato.md): 6 recipes
+- [cumin](../ingredients/cumin.md) + [potato](../ingredients/potato.md) + [red onion](../ingredients/red-onion.md): 6 recipes
+- [cilantro](../ingredients/cilantro.md) + [lime juice](../ingredients/lime-juice.md) + [red onion](../ingredients/red-onion.md): 5 recipes
 - [cilantro](../ingredients/cilantro.md) + [red onion](../ingredients/red-onion.md) + [tomato](../ingredients/tomato.md): 5 recipes
-- [cucumber](../ingredients/cucumber.md) + [red onion](../ingredients/red-onion.md) + [tomato](../ingredients/tomato.md): 5 recipes
-- [lemon juice](../ingredients/lemon-juice.md) + [red onion](../ingredients/red-onion.md) + [tomato](../ingredients/tomato.md): 5 recipes
-- [parsley](../ingredients/parsley.md) + [red onion](../ingredients/red-onion.md) + [tomato](../ingredients/tomato.md): 5 recipes
 
 ## In spice mixes and flavour bases
 
@@ -46,9 +46,9 @@ piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 3 of 68 recipes
-- [italian](../cuisines/italian.md): in 4 of 164 recipes
-- [american](../cuisines/american.md): in 11 of 473 recipes
+- [mexican](../cuisines/mexican.md): in 5 of 83 recipes
+- [italian](../cuisines/italian.md): in 6 of 211 recipes
+- [indian](../cuisines/indian.md): in 5 of 198 recipes
 
 ## Nutrition per 100 g
 
@@ -87,16 +87,16 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 That table has no number for these, so they come from another one: Vitamin D: Onion red ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Vitamin B12: Onion red ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)); Folate (vitamin B11): Onion red ([Swedish Food Composition Database (Livsmedelsdatabasen)](../../data/sources/swedish-food-table/source.yaml)).
 
-## Recipes (63)
+## Recipes (74)
 
+- [Ceviche](../../catalogue/public-domain/ceviche.md)
+- [Pickled Red Onions](../../catalogue/public-domain/pickled-onions.md)
+- [Chipolata Sausage in Balsamic Vinegar](../../catalogue/public-domain/chipolata-in-balsamic-vinegar.md)
 - [Coleslaw I](../../catalogue/recipes/c/coleslaw-i.md)
 - [Stevige kippensoep](../../catalogue/recipes/nl/stevige-kippensoep.md)
+- [Onion Raitha (Indian Tzatziki)](../../catalogue/public-domain/onion-raitha.md)
 - [Wine-Roasted Pork Roast](../../catalogue/recipes/w/wine-roasted-pork-roast.md)
-- [Southwestern Scramble](../../catalogue/recipes/s/southwestern-scramble.md)
-- [Guacamole (Chile-Free)](../../catalogue/recipes/g/guacamole-chile-free.md)
-- [Guacamole III](../../catalogue/recipes/g/guacamole-iii.md)
-- [Mango Avocado Salsa](../../catalogue/recipes/m/mango-avocado-salsa.md)
-- [Nigerian Turmeric Rice](../../catalogue/recipes/n/nigerian-turmeric-rice.md)
+- [Pumpkin Flatbread](../../catalogue/public-domain/pumpkin-flatbread.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

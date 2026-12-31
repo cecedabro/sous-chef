@@ -25,18 +25,18 @@ piece: about 195 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[lemon](../ingredients/lemon.md)**: 21 of our 43 recipes with orange have it, 12.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
-- **[sparkling water](../ingredients/sparkling-water.md)**: 5 of our 43 recipes with orange have it, 17.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[pineapple](../ingredients/pineapple.md)**: 4 of our 43 recipes with orange have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cinnamon](../ingredients/cinnamon.md)**: 11 of our 43 recipes with orange have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[lime](../ingredients/lime.md)**: 4 of our 43 recipes with orange have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[red wine](../ingredients/red-wine.md)**: 5 of our 43 recipes with orange have it, 8.5 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 5 of our 43 recipes with orange have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[raisin](../ingredients/raisin.md)**: 6 of our 43 recipes with orange have it, 5.3 times as often as by chance
-- **[peach](../ingredients/peach.md)**: 3 of our 43 recipes with orange have it, 14.1 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 6 of our 43 recipes with orange have it, 4.1 times as often as by chance
-- **[strawberry](../ingredients/strawberry.md)**: 3 of our 43 recipes with orange have it, 8.7 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 4 of our 43 recipes with orange have it, 5.7 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 22 of our 48 recipes with orange have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[sparkling water](../ingredients/sparkling-water.md)**: 5 of our 48 recipes with orange have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[pineapple](../ingredients/pineapple.md)**: 4 of our 48 recipes with orange have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[lime](../ingredients/lime.md)**: 5 of our 48 recipes with orange have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[cinnamon](../ingredients/cinnamon.md)**: 11 of our 48 recipes with orange have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[cloves](../ingredients/cloves.md)**: 6 of our 48 recipes with orange have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[red wine](../ingredients/red-wine.md)**: 6 of our 48 recipes with orange have it, 9.3 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 7 of our 48 recipes with orange have it, 5.8 times as often as by chance
+- **[star anise](../ingredients/star-anise.md)**: 3 of our 48 recipes with orange have it, 16.1 times as often as by chance
+- **[peach](../ingredients/peach.md)**: 3 of our 48 recipes with orange have it, 13.8 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 7 of our 48 recipes with orange have it, 4.3 times as often as by chance
+- **[strawberry](../ingredients/strawberry.md)**: 3 of our 48 recipes with orange have it, 8.3 times as often as by chance
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[campari](../ingredients/campari.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[vodka](../ingredients/vodka.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
@@ -106,16 +106,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_1641](http://aims.fao.org/aos/agrovoc/c_1641) · [Britannica plant/orange-fruit](https://www.britannica.com/plant/orange-fruit) · [FoodOn 03309832](http://purl.obolibrary.org/obo/FOODON_03309832)
 
-## Recipes (43)
+## Recipes (48)
 
 - [Homemade Orange Juice](../../catalogue/recipes/h/homemade-orange-juice.md)
 - [Orange Soda II](../../catalogue/recipes/o/orange-soda-ii.md)
+- [Orange jam](../../catalogue/public-domain/orange-jam.md)
 - [Adoyo (Nigerian Ogi Beverage)](../../catalogue/recipes/a/adoyo-nigerian-ogi-beverage.md)
 - [Fruity White Sangria](../../catalogue/recipes/f/fruity-white-sangria.md)
 - [Herbal Iced Tea](../../catalogue/recipes/h/herbal-iced-tea.md)
 - [Long Island Roast Duckling with Citrus](../../catalogue/recipes/l/long-island-roast-duckling-with-citrus.md)
 - [Sangria](../../catalogue/recipes/nl/sangria.md)
-- [Boilo (Hot Spiced Citrus Whiskey)](../../catalogue/recipes/b/boilo-hot-spiced-citrus-whiskey.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

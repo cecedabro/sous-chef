@@ -14,7 +14,7 @@ from starlette.middleware.gzip import GZipMiddleware
 
 from .context import HERE, Context
 from .door import Door
-from .pages import accounts, cook, elements, foods, kitchen as kitchen_page, learn, recipe, settings, shopping, sources, week
+from .pages import accounts, cook, elements, foods, judge, kitchen as kitchen_page, learn, recipe, settings, shopping, sources, week
 
 HOSTS = {'127.0.0.1', 'localhost'} | set(os.environ.get('SOUS_CHEF_HOSTS', '').split())          # the names this app answers to
 MOST = 100_000                                                             # bytes of one form; nothing here is ever that long
@@ -35,7 +35,7 @@ def known_host(request):
 class Smaller(GZipMiddleware):
     """Pages and the stylesheet go over the line about ten times smaller. Pictures are small already"""
     async def __call__(self, scope, receive, send):
-        await (self.app if scope.get('path', '').startswith('/static/art/') else super().__call__)(scope, receive, send)
+        await (self.app if scope.get('path', '').startswith(('/static/art/', '/judge/picture/')) else super().__call__)(scope, receive, send)
 
 
 def create(kitchen=None, send=None, private=None):
@@ -73,7 +73,7 @@ def create(kitchen=None, send=None, private=None):
 
     app.add_middleware(Smaller, minimum_size=1000, compresslevel=5)
 
-    for page in (kitchen_page, recipe, cook, shopping, foods, learn, week, sources, settings, elements, accounts):
+    for page in (kitchen_page, recipe, cook, shopping, foods, learn, week, sources, settings, judge, elements, accounts):
         page.add(app, c)
 
     @app.exception_handler(RequestValidationError)                         # ?page=abc

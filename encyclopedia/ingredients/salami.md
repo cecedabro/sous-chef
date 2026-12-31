@@ -30,7 +30,7 @@ slice: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 7 recipes with salami have it, 22.5 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 8 recipes with salami have it, 20.2 times as often as by chance
 - **[coppa](../ingredients/coppa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.69); not in our own recipes
 - **[mortadella](../ingredients/mortadella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.65); in 1 of our own recipes
 - **[provolone](../ingredients/provolone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); in 1 of our own recipes
@@ -40,7 +40,7 @@ slice: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 - **[cooked ham](../ingredients/cooked-ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[artichoke heart](../ingredients/artichoke-heart.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[prosciutto](../ingredients/prosciutto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[ham](../ingredients/ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
+- **[ham](../ingredients/ham.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes
 - **[roasted red pepper](../ingredients/roasted-red-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[green olive](../ingredients/green-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 
@@ -92,11 +92,12 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/salami](https://www.britannica.com/topic/salami)
 
-## Recipes (7)
+## Recipes (8)
 
 - [Pizza Salami](../../catalogue/recipes/nl/pizza-salami.md)
 - [Cuban Sandwich II](../../catalogue/recipes/c/cuban-sandwich-ii.md)
 - [Muffuletta Sandwich](../../catalogue/recipes/m/muffuletta-sandwich.md)
+- [Wholemeal Pizza](../../catalogue/public-domain/wholemeal-pizza.md)
 - [Hongaarse cocktail](../../catalogue/recipes/nl/hongaarse-cocktail.md)
 - [Witte bonenschotel](../../catalogue/recipes/nl/witte-bonenschotel.md)
 - [Bruinebonen-wortelsoep](../../catalogue/recipes/nl/bruinebonen-wortelsoep.md)

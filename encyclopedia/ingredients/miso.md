@@ -22,9 +22,9 @@ decilitre: about 114.9 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 7 recipes with miso have it, 12.4 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 4 of our 9 recipes with miso have it, 12.9 times as often as by chance
 - **[dashi](../ingredients/dashi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
-- **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 1 of our own recipes
+- **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); in 2 of our own recipes
 - **[mirin](../ingredients/mirin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[burdock](../ingredients/burdock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[konjac](../ingredients/konjac.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
@@ -44,7 +44,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Miso), CC B
 
 ## Cuisines that use it most
 
-- [japanese](../cuisines/japanese.md): in 4 of 40 recipes
+- [japanese](../cuisines/japanese.md): in 6 of 46 recipes
 
 ## Nutrition per 100 g
 
@@ -88,15 +88,16 @@ That table has no number for these, so they come from another one: Selenium: Mis
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (7)
+## Recipes (9)
 
 - [Simple Restaurant Miso Soup](../../catalogue/recipes/s/simple-restaurant-miso-soup.md)
 - [Grilled Aubergine](../../catalogue/recipes/g/grilled-aubergine.md)
 - [Miso Soup](../../catalogue/recipes/m/miso-soup.md)
+- [Grilled Mackerel with Miso Soup and Squash](../../catalogue/public-domain/grilled-mackerel-with-miso-soup-and-squash.md)
+- [Miso Ginger Pork](../../catalogue/public-domain/miso-ginger-pork.md)
 - [Stewed Vegan Maki](../../catalogue/recipes/s/stewed-vegan-maki.md)
 - [Pea Soup (Québécois Style)](../../catalogue/recipes/p/pea-soup-quebecois-style.md)
 - [Tuna Fried Rice](../../catalogue/recipes/t/tuna-fried-rice.md)
-- [Spicy Miso Udon](../../catalogue/recipes/s/spicy-miso-udon.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

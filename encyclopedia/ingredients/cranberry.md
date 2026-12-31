@@ -17,6 +17,7 @@ decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
+- **[cinnamon](../ingredients/cinnamon.md)**: 4 of our 5 recipes with cranberry have it, 10.0 times as often as by chance
 - **[orange zest](../ingredients/orange-zest.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[orange](../ingredients/orange.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[dried apple](../ingredients/dried-apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes
@@ -74,9 +75,11 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (3)
+## Recipes (5)
 
 - [Pear-Cranberry Crisp](../../catalogue/recipes/p/pear-cranberry-crisp.md)
+- [Hearty Breakfast Oatmeal ](../../catalogue/public-domain/hearty-breakfast-oatmeal.md)
+- [Oatmeal Cookies](../../catalogue/public-domain/oatmeal-cookies.md)
 - [Chocolate Cake with Coconut Topping (Vegan)](../../catalogue/recipes/c/chocolate-cake-with-coconut-topping-vegan.md)
 - [Tuscan Bean Soup](../../catalogue/recipes/t/tuscan-bean-soup.md)
 

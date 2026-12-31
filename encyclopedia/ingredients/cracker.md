@@ -37,7 +37,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cracker), C
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 5 of 473 recipes
+- [american](../cuisines/american.md): in 5 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -77,16 +77,16 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 [Britannica topic/cracker](https://www.britannica.com/topic/cracker)
 
-## Recipes (10)
+## Recipes (11)
 
 - [Cheese and Crackers](../../catalogue/recipes/c/cheese-and-crackers.md)
 - [Pineapple Side Dish](../../catalogue/recipes/p/pineapple-side-dish.md)
+- [Crunchy Coated Chicken Breasts](../../catalogue/public-domain/crunchy-coated-chicken-breasts.md)
 - [Glazed Onion Canapes](../../catalogue/recipes/g/glazed-onion-canapes.md)
 - [Chicken Mull](../../catalogue/recipes/c/chicken-mull.md)
 - [Potato Meat Loaf](../../catalogue/recipes/p/potato-meat-loaf.md)
 - [Egg Pie](../../catalogue/recipes/e/egg-pie.md)
 - [Stuffed Portabella Mushrooms](../../catalogue/recipes/s/stuffed-portabella-mushrooms.md)
-- [Spinach Artichoke Dip](../../catalogue/recipes/s/spinach-artichoke-dip.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

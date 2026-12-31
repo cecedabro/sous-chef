@@ -21,11 +21,10 @@ decilitre: about 12.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 13 recipes with croutons have it, 11.8 times as often as by chance
-- **[cream](../ingredients/cream.md)**: 3 of our 13 recipes with croutons have it, 11.5 times as often as by chance
-- **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 13 recipes with croutons have it, 10.4 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 13 recipes with croutons have it, 5.7 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with croutons have it, 3.1 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 14 recipes with croutons have it, 11.0 times as often as by chance
+- **[cream](../ingredients/cream.md)**: 3 of our 14 recipes with croutons have it, 10.4 times as often as by chance
+- **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 14 recipes with croutons have it, 9.3 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 14 recipes with croutons have it, 5.5 times as often as by chance
 - **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); in 1 of our own recipes
 - **[anchovy paste](../ingredients/anchovy-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[anchovy](../ingredients/anchovy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -38,7 +37,7 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Crouton), C
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 473 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -87,16 +86,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/crouton](https://www.britannica.com/topic/crouton)
 
-## Recipes (13)
+## Recipes (14)
 
 - [Soup alla Lombarda](../../catalogue/recipes/s/soup-alla-lombarda.md)
 - [Classic Salad](../../catalogue/recipes/c/classic-salad.md)
 - [Caesarsalade](../../catalogue/recipes/nl/caesarsalade.md)
 - [Parmesan Encrusted Tilapia](../../catalogue/recipes/p/parmesan-encrusted-tilapia.md)
+- [Beef Kidney](../../catalogue/public-domain/beef-kidney.md)
 - [Italian Crispy Chicken](../../catalogue/recipes/i/italian-crispy-chicken.md)
 - [Crispy Santa Fe Chicken](../../catalogue/recipes/c/crispy-santa-fe-chicken.md)
 - [Gazpacho](../../catalogue/recipes/nl/gazpacho.md)
-- [Oven-Fried Chicken Breasts](../../catalogue/recipes/o/oven-fried-chicken-breasts.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

@@ -77,7 +77,7 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica topic/white-bread](https://www.britannica.com/topic/white-bread)
 
-## Recipes (24)
+## Recipes (26)
 
 - [Chip Butty](../../catalogue/recipes/c/chip-butty.md)
 - [Peanut Butter and Jelly Sandwich](../../catalogue/recipes/p/peanut-butter-and-jelly-sandwich.md)

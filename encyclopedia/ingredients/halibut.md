@@ -20,7 +20,7 @@ Common name, for edible fishes. [Wikipedia](https://en.wikipedia.org/wiki/Halibu
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 3 recipes with halibut have it, 6.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 3 recipes with halibut have it, 6.5 times as often as by chance
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

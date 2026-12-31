@@ -20,15 +20,15 @@ Base used for a tart, quiche or pie. [Wikipedia](https://en.wikipedia.org/wiki/S
 
 ## Goes with
 
-- **[nutmeg](../ingredients/nutmeg.md)**: 9 of our 20 recipes with shortcrust pastry have it, 11.0 times as often as by chance
-- **[pecan](../ingredients/pecan.md)**: 3 of our 20 recipes with shortcrust pastry have it, 23.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cider](../ingredients/cider.md)**: 3 of our 20 recipes with shortcrust pastry have it, 91.0 times as often as by chance
-- **[wine](../ingredients/wine.md)**: 3 of our 20 recipes with shortcrust pastry have it, 70.8 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 8 of our 20 recipes with shortcrust pastry have it, 4.9 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 3 of our 20 recipes with shortcrust pastry have it, 29.0 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 9 of our 20 recipes with shortcrust pastry have it, 10.8 times as often as by chance
+- **[pecan](../ingredients/pecan.md)**: 3 of our 20 recipes with shortcrust pastry have it, 23.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cider](../ingredients/cider.md)**: 3 of our 20 recipes with shortcrust pastry have it, 99.1 times as often as by chance
+- **[wine](../ingredients/wine.md)**: 3 of our 20 recipes with shortcrust pastry have it, 53.4 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 8 of our 20 recipes with shortcrust pastry have it, 5.0 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 3 of our 20 recipes with shortcrust pastry have it, 30.2 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 11 of our 20 recipes with shortcrust pastry have it, 2.8 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 20 recipes with shortcrust pastry have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[apple](../ingredients/apple.md)**: 3 of our 20 recipes with shortcrust pastry have it, 8.1 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 20 recipes with shortcrust pastry have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[apple](../ingredients/apple.md)**: 3 of our 20 recipes with shortcrust pastry have it, 8.6 times as often as by chance
 - **[flour](../ingredients/flour.md)**: 6 of our 20 recipes with shortcrust pastry have it, 1.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[corn syrup](../ingredients/corn-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[single cream](../ingredients/single-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
@@ -44,7 +44,7 @@ Base used for a tart, quiche or pie. [Wikipedia](https://en.wikipedia.org/wiki/S
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 6 of 473 recipes
+- [american](../cuisines/american.md): in 6 of 492 recipes
 
 ## Nutrition per 100 g
 

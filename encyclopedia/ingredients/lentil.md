@@ -17,6 +17,7 @@ decilitre: about 81.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
+- **[rice](../ingredients/rice.md)**: 3 of our 11 recipes with lentil have it, 6.5 times as often as by chance
 - **[split pea](../ingredients/split-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[black eyed pea](../ingredients/black-eyed-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -79,16 +80,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/lentil-plant](https://www.britannica.com/plant/lentil-plant) · [GBIF 5350010](https://www.gbif.org/species/5350010) · [NCBI taxonomy 3864](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3864) · [World Flora Online wfo-0000212711](https://www.worldfloraonline.org/taxon/wfo-0000212711)
 
-## Recipes (9)
+## Recipes (11)
 
 - [Linzensalade](../../catalogue/recipes/nl/linzensalade.md)
+- [Ham and Lentil Soup](../../catalogue/public-domain/ham-and-lentil-soup.md)
 - [Lentil Rice Loaf](../../catalogue/recipes/l/lentil-rice-loaf.md)
 - [Lentil, Barley, and Tomato Soup](../../catalogue/recipes/l/lentil-barley-and-tomato-soup.md)
 - [Indian Beans](../../catalogue/recipes/i/indian-beans.md)
+- [Egyptian Lentils](../../catalogue/public-domain/egyptian-lentils.md)
 - [Linzensoep](../../catalogue/recipes/nl/linzensoep.md)
 - [Rice and Lentils (Mejadra)](../../catalogue/recipes/r/rice-and-lentils-mejadra.md)
-- [Linzenschotel met rijst](../../catalogue/recipes/nl/linzenschotel-met-rijst.md)
-- [Lentil Burgers](../../catalogue/recipes/l/lentil-burgers.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

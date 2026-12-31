@@ -26,18 +26,18 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[sambal](../ingredients/sambal.md)**: 17 of our 28 recipes with sweet soy sauce have it, 83.2 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 19 of our 28 recipes with sweet soy sauce have it, 3.7 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 8 of our 28 recipes with sweet soy sauce have it, 15.0 times as often as by chance
-- **[brown rice](../ingredients/brown-rice.md)**: 4 of our 28 recipes with sweet soy sauce have it, 33.7 times as often as by chance
-- **[rice](../ingredients/rice.md)**: 8 of our 28 recipes with sweet soy sauce have it, 6.6 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 28 recipes with sweet soy sauce have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[leek](../ingredients/leek.md)**: 5 of our 28 recipes with sweet soy sauce have it, 11.3 times as often as by chance
-- **[shrimp paste](../ingredients/shrimp-paste.md)**: 3 of our 28 recipes with sweet soy sauce have it, 28.4 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 5 of our 28 recipes with sweet soy sauce have it, 8.6 times as often as by chance
-- **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 28 recipes with sweet soy sauce have it, 12.1 times as often as by chance
+- **[sambal](../ingredients/sambal.md)**: 17 of our 28 recipes with sweet soy sauce have it, 90.6 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 19 of our 28 recipes with sweet soy sauce have it, 3.9 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 8 of our 28 recipes with sweet soy sauce have it, 15.4 times as often as by chance
+- **[brown rice](../ingredients/brown-rice.md)**: 4 of our 28 recipes with sweet soy sauce have it, 33.0 times as often as by chance
+- **[rice](../ingredients/rice.md)**: 8 of our 28 recipes with sweet soy sauce have it, 6.8 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 28 recipes with sweet soy sauce have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[leek](../ingredients/leek.md)**: 5 of our 28 recipes with sweet soy sauce have it, 11.2 times as often as by chance
+- **[shrimp paste](../ingredients/shrimp-paste.md)**: 3 of our 28 recipes with sweet soy sauce have it, 31.0 times as often as by chance
+- **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 28 recipes with sweet soy sauce have it, 11.8 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 5 of our 28 recipes with sweet soy sauce have it, 7.9 times as often as by chance
 - **[cauliflower](../ingredients/cauliflower.md)**: 3 of our 28 recipes with sweet soy sauce have it, 19.8 times as often as by chance
-- **[ground ginger](../ingredients/ground-ginger.md)**: 4 of our 28 recipes with sweet soy sauce have it, 8.4 times as often as by chance
+- **[ground ginger](../ingredients/ground-ginger.md)**: 4 of our 28 recipes with sweet soy sauce have it, 9.1 times as often as by chance
 - **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[kaffir lime leaf](../ingredients/kaffir-lime-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
@@ -63,8 +63,8 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Cuisines that use it most
 
-- [indonesian](../cuisines/indonesian.md): in 7 of 36 recipes
-- [chinese](../cuisines/chinese.md): in 3 of 35 recipes
+- [indonesian](../cuisines/indonesian.md): in 7 of 37 recipes
+- [chinese](../cuisines/chinese.md): in 3 of 41 recipes
 
 ## Nutrition per 100 g
 

@@ -26,9 +26,10 @@ Body part of pigs. [Wikidata Q2255700](https://www.wikidata.org/wiki/Q2255700)
 
 ## Goes with
 
+- **[oregano](../ingredients/oregano.md)**: 3 of our 9 recipes with pork shoulder have it, 10.9 times as often as by chance
 - **[sausage casing](../ingredients/sausage-casing.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[pork liver](../ingredients/pork-liver.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
-- **[banana leaf](../ingredients/banana-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
+- **[banana leaf](../ingredients/banana-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[paprika](../ingredients/paprika.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[hominy](../ingredients/hominy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[liquid smoke](../ingredients/liquid-smoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -37,6 +38,10 @@ Body part of pigs. [Wikidata Q2255700](https://www.wikidata.org/wiki/Q2255700)
 - **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[garlic powder](../ingredients/garlic-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
+
+## Cuisines that use it most
+
+- [mexican](../cuisines/mexican.md): in 3 of 83 recipes
 
 ## Nutrition per 100 g
 
@@ -81,15 +86,16 @@ That table has no number for these, so they come from another one: Vitamin D: Po
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (7)
+## Recipes (9)
 
 - [Shashlik (Russian Skewered Meat)](../../catalogue/recipes/s/shashlik-russian-skewered-meat.md)
+- [Slow-cooked Pork Carnitas](../../catalogue/public-domain/pork-carnitas.md)
 - [Sweet Pork Condiment](../../catalogue/recipes/s/sweet-pork-condiment.md)
 - [Char Siu (Chinese BBQ pork)](../../catalogue/recipes/c/char-siu-chinese-bbq-pork.md)
 - [Roasted Pork Shoulder (Pernil Asado)](../../catalogue/recipes/r/roasted-pork-shoulder-pernil-asado.md)
 - [Cochinita Pibil (Mexican Braised Pork)](../../catalogue/recipes/c/cochinita-pibil-mexican-braised-pork.md)
 - [Szegedin Goulash](../../catalogue/recipes/s/szegedin-goulash.md)
-- [Spaghetti and Meatballs](../../catalogue/recipes/s/spaghetti-and-meatballs.md)
+- [Cochinita Pibil](../../catalogue/public-domain/cochinita-pibil.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

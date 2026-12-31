@@ -17,17 +17,18 @@ piece: about 14 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[cilantro](../ingredients/cilantro.md)**: 13 of our 37 recipes with jalapeño have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[lime](../ingredients/lime.md)**: 4 of our 37 recipes with jalapeño have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[guacamole](../ingredients/guacamole.md)**: 3 of our 37 recipes with jalapeño have it, 57.4 times as often as by chance
-- **[sour cream](../ingredients/sour-cream.md)**: 5 of our 37 recipes with jalapeño have it, 6.8 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 3 of our 37 recipes with jalapeño have it, 13.8 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 37 recipes with jalapeño have it, 4.7 times as often as by chance
-- **[bacon](../ingredients/bacon.md)**: 5 of our 37 recipes with jalapeño have it, 5.3 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 6 of our 37 recipes with jalapeño have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[tomato](../ingredients/tomato.md)**: 9 of our 37 recipes with jalapeño have it, 2.8 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 37 recipes with jalapeño have it, 7.5 times as often as by chance
-- **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
+- **[cilantro](../ingredients/cilantro.md)**: 14 of our 39 recipes with jalapeño have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[tomatillo](../ingredients/tomatillo.md)**: 3 of our 39 recipes with jalapeño have it, 89.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[guacamole](../ingredients/guacamole.md)**: 3 of our 39 recipes with jalapeño have it, 59.3 times as often as by chance
+- **[lime](../ingredients/lime.md)**: 4 of our 39 recipes with jalapeño have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[sour cream](../ingredients/sour-cream.md)**: 5 of our 39 recipes with jalapeño have it, 6.4 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 39 recipes with jalapeño have it, 13.7 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 39 recipes with jalapeño have it, 4.4 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 5 of our 39 recipes with jalapeño have it, 4.9 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 6 of our 39 recipes with jalapeño have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[tomato](../ingredients/tomato.md)**: 9 of our 39 recipes with jalapeño have it, 2.6 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 39 recipes with jalapeño have it, 6.8 times as often as by chance
+- **[cornmeal](../ingredients/cornmeal.md)**: 3 of our 39 recipes with jalapeño have it, 6.7 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[black bean](../ingredients/black-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
@@ -58,8 +59,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Jalape%C3%B
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 5 of 68 recipes
-- [american](../cuisines/american.md): in 12 of 473 recipes
+- [mexican](../cuisines/mexican.md): in 6 of 83 recipes
+- [american](../cuisines/american.md): in 12 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -97,8 +98,9 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 That table has no number for these, so they come from another one: Vitamin B12: Peppers, jalapeno, raw ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
-## Recipes (37)
+## Recipes (39)
 
+- [Slowcooked Green Bean Beef Soup Supreme](../../catalogue/public-domain/slowcooked-green-bean-beef-soup-supreme.md)
 - [Frito Pie (No-bake)](../../catalogue/recipes/f/frito-pie-no-bake.md)
 - [Jalapeno Sausage and Bacon Appetizers (Atomic Buffalo Turds)](../../catalogue/recipes/j/jalapeno-sausage-and-bacon-appetizers-atomic-buffalo-turds.md)
 - [Chocolate-Jalapeno Truffles](../../catalogue/recipes/c/chocolate-jalapeno-truffles.md)
@@ -106,7 +108,6 @@ That table has no number for these, so they come from another one: Vitamin B12: 
 - [Jalapeno Glazed Seared Salmon](../../catalogue/recipes/j/jalapeno-glazed-seared-salmon.md)
 - [Macho Nachos](../../catalogue/recipes/m/macho-nachos.md)
 - [Dinuguan (Pork Blood Stew)](../../catalogue/recipes/d/dinuguan-pork-blood-stew.md)
-- [Guacamole III](../../catalogue/recipes/g/guacamole-iii.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

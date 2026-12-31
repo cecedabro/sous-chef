@@ -2,7 +2,7 @@
 import dataclasses
 import unittest
 
-from app.logic.filters import COUNTED, DIETS, HOME, LEVELS, Filters, Wish
+from app.logic.filters import COUNTED, DIETS, DISHES, HOME, LEVELS, Filters, Wish
 from app.logic.find import Finder
 from engine import tools
 from engine.knowledge import Knowledge
@@ -35,7 +35,7 @@ class Counts(unittest.TestCase):
         for wish, search in CASES:
             got = F.counts(STOCK, wish, steps=MINUTES, **search)
             self.assertEqual(set(got), set(COUNTED))
-            off = {'cuisine': (), 'effort': (), 'diet': '', 'home': '', 'minutes': 0, 'tools': {}}
+            off = {'dish': '', 'cuisine': (), 'effort': (), 'diet': '', 'home': '', 'minutes': 0, 'tools': {}}
             for group, some in got.items():
                 for value, n in some.items():
                     if group == 'meal':
@@ -46,7 +46,7 @@ class Counts(unittest.TestCase):
 
     def test_every_choice_is_there(self):
         got = F.counts(STOCK, Wish(), steps=MINUTES)
-        for group, some in dict(diet=DIETS, home=HOME, effort=LEVELS, tools=tools.TOOLS, minutes=MINUTES, meal=MEALS).items():
+        for group, some in dict(dish=DISHES, diet=DIETS, home=HOME, effort=LEVELS, tools=tools.TOOLS, minutes=MINUTES, meal=MEALS).items():
             self.assertEqual(set(got[group]), {'', *some}, group)
         self.assertLessEqual({'greek', 'Europe', 'Southern Europe'}, set(got['cuisine']))
         self.assertGreater(got['cuisine']['Europe'].shown, got['cuisine']['greek'].shown)

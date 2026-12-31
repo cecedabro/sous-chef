@@ -1,0 +1,29 @@
+---
+title: "Banana and oatmeal cookies"
+source: "https://github.com/ronaldl29/public-domain-recipes/blob/cf36838fc221e70331652ca145e9c193bfaaca52/content/banana-oatmeal-cookies.md"
+revision: "6d0657b"
+license: "Unlicense (public domain)"
+category: "Cookie recipes"
+servings: "3"
+time: "Prep: 3 min; Cook: 20 min"
+quality: "A"
+---
+
+# Banana and oatmeal cookies
+
+## Ingredients
+
+- 2 ripe bananas (250 g/9 oz peeled)
+- 100g (3.5 oz) of oatmeal
+- 1 table spoon of cinnamon powder (optional)
+- 1 table spoon of honey (optional)
+
+## Procedure
+
+1. Pre-heat the oven to 180°C (350°F)
+1. Peel the bananas and squash them not too finely in a bowl.
+1. Incorporate the oatmeal.
+1. Incorporate cinnamon powder and/or honey (optional).
+1. On the oven tray, place parchment paper and form discs of the mix, each around 8 cm (3 in)
+1. Cook with rotating heat for around 20 minutes, until outside becomes golden and slightly crispy.
+1. Eat warm or cold. Can be kept a couple of days in a sealed container.

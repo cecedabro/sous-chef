@@ -35,6 +35,7 @@
 {% if f.changed.diet %}{{ standard('diet', True) }}{% elif f.me.diet %}{{ from_me() }}{% endif %}{{ doubt('diet') }}
 <h3>Effort</h3>{{ options('effort', f.efforts, f.wish.effort, 'Effort, as many as you like', f.counts.effort, 'checkbox') }}{{ doubt('effort') }}
 <h3>Kind of dish</h3>{{ options('meal', f.kinds, f.choice.meal, 'Kind of dish', f.counts.meal) }}
+{% for x, name in f.dishes_of %}{% set n = f.count('dish', x) %}{{ tick('dish', x, 'Only ' ~ name|lower, f.wish.dish == x, '{:,}'.format(n) if n is not none) }}{% endfor %}
 <div class="branch"><h3>Tools I can use</h3><button type="button" class="unfold" data-unfold="all-tools" aria-expanded="false" aria-label="My tools">{{ icon('more') }}</button></div><div class="fold" id="all-tools"><div class="kids">{% for t, name, on in f.tools %}{{ tick('tool', t, name|capitalize, on, ('{:,}'.format(f.count('tools', t)) ~ ' without') if f.count('tools', t) is not none) }}{% endfor %}</div></div>
 {{ standard('tools', f.changed.tools) }}{{ doubt('tools') }}
 <p class="hint"><button type="button" class="plain" data-section="new">Keep what is on now as a quick pick</button></p></section>

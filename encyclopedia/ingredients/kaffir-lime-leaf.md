@@ -13,17 +13,17 @@ Leaves of the kaffir lime. [Wikidata Q67202802](https://www.wikidata.org/wiki/Q6
 
 ## Goes with
 
-- **[lemongrass](../ingredients/lemongrass.md)**: 5 of our 10 recipes with kaffir lime leaf have it, 124.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[coconut milk](../ingredients/coconut-milk.md)**: 5 of our 10 recipes with kaffir lime leaf have it, 35.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[galangal](../ingredients/galangal.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 182.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
-- **[palm sugar](../ingredients/palm-sugar.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 91.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
-- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 38.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[shallot](../ingredients/shallot.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[ginger](../ingredients/ginger.md)**: 4 of our 10 recipes with kaffir lime leaf have it, 8.9 times as often as by chance
-- **[chicken](../ingredients/chicken.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 9.0 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 10 recipes with kaffir lime leaf have it, 3.3 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 8.7 times as often as by chance
+- **[lemongrass](../ingredients/lemongrass.md)**: 5 of our 10 recipes with kaffir lime leaf have it, 136.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
+- **[coconut milk](../ingredients/coconut-milk.md)**: 5 of our 10 recipes with kaffir lime leaf have it, 34.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[galangal](../ingredients/galangal.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 173.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
+- **[palm sugar](../ingredients/palm-sugar.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 99.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 39.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[shallot](../ingredients/shallot.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[ginger](../ingredients/ginger.md)**: 4 of our 10 recipes with kaffir lime leaf have it, 8.4 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 10 recipes with kaffir lime leaf have it, 3.5 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 8.9 times as often as by chance
+- **[chicken](../ingredients/chicken.md)**: 3 of our 10 recipes with kaffir lime leaf have it, 8.8 times as often as by chance
 - **[straw mushroom](../ingredients/straw-mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes
 - **[shrimp paste](../ingredients/shrimp-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
 - **[fresh turmeric](../ingredients/fresh-turmeric.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes
@@ -52,8 +52,8 @@ Leaves of the kaffir lime. [Wikidata Q67202802](https://www.wikidata.org/wiki/Q6
 
 ## Cuisines that use it most
 
-- [thai](../cuisines/thai.md): in 5 of 40 recipes
-- [indonesian](../cuisines/indonesian.md): in 4 of 36 recipes
+- [thai](../cuisines/thai.md): in 5 of 44 recipes
+- [indonesian](../cuisines/indonesian.md): in 4 of 37 recipes
 
 ## Nutrition per 100 g
 

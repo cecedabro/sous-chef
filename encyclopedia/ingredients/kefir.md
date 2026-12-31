@@ -64,12 +64,13 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 That table has no number for these, so they come from another one: Vitamin A: Milk, cultured, whole, Kefir, Tine ([Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sources/norwegian-food-table/source.yaml)).
 
-## Recipes (5)
+## Recipes (6)
 
 - [Sour Mashed Sweet Potato](../../catalogue/recipes/s/sour-mashed-sweet-potato.md)
 - [Sweet Elderflower Kefir](../../catalogue/recipes/s/sweet-elderflower-kefir.md)
 - [Spiced Kefir](../../catalogue/recipes/s/spiced-kefir.md)
 - [Appam (Fermented Rice Pancake)](../../catalogue/recipes/a/appam-fermented-rice-pancake.md)
+- [Russian Okroshka](../../catalogue/public-domain/okroshka.md)
 - [Svelekake (Norwegian Yogurt Pancakes)](../../catalogue/recipes/s/svelekake-norwegian-yogurt-pancakes.md)
 
 ---

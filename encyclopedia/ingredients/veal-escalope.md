@@ -65,8 +65,9 @@ That table has no number for these, so they come from another one: Vitamin C: Ve
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (1)
+## Recipes (2)
 
+- [Schnitzel](../../catalogue/public-domain/schnitzel.md)
 - [Tirana Fërgesë with Veal](../../catalogue/recipes/t/tirana-fergese-with-veal.md)
 
 ---

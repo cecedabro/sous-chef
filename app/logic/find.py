@@ -13,7 +13,7 @@ from engine.homemade import Homemade
 from engine.knowledge import DB
 from engine.matching import words
 from engine.portion import Line, weigh
-from engine.recipe_text import MEALS, meal_of, read_recipe, read_warnings, total_minutes
+from engine.recipe_text import MEALS, SOUP_WORDS, is_soup, meal_of, read_recipe, read_warnings, total_minutes
 from engine.safety import Safety
 from engine.words import Words
 
@@ -24,6 +24,7 @@ NOISE = set(MEALS['words that say nothing'])
 WITHOUT = re.compile(r'(?i)\b(?:zonder|without|geen|no)\s+(.+?)(?=\s+(?:met|with|maar|but)\s|$)|\b(\S+)(?:vrije?|[- ]free)\b')          # "kip zonder ui", "glutenvrij"
 ANY_MEAT = {'raw-meat', 'mixed-meat'}                    # what "vlees" and "meat" are in our list
 PORK = re.compile(r'(?i)(?<!turkey )(?<!beef )(?<!chicken )(?<!lamb )\b(?:pork|varkens?\w*|sausages?|\w*worst(?:jes)?|bacon|lard|ham|hamblokjes|spek\w*|chorizo|pancetta|prosciutto|guanciale|salami|pepperoni|bratwurst|hot ?dogs?|gehakt)\b')      # a sausage that does not say which meat may be pork
+DISH_WORDS = {'ramen': 'ramen-noodle'}                 # typed alone this is the dish, not only the noodles in it
 EITHER = re.compile(r'\b(?:or|of)\b', re.I)             # "kip of zalm"
 
 
@@ -66,6 +67,8 @@ class Finder:
             self.lines[recipe].append(Line(text, sure, options))
         self.title_words = {i: set(words(x['title'])) for i, x in self.info.items()}
         self.meal = {i: meal_of(x['category'], x['title']) for i, x in self.info.items()}
+        self.soups = {i for i, x in self.info.items() if is_soup(x['category'], x['title'])}
+        self._title_has = {}                            # recipe -> the ingredients that its title names, each with its family
         self.minutes = {i: total_minutes(x['time']) for i, x in self.info.items()}
         self.words = Words(k)
         self._diets = {}                                # (recipe, diet) -> Answer
@@ -93,6 +96,27 @@ class Finder:
                     rest.append(said[at])
                 at += 1
         return list(dict.fromkeys(found)), rest, bool(EITHER.search(text))
+
+    def asked(self, text):
+        """Like read, for the search box: 'tomatensoep' and 'tomato soup' -> ([tomato], ['soup'], False), so every soup with tomato
+
+        Not for the lines of a recipe: there "a can of tomato soup" is one thing."""
+        def apart(m):                                                      # kippensoep -> kippen soup, only when we know what is in front
+            found, rest, _ = self.read(m[1])
+            return f'{m[1]} soup' if found and not rest else m[0]
+        text = re.sub(r'(?i)\b(\w{2,}?)-?(?:soep|soup)(?:en|s)?\b', apart, text)
+        dishes = [w for w in DISH_WORDS if re.search(rf'(?i)\b{w}\b(?![\s-]*noodle)', text)]
+        soup = SOUP_WORDS & set(words(text))
+        for w in (*SOUP_WORDS, *dishes):
+            text = re.sub(rf'(?i)\b{w}\b', ' ', text)
+        found, rest, either = self.read(text)
+        return found, [*rest, *dishes, *(['soup'] if soup else [])], either
+
+    def title_has(self, recipe):
+        if recipe not in self._title_has:
+            found = self.asked(self.info[recipe]['title'])[0]
+            self._title_has[recipe] = {f for i in found for f in self.k.family(i)}
+        return self._title_has[recipe]
 
     def without(self, text):
         """'kip zonder ui en noten' -> ('kip', [onion], [nut], []): what is left to look for, what must not be in it, and the words we do not know"""
@@ -288,12 +312,14 @@ class Finder:
         want: ingredients. text: words of the title. meal: 'dinner', 'sweet' ... minutes: at most this long, where the recipe says it.
         """
         near, compared, asked, out = self.nearest(stock), self._compared.get(tuple(stock), dict), set(words(text)), []
+        soup = bool(SOUP_WORDS & asked)                                     # a soup that is called after the food comes first
+        named = lambda r: (any if either else all)(w in self.title_has(r) for w in want)
         for r, info in self.info.items():
             if info['quality'] == 'C' or (meal and self.meal[r] != meal) or not all(self.in_title(w, r) for w in asked):
                 continue
             if minutes and not (self.minutes[r] and self.minutes[r] <= minutes):
                 continue
-            if want and not self.wanted(r, want, either):
+            if want and not (self.wanted(r, want, either) or soup and named(r)):
                 continue
             if r not in compared:
                 compared[r] = self.compare(r, near)
@@ -302,10 +328,18 @@ class Finder:
                 continue
             must = tuple(i for i in uses if i in soon)
             out.append(dataclasses.replace(hit, soon=must) if must else hit)
-        return sorted(out, key=self.order)[:limit]
+        dishes = DISH_WORDS.keys() & asked                                  # "ramen": the dish itself before what only has its noodles
+        first = (lambda r: not dishes <= self.title_words[r]) if dishes else (lambda r: not named(r)) if soup and want else (lambda r: False)
+        return sorted(out, key=lambda h: (first(h.id), self.order(h)))[:limit]
 
     def in_title(self, word, recipe):
-        """A word of the title. In Dutch also the end of one: soep in tomatensoep. And what an English cook calls it: soup."""
+        """A word of the title. In Dutch also the end of one: soep in tomatensoep. And what an English cook calls it: soup.
+
+        "soup" and "soep" are every soup, also one with another name."""
+        if word in SOUP_WORDS:
+            return recipe in self.soups
+        if word in DISH_WORDS and self.contains(recipe, DISH_WORDS[word]):
+            return True
         there = self.title_words[recipe]
         if word in there or dutch.WORDS['dishes'].get(word) in there:
             return True

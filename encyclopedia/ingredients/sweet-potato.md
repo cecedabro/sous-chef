@@ -17,16 +17,15 @@ piece: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[pecan](../ingredients/pecan.md)**: 4 of our 36 recipes with sweet potato have it, 17.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 7 of our 36 recipes with sweet potato have it, 13.8 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 8 of our 36 recipes with sweet potato have it, 4.3 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 10 of our 36 recipes with sweet potato have it, 3.4 times as often as by chance
-- **[orange zest](../ingredients/orange-zest.md)**: 3 of our 36 recipes with sweet potato have it, 14.2 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 3 of our 36 recipes with sweet potato have it, 13.1 times as often as by chance
-- **[orange juice](../ingredients/orange-juice.md)**: 3 of our 36 recipes with sweet potato have it, 12.2 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 7 of our 36 recipes with sweet potato have it, 3.4 times as often as by chance
-- **[eggplant](../ingredients/eggplant.md)**: 3 of our 36 recipes with sweet potato have it, 8.4 times as often as by chance
-- **[peanut butter](../ingredients/peanut-butter.md)**: 3 of our 36 recipes with sweet potato have it, 7.1 times as often as by chance
+- **[pecan](../ingredients/pecan.md)**: 4 of our 40 recipes with sweet potato have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 7 of our 40 recipes with sweet potato have it, 12.5 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 11 of our 40 recipes with sweet potato have it, 3.4 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 8 of our 40 recipes with sweet potato have it, 4.1 times as often as by chance
+- **[orange zest](../ingredients/orange-zest.md)**: 3 of our 40 recipes with sweet potato have it, 13.3 times as often as by chance
+- **[okra](../ingredients/okra.md)**: 3 of our 40 recipes with sweet potato have it, 12.9 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 8 of our 40 recipes with sweet potato have it, 3.6 times as often as by chance
+- **[orange juice](../ingredients/orange-juice.md)**: 3 of our 40 recipes with sweet potato have it, 11.6 times as often as by chance
+- **[eggplant](../ingredients/eggplant.md)**: 3 of our 40 recipes with sweet potato have it, 7.7 times as often as by chance
 - **[parsnip](../ingredients/parsnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
@@ -35,9 +34,9 @@ piece: about 130 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 - [cilantro](../ingredients/cilantro.md) + [parsley](../ingredients/parsley.md) + [sweet potato](../ingredients/sweet-potato.md): 4 recipes
 - [canned tomato](../ingredients/canned-tomato.md) + [carrot](../ingredients/carrot.md) + [sweet potato](../ingredients/sweet-potato.md): 3 recipes
 - [carrot](../ingredients/carrot.md) + [cayenne pepper](../ingredients/cayenne-pepper.md) + [sweet potato](../ingredients/sweet-potato.md): 3 recipes
+- [cayenne pepper](../ingredients/cayenne-pepper.md) + [sweet potato](../ingredients/sweet-potato.md) + [tomato](../ingredients/tomato.md): 3 recipes
 - [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [sweet potato](../ingredients/sweet-potato.md): 3 recipes
 - [cinnamon](../ingredients/cinnamon.md) + [cloves](../ingredients/cloves.md) + [sweet potato](../ingredients/sweet-potato.md): 3 recipes
-- [cinnamon](../ingredients/cinnamon.md) + [nutmeg](../ingredients/nutmeg.md) + [sweet potato](../ingredients/sweet-potato.md): 3 recipes
 
 ## What the cookbook says about the season
 
@@ -47,8 +46,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Sweet_Potat
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 3 of 68 recipes
-- [american](../cuisines/american.md): in 9 of 473 recipes
+- [mexican](../cuisines/mexican.md): in 3 of 83 recipes
+- [american](../cuisines/american.md): in 9 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -98,7 +97,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/sweet-potato](https://www.britannica.com/plant/sweet-potato) · [GBIF 2928551](https://www.gbif.org/species/2928551) · [NCBI taxonomy 4120](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4120) · [Plants For A Future Ipomoea batatas](https://pfaf.org/user/Plant.aspx?LatinName=Ipomoea%20batatas) · [World Flora Online wfo-0001297246](https://www.worldfloraonline.org/taxon/wfo-0001297246)
 
-## Recipes (36)
+## Recipes (40)
 
 - [Asondo (Nigerian Dried Sweet Potatoes)](../../catalogue/recipes/a/asondo-nigerian-dried-sweet-potatoes.md)
 - [Boiled Sweet Potato](../../catalogue/recipes/b/boiled-sweet-potato.md)

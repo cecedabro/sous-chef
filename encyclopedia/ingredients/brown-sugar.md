@@ -17,25 +17,25 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[baking soda](../ingredients/baking-soda.md)**: 40 of our 219 recipes with brown sugar have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 55 of our 219 recipes with brown sugar have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[cinnamon](../ingredients/cinnamon.md)**: 59 of our 219 recipes with brown sugar have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[rolled oats](../ingredients/rolled-oats.md)**: 22 of our 219 recipes with brown sugar have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[flour](../ingredients/flour.md)**: 89 of our 219 recipes with brown sugar have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[molasses](../ingredients/molasses.md)**: 14 of our 219 recipes with brown sugar have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[mixed spice](../ingredients/mixed-spice.md)**: 7 of our 219 recipes with brown sugar have it, 10.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
-- **[egg](../ingredients/egg.md)**: 85 of our 219 recipes with brown sugar have it, 2.0 times as often as by chance
-- **[margarine](../ingredients/margarine.md)**: 30 of our 219 recipes with brown sugar have it, 3.9 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 35 of our 219 recipes with brown sugar have it, 3.0 times as often as by chance
-- **[pecan](../ingredients/pecan.md)**: 11 of our 219 recipes with brown sugar have it, 7.9 times as often as by chance
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 17 of our 219 recipes with brown sugar have it, 4.0 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 41 of our 228 recipes with brown sugar have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 56 of our 228 recipes with brown sugar have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[cinnamon](../ingredients/cinnamon.md)**: 62 of our 228 recipes with brown sugar have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[flour](../ingredients/flour.md)**: 93 of our 228 recipes with brown sugar have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[rolled oats](../ingredients/rolled-oats.md)**: 22 of our 228 recipes with brown sugar have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[molasses](../ingredients/molasses.md)**: 14 of our 228 recipes with brown sugar have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[mixed spice](../ingredients/mixed-spice.md)**: 7 of our 228 recipes with brown sugar have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[egg](../ingredients/egg.md)**: 89 of our 228 recipes with brown sugar have it, 2.0 times as often as by chance
+- **[margarine](../ingredients/margarine.md)**: 30 of our 228 recipes with brown sugar have it, 4.0 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 35 of our 228 recipes with brown sugar have it, 2.9 times as often as by chance
+- **[pecan](../ingredients/pecan.md)**: 11 of our 228 recipes with brown sugar have it, 7.7 times as often as by chance
+- **[mixed fruit](../ingredients/mixed-fruit.md)**: 5 of our 228 recipes with brown sugar have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 2 of our own recipes
 - **[cooking apple](../ingredients/cooking-apple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[quick oats](../ingredients/quick-oats.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[heavy cream](../ingredients/heavy-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 9 of our own recipes
-- **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 3 of our own recipes
+- **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 4 of our own recipes
 
 ## In spice mixes and flavour bases
 
@@ -54,8 +54,9 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Brown_Sugar
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 49 of 473 recipes
-- [british](../cuisines/british.md): in 8 of 82 recipes
+- [filipino](../cuisines/filipino.md): in 3 of 25 recipes
+- [american](../cuisines/american.md): in 49 of 492 recipes
+- [british](../cuisines/british.md): in 8 of 87 recipes
 
 ## Nutrition per 100 g
 
@@ -104,7 +105,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/brown-sugar](https://www.britannica.com/topic/brown-sugar)
 
-## Recipes (219)
+## Recipes (228)
 
 - [Banaan op de barbecue](../../catalogue/recipes/nl/banaan-op-de-barbecue.md)
 - [Rooibos Tea](../../catalogue/recipes/r/rooibos-tea.md)

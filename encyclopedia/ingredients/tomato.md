@@ -25,18 +25,18 @@ piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[cilantro](../ingredients/cilantro.md)**: 76 of our 374 recipes with tomato have it, 3.6 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 142 of our 374 recipes with tomato have it, 2.1 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 46 of our 374 recipes with tomato have it, 4.5 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 32 of our 374 recipes with tomato have it, 5.4 times as often as by chance
-- **[bell pepper](../ingredients/bell-pepper.md)**: 36 of our 374 recipes with tomato have it, 4.6 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 17 of our 374 recipes with tomato have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[cumin](../ingredients/cumin.md)**: 68 of our 374 recipes with tomato have it, 2.8 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 60 of our 374 recipes with tomato have it, 3.0 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 46 of our 374 recipes with tomato have it, 3.6 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 74 of our 374 recipes with tomato have it, 2.4 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 45 of our 374 recipes with tomato have it, 3.1 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 33 of our 374 recipes with tomato have it, 3.8 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 78 of our 403 recipes with tomato have it, 3.5 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 144 of our 403 recipes with tomato have it, 2.1 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 47 of our 403 recipes with tomato have it, 4.5 times as often as by chance
+- **[bell pepper](../ingredients/bell-pepper.md)**: 42 of our 403 recipes with tomato have it, 4.6 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 34 of our 403 recipes with tomato have it, 5.5 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 18 of our 403 recipes with tomato have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[paprika](../ingredients/paprika.md)**: 65 of our 403 recipes with tomato have it, 3.0 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 71 of our 403 recipes with tomato have it, 2.8 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 48 of our 403 recipes with tomato have it, 3.5 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 80 of our 403 recipes with tomato have it, 2.4 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 36 of our 403 recipes with tomato have it, 3.9 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 116 of our 403 recipes with tomato have it, 1.9 times as often as by chance
 
 ## In threes
 
@@ -57,11 +57,11 @@ summer. Source: [Fruit and vegetables calendar of the European Commission](../..
 
 ## Cuisines that use it most
 
-- [spanish](../cuisines/spanish.md): in 8 of 34 recipes
-- [mexican](../cuisines/mexican.md): in 14 of 68 recipes
+- [spanish](../cuisines/spanish.md): in 10 of 43 recipes
+- [mexican](../cuisines/mexican.md): in 16 of 83 recipes
 - [ethiopian](../cuisines/ethiopian.md): in 7 of 39 recipes
-- [indian](../cuisines/indian.md): in 32 of 186 recipes
-- [nigerian](../cuisines/nigerian.md): in 22 of 153 recipes
+- [indian](../cuisines/indian.md): in 34 of 198 recipes
+- [turkish](../cuisines/turkish.md): in 4 of 25 recipes
 
 ## Nutrition per 100 g
 
@@ -108,7 +108,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 2930137](https://www.gbif.org/species/2930137) · [NCBI taxonomy 4081](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4081) · [World Flora Online wfo-0001029216](https://www.worldfloraonline.org/taxon/wfo-0001029216)
 
-## Recipes (374)
+## Recipes (403)
 
 - [Gevulde tomaten](../../catalogue/recipes/nl/gevulde-tomaten.md)
 - [Tomato Concassé](../../catalogue/recipes/t/tomato-concasse.md)

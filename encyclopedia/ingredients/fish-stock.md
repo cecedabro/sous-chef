@@ -25,7 +25,8 @@ decilitre: about 98.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[lemon](../ingredients/lemon.md)**: 3 of our 11 recipes with fish stock have it, 6.9 times as often as by chance
+- **[fish](../ingredients/fish.md)**: 3 of our 13 recipes with fish stock have it, 23.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[carrot](../ingredients/carrot.md)**: 4 of our 13 recipes with fish stock have it, 4.8 times as often as by chance
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); not in our own recipes
 - **[monkfish](../ingredients/monkfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
@@ -35,13 +36,13 @@ decilitre: about 98.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[red snapper](../ingredients/red-snapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[scallop](../ingredients/scallop.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
-- **[fish](../ingredients/fish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 2 of our own recipes
 - **[sea bass](../ingredients/sea-bass.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[grouper](../ingredients/grouper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
+- **[smoked haddock](../ingredients/smoked-haddock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 
 ## Cuisines that use it most
 
-- [american](../cuisines/american.md): in 3 of 473 recipes
+- [american](../cuisines/american.md): in 3 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -78,7 +79,7 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 That table has no number for these, so they come from another one: Selenium: Soup, stock, fish, home-prepared ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)); Folate (vitamin B11): Soup, stock, fish, home-prepared ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usda-sr-legacy/source.yaml)).
 
-## Recipes (11)
+## Recipes (13)
 
 - [Citroensaus](../../catalogue/recipes/nl/citroensaus.md)
 - [Scholfilet in bouillon](../../catalogue/recipes/nl/scholfilet-in-bouillon.md)
@@ -86,8 +87,8 @@ That table has no number for these, so they come from another one: Selenium: Sou
 - [Poached Salmon with wild Huckleberries](../../catalogue/recipes/p/poached-salmon-with-wild-huckleberries.md)
 - [Garlic Mayonnaise made with Bread and Fish Stock (Rouille)](../../catalogue/recipes/g/garlic-mayonnaise-made-with-bread-and-fish-stock-rouille.md)
 - [Halibut Cheek Stir-Fry](../../catalogue/recipes/h/halibut-cheek-stir-fry.md)
+- [Aljotta](../../catalogue/public-domain/aljotta.md)
 - [Waterzooi](../../catalogue/recipes/w/waterzooi.md)
-- [Smoked Salmon Chowder](../../catalogue/recipes/s/smoked-salmon-chowder.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

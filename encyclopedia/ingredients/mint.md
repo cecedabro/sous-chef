@@ -17,18 +17,18 @@ decilitre: about 38.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[yogurt](../ingredients/yogurt.md)**: 14 of our 73 recipes with mint have it, 8.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[cucumber](../ingredients/cucumber.md)**: 10 of our 73 recipes with mint have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[simple syrup](../ingredients/simple-syrup.md)**: 3 of our 73 recipes with mint have it, 34.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[cumin](../ingredients/cumin.md)**: 21 of our 73 recipes with mint have it, 4.4 times as often as by chance
-- **[bulgur](../ingredients/bulgur.md)**: 3 of our 73 recipes with mint have it, 19.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[sparkling water](../ingredients/sparkling-water.md)**: 4 of our 73 recipes with mint have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[parsley](../ingredients/parsley.md)**: 19 of our 73 recipes with mint have it, 3.1 times as often as by chance
-- **[dill](../ingredients/dill.md)**: 7 of our 73 recipes with mint have it, 7.5 times as often as by chance
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 73 recipes with mint have it, 16.6 times as often as by chance
-- **[lemon juice](../ingredients/lemon-juice.md)**: 16 of our 73 recipes with mint have it, 2.9 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 11 of our 73 recipes with mint have it, 3.9 times as often as by chance
-- **[lemon](../ingredients/lemon.md)**: 8 of our 73 recipes with mint have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[cucumber](../ingredients/cucumber.md)**: 12 of our 79 recipes with mint have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[yogurt](../ingredients/yogurt.md)**: 14 of our 79 recipes with mint have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cumin](../ingredients/cumin.md)**: 22 of our 79 recipes with mint have it, 4.4 times as often as by chance
+- **[simple syrup](../ingredients/simple-syrup.md)**: 3 of our 79 recipes with mint have it, 35.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[bulgur](../ingredients/bulgur.md)**: 3 of our 79 recipes with mint have it, 17.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[parsley](../ingredients/parsley.md)**: 20 of our 79 recipes with mint have it, 3.1 times as often as by chance
+- **[sparkling water](../ingredients/sparkling-water.md)**: 4 of our 79 recipes with mint have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[lemon juice](../ingredients/lemon-juice.md)**: 18 of our 79 recipes with mint have it, 3.1 times as often as by chance
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 79 recipes with mint have it, 16.7 times as often as by chance
+- **[dill](../ingredients/dill.md)**: 7 of our 79 recipes with mint have it, 6.8 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 9 of our 79 recipes with mint have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 11 of our 79 recipes with mint have it, 3.6 times as often as by chance
 - **[grape leaf](../ingredients/grape-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[ground lamb](../ingredients/ground-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[rice paper](../ingredients/rice-paper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
@@ -44,12 +44,12 @@ decilitre: about 38.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## In threes
 
+- [lemon juice](../ingredients/lemon-juice.md) + [mint](../ingredients/mint.md) + [tomato](../ingredients/tomato.md): 10 recipes
 - [coriander seed](../ingredients/coriander-seed.md) + [cumin](../ingredients/cumin.md) + [mint](../ingredients/mint.md): 9 recipes
-- [lemon juice](../ingredients/lemon-juice.md) + [mint](../ingredients/mint.md) + [tomato](../ingredients/tomato.md): 8 recipes
+- [lemon juice](../ingredients/lemon-juice.md) + [mint](../ingredients/mint.md) + [parsley](../ingredients/parsley.md): 8 recipes
+- [mint](../ingredients/mint.md) + [parsley](../ingredients/parsley.md) + [tomato](../ingredients/tomato.md): 8 recipes
 - [cilantro](../ingredients/cilantro.md) + [cumin](../ingredients/cumin.md) + [mint](../ingredients/mint.md): 7 recipes
 - [cumin](../ingredients/cumin.md) + [lemon juice](../ingredients/lemon-juice.md) + [mint](../ingredients/mint.md): 7 recipes
-- [cumin](../ingredients/cumin.md) + [mint](../ingredients/mint.md) + [parsley](../ingredients/parsley.md): 7 recipes
-- [lemon juice](../ingredients/lemon-juice.md) + [mint](../ingredients/mint.md) + [parsley](../ingredients/parsley.md): 7 recipes
 
 ## In spice mixes and flavour bases
 
@@ -63,9 +63,10 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Mint), CC B
 
 ## Cuisines that use it most
 
+- [turkish](../cuisines/turkish.md): in 5 of 25 recipes
 - [egyptian](../cuisines/egyptian.md): in 5 of 26 recipes
-- [greek](../cuisines/greek.md): in 3 of 30 recipes
-- [indian](../cuisines/indian.md): in 15 of 186 recipes
+- [greek](../cuisines/greek.md): in 3 of 34 recipes
+- [indian](../cuisines/indian.md): in 17 of 198 recipes
 
 ## Nutrition per 100 g
 
@@ -112,7 +113,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [GBIF 2927173](https://www.gbif.org/species/2927173) · [NCBI taxonomy 21819](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=21819) · [World Flora Online wfo-4000023748](https://www.worldfloraonline.org/taxon/wfo-4000023748)
 
-## Recipes (73)
+## Recipes (79)
 
 - [Creme de Papaya](../../catalogue/recipes/c/creme-de-papaya.md)
 - [Meringata di Frutta in Coppa (Meringue with Fruit and Cream)](../../catalogue/recipes/m/meringata-di-frutta-in-coppa-meringue-with-fruit-and-cream.md)

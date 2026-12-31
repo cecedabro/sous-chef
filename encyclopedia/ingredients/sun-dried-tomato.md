@@ -21,7 +21,7 @@ piece: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 5 recipes with sun dried tomato have it, 6.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 5 of our 5 recipes with sun dried tomato have it, 6.5 times as often as by chance
 - **[kalamata olive](../ingredients/kalamata-olive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[pesto](../ingredients/pesto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[artichoke heart](../ingredients/artichoke-heart.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes

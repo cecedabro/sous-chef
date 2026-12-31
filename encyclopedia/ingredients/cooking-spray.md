@@ -12,9 +12,9 @@ Edible oil delivered as an aerosol. [Wikipedia](https://en.wikipedia.org/wiki/Co
 
 ## Goes with
 
-- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 16 recipes with cooking spray have it, 14.0 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 16 recipes with cooking spray have it, 8.2 times as often as by chance
-- **[ground beef](../ingredients/ground-beef.md)**: 3 of our 16 recipes with cooking spray have it, 7.1 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 4 of our 17 recipes with cooking spray have it, 8.9 times as often as by chance
+- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 17 recipes with cooking spray have it, 13.2 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 17 recipes with cooking spray have it, 7.6 times as often as by chance
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
@@ -38,8 +38,8 @@ From the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Cooking_Spr
 
 ## Cuisines that use it most
 
-- [mexican](../cuisines/mexican.md): in 3 of 68 recipes
-- [american](../cuisines/american.md): in 10 of 473 recipes
+- [mexican](../cuisines/mexican.md): in 4 of 83 recipes
+- [american](../cuisines/american.md): in 11 of 492 recipes
 
 ## Nutrition per 100 g
 
@@ -75,16 +75,16 @@ Vegetable oil (average) (as-sold; the closest food in the table).
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 17001. A nutrient that is not listed is not known.
 
-## Recipes (16)
+## Recipes (17)
 
 - [Monkey Bread II](../../catalogue/recipes/m/monkey-bread-ii.md)
 - [Brown Rice Casserole](../../catalogue/recipes/b/brown-rice-casserole.md)
 - [One-Hour Thanksgiving Dinner](../../catalogue/recipes/o/one-hour-thanksgiving-dinner.md)
 - [Pizza-Flavored Omelet](../../catalogue/recipes/p/pizza-flavored-omelet.md)
+- [Mexican Meat Loaf](../../catalogue/public-domain/mexican-meat-loaf.md)
 - [Quick Baked Beef-Pasta Dish](../../catalogue/recipes/q/quick-baked-beef-pasta-dish.md)
 - [Cheese-Stuffed Crust Pizza](../../catalogue/recipes/c/cheese-stuffed-crust-pizza.md)
 - [Gingerbread Pancakes II](../../catalogue/recipes/g/gingerbread-pancakes-ii.md)
-- [Peas Supreme](../../catalogue/recipes/p/peas-supreme.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

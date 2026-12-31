@@ -15,7 +15,7 @@ Dish containing cooked beans in sauce, usually tomato-flavoured. [Wikipedia](htt
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[frankfurter](../ingredients/frankfurter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[mustard](../ingredients/mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
+- **[bacon](../ingredients/bacon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes
 - **[molasses](../ingredients/molasses.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[ground beef](../ingredients/ground-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 
@@ -53,10 +53,11 @@ Baked beans, canned in tomato sauce (tinned; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-532. A nutrient that is not listed is not known.
 
-## Recipes (3)
+## Recipes (4)
 
 - [English Breakfast](../../catalogue/recipes/e/english-breakfast.md)
 - [Ratatouille II](../../catalogue/recipes/r/ratatouille-ii.md)
+- [Full English Breakfast](../../catalogue/public-domain/full-english-breakfast.md)
 - [Pasta Salad with Chicken](../../catalogue/recipes/p/pasta-salad-with-chicken.md)
 
 ---

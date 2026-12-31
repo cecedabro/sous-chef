@@ -17,10 +17,9 @@ decilitre: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[celery](../ingredients/celery.md)**: 4 of our 11 recipes with fennel have it, 10.4 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 11 recipes with fennel have it, 3.7 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 4 of our 11 recipes with fennel have it, 6.0 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 11 recipes with fennel have it, 6.2 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 9 of our 14 recipes with fennel have it, 4.2 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 4 of our 14 recipes with fennel have it, 8.3 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 4 of our 14 recipes with fennel have it, 4.5 times as often as by chance
 - **[star anise](../ingredients/star-anise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[pastis](../ingredients/pastis.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 1 of our own recipes
 - **[coriander seed](../ingredients/coriander-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
@@ -103,16 +102,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_3004](http://aims.fao.org/aos/agrovoc/c_3004) · [Britannica plant/fennel](https://www.britannica.com/plant/fennel) · [GBIF 3034922](https://www.gbif.org/species/3034922) · [NCBI taxonomy 2849586](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2849586) · [Plants For A Future Foeniculum vulgare](https://pfaf.org/user/Plant.aspx?LatinName=Foeniculum%20vulgare) · [World Flora Online wfo-0000691487](https://www.worldfloraonline.org/taxon/wfo-0000691487)
 
-## Recipes (11)
+## Recipes (14)
 
+- [Fennels au gratin](../../catalogue/public-domain/fennels-au-gratin.md)
 - [Venkel-appelsalade](../../catalogue/recipes/nl/venkel-appelsalade.md)
+- [Long-cooked Chuck Steak With Vegetables](../../catalogue/public-domain/long-cooked-chuck-steak.md)
 - [Venkelsoep](../../catalogue/recipes/nl/venkelsoep.md)
 - [Stamppot wortel en venkel](../../catalogue/recipes/nl/stamppot-wortel-en-venkel.md)
 - [Venkel uit de oven](../../catalogue/recipes/nl/venkel-uit-de-oven.md)
 - [Neapolitan Anchovy Sauce](../../catalogue/recipes/n/neapolitan-anchovy-sauce.md)
 - [Pasta met venkel](../../catalogue/recipes/nl/pasta-met-venkel.md)
-- [Bison à la Grecque](../../catalogue/recipes/b/bison-a-la-grecque.md)
-- [Bouillabaisse](../../catalogue/recipes/b/bouillabaisse.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

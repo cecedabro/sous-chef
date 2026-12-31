@@ -128,7 +128,7 @@ class Filter(unittest.TestCase):
         sure, unknown = self.sure(self.get())
         self.assertTrue(sure > 24 and unknown)
         self.assertNotIn('more that we cannot count</h2>', self.get())
-        self.assertIn(f'<h2>{unknown:,} more that we cannot count</h2>', self.get(page=2))
+        self.assertIn(f'<h2>{unknown:,} more that we cannot count</h2>', self.get(page=sure // 24 + 1))
 
     def test_no_dish_surely_fits(self):
         page = self.get(protein='least-499')
@@ -152,6 +152,16 @@ class Filter(unittest.TestCase):
         self.assertEqual(self.here(page), '/cook')
         self.assertIn('≥ 20 g protein', page)
         self.assertEqual(self.here(self.get(protein='any')), '/cook?protein=any')
+
+    def test_soup_is_a_quick_pick_that_stays_on(self):
+        self.assertRegex(self.get(), r'data-key="Soup"><a href="/cook\?dish=soup" data-soft')
+        page = self.get(dish='soup')
+        self.assertRegex(page, r'data-key="Soup"><a href="/cook" data-soft aria-current="true"')
+        self.assertRegex(page, r'name="dish" value="soup" checked')
+        behind = int(re.search(r'name="dish" value="soup"[^>]*><span>Only soup</span><small>([\d,]+)', self.get())[1].replace(',', ''))
+        self.assertEqual(behind, self.sure(page)[0])
+        self.assertEqual(self.here(self.get(f=1, allergy='peanut', without='olive', dish='soup', minutes='30')), '/cook?dish=soup&minutes=30')    # the form with another choice on top
+        self.assertEqual(self.here(self.get(dish='pudding')), '/cook')
 
     def test_a_quick_pick_with_nutrition(self):
         self.web.post('/cook/pick', data={'f': 1, 'iron': '15', 'maybe': 'of_day', 'pick-name': 'Iron', 'pick-keep': 'of_day', 'pick-art': 'rice', 'pick-do': 'keep'})
