@@ -65,7 +65,7 @@ class Finder:
         self.lines = collections.defaultdict(list)      # recipe -> its lines
         for recipe, _, text, sure, options in k.recipe_lines():
             self.lines[recipe].append(Line(text, sure, options))
-        self.title_words = {i: set(words(x['title'])) for i, x in self.info.items()}
+        self.title_words = {i: {v for w in words(x['title']) for v in (w, w.removesuffix("'s").rstrip("'"))} for i, x in self.info.items()}      # also shepherds for Shepherd's
         self.meal = {i: meal_of(x['category'], x['title']) for i, x in self.info.items()}
         self.soups = {i for i, x in self.info.items() if is_soup(x['category'], x['title'])}
         self._title_has = {}                            # recipe -> the ingredients that its title names, each with its family
@@ -307,31 +307,43 @@ class Finder:
         there = {f for l in self.lines[recipe] if l.sure for o in l.options for f in self.k.family(o)}
         return (any if either else all)(w in there for w in want)
 
-    def find(self, stock, want=(), text='', mine=(), soon=(), limit=24, most_missing=None, either=False, meal='', minutes=None):
+    def find(self, stock, want=(), text='', mine=(), soon=(), limit=24, most_missing=None, either=False, meal='', minutes=None, names=(), named_only=False):
         """Best first: has what you ask for, least missing, uses what must go soon, best quality.
 
         want: ingredients. text: words of the title. meal: 'dinner', 'sweet' ... minutes: at most this long, where the recipe says it.
+        names: names of a dish, each a tuple of words. A title with all words of one comes first, also without what you want. named_only: nothing else
         """
         near, compared, asked, out = self.nearest(stock), self._compared.get(tuple(stock), dict), set(words(text)), []
+        titled = {}
         soup = bool(SOUP_WORDS & asked)                                     # a soup that is called after the food comes first
         named = lambda r: (any if either else all)(w in self.title_has(r) for w in want)
         for r, info in self.info.items():
-            if info['quality'] == 'C' or (meal and self.meal[r] != meal) or not all(self.in_title(w, r) for w in asked):
+            if info['quality'] == 'C' or (meal and self.meal[r] != meal):
+                continue
+            by_name = next((n for n, name in enumerate(names) if self.called(r, name)), None)      # 0: the words as typed
+            by_name, place = by_name is not None, by_name
+            if not by_name and (named_only or not all(self.in_title(w, r) for w in asked)):
                 continue
             if minutes and not (self.minutes[r] and self.minutes[r] <= minutes):
                 continue
-            if want and not (self.wanted(r, want, either) or soup and named(r)):
+            if want and not (by_name or self.wanted(r, want, either) or soup and named(r)):
                 continue
             if r not in compared:
                 compared[r] = self.compare(r, near)
             hit, uses = compared[r]
             if not hit or (most_missing is not None and len(hit.missing) > most_missing) or self.allergens(r, mine):
                 continue
+            if by_name:
+                titled[r] = 0 if place == 0 else 1                         # as typed before another name for it
             must = tuple(i for i in uses if i in soon)
             out.append(dataclasses.replace(hit, soon=must) if must else hit)
         dishes = DISH_WORDS.keys() & asked                                  # "ramen": the dish itself before what only has its noodles
         first = (lambda r: not dishes <= self.title_words[r]) if dishes else (lambda r: not named(r)) if soup and want else (lambda r: False)
-        return sorted(out, key=lambda h: (first(h.id), self.order(h)))[:limit]
+        return sorted(out, key=lambda h: (titled.get(h.id, 2), first(h.id), self.order(h)))[:limit]
+
+    def called(self, recipe, name):
+        """name: words that must all be in the title, or the recipes of a dish from the list of app/logic/search.py"""
+        return recipe in name if isinstance(name, frozenset) else all(self.in_title(w, recipe) for w in name)
 
     def in_title(self, word, recipe):
         """A word of the title. In Dutch also the end of one: soep in tomatensoep. And what an English cook calls it: soup.

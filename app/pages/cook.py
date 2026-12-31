@@ -12,6 +12,7 @@ from engine.tools import TOOLS
 from ..logic.find import ANY_MEAT
 from ..logic.kitchen import PER_100, PER_SERVING
 from ..logic.helper import Helper, Off
+from ..logic.search import Search
 from .filter import ART, EFFORT, MINUTES, Chooser
 
 SHOWN = 24
@@ -19,33 +20,28 @@ SHOWN = 24
 
 def add(app, c):
     k, kitchen, finder, safety = c.k, c.kitchen, c.finder, c.safety
-    chooser, busy = Chooser(c), asyncio.Lock()
+    chooser, busy, search_box = Chooser(c), asyncio.Lock(), Search(finder)
 
     @app.get('/cook')
     def cook(request: Request, page: int = 1, open: str = '', edit: str = ''):
         choice, strange = chooser.read(request.query_params, kitchen)
         q, stock, wish = choice.q, kitchen.stock(), choice.wish
-        text, out, no_allergens, unknown = finder.without(q)
-        diet = next((d for w, d in dutch.WORDS['diets'].items() if re.search(rf'(?i)\b{w}\b', text)), '')
-        want, rest, either = finder.asked(re.sub(rf"(?i)\b(?:{'|'.join(dutch.WORDS['diets'])})\b", ' ', text) if diet else text)
-        if diet:                                                               # what is a filter becomes one: "vegan curry" -> curry, with Vegan on
-            q = re.sub(r'\s+', ' ', re.sub(rf"(?i)\b(?:{'|'.join(dutch.WORDS['diets'])})\b", ' ', q)).strip()
-        cuisine = ()
-        for w in rest:                                                         # "indiaas", "thai": a cuisine, not a word of the title
-            typed = next((x for x in re.findall(r'\w+', text.lower()) if w in words(x)), w)
-            if (found := dutch.cuisine(typed) or w) in k.every_cuisine and not cuisine and not wish.cuisine:
-                cuisine, rest = (found,), [x for x in rest if x != w]
-                q = re.sub(r'\s+', ' ', re.sub(rf'(?i)\b{re.escape(typed)}\b', ' ', q)).strip()
-        wish = dataclasses.replace(wish, cuisine=wish.cuisine or cuisine, diet=diet or wish.diet)
-        choice = dataclasses.replace(choice, wish=wish, q=q)
+        said = search_box.read(q, exact=bool(request.query_params.get('exact')))
+        out, no_allergens, unknown, rest, want, either = list(said.out), list(said.allergens), list(said.unknown), list(said.words), list(said.want), said.either
+        if said.tags:                                                          # what is a filter becomes one: "vegan curry" -> curry, with Vegan on
+            q = said.left
+        wish = dataclasses.replace(wish, cuisine=wish.cuisine or said.tag('cuisine') or (), diet=said.tag('diet') or wish.diet, minutes=said.tag('minutes') or wish.minutes, effort=wish.effort or said.tag('effort') or (), dish=said.tag('dish') or wish.dish)
+        meal = said.tag('meal') if said.tag('meal') is not None and choice.meal == 'dinner' else choice.meal
+        choice = dataclasses.replace(choice, wish=wish, q=q, meal='' if said.only else meal)
         wish = dataclasses.replace(wish, allergies=(*wish.allergies, *no_allergens))
         shown = SHOWN * max(1, min(page, 20))
 
-        def search(text, meal, want=want, wish=wish):
-            some = c.filters.find(stock, wish, want=want, text=' '.join(text), soon=c.soon(), either=either, meal=meal)
+        def search(text, meal, want=want, wish=wish, names=said.names, named_only=said.only):
+            asked = dict(want=want, text=' '.join(text), soon=c.soon(), either=either, meal=meal, names=names, named_only=named_only)
+            some = c.filters.find(stock, wish, **asked)
             hits, sure = [h for h in some.hits if not (out and finder.has_any(h.id, out))], None
             if some.unsure:                                                    # what surely fits comes first, what we do not know after it
-                sure = {h.id for h in c.filters.find(stock, dataclasses.replace(wish, maybe=()), want=want, text=' '.join(text), soon=c.soon(), either=either, meal=meal).hits}
+                sure = {h.id for h in c.filters.find(stock, dataclasses.replace(wish, maybe=()), **asked).hits}
                 hits.sort(key=lambda h: h.id not in sure)
             return dataclasses.replace(some, hits=tuple(hits), unsure=sum(h.id not in sure for h in hits) if sure is not None else 0)
 
@@ -55,28 +51,35 @@ def add(app, c):
             note = f"Without {', '.join(leaves)}, as far as we can read. For an allergy: set it in Me, and always read the labels."
         if unknown:
             note = f"We do not know \"{' '.join(unknown)}\", so we could NOT leave that out." + (' ' + note if note else '')
+        if said.corrected:
+            note = f"Showing \"{', '.join(now for _, now in said.corrected)}\" for \"{', '.join(was for was, _ in said.corrected)}\". {note}".strip()
+        only = said.only
         some, seek = search(rest, choice.meal), (want, rest)                   # seek: what the numbers in the filter count too
+        if only and not some.hits:                                             # your filters leave nothing of that dish: look wider
+            only, some = False, search(rest, choice.meal, named_only=False)
         if q and len(some.hits) < 3 and choice.meal:                       # somebody who types "cake" wants cake
-            every = search(rest, '')
+            every = search(rest, '', named_only=only)
             if len(every.hits) > len(some.hits):
                 some, choice = every, dataclasses.replace(choice, meal='')
         if want and not some.hits:                                         # no dish says "canned tuna", but many say tuna
             wider = [k.family(i)[1] if len(k.family(i)) > 1 else i for i in want]
-            if wider != want and (every := search(rest, '', wider)).hits:
+            if wider != want and (every := search(rest, '', wider, names=(), named_only=False)).hits:
                 seek = (wider, rest)
                 some, choice, note = every, dataclasses.replace(choice, meal=''), f"{note} No dish with {' and '.join(k.names[i] for i in want)}, so these have {' and '.join(k.names[i] for i in wider)}."
         if want and rest and not some.hits:
             seek, choice = (want, ()), dataclasses.replace(choice, meal='')
             some, note = search((), ''), f"{note} No dish has \"{' '.join(rest)}\" in its name, so these are all dishes with the food you named."
         if len(want) == 1 and not rest and (way := next(iter(finder.homemade.ways(want[0])), None)) and way.recipe.startswith('own/'):
-            first = [h for h in search(words(way.title), '', want=()).hits if h.id == way.recipe]      # "pizza dough": how to make it, before the dishes with it. Only when it passes your filters
+            first = [h for h in search(words(way.title), '', want=(), names=(), named_only=False).hits if h.id == way.recipe]      # "pizza dough": how to make it, before the dishes with it. Only when it passes your filters
             some = dataclasses.replace(some, hits=(*first, *(h for h in some.hits if h.id != way.recipe)))
+        if said.meant:                                                         # "curry zondr pinda": rather no dishes than ones with what you do not want
+            some = dataclasses.replace(some, hits=(), unsure=0)
         asked = chooser.query(choice, kitchen) or page > 1
         typed = dict(allergies=tuple(dict.fromkeys((*choice.wish.allergies, *no_allergens))))       # "without nuts" in the search box counts for the numbers too
-        look = lambda w: search(seek[1], choice.meal, seek[0], wish=dataclasses.replace(w, **typed))
-        numbers = None if out else c.filters.counts(stock, dataclasses.replace(choice.wish, **typed), steps=MINUTES, **{n: x for n, x in (('want', seek[0]), ('text', ' '.join(seek[1])), ('either', either), ('meal', choice.meal)) if x})      # only what is asked: then it is the same question as Filters.warm() at the start. What must go first changes the order, not the number. "without onion" in the search box is no filter: then no numbers, rather than wrong ones
+        look = lambda w: search(seek[1], choice.meal, seek[0], wish=dataclasses.replace(w, **typed), named_only=only)
+        numbers = None if out or said.meant else c.filters.counts(stock, dataclasses.replace(choice.wish, **typed), steps=MINUTES, **{n: x for n, x in (('want', seek[0]), ('text', ' '.join(seek[1])), ('either', either), ('meal', choice.meal), ('names', said.names), ('named_only', only)) if x})      # only what is asked: then it is the same question as Filters.warm() at the start. What must go first changes the order, not the number. "without onion" in the search box is no filter: then no numbers, rather than wrong ones
         tonight = c.tonight.picks(kitchen, c.mine, c.soon()) if len(stock) >= 5 and not asked else []
-        meant = c.words.guess(q) if q and not some.hits else None
+        meant = said.meant or (c.words.guess(q) if q and not some.hits else None)
         return c.show(request, 'cook', meant=meant, tonight=tonight, going=c.going(), saved=len(kitchen.saved()), q=q, want=want, either=either, note=note, hits=some.hits[:shown] if asked or stock or c.me.guest else (), total=len(some.hits), sure=len(some.hits) - some.unsure, stock=stock, asked=asked,
                       more=chooser.url(choice, kitchen, page=page + 1) if len(some.hits) > shown else None, f=chooser.view(choice, kitchen, open, some, edit, strange, look, numbers), on_card=lambda h: chooser.on_card(h, wish),
                       exact=c.exact, cuisines_of=c.cuisines_of, times=finder.minutes, effort_of=c.filters.effort, efforts=EFFORT)
