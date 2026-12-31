@@ -30,7 +30,7 @@ def add(app, c):
         out, no_allergens, unknown, rest, want, either = list(said.out), list(said.allergens), list(said.unknown), list(said.words), list(said.want), said.either
         if said.tags:                                                          # what is a filter becomes one: "vegan curry" -> curry, with Vegan on
             q = said.left
-        wish = dataclasses.replace(wish, cuisine=wish.cuisine or ((said.tag('cuisine'),) if said.tag('cuisine') else ()), diet=said.tag('diet') or wish.diet, minutes=said.tag('minutes') or wish.minutes, effort=wish.effort or ((said.tag('effort'),) if isinstance(said.tag('effort'), str) else tuple(said.tag('effort') or ())), dish=said.tag('dish') or wish.dish)
+        wish = dataclasses.replace(wish, cuisine=wish.cuisine or said.tag('cuisine') or (), diet=said.tag('diet') or wish.diet, minutes=said.tag('minutes') or wish.minutes, effort=wish.effort or said.tag('effort') or (), dish=said.tag('dish') or wish.dish)
         meal = said.tag('meal') if said.tag('meal') is not None and choice.meal == 'dinner' else choice.meal
         choice = dataclasses.replace(choice, wish=wish, q=q, meal='' if said.only else meal)
         wish = dataclasses.replace(wish, allergies=(*wish.allergies, *no_allergens))

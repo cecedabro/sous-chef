@@ -83,21 +83,23 @@ class Search(unittest.TestCase):
 
     def test_what_the_page_says(self):
         page = Page()
-        self.assertIn('Showing "risotto" for "risoto"', page.get('risoto')[1])
+        self.assertIn('Showing "tiramisu" for "tiramasu"', page.get('tiramasu')[1])
         self.assertEqual(page.get('curry zondr pinda')[0], [])                  # never dishes with what may be the thing to leave out
         self.assertIn('curry%20zonder%20pinda', page.get('curry zondr pinda')[1])
-        self.assertIn('risoto', page.web.get('/cook', params={'q': 'risoto', 'exact': '1'}).text)
+        self.assertIn('tiramasu', page.web.get('/cook', params={'q': 'tiramasu', 'exact': '1'}).text)
 
     def test_the_list_of_sources(self):
         finder = Finder(Knowledge())
         some = {'dishes': [{'id': 'x', 'names': ['beef burgundy'], 'titles': ['boeuf bourguignon'], 'not': ['julia']}],
-                'words': [{'names': ['doordeweeks'], 'is': {'minutes': 30}}, {'names': ['zondagse hap'], 'titles': ['lasagne']}]}
+                'words': [{'names': ['doordeweeks'], 'is': {'minutes': 30}}, {'names': ['zondagse hap'], 'titles': ['lasagne']}, {'names': ['zuiders'], 'is': {'cuisine': ['italian', 'greek', 'atlantis']}}, {'names': ['raar'], 'is': {'effort': 'impossible'}}]}
         search = Reader(finder, some)
         asked = search.read('beef burgundy')
         titles = [h.title for h in finder.find({}, want=asked.want, text=' '.join(asked.words), names=asked.names, named_only=asked.only, limit=None)]
         self.assertEqual(set(titles), {'Boeuf Bourguignon'})
         self.assertEqual(search.read('doordeweeks pasta').tag('minutes'), 30)
         self.assertTrue(search.read('zondagse hap').only)
+        self.assertEqual(search.read('zuiders').tag('cuisine'), ('italian', 'greek'))       # also more than one, and what we do not have is left out
+        self.assertIsNone(search.read('raar').tag('effort'))
 
 
 if __name__ == '__main__':

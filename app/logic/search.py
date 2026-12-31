@@ -15,6 +15,7 @@ import yaml
 from engine import dutch
 from engine.matching import words
 from engine.recipe_text import SOUP_WORDS
+from .filters import DIETS, DISHES, LEVELS
 from .find import NOISE
 
 WORDS = yaml.safe_load(Path(__file__).with_name('search-words.yaml').read_text(encoding='utf-8'))
@@ -69,7 +70,7 @@ class Search:
         self.facts, self.dishes = [], {}            # [(name as typed, filter, value)], {words of a name: the recipes that are that}
         for entry in every:
             if 'is' in entry:
-                self.facts += [(n, key, value) for n in entry['names'] for key, value in entry['is'].items() if key in FACTS]
+                self.facts += [(n, key, fact) for n in entry['names'] for key, value in entry['is'].items() if key in FACTS and not SOUP_WORDS & set(words(n)) and (fact := self.fact(key, value)) is not None]
             else:
                 found = self.titled(entry['titles'], entry.get('not', ()))
                 for n in entry['names']:
@@ -78,6 +79,16 @@ class Search:
         self.spelled = set(self.count) | {w for name, _ in self.k.aliases for w in name.split()} | {w for row in self.same for x in row for w in x} | {w for x in self.tags for w in words(x)} | {w for e in every for n in e['names'] for w in words(n)}
         self.known = self.spelled | NOISE | JOIN | SOUP_WORDS | {w for part in ('cuisines', 'diets', 'leave out', 'dishes') for x in dutch.WORDS[part] for w in words(x)} | {w for c in self.k.every_cuisine for w in words(c)} | set(NEGATE) | {'geen', 'no', 'or', 'of', 'free', 'vrij', 'minute', 'minutes', 'minuten', 'mins'}
         self.ends = {w[-n:] for w in self.count for n in range(4, len(w) + 1)}      # soep in tomatensoep
+
+    def fact(self, key, value):
+        """cuisine and effort may be one or more, the rest is one. What we do not have is None: a word in a list may never break the page"""
+        known = {'cuisine': self.k.every_cuisine, 'effort': LEVELS, 'diet': DIETS, 'dish': DISHES, 'meal': set(self.finder.meal.values())}
+        if key == 'minutes':
+            return value if isinstance(value, int) else None
+        some = tuple(value) if isinstance(value, (list, tuple)) else (value,)
+        if key in ('cuisine', 'effort'):
+            return tuple(x for x in some if x in known[key]) or None
+        return some[0] if len(some) == 1 and some[0] in known[key] else None
 
     def titled(self, titles, but):
         """The recipes with all words of one of these in their title, without those with all words of one of `but`"""
@@ -160,7 +171,7 @@ class Search:
             elif low in self.tags:
                 tag(typed, *self.tags[low])
             elif (found := dutch.cuisine(low) or ' '.join(words(low))) in self.k.every_cuisine and not any(t.name == 'cuisine' for t in tags):
-                tag(typed, 'cuisine', found)
+                tag(typed, 'cuisine', (found,))
         if not named and (m := MINUTES.search(rest)):
             tag(m[0], 'minutes', int(m[1]))
         left = text
@@ -173,8 +184,9 @@ class Search:
         soup = bool(SOUP_WORDS & set(content)) or 'soup' in other          # "tomato soup" stays every soup with tomato
         only = bool(names) and not soup and bool(self.together(names))
         for size in range(len(content), 0, -1):                                # a dish of the list, the longest run of words first
-            if found := next((self.dishes[x] for at in range(len(content) - size + 1) if (x := content[at:at + size]) in self.dishes), None):
-                names, only = (*names, found), only or size == len(content) and not either
+            runs = [(content[at:at + size], content[:at] + content[at + size:]) for at in range(len(content) - size + 1)]
+            if found := next((self.dishes[x] for x, over in runs if x in self.dishes and not (over and self.finder.read(' '.join(over))[0])), None):      # "pizza dough salami" asks for salami too
+                names, only = (*names, found), only or size == len(content) > 1 and not either and not soup        # one word: its titles first, then the rest
                 break
         meals = [self.finder.meal[r] for r, _ in self.titles if any(self.finder.called(r, n) for n in names)]
         if (not want or len(names) > 1) and meals and 2 * meals.count('dinner') < len(meals) and not any(t.name == 'meal' for t in tags):
