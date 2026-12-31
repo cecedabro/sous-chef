@@ -65,7 +65,7 @@ class Finder:
         self.lines = collections.defaultdict(list)      # recipe -> its lines
         for recipe, _, text, sure, options in k.recipe_lines():
             self.lines[recipe].append(Line(text, sure, options))
-        self.title_words = {i: {v for w in words(x['title']) for v in (w, w.removesuffix("'s"))} for i, x in self.info.items()}      # also shepherds for Shepherd's
+        self.title_words = {i: {v for w in words(x['title']) for v in (w, w.removesuffix("'s").rstrip("'"))} for i, x in self.info.items()}      # also shepherds for Shepherd's
         self.meal = {i: meal_of(x['category'], x['title']) for i, x in self.info.items()}
         self.soups = {i for i, x in self.info.items() if is_soup(x['category'], x['title'])}
         self._title_has = {}                            # recipe -> the ingredients that its title names, each with its family

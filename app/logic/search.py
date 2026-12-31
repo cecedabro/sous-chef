@@ -55,7 +55,7 @@ class Asked:
 class Search:
     def __init__(self, finder):
         self.finder, self.k = finder, finder.k
-        shown = [(r, [w.removesuffix("'s") for w in words(x['title'])]) for r, x in finder.info.items() if x['quality'] != 'C']
+        shown = [(r, [w.removesuffix("'s").rstrip("'") for w in words(x['title'])]) for r, x in finder.info.items() if x['quality'] != 'C']
         self.titles = [(r, ' '.join(w for w in t if w not in JOIN)) for r, t in shown]
         self.count = collections.Counter(w for _, t in shown for w in set(t))
         self.same = [[tuple(words(x)) for x in row] for row in WORDS['same']]
