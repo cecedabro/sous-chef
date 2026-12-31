@@ -22,9 +22,11 @@ from .logic.filters import Filters
 from .logic.find import FREE, Finder
 from .logic.helper import config
 from .logic.accounts import Accounts, Person
+from .logic.kitchen import PRIVATE
 from .logic.kitchens import Kitchens, Mine, asking
 from .logic.passkeys import domain_of
 from .links import links
+from .judge import Judge
 from .logic.tonight import Tonight
 from .pictures import Pictures
 from engine.words import Words
@@ -38,6 +40,8 @@ def above(path, query=''):
     """The main page above this one, for the back button. '' on a main page itself: the five parts and Me"""
     if path == '/learn':
         return '/learn' if {'q', 'kind', 'group'} & set(re.findall(r'(\w+)=[^&]', query)) else ''
+    if path.startswith('/judge'):                                                                             # /judge/x/all -> /judge/x -> /judge -> Me
+        return path.rpartition('/')[0] or '/me'
     if path in ('/', '/cook', '/shopping', '/week', '/me'):
         return ''
     return '/cook' if path.startswith(('/recipe', '/exact', '/idea', '/surprise', '/saved')) else '/learn' if path.startswith(('/learn', '/read', '/sources')) else '/me' if path == '/elements' else '/'
@@ -101,6 +105,7 @@ class Context:
         self.kitchen = Mine()                                              # always the kitchen of who is asking, see app/door.py
         self.book = Encyclopedia(self.k, self.safety, self.methods)
         self.pictures = Pictures()
+        self.judge = Judge(private or (None if kitchen else PRIVATE))      # pictures that wait for the owner
         self.words = Words(self.k)                                         # reads what somebody types
         self.send = send                                                   # only for the tests: a pretend AI
         self.mixes = {m.id.replace('/', '-'): m for m in self.k.mixes.values()}

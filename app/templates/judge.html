@@ -1,0 +1,8 @@
+{% extends 'base.html' %}{% block title %}Pictures to judge{% endblock %}
+{% block main %}
+<h1>Pictures to judge</h1>
+{% if rounds %}<p class="soft">Only you, the owner, see this. Every answer is saved at once and can be changed.</p>
+<div class="rows">{% for r in rounds %}<a href="/judge/{{ r.name }}{{ '/all' if not r.left }}"><b>{{ r.title }}</b><small>{{ r.left ~ ' of ' ~ r.items|length ~ ' left' if r.left else 'all ' ~ r.items|length ~ ' judged' }}</small></a>{% endfor %}</div>
+{% else %}<p>There is nothing to judge now.</p>{% endif %}
+{% for name, why in bad %}<p class="warn">The round "{{ name }}" cannot be opened: {{ why }}.</p>{% endfor %}
+{% endblock %}
