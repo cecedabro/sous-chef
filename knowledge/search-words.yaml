@@ -701,7 +701,7 @@ words:
     is: {minutes: 30}
     from: hand
   - names: ["makkelijk", "makkelijke", "gemakkelijk", "eenvoudig", "eenvoudige", "simpel", "simpele", "easy", "simple"]
-    is: {effort: [easy]}
+    is: {effort: easy}
     from: hand
   - names: ["vegetarisch", "vegetarische", "vega", "veggie", "vegetarian"]
     is: {diet: vegetarian}
@@ -724,200 +724,197 @@ words:
   - names: ["hapje", "hapjes", "borrelhapje", "borrelhapjes", "snack", "snacks", "voorgerecht", "appetizer", "starter"]
     is: {meal: small}
     from: hand
-  - names: ["soep", "soepen", "soup", "soups"]
-    is: {dish: soup}
-    from: hand
   - names: ["american", "amerikaans", "amerikaanse"]
-    is: {cuisine: [american]}
+    is: {cuisine: american}
     from: hand
   - names: ["italian", "italiaans", "italiaanse"]
-    is: {cuisine: [italian]}
+    is: {cuisine: italian}
     from: hand
   - names: ["indian", "indiaas", "indiase", "indisch"]
-    is: {cuisine: [indian]}
+    is: {cuisine: indian}
     from: hand
   - names: ["nigerian", "nigeriaans", "nigeriaanse"]
-    is: {cuisine: [nigerian]}
+    is: {cuisine: nigerian}
     from: hand
   - names: ["french", "frans", "franse"]
-    is: {cuisine: [french]}
+    is: {cuisine: french}
     from: hand
   - names: ["british", "brits", "britse", "engels", "engelse"]
-    is: {cuisine: [british]}
+    is: {cuisine: british}
     from: hand
   - names: ["mexican", "mexicaans", "mexicaanse"]
-    is: {cuisine: [mexican]}
+    is: {cuisine: mexican}
     from: hand
   - names: ["dutch", "nederlands", "nederlandse", "hollands", "hollandse"]
-    is: {cuisine: [dutch]}
+    is: {cuisine: dutch}
     from: hand
   - names: ["japanese", "japans", "japanse"]
-    is: {cuisine: [japanese]}
+    is: {cuisine: japanese}
     from: hand
   - names: ["thai", "thais", "thaise"]
-    is: {cuisine: [thai]}
+    is: {cuisine: thai}
     from: hand
   - names: ["spanish", "spaans", "spaanse"]
-    is: {cuisine: [spanish]}
+    is: {cuisine: spanish}
     from: hand
   - names: ["chinese", "chinees"]
-    is: {cuisine: [chinese]}
+    is: {cuisine: chinese}
     from: hand
   - names: ["ethiopian", "ethiopisch", "ethiopische"]
-    is: {cuisine: [ethiopian]}
+    is: {cuisine: ethiopian}
     from: hand
   - names: ["austrian", "oostenrijks", "oostenrijkse"]
-    is: {cuisine: [austrian]}
+    is: {cuisine: austrian}
     from: hand
   - names: ["indonesian", "indonesisch", "indonesische"]
-    is: {cuisine: [indonesian]}
+    is: {cuisine: indonesian}
     from: hand
   - names: ["greek", "grieks", "griekse"]
-    is: {cuisine: [greek]}
+    is: {cuisine: greek}
     from: hand
   - names: ["german", "duits", "duitse"]
-    is: {cuisine: [german]}
+    is: {cuisine: german}
     from: hand
   - names: ["egyptian", "egyptisch", "egyptische"]
-    is: {cuisine: [egyptian]}
+    is: {cuisine: egyptian}
     from: hand
   - names: ["turkish", "turks", "turkse"]
-    is: {cuisine: [turkish]}
+    is: {cuisine: turkish}
     from: hand
   - names: ["filipino", "filipijns", "filipijnse"]
-    is: {cuisine: [filipino]}
+    is: {cuisine: filipino}
     from: hand
   - names: ["russian", "russisch", "russische"]
-    is: {cuisine: [russian]}
+    is: {cuisine: russian}
     from: hand
   - names: ["rwandan", "rwandees", "rwandese"]
-    is: {cuisine: [rwandan]}
+    is: {cuisine: rwandan}
     from: hand
   - names: ["jewish", "joods", "joodse"]
-    is: {cuisine: [jewish]}
+    is: {cuisine: jewish}
     from: hand
   - names: ["canadian", "canadees", "canadese"]
-    is: {cuisine: [canadian]}
+    is: {cuisine: canadian}
     from: hand
   - names: ["brazilian", "braziliaans", "braziliaanse"]
-    is: {cuisine: [brazilian]}
+    is: {cuisine: brazilian}
     from: hand
   - names: ["belgian", "belgisch", "belgische", "vlaams", "vlaamse"]
-    is: {cuisine: [belgian]}
+    is: {cuisine: belgian}
     from: hand
   - names: ["liberian", "liberiaans", "liberiaanse"]
-    is: {cuisine: [liberian]}
+    is: {cuisine: liberian}
     from: hand
   - names: ["algerian", "algerijns", "algerijnse"]
-    is: {cuisine: [algerian]}
+    is: {cuisine: algerian}
     from: hand
   - names: ["pakistani", "pakistaans", "pakistaanse"]
-    is: {cuisine: [pakistani]}
+    is: {cuisine: pakistani}
     from: hand
   - names: ["vietnamese", "vietnamees"]
-    is: {cuisine: [vietnamese]}
+    is: {cuisine: vietnamese}
     from: hand
   - names: ["irish", "iers", "ierse"]
-    is: {cuisine: [irish]}
+    is: {cuisine: irish}
     from: hand
   - names: ["australian", "australisch", "australische"]
-    is: {cuisine: [australian]}
+    is: {cuisine: australian}
     from: hand
   - names: ["zambian", "zambiaans", "zambiaanse"]
-    is: {cuisine: [zambian]}
+    is: {cuisine: zambian}
     from: hand
   - names: ["polish", "pools", "poolse"]
-    is: {cuisine: [polish]}
+    is: {cuisine: polish}
     from: hand
   - names: ["gambian", "gambiaans", "gambiaanse"]
-    is: {cuisine: [gambian]}
+    is: {cuisine: gambian}
     from: hand
   - names: ["bulgarian", "bulgaars", "bulgaarse"]
-    is: {cuisine: [bulgarian]}
+    is: {cuisine: bulgarian}
     from: hand
   - names: ["swiss", "zwitsers", "zwitserse"]
-    is: {cuisine: [swiss]}
+    is: {cuisine: swiss}
     from: hand
   - names: ["swedish", "zweeds", "zweedse"]
-    is: {cuisine: [swedish]}
+    is: {cuisine: swedish}
     from: hand
   - names: ["malaysian", "maleisisch", "maleisische"]
-    is: {cuisine: [malaysian]}
+    is: {cuisine: malaysian}
     from: hand
   - names: ["albanian", "albanees", "albanese"]
-    is: {cuisine: [albanian]}
+    is: {cuisine: albanian}
     from: hand
   - names: ["libyan", "libisch", "libische"]
-    is: {cuisine: [libyan]}
+    is: {cuisine: libyan}
     from: hand
   - names: ["hungarian", "hongaars", "hongaarse"]
-    is: {cuisine: [hungarian]}
+    is: {cuisine: hungarian}
     from: hand
   - names: ["ugandan", "oegandees", "oegandese"]
-    is: {cuisine: [ugandan]}
+    is: {cuisine: ugandan}
     from: hand
   - names: ["surinamese", "surinaams", "surinaamse"]
-    is: {cuisine: [surinamese]}
+    is: {cuisine: surinamese}
     from: hand
   - names: ["puerto rican", "puertoricaans", "puertoricaanse"]
-    is: {cuisine: [puerto-rican]}
+    is: {cuisine: puerto-rican}
     from: hand
   - names: ["peruvian", "peruaans", "peruaanse"]
-    is: {cuisine: [peruvian]}
+    is: {cuisine: peruvian}
     from: hand
   - names: ["scottish", "schots", "schotse"]
-    is: {cuisine: [scottish]}
+    is: {cuisine: scottish}
     from: hand
   - names: ["portuguese", "portugees", "portugese"]
-    is: {cuisine: [portuguese]}
+    is: {cuisine: portuguese}
     from: hand
   - names: ["israeli", "israelisch", "israelische"]
-    is: {cuisine: [israeli]}
+    is: {cuisine: israeli}
     from: hand
   - names: ["new zealand", "nieuw-zeelands", "nieuw-zeelandse"]
-    is: {cuisine: [new-zealand]}
+    is: {cuisine: new-zealand}
     from: hand
   - names: ["jamaican", "jamaicaans", "jamaicaanse"]
-    is: {cuisine: [jamaican]}
+    is: {cuisine: jamaican}
     from: hand
   - names: ["finnish", "fins", "finse"]
-    is: {cuisine: [finnish]}
+    is: {cuisine: finnish}
     from: hand
   - names: ["colombian", "colombiaans", "colombiaanse"]
-    is: {cuisine: [colombian]}
+    is: {cuisine: colombian}
     from: hand
   - names: ["cameroonian", "kameroens", "kameroense"]
-    is: {cuisine: [cameroonian]}
+    is: {cuisine: cameroonian}
     from: hand
   - names: ["venezuelan", "venezolaans", "venezolaanse"]
-    is: {cuisine: [venezuelan]}
+    is: {cuisine: venezuelan}
     from: hand
   - names: ["trinidadian", "trinidadiaans", "trinidadiaanse"]
-    is: {cuisine: [trinidadian]}
+    is: {cuisine: trinidadian}
     from: hand
   - names: ["danish", "deens", "deense"]
-    is: {cuisine: [danish]}
+    is: {cuisine: danish}
     from: hand
   - names: ["ukrainian", "oekraiens", "oekraiense"]
-    is: {cuisine: [ukrainian]}
+    is: {cuisine: ukrainian}
     from: hand
   - names: ["south african", "zuid-afrikaans", "zuid-afrikaanse"]
-    is: {cuisine: [south-african]}
+    is: {cuisine: south-african}
     from: hand
   - names: ["korean", "koreaans", "koreaanse"]
-    is: {cuisine: [korean]}
+    is: {cuisine: korean}
     from: hand
   - names: ["bangladeshi", "bengaals", "bengaalse"]
-    is: {cuisine: [bangladeshi]}
+    is: {cuisine: bangladeshi}
     from: hand
   - names: ["aziatisch", "aziatische", "asian"]
-    is: {cuisine: [Asia]}
+    is: {cuisine: Asia}
     from: hand
   - names: ["afrikaans", "afrikaanse", "african"]
-    is: {cuisine: [Africa]}
+    is: {cuisine: Africa}
     from: hand
   - names: ["europees", "europese", "european"]
-    is: {cuisine: [Europe]}
+    is: {cuisine: Europe}
     from: hand
   - names: ["kerst", "kerstmis", "christmas"]
     titles: ["christmas", "kerst", "stollen", "speculaas", "kruidnoten"]

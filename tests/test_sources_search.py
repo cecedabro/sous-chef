@@ -50,13 +50,16 @@ class SearchWordsTest(unittest.TestCase):
             self.assertEqual(x['from'], 'hand', x['names'])
 
     def test_every_fact_is_one_we_can_filter_on(self):
-        meals = {*MEALS['meals'], 'dinner'}
+        meals, k = {*MEALS['meals'], 'dinner'}, Knowledge()
+        cuisines = set(k.every_cuisine) | {g for rows in k.places.values() for r in rows for g in r[3:5]}
         for x in FILE['words']:
             self.assertEqual(('is' in x) + ('titles' in x), 1, x['names'])
             fact = dict(x.get('is', {}))
             meal = fact.pop('meal', None)
             self.assertIn(meal, (None, *meals), x['names'])
             Wish(**fact)                                        # raises for a filter that does not exist
+            self.assertTrue(all(isinstance(v, (str, int)) for v in fact.values()), x['names'])      # one value each: the search takes no lists
+            self.assertIn(fact.get('cuisine', 'italian'), cuisines, x['names'])
 
     def test_the_examples_of_the_plan(self):
         names = {n: x for x in FILE['dishes'] for n in x['names']}
@@ -64,7 +67,7 @@ class SearchWordsTest(unittest.TestCase):
         self.assertEqual(names['pannenkoek'], names['pancake'])
         said = {n: x for x in FILE['words'] for n in x['names']}
         self.assertEqual(said['snel']['is'], {'minutes': 30})
-        self.assertEqual(said['italiaans']['is'], {'cuisine': ['italian']})
+        self.assertEqual(said['italiaans']['is'], {'cuisine': 'italian'})
         self.assertEqual(said['ontbijt']['is'], {'meal': 'breakfast'})
         self.assertIn('Christmas Cake', self.found(said['kerst']['titles']))
 
