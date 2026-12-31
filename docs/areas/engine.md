@@ -149,7 +149,8 @@ Always show the state and the name of the food: soybeans are "raw" in the table 
 | `left` | `'risoto'` | the words that stay in the box |
 | `out`, `allergens` | `['onion']`, `[]` | as before: what must not be in it |
 | `unknown` | `()`, or `('uie',)` | words after "zonder" that we do not know: say it, never guess |
-| `meant` | `''`, or `'curry zonder pinda'` | a word looks like "zonder" or "without". It is never corrected by itself: ask "Did you mean …?" and show no dishes |
+| `stop` | `False` | something sounds like "leave this out" and we do not understand it ("penut free", "notenvrje"): show no dishes |
+| `meant` | `''`, or `'peanut free cookies'` | only with `stop`: ask "Did you mean …?". Never searched by itself. `''` = no idea |
 | `want`, `words`, `either`, `names`, `only` | `[]`, `['risotto']`, `False`, `(('risotto',),)`, `False` | only to pass on to `filters.find` |
 
 `names`: the words as a name of a dish. A dish with them all in its title comes first, also without the food that the words would mean. `only`: the words stand together in a title ("chili con carne"), so it is that dish and not everything with chilli pepper. No dish left after the filters: the page searches again without `only`.

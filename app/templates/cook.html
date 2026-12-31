@@ -43,7 +43,7 @@
 <div class="dishes">{% for h in hits[sure:] %}{{ card(h) }}{% endfor %}</div>{% endif %}
 {% if more %}<p class="row center gap"><a class="btn" data-swap href="{{ more }}">Show more</a></p>{% endif %}
 {% elif asked or stock %}
-<section class="card"><p><b>No dish found.</b> {% if meant %}Did you mean <a href="/cook?q={{ meant|urlencode }}"><b>{{ meant }}</b></a>? {% endif %}Take something off, or <a href="{{ f.reset }}" data-soft>reset the filter</a>.</p></section>
+<section class="card">{% if note %}<p>{{ note }}</p>{% endif %}<p><b>No dish found.</b> {% if meant %}Did you mean <a href="/cook?q={{ meant|urlencode }}"><b>{{ meant }}</b></a>? {% endif %}Take something off, or <a href="{{ f.reset }}" data-soft>reset the filter</a>.</p></section>
 {% else %}
 <section class="card"><p>Your kitchen is empty. <a href="/">Add some food</a>, type what you feel like, or pick a cuisine.</p></section>
 {{ cuisines() }}

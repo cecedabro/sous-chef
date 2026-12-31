@@ -72,14 +72,21 @@ def add(app, c):
         if len(want) == 1 and not rest and (way := next(iter(finder.homemade.ways(want[0])), None)) and way.recipe.startswith('own/'):
             first = [h for h in search(words(way.title), '', want=(), names=(), named_only=False).hits if h.id == way.recipe]      # "pizza dough": how to make it, before the dishes with it. Only when it passes your filters
             some = dataclasses.replace(some, hits=(*first, *(h for h in some.hits if h.id != way.recipe)))
-        if said.meant:                                                         # "curry zondr pinda": rather no dishes than ones with what you do not want
+        if said.stop:                                                          # "penut free": rather no dishes than ones with what you do not want
             some = dataclasses.replace(some, hits=(), unsure=0)
+            note = 'We are not sure what you want to leave out, so we show no dishes. Say it again, or set it in Me.'
+        other = ''
+        if not some.hits and not said.stop:                                    # a way on: the same without one of the words that became a filter
+            for tag, empty in (('minutes', 0), ('meal', ''), ('cuisine', ()), ('diet', '')):
+                for t in (t for t in said.tags if t.name == tag and t.word and not other):
+                    if search(rest, '' if tag == 'meal' else choice.meal, wish=dataclasses.replace(wish, **({} if tag == 'meal' else {tag: empty}))).hits:
+                        other = ' '.join(re.sub(rf'(?i)\b{re.escape(t.word)}(?!\w)', ' ', said.typed).split())
         asked = chooser.query(choice, kitchen) or page > 1
         typed = dict(allergies=tuple(dict.fromkeys((*choice.wish.allergies, *no_allergens))))       # "without nuts" in the search box counts for the numbers too
         look = lambda w: search(seek[1], choice.meal, seek[0], wish=dataclasses.replace(w, **typed), named_only=only)
-        numbers = None if out or said.meant else c.filters.counts(stock, dataclasses.replace(choice.wish, **typed), steps=MINUTES, **{n: x for n, x in (('want', seek[0]), ('text', ' '.join(seek[1])), ('either', either), ('meal', choice.meal), ('names', said.names), ('named_only', only)) if x})      # only what is asked: then it is the same question as Filters.warm() at the start. What must go first changes the order, not the number. "without onion" in the search box is no filter: then no numbers, rather than wrong ones
+        numbers = None if out or said.stop else c.filters.counts(stock, dataclasses.replace(choice.wish, **typed), steps=MINUTES, **{n: x for n, x in (('want', seek[0]), ('text', ' '.join(seek[1])), ('either', either), ('meal', choice.meal), ('names', said.names), ('named_only', only)) if x})      # only what is asked: then it is the same question as Filters.warm() at the start. What must go first changes the order, not the number. "without onion" in the search box is no filter: then no numbers, rather than wrong ones
         tonight = c.tonight.picks(kitchen, c.mine, c.soon()) if len(stock) >= 5 and not asked else []
-        meant = said.meant or (c.words.guess(q) if q and not some.hits else None)
+        meant = said.meant or other or (c.words.guess(q) if q and not some.hits and not said.stop else None)
         return c.show(request, 'cook', meant=meant, tonight=tonight, going=c.going(), saved=len(kitchen.saved()), q=q, want=want, either=either, note=note, hits=some.hits[:shown] if asked or stock or c.me.guest else (), total=len(some.hits), sure=len(some.hits) - some.unsure, stock=stock, asked=asked,
                       more=chooser.url(choice, kitchen, page=page + 1) if len(some.hits) > shown else None, f=chooser.view(choice, kitchen, open, some, edit, strange, look, numbers), on_card=lambda h: chooser.on_card(h, wish),
                       exact=c.exact, cuisines_of=c.cuisines_of, times=finder.minutes, effort_of=c.filters.effort, efforts=EFFORT)
