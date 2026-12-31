@@ -229,3 +229,11 @@ The app itself, with a pretend kitchen: the last part of mock-up 23. Quick picks
 The app itself, with a made-up round of pictures that are in the app already. From left to right: the link on Me, one picture, "paint again" with the proposal filled in, the next picture with Undo, all pictures, and the question before the rest of a group is kept.
 
 ![Phone](29-pictures-to-judge/phone.png)
+
+## 30. A photo of your groceries, and a search that forgives (31 December 2026)
+
+Two mock-ups for [wave 4](https://github.com/cecedabro/sous-chef/pull/66), nothing is built: [clickable](30-photo-and-search/index.html). The groceries, the receipt and **all numbers of days are pretend**; the dishes and how many there are come from the app. **Photo:** a camera next to Add. First the few that need you: raw meat and fish (tap the date on the pack), a line that is not known, a doubt. Then all the others in one look, with one yes, or one by one if you like. A receipt with 23 foods is 5 taps when nothing is wrong. **Search:** what it made of your words stands right below the box, with a way back; a page without results always offers a way on; an unknown word after "without" stops the search.
+
+![Photo, the start and the cards](30-photo-and-search/photo-1.png)
+![Photo, not known, the rest, the list, look-alikes, the PC is off](30-photo-and-search/photo-2.png)
+![Search](30-photo-and-search/search.png)
