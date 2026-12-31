@@ -36,4 +36,5 @@ Example, "protein for somebody of 75 kg": sources puts the rule with its source 
 - Keeps `README.md`, `AGENTS.md`, `docs/decisions.md` and `docs/feedback/`.
 
 **Busy now:** a design round, one page at a time (UX), and better pictures (main). What is left to do stands in the guide of each part; the state of the whole in [decisions](../decisions.md#where-we-are).
+**Next, planned and not built:** [wave 4](wave-4.md), a photo of your groceries and a better search.
 Finished: [first jobs](first-jobs.md), [wave 2](wave-2.md), [wave 3](wave-3.md). [What the filter needs](filter-data.md) keeps the few points that are still open.
