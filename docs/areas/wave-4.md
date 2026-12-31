@@ -58,7 +58,7 @@ A list of about 200 searches, half Dutch, with for each the dishes that must be 
 1. Take a photo with the phone's own camera. It needs no extra permission and works in every browser.
 2. The server looks for a barcode first (plain code). Else the picture model reads it and gives a list of names.
 3. **Code, not the model, links each name to one of our ingredients.** No good match: "What is this?", with a search box. Never something made up.
-4. One card at a time: the food, a small date, and *Yes*, *Something else*, *Skip*. Nothing is in the kitchen before the tap.
+4. **Every food gets its own card, one by one,** also the ones we are sure of: the food, a small date, and *Yes*, *Something else*, *Skip*. Nothing is in the kitchen before the tap, and there is no "yes to all". Cédric, 31 December: "one by one for the food items when you take a picture, human in the loop principle" (decision 119).
 5. At the end one list, with one undo for all.
 6. What you corrected is remembered in your own kitchen, so the same line on a receipt is right next time.
 
