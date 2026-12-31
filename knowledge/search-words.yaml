@@ -1,0 +1,936 @@
+# Other names of dishes, and everyday words, for the search box. Made by hand (by the AI, not yet checked by a person).
+# dishes: any of `names` means this dish. A recipe is the dish when its title has ALL words of one of `titles`, and of none of `not`
+#   (both sides read with engine.matching.words; the order of the words does not matter).
+#   wikidata: the item whose English and Dutch names are kept in data/sources/wikidata/dishes.json (CC0). `hand`: the names that are not on it.
+# words: an everyday word -> a filter we already have (`is`: the fields of Wish, and meal), or, where we have no such fact, dishes by title.
+# Only dishes we have: tests/test_sources_search.py fails when an entry finds nothing.
+dishes:
+  - id: pancake
+    names: ["pancake", "pancakes", "pannenkoek", "pannenkoeken", "pannekoek", "pannekoeken", "hotcake"]
+    titles: ["pancake", "pannenkoek"]
+    wikidata: Q44541
+    hand: ["pancakes", "pannenkoeken", "pannekoek", "pannekoeken"]
+  - id: waffle
+    names: ["waffle", "waffles", "wafel", "wafels"]
+    titles: ["waffle", "wafel"]
+    wikidata: Q375
+    hand: ["waffles", "wafels"]
+  - id: omelette
+    names: ["omelette", "omelet"]
+    titles: ["omelette", "omelet"]
+    wikidata: Q20129
+  - id: scrambled-eggs
+    names: ["scrambled eggs", "roerei", "roereieren"]
+    titles: ["scrambled egg", "roerei"]
+    wikidata: Q668855
+    hand: ["roereieren"]
+  - id: fried-egg
+    names: ["fried egg", "fried eggs", "spiegelei", "spiegeleieren"]
+    titles: ["fried egg", "spiegelei"]
+    wikidata: Q274151
+    hand: ["fried eggs", "spiegeleieren"]
+  - id: french-toast
+    names: ["french toast", "eggy bread", "wentelteefjes", "wentelteefje", "verloren brood"]
+    titles: ["french toast", "wentelteefje"]
+    wikidata: Q197973
+  - id: porridge
+    names: ["porridge", "pap", "havermoutpap"]
+    titles: ["porridge"]
+    wikidata: Q186817
+    hand: ["havermoutpap"]
+  - id: meatball
+    names: ["meatball", "meatballs", "gehaktbal", "gehaktballen", "gehaktballetjes"]
+    titles: ["meatball", "gehaktbal"]
+    wikidata: Q4831844
+    hand: ["gehaktballen", "gehaktballetjes"]
+  - id: meatloaf
+    names: ["meatloaf", "meat loaf", "gehaktbrood", "vleesbrood"]
+    titles: ["meatloaf", "meat loaf"]
+    wikidata: Q3807565
+    hand: ["meat loaf", "gehaktbrood"]
+  - id: mashed-potato
+    names: ["mashed potato", "mashed potatoes", "mash", "aardappelpuree"]
+    titles: ["mashed potato", "aardappelpuree"]
+    wikidata: Q322787
+  - id: french-fries
+    names: ["french fries", "fries", "friet", "patat", "frieten", "frites", "frietjes"]
+    titles: ["french fries", "potato fries", "friet", "patat"]
+    wikidata: Q152088
+    hand: ["frites", "frietjes"]
+  - id: potato-salad
+    names: ["potato salad", "aardappelsalade"]
+    titles: ["potato salad", "aardappelsalade"]
+    wikidata: Q152964
+  - id: stew
+    names: ["stew", "stews", "stoofpot", "stoofschotel", "stoofvlees"]
+    titles: ["stew", "stoofpot", "stoofschotel", "stoofvlees"]
+    wikidata: Q2920963
+    hand: ["stews", "stoofschotel", "stoofvlees"]
+  - id: casserole
+    names: ["casserole", "ovenschotel"]
+    titles: ["casserole", "ovenschotel"]
+    wikidata: Q6501890
+  - id: salad
+    names: ["salad", "salads", "salade"]
+    titles: ["salad", "salade"]
+    wikidata: Q9266
+  - id: pea-soup
+    names: ["pea soup", "erwtensoep", "snert", "erwten soep"]
+    titles: ["pea soup", "erwtensoep", "snert"]
+    wikidata: Q367225
+    hand: ["erwten soep"]
+  - id: hutspot
+    names: ["hutspot", "wortelstamppot"]
+    titles: ["hutspot"]
+    wikidata: Q1701367
+  - id: stamppot
+    names: ["stamppot"]
+    titles: ["stamppot", "hutspot"]
+    wikidata: Q1346373
+  - id: bread
+    names: ["bread", "brood"]
+    titles: ["bread", "brood"]
+    not: ["bread pudding"]
+    wikidata: Q7802
+  - id: apple-pie
+    names: ["apple pie", "appeltaart", "appelgebak"]
+    titles: ["apple pie", "appeltaart", "appelgebak"]
+    wikidata: Q1068034
+  - id: apple-fritter
+    names: ["oliebol", "oliebollen"]
+    titles: ["oliebol", "oliebollen"]
+    wikidata: Q152536
+  - id: cake
+    names: ["cake", "taart", "gebak"]
+    titles: ["cake", "taart"]
+    not: ["pancake"]
+    hand: ["cake", "taart", "gebak"]
+  - id: pie
+    names: ["pie", "hartige taart"]
+    titles: ["pie"]
+    hand: ["pie", "hartige taart"]
+  - id: cookie
+    names: ["cookie", "cookies", "biscuit", "koekje", "koekjes"]
+    titles: ["cookie", "koekje"]
+    hand: ["cookie", "cookies", "biscuit", "koekje", "koekjes"]
+  - id: brownie
+    names: ["brownie", "brownies"]
+    titles: ["brownie"]
+    hand: ["brownie", "brownies"]
+  - id: cheesecake
+    names: ["cheesecake", "cheese cake", "kaastaart", "kwarktaart"]
+    titles: ["cheesecake"]
+    wikidata: Q215348
+    hand: ["kwarktaart"]
+  - id: ice-cream
+    names: ["ice cream", "ijs", "roomijs"]
+    titles: ["ice cream"]
+    wikidata: Q13233
+    hand: ["ijs", "roomijs"]
+  - id: rice-pudding
+    names: ["rice pudding", "rijstebrij", "rijstpap", "rijstepap", "rijstpudding"]
+    titles: ["rice pudding", "rijstebrij"]
+    wikidata: Q19029
+    hand: ["rijstpudding"]
+  - id: pudding
+    names: ["pudding", "puddingen"]
+    titles: ["pudding"]
+    wikidata: Q9053
+  - id: dumpling
+    names: ["dumpling", "dumplings", "knoedel", "knoedels"]
+    titles: ["dumpling", "knoedel"]
+    wikidata: Q1854639
+    hand: ["dumplings", "knoedel", "knoedels"]
+  - id: fritter
+    names: ["fritter", "fritters", "beignet", "beignets"]
+    titles: ["fritter", "beignet"]
+    wikidata: Q690292
+    hand: ["fritters", "beignet", "beignets"]
+  - id: spaghetti-bolognese
+    names: ["spaghetti bolognese", "spaghetti bolognaise", "spag bol", "pasta bolognese", "spagetti bolognese"]
+    titles: ["bolognese", "bolognaise"]
+    not: ["pinza"]
+    wikidata: Q12709593
+    hand: ["pasta bolognese", "spagetti bolognese"]
+  - id: spaghetti-carbonara
+    names: ["carbonara", "spaghetti carbonara", "pasta carbonara", "spaghetti alla carbonara"]
+    titles: ["carbonara"]
+    wikidata: Q876624
+    hand: ["pasta carbonara"]
+  - id: chili-con-carne
+    names: ["chili con carne", "chilli con carne"]
+    titles: ["chili con", "chilli con", "carne chili"]
+    wikidata: Q863794
+    hand: ["chilli con carne"]
+  - id: boeuf-bourguignon
+    names: ["boeuf bourguignon", "beef bourguignon", "beef burgundy", "boeuf a la bourguignonne"]
+    titles: ["bourguignon", "bourguignonne beef"]
+    wikidata: Q1022124
+  - id: coq-au-vin
+    names: ["coq au vin"]
+    titles: ["coq au vin"]
+    wikidata: Q527323
+  - id: ratatouille
+    names: ["ratatouille"]
+    titles: ["ratatouille"]
+    wikidata: Q183095
+  - id: risotto
+    names: ["risotto", "risoto"]
+    titles: ["risotto"]
+    wikidata: Q208105
+  - id: lasagne
+    names: ["lasagne", "lasagna"]
+    titles: ["lasagne", "lasagna"]
+    wikidata: Q20034
+  - id: gnocchi
+    names: ["gnocchi"]
+    titles: ["gnocchi"]
+    wikidata: Q20063
+  - id: ravioli
+    names: ["ravioli"]
+    titles: ["ravioli"]
+    wikidata: Q20053
+  - id: pizza
+    names: ["pizza"]
+    titles: ["pizza"]
+    wikidata: Q177
+  - id: paella
+    names: ["paella"]
+    titles: ["paella"]
+    wikidata: Q212121
+  - id: goulash
+    names: ["goulash", "hungarian goulash", "goelasj", "gulyas"]
+    titles: ["goulash", "gulyas"]
+    wikidata: Q205762
+  - id: stroganoff
+    names: ["stroganoff", "beef stroganoff", "stroganov", "boeuf stroganoff"]
+    titles: ["stroganoff"]
+    wikidata: Q849058
+    hand: ["stroganoff", "stroganov"]
+  - id: moussaka
+    names: ["moussaka", "musaka"]
+    titles: ["moussaka", "musaka"]
+    wikidata: Q206918
+  - id: hummus
+    names: ["hummus", "humus", "houmous", "hoemoes"]
+    titles: ["hummus", "houmous"]
+    hand: ["hummus", "humus", "houmous", "hoemoes"]
+  - id: guacamole
+    names: ["guacamole", "guac"]
+    titles: ["guacamole"]
+    wikidata: Q207968
+  - id: falafel
+    names: ["falafel"]
+    titles: ["falafel"]
+    wikidata: Q188788
+  - id: shakshouka
+    names: ["shakshuka", "shakshouka", "sjaksjoeka"]
+    titles: ["shakshuka", "shakshouka"]
+    wikidata: Q2474644
+    hand: ["sjaksjoeka"]
+  - id: tzatziki
+    names: ["tzatziki"]
+    titles: ["tzatziki"]
+    wikidata: Q836538
+  - id: pesto
+    names: ["pesto"]
+    titles: ["pesto"]
+    wikidata: Q9896
+  - id: mayonnaise
+    names: ["mayonnaise", "mayonaise", "mayo"]
+    titles: ["mayonnaise", "mayonaise"]
+    wikidata: Q167893
+  - id: bechamel
+    names: ["bechamel", "white sauce", "bechamelsaus", "witte saus"]
+    titles: ["bechamel"]
+    wikidata: Q209974
+  - id: hollandaise
+    names: ["hollandaise", "hollandaise sauce", "hollandaisesaus"]
+    titles: ["hollandaise"]
+    wikidata: Q58259
+  - id: tomato-sauce
+    names: ["tomato sauce", "tomatensaus"]
+    titles: ["tomato sauce", "tomatensaus"]
+    wikidata: Q3596097
+  - id: french-onion-soup
+    names: ["french onion soup", "onion soup", "uiensoep", "franse uiensoep"]
+    titles: ["onion soup", "uiensoep"]
+    wikidata: Q244617
+  - id: tomato-soup
+    names: ["tomato soup", "tomatensoep"]
+    titles: ["tomato soup", "tomatensoep"]
+    not: ["salsa"]
+    wikidata: Q1066260
+  - id: chicken-soup
+    names: ["chicken soup", "kippensoep", "kippesoep"]
+    titles: ["chicken soup", "kippensoep"]
+    wikidata: Q1432535
+    hand: ["kippesoep"]
+  - id: mushroom-soup
+    names: ["mushroom soup", "champignonsoep", "paddenstoelensoep"]
+    titles: ["mushroom soup", "champignonsoep"]
+    hand: ["mushroom soup", "champignonsoep", "paddenstoelensoep"]
+  - id: pumpkin-soup
+    names: ["pumpkin soup", "pompoensoep"]
+    titles: ["pumpkin soup", "pompoensoep"]
+    wikidata: Q1797271
+  - id: minestrone
+    names: ["minestrone"]
+    titles: ["minestrone"]
+    wikidata: Q581462
+  - id: gazpacho
+    names: ["gazpacho", "gaspacho"]
+    titles: ["gazpacho"]
+    wikidata: Q202677
+  - id: borscht
+    names: ["borscht", "borsch", "borsht", "borsjt", "bortsj"]
+    titles: ["borscht", "borsch", "borsht"]
+    wikidata: Q4551
+  - id: chowder
+    names: ["chowder"]
+    titles: ["chowder"]
+    wikidata: Q1076824
+  - id: miso-soup
+    names: ["miso soup", "misosoep"]
+    titles: ["miso soup"]
+    wikidata: Q471866
+  - id: curry
+    names: ["curry", "curries", "kerrie"]
+    titles: ["curry"]
+    wikidata: Q164606
+    hand: ["kerrie"]
+  - id: biryani
+    names: ["biryani", "biriyani"]
+    titles: ["biryani", "biriyani"]
+    wikidata: Q271555
+    hand: ["biriyani"]
+  - id: dal
+    names: ["dal", "dhal", "daal"]
+    titles: ["dal", "dhal", "daal"]
+    hand: ["dal", "dhal", "daal"]
+  - id: butter-chicken
+    names: ["butter chicken", "murgh makhani"]
+    titles: ["butter chicken", "murgh makhani"]
+    not: ["goreng"]
+    wikidata: Q1322549
+  - id: tikka-masala
+    names: ["tikka masala"]
+    titles: ["tikka masala"]
+    hand: ["tikka masala"]
+  - id: samosa
+    names: ["samosa", "samoosa"]
+    titles: ["samosa", "samoosa"]
+    wikidata: Q491517
+    hand: ["samoosa"]
+  - id: naan
+    names: ["naan", "naanbrood", "naan bread"]
+    titles: ["naan"]
+    wikidata: Q689950
+  - id: chapati
+    names: ["chapati", "chapatti"]
+    titles: ["chapati", "chapatti"]
+    wikidata: Q752006
+  - id: pad-thai
+    names: ["pad thai"]
+    titles: ["pad thai"]
+    not: ["khao", "khai", "kra"]
+    wikidata: Q730298
+  - id: fried-rice
+    names: ["fried rice", "gebakken rijst"]
+    titles: ["fried rice"]
+    not: ["balls"]
+    wikidata: Q1076874
+  - id: nasi-goreng
+    names: ["nasi goreng", "nasi"]
+    titles: ["nasi"]
+    not: ["lemak"]
+    wikidata: Q510666
+    hand: ["nasi"]
+  - id: bami-goreng
+    names: ["mie goreng", "bami", "bami goreng"]
+    titles: ["mie goreng", "bami"]
+    wikidata: Q2221627
+    hand: ["bami", "bami goreng"]
+  - id: satay
+    names: ["satay", "sate", "sateh"]
+    titles: ["satay", "sate"]
+    wikidata: Q209253
+  - id: sushi
+    names: ["sushi"]
+    titles: ["sushi"]
+    wikidata: Q46383
+  - id: kimchi
+    names: ["kimchi"]
+    titles: ["kimchi"]
+    wikidata: Q141898
+  - id: tempura
+    names: ["tempura"]
+    titles: ["tempura"]
+    wikidata: Q328709
+  - id: teriyaki
+    names: ["teriyaki"]
+    titles: ["teriyaki"]
+    wikidata: Q647175
+  - id: jiaozi
+    names: ["jiaozi", "potstickers", "potsticker"]
+    titles: ["jiaozi", "potsticker"]
+    wikidata: Q640769
+    hand: ["potsticker"]
+  - id: sweet-and-sour
+    names: ["sweet and sour", "zoetzuur", "zoet zuur"]
+    titles: ["sweet and sour"]
+    hand: ["sweet and sour", "zoetzuur", "zoet zuur"]
+  - id: taco
+    names: ["taco", "tacos"]
+    titles: ["taco"]
+    wikidata: Q191655
+  - id: burrito
+    names: ["burrito"]
+    titles: ["burrito"]
+    wikidata: Q390823
+  - id: enchilada
+    names: ["enchilada", "enchiladas"]
+    titles: ["enchilada"]
+    wikidata: Q876096
+  - id: quesadilla
+    names: ["quesadilla"]
+    titles: ["quesadilla"]
+    wikidata: Q865325
+  - id: nachos
+    names: ["nachos", "nacho's"]
+    titles: ["nacho"]
+    wikidata: Q466430
+  - id: tortilla
+    names: ["tortilla"]
+    titles: ["tortilla"]
+    wikidata: Q55642411
+  - id: salsa
+    names: ["salsa"]
+    titles: ["salsa"]
+    wikidata: Q249114
+  - id: quiche
+    names: ["quiche"]
+    titles: ["quiche"]
+    wikidata: Q722595
+  - id: crepe
+    names: ["crepe", "crepes", "flensje", "flensjes"]
+    titles: ["crepe", "flensje"]
+    wikidata: Q12200
+    hand: ["flensjes"]
+  - id: tiramisu
+    names: ["tiramisu"]
+    titles: ["tiramisu"]
+    wikidata: Q131582
+  - id: creme-brulee
+    names: ["creme brulee", "burnt cream"]
+    titles: ["creme brulee"]
+    wikidata: Q312839
+  - id: mousse
+    names: ["mousse"]
+    titles: ["mousse"]
+    wikidata: Q624004
+  - id: meringue
+    names: ["meringue", "schuimgebak", "schuimpjes"]
+    titles: ["meringue"]
+    wikidata: Q276276
+    hand: ["schuimpjes"]
+  - id: crumble
+    names: ["crumble", "kruimeltaart", "apple crisp"]
+    titles: ["crumble", "apple crisp"]
+    wikidata: Q2006073
+    hand: ["apple crisp"]
+  - id: scone
+    names: ["scone", "scones"]
+    titles: ["scone"]
+    wikidata: Q869660
+  - id: muffin
+    names: ["muffin", "muffins"]
+    titles: ["muffin"]
+    hand: ["muffin", "muffins"]
+  - id: doughnut
+    names: ["doughnut", "doughnuts", "donut", "donuts"]
+    titles: ["doughnut", "donut"]
+    wikidata: Q192783
+  - id: croissant
+    names: ["croissant", "croissants"]
+    titles: ["croissant"]
+    wikidata: Q207832
+  - id: baguette
+    names: ["baguette", "stokbrood", "french bread"]
+    titles: ["baguette", "french bread"]
+    wikidata: Q208172
+  - id: focaccia
+    names: ["focaccia"]
+    titles: ["focaccia"]
+    wikidata: Q832791
+  - id: pretzel
+    names: ["pretzel", "pretzels", "krakeling"]
+    titles: ["pretzel"]
+    wikidata: Q160525
+    hand: ["krakeling"]
+  - id: sourdough
+    names: ["sourdough", "sourdough bread", "zuurdesembrood", "desembrood"]
+    titles: ["sourdough"]
+    wikidata: Q3360560
+    hand: ["sourdough", "zuurdesembrood", "desembrood"]
+  - id: flatbread
+    names: ["flatbread", "flat bread", "platbrood"]
+    titles: ["flatbread", "flat bread"]
+    wikidata: Q666242
+    hand: ["flat bread"]
+  - id: banana-bread
+    names: ["banana bread", "bananenbrood"]
+    titles: ["banana bread"]
+    wikidata: Q806097
+  - id: gingerbread
+    names: ["gingerbread", "peperkoek", "ontbijtkoek"]
+    titles: ["gingerbread"]
+    hand: ["gingerbread", "peperkoek", "ontbijtkoek"]
+  - id: speculaas
+    names: ["speculaas", "speculoos", "speculaaskoekje"]
+    titles: ["speculaas"]
+    wikidata: Q6591
+    hand: ["speculoos"]
+  - id: stollen
+    names: ["stollen", "kerststol"]
+    titles: ["stollen"]
+    wikidata: Q57223
+  - id: apple-sauce
+    names: ["apple sauce", "applesauce", "appelmoes"]
+    titles: ["apple sauce", "applesauce", "appelmoes"]
+    not: ["bbq", "cake"]
+    hand: ["apple sauce", "applesauce", "appelmoes"]
+  - id: jam
+    names: ["jam", "marmalade", "confituur"]
+    titles: ["jam", "marmalade"]
+    not: ["jam roly"]
+    hand: ["jam", "marmalade", "confituur"]
+  - id: sandwich
+    names: ["sandwich", "sandwiches", "boterham", "broodje"]
+    titles: ["sandwich", "broodje"]
+    not: ["cookie", "ice cream"]
+    wikidata: Q28803
+    hand: ["boterham", "broodje"]
+  - id: burger
+    names: ["burger", "burgers", "hamburger"]
+    titles: ["burger", "hamburger"]
+    wikidata: Q6663
+    hand: ["burgers"]
+  - id: hot-dog
+    names: ["hot dog", "hotdog"]
+    titles: ["hot dog", "hotdog"]
+    wikidata: Q181055
+  - id: kebab
+    names: ["kebab", "kabob", "kebap"]
+    titles: ["kebab", "kabob"]
+    wikidata: Q179010
+    hand: ["kabob"]
+  - id: shawarma
+    names: ["shawarma", "shoarma"]
+    titles: ["shawarma", "shoarma"]
+    wikidata: Q3412448
+  - id: schnitzel
+    names: ["schnitzel"]
+    titles: ["schnitzel"]
+    wikidata: Q11293688
+  - id: roast-chicken
+    names: ["roast chicken", "roasted chicken", "gebraden kip"]
+    titles: ["roast chicken", "roasted chicken"]
+    not: ["nachos"]
+    wikidata: Q899640
+  - id: fried-chicken
+    names: ["fried chicken", "gefrituurde kip"]
+    titles: ["fried chicken"]
+    not: ["rice", "steak"]
+    wikidata: Q1065241
+  - id: chicken-wings
+    names: ["chicken wings", "wings", "kippenvleugels", "hot wings"]
+    titles: ["wing"]
+    wikidata: Q1072203
+    hand: ["kippenvleugels"]
+  - id: spare-ribs
+    names: ["spare ribs", "spareribs", "ribs", "krabbetjes"]
+    titles: ["rib", "sparerib"]
+    not: ["prime rib", "rib eye"]
+    hand: ["spare ribs", "spareribs", "ribs", "krabbetjes"]
+  - id: steak
+    names: ["steak", "biefstuk"]
+    titles: ["steak", "biefstuk"]
+    wikidata: Q213062
+  - id: pork-chop
+    names: ["pork chop", "pork chops", "karbonade", "varkenskarbonade"]
+    titles: ["pork chop", "karbonade"]
+    wikidata: Q860985
+    hand: ["pork chops", "karbonade"]
+  - id: roast-beef
+    names: ["roast beef", "rosbief"]
+    titles: ["roast beef"]
+    wikidata: Q860465
+  - id: fish-and-chips
+    names: ["fish and chips", "fish & chips"]
+    titles: ["fish and chips"]
+    wikidata: Q203925
+    hand: ["fish & chips"]
+  - id: macaroni-and-cheese
+    names: ["macaroni and cheese", "mac and cheese", "mac n cheese", "macaroni cheese", "macaroni met kaas"]
+    titles: ["macaroni cheese", "mac cheese"]
+    wikidata: Q378341
+    hand: ["mac n cheese"]
+  - id: caesar-salad
+    names: ["caesar salad", "caesarsalade"]
+    titles: ["caesar salad"]
+    wikidata: Q275508
+  - id: greek-salad
+    names: ["greek salad", "griekse salade"]
+    titles: ["greek salad"]
+    wikidata: Q240801
+  - id: coleslaw
+    names: ["coleslaw", "cole slaw", "koolsla"]
+    titles: ["coleslaw", "cole slaw"]
+    wikidata: Q945475
+  - id: tabbouleh
+    names: ["tabbouleh", "tabouleh", "tabouli", "taboule"]
+    titles: ["tabbouleh", "tabouleh"]
+    wikidata: Q607690
+  - id: couscous
+    names: ["couscous", "kouskous"]
+    titles: ["couscous"]
+    wikidata: Q76605
+  - id: polenta
+    names: ["polenta"]
+    titles: ["polenta"]
+    wikidata: Q131607
+  - id: rosti
+    names: ["rosti", "roesti"]
+    titles: ["rosti"]
+    wikidata: Q627331
+    hand: ["roesti"]
+  - id: croquette
+    names: ["croquette", "kroket", "kroketten"]
+    titles: ["croquette", "kroket"]
+    wikidata: Q70125
+    hand: ["kroketten"]
+  - id: poffertjes
+    names: ["poffertjes", "poffertje"]
+    titles: ["poffertjes"]
+    wikidata: Q283740
+  - id: stroopwafel
+    names: ["stroopwafel", "stroopwafels"]
+    titles: ["stroopwafel"]
+    hand: ["stroopwafel", "stroopwafels"]
+  - id: hachee
+    names: ["hachee"]
+    titles: ["hachee"]
+    wikidata: Q3094881
+  - id: jachtschotel
+    names: ["jachtschotel"]
+    titles: ["jachtschotel"]
+    wikidata: Q134710929
+  - id: boerenkool-stamppot
+    names: ["boerenkoolstamppot", "stamppot boerenkool", "boerenkool stamppot"]
+    titles: ["boerenkool", "kale stamppot"]
+    wikidata: Q115819779
+  - id: sauerkraut
+    names: ["sauerkraut", "zuurkool"]
+    titles: ["sauerkraut", "zuurkool"]
+    hand: ["sauerkraut", "zuurkool"]
+  - id: jollof-rice
+    names: ["jollof", "jollof rice"]
+    titles: ["jollof"]
+    wikidata: Q816663
+  - id: injera
+    names: ["injera"]
+    titles: ["injera"]
+    wikidata: Q935807
+  - id: baklava
+    names: ["baklava"]
+    titles: ["baklava"]
+    wikidata: Q187495
+  - id: pavlova
+    names: ["pavlova"]
+    titles: ["pavlova"]
+    wikidata: Q1419824
+  - id: trifle
+    names: ["trifle"]
+    titles: ["trifle"]
+    wikidata: Q616601
+  - id: fudge
+    names: ["fudge"]
+    titles: ["fudge"]
+    hand: ["fudge"]
+  - id: truffle
+    names: ["truffles", "truffels"]
+    titles: ["truffle"]
+    hand: ["truffles", "truffels"]
+  - id: tart
+    names: ["tart", "vlaai"]
+    titles: ["tart", "vlaai"]
+    hand: ["tart", "vlaai"]
+  - id: smoothie
+    names: ["smoothie", "smoothies"]
+    titles: ["smoothie"]
+    wikidata: Q13290
+    hand: ["smoothies"]
+  - id: lemonade
+    names: ["lemonade", "limonade"]
+    titles: ["lemonade", "limonade"]
+    wikidata: Q893
+  - id: hot-chocolate
+    names: ["hot chocolate", "cocoa", "warme chocolademelk", "chocomel"]
+    titles: ["hot chocolate", "hot cocoa", "cocoa mix"]
+    not: ["bun"]
+    wikidata: Q13261
+    hand: ["chocomel"]
+  - id: mulled-wine
+    names: ["mulled wine", "gluhwein", "bisschopswijn", "warme wijn"]
+    titles: ["mulled wine", "gluhwein"]
+    wikidata: Q6584
+    hand: ["gluhwein"]
+  - id: eggnog
+    names: ["eggnog", "egg nog"]
+    titles: ["eggnog", "egg nog"]
+    wikidata: Q477374
+    hand: ["egg nog"]
+  - id: shepherds-pie
+    names: ["shepherd's pie", "shepherds pie", "cottage pie", "herderstaart"]
+    titles: ["shepherd's pie", "shepherds pie", "cottage pie"]
+    wikidata: Q2303056
+    hand: ["shepherds pie", "herderstaart"]
+words:
+  - names: ["snel", "snelle", "vlug", "vlugge", "quick", "fast"]
+    is: {minutes: 30}
+    from: hand
+  - names: ["makkelijk", "makkelijke", "gemakkelijk", "eenvoudig", "eenvoudige", "simpel", "simpele", "easy", "simple"]
+    is: {effort: [easy]}
+    from: hand
+  - names: ["vegetarisch", "vegetarische", "vega", "veggie", "vegetarian"]
+    is: {diet: vegetarian}
+    from: hand
+  - names: ["vegan", "veganistisch", "veganistische", "plantaardig", "plantaardige"]
+    is: {diet: vegan}
+    from: hand
+  - names: ["ontbijt", "breakfast"]
+    is: {meal: breakfast}
+    from: hand
+  - names: ["avondeten", "diner", "hoofdgerecht", "dinner", "main course"]
+    is: {meal: dinner}
+    from: hand
+  - names: ["toetje", "toetjes", "nagerecht", "nagerechten", "dessert", "desserts", "zoet", "zoete", "sweet"]
+    is: {meal: sweet}
+    from: hand
+  - names: ["drankje", "drankjes", "drinken", "drink", "drinks"]
+    is: {meal: drink}
+    from: hand
+  - names: ["hapje", "hapjes", "borrelhapje", "borrelhapjes", "snack", "snacks", "voorgerecht", "appetizer", "starter"]
+    is: {meal: small}
+    from: hand
+  - names: ["soep", "soepen", "soup", "soups"]
+    is: {dish: soup}
+    from: hand
+  - names: ["american", "amerikaans", "amerikaanse"]
+    is: {cuisine: [american]}
+    from: hand
+  - names: ["italian", "italiaans", "italiaanse"]
+    is: {cuisine: [italian]}
+    from: hand
+  - names: ["indian", "indiaas", "indiase", "indisch"]
+    is: {cuisine: [indian]}
+    from: hand
+  - names: ["nigerian", "nigeriaans", "nigeriaanse"]
+    is: {cuisine: [nigerian]}
+    from: hand
+  - names: ["french", "frans", "franse"]
+    is: {cuisine: [french]}
+    from: hand
+  - names: ["british", "brits", "britse", "engels", "engelse"]
+    is: {cuisine: [british]}
+    from: hand
+  - names: ["mexican", "mexicaans", "mexicaanse"]
+    is: {cuisine: [mexican]}
+    from: hand
+  - names: ["dutch", "nederlands", "nederlandse", "hollands", "hollandse"]
+    is: {cuisine: [dutch]}
+    from: hand
+  - names: ["japanese", "japans", "japanse"]
+    is: {cuisine: [japanese]}
+    from: hand
+  - names: ["thai", "thais", "thaise"]
+    is: {cuisine: [thai]}
+    from: hand
+  - names: ["spanish", "spaans", "spaanse"]
+    is: {cuisine: [spanish]}
+    from: hand
+  - names: ["chinese", "chinees"]
+    is: {cuisine: [chinese]}
+    from: hand
+  - names: ["ethiopian", "ethiopisch", "ethiopische"]
+    is: {cuisine: [ethiopian]}
+    from: hand
+  - names: ["austrian", "oostenrijks", "oostenrijkse"]
+    is: {cuisine: [austrian]}
+    from: hand
+  - names: ["indonesian", "indonesisch", "indonesische"]
+    is: {cuisine: [indonesian]}
+    from: hand
+  - names: ["greek", "grieks", "griekse"]
+    is: {cuisine: [greek]}
+    from: hand
+  - names: ["german", "duits", "duitse"]
+    is: {cuisine: [german]}
+    from: hand
+  - names: ["egyptian", "egyptisch", "egyptische"]
+    is: {cuisine: [egyptian]}
+    from: hand
+  - names: ["turkish", "turks", "turkse"]
+    is: {cuisine: [turkish]}
+    from: hand
+  - names: ["filipino", "filipijns", "filipijnse"]
+    is: {cuisine: [filipino]}
+    from: hand
+  - names: ["russian", "russisch", "russische"]
+    is: {cuisine: [russian]}
+    from: hand
+  - names: ["rwandan", "rwandees", "rwandese"]
+    is: {cuisine: [rwandan]}
+    from: hand
+  - names: ["jewish", "joods", "joodse"]
+    is: {cuisine: [jewish]}
+    from: hand
+  - names: ["canadian", "canadees", "canadese"]
+    is: {cuisine: [canadian]}
+    from: hand
+  - names: ["brazilian", "braziliaans", "braziliaanse"]
+    is: {cuisine: [brazilian]}
+    from: hand
+  - names: ["belgian", "belgisch", "belgische", "vlaams", "vlaamse"]
+    is: {cuisine: [belgian]}
+    from: hand
+  - names: ["liberian", "liberiaans", "liberiaanse"]
+    is: {cuisine: [liberian]}
+    from: hand
+  - names: ["algerian", "algerijns", "algerijnse"]
+    is: {cuisine: [algerian]}
+    from: hand
+  - names: ["pakistani", "pakistaans", "pakistaanse"]
+    is: {cuisine: [pakistani]}
+    from: hand
+  - names: ["vietnamese", "vietnamees"]
+    is: {cuisine: [vietnamese]}
+    from: hand
+  - names: ["irish", "iers", "ierse"]
+    is: {cuisine: [irish]}
+    from: hand
+  - names: ["australian", "australisch", "australische"]
+    is: {cuisine: [australian]}
+    from: hand
+  - names: ["zambian", "zambiaans", "zambiaanse"]
+    is: {cuisine: [zambian]}
+    from: hand
+  - names: ["polish", "pools", "poolse"]
+    is: {cuisine: [polish]}
+    from: hand
+  - names: ["gambian", "gambiaans", "gambiaanse"]
+    is: {cuisine: [gambian]}
+    from: hand
+  - names: ["bulgarian", "bulgaars", "bulgaarse"]
+    is: {cuisine: [bulgarian]}
+    from: hand
+  - names: ["swiss", "zwitsers", "zwitserse"]
+    is: {cuisine: [swiss]}
+    from: hand
+  - names: ["swedish", "zweeds", "zweedse"]
+    is: {cuisine: [swedish]}
+    from: hand
+  - names: ["malaysian", "maleisisch", "maleisische"]
+    is: {cuisine: [malaysian]}
+    from: hand
+  - names: ["albanian", "albanees", "albanese"]
+    is: {cuisine: [albanian]}
+    from: hand
+  - names: ["libyan", "libisch", "libische"]
+    is: {cuisine: [libyan]}
+    from: hand
+  - names: ["hungarian", "hongaars", "hongaarse"]
+    is: {cuisine: [hungarian]}
+    from: hand
+  - names: ["ugandan", "oegandees", "oegandese"]
+    is: {cuisine: [ugandan]}
+    from: hand
+  - names: ["surinamese", "surinaams", "surinaamse"]
+    is: {cuisine: [surinamese]}
+    from: hand
+  - names: ["puerto rican", "puertoricaans", "puertoricaanse"]
+    is: {cuisine: [puerto-rican]}
+    from: hand
+  - names: ["peruvian", "peruaans", "peruaanse"]
+    is: {cuisine: [peruvian]}
+    from: hand
+  - names: ["scottish", "schots", "schotse"]
+    is: {cuisine: [scottish]}
+    from: hand
+  - names: ["portuguese", "portugees", "portugese"]
+    is: {cuisine: [portuguese]}
+    from: hand
+  - names: ["israeli", "israelisch", "israelische"]
+    is: {cuisine: [israeli]}
+    from: hand
+  - names: ["new zealand", "nieuw-zeelands", "nieuw-zeelandse"]
+    is: {cuisine: [new-zealand]}
+    from: hand
+  - names: ["jamaican", "jamaicaans", "jamaicaanse"]
+    is: {cuisine: [jamaican]}
+    from: hand
+  - names: ["finnish", "fins", "finse"]
+    is: {cuisine: [finnish]}
+    from: hand
+  - names: ["colombian", "colombiaans", "colombiaanse"]
+    is: {cuisine: [colombian]}
+    from: hand
+  - names: ["cameroonian", "kameroens", "kameroense"]
+    is: {cuisine: [cameroonian]}
+    from: hand
+  - names: ["venezuelan", "venezolaans", "venezolaanse"]
+    is: {cuisine: [venezuelan]}
+    from: hand
+  - names: ["trinidadian", "trinidadiaans", "trinidadiaanse"]
+    is: {cuisine: [trinidadian]}
+    from: hand
+  - names: ["danish", "deens", "deense"]
+    is: {cuisine: [danish]}
+    from: hand
+  - names: ["ukrainian", "oekraiens", "oekraiense"]
+    is: {cuisine: [ukrainian]}
+    from: hand
+  - names: ["south african", "zuid-afrikaans", "zuid-afrikaanse"]
+    is: {cuisine: [south-african]}
+    from: hand
+  - names: ["korean", "koreaans", "koreaanse"]
+    is: {cuisine: [korean]}
+    from: hand
+  - names: ["bangladeshi", "bengaals", "bengaalse"]
+    is: {cuisine: [bangladeshi]}
+    from: hand
+  - names: ["aziatisch", "aziatische", "asian"]
+    is: {cuisine: [Asia]}
+    from: hand
+  - names: ["afrikaans", "afrikaanse", "african"]
+    is: {cuisine: [Africa]}
+    from: hand
+  - names: ["europees", "europese", "european"]
+    is: {cuisine: [Europe]}
+    from: hand
+  - names: ["kerst", "kerstmis", "christmas"]
+    titles: ["christmas", "kerst", "stollen", "speculaas", "kruidnoten"]
+    from: hand
+  - names: ["pasen", "paas", "easter"]
+    titles: ["easter", "pasen", "hot cross bun"]
+    from: hand
+  - names: ["sinterklaas"]
+    titles: ["speculaas", "kruidnoten"]
+    from: hand
+  - names: ["thanksgiving"]
+    titles: ["thanksgiving"]
+    from: hand
+  - names: ["pittig", "pittige", "spicy", "heet", "hete"]
+    titles: ["spicy", "pittig", "pittige"]
+    from: hand

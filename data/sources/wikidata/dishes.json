@@ -1,0 +1,1884 @@
+{
+ "Q1022124": {
+  "en": {
+   "also": [
+    "bœuf bourguignon",
+    "beef Burgundy",
+    "boeuf à la Bourguignonne",
+    "boeuf a la Bourguignonne"
+   ],
+   "name": "beef bourguignon"
+  },
+  "nl": {
+   "also": [
+    "Boeuf Bourguignon",
+    "Boeuf bourguignon"
+   ],
+   "name": "Bœuf bourguignon"
+  }
+ },
+ "Q1065241": {
+  "en": {
+   "also": [],
+   "name": "fried chicken"
+  },
+  "nl": {
+   "also": [],
+   "name": "gefrituurde kip"
+  }
+ },
+ "Q1066260": {
+  "en": {
+   "also": [],
+   "name": "tomato soup"
+  },
+  "nl": {
+   "also": [
+    "Tomatesoep"
+   ],
+   "name": "tomatensoep"
+  }
+ },
+ "Q1068034": {
+  "en": {
+   "also": [],
+   "name": "apple pie"
+  },
+  "nl": {
+   "also": [
+    "appelgebak"
+   ],
+   "name": "appeltaart"
+  }
+ },
+ "Q1072203": {
+  "en": {
+   "also": [
+    "hot wings",
+    "chicken wings",
+    "wings"
+   ],
+   "name": "Buffalo wings"
+  },
+  "nl": {
+   "also": [],
+   "name": null
+  }
+ },
+ "Q1076824": {
+  "en": {
+   "also": [
+    "Chowder"
+   ],
+   "name": "chowder"
+  },
+  "nl": {
+   "also": [],
+   "name": "chowder"
+  }
+ },
+ "Q1076874": {
+  "en": {
+   "also": [],
+   "name": "fried rice"
+  },
+  "nl": {
+   "also": [],
+   "name": "gebakken rijst"
+  }
+ },
+ "Q11293688": {
+  "en": {
+   "also": [],
+   "name": "schnitzel"
+  },
+  "nl": {
+   "also": [
+    "Schnitzel"
+   ],
+   "name": "gepaneerde Schnitzel"
+  }
+ },
+ "Q115819779": {
+  "en": {
+   "also": [],
+   "name": "Boerenkool stamppot"
+  },
+  "nl": {
+   "also": [
+    "stamppot boerenkool"
+   ],
+   "name": "boerenkoolstamppot"
+  }
+ },
+ "Q12200": {
+  "en": {
+   "also": [
+    "crepe",
+    "crêpes"
+   ],
+   "name": "crêpe"
+  },
+  "nl": {
+   "also": [
+    "flensje"
+   ],
+   "name": "crêpe"
+  }
+ },
+ "Q12709593": {
+  "en": {
+   "also": [
+    "spag bol",
+    "spaghetti bolognaise",
+    "bolog"
+   ],
+   "name": "spaghetti bolognese"
+  },
+  "nl": {
+   "also": [],
+   "name": "Spaghetti Bolognese"
+  }
+ },
+ "Q131582": {
+  "en": {
+   "also": [],
+   "name": "tiramisu"
+  },
+  "nl": {
+   "also": [
+    "Tiramisú"
+   ],
+   "name": "Tiramisu"
+  }
+ },
+ "Q131607": {
+  "en": {
+   "also": [],
+   "name": "polenta"
+  },
+  "nl": {
+   "also": [
+    "funchi"
+   ],
+   "name": null
+  }
+ },
+ "Q1322549": {
+  "en": {
+   "also": [
+    "murgh makhani"
+   ],
+   "name": "butter chicken"
+  },
+  "nl": {
+   "also": [],
+   "name": "Butter chicken"
+  }
+ },
+ "Q13233": {
+  "en": {
+   "also": [
+    "cream ice",
+    "ice cream, ices, etc."
+   ],
+   "name": "ice cream"
+  },
+  "nl": {
+   "also": [],
+   "name": "consumptie-ijs"
+  }
+ },
+ "Q13261": {
+  "en": {
+   "also": [
+    "chocolate tea",
+    "drinking chocolate",
+    "cocoa",
+    "hot cocoa"
+   ],
+   "name": "hot chocolate"
+  },
+  "nl": {
+   "also": [],
+   "name": "warme chocolademelk"
+  }
+ },
+ "Q13290": {
+  "en": {
+   "also": [
+    "smoothy"
+   ],
+   "name": "smoothie"
+  },
+  "nl": {
+   "also": [],
+   "name": "smoothie"
+  }
+ },
+ "Q1346373": {
+  "en": {
+   "also": [],
+   "name": "Stamppot"
+  },
+  "nl": {
+   "also": [],
+   "name": "stamppot"
+  }
+ },
+ "Q134710929": {
+  "en": {
+   "also": [],
+   "name": "jachtschotel"
+  },
+  "nl": {
+   "also": [],
+   "name": "jachtschotel"
+  }
+ },
+ "Q141898": {
+  "en": {
+   "also": [
+    "Korean kimchi"
+   ],
+   "name": "Kimchi"
+  },
+  "nl": {
+   "also": [
+    "gimchi",
+    "kimchee",
+    "qimchi"
+   ],
+   "name": "kimchi"
+  }
+ },
+ "Q1419824": {
+  "en": {
+   "also": [
+    "pavlova cake"
+   ],
+   "name": "pavlova"
+  },
+  "nl": {
+   "also": [
+    "pavlovataart"
+   ],
+   "name": "pavlova"
+  }
+ },
+ "Q1432535": {
+  "en": {
+   "also": [
+    "chicken noodle soup"
+   ],
+   "name": "chicken soup"
+  },
+  "nl": {
+   "also": [],
+   "name": "kippensoep"
+  }
+ },
+ "Q152088": {
+  "en": {
+   "also": [
+    "chips",
+    "finger chips",
+    "Belgian fries",
+    "hot chips",
+    "hranolky",
+    "French fries",
+    "french fries"
+   ],
+   "name": "fries"
+  },
+  "nl": {
+   "also": [
+    "frieten",
+    "friet"
+   ],
+   "name": "patat"
+  }
+ },
+ "Q152536": {
+  "en": {
+   "also": [
+    "oley‐cooks",
+    "olykoke",
+    "oliebollen",
+    "olykoek"
+   ],
+   "name": "oliebol"
+  },
+  "nl": {
+   "also": [
+    "Smoutebollen",
+    "Smoutebol",
+    "Oliebollen"
+   ],
+   "name": "oliebol"
+  }
+ },
+ "Q152964": {
+  "en": {
+   "also": [],
+   "name": "potato salad"
+  },
+  "nl": {
+   "also": [],
+   "name": "aardappelsalade"
+  }
+ },
+ "Q160525": {
+  "en": {
+   "also": [
+    "Bretzel",
+    "Pretzels"
+   ],
+   "name": "pretzel"
+  },
+  "nl": {
+   "also": [
+    "Brez'l",
+    "Brezel",
+    "Brez’l"
+   ],
+   "name": "pretzel"
+  }
+ },
+ "Q164606": {
+  "en": {
+   "also": [
+    "curries"
+   ],
+   "name": "curry"
+  },
+  "nl": {
+   "also": [
+    "Curry (gerecht)"
+   ],
+   "name": "curry"
+  }
+ },
+ "Q167893": {
+  "en": {
+   "also": [
+    "mayo"
+   ],
+   "name": "mayonnaise"
+  },
+  "nl": {
+   "also": [
+    "saus mayonnaise",
+    "mayonnaise",
+    "mayonnaisesaus",
+    "mayo"
+   ],
+   "name": "mayonaise"
+  }
+ },
+ "Q1701367": {
+  "en": {
+   "also": [],
+   "name": "hutspot"
+  },
+  "nl": {
+   "also": [
+    "Wortelstamppot",
+    "Huts(e)pot",
+    "wortelstoemp",
+    "peestamp"
+   ],
+   "name": "hutspot"
+  }
+ },
+ "Q177": {
+  "en": {
+   "also": [
+    "pie",
+    "pizza pie"
+   ],
+   "name": "pizza"
+  },
+  "nl": {
+   "also": [],
+   "name": null
+  }
+ },
+ "Q179010": {
+  "en": {
+   "also": [
+    "kebap"
+   ],
+   "name": "kebab"
+  },
+  "nl": {
+   "also": [],
+   "name": "kebab"
+  }
+ },
+ "Q1797271": {
+  "en": {
+   "also": [],
+   "name": "pumpkin soup"
+  },
+  "nl": {
+   "also": [],
+   "name": "Pompoensoep"
+  }
+ },
+ "Q181055": {
+  "en": {
+   "also": [
+    "hotdog",
+    "wiener",
+    "frankfurter",
+    "coney",
+    "glizzy"
+   ],
+   "name": "hot dog"
+  },
+  "nl": {
+   "also": [
+    "Hot dog"
+   ],
+   "name": "hotdog"
+  }
+ },
+ "Q183095": {
+  "en": {
+   "also": [
+    "Ratatouille"
+   ],
+   "name": "ratatouille"
+  },
+  "nl": {
+   "also": [],
+   "name": "ratatouille"
+  }
+ },
+ "Q1854639": {
+  "en": {
+   "also": [],
+   "name": "dumpling"
+  },
+  "nl": {
+   "also": [],
+   "name": null
+  }
+ },
+ "Q186817": {
+  "en": {
+   "also": [
+    "parritch",
+    "porage",
+    "porrige",
+    "pap"
+   ],
+   "name": "porridge"
+  },
+  "nl": {
+   "also": [],
+   "name": "pap"
+  }
+ },
+ "Q187495": {
+  "en": {
+   "also": [
+    "pakhlava"
+   ],
+   "name": "baklava"
+  },
+  "nl": {
+   "also": [],
+   "name": "Baklava"
+  }
+ },
+ "Q188788": {
+  "en": {
+   "also": [
+    "tamiyya"
+   ],
+   "name": "falafel"
+  },
+  "nl": {
+   "also": [],
+   "name": "falafel"
+  }
+ },
+ "Q19029": {
+  "en": {
+   "also": [
+    "milk rice"
+   ],
+   "name": "rice pudding"
+  },
+  "nl": {
+   "also": [
+    "rijstpap",
+    "rijstepap"
+   ],
+   "name": "rijstebrij"
+  }
+ },
+ "Q191655": {
+  "en": {
+   "also": [
+    "Tacos",
+    "tacos carne asada",
+    "tacos de chorizo",
+    "chicken tacos",
+    "ground beef tacos",
+    "tacos al pastor",
+    "fish tacos",
+    "shrimp tacos"
+   ],
+   "name": "taco"
+  },
+  "nl": {
+   "also": [],
+   "name": "taco"
+  }
+ },
+ "Q192783": {
+  "en": {
+   "also": [
+    "donut",
+    "doughnuts",
+    "donuts"
+   ],
+   "name": "doughnut"
+  },
+  "nl": {
+   "also": [
+    "doughnut"
+   ],
+   "name": "donut"
+  }
+ },
+ "Q197973": {
+  "en": {
+   "also": [
+    "eggy bread",
+    "gypsy toast",
+    "omelette bread",
+    "fried bread"
+   ],
+   "name": "French toast"
+  },
+  "nl": {
+   "also": [
+    "Wentelteefjes",
+    "Verloren brood",
+    "French toast"
+   ],
+   "name": "wentelteefje"
+  }
+ },
+ "Q20034": {
+  "en": {
+   "also": [
+    "lasagne"
+   ],
+   "name": "lasagna"
+  },
+  "nl": {
+   "also": [],
+   "name": "lasagne"
+  }
+ },
+ "Q20053": {
+  "en": {
+   "also": [],
+   "name": "ravioli"
+  },
+  "nl": {
+   "also": [],
+   "name": "ravioli"
+  }
+ },
+ "Q2006073": {
+  "en": {
+   "also": [],
+   "name": "crumble"
+  },
+  "nl": {
+   "also": [
+    "crumble"
+   ],
+   "name": "kruimeltaart"
+  }
+ },
+ "Q20063": {
+  "en": {
+   "also": [
+    "Italian dumpling"
+   ],
+   "name": "gnocchi"
+  },
+  "nl": {
+   "also": [],
+   "name": "gnocchi"
+  }
+ },
+ "Q20129": {
+  "en": {
+   "also": [
+    "omelet"
+   ],
+   "name": "omelette"
+  },
+  "nl": {
+   "also": [],
+   "name": "omelet"
+  }
+ },
+ "Q202677": {
+  "en": {
+   "also": [
+    "gaspacho"
+   ],
+   "name": "gazpacho"
+  },
+  "nl": {
+   "also": [
+    "Gazpacho (soep)"
+   ],
+   "name": "gazpacho"
+  }
+ },
+ "Q203925": {
+  "en": {
+   "also": [
+    "fish supper",
+    "fish ‘n’ chips"
+   ],
+   "name": "fish and chips"
+  },
+  "nl": {
+   "also": [],
+   "name": "fish and chips"
+  }
+ },
+ "Q205762": {
+  "en": {
+   "also": [
+    "Hungarian goulash"
+   ],
+   "name": "goulash"
+  },
+  "nl": {
+   "also": [
+    "goelasj",
+    "gulyas",
+    "gulas",
+    "goulashsoep",
+    "gulaş"
+   ],
+   "name": "goulash"
+  }
+ },
+ "Q206918": {
+  "en": {
+   "also": [
+    "musaka"
+   ],
+   "name": "moussaka"
+  },
+  "nl": {
+   "also": [],
+   "name": "moussaka"
+  }
+ },
+ "Q207832": {
+  "en": {
+   "also": [
+    "croissants",
+    "butter croissant"
+   ],
+   "name": "croissant"
+  },
+  "nl": {
+   "also": [
+    "krossant"
+   ],
+   "name": "croissant"
+  }
+ },
+ "Q207968": {
+  "en": {
+   "also": [
+    "guac",
+    "avocado mash"
+   ],
+   "name": "guacamole"
+  },
+  "nl": {
+   "also": [
+    "avocadomousse"
+   ],
+   "name": "guacamole"
+  }
+ },
+ "Q208105": {
+  "en": {
+   "also": [],
+   "name": "risotto"
+  },
+  "nl": {
+   "also": [
+    "risoto"
+   ],
+   "name": "risotto"
+  }
+ },
+ "Q208172": {
+  "en": {
+   "also": [
+    "French bread",
+    "French stick"
+   ],
+   "name": null
+  },
+  "nl": {
+   "also": [
+    "flûte",
+    "baguette",
+    "flute"
+   ],
+   "name": "stokbrood"
+  }
+ },
+ "Q209253": {
+  "en": {
+   "also": [
+    "sate",
+    "satai"
+   ],
+   "name": "satay"
+  },
+  "nl": {
+   "also": [
+    "Sateh",
+    "Sate"
+   ],
+   "name": "saté"
+  }
+ },
+ "Q209974": {
+  "en": {
+   "also": [
+    "white sauce",
+    "bechamel sauce",
+    "béchamel"
+   ],
+   "name": "béchamel"
+  },
+  "nl": {
+   "also": [
+    "béchamelsaus",
+    "witte saus"
+   ],
+   "name": "bechamelsaus"
+  }
+ },
+ "Q212121": {
+  "en": {
+   "also": [],
+   "name": "paella"
+  },
+  "nl": {
+   "also": [
+    "paëlla"
+   ],
+   "name": "paella"
+  }
+ },
+ "Q213062": {
+  "en": {
+   "also": [
+    "steaks"
+   ],
+   "name": "steak"
+  },
+  "nl": {
+   "also": [
+    "steak"
+   ],
+   "name": "biefstuk"
+  }
+ },
+ "Q215348": {
+  "en": {
+   "also": [
+    "cheese cake"
+   ],
+   "name": "cheesecake"
+  },
+  "nl": {
+   "also": [
+    "Cheesecake"
+   ],
+   "name": "kaastaart"
+  }
+ },
+ "Q2221627": {
+  "en": {
+   "also": [
+    "fried noodles",
+    "stir-fried noodle",
+    "stir-fried noodles",
+    "Mie goreng"
+   ],
+   "name": "fried noodle"
+  },
+  "nl": {
+   "also": [],
+   "name": null
+  }
+ },
+ "Q2303056": {
+  "en": {
+   "also": [
+    "Cottage pie"
+   ],
+   "name": "shepherd's pie"
+  },
+  "nl": {
+   "also": [
+    "Cottage pie"
+   ],
+   "name": "Shepherd's pie"
+  }
+ },
+ "Q240801": {
+  "en": {
+   "also": [
+    "horiatiki salad",
+    "horiatiki"
+   ],
+   "name": "Greek salad"
+  },
+  "nl": {
+   "also": [],
+   "name": "Griekse salade"
+  }
+ },
+ "Q244617": {
+  "en": {
+   "also": [
+    "onion soup",
+    "Луковый суп",
+    "Цыбульны суп"
+   ],
+   "name": "French onion soup"
+  },
+  "nl": {
+   "also": [
+    "uiensoep"
+   ],
+   "name": "Franse uiensoep"
+  }
+ },
+ "Q2474644": {
+  "en": {
+   "also": [
+    "shakshouka"
+   ],
+   "name": "shakshuka"
+  },
+  "nl": {
+   "also": [],
+   "name": "shakshouka"
+  }
+ },
+ "Q249114": {
+  "en": {
+   "also": [
+    "sauce"
+   ],
+   "name": "salsa (food)"
+  },
+  "nl": {
+   "also": [],
+   "name": "salsa"
+  }
+ },
+ "Q271555": {
+  "en": {
+   "also": [],
+   "name": "biryani"
+  },
+  "nl": {
+   "also": [],
+   "name": "Biryani"
+  }
+ },
+ "Q274151": {
+  "en": {
+   "also": [
+    "🍳"
+   ],
+   "name": "fried egg"
+  },
+  "nl": {
+   "also": [],
+   "name": "spiegelei"
+  }
+ },
+ "Q275508": {
+  "en": {
+   "also": [],
+   "name": "Caesar salad"
+  },
+  "nl": {
+   "also": [
+    "caesar salad"
+   ],
+   "name": "caesarsalade"
+  }
+ },
+ "Q276276": {
+  "en": {
+   "also": [],
+   "name": "meringue"
+  },
+  "nl": {
+   "also": [
+    "schuimgebak",
+    "meringue schuimpje"
+   ],
+   "name": "meringue"
+  }
+ },
+ "Q283740": {
+  "en": {
+   "also": [
+    "poffertje"
+   ],
+   "name": "poffertjes"
+  },
+  "nl": {
+   "also": [],
+   "name": "poffertjes"
+  }
+ },
+ "Q28803": {
+  "en": {
+   "also": [
+    "sandwiches",
+    "sammich",
+    "sarnie"
+   ],
+   "name": "sandwich"
+  },
+  "nl": {
+   "also": [
+    "sandwich (gerecht)"
+   ],
+   "name": "sandwich"
+  }
+ },
+ "Q2920963": {
+  "en": {
+   "also": [
+    "estouffade"
+   ],
+   "name": "stew"
+  },
+  "nl": {
+   "also": [],
+   "name": "stoofpot"
+  }
+ },
+ "Q3094881": {
+  "en": {
+   "also": [],
+   "name": "Hachee"
+  },
+  "nl": {
+   "also": [],
+   "name": "hachee"
+  }
+ },
+ "Q312839": {
+  "en": {
+   "also": [
+    "creme brulee",
+    "burnt cream",
+    "trinity cream",
+    "Crème brûlée"
+   ],
+   "name": "crème brûlée"
+  },
+  "nl": {
+   "also": [
+    "crème brûlee",
+    "creme brulee",
+    "gebrande room",
+    "crème brulée"
+   ],
+   "name": "crème brûlée"
+  }
+ },
+ "Q322787": {
+  "en": {
+   "also": [
+    "mashed potatoes",
+    "mash"
+   ],
+   "name": "mashed potato"
+  },
+  "nl": {
+   "also": [
+    "Hachis parmentier"
+   ],
+   "name": "aardappelpuree"
+  }
+ },
+ "Q328709": {
+  "en": {
+   "also": [
+    "tenpura"
+   ],
+   "name": "tempura"
+  },
+  "nl": {
+   "also": [],
+   "name": "tempura"
+  }
+ },
+ "Q3360560": {
+  "en": {
+   "also": [
+    "sourdough bread"
+   ],
+   "name": "sourdough bread"
+  },
+  "nl": {
+   "also": [
+    "desem"
+   ],
+   "name": "zuurdesem brood"
+  }
+ },
+ "Q3412448": {
+  "en": {
+   "also": [
+    "shawurma",
+    "shawerma"
+   ],
+   "name": "shawarma"
+  },
+  "nl": {
+   "also": [
+    "broodje shoarma"
+   ],
+   "name": "shoarma"
+  }
+ },
+ "Q3596097": {
+  "en": {
+   "also": [
+    "pasta sauce",
+    "spaghetti sauce",
+    "Sunday gravy"
+   ],
+   "name": "tomato sauce"
+  },
+  "nl": {
+   "also": [],
+   "name": "tomatensaus"
+  }
+ },
+ "Q367225": {
+  "en": {
+   "also": [],
+   "name": "pea soup"
+  },
+  "nl": {
+   "also": [
+    "snert"
+   ],
+   "name": "erwtensoep"
+  }
+ },
+ "Q375": {
+  "en": {
+   "also": [
+    "dough-based cake"
+   ],
+   "name": "waffle"
+  },
+  "nl": {
+   "also": [],
+   "name": "wafel"
+  }
+ },
+ "Q378341": {
+  "en": {
+   "also": [
+    "mac and cheese",
+    "macaroni pie",
+    "macaroni cheese",
+    "mac & cheese"
+   ],
+   "name": "macaroni and cheese"
+  },
+  "nl": {
+   "also": [
+    "mac and cheese",
+    "Macaroni met kaas"
+   ],
+   "name": "Macaroni and cheese"
+  }
+ },
+ "Q3807565": {
+  "en": {
+   "also": [],
+   "name": "meatloaf"
+  },
+  "nl": {
+   "also": [],
+   "name": "vleesbrood"
+  }
+ },
+ "Q390823": {
+  "en": {
+   "also": [],
+   "name": "burrito"
+  },
+  "nl": {
+   "also": [
+    "buritto"
+   ],
+   "name": "burrito"
+  }
+ },
+ "Q44541": {
+  "en": {
+   "also": [
+    "hotcake",
+    "griddlecake",
+    "flapjack",
+    "serguio massa"
+   ],
+   "name": "pancake"
+  },
+  "nl": {
+   "also": [
+    "struif"
+   ],
+   "name": "pannenkoek"
+  }
+ },
+ "Q4551": {
+  "en": {
+   "also": [
+    "Šaltibarščiai",
+    "borshsh",
+    "borsht",
+    "cold beet soup",
+    "borsch",
+    "chłodnik",
+    "cold borscht",
+    "beetroot soup",
+    "barszcz",
+    "hot borscht",
+    "borshch",
+    "ciorba de sfecla",
+    "saltibarsciai",
+    "barszcz czerwony",
+    "barščiai",
+    "chlodnik",
+    "ciorbă de sfeclă",
+    "barsciai",
+    "borszcz",
+    "bortsch"
+   ],
+   "name": "borscht"
+  },
+  "nl": {
+   "also": [
+    "borsjt",
+    "bortsj",
+    "barszcz",
+    "borscht",
+    "bortsch"
+   ],
+   "name": "borsjtsj"
+  }
+ },
+ "Q46383": {
+  "en": {
+   "also": [],
+   "name": "sushi"
+  },
+  "nl": {
+   "also": [],
+   "name": "sushi"
+  }
+ },
+ "Q466430": {
+  "en": {
+   "also": [],
+   "name": "nachos"
+  },
+  "nl": {
+   "also": [
+    "Nacho's"
+   ],
+   "name": "nachos"
+  }
+ },
+ "Q471866": {
+  "en": {
+   "also": [
+    "miso shiru"
+   ],
+   "name": "miso soup"
+  },
+  "nl": {
+   "also": [],
+   "name": "misosoep"
+  }
+ },
+ "Q477374": {
+  "en": {
+   "also": [
+    "egg toddy",
+    "brandy egg nog"
+   ],
+   "name": "eggnog"
+  },
+  "nl": {
+   "also": [],
+   "name": "eggnog"
+  }
+ },
+ "Q4831844": {
+  "en": {
+   "also": [
+    "meatballs"
+   ],
+   "name": "meatball"
+  },
+  "nl": {
+   "also": [],
+   "name": "gehaktbal"
+  }
+ },
+ "Q491517": {
+  "en": {
+   "also": [
+    "sambusa",
+    "somosa",
+    "somucha",
+    "sambosak",
+    "smoosa",
+    "singada",
+    "samuza",
+    "sambosa",
+    "somasi",
+    "somaas",
+    "singhara"
+   ],
+   "name": "samosa"
+  },
+  "nl": {
+   "also": [],
+   "name": "samosa"
+  }
+ },
+ "Q510666": {
+  "en": {
+   "also": [],
+   "name": "nasi goreng"
+  },
+  "nl": {
+   "also": [],
+   "name": "nasi goreng"
+  }
+ },
+ "Q527323": {
+  "en": {
+   "also": [],
+   "name": "coq au vin"
+  },
+  "nl": {
+   "also": [],
+   "name": "coq au vin"
+  }
+ },
+ "Q55642411": {
+  "en": {
+   "also": [],
+   "name": "tortilla"
+  },
+  "nl": {
+   "also": [],
+   "name": "Mexicaanse tortilla"
+  }
+ },
+ "Q57223": {
+  "en": {
+   "also": [
+    "stol",
+    "christstollen",
+    "kerststol",
+    "paasstol"
+   ],
+   "name": "stollen"
+  },
+  "nl": {
+   "also": [
+    "kerststol",
+    "paasstol",
+    "feeststol",
+    "kerstbrood",
+    "paasbrood",
+    "pinksterstol"
+   ],
+   "name": "stol"
+  }
+ },
+ "Q581462": {
+  "en": {
+   "also": [],
+   "name": "minestrone"
+  },
+  "nl": {
+   "also": [],
+   "name": "minestrone"
+  }
+ },
+ "Q58259": {
+  "en": {
+   "also": [
+    "hollandaise",
+    "Dutch sauce"
+   ],
+   "name": "hollandaise sauce"
+  },
+  "nl": {
+   "also": [
+    "Sauce Hollandaise"
+   ],
+   "name": "Hollandaisesaus"
+  }
+ },
+ "Q607690": {
+  "en": {
+   "also": [
+    "tabouleh",
+    "tabbule",
+    "tabbouli",
+    "tabouli",
+    "taboulah"
+   ],
+   "name": "Tabbouleh"
+  },
+  "nl": {
+   "also": [
+    "Taboule"
+   ],
+   "name": "taboulé"
+  }
+ },
+ "Q616601": {
+  "en": {
+   "also": [],
+   "name": "trifle"
+  },
+  "nl": {
+   "also": [],
+   "name": "Trifle"
+  }
+ },
+ "Q624004": {
+  "en": {
+   "also": [],
+   "name": "mousse"
+  },
+  "nl": {
+   "also": [],
+   "name": "mousse"
+  }
+ },
+ "Q627331": {
+  "en": {
+   "also": [
+    "rööschti"
+   ],
+   "name": "rösti"
+  },
+  "nl": {
+   "also": [
+    "Rosti"
+   ],
+   "name": "rösti"
+  }
+ },
+ "Q640769": {
+  "en": {
+   "also": [
+    "potstickers",
+    "jiǎo",
+    "jiǎozi",
+    "giyose",
+    "gaau ji",
+    "guotie"
+   ],
+   "name": "jiaozi"
+  },
+  "nl": {
+   "also": [],
+   "name": "Jiaozi"
+  }
+ },
+ "Q647175": {
+  "en": {
+   "also": [
+    "teriyaki cooking"
+   ],
+   "name": "teriyaki"
+  },
+  "nl": {
+   "also": [],
+   "name": "Teriyaki"
+  }
+ },
+ "Q6501890": {
+  "en": {
+   "also": [],
+   "name": "casserole"
+  },
+  "nl": {
+   "also": [],
+   "name": "ovenschotel"
+  }
+ },
+ "Q6584": {
+  "en": {
+   "also": [
+    "spiced wine"
+   ],
+   "name": "mulled wine"
+  },
+  "nl": {
+   "also": [
+    "bisschopswijn",
+    "Glüwein"
+   ],
+   "name": "warme wijn"
+  }
+ },
+ "Q6591": {
+  "en": {
+   "also": [
+    "speculaas"
+   ],
+   "name": "speculaas biscuit"
+  },
+  "nl": {
+   "also": [
+    "speculaas"
+   ],
+   "name": "speculaaskoekje"
+  }
+ },
+ "Q666242": {
+  "en": {
+   "also": [
+    "flatbreads"
+   ],
+   "name": "flatbread"
+  },
+  "nl": {
+   "also": [],
+   "name": "platbrood"
+  }
+ },
+ "Q6663": {
+  "en": {
+   "also": [
+    "burger",
+    "Hamburgh ſauſage",
+    "hamburger sandwich",
+    "beef hamburger"
+   ],
+   "name": "hamburger"
+  },
+  "nl": {
+   "also": [
+    "broodje hamburger"
+   ],
+   "name": "hamburger"
+  }
+ },
+ "Q668855": {
+  "en": {
+   "also": [],
+   "name": "scrambled eggs"
+  },
+  "nl": {
+   "also": [],
+   "name": "roerei"
+  }
+ },
+ "Q689950": {
+  "en": {
+   "also": [
+    "nan",
+    "khamiri",
+    "naan bread",
+    "garlic naan",
+    "butter naan"
+   ],
+   "name": "naan"
+  },
+  "nl": {
+   "also": [
+    "Naanbrood"
+   ],
+   "name": "naan"
+  }
+ },
+ "Q690292": {
+  "en": {
+   "also": [
+    "gorengan"
+   ],
+   "name": "fritter"
+  },
+  "nl": {
+   "also": [],
+   "name": null
+  }
+ },
+ "Q70125": {
+  "en": {
+   "also": [],
+   "name": "croquette"
+  },
+  "nl": {
+   "also": [
+    "Kroketje",
+    "Aardappelkroket",
+    "Vleeskroket",
+    "Garnaalkroket"
+   ],
+   "name": "kroket"
+  }
+ },
+ "Q722595": {
+  "en": {
+   "also": [],
+   "name": "quiche"
+  },
+  "nl": {
+   "also": [],
+   "name": "quiche"
+  }
+ },
+ "Q730298": {
+  "en": {
+   "also": [],
+   "name": "pad thai"
+  },
+  "nl": {
+   "also": [],
+   "name": "Pad thai"
+  }
+ },
+ "Q752006": {
+  "en": {
+   "also": [
+    "safati",
+    "shabaati",
+    "phulka",
+    "roshi",
+    "chapatti",
+    "chappati",
+    "chapathi",
+    "chappathi"
+   ],
+   "name": "chapati"
+  },
+  "nl": {
+   "also": [
+    "Roti"
+   ],
+   "name": "Chapati"
+  }
+ },
+ "Q76605": {
+  "en": {
+   "also": [],
+   "name": "couscous"
+  },
+  "nl": {
+   "also": [
+    "Kouskous"
+   ],
+   "name": "couscous"
+  }
+ },
+ "Q7802": {
+  "en": {
+   "also": [
+    "bun",
+    "breads",
+    "buns"
+   ],
+   "name": "bread"
+  },
+  "nl": {
+   "also": [],
+   "name": "brood"
+  }
+ },
+ "Q806097": {
+  "en": {
+   "also": [],
+   "name": "banana bread"
+  },
+  "nl": {
+   "also": [],
+   "name": "bananenbrood"
+  }
+ },
+ "Q816663": {
+  "en": {
+   "also": [
+    "jollof",
+    "benachin",
+    "ceebu jën",
+    "zaamè",
+    "riz au gras",
+    "party rice"
+   ],
+   "name": "jollof rice"
+  },
+  "nl": {
+   "also": [],
+   "name": null
+  }
+ },
+ "Q832791": {
+  "en": {
+   "also": [
+    "stuffed focaccia"
+   ],
+   "name": "focaccia"
+  },
+  "nl": {
+   "also": [],
+   "name": "focaccia"
+  }
+ },
+ "Q836538": {
+  "en": {
+   "also": [
+    "tzatzíki"
+   ],
+   "name": "tzatziki"
+  },
+  "nl": {
+   "also": [],
+   "name": "tzatziki"
+  }
+ },
+ "Q849058": {
+  "en": {
+   "also": [
+    "Beef Stroganov"
+   ],
+   "name": "Beef Stroganoff"
+  },
+  "nl": {
+   "also": [
+    "Stroganov saus",
+    "boeuf Stroganoff"
+   ],
+   "name": "Bœuf Stroganoff"
+  }
+ },
+ "Q860465": {
+  "en": {
+   "also": [],
+   "name": "roast beef"
+  },
+  "nl": {
+   "also": [],
+   "name": "rosbief"
+  }
+ },
+ "Q860985": {
+  "en": {
+   "also": [],
+   "name": "pork chop"
+  },
+  "nl": {
+   "also": [
+    "varkenskotelet"
+   ],
+   "name": "varkenskarbonade"
+  }
+ },
+ "Q863794": {
+  "en": {
+   "also": [
+    "chili con carne"
+   ],
+   "name": "chili"
+  },
+  "nl": {
+   "also": [],
+   "name": "chili con carne"
+  }
+ },
+ "Q865325": {
+  "en": {
+   "also": [],
+   "name": "quesadilla"
+  },
+  "nl": {
+   "also": [],
+   "name": "quesadilla"
+  }
+ },
+ "Q869660": {
+  "en": {
+   "also": [],
+   "name": "scone"
+  },
+  "nl": {
+   "also": [
+    "scones"
+   ],
+   "name": "scone"
+  }
+ },
+ "Q876096": {
+  "en": {
+   "also": [],
+   "name": "enchilada"
+  },
+  "nl": {
+   "also": [
+    "enchiladas"
+   ],
+   "name": "enchilada"
+  }
+ },
+ "Q876624": {
+  "en": {
+   "also": [
+    "spaghetti alla carbonara",
+    "spaghetti carbonara",
+    "pasta alla carbonara"
+   ],
+   "name": "carbonara"
+  },
+  "nl": {
+   "also": [],
+   "name": "carbonara"
+  }
+ },
+ "Q893": {
+  "en": {
+   "also": [
+    "squash"
+   ],
+   "name": "lemonade"
+  },
+  "nl": {
+   "also": [
+    "aanmaaklimonade",
+    "ranja"
+   ],
+   "name": "limonade"
+  }
+ },
+ "Q899640": {
+  "en": {
+   "also": [
+    "roasted chicken"
+   ],
+   "name": "roast chicken"
+  },
+  "nl": {
+   "also": [],
+   "name": "gebraden kip"
+  }
+ },
+ "Q9053": {
+  "en": {
+   "also": [],
+   "name": "pudding"
+  },
+  "nl": {
+   "also": [
+    "Puddingen"
+   ],
+   "name": "pudding"
+  }
+ },
+ "Q9266": {
+  "en": {
+   "also": [
+    "salads"
+   ],
+   "name": "salad"
+  },
+  "nl": {
+   "also": [],
+   "name": "salade"
+  }
+ },
+ "Q935807": {
+  "en": {
+   "also": [
+    "ʾənǧära"
+   ],
+   "name": "injera"
+  },
+  "nl": {
+   "also": [
+    "taita",
+    "enjera",
+    "canjeero",
+    "Kookboek/Indzjera"
+   ],
+   "name": "injera"
+  }
+ },
+ "Q945475": {
+  "en": {
+   "also": [
+    "cole slaw",
+    "slaw",
+    "coleslaw salad"
+   ],
+   "name": "coleslaw"
+  },
+  "nl": {
+   "also": [
+    "coleslaw"
+   ],
+   "name": "koolsla"
+  }
+ },
+ "Q9896": {
+  "en": {
+   "also": [],
+   "name": "pesto"
+  },
+  "nl": {
+   "also": [
+    "pesto alla genovese"
+   ],
+   "name": "pesto"
+  }
+ }
+}
