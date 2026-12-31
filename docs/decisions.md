@@ -138,11 +138,11 @@ What is decided, by whom, and why. Newest at the bottom. A changed decision gets
 
 ## Where we are
 
-*29 December 2026, version 0.14.0. The steps are those of the [build plan](05-build-plan.md).*
+*31 December 2026, version 0.15.0. The steps are those of the [build plan](05-build-plan.md).*
 
 | Part | State |
 |---|---|
-| Mock-ups | [28 rounds](../mockup/journey/README.md). The look is fixed: Dutch master |
+| Mock-ups | [29 rounds](../mockup/journey/README.md). The look is fixed: Dutch master |
 | Foundation | 1,734 ingredients, linked to real sources ([the counts](data-report.md)). 88% of the recipe lines matched with confidence, goal 95% |
 | Engine | Built: matching, amounts, taste, nutrition with what is lost by cooking, safety rules, tools, effort, unusual ideas, the [encyclopedia](../encyclopedia/README.md) |
 | [The app](08-app.md) | Live at home: kitchen, cook with filters, recipe, cooking step by step, shopping, learn, week, accounts |
