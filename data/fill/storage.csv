@@ -1,0 +1,584 @@
+ingredient,use_by,products
+onion,,"Ui, rauw"
+leek,,"Prei, rauw"
+garlic,,Knoflook
+garlic-paste,,Knoflookpasta
+ginger,,Gember
+carrot,,"Wortels, rauw"
+parsnip,,"Pastinaak, rauw"
+celery,,"Bleekselderij, rauw"
+celeriac,,"Knolselderij, rauw"
+rutabaga,,"Koolraap, rauw"
+radish,,Radijs
+daikon,,Rettich
+horseradish,,Mierikswortel
+kohlrabi,,"Koolrabi, rauw"
+fennel,,"Venkel, rauw"
+cassava,,"Cassave, rauw"
+taro,,"Taro, rauw"
+tomato,,"Tomaat, rauw"
+canned-tomato,,Tomatenblokjes
+sun-dried-tomato,,Zongedroogde tomaat
+eggplant,,"Aubergine, rauw"
+zucchini,,"Courgette, rauw"
+pumpkin,,"Pompoen, rauw"
+bitter-melon,,"Sopropo, rauw"
+bell-pepper,,"Paprika, rauw"
+red-bell-pepper,,"Rode paprika, rauw"
+green-bell-pepper,,"Groene paprika, rauw"
+yellow-bell-pepper,,"Gele paprika, rauw"
+chili-pepper,,"Spaanse peper, vers"
+red-chili-pepper,,Rode peper
+jalapeno,,Jalapeño
+okra,,"Okra, rauw"
+corn,,"Mais, rauw"
+pea,,"Doperwten, rauw"
+snow-pea,,"Peultjes, rauw"
+asparagus,,"Asperges, rauw"
+spinach,,"Spinazie, rauw"
+chard,,"Snijbiet, rauw"
+kale,,"Boerenkool, rauw"
+white-cabbage,,"Witte kool, rauw"
+red-cabbage,,"Rodekool, rauw"
+savoy-cabbage,,"Savooiekool, rauw"
+pointed-cabbage,,"Spitskool, rauw"
+napa-cabbage,,"Chinese kool, rauw"
+bok-choy,,"Paksoi, rauw"
+brussels-sprout,,"Spruitjes, rauw"
+broccoli,,"Broccoli, rauw"
+cauliflower,,"Bloemkool, rauw"
+sauerkraut,,Zuurkool
+iceberg-lettuce,,IJsbergsla
+watercress,,Waterkers
+endive,,"Witlof, rauw"
+curly-endive,,"Andijvie, rauw"
+mushroom,,"Champignons, rauw"
+bean-sprout,yes,"Taugé, rauw"
+nori,,Nori
+capers,,Kappertjes
+madame-jeanette,,Madame jeanette
+garden-cress,,Tuinkers
+mustard-greens,,"Amsoi, rauw"
+turnip-greens,,"Raapstelen, rauw"
+broccolini,,"Bimi, rauw"
+yardlong-bean,,"Kousenband, rauw"
+african-eggplant,,"Antroewa, rauw"
+alfalfa,yes,"Alfalfa, rauw"
+french-fries,,"Friet, vers, onbereid"
+potato-chips,,Chips
+hash-browns,,"Rösti, onbereid"
+banana,,Banaan
+lemon,,Citroen
+lemon-juice,,Citroensap
+lime,,Limoen
+lime-juice,,Limoensap
+orange,,Sinaasappel
+orange-juice,yes,"Sinaasappelsap | Sinaasappelsap, vers"
+mandarin,,Mandarijn
+grapefruit,,Grapefruit
+grapefruit-juice,,Grapefruitsap
+nectarine,,Nectarine
+apricot,,Abrikoos
+plum,,Pruim
+date,,"Dadels, vers"
+pineapple,,Ananas
+pineapple-juice,,Ananassap
+mango,,Mango
+papaya,,Papaja
+pomegranate,,Granaatappel
+passion-fruit,,Passievrucht
+lychee,,Lychee
+melon,,Meloen
+watermelon,,Watermeloen
+avocado,,Avocado
+rhubarb,,"Rabarber, rauw"
+coconut,,Kokosnoot
+tangerine,,Tangerine
+kumquat,,Kumquat
+persimmon,,Kaki
+guava,,Guave
+carambola,,Carambola
+cantaloupe,,Cantaloupe
+honeydew,,Suikermeloen
+galia-melon,,Galiameloen
+candied-citron,,Sukade
+apple-syrup,,Appelstroop
+parsley,,"Peterselie, vers"
+cilantro,,"Koriander, vers"
+basil,,"Basilicum, vers"
+mint,,"Munt, vers"
+dill,,"Dille, vers"
+chives,,"Bieslook, vers"
+chervil,,"Kervel, vers"
+thyme,,"Tijm, vers"
+sage,,"Salie, vers"
+bay-leaf,,Laurierblad
+liquorice-root,,Zoethout
+herbes-de-provence,,Provençaalse kruiden
+purslane,,"Postelein, rauw"
+glasswort,,"Zeekraal, rauw"
+sea-aster,,Lamsoor
+salt,,Zout
+black-pepper,,Peper
+paprika,,Paprikapoeder
+cayenne-pepper,,Cayennepeper
+chile-powder,,Chilipoeder
+chile-flakes,,Chilivlokken
+ground-ginger,,Gemberpoeder
+cinnamon,,Kaneel
+vanilla-extract,,Vanille extract
+vanilla-bean,,Vanillestokje
+curry-powder,,Kerriepoeder
+sesame-seed,,Sesamzaad
+speculaas-spice,,Speculaaskruiden
+beef,yes,
+stewing-beef,yes,
+ground-beef,yes,"Rundergehakt, onbereid"
+beef-steak,yes,"Biefstuk, onbereid"
+flank-steak,yes,
+beef-brisket,yes,"Klapstuk, onbereid"
+beef-tenderloin,yes,"Ossenhaas, onbereid"
+oxtail,yes,
+corned-beef,yes,
+veal,yes,
+raw-meat,yes,
+pork,yes,
+ground-pork,yes,"Varkensgehakt, onbereid"
+pork-loin,yes,
+pork-tenderloin,yes,"Varkenshaas, onbereid"
+pork-chop,yes,
+pork-shoulder,yes,
+pork-belly,yes,"Speklap, onbereid"
+pork-ribs,yes,
+ham-hock,yes,
+mixed-minced-meat,yes,"Half-om-half gehakt, onbereid"
+bacon,yes,Bacon
+salt-pork,yes,
+pancetta,yes,
+ham,yes,
+prosciutto,yes,Rauwe ham
+sausage,yes,
+smoked-sausage,yes,
+chorizo,yes,Chorizo
+pepperoni,yes,
+salami,yes,Salami
+hamburger-patty,yes,"Hamburger, onbereid"
+hot-dog,yes,"Knakworst | Knakworst, mager"
+lamb,yes,"Lamsvlees, mager, onbereid"
+ground-lamb,yes,"Lamsgehakt, onbereid"
+leg-of-lamb,yes,"Lamsbout, onbereid"
+goat,yes,"Geitenvlees, onbereid"
+chicken,yes,
+chicken-breast,yes,"Kipfilet, onbereid"
+chicken-thigh,yes,
+chicken-wing,yes,
+chicken-drumstick,yes,
+chicken-carcass,yes,
+chicken-liver,yes,"Kippenlever, onbereid"
+liver,yes,
+turkey,yes,"Kalkoen, onbereid"
+ground-turkey,yes,
+duck,yes,"Eend, onbereid"
+rabbit,yes,Konijn
+venison,yes,
+tripe,yes,
+mixed-meat,yes,
+suet,yes,
+mutton,yes,"Schapenvlees, onbereid"
+lamb-chop,yes,
+lamb-shoulder,yes,"Lamsschouder, onbereid"
+lamb-shank,yes,
+rack-of-lamb,yes,
+lamb-neck,yes,
+beef-chuck,yes,
+beef-short-ribs,yes,
+beef-shank,yes,"Runderschenkel, onbereid"
+beef-cheek,yes,
+ribeye,yes,
+sirloin,yes,
+rump-steak,yes,
+skirt-steak,yes,
+hanger-steak,yes,
+beef-roast,yes,"Rosbief, rauw"
+beef-ribs,yes,
+beef-bone,yes,
+bone-marrow,yes,
+beef-tongue,yes,"Rundertong, onbereid"
+beef-heart,yes,
+beef-liver,yes,"Runderlever, onbereid"
+calf-liver,yes,"Kalfslever, onbereid"
+pork-liver,yes,"Varkenslever, onbereid"
+lamb-liver,yes,
+beef-kidney,yes,"Rundernier, onbereid"
+lamb-kidney,yes,"Lamsnier, onbereid"
+pork-kidney,yes,"Varkensnier, onbereid"
+sweetbread,yes,"Zwezerik, onbereid"
+beef-jerky,yes,
+bresaola,yes,
+pastrami,yes,Pastrami
+roast-beef,yes,
+veal-shank,yes,"Kalfsschenkel, onbereid"
+veal-escalope,yes,
+ground-veal,yes,
+veal-bone,yes,
+pork-cheek,yes,
+pork-neck,yes,
+pork-escalope,yes,"Varkensoester, onbereid"
+pork-trotter,yes,
+pork-rind,yes,
+pork-back-fat,yes,
+suckling-pig,yes,
+wild-boar,yes,
+lardons,yes,Spekblokjes
+canadian-bacon,yes,
+smoked-ham,yes,
+cooked-ham,yes,Beenham
+serrano-ham,yes,
+coppa,yes,
+speck,yes,
+guanciale,yes,
+mortadella,yes,
+nduja,yes,
+merguez,yes,
+bratwurst,yes,
+italian-sausage,yes,
+andouille,yes,
+kielbasa,yes,
+chinese-sausage,yes,
+black-pudding,yes,Bloedworst
+breakfast-sausage,yes,
+frankfurter,yes,
+liver-pate,yes,Leverpastei
+foie-gras,yes,
+meatball,yes,
+chicken-leg,yes,
+ground-chicken,yes,
+rotisserie-chicken,yes,
+chicken-heart,yes,
+chicken-gizzard,yes,
+chicken-foot,yes,
+chicken-skin,yes,
+turkey-breast,yes,"Kalkoenfilet, onbereid"
+turkey-leg,yes,
+smoked-turkey,yes,
+duck-breast,yes,
+duck-leg,yes,
+duck-confit,yes,
+duck-liver,yes,
+goose,yes,
+goose-fat,yes,
+quail,yes,
+guinea-fowl,yes,
+pheasant,yes,"Fazant, onbereid"
+partridge,yes,"Patrijs | Patrijs, onbereid"
+pigeon,yes,
+ostrich,yes,
+hare,yes,"Haas, onbereid"
+roe-deer,yes,
+reindeer,yes,
+elk,yes,
+bison,yes,
+horse-meat,yes,"Paardenvlees, onbereid"
+kangaroo,yes,
+frog-leg,yes,
+alligator,yes,
+pig-s-blood,yes,
+caul-fat,yes,
+sausage-casing,yes,
+aspic,yes,
+fish,yes,
+salmon,yes,"Zalm, rauw"
+smoked-salmon,yes,
+tuna,yes,"Tonijn, rauw"
+cod,yes,Kabeljauw
+haddock,yes,
+smoked-haddock,yes,
+mackerel,yes,"Makreel, rauw"
+herring,yes,
+red-snapper,yes,
+sardine,yes,
+trout,yes,
+catfish,yes,
+tilapia,yes,"Tilapia, rauw"
+sea-bass,yes,
+anchovy,yes,
+smoked-fish,yes,
+shrimp,yes,
+crayfish,yes,
+ground-crayfish,yes,
+crab,yes,Krab
+lobster,yes,Kreeft
+mussel,yes,
+clam,yes,
+oyster,yes,Oesters
+scallop,yes,
+squid,yes,"Inktvis, rauw"
+snail,yes,
+octopus,yes,
+periwinkle,yes,
+halibut,yes,
+plaice,yes,"Schol, rauw"
+sole,yes,
+lemon-sole,yes,
+flounder,yes,
+turbot,yes,
+brill,yes,
+dab,yes,
+monkfish,yes,
+hake,yes,
+whiting,yes,
+alaska-pollock,yes,
+pollack,yes,
+saithe,yes,"Koolvis, rauw"
+ling,yes,
+hoki,yes,
+salt-cod,yes,
+sea-bream,yes,
+grouper,yes,
+perch,yes,
+pike-perch,yes,
+pike,yes,
+carp,yes,
+eel,yes,"Paling, rauw"
+smoked-eel,yes,
+sturgeon,yes,
+swordfish,yes,
+shark,yes,
+skate,yes,
+mullet,yes,
+red-mullet,yes,
+gurnard,yes,"Poon, rauw"
+john-dory,yes,
+redfish,yes,
+mahi-mahi,yes,
+barramundi,yes,
+milkfish,yes,
+pangasius,yes,"Pangasius, onbereid"
+nile-perch,yes,
+arctic-char,yes,
+sprat,yes,"Sprot, rauw"
+smelt,yes,
+whitebait,yes,
+horse-mackerel,yes,
+amberjack,yes,
+wolffish,yes,
+garfish,yes,
+roach,yes,
+freshwater-bream,yes,
+smoked-mackerel,yes,
+smoked-trout,yes,
+kipper,yes,
+soused-herring,yes,
+pickled-herring,yes,Rolmops
+anchovy-paste,yes,
+salmon-roe,yes,
+caviar,yes,Kaviaar
+tobiko,yes,
+bottarga,yes,
+cod-roe,yes,
+cod-liver,yes,
+fish-sticks,yes,"Vissticks, onbereid"
+surimi,yes,Surimi
+fish-ball,yes,
+langoustine,yes,
+spiny-lobster,yes,
+brown-shrimp,yes,
+tiger-prawn,yes,Gamba
+soft-shell-crab,yes,
+king-crab,yes,
+barnacle,yes,
+cockle,yes,
+razor-clam,yes,
+whelk,yes,
+abalone,yes,
+cuttlefish,yes,
+squid-ink,yes,
+smoked-oyster,yes,
+sea-urchin,yes,
+sea-cucumber,yes,
+jellyfish,yes,
+egg,,"Ei, rauw"
+egg-yolk,,"Eidooier, rauw"
+fried-egg,,Gebakken ei
+milk,,"Melk, halfvol | Melk, mager | Melk, vol"
+buttermilk,,Karnemelk
+milk-powder,,"Melkpoeder, mager | Melkpoeder, vol"
+evaporated-milk,,"Koffiemelk, halfvol | Koffiemelk, mager | Koffiemelk, vol"
+cream,,Kookroom
+sour-cream,,Zure room
+creme-fraiche,,"Crème fraîche | Crème fraîche, halfvol"
+yogurt,,"Yoghurt, halfvol | Yoghurt, mager | Yoghurt, vol"
+greek-yogurt,,"Griekse yoghurt, vol"
+quark,,"Kwark, halfvol | Kwark, mager | Kwark, vol"
+butter,,"Boter,  gezouten"
+cheese,,"Kaas, 10+ | Kaas, 20+ | Kaas, 30+ | Kaas, 40+ | Kaas, 45+ | Kaas, 50+"
+cheddar,,Cheddar
+mozzarella,,Mozzarella
+parmesan,,Parmezaanse kaas
+pecorino,,Pecorino
+brie,,Brie 50+ | Brie 60+
+gruyere,,Gruyère
+halloumi,,Halloumi
+cream-cheese,,Roomkaas 60+
+mascarpone,,Mascarpone
+ricotta,,Ricotta
+cottage-cheese,,Hüttenkäse
+ice-cream,,IJs
+egg-white-powder,,Eiwitpoeder
+goat-milk,,"Geitenmelk, vol"
+chocolate-milk,,"Chocolademelk, halfvol | Chocolademelk, mager | Chocolademelk, vol"
+kefir,,Kefir
+single-cream,,Koffieroom
+grana-padano,,Grana padano
+gorgonzola,,Gorgonzola
+roquefort,,Roquefort
+camembert,,"Camembert, 30+ | Camembert, 45+"
+cumin-cheese,,"Komijnekaas, 40+"
+smoked-cheese,,Rookkaas
+frozen-yogurt,,Yoghurtijs
+edamame,,Edamame
+tofu,,"Tofu | Tofu, onbereid"
+tempeh,,"Tempé, onbereid"
+seitan,,"Seitan, onbereid"
+baked-beans,,Witte bonen in tomatensaus
+veggie-burger,,"Vegetarische burger, onbereid"
+falafel,,"Falafel, onbereid"
+hummus,,"Hummus, naturel"
+flour,,Bloem
+self-rising-flour,,Zelfrijzend bakmeel
+rye-flour,,Roggemeel
+buckwheat-flour,,Boekweitmeel
+cornstarch,,Maizena
+potato-starch,,Aardappelmeel
+almond-flour,,Amandelmeel
+semolina,,Griesmeel
+wheat-germ,,Tarwekiemen
+rice,,"Witte rijst, onbereid"
+brown-rice,,"Zilvervliesrijst, onbereid"
+basmati-rice,,Basmatirijst
+jasmine-rice,,Pandanrijst
+rolled-oats,,Havermout
+barley,,"Gerst, onbereid"
+bulgur,,"Bulgur, onbereid"
+couscous,,"Couscous, onbereid"
+quinoa,,"Quinoa, rauw"
+millet,,"Gierst | Gierst, onbereid"
+pasta,,"Pasta, onbereid"
+spaghetti,,"Spaghetti, onbereid"
+vermicelli,,"Vermicelli, onbereid"
+macaroni,,"Macaroni, onbereid"
+egg-noodle,,"Mie, onbereid"
+cornbread,,Maisbrood
+breadcrumbs,,Paneermeel
+tortilla-chips,,"Tortillachips, naturel"
+taco-shell,,Tacoschelp
+puff-pastry,,Bladerdeeg
+graham-cracker,,Volkorenbiscuit
+cracker,,Cracker
+shrimp-cracker,,Kroepoek
+ladyfinger,,Lange vinger
+spelt,,"Spelt, onbereid"
+potato-flakes,,Aardappelpureepoeder
+rice-vermicelli,,"Mihoen, onbereid"
+fusilli,,"Fusilli, onbereid"
+gnocchi,,"Gnocchi, onbereid"
+whole-wheat-bread,,Volkorenbrood
+focaccia,,Focaccia
+bagel,,Bagel
+croissant,,Croissant
+crispbread,,Knäckebröd
+rusk,,Beschuit
+raisin-bread,,Rozijnenbrood
+gingerbread,,Ontbijtkoek
+sponge-cake,,Cake
+muesli,,Muesli
+peanut-butter,,Pindakaas
+flax-seed,,Lijnzaad
+olive-oil,,Olijfolie
+vegetable-oil,,Slaolie
+sunflower-oil,,Zonnebloemolie
+peanut-oil,,Arachideolie
+sesame-oil,,Sesamolie
+corn-oil,,Maisolie
+soybean-oil,,Sojaolie
+safflower-oil,,Saffloerolie
+flaxseed-oil,,Lijnzaadolie
+fish-sauce,,Vissaus
+oyster-sauce,,Oestersaus
+sambal,,Sambal
+chili-sauce,,Chilisaus
+ketchup,,Tomatenketchup
+mustard,,Mosterd
+mayonnaise,,Mayonaise
+barbecue-sauce,,Barbecuesaus
+pesto,,Pesto
+vinegar,,Azijn
+white-wine-vinegar,,Witte wijnazijn
+balsamic-vinegar,,balsamico azijn
+peanut-sauce,,Pindasaus
+kecap-asin,,Ketjap asin
+sweet-and-sour-sauce,,Zoetzure saus
+cheese-sauce,,Kaassaus
+aioli,,Aïoli
+cocktail-sauce,,Cocktailsaus
+mango-chutney,,Mangochutney
+piccalilli,,Piccalilly
+boemboe,,Boemboe
+stock,,Bouillon
+sugar,,Suiker
+powdered-sugar,,Poedersuiker
+brown-sugar,,Bruine basterdsuiker
+cane-sugar,,Rietsuiker
+vanilla-sugar,,Vanillesuiker
+sweetener,,Zoetstof
+honey,,Honing
+jam,,Jam
+marmalade,,Marmelade
+dark-chocolate,,Pure chocolade
+milk-chocolate,,Melkchocolade
+chocolate-syrup,,Chocoladesaus
+cocoa-powder,,Cacaopoeder
+baking-powder,,Bakpoeder
+gelatin,,Gelatine
+marshmallow,,Marshmallow
+rock-sugar,,Kandijsuiker
+glucose-powder,,Druivensuiker
+sugar-beet-syrup,,Keukenstroop
+chocolate-hazelnut-spread,,Chocoladepasta
+candy,,Snoepje
+liquorice-candy,,Drop
+toffee,,Toffee
+custard-powder,,Custardpoeder
+water,,Water
+coconut-milk,,Kokosmelk
+oat-milk,,Haverdrink
+apple-juice,,Appelsap
+tomato-juice,,Tomatensap
+cola,,Cola
+tea,,"Thee, onbereid"
+green-tea,,"Groene thee | Groene thee, onbereid"
+red-wine,,Rode wijn
+port,,Port
+sherry,,Sherry
+marsala,,Marsala
+cider,,Cider
+brandy,,Brandewijn
+cognac,,Cognac
+rum,,Rum
+whisky,,Whisky
+vodka,,Wodka
+gin,,Gin
+coffee-creamer,,Koffiecreamer
+mineral-water,,Mineraalwater
+tonic-water,,Tonic
+grape-juice,,Druivensap
+pear-juice,,Perensap
+carrot-juice,,Wortelsap
+beetroot-juice,,Bietensap
+champagne,,Champagne
+prosecco,,Prosecco
+madeira,,Madeira
+wheat-beer,,Witbier
+calvados,,Calvados
+sambuca,,Sambuca
+campari,,Campari
