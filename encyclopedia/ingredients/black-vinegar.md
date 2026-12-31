@@ -17,7 +17,7 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 3 recipes with black vinegar have it, 30.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 3 recipes with black vinegar have it, 31.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[wood ear](../ingredients/wood-ear.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); not in our own recipes
 - **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[wonton wrapper](../ingredients/wonton-wrapper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes

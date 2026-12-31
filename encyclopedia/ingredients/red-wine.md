@@ -31,15 +31,15 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Goes with
 
 - **[tomato paste](../ingredients/tomato-paste.md)**: 16 of our 62 recipes with red wine have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 17 of our 62 recipes with red wine have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 17 of our 62 recipes with red wine have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[thyme](../ingredients/thyme.md)**: 14 of our 62 recipes with red wine have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[olive oil](../ingredients/olive-oil.md)**: 34 of our 62 recipes with red wine have it, 3.6 times as often as by chance
-- **[beef stock](../ingredients/beef-stock.md)**: 8 of our 62 recipes with red wine have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[beef stock](../ingredients/beef-stock.md)**: 8 of our 62 recipes with red wine have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[rosemary](../ingredients/rosemary.md)**: 12 of our 62 recipes with red wine have it, 7.5 times as often as by chance
-- **[stewing beef](../ingredients/stewing-beef.md)**: 3 of our 62 recipes with red wine have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[orange](../ingredients/orange.md)**: 6 of our 62 recipes with red wine have it, 9.3 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 9 of our 62 recipes with red wine have it, 4.7 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 13 of our 62 recipes with red wine have it, 3.3 times as often as by chance
+- **[stewing beef](../ingredients/stewing-beef.md)**: 3 of our 62 recipes with red wine have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[orange](../ingredients/orange.md)**: 6 of our 62 recipes with red wine have it, 9.4 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 9 of our 62 recipes with red wine have it, 4.8 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 13 of our 62 recipes with red wine have it, 3.2 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 8 of our 62 recipes with red wine have it, 4.6 times as often as by chance
 - **[bacon](../ingredients/bacon.md)**: 7 of our 62 recipes with red wine have it, 4.3 times as often as by chance
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes

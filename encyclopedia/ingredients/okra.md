@@ -17,18 +17,18 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 27 recipes with okra have it, 28.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[palm oil](../ingredients/palm-oil.md)**: 7 of our 27 recipes with okra have it, 16.7 times as often as by chance
-- **[eggplant](../ingredients/eggplant.md)**: 6 of our 27 recipes with okra have it, 22.8 times as often as by chance
+- **[scotch bonnet](../ingredients/scotch-bonnet.md)**: 4 of our 27 recipes with okra have it, 28.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[palm oil](../ingredients/palm-oil.md)**: 7 of our 27 recipes with okra have it, 16.8 times as often as by chance
+- **[eggplant](../ingredients/eggplant.md)**: 6 of our 27 recipes with okra have it, 23.0 times as often as by chance
 - **[canned tomato](../ingredients/canned-tomato.md)**: 5 of our 27 recipes with okra have it, 7.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[beef](../ingredients/beef.md)**: 6 of our 27 recipes with okra have it, 10.6 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 7 of our 27 recipes with okra have it, 7.0 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 10 of our 27 recipes with okra have it, 4.3 times as often as by chance
+- **[beef](../ingredients/beef.md)**: 6 of our 27 recipes with okra have it, 10.7 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 7 of our 27 recipes with okra have it, 7.1 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 10 of our 27 recipes with okra have it, 4.2 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 13 of our 27 recipes with okra have it, 2.8 times as often as by chance
-- **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 27 recipes with okra have it, 12.2 times as often as by chance
+- **[peanut butter](../ingredients/peanut-butter.md)**: 4 of our 27 recipes with okra have it, 12.3 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 7 of our 27 recipes with okra have it, 5.0 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 4 of our 27 recipes with okra have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 27 recipes with okra have it, 7.1 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 27 recipes with okra have it, 7.0 times as often as by chance
 - **[lima bean](../ingredients/lima-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[shellfish stock](../ingredients/shellfish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes

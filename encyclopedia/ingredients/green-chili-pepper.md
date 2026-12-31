@@ -18,17 +18,17 @@ piece: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 ## Goes with
 
 - **[cilantro](../ingredients/cilantro.md)**: 37 of our 85 recipes with green chili pepper have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[chile powder](../ingredients/chile-powder.md)**: 22 of our 85 recipes with green chili pepper have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
+- **[chile powder](../ingredients/chile-powder.md)**: 22 of our 85 recipes with green chili pepper have it, 14.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.44)
 - **[turmeric](../ingredients/turmeric.md)**: 26 of our 85 recipes with green chili pepper have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 13 of our 85 recipes with green chili pepper have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[ginger](../ingredients/ginger.md)**: 24 of our 85 recipes with green chili pepper have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 13 of our 85 recipes with green chili pepper have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[ginger](../ingredients/ginger.md)**: 24 of our 85 recipes with green chili pepper have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[cumin](../ingredients/cumin.md)**: 26 of our 85 recipes with green chili pepper have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[garam masala](../ingredients/garam-masala.md)**: 11 of our 85 recipes with green chili pepper have it, 17.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 8 of our 85 recipes with green chili pepper have it, 31.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 11 of our 85 recipes with green chili pepper have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[garam masala](../ingredients/garam-masala.md)**: 11 of our 85 recipes with green chili pepper have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 8 of our 85 recipes with green chili pepper have it, 31.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 11 of our 85 recipes with green chili pepper have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[yogurt](../ingredients/yogurt.md)**: 15 of our 85 recipes with green chili pepper have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 16 of our 85 recipes with green chili pepper have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 43 of our 85 recipes with green chili pepper have it, 2.9 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 43 of our 85 recipes with green chili pepper have it, 3.0 times as often as by chance
 - **[white poppy seed](../ingredients/white-poppy-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.55); not in our own recipes
 - **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes

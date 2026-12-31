@@ -8,12 +8,12 @@ Counted in our own 211 open recipes, so this shows what those cooks do, not a wh
 - [basil](../ingredients/basil.md): in 46 recipes, 8 times as often as in all recipes
 - [oregano](../ingredients/oregano.md): in 31 recipes, 5 times as often as in all recipes
 - [sage](../ingredients/sage.md): in 4 recipes, 4 times as often as in all recipes
-- [rosemary](../ingredients/rosemary.md): in 15 recipes, 2.7 times as often as in all recipes
+- [rosemary](../ingredients/rosemary.md): in 15 recipes, 2.8 times as often as in all recipes
 - [chile flakes](../ingredients/chile-flakes.md): in 8 recipes, 2.6 times as often as in all recipes
 - [parsley](../ingredients/parsley.md): in 33 recipes, 1.9 times as often as in all recipes
 - [mixed herbs](../ingredients/mixed-herbs.md): in 3 recipes, 1.7 times as often as in all recipes
 - [thyme](../ingredients/thyme.md): in 14 recipes, 1.6 times as often as in all recipes
-- [garlic powder](../ingredients/garlic-powder.md): in 9 recipes, 1.5 times as often as in all recipes
+- [garlic powder](../ingredients/garlic-powder.md): in 9 recipes, 1.6 times as often as in all recipes
 
 ## Other ingredients that stand out
 
@@ -45,7 +45,7 @@ Counted in our own 211 open recipes, so this shows what those cooks do, not a wh
 
 ## Methods
 
-- [boil](../methods/boil.md): 46% of the recipes (34% overall)
+- [boil](../methods/boil.md): 46% of the recipes (35% overall)
 - [fry](../methods/fry.md): 38% of the recipes (32% overall)
 - [bake](../methods/bake.md): 28% of the recipes (29% overall)
 - [simmer](../methods/simmer.md): 25% of the recipes (19% overall)

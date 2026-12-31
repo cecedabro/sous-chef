@@ -22,18 +22,18 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 23 of our 84 recipes with apple cider vinegar have it, 14.1 times as often as by chance
-- **[honey](../ingredients/honey.md)**: 27 of our 84 recipes with apple cider vinegar have it, 9.4 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 16 of our 84 recipes with apple cider vinegar have it, 21.0 times as often as by chance
-- **[pork loin](../ingredients/pork-loin.md)**: 9 of our 84 recipes with apple cider vinegar have it, 27.5 times as often as by chance
-- **[molasses](../ingredients/molasses.md)**: 12 of our 84 recipes with apple cider vinegar have it, 14.7 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 23 of our 84 recipes with apple cider vinegar have it, 14.0 times as often as by chance
+- **[honey](../ingredients/honey.md)**: 27 of our 84 recipes with apple cider vinegar have it, 9.5 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 16 of our 84 recipes with apple cider vinegar have it, 21.1 times as often as by chance
+- **[pork loin](../ingredients/pork-loin.md)**: 9 of our 84 recipes with apple cider vinegar have it, 27.7 times as often as by chance
+- **[molasses](../ingredients/molasses.md)**: 12 of our 84 recipes with apple cider vinegar have it, 14.8 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 22 of our 84 recipes with apple cider vinegar have it, 5.0 times as often as by chance
-- **[pork ribs](../ingredients/pork-ribs.md)**: 7 of our 84 recipes with apple cider vinegar have it, 32.1 times as often as by chance
-- **[pork chop](../ingredients/pork-chop.md)**: 7 of our 84 recipes with apple cider vinegar have it, 25.7 times as often as by chance
+- **[pork ribs](../ingredients/pork-ribs.md)**: 7 of our 84 recipes with apple cider vinegar have it, 32.3 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: 8 of our 84 recipes with apple cider vinegar have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 11 of our 84 recipes with apple cider vinegar have it, 11.0 times as often as by chance
-- **[apple cider](../ingredients/apple-cider.md)**: 6 of our 84 recipes with apple cider vinegar have it, 33.0 times as often as by chance
-- **[celery seed](../ingredients/celery-seed.md)**: 4 of our 84 recipes with apple cider vinegar have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[pork chop](../ingredients/pork-chop.md)**: 7 of our 84 recipes with apple cider vinegar have it, 25.9 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 11 of our 84 recipes with apple cider vinegar have it, 11.1 times as often as by chance
+- **[apple cider](../ingredients/apple-cider.md)**: 6 of our 84 recipes with apple cider vinegar have it, 33.2 times as often as by chance
+- **[celery seed](../ingredients/celery-seed.md)**: 4 of our 84 recipes with apple cider vinegar have it, 17.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[red cabbage](../ingredients/red-cabbage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[honey mustard](../ingredients/honey-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

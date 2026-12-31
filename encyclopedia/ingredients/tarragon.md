@@ -17,9 +17,9 @@ decilitre ground: about 32.5 g ([USDA FoodData Central, SR Legacy 2018](../../da
 
 ## Goes with
 
-- **[shallot](../ingredients/shallot.md)**: 6 of our 19 recipes with tarragon have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[olive oil](../ingredients/olive-oil.md)**: 8 of our 19 recipes with tarragon have it, 2.7 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 4 of our 19 recipes with tarragon have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[shallot](../ingredients/shallot.md)**: 6 of our 19 recipes with tarragon have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[olive oil](../ingredients/olive-oil.md)**: 8 of our 19 recipes with tarragon have it, 2.8 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 4 of our 19 recipes with tarragon have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[basil](../ingredients/basil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes
 - **[tarragon vinegar](../ingredients/tarragon-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes

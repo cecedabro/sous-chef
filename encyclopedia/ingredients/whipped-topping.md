@@ -17,7 +17,7 @@ decilitre: about 31.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[milk](../ingredients/milk.md)**: 4 of our 6 recipes with whipped topping have it, 5.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[milk](../ingredients/milk.md)**: 4 of our 6 recipes with whipped topping have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[canned pineapple](../ingredients/canned-pineapple.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); not in our own recipes
 - **[frozen yogurt](../ingredients/frozen-yogurt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[jelly powder](../ingredients/jelly-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes

@@ -26,7 +26,7 @@ piece: about 4 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 ## Goes with
 
 - **[spring onion](../ingredients/spring-onion.md)**: 4 of our 9 recipes with radish have it, 12.9 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 3 of our 9 recipes with radish have it, 6.0 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 3 of our 9 recipes with radish have it, 6.1 times as often as by chance
 - **[hominy](../ingredients/hominy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[cucumber](../ingredients/cucumber.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[sugar snap pea](../ingredients/sugar-snap-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

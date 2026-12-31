@@ -16,11 +16,11 @@ Fresh eggs fried whole with minimal accompaniment. [Wikipedia](https://en.wikipe
 
 ## Goes with
 
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 4 recipes with fried egg have it, 84.1 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 3 of our 4 recipes with fried egg have it, 133.5 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 4 of our 4 recipes with fried egg have it, 84.6 times as often as by chance
+- **[pickle](../ingredients/pickle.md)**: 3 of our 4 recipes with fried egg have it, 134.3 times as often as by chance
 - **[rice](../ingredients/rice.md)**: 4 of our 4 recipes with fried egg have it, 23.9 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 4 recipes with fried egg have it, 21.7 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 4 recipes with fried egg have it, 11.7 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 4 recipes with fried egg have it, 21.8 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 4 recipes with fried egg have it, 11.6 times as often as by chance
 
 ## Nutrition per 100 g
 

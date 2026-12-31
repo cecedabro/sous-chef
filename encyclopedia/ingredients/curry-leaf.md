@@ -8,18 +8,18 @@ Subtropical tree with leaves used culinarily. Latin: *Murraya koenigii*. [Wikipe
 
 ## Goes with
 
-- **[mustard seed](../ingredients/mustard-seed.md)**: 23 of our 32 recipes with curry leaf have it, 73.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[asafoetida](../ingredients/asafoetida.md)**: 12 of our 32 recipes with curry leaf have it, 64.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
-- **[turmeric](../ingredients/turmeric.md)**: 18 of our 32 recipes with curry leaf have it, 16.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
-- **[chile powder](../ingredients/chile-powder.md)**: 13 of our 32 recipes with curry leaf have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 13 of our 32 recipes with curry leaf have it, 22.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 23 of our 32 recipes with curry leaf have it, 74.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[asafoetida](../ingredients/asafoetida.md)**: 12 of our 32 recipes with curry leaf have it, 64.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
+- **[turmeric](../ingredients/turmeric.md)**: 18 of our 32 recipes with curry leaf have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.61)
+- **[chile powder](../ingredients/chile-powder.md)**: 13 of our 32 recipes with curry leaf have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 13 of our 32 recipes with curry leaf have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[cumin](../ingredients/cumin.md)**: 14 of our 32 recipes with curry leaf have it, 6.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 27 of our 32 recipes with curry leaf have it, 4.9 times as often as by chance
-- **[tamarind paste](../ingredients/tamarind-paste.md)**: 4 of our 32 recipes with curry leaf have it, 82.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 7 of our 32 recipes with curry leaf have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
-- **[chana dal](../ingredients/chana-dal.md)**: 4 of our 32 recipes with curry leaf have it, 72.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[tamarind paste](../ingredients/tamarind-paste.md)**: 4 of our 32 recipes with curry leaf have it, 83.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 7 of our 32 recipes with curry leaf have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[chana dal](../ingredients/chana-dal.md)**: 4 of our 32 recipes with curry leaf have it, 72.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 10 of our 32 recipes with curry leaf have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[ghee](../ingredients/ghee.md)**: 7 of our 32 recipes with curry leaf have it, 15.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[ghee](../ingredients/ghee.md)**: 7 of our 32 recipes with curry leaf have it, 15.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[dried red chili](../ingredients/dried-red-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 2 of our own recipes
 - **[black lentil](../ingredients/black-lentil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 2 of our own recipes

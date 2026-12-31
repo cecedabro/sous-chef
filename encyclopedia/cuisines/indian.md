@@ -8,7 +8,7 @@ Counted in our own 198 open recipes, so this shows what those cooks do, not a wh
 - [fenugreek leaf](../ingredients/fenugreek-leaf.md): in 6 recipes, 18 times as often as in all recipes
 - [chaat masala](../ingredients/chaat-masala.md): in 3 recipes, 18 times as often as in all recipes
 - [garam masala](../ingredients/garam-masala.md): in 26 recipes, 17 times as often as in all recipes
-- [asafoetida](../ingredients/asafoetida.md): in 19 recipes, 16 times as often as in all recipes
+- [asafoetida](../ingredients/asafoetida.md): in 19 recipes, 17 times as often as in all recipes
 - [black cardamom](../ingredients/black-cardamom.md): in 4 recipes, 16 times as often as in all recipes
 - [mustard seed](../ingredients/mustard-seed.md): in 27 recipes, 14 times as often as in all recipes
 - [chile powder](../ingredients/chile-powder.md): in 50 recipes, 14 times as often as in all recipes
@@ -19,8 +19,8 @@ Counted in our own 198 open recipes, so this shows what those cooks do, not a wh
 
 ## Other ingredients that stand out
 
-- [paneer](../ingredients/paneer.md): in 4 recipes, and in no other cuisine we have
 - [moong dal](../ingredients/moong-dal.md): in 3 recipes, and in no other cuisine we have
+- [paneer](../ingredients/paneer.md): in 4 recipes, and in no other cuisine we have
 - [tamarind paste](../ingredients/tamarind-paste.md): in 6 recipes, 20 times as often as in all recipes
 - [mustard oil](../ingredients/mustard-oil.md): in 4 recipes, 19 times as often as in all recipes
 - [ginger garlic paste](../ingredients/ginger-garlic-paste.md): in 10 recipes, 17 times as often as in all recipes
@@ -48,7 +48,7 @@ Counted in our own 198 open recipes, so this shows what those cooks do, not a wh
 ## Methods
 
 - [fry](../methods/fry.md): 58% of the recipes (32% overall)
-- [boil](../methods/boil.md): 39% of the recipes (34% overall)
+- [boil](../methods/boil.md): 39% of the recipes (35% overall)
 - [simmer](../methods/simmer.md): 22% of the recipes (19% overall)
 - [bake](../methods/bake.md): 17% of the recipes (29% overall)
 - [reduce](../methods/reduce.md): 14% of the recipes (15% overall)

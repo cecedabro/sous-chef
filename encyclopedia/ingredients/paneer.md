@@ -21,7 +21,7 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[turmeric](../ingredients/turmeric.md)**: 3 of our 4 recipes with paneer have it, 22.2 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 3 of our 4 recipes with paneer have it, 22.4 times as often as by chance
 
 ## Cuisines that use it most
 

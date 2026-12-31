@@ -33,15 +33,15 @@ piece: about 272 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/u
 - **[chicken stock](../ingredients/chicken-stock.md)**: 18 of our 107 recipes with chicken breast have it, 4.9 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 36 of our 107 recipes with chicken breast have it, 2.2 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 12 of our 107 recipes with chicken breast have it, 3.3 times as often as by chance
-- **[rapeseed oil](../ingredients/rapeseed-oil.md)**: 6 of our 107 recipes with chicken breast have it, 5.5 times as often as by chance
+- **[rapeseed oil](../ingredients/rapeseed-oil.md)**: 6 of our 107 recipes with chicken breast have it, 5.6 times as often as by chance
 - **[parmesan](../ingredients/parmesan.md)**: 10 of our 107 recipes with chicken breast have it, 3.3 times as often as by chance
-- **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 107 recipes with chicken breast have it, 7.2 times as often as by chance
+- **[monterey jack](../ingredients/monterey-jack.md)**: 4 of our 107 recipes with chicken breast have it, 7.3 times as often as by chance
 - **[cherry tomato](../ingredients/cherry-tomato.md)**: 3 of our 107 recipes with chicken breast have it, 10.0 times as often as by chance
 - **[croutons](../ingredients/croutons.md)**: 3 of our 107 recipes with chicken breast have it, 9.3 times as often as by chance
 - **[curry powder](../ingredients/curry-powder.md)**: 7 of our 107 recipes with chicken breast have it, 3.5 times as often as by chance
 - **[crème fraîche](../ingredients/creme-fraiche.md)**: 4 of our 107 recipes with chicken breast have it, 5.8 times as often as by chance
-- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 107 recipes with chicken breast have it, 7.6 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 3 of our 107 recipes with chicken breast have it, 7.6 times as often as by chance
+- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 107 recipes with chicken breast have it, 7.7 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 3 of our 107 recipes with chicken breast have it, 7.7 times as often as by chance
 - **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[coconut milk](../ingredients/coconut-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[cream of chicken soup](../ingredients/cream-of-chicken-soup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

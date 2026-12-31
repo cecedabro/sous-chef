@@ -13,12 +13,12 @@ Pure cocoa mass in liquid, semi-liquid, solid or semi-solid form. [Wikipedia](ht
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 6 of our 9 recipes with cocoa mass have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 6 of our 9 recipes with cocoa mass have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[egg](../ingredients/egg.md)**: 8 of our 9 recipes with cocoa mass have it, 4.5 times as often as by chance
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 9 recipes with cocoa mass have it, 45.4 times as often as by chance
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 3 of our 9 recipes with cocoa mass have it, 45.6 times as often as by chance
 - **[margarine](../ingredients/margarine.md)**: 4 of our 9 recipes with cocoa mass have it, 13.4 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 4 of our 9 recipes with cocoa mass have it, 8.4 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 9 recipes with cocoa mass have it, 11.3 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 4 of our 9 recipes with cocoa mass have it, 8.5 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 3 of our 9 recipes with cocoa mass have it, 11.2 times as often as by chance
 - **[chocolate](../ingredients/chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[coffee extract](../ingredients/coffee-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[dark chocolate](../ingredients/dark-chocolate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes

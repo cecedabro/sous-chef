@@ -18,8 +18,8 @@ Meat of domestic sheep. [Wikipedia](https://en.wikipedia.org/wiki/Lamb_and_mutto
 
 ## Goes with
 
-- **[cloves](../ingredients/cloves.md)**: 3 of our 6 recipes with mutton have it, 16.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[beef](../ingredients/beef.md)**: 3 of our 6 recipes with mutton have it, 23.9 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 6 recipes with mutton have it, 16.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[beef](../ingredients/beef.md)**: 3 of our 6 recipes with mutton have it, 24.0 times as often as by chance
 - **[cardamom](../ingredients/cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); not in our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes
 - **[black cardamom](../ingredients/black-cardamom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes

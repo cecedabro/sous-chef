@@ -21,14 +21,14 @@ tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[pork loin](../ingredients/pork-loin.md)**: 5 of our 55 recipes with dijon mustard have it, 23.4 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 7 of our 55 recipes with dijon mustard have it, 10.7 times as often as by chance
-- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 3 of our 55 recipes with dijon mustard have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[pork loin](../ingredients/pork-loin.md)**: 5 of our 55 recipes with dijon mustard have it, 23.5 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 7 of our 55 recipes with dijon mustard have it, 10.8 times as often as by chance
+- **[red wine vinegar](../ingredients/red-wine-vinegar.md)**: 3 of our 55 recipes with dijon mustard have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 7 of our 55 recipes with dijon mustard have it, 6.5 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 12 of our 55 recipes with dijon mustard have it, 3.0 times as often as by chance
-- **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 55 recipes with dijon mustard have it, 13.3 times as often as by chance
+- **[hamburger bun](../ingredients/hamburger-bun.md)**: 3 of our 55 recipes with dijon mustard have it, 13.4 times as often as by chance
 - **[mayonnaise](../ingredients/mayonnaise.md)**: 6 of our 55 recipes with dijon mustard have it, 5.0 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 4 of our 55 recipes with dijon mustard have it, 8.0 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 4 of our 55 recipes with dijon mustard have it, 8.1 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 9 of our 55 recipes with dijon mustard have it, 3.1 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 7 of our 55 recipes with dijon mustard have it, 3.7 times as often as by chance
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 5 of our 55 recipes with dijon mustard have it, 5.0 times as often as by chance

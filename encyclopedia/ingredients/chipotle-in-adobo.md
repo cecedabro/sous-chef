@@ -4,8 +4,8 @@
 
 ## Goes with
 
-- **[adobo sauce](../ingredients/adobo-sauce.md)**: 6 of our 8 recipes with chipotle in adobo have it, 385.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 8 recipes with chipotle in adobo have it, 17.2 times as often as by chance
+- **[adobo sauce](../ingredients/adobo-sauce.md)**: 6 of our 8 recipes with chipotle in adobo have it, 387.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.56)
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 8 recipes with chipotle in adobo have it, 17.3 times as often as by chance
 - **[ancho chile powder](../ingredients/ancho-chile-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[cilantro](../ingredients/cilantro.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes
 - **[hominy](../ingredients/hominy.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

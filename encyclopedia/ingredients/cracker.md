@@ -23,6 +23,7 @@ piece: about 3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sources/usd
 
 ## Goes with
 
+- **[potato](../ingredients/potato.md)**: 5 of our 13 recipes with cracker have it, 5.3 times as often as by chance
 - **[brie](../ingredients/brie.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[mixed vegetables](../ingredients/mixed-vegetables.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -77,7 +78,7 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 [Britannica topic/cracker](https://www.britannica.com/topic/cracker)
 
-## Recipes (11)
+## Recipes (13)
 
 - [Cheese and Crackers](../../catalogue/recipes/c/cheese-and-crackers.md)
 - [Pineapple Side Dish](../../catalogue/recipes/p/pineapple-side-dish.md)
@@ -85,8 +86,8 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 - [Glazed Onion Canapes](../../catalogue/recipes/g/glazed-onion-canapes.md)
 - [Chicken Mull](../../catalogue/recipes/c/chicken-mull.md)
 - [Potato Meat Loaf](../../catalogue/recipes/p/potato-meat-loaf.md)
+- [Fish Chowder](../../catalogue/boston/fish-chowder.md)
 - [Egg Pie](../../catalogue/recipes/e/egg-pie.md)
-- [Stuffed Portabella Mushrooms](../../catalogue/recipes/s/stuffed-portabella-mushrooms.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

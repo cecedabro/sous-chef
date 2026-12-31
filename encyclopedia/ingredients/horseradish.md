@@ -22,9 +22,11 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[dill](../ingredients/dill.md)**: 3 of our 12 recipes with horseradish have it, 19.3 times as often as by chance
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 12 recipes with horseradish have it, 12.9 times as often as by chance
-- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 12 recipes with horseradish have it, 7.2 times as often as by chance
+- **[dill](../ingredients/dill.md)**: 3 of our 13 recipes with horseradish have it, 17.9 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 13 recipes with horseradish have it, 11.8 times as often as by chance
+- **[vinegar](../ingredients/vinegar.md)**: 3 of our 13 recipes with horseradish have it, 9.6 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 4 of our 13 recipes with horseradish have it, 5.9 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 3 of our 13 recipes with horseradish have it, 6.7 times as often as by chance
 - **[remoulade](../ingredients/remoulade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[corn syrup](../ingredients/corn-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes
@@ -94,7 +96,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica plant/horseradish](https://www.britannica.com/plant/horseradish) · [GBIF 3041022](https://www.gbif.org/species/3041022) · [NCBI taxonomy 3704](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3704) · [Plants For A Future Armoracia rusticana](https://pfaf.org/user/Plant.aspx?LatinName=Armoracia%20rusticana) · [World Flora Online wfo-0000549445](https://www.worldfloraonline.org/taxon/wfo-0000549445)
 
-## Recipes (12)
+## Recipes (13)
 
 - [Dillesaus](../../catalogue/recipes/nl/dillesaus.md)
 - [Bloody Mary Mix](../../catalogue/public-domain/bloody-mary-mix.md)

@@ -21,9 +21,9 @@ piece: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[cheddar](../ingredients/cheddar.md)**: 3 of our 8 recipes with tortilla chips have it, 26.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 8 recipes with tortilla chips have it, 20.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 8 recipes with tortilla chips have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[cheddar](../ingredients/cheddar.md)**: 3 of our 8 recipes with tortilla chips have it, 26.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 8 recipes with tortilla chips have it, 20.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 8 recipes with tortilla chips have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[taco seasoning](../ingredients/taco-seasoning.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[salsa](../ingredients/salsa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes

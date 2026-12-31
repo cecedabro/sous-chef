@@ -29,13 +29,13 @@ slice: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[parmesan](../ingredients/parmesan.md)**: 8 of our 11 recipes with italian sausage have it, 25.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[parmesan](../ingredients/parmesan.md)**: 8 of our 11 recipes with italian sausage have it, 25.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 11 recipes with italian sausage have it, 14.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 11 recipes with italian sausage have it, 20.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 11 recipes with italian sausage have it, 20.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
 - **[tomato paste](../ingredients/tomato-paste.md)**: 6 of our 11 recipes with italian sausage have it, 14.8 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 4 of our 11 recipes with italian sausage have it, 12.9 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 3 of our 11 recipes with italian sausage have it, 7.9 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 4 of our 11 recipes with italian sausage have it, 13.0 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 3 of our 11 recipes with italian sausage have it, 7.9 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 3 of our 11 recipes with italian sausage have it, 7.6 times as often as by chance
 - **[shrimp](../ingredients/shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[pepperoni](../ingredients/pepperoni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes
 - **[broccoli rabe](../ingredients/broccoli-rabe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes

@@ -14,7 +14,7 @@ Counted in our own 25 open recipes, so this shows what those cooks do, not a who
 
 ## Other ingredients that stand out
 
-- [phyllo dough](../ingredients/phyllo-dough.md): in 3 recipes, 69 times as often as in all recipes
+- [phyllo dough](../ingredients/phyllo-dough.md): in 3 recipes, 70 times as often as in all recipes
 - [pistachio](../ingredients/pistachio.md): in 3 recipes, 29 times as often as in all recipes
 - [yogurt](../ingredients/yogurt.md): in 5 recipes, 9 times as often as in all recipes
 - [green bell pepper](../ingredients/green-bell-pepper.md): in 3 recipes, 5 times as often as in all recipes
@@ -22,7 +22,7 @@ Counted in our own 25 open recipes, so this shows what those cooks do, not a who
 - [rice](../ingredients/rice.md): in 3 recipes, 2.9 times as often as in all recipes
 - [olive oil](../ingredients/olive-oil.md): in 8 recipes, 2.1 times as often as in all recipes
 - [tomato](../ingredients/tomato.md): in 4 recipes, 1.8 times as often as in all recipes
-- [sugar](../ingredients/sugar.md): in 10 recipes, 1.7 times as often as in all recipes
+- [sugar](../ingredients/sugar.md): in 10 recipes, 1.8 times as often as in all recipes
 - [water](../ingredients/water.md): in 9 recipes, 1.5 times as often as in all recipes
 
 ## Flavours that return in threes
@@ -31,7 +31,7 @@ Counted in our own 25 open recipes, so this shows what those cooks do, not a who
 
 ## Methods
 
-- [boil](../methods/boil.md): 52% of the recipes (34% overall)
+- [boil](../methods/boil.md): 52% of the recipes (35% overall)
 - [fry](../methods/fry.md): 36% of the recipes (32% overall)
 - [bake](../methods/bake.md): 32% of the recipes (29% overall)
 - [melt](../methods/melt.md): 24% of the recipes (14% overall)

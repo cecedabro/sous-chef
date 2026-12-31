@@ -29,15 +29,14 @@ Chocolate with high cocoa percentages. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 23 recipes with dark chocolate have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cocoa powder](../ingredients/cocoa-powder.md)**: 5 of our 23 recipes with dark chocolate have it, 15.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[flour](../ingredients/flour.md)**: 12 of our 23 recipes with dark chocolate have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 9 of our 23 recipes with dark chocolate have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cocoa powder](../ingredients/cocoa-powder.md)**: 5 of our 23 recipes with dark chocolate have it, 15.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[egg](../ingredients/egg.md)**: 14 of our 23 recipes with dark chocolate have it, 3.1 times as often as by chance
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 4 of our 23 recipes with dark chocolate have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[baking soda](../ingredients/baking-soda.md)**: 5 of our 23 recipes with dark chocolate have it, 7.2 times as often as by chance
 - **[brown sugar](../ingredients/brown-sugar.md)**: 5 of our 23 recipes with dark chocolate have it, 4.4 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 23 recipes with dark chocolate have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[banana](../ingredients/banana.md)**: 3 of our 23 recipes with dark chocolate have it, 7.8 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 3 of our 23 recipes with dark chocolate have it, 7.9 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 5 of our 23 recipes with dark chocolate have it, 4.1 times as often as by chance
 - **[cocoa butter](../ingredients/cocoa-butter.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes

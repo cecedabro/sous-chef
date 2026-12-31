@@ -11,10 +11,6 @@ Water from a mineral spring. [Wikipedia](https://en.wikipedia.org/wiki/Mineral_w
 - vegan: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 - vegetarian: yes ([Open Food Facts, the ingredient taxonomy](../../data/sources/open-food-facts/source.yaml), made by volunteers)
 
-## Goes with
-
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
-
 ## Nutrition per 100 g
 
 Spring water, bottled (as-sold; same food).

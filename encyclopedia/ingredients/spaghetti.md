@@ -23,15 +23,15 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[marinara sauce](../ingredients/marinara-sauce.md)**: 4 of our 34 recipes with spaghetti have it, 41.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[marinara sauce](../ingredients/marinara-sauce.md)**: 4 of our 34 recipes with spaghetti have it, 42.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[parmesan](../ingredients/parmesan.md)**: 11 of our 34 recipes with spaghetti have it, 11.3 times as often as by chance
-- **[pecorino](../ingredients/pecorino.md)**: 4 of our 34 recipes with spaghetti have it, 34.0 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 7 of our 34 recipes with spaghetti have it, 7.3 times as often as by chance
+- **[pecorino](../ingredients/pecorino.md)**: 4 of our 34 recipes with spaghetti have it, 34.2 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 7 of our 34 recipes with spaghetti have it, 7.4 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 14 of our 34 recipes with spaghetti have it, 2.7 times as often as by chance
-- **[capers](../ingredients/capers.md)**: 3 of our 34 recipes with spaghetti have it, 15.1 times as often as by chance
-- **[chile flakes](../ingredients/chile-flakes.md)**: 4 of our 34 recipes with spaghetti have it, 8.1 times as often as by chance
+- **[capers](../ingredients/capers.md)**: 3 of our 34 recipes with spaghetti have it, 15.2 times as often as by chance
+- **[chile flakes](../ingredients/chile-flakes.md)**: 4 of our 34 recipes with spaghetti have it, 8.2 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 9 of our 34 recipes with spaghetti have it, 3.2 times as often as by chance
-- **[ham](../ingredients/ham.md)**: 3 of our 34 recipes with spaghetti have it, 8.5 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 3 of our 34 recipes with spaghetti have it, 8.6 times as often as by chance
 - **[tomato sauce](../ingredients/tomato-sauce.md)**: 3 of our 34 recipes with spaghetti have it, 7.7 times as often as by chance
 - **[snow pea](../ingredients/snow-pea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[meatball](../ingredients/meatball.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

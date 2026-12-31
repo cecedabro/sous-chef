@@ -13,8 +13,7 @@ Candied cherries. [Wikipedia](https://en.wikipedia.org/wiki/Glace_cherries) · [
 ## Goes with
 
 - **[baking powder](../ingredients/baking-powder.md)**: 3 of our 5 recipes with candied cherry have it, 11.4 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 4 of our 5 recipes with candied cherry have it, 4.0 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 3 of our 5 recipes with candied cherry have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[egg](../ingredients/egg.md)**: 4 of our 5 recipes with candied cherry have it, 4.1 times as often as by chance
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.63); in 1 of our own recipes
 - **[sultana](../ingredients/sultana.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes
 - **[citron](../ingredients/citron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes

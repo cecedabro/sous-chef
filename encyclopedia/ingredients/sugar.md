@@ -17,18 +17,18 @@ decilitre: about 85.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 197 of our 1058 recipes with sugar have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[flour](../ingredients/flour.md)**: 389 of our 1058 recipes with sugar have it, 1.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[baking soda](../ingredients/baking-soda.md)**: 90 of our 1058 recipes with sugar have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[baking powder](../ingredients/baking-powder.md)**: 162 of our 1058 recipes with sugar have it, 2.9 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 375 of our 1058 recipes with sugar have it, 1.8 times as often as by chance
-- **[milk](../ingredients/milk.md)**: 257 of our 1058 recipes with sugar have it, 2.1 times as often as by chance
-- **[cinnamon](../ingredients/cinnamon.md)**: 190 of our 1058 recipes with sugar have it, 2.2 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 70 of our 1058 recipes with sugar have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[dry yeast](../ingredients/dry-yeast.md)**: 62 of our 1058 recipes with sugar have it, 3.0 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 67 of our 1058 recipes with sugar have it, 2.5 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 63 of our 1058 recipes with sugar have it, 2.5 times as often as by chance
-- **[yeast](../ingredients/yeast.md)**: 40 of our 1058 recipes with sugar have it, 3.1 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 197 of our 1059 recipes with sugar have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[baking soda](../ingredients/baking-soda.md)**: 90 of our 1059 recipes with sugar have it, 2.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[baking powder](../ingredients/baking-powder.md)**: 162 of our 1059 recipes with sugar have it, 2.9 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 375 of our 1059 recipes with sugar have it, 1.8 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 258 of our 1059 recipes with sugar have it, 2.0 times as often as by chance
+- **[cinnamon](../ingredients/cinnamon.md)**: 190 of our 1059 recipes with sugar have it, 2.3 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 70 of our 1059 recipes with sugar have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[dry yeast](../ingredients/dry-yeast.md)**: 62 of our 1059 recipes with sugar have it, 3.0 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 67 of our 1059 recipes with sugar have it, 2.5 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 63 of our 1059 recipes with sugar have it, 2.5 times as often as by chance
+- **[yeast](../ingredients/yeast.md)**: 40 of our 1059 recipes with sugar have it, 3.1 times as often as by chance
+- **[cream of tartar](../ingredients/cream-of-tartar.md)**: 24 of our 1059 recipes with sugar have it, 3.8 times as often as by chance
 - **[absinthe](../ingredients/absinthe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[bitters](../ingredients/bitters.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[champagne](../ingredients/champagne.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
@@ -108,7 +108,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/sugar-chemical-compound](https://www.britannica.com/topic/sugar-chemical-compound)
 
-## Recipes (1058)
+## Recipes (1059)
 
 - [Nigerian Pito](../../catalogue/recipes/n/nigerian-pito.md)
 - [Appelstroop](../../catalogue/recipes/nl/appelstroop.md)

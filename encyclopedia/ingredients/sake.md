@@ -21,8 +21,8 @@ decilitre: about 98.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 10 recipes with sake have it, 18.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[mirin](../ingredients/mirin.md)**: 3 of our 10 recipes with sake have it, 126.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 10 recipes with sake have it, 18.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[mirin](../ingredients/mirin.md)**: 3 of our 10 recipes with sake have it, 127.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.69)
 - **[spring onion](../ingredients/spring-onion.md)**: 4 of our 10 recipes with sake have it, 11.6 times as often as by chance
 - **[ginger](../ingredients/ginger.md)**: 3 of our 10 recipes with sake have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.62); not in our own recipes

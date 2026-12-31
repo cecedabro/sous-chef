@@ -18,14 +18,14 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[bean sprout](../ingredients/bean-sprout.md)**: 16 of our 160 recipes with spring onion have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[sesame oil](../ingredients/sesame-oil.md)**: 16 of our 160 recipes with spring onion have it, 11.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[sesame oil](../ingredients/sesame-oil.md)**: 16 of our 160 recipes with spring onion have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[soy sauce](../ingredients/soy-sauce.md)**: 27 of our 160 recipes with spring onion have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 11 of our 160 recipes with spring onion have it, 16.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[ginger](../ingredients/ginger.md)**: 30 of our 160 recipes with spring onion have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[fish sauce](../ingredients/fish-sauce.md)**: 12 of our 160 recipes with spring onion have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 11 of our 160 recipes with spring onion have it, 16.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[ginger](../ingredients/ginger.md)**: 30 of our 160 recipes with spring onion have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 12 of our 160 recipes with spring onion have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 14 of our 160 recipes with spring onion have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[shrimp](../ingredients/shrimp.md)**: 12 of our 160 recipes with spring onion have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 6 of our 160 recipes with spring onion have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 6 of our 160 recipes with spring onion have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[chicken](../ingredients/chicken.md)**: 18 of our 160 recipes with spring onion have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[napa cabbage](../ingredients/napa-cabbage.md)**: 4 of our 160 recipes with spring onion have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[cucumber](../ingredients/cucumber.md)**: 14 of our 160 recipes with spring onion have it, 5.7 times as often as by chance

@@ -21,15 +21,14 @@ decilitre: about 86.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 51 of our 63 recipes with shortening have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[baking powder](../ingredients/baking-powder.md)**: 26 of our 63 recipes with shortening have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[baking powder](../ingredients/baking-powder.md)**: 26 of our 63 recipes with shortening have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[egg](../ingredients/egg.md)**: 36 of our 63 recipes with shortening have it, 2.9 times as often as by chance
-- **[baking soda](../ingredients/baking-soda.md)**: 9 of our 63 recipes with shortening have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[milk](../ingredients/milk.md)**: 24 of our 63 recipes with shortening have it, 3.3 times as often as by chance
-- **[cream of tartar](../ingredients/cream-of-tartar.md)**: 6 of our 63 recipes with shortening have it, 15.7 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 14 of our 63 recipes with shortening have it, 3.6 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 9 of our 63 recipes with shortening have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[milk](../ingredients/milk.md)**: 24 of our 63 recipes with shortening have it, 3.2 times as often as by chance
+- **[cream of tartar](../ingredients/cream-of-tartar.md)**: 6 of our 63 recipes with shortening have it, 15.8 times as often as by chance
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 14 of our 63 recipes with shortening have it, 3.7 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 14 of our 63 recipes with shortening have it, 2.8 times as often as by chance
-- **[cornmeal](../ingredients/cornmeal.md)**: 5 of our 63 recipes with shortening have it, 6.9 times as often as by chance
+- **[cornmeal](../ingredients/cornmeal.md)**: 5 of our 63 recipes with shortening have it, 7.0 times as often as by chance
 - **[walnut](../ingredients/walnut.md)**: 5 of our 63 recipes with shortening have it, 5.5 times as often as by chance
 - **[orange zest](../ingredients/orange-zest.md)**: 3 of our 63 recipes with shortening have it, 8.5 times as often as by chance
 - **[dry yeast](../ingredients/dry-yeast.md)**: 5 of our 63 recipes with shortening have it, 4.1 times as often as by chance

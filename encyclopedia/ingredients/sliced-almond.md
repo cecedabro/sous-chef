@@ -18,10 +18,10 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[cardamom](../ingredients/cardamom.md)**: 3 of our 17 recipes with sliced almond have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[raisin](../ingredients/raisin.md)**: 5 of our 17 recipes with sliced almond have it, 11.6 times as often as by chance
-- **[currant](../ingredients/currant.md)**: 3 of our 17 recipes with sliced almond have it, 34.0 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 5 of our 17 recipes with sliced almond have it, 11.7 times as often as by chance
+- **[currant](../ingredients/currant.md)**: 3 of our 17 recipes with sliced almond have it, 34.2 times as often as by chance
 - **[sour cream](../ingredients/sour-cream.md)**: 3 of our 17 recipes with sliced almond have it, 8.9 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 3 of our 17 recipes with sliced almond have it, 6.8 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 3 of our 17 recipes with sliced almond have it, 6.7 times as often as by chance
 - **[amaretto](../ingredients/amaretto.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[almond extract](../ingredients/almond-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[ramen noodle](../ingredients/ramen-noodle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes

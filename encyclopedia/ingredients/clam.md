@@ -19,10 +19,10 @@ Common name for several kinds of bivalve molluscs. [Wikipedia](https://en.wikipe
 
 ## Goes with
 
-- **[salt pork](../ingredients/salt-pork.md)**: 3 of our 10 recipes with clam have it, 198.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[salt pork](../ingredients/salt-pork.md)**: 3 of our 10 recipes with clam have it, 199.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[potato](../ingredients/potato.md)**: 6 of our 10 recipes with clam have it, 8.3 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 3 of our 10 recipes with clam have it, 8.7 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 3 of our 10 recipes with clam have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[celery](../ingredients/celery.md)**: 3 of our 10 recipes with clam have it, 8.3 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 3 of our 10 recipes with clam have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); in 1 of our own recipes
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 1 of our own recipes
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

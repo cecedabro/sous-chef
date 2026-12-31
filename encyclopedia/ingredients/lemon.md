@@ -17,17 +17,17 @@ piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[orange](../ingredients/orange.md)**: 22 of our 183 recipes with lemon have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
-- **[sparkling water](../ingredients/sparkling-water.md)**: 7 of our 183 recipes with lemon have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[orange](../ingredients/orange.md)**: 22 of our 183 recipes with lemon have it, 11.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[sparkling water](../ingredients/sparkling-water.md)**: 7 of our 183 recipes with lemon have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[white wine](../ingredients/white-wine.md)**: 14 of our 183 recipes with lemon have it, 4.1 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 27 of our 183 recipes with lemon have it, 1.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[mint](../ingredients/mint.md)**: 9 of our 183 recipes with lemon have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[salmon](../ingredients/salmon.md)**: 5 of our 183 recipes with lemon have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[orange liqueur](../ingredients/orange-liqueur.md)**: 3 of our 183 recipes with lemon have it, 12.6 times as often as by chance
+- **[salmon](../ingredients/salmon.md)**: 5 of our 183 recipes with lemon have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[orange liqueur](../ingredients/orange-liqueur.md)**: 3 of our 183 recipes with lemon have it, 12.7 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 14 of our 183 recipes with lemon have it, 2.5 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 16 of our 183 recipes with lemon have it, 2.3 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 12 of our 183 recipes with lemon have it, 2.5 times as often as by chance
-- **[whisky](../ingredients/whisky.md)**: 3 of our 183 recipes with lemon have it, 8.4 times as often as by chance
+- **[whisky](../ingredients/whisky.md)**: 3 of our 183 recipes with lemon have it, 8.5 times as often as by chance
 - **[lime](../ingredients/lime.md)**: 6 of our 183 recipes with lemon have it, 2.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[herbal tea](../ingredients/herbal-tea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[tartar sauce](../ingredients/tartar-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes

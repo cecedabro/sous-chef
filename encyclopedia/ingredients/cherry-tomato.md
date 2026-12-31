@@ -17,7 +17,7 @@ piece: about 95 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[zucchini](../ingredients/zucchini.md)**: 4 of our 13 recipes with cherry tomato have it, 38.5 times as often as by chance
+- **[zucchini](../ingredients/zucchini.md)**: 4 of our 13 recipes with cherry tomato have it, 38.7 times as often as by chance
 - **[chicken breast](../ingredients/chicken-breast.md)**: 3 of our 13 recipes with cherry tomato have it, 10.0 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 3 of our 13 recipes with cherry tomato have it, 6.7 times as often as by chance
 - **[bocconcini](../ingredients/bocconcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

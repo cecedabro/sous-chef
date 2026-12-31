@@ -18,7 +18,7 @@ Sauce of French cuisine. [Wikipedia](https://en.wikipedia.org/wiki/Béchamel_sau
 
 ## Goes with
 
-- **[parmesan](../ingredients/parmesan.md)**: 3 of our 8 recipes with bechamel have it, 13.0 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 3 of our 8 recipes with bechamel have it, 13.1 times as often as by chance
 - **[bolognese sauce](../ingredients/bolognese-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes

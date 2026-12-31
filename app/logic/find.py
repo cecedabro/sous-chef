@@ -13,7 +13,7 @@ from engine.homemade import Homemade
 from engine.knowledge import DB
 from engine.matching import words
 from engine.portion import Line, weigh
-from engine.recipe_text import MEALS, SOUP_WORDS, is_soup, meal_of, read_recipe, read_warnings, total_minutes
+from engine.recipe_text import MEALS, SOUPS_ANYWAY, SOUP_WORDS, is_soup, meal_of, read_recipe, read_warnings, total_minutes
 from engine.safety import Safety
 from engine.words import Words
 
@@ -107,10 +107,11 @@ class Finder:
         text = re.sub(r'(?i)\b(\w{2,}?)-?(?:soep|soup)(?:en|s)?\b', apart, text)
         dishes = [w for w in DISH_WORDS if re.search(rf'(?i)\b{w}\b(?![\s-]*noodle)', text)]
         soup = SOUP_WORDS & set(words(text))
-        for w in (*SOUP_WORDS, *dishes):
+        names = [n for n in SOUPS_ANYWAY if re.search(rf'(?i)\b{n}\b', text)]          # "scotch broth" is no whisky with stock
+        for w in (*SOUP_WORDS, *dishes, *names):
             text = re.sub(rf'(?i)\b{w}\b', ' ', text)
         found, rest, either = self.read(text)
-        return found, [*rest, *dishes, *(['soup'] if soup else [])], either
+        return found, [*rest, *(w for n in names for w in n.split()), *dishes, *(['soup'] if soup else [])], either
 
     def title_has(self, recipe):
         if recipe not in self._title_has:

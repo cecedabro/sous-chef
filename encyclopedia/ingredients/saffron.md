@@ -12,18 +12,18 @@ decilitre: about 14.2 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[cardamom](../ingredients/cardamom.md)**: 7 of our 32 recipes with saffron have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[ghee](../ingredients/ghee.md)**: 6 of our 32 recipes with saffron have it, 13.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[cardamom](../ingredients/cardamom.md)**: 7 of our 32 recipes with saffron have it, 12.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[ghee](../ingredients/ghee.md)**: 6 of our 32 recipes with saffron have it, 13.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[rice](../ingredients/rice.md)**: 8 of our 32 recipes with saffron have it, 6.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 32 recipes with saffron have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[cashew](../ingredients/cashew.md)**: 4 of our 32 recipes with saffron have it, 22.2 times as often as by chance
-- **[cloves](../ingredients/cloves.md)**: 7 of our 32 recipes with saffron have it, 7.3 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 5 of our 32 recipes with saffron have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[basmati rice](../ingredients/basmati-rice.md)**: 3 of our 32 recipes with saffron have it, 19.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[cashew](../ingredients/cashew.md)**: 4 of our 32 recipes with saffron have it, 22.4 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 7 of our 32 recipes with saffron have it, 7.2 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 5 of our 32 recipes with saffron have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[chicken](../ingredients/chicken.md)**: 7 of our 32 recipes with saffron have it, 6.4 times as often as by chance
 - **[almond](../ingredients/almond.md)**: 3 of our 32 recipes with saffron have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[green chili pepper](../ingredients/green-chili-pepper.md)**: 4 of our 32 recipes with saffron have it, 6.8 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 8 of our 32 recipes with saffron have it, 2.9 times as often as by chance
-- **[raisin](../ingredients/raisin.md)**: 4 of our 32 recipes with saffron have it, 4.9 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 4 of our 32 recipes with saffron have it, 5.0 times as often as by chance
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[khoya](../ingredients/khoya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

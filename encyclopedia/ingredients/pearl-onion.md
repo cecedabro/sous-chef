@@ -29,8 +29,8 @@ piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[bacon](../ingredients/bacon.md)**: 4 of our 4 recipes with pearl onion have it, 38.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 4 recipes with pearl onion have it, 16.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[bacon](../ingredients/bacon.md)**: 4 of our 4 recipes with pearl onion have it, 38.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 4 recipes with pearl onion have it, 16.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[mortadella](../ingredients/mortadella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[salami](../ingredients/salami.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes
 - **[pepperoncini](../ingredients/pepperoncini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes

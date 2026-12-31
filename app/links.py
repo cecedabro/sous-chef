@@ -4,7 +4,7 @@ from pathlib import Path
 
 PAGES = ((r'encyclopedia/(ingredients|mixes|cuisines|methods)/(.+)\.md', r'/learn/\1/\2'),
          (r'catalogue/recipes/(.+)\.md', r'/recipe/\1'),
-         (r'catalogue/((?:own|public-domain)/.+)\.md', r'/recipe/\1'),
+         (r'catalogue/((?:own|public-domain|boston)/.+)\.md', r'/recipe/\1'),
          (r'data/sources/(.+)/source\.yaml', r'/sources#\1'))
 
 

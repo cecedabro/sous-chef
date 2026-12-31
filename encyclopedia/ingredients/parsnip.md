@@ -17,9 +17,9 @@ piece: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 7 of our 12 recipes with parsnip have it, 9.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[leek](../ingredients/leek.md)**: 3 of our 12 recipes with parsnip have it, 15.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 12 recipes with parsnip have it, 3.2 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 7 of our 12 recipes with parsnip have it, 9.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[leek](../ingredients/leek.md)**: 3 of our 12 recipes with parsnip have it, 15.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 12 recipes with parsnip have it, 3.3 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 4 of our 12 recipes with parsnip have it, 4.6 times as often as by chance
 - **[rutabaga](../ingredients/rutabaga.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 2 of our own recipes
 - **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); in 1 of our own recipes

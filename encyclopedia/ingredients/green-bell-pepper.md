@@ -25,18 +25,18 @@ decilitre chopped: about 63 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[tomato](../ingredients/tomato.md)**: 47 of our 120 recipes with green bell pepper have it, 4.5 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 24 of our 120 recipes with green bell pepper have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[paprika](../ingredients/paprika.md)**: 31 of our 120 recipes with green bell pepper have it, 4.7 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 26 of our 120 recipes with green bell pepper have it, 3.4 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 39 of our 120 recipes with green bell pepper have it, 2.1 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 26 of our 120 recipes with green bell pepper have it, 2.6 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 22 of our 120 recipes with green bell pepper have it, 2.9 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 16 of our 120 recipes with green bell pepper have it, 3.6 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 15 of our 120 recipes with green bell pepper have it, 3.6 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 14 of our 120 recipes with green bell pepper have it, 3.8 times as often as by chance
-- **[chili powder](../ingredients/chili-powder.md)**: 8 of our 120 recipes with green bell pepper have it, 5.9 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 15 of our 120 recipes with green bell pepper have it, 3.2 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 48 of our 123 recipes with green bell pepper have it, 4.5 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 24 of our 123 recipes with green bell pepper have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[paprika](../ingredients/paprika.md)**: 31 of our 123 recipes with green bell pepper have it, 4.7 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 26 of our 123 recipes with green bell pepper have it, 3.3 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 39 of our 123 recipes with green bell pepper have it, 2.1 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 26 of our 123 recipes with green bell pepper have it, 2.6 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 16 of our 123 recipes with green bell pepper have it, 3.6 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 22 of our 123 recipes with green bell pepper have it, 2.8 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 16 of our 123 recipes with green bell pepper have it, 3.5 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 14 of our 123 recipes with green bell pepper have it, 3.7 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 8 of our 123 recipes with green bell pepper have it, 5.8 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 15 of our 123 recipes with green bell pepper have it, 3.2 times as often as by chance
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[andouille](../ingredients/andouille.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
@@ -108,16 +108,16 @@ That table has no number for these, so they come from another one: Selenium: Bel
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (120)
+## Recipes (123)
 
 - [Recaíto (Puerto Rican Culantro Sauce)](../../catalogue/recipes/r/recaito-puerto-rican-culantro-sauce.md)
+- [Onion Soup à la Soubise](../../catalogue/boston/onion-soup-a-la-soubise.md)
 - [Meatless Sloppy Joes](../../catalogue/recipes/m/meatless-sloppy-joes.md)
 - [Rode biet-paprikasalade](../../catalogue/recipes/nl/rode-biet-paprikasalade.md)
 - [Pizza-Flavored Omelet](../../catalogue/recipes/p/pizza-flavored-omelet.md)
 - [Ratatouille II](../../catalogue/recipes/r/ratatouille-ii.md)
 - [Southwestern Scramble](../../catalogue/recipes/s/southwestern-scramble.md)
 - [Chicken Fajitas](../../catalogue/recipes/c/chicken-fajitas.md)
-- [Deep Fried Chiles Filled with Chickpea Flour (Mirchi Bhajji)](../../catalogue/recipes/d/deep-fried-chiles-filled-with-chickpea-flour-mirchi-bhajji.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

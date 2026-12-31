@@ -25,23 +25,23 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[curry powder](../ingredients/curry-powder.md)**: 13 of our 120 recipes with stock have it, 5.8 times as often as by chance
-- **[tomato](../ingredients/tomato.md)**: 26 of our 120 recipes with stock have it, 2.5 times as often as by chance
-- **[juniper berry](../ingredients/juniper-berry.md)**: 4 of our 120 recipes with stock have it, 19.3 times as often as by chance
-- **[caraway](../ingredients/caraway.md)**: 6 of our 120 recipes with stock have it, 9.6 times as often as by chance
-- **[risotto rice](../ingredients/risotto-rice.md)**: 3 of our 120 recipes with stock have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[ham](../ingredients/ham.md)**: 8 of our 120 recipes with stock have it, 6.4 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 15 of our 120 recipes with stock have it, 3.4 times as often as by chance
-- **[squash](../ingredients/squash.md)**: 4 of our 120 recipes with stock have it, 15.4 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 16 of our 120 recipes with stock have it, 3.0 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 19 of our 120 recipes with stock have it, 2.5 times as often as by chance
-- **[pumpkin](../ingredients/pumpkin.md)**: 5 of our 120 recipes with stock have it, 7.4 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 36 of our 120 recipes with stock have it, 1.7 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 13 of our 123 recipes with stock have it, 5.7 times as often as by chance
+- **[tomato](../ingredients/tomato.md)**: 26 of our 123 recipes with stock have it, 2.4 times as often as by chance
+- **[juniper berry](../ingredients/juniper-berry.md)**: 4 of our 123 recipes with stock have it, 18.9 times as often as by chance
+- **[caraway](../ingredients/caraway.md)**: 6 of our 123 recipes with stock have it, 9.5 times as often as by chance
+- **[risotto rice](../ingredients/risotto-rice.md)**: 3 of our 123 recipes with stock have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[ham](../ingredients/ham.md)**: 8 of our 123 recipes with stock have it, 6.3 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 15 of our 123 recipes with stock have it, 3.3 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 17 of our 123 recipes with stock have it, 3.0 times as often as by chance
+- **[squash](../ingredients/squash.md)**: 4 of our 123 recipes with stock have it, 15.1 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 20 of our 123 recipes with stock have it, 2.5 times as often as by chance
+- **[pumpkin](../ingredients/pumpkin.md)**: 5 of our 123 recipes with stock have it, 7.3 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 8 of our 123 recipes with stock have it, 4.2 times as often as by chance
 
 ## Cuisines that use it most
 
+- [italian](../cuisines/italian.md): in 16 of 211 recipes
 - [chinese](../cuisines/chinese.md): in 3 of 41 recipes
-- [italian](../cuisines/italian.md): in 15 of 211 recipes
 - [french](../cuisines/french.md): in 7 of 108 recipes
 
 ## Nutrition per 100 g
@@ -73,7 +73,7 @@ Broth or stock, meat and vegetables, dehydrated and reconstituted (as-sold; same
 
 Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/source.yaml), food 25909. A nutrient that is not listed is not known.
 
-## Recipes (120)
+## Recipes (123)
 
 - [Polenta](../../catalogue/recipes/nl/polenta.md)
 - [Vleesfondue](../../catalogue/recipes/nl/vleesfondue.md)

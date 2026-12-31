@@ -30,18 +30,18 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 489 of our 1132 recipes with butter have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[milk](../ingredients/milk.md)**: 262 of our 1132 recipes with butter have it, 2.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 165 of our 1132 recipes with butter have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[egg](../ingredients/egg.md)**: 409 of our 1132 recipes with butter have it, 1.8 times as often as by chance
-- **[self rising flour](../ingredients/self-rising-flour.md)**: 38 of our 1132 recipes with butter have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[baking soda](../ingredients/baking-soda.md)**: 81 of our 1132 recipes with butter have it, 2.4 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 79 of our 1132 recipes with butter have it, 2.4 times as often as by chance
-- **[baking powder](../ingredients/baking-powder.md)**: 118 of our 1132 recipes with butter have it, 2.0 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 112 of our 1132 recipes with butter have it, 2.0 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 84 of our 1132 recipes with butter have it, 2.2 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 58 of our 1132 recipes with butter have it, 2.3 times as often as by chance
-- **[egg yolk](../ingredients/egg-yolk.md)**: 63 of our 1132 recipes with butter have it, 2.0 times as often as by chance
+- **[milk](../ingredients/milk.md)**: 279 of our 1156 recipes with butter have it, 2.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 165 of our 1156 recipes with butter have it, 2.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[egg](../ingredients/egg.md)**: 410 of our 1156 recipes with butter have it, 1.8 times as often as by chance
+- **[self rising flour](../ingredients/self-rising-flour.md)**: 38 of our 1156 recipes with butter have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[baking soda](../ingredients/baking-soda.md)**: 81 of our 1156 recipes with butter have it, 2.3 times as often as by chance
+- **[powdered sugar](../ingredients/powdered-sugar.md)**: 79 of our 1156 recipes with butter have it, 2.3 times as often as by chance
+- **[baking powder](../ingredients/baking-powder.md)**: 118 of our 1156 recipes with butter have it, 1.9 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 112 of our 1156 recipes with butter have it, 2.0 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 85 of our 1156 recipes with butter have it, 2.1 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 60 of our 1156 recipes with butter have it, 2.3 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 63 of our 1156 recipes with butter have it, 1.9 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 84 of our 1156 recipes with butter have it, 1.8 times as often as by chance
 - **[skim milk](../ingredients/skim-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 
 ## In spice mixes and flavour bases
@@ -113,7 +113,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [AGROVOC c_1162](http://aims.fao.org/aos/agrovoc/c_1162) · [Britannica topic/butter](https://www.britannica.com/topic/butter) · [FoodOn 00001023](http://purl.obolibrary.org/obo/FOODON_00001023)
 
-## Recipes (1132)
+## Recipes (1156)
 
 - [Ghee I](../../catalogue/recipes/g/ghee-i.md)
 - [Beurre Manié](../../catalogue/recipes/b/beurre-manie.md)

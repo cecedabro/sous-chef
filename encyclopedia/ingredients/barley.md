@@ -75,10 +75,11 @@ Source: [Norwegian Food Composition Table (Matvaretabellen) 2026](../../data/sou
 
 [Britannica plant/barley-cereal](https://www.britannica.com/plant/barley-cereal) · [GBIF 2706056](https://www.gbif.org/species/2706056) · [NCBI taxonomy 4513](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4513) · [World Flora Online wfo-0000875054](https://www.worldfloraonline.org/taxon/wfo-0000875054)
 
-## Recipes (5)
+## Recipes (6)
 
 - [Stovetop Barley I](../../catalogue/recipes/s/stovetop-barley-i.md)
 - [Stovetop Barley II](../../catalogue/recipes/s/stovetop-barley-ii.md)
+- [Scotch Broth](../../catalogue/boston/scotch-broth.md)
 - [Lentil, Barley, and Tomato Soup](../../catalogue/recipes/l/lentil-barley-and-tomato-soup.md)
 - [Mushroom Barley Bean Soup](../../catalogue/recipes/m/mushroom-barley-bean-soup.md)
 - [Beef and Barley Stew](../../catalogue/recipes/b/beef-and-barley-stew.md)

@@ -22,17 +22,17 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 17 of our 28 recipes with rice vinegar have it, 18.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[sesame oil](../ingredients/sesame-oil.md)**: 7 of our 28 recipes with rice vinegar have it, 28.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
+- **[soy sauce](../ingredients/soy-sauce.md)**: 17 of our 28 recipes with rice vinegar have it, 18.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[sesame oil](../ingredients/sesame-oil.md)**: 7 of our 28 recipes with rice vinegar have it, 28.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.45)
 - **[ginger](../ingredients/ginger.md)**: 9 of our 28 recipes with rice vinegar have it, 6.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[sesame seed](../ingredients/sesame-seed.md)**: 5 of our 28 recipes with rice vinegar have it, 19.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[mirin](../ingredients/mirin.md)**: 3 of our 28 recipes with rice vinegar have it, 45.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[peanut oil](../ingredients/peanut-oil.md)**: 4 of our 28 recipes with rice vinegar have it, 17.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 28 recipes with rice vinegar have it, 27.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[sesame seed](../ingredients/sesame-seed.md)**: 5 of our 28 recipes with rice vinegar have it, 19.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[mirin](../ingredients/mirin.md)**: 3 of our 28 recipes with rice vinegar have it, 45.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[peanut oil](../ingredients/peanut-oil.md)**: 4 of our 28 recipes with rice vinegar have it, 18.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 3 of our 28 recipes with rice vinegar have it, 27.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[spring onion](../ingredients/spring-onion.md)**: 6 of our 28 recipes with rice vinegar have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[thai chili](../ingredients/thai-chili.md)**: 3 of our 28 recipes with rice vinegar have it, 82.6 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 7 of our 28 recipes with rice vinegar have it, 10.4 times as often as by chance
-- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 3 of our 28 recipes with rice vinegar have it, 45.1 times as often as by chance
+- **[thai chili](../ingredients/thai-chili.md)**: 3 of our 28 recipes with rice vinegar have it, 83.1 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 7 of our 28 recipes with rice vinegar have it, 10.5 times as often as by chance
+- **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: 3 of our 28 recipes with rice vinegar have it, 45.3 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 6 of our 28 recipes with rice vinegar have it, 6.3 times as often as by chance
 - **[toasted sesame oil](../ingredients/toasted-sesame-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[soba](../ingredients/soba.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes

@@ -20,10 +20,10 @@ Counted in our own 53 open recipes, so this shows what those cooks do, not a who
 - [apple](../ingredients/apple.md): in 4 recipes, 4 times as often as in all recipes
 - [stock cube](../ingredients/stock-cube.md): in 5 recipes, 4 times as often as in all recipes
 - [dry yeast](../ingredients/dry-yeast.md): in 3 recipes, 2.9 times as often as in all recipes
-- [carrot](../ingredients/carrot.md): in 9 recipes, 2.7 times as often as in all recipes
-- [celery](../ingredients/celery.md): in 4 recipes, 2.2 times as often as in all recipes
+- [carrot](../ingredients/carrot.md): in 9 recipes, 2.6 times as often as in all recipes
 - [bacon](../ingredients/bacon.md): in 3 recipes, 2.2 times as often as in all recipes
-- [ground beef](../ingredients/ground-beef.md): in 3 recipes, 2.1 times as often as in all recipes
+- [ground beef](../ingredients/ground-beef.md): in 3 recipes, 2.2 times as often as in all recipes
+- [celery](../ingredients/celery.md): in 4 recipes, 2.1 times as often as in all recipes
 
 ## Flavours that return in threes
 
@@ -38,7 +38,7 @@ Counted in our own 53 open recipes, so this shows what those cooks do, not a who
 
 ## Methods
 
-- [boil](../methods/boil.md): 66% of the recipes (34% overall)
+- [boil](../methods/boil.md): 66% of the recipes (35% overall)
 - [fry](../methods/fry.md): 45% of the recipes (32% overall)
 - [bake](../methods/bake.md): 13% of the recipes (29% overall)
 - [melt](../methods/melt.md): 13% of the recipes (14% overall)

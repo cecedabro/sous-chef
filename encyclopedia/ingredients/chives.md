@@ -17,7 +17,7 @@ tablespoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[smoked salmon](../ingredients/smoked-salmon.md)**: 3 of our 37 recipes with chives have it, 37.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[smoked salmon](../ingredients/smoked-salmon.md)**: 3 of our 37 recipes with chives have it, 37.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[parsley](../ingredients/parsley.md)**: 10 of our 37 recipes with chives have it, 3.3 times as often as by chance
 - **[caviar](../ingredients/caviar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[chervil](../ingredients/chervil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); in 1 of our own recipes

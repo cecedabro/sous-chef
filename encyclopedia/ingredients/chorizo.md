@@ -23,7 +23,7 @@ slice: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 ## Goes with
 
 - **[tomato](../ingredients/tomato.md)**: 6 of our 10 recipes with chorizo have it, 6.9 times as often as by chance
-- **[pork](../ingredients/pork.md)**: 3 of our 10 recipes with chorizo have it, 32.3 times as often as by chance
+- **[pork](../ingredients/pork.md)**: 3 of our 10 recipes with chorizo have it, 32.5 times as often as by chance
 - **[rice](../ingredients/rice.md)**: 4 of our 10 recipes with chorizo have it, 9.5 times as often as by chance
 - **[manchego](../ingredients/manchego.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[oaxaca cheese](../ingredients/oaxaca-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes

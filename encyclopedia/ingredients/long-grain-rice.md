@@ -17,14 +17,14 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[chicken stock](../ingredients/chicken-stock.md)**: 6 of our 23 recipes with long grain rice have it, 7.5 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 23 recipes with long grain rice have it, 8.4 times as often as by chance
+- **[chicken stock](../ingredients/chicken-stock.md)**: 6 of our 23 recipes with long grain rice have it, 7.6 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 5 of our 23 recipes with long grain rice have it, 8.2 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 8 of our 23 recipes with long grain rice have it, 4.2 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 5 of our 23 recipes with long grain rice have it, 6.4 times as often as by chance
-- **[celery](../ingredients/celery.md)**: 5 of our 23 recipes with long grain rice have it, 6.3 times as often as by chance
-- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 23 recipes with long grain rice have it, 8.0 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 5 of our 23 recipes with long grain rice have it, 6.0 times as often as by chance
+- **[red bell pepper](../ingredients/red-bell-pepper.md)**: 4 of our 23 recipes with long grain rice have it, 8.1 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 5 of our 23 recipes with long grain rice have it, 5.9 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 5 of our 23 recipes with long grain rice have it, 5.6 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 5 of our 23 recipes with long grain rice have it, 5.7 times as often as by chance
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 23 recipes with long grain rice have it, 9.3 times as often as by chance
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[grape leaf](../ingredients/grape-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

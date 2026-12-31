@@ -17,18 +17,18 @@ teaspoon: about 1 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[thyme](../ingredients/thyme.md)**: 54 of our 120 recipes with rosemary have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
-- **[oregano](../ingredients/oregano.md)**: 20 of our 120 recipes with rosemary have it, 5.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[olive oil](../ingredients/olive-oil.md)**: 56 of our 120 recipes with rosemary have it, 3.0 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 18 of our 120 recipes with rosemary have it, 12.6 times as often as by chance
+- **[thyme](../ingredients/thyme.md)**: 54 of our 120 recipes with rosemary have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[oregano](../ingredients/oregano.md)**: 20 of our 120 recipes with rosemary have it, 5.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[olive oil](../ingredients/olive-oil.md)**: 56 of our 120 recipes with rosemary have it, 3.1 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 18 of our 120 recipes with rosemary have it, 12.7 times as often as by chance
 - **[sage](../ingredients/sage.md)**: 7 of our 120 recipes with rosemary have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[lemon zest](../ingredients/lemon-zest.md)**: 17 of our 120 recipes with rosemary have it, 7.1 times as often as by chance
+- **[lemon zest](../ingredients/lemon-zest.md)**: 17 of our 120 recipes with rosemary have it, 7.2 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 26 of our 120 recipes with rosemary have it, 4.2 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 19 of our 120 recipes with rosemary have it, 5.7 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 8 of our 120 recipes with rosemary have it, 18.1 times as often as by chance
-- **[chipotle powder](../ingredients/chipotle-powder.md)**: 7 of our 120 recipes with rosemary have it, 22.5 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 19 of our 120 recipes with rosemary have it, 5.8 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 8 of our 120 recipes with rosemary have it, 18.3 times as often as by chance
+- **[chipotle powder](../ingredients/chipotle-powder.md)**: 7 of our 120 recipes with rosemary have it, 22.6 times as often as by chance
 - **[red wine](../ingredients/red-wine.md)**: 12 of our 120 recipes with rosemary have it, 7.5 times as often as by chance
-- **[sirloin](../ingredients/sirloin.md)**: 7 of our 120 recipes with rosemary have it, 15.0 times as often as by chance
+- **[sirloin](../ingredients/sirloin.md)**: 7 of our 120 recipes with rosemary have it, 15.1 times as often as by chance
 - **[leg of lamb](../ingredients/leg-of-lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[lamb shank](../ingredients/lamb-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[rabbit](../ingredients/rabbit.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes

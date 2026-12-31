@@ -29,18 +29,18 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[parsley](../ingredients/parsley.md)**: 65 of our 340 recipes with lemon juice have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[olive oil](../ingredients/olive-oil.md)**: 97 of our 340 recipes with lemon juice have it, 1.9 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 45 of our 340 recipes with lemon juice have it, 2.1 times as often as by chance
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 39 of our 340 recipes with lemon juice have it, 2.2 times as often as by chance
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 22 of our 340 recipes with lemon juice have it, 3.0 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 17 of our 340 recipes with lemon juice have it, 3.3 times as often as by chance
-- **[mint](../ingredients/mint.md)**: 18 of our 340 recipes with lemon juice have it, 3.1 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 30 of our 340 recipes with lemon juice have it, 2.3 times as often as by chance
-- **[yogurt](../ingredients/yogurt.md)**: 20 of our 340 recipes with lemon juice have it, 2.5 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 36 of our 340 recipes with lemon juice have it, 1.9 times as often as by chance
-- **[arugula](../ingredients/arugula.md)**: 5 of our 340 recipes with lemon juice have it, 7.6 times as often as by chance
-- **[turmeric](../ingredients/turmeric.md)**: 25 of our 340 recipes with lemon juice have it, 2.2 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 65 of our 341 recipes with lemon juice have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[olive oil](../ingredients/olive-oil.md)**: 97 of our 341 recipes with lemon juice have it, 1.9 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 45 of our 341 recipes with lemon juice have it, 2.1 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 39 of our 341 recipes with lemon juice have it, 2.2 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 22 of our 341 recipes with lemon juice have it, 3.0 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 17 of our 341 recipes with lemon juice have it, 3.3 times as often as by chance
+- **[mint](../ingredients/mint.md)**: 18 of our 341 recipes with lemon juice have it, 3.1 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 30 of our 341 recipes with lemon juice have it, 2.3 times as often as by chance
+- **[yogurt](../ingredients/yogurt.md)**: 20 of our 341 recipes with lemon juice have it, 2.5 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 36 of our 341 recipes with lemon juice have it, 1.9 times as often as by chance
+- **[arugula](../ingredients/arugula.md)**: 5 of our 341 recipes with lemon juice have it, 7.6 times as often as by chance
+- **[turmeric](../ingredients/turmeric.md)**: 25 of our 341 recipes with lemon juice have it, 2.2 times as often as by chance
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); in 2 of our own recipes
 
 ## In threes
@@ -105,7 +105,7 @@ Source: [Ciqual French food composition table 2025](../../data/sources/ciqual/so
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (340)
+## Recipes (341)
 
 - [Vruchtenbowl](../../catalogue/recipes/nl/vruchtenbowl.md)
 - [Vruchtensalade](../../catalogue/recipes/nl/vruchtensalade.md)

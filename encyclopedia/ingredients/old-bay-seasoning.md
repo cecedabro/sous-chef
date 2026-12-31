@@ -9,7 +9,7 @@
 
 ## Goes with
 
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 5 recipes with old bay seasoning have it, 30.8 times as often as by chance
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 5 recipes with old bay seasoning have it, 30.7 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 5 recipes with old bay seasoning have it, 11.5 times as often as by chance
 - **[crab](../ingredients/crab.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[cocktail sauce](../ingredients/cocktail-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

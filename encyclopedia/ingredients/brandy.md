@@ -21,13 +21,13 @@ decilitre: about 94 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 
 ## Goes with
 
-- **[currant](../ingredients/currant.md)**: 6 of our 24 recipes with brandy have it, 48.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[suet](../ingredients/suet.md)**: 3 of our 24 recipes with brandy have it, 64.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[currant](../ingredients/currant.md)**: 6 of our 24 recipes with brandy have it, 48.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[suet](../ingredients/suet.md)**: 3 of our 24 recipes with brandy have it, 64.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[lemon zest](../ingredients/lemon-zest.md)**: 6 of our 24 recipes with brandy have it, 12.6 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 10 of our 24 recipes with brandy have it, 5.2 times as often as by chance
 - **[raisin](../ingredients/raisin.md)**: 6 of our 24 recipes with brandy have it, 9.9 times as often as by chance
 - **[nutmeg](../ingredients/nutmeg.md)**: 6 of our 24 recipes with brandy have it, 6.0 times as often as by chance
-- **[almond](../ingredients/almond.md)**: 3 of our 24 recipes with brandy have it, 9.6 times as often as by chance
+- **[almond](../ingredients/almond.md)**: 3 of our 24 recipes with brandy have it, 9.5 times as often as by chance
 - **[apple](../ingredients/apple.md)**: 3 of our 24 recipes with brandy have it, 7.1 times as often as by chance
 - **[candied peel](../ingredients/candied-peel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes

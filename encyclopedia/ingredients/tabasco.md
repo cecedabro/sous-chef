@@ -12,8 +12,8 @@ decilitre: about 95.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[gochujang](../ingredients/gochujang.md)**: 3 of our 19 recipes with tabasco have it, 146.1 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 3 of our 19 recipes with tabasco have it, 14.0 times as often as by chance
+- **[gochujang](../ingredients/gochujang.md)**: 3 of our 19 recipes with tabasco have it, 147.0 times as often as by chance
+- **[cabbage](../ingredients/cabbage.md)**: 3 of our 19 recipes with tabasco have it, 14.1 times as often as by chance
 - **[ketchup](../ingredients/ketchup.md)**: 3 of our 19 recipes with tabasco have it, 11.1 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 4 of our 19 recipes with tabasco have it, 6.9 times as often as by chance
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes

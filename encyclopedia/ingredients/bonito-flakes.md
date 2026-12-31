@@ -18,8 +18,8 @@ Dried, fermented, and smoked skipjack tuna. [Wikipedia](https://en.wikipedia.org
 
 ## Goes with
 
-- **[nori](../ingredients/nori.md)**: 3 of our 6 recipes with bonito flakes have it, 257.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[cabbage](../ingredients/cabbage.md)**: 4 of our 6 recipes with bonito flakes have it, 59.3 times as often as by chance
+- **[nori](../ingredients/nori.md)**: 3 of our 6 recipes with bonito flakes have it, 258.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[cabbage](../ingredients/cabbage.md)**: 4 of our 6 recipes with bonito flakes have it, 59.7 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 6 recipes with bonito flakes have it, 14.5 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 5 of our 6 recipes with bonito flakes have it, 4.2 times as often as by chance
 - **[kombu](../ingredients/kombu.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); not in our own recipes

@@ -12,10 +12,10 @@ decilitre cubes: about 49 g ([USDA FoodData Central, SR Legacy 2018](../../data/
 
 ## Goes with
 
-- **[eggplant](../ingredients/eggplant.md)**: 4 of our 10 recipes with squash have it, 41.1 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 4 of our 10 recipes with squash have it, 15.4 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 4 of our 10 recipes with squash have it, 6.3 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 10 recipes with squash have it, 8.1 times as often as by chance
+- **[eggplant](../ingredients/eggplant.md)**: 4 of our 10 recipes with squash have it, 41.4 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 4 of our 10 recipes with squash have it, 15.1 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 4 of our 10 recipes with squash have it, 6.2 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 10 recipes with squash have it, 8.2 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 4 of our 10 recipes with squash have it, 4.6 times as often as by chance
 - **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 

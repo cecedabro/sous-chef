@@ -17,8 +17,8 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 5 recipes with mung bean have it, 61.7 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 3 of our 5 recipes with mung bean have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 5 recipes with mung bean have it, 62.1 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 3 of our 5 recipes with mung bean have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 4 of our 5 recipes with mung bean have it, 4.7 times as often as by chance
 - **[asafoetida](../ingredients/asafoetida.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[ghee](../ingredients/ghee.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes

@@ -6,8 +6,8 @@ Counted in our own 108 open recipes, so this shows what those cooks do, not a wh
 
 - [bouquet garni](../ingredients/bouquet-garni.md): in 6 recipes, 37 times as often as in all recipes
 - [thyme](../ingredients/thyme.md): in 13 recipes, 2.9 times as often as in all recipes
-- [bay leaf](../ingredients/bay-leaf.md): in 14 recipes, 2.9 times as often as in all recipes
-- [white pepper](../ingredients/white-pepper.md): in 3 recipes, 2.7 times as often as in all recipes
+- [bay leaf](../ingredients/bay-leaf.md): in 14 recipes, 2.8 times as often as in all recipes
+- [white pepper](../ingredients/white-pepper.md): in 3 recipes, 2.8 times as often as in all recipes
 - [nutmeg](../ingredients/nutmeg.md): in 12 recipes, 2.7 times as often as in all recipes
 - [parsley](../ingredients/parsley.md): in 18 recipes, 2.0 times as often as in all recipes
 - [cloves](../ingredients/cloves.md): in 6 recipes, 1.8 times as often as in all recipes
@@ -23,9 +23,9 @@ Counted in our own 108 open recipes, so this shows what those cooks do, not a wh
 - [puff pastry](../ingredients/puff-pastry.md): in 3 recipes, 5 times as often as in all recipes
 - [crème fraîche](../ingredients/creme-fraiche.md): in 3 recipes, 4 times as often as in all recipes
 - [whole milk](../ingredients/whole-milk.md): in 4 recipes, 4 times as often as in all recipes
+- [beef stock](../ingredients/beef-stock.md): in 6 recipes, 4 times as often as in all recipes
 - [heavy cream](../ingredients/heavy-cream.md): in 14 recipes, 4 times as often as in all recipes
 - [zucchini](../ingredients/zucchini.md): in 3 recipes, 3 times as often as in all recipes
-- [bacon](../ingredients/bacon.md): in 8 recipes, 2.8 times as often as in all recipes
 
 ## Flavours that return in threes
 
@@ -42,7 +42,7 @@ Counted in our own 108 open recipes, so this shows what those cooks do, not a wh
 ## Methods
 
 - [bake](../methods/bake.md): 36% of the recipes (29% overall)
-- [boil](../methods/boil.md): 36% of the recipes (34% overall)
+- [boil](../methods/boil.md): 36% of the recipes (35% overall)
 - [fry](../methods/fry.md): 32% of the recipes (32% overall)
 - [simmer](../methods/simmer.md): 24% of the recipes (19% overall)
 - [melt](../methods/melt.md): 21% of the recipes (14% overall)

@@ -11,7 +11,7 @@ Counted in our own 39 open recipes, so this shows what those cooks do, not a who
 - [cumin](../ingredients/cumin.md): in 22 recipes, 9 times as often as in all recipes
 - [cardamom](../ingredients/cardamom.md): in 6 recipes, 9 times as often as in all recipes
 - [cayenne pepper](../ingredients/cayenne-pepper.md): in 16 recipes, 8 times as often as in all recipes
-- [parsley](../ingredients/parsley.md): in 24 recipes, 8 times as often as in all recipes
+- [parsley](../ingredients/parsley.md): in 24 recipes, 7 times as often as in all recipes
 - [coriander seed](../ingredients/coriander-seed.md): in 10 recipes, 7 times as often as in all recipes
 - [cinnamon](../ingredients/cinnamon.md): in 6 recipes, 1.9 times as often as in all recipes
 - [salt](../ingredients/salt.md): in 37 recipes, 1.8 times as often as in all recipes
@@ -20,16 +20,16 @@ Counted in our own 39 open recipes, so this shows what those cooks do, not a who
 
 - [injera](../ingredients/injera.md): in 6 recipes, and in no other cuisine we have
 - [niter kibbeh](../ingredients/niter-kibbeh.md): in 7 recipes, and in no other cuisine we have
-- [red lentil](../ingredients/red-lentil.md): in 3 recipes, 27 times as often as in all recipes
-- [collard greens](../ingredients/collard-greens.md): in 3 recipes, 27 times as often as in all recipes
+- [red lentil](../ingredients/red-lentil.md): in 3 recipes, 28 times as often as in all recipes
+- [collard greens](../ingredients/collard-greens.md): in 3 recipes, 28 times as often as in all recipes
 - [cauliflower](../ingredients/cauliflower.md): in 3 recipes, 14 times as often as in all recipes
 - [green bean](../ingredients/green-bean.md): in 4 recipes, 13 times as often as in all recipes
-- [broccoli](../ingredients/broccoli.md): in 3 recipes, 11 times as often as in all recipes
+- [broccoli](../ingredients/broccoli.md): in 3 recipes, 12 times as often as in all recipes
 - [vegetable stock](../ingredients/vegetable-stock.md): in 6 recipes, 11 times as often as in all recipes
 - [ginger](../ingredients/ginger.md): in 15 recipes, 8 times as often as in all recipes
 - [beef](../ingredients/beef.md): in 6 recipes, 7 times as often as in all recipes
 - [cabbage](../ingredients/cabbage.md): in 3 recipes, 7 times as often as in all recipes
-- [beef stock](../ingredients/beef-stock.md): in 3 recipes, 6 times as often as in all recipes
+- [beef stock](../ingredients/beef-stock.md): in 3 recipes, 5 times as often as in all recipes
 
 ## Flavours that return in threes
 
@@ -49,7 +49,7 @@ Counted in our own 39 open recipes, so this shows what those cooks do, not a who
 - [fry](../methods/fry.md): 69% of the recipes (32% overall)
 - [reduce](../methods/reduce.md): 49% of the recipes (15% overall)
 - [simmer](../methods/simmer.md): 44% of the recipes (19% overall)
-- [boil](../methods/boil.md): 26% of the recipes (34% overall)
+- [boil](../methods/boil.md): 26% of the recipes (35% overall)
 - [bake](../methods/bake.md): 10% of the recipes (29% overall)
 - [melt](../methods/melt.md): 10% of the recipes (14% overall)
 

@@ -23,7 +23,7 @@ tablespoon: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 8 recipes with chocolate syrup have it, 75.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[whipped cream](../ingredients/whipped-cream.md)**: 3 of our 8 recipes with chocolate syrup have it, 75.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[heavy cream](../ingredients/heavy-cream.md)**: 3 of our 8 recipes with chocolate syrup have it, 10.9 times as often as by chance
 - **[ice cream](../ingredients/ice-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
 - **[vanilla ice cream](../ingredients/vanilla-ice-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

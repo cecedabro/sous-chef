@@ -22,9 +22,8 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Goes with
 
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 10 of our 43 recipes with whole milk have it, 3.8 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 19 of our 43 recipes with whole milk have it, 2.2 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 18 of our 43 recipes with whole milk have it, 2.1 times as often as by chance
-- **[nutmeg](../ingredients/nutmeg.md)**: 6 of our 43 recipes with whole milk have it, 3.3 times as often as by chance
+- **[nutmeg](../ingredients/nutmeg.md)**: 6 of our 43 recipes with whole milk have it, 3.4 times as often as by chance
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[egg yolk](../ingredients/egg-yolk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 2 of our own recipes
 - **[challah](../ingredients/challah.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); not in our own recipes

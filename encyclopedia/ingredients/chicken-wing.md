@@ -18,12 +18,12 @@ Section of a chicken. [Wikidata Q7196602](https://www.wikidata.org/wiki/Q7196602
 
 ## Goes with
 
-- **[hot sauce](../ingredients/hot-sauce.md)**: 8 of our 19 recipes with chicken wing have it, 51.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[cornmeal](../ingredients/cornmeal.md)**: 6 of our 19 recipes with chicken wing have it, 27.6 times as often as by chance
+- **[hot sauce](../ingredients/hot-sauce.md)**: 8 of our 19 recipes with chicken wing have it, 51.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cornmeal](../ingredients/cornmeal.md)**: 6 of our 19 recipes with chicken wing have it, 27.7 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 11 of our 19 recipes with chicken wing have it, 3.4 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 19 recipes with chicken wing have it, 17.4 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 19 recipes with chicken wing have it, 17.5 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 19 recipes with chicken wing have it, 6.5 times as often as by chance
-- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 19 recipes with chicken wing have it, 9.0 times as often as by chance
+- **[lime juice](../ingredients/lime-juice.md)**: 3 of our 19 recipes with chicken wing have it, 9.1 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes
 
 ## Cuisines that use it most

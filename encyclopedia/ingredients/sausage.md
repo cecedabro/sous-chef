@@ -33,8 +33,8 @@ Food usually made from ground meat with a skin around it. [Wikipedia](https://en
 
 ## Goes with
 
-- **[bacon](../ingredients/bacon.md)**: 6 of our 18 recipes with sausage have it, 12.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[ketchup](../ingredients/ketchup.md)**: 3 of our 18 recipes with sausage have it, 11.7 times as often as by chance
+- **[bacon](../ingredients/bacon.md)**: 6 of our 18 recipes with sausage have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[ketchup](../ingredients/ketchup.md)**: 3 of our 18 recipes with sausage have it, 11.8 times as often as by chance
 - **[black pudding](../ingredients/black-pudding.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[pepperoni](../ingredients/pepperoni.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[processed cheese](../ingredients/processed-cheese.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes

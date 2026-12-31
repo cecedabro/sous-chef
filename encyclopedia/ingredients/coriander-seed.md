@@ -17,18 +17,18 @@ teaspoon: about 2 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[cumin](../ingredients/cumin.md)**: 110 of our 179 recipes with coriander seed have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
-- **[turmeric](../ingredients/turmeric.md)**: 58 of our 179 recipes with coriander seed have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.70)
-- **[cilantro](../ingredients/cilantro.md)**: 51 of our 179 recipes with coriander seed have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[paprika](../ingredients/paprika.md)**: 47 of our 179 recipes with coriander seed have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[chile powder](../ingredients/chile-powder.md)**: 27 of our 179 recipes with coriander seed have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
-- **[cardamom](../ingredients/cardamom.md)**: 21 of our 179 recipes with coriander seed have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[cumin](../ingredients/cumin.md)**: 110 of our 179 recipes with coriander seed have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.68)
+- **[turmeric](../ingredients/turmeric.md)**: 58 of our 179 recipes with coriander seed have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.70)
+- **[cilantro](../ingredients/cilantro.md)**: 51 of our 179 recipes with coriander seed have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[paprika](../ingredients/paprika.md)**: 47 of our 179 recipes with coriander seed have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[chile powder](../ingredients/chile-powder.md)**: 27 of our 179 recipes with coriander seed have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
+- **[cardamom](../ingredients/cardamom.md)**: 21 of our 179 recipes with coriander seed have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 68 of our 179 recipes with coriander seed have it, 2.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[ginger](../ingredients/ginger.md)**: 30 of our 179 recipes with coriander seed have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 41 of our 179 recipes with coriander seed have it, 4.4 times as often as by chance
 - **[mustard seed](../ingredients/mustard-seed.md)**: 13 of our 179 recipes with coriander seed have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 8 of our 179 recipes with coriander seed have it, 14.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
-- **[garam masala](../ingredients/garam-masala.md)**: 11 of our 179 recipes with coriander seed have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 8 of our 179 recipes with coriander seed have it, 14.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.58)
+- **[garam masala](../ingredients/garam-masala.md)**: 11 of our 179 recipes with coriander seed have it, 8.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
 - **[amchoor](../ingredients/amchoor.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[ajwain](../ingredients/ajwain.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes

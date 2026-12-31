@@ -17,16 +17,16 @@ decilitre: about 121.7 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[black bean](../ingredients/black-bean.md)**: 4 of our 13 recipes with salsa have it, 50.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 13 recipes with salsa have it, 62.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[avocado](../ingredients/avocado.md)**: 3 of our 13 recipes with salsa have it, 46.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[monterey jack](../ingredients/monterey-jack.md)**: 3 of our 13 recipes with salsa have it, 44.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[cheddar](../ingredients/cheddar.md)**: 3 of our 13 recipes with salsa have it, 16.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 13 recipes with salsa have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[spinach](../ingredients/spinach.md)**: 4 of our 13 recipes with salsa have it, 20.6 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 6 of our 13 recipes with salsa have it, 8.3 times as often as by chance
-- **[black olive](../ingredients/black-olive.md)**: 3 of our 13 recipes with salsa have it, 36.8 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 4 of our 13 recipes with salsa have it, 13.4 times as often as by chance
+- **[black bean](../ingredients/black-bean.md)**: 4 of our 13 recipes with salsa have it, 51.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 13 recipes with salsa have it, 63.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[avocado](../ingredients/avocado.md)**: 3 of our 13 recipes with salsa have it, 46.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[monterey jack](../ingredients/monterey-jack.md)**: 3 of our 13 recipes with salsa have it, 44.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cheddar](../ingredients/cheddar.md)**: 3 of our 13 recipes with salsa have it, 16.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[sour cream](../ingredients/sour-cream.md)**: 3 of our 13 recipes with salsa have it, 11.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[spinach](../ingredients/spinach.md)**: 4 of our 13 recipes with salsa have it, 20.5 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 6 of our 13 recipes with salsa have it, 8.4 times as often as by chance
+- **[black olive](../ingredients/black-olive.md)**: 3 of our 13 recipes with salsa have it, 37.0 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 4 of our 13 recipes with salsa have it, 13.5 times as often as by chance
 - **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 13 recipes with salsa have it, 12.1 times as often as by chance
 - **[guacamole](../ingredients/guacamole.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 2 of our own recipes
 - **[refried beans](../ingredients/refried-beans.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); in 2 of our own recipes

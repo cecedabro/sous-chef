@@ -17,11 +17,10 @@ Blend of table salt, herbs, spices, etc.. [Wikipedia](https://en.wikipedia.org/w
 
 ## Goes with
 
-- **[onion powder](../ingredients/onion-powder.md)**: 4 of our 29 recipes with seasoned salt have it, 18.8 times as often as by chance
-- **[garlic powder](../ingredients/garlic-powder.md)**: 5 of our 29 recipes with seasoned salt have it, 6.2 times as often as by chance
+- **[onion powder](../ingredients/onion-powder.md)**: 4 of our 29 recipes with seasoned salt have it, 18.9 times as often as by chance
+- **[garlic powder](../ingredients/garlic-powder.md)**: 5 of our 29 recipes with seasoned salt have it, 6.3 times as often as by chance
 - **[rice milk](../ingredients/rice-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[coffee creamer](../ingredients/coffee-creamer.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 6 of our own recipes
 
 ## In threes
 

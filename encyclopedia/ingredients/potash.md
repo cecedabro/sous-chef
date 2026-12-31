@@ -8,11 +8,11 @@ Salt mixtures that contain potassium in water-soluble form, mainly: halite, sylv
 
 ## Goes with
 
-- **[stock cube](../ingredients/stock-cube.md)**: 7 of our 10 recipes with potash have it, 31.1 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 5 of our 10 recipes with potash have it, 32.1 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 10 recipes with potash have it, 46.3 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 10 recipes with potash have it, 33.0 times as often as by chance
-- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 10 recipes with potash have it, 13.1 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 7 of our 10 recipes with potash have it, 31.3 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 5 of our 10 recipes with potash have it, 32.3 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 4 of our 10 recipes with potash have it, 46.5 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 3 of our 10 recipes with potash have it, 33.2 times as often as by chance
+- **[chili pepper](../ingredients/chili-pepper.md)**: 3 of our 10 recipes with potash have it, 13.2 times as often as by chance
 
 ## Cuisines that use it most
 

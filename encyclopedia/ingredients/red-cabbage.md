@@ -17,7 +17,7 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cloves](../ingredients/cloves.md)**: 3 of our 10 recipes with red cabbage have it, 10.0 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 3 of our 10 recipes with red cabbage have it, 9.9 times as often as by chance
 - **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[mayonnaise](../ingredients/mayonnaise.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes

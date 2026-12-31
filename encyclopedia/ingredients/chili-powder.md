@@ -17,18 +17,18 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[cumin](../ingredients/cumin.md)**: 21 of our 52 recipes with chili powder have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[cumin](../ingredients/cumin.md)**: 21 of our 52 recipes with chili powder have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
 - **[ground beef](../ingredients/ground-beef.md)**: 13 of our 52 recipes with chili powder have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[canned tomato](../ingredients/canned-tomato.md)**: 11 of our 52 recipes with chili powder have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[kidney bean](../ingredients/kidney-bean.md)**: 6 of our 52 recipes with chili powder have it, 23.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[black bean](../ingredients/black-bean.md)**: 5 of our 52 recipes with chili powder have it, 15.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[garlic powder](../ingredients/garlic-powder.md)**: 13 of our 52 recipes with chili powder have it, 9.0 times as often as by chance
+- **[kidney bean](../ingredients/kidney-bean.md)**: 6 of our 52 recipes with chili powder have it, 23.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[black bean](../ingredients/black-bean.md)**: 5 of our 52 recipes with chili powder have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[garlic powder](../ingredients/garlic-powder.md)**: 13 of our 52 recipes with chili powder have it, 9.1 times as often as by chance
 - **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 16 of our 52 recipes with chili powder have it, 5.9 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 11 of our 52 recipes with chili powder have it, 6.9 times as often as by chance
-- **[paprika](../ingredients/paprika.md)**: 12 of our 52 recipes with chili powder have it, 4.2 times as often as by chance
-- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 4 of our 52 recipes with chili powder have it, 22.2 times as often as by chance
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 6 of our 52 recipes with chili powder have it, 9.7 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 8 of our 52 recipes with chili powder have it, 5.9 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 12 of our 52 recipes with chili powder have it, 4.3 times as often as by chance
+- **[barbecue sauce](../ingredients/barbecue-sauce.md)**: 4 of our 52 recipes with chili powder have it, 22.4 times as often as by chance
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 6 of our 52 recipes with chili powder have it, 9.8 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 8 of our 52 recipes with chili powder have it, 5.8 times as often as by chance
 - **[pinto bean](../ingredients/pinto-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes
 - **[mexican oregano](../ingredients/mexican-oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes
 - **[tomato purée](../ingredients/tomato-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes

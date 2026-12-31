@@ -18,7 +18,7 @@ Italian cured meat prepared from pork jowl. [Wikipedia](https://en.wikipedia.org
 
 ## Goes with
 
-- **[pecorino](../ingredients/pecorino.md)**: 3 of our 3 recipes with guanciale have it, 289.2 times as often as by chance
+- **[pecorino](../ingredients/pecorino.md)**: 3 of our 3 recipes with guanciale have it, 290.9 times as often as by chance
 
 ## Cuisines that use it most
 

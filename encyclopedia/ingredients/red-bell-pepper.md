@@ -26,18 +26,18 @@ slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[cilantro](../ingredients/cilantro.md)**: 19 of our 100 recipes with red bell pepper have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cilantro](../ingredients/cilantro.md)**: 19 of our 100 recipes with red bell pepper have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[tomato](../ingredients/tomato.md)**: 32 of our 100 recipes with red bell pepper have it, 3.7 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 36 of our 100 recipes with red bell pepper have it, 2.4 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 20 of our 100 recipes with red bell pepper have it, 3.7 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 36 of our 100 recipes with red bell pepper have it, 2.3 times as often as by chance
-- **[curry powder](../ingredients/curry-powder.md)**: 10 of our 100 recipes with red bell pepper have it, 5.4 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 35 of our 100 recipes with red bell pepper have it, 2.0 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 10 of our 100 recipes with red bell pepper have it, 5.4 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 10 of our 100 recipes with red bell pepper have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 16 of our 100 recipes with red bell pepper have it, 3.1 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 18 of our 100 recipes with red bell pepper have it, 2.8 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 16 of our 100 recipes with red bell pepper have it, 3.1 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 13 of our 100 recipes with red bell pepper have it, 3.4 times as often as by chance
 - **[plum tomato](../ingredients/plum-tomato.md)**: 5 of our 100 recipes with red bell pepper have it, 9.3 times as often as by chance
-- **[chickpea](../ingredients/chickpea.md)**: 6 of our 100 recipes with red bell pepper have it, 7.1 times as often as by chance
+- **[chickpea](../ingredients/chickpea.md)**: 6 of our 100 recipes with red bell pepper have it, 7.2 times as often as by chance
 - **[choy sum](../ingredients/choy-sum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[sweet chili sauce](../ingredients/sweet-chili-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes

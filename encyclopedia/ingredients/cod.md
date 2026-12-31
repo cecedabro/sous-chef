@@ -32,6 +32,7 @@ fillet: about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
+- **[potato](../ingredients/potato.md)**: 4 of our 9 recipes with cod have it, 6.2 times as often as by chance
 - **[tartar sauce](../ingredients/tartar-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -87,16 +88,16 @@ That table has no number for these, so they come from another one: Selenium: Cod
 
 Averages with wide margins. RIVM asks not to use them to compare one food with another.
 
-## Recipes (8)
+## Recipes (9)
 
 - [Kabeljauw met paprika](../../catalogue/recipes/nl/kabeljauw-met-paprika.md)
 - [Newfoundland Cod Chowder](../../catalogue/public-domain/newfoundland-cod-chowder.md)
 - [Portuguese Creamy Cod](../../catalogue/public-domain/portuguese-creamy-cod.md)
+- [Fish Chowder](../../catalogue/boston/fish-chowder.md)
 - [Coconut Crusted Baked Cod](../../catalogue/recipes/c/coconut-crusted-baked-cod.md)
 - [Fish and Chips](../../catalogue/recipes/f/fish-and-chips.md)
 - [Daniel Webster's Chowder](../../catalogue/recipes/d/daniel-webster-s-chowder.md)
 - [Salt Cod and Potato Casserole (Bacalhau à Zé do Pipo)](../../catalogue/recipes/s/salt-cod-and-potato-casserole-bacalhau-a-ze-do-pipo.md)
-- [Palaver Sauce](../../catalogue/recipes/p/palaver-sauce.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

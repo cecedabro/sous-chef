@@ -53,11 +53,12 @@ Baked beans, canned in tomato sauce (tinned; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 13-532. A nutrient that is not listed is not known.
 
-## Recipes (4)
+## Recipes (5)
 
 - [English Breakfast](../../catalogue/recipes/e/english-breakfast.md)
 - [Ratatouille II](../../catalogue/recipes/r/ratatouille-ii.md)
 - [Full English Breakfast](../../catalogue/public-domain/full-english-breakfast.md)
+- [Baked Bean Soup](../../catalogue/boston/baked-bean-soup.md)
 - [Pasta Salad with Chicken](../../catalogue/recipes/p/pasta-salad-with-chicken.md)
 
 ---

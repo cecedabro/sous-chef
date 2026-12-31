@@ -37,8 +37,8 @@ decilitre: about 92 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 - **[cilantro](../ingredients/cilantro.md)**: 102 of our 795 recipes with vegetable oil have it, 2.3 times as often as by chance
 - **[curry leaf](../ingredients/curry-leaf.md)**: 27 of our 795 recipes with vegetable oil have it, 4.9 times as often as by chance
 - **[cumin](../ingredients/cumin.md)**: 105 of our 795 recipes with vegetable oil have it, 2.1 times as often as by chance
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 43 of our 795 recipes with vegetable oil have it, 3.0 times as often as by chance
 - **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 11 of our 795 recipes with vegetable oil have it, 4.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 43 of our 795 recipes with vegetable oil have it, 2.9 times as often as by chance
 - **[curry powder](../ingredients/curry-powder.md)**: 42 of our 795 recipes with vegetable oil have it, 2.8 times as often as by chance
 - **[garam masala](../ingredients/garam-masala.md)**: 18 of our 795 recipes with vegetable oil have it, 3.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[mustard seed](../ingredients/mustard-seed.md)**: 26 of our 795 recipes with vegetable oil have it, 3.4 times as often as by chance

@@ -17,12 +17,12 @@ piece: about 120 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 7 of our 17 recipes with beetroot have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[cabbage](../ingredients/cabbage.md)**: 5 of our 17 recipes with beetroot have it, 26.2 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 7 of our 17 recipes with beetroot have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[cabbage](../ingredients/cabbage.md)**: 5 of our 17 recipes with beetroot have it, 26.3 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 8 of our 17 recipes with beetroot have it, 6.5 times as often as by chance
-- **[dill](../ingredients/dill.md)**: 3 of our 17 recipes with beetroot have it, 13.6 times as often as by chance
+- **[dill](../ingredients/dill.md)**: 3 of our 17 recipes with beetroot have it, 13.7 times as often as by chance
 - **[sour cream](../ingredients/sour-cream.md)**: 3 of our 17 recipes with beetroot have it, 8.9 times as often as by chance
-- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 17 recipes with beetroot have it, 6.9 times as often as by chance
+- **[canned tomato](../ingredients/canned-tomato.md)**: 3 of our 17 recipes with beetroot have it, 7.0 times as often as by chance
 - **[gherkin](../ingredients/gherkin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[herring](../ingredients/herring.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes

@@ -30,7 +30,7 @@ decilitre: about 40 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[basil](../ingredients/basil.md)**: 3 of our 4 recipes with goat cheese have it, 26.7 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 3 of our 4 recipes with goat cheese have it, 26.9 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 4 of our 4 recipes with goat cheese have it, 6.5 times as often as by chance
 - **[balsamic glaze](../ingredients/balsamic-glaze.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 - **[mixed salad greens](../ingredients/mixed-salad-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

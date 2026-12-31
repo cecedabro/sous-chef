@@ -1,0 +1,15 @@
+id: boston-cooking-school
+name: The Boston Cooking-School Cook Book (1896, edition of 1910)
+makers: Fannie Merritt Farmer (died 1915); typed over by Project Gutenberg
+url: https://www.gutenberg.org/ebooks/65061
+licence: Free to use (public domain)
+licence_url: https://www.gutenberg.org/ebooks/65061
+retrieved: 2026-12-31
+kind: written
+gives: soups of an old American cookbook, in the words and with the amounts of the book
+limits: >
+  An old book. Cups, spoons and tins of its time, no metric amounts, and advice that is outdated, among it on food safety: for that our own rules stand on the page.
+  Never cooked by us. We left out soups we have already, near copies, those with a barely cooked egg or shellfish and those that need something we could not check (left-out.md).
+files: {}
+folders:                  # the recipes made from catalogue/books by data/fill/boston.py, with their index
+  catalogue/boston: c04e9d0e4c1c3834d72a3cad89a49e5811d3e66ba45a6b2c6f752deeaf5fcf72

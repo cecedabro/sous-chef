@@ -20,7 +20,6 @@ Order of fishes. Latin: *Anguilliformes*. [Wikipedia](https://en.wikipedia.org/w
 
 ## Goes with
 
-- **[flour](../ingredients/flour.md)**: 4 of our 5 recipes with eel have it, 4.1 times as often as by chance
 - **[wasabi](../ingredients/wasabi.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[sushi rice](../ingredients/sushi-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[nori](../ingredients/nori.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

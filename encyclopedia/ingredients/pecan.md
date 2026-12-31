@@ -21,18 +21,18 @@ decilitre: about 45 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[bourbon](../ingredients/bourbon.md)**: 4 of our 29 recipes with pecan have it, 106.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[corn syrup](../ingredients/corn-syrup.md)**: 5 of our 29 recipes with pecan have it, 39.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[sweet potato](../ingredients/sweet-potato.md)**: 4 of our 29 recipes with pecan have it, 16.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[bourbon](../ingredients/bourbon.md)**: 4 of our 29 recipes with pecan have it, 107.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[corn syrup](../ingredients/corn-syrup.md)**: 5 of our 29 recipes with pecan have it, 40.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[sweet potato](../ingredients/sweet-potato.md)**: 4 of our 29 recipes with pecan have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[brown sugar](../ingredients/brown-sugar.md)**: 11 of our 29 recipes with pecan have it, 7.7 times as often as by chance
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 29 recipes with pecan have it, 23.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 11 of our 29 recipes with pecan have it, 6.2 times as often as by chance
-- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 29 recipes with pecan have it, 19.5 times as often as by chance
-- **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 29 recipes with pecan have it, 12.1 times as often as by chance
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 29 recipes with pecan have it, 24.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 11 of our 29 recipes with pecan have it, 6.3 times as often as by chance
+- **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 29 recipes with pecan have it, 19.6 times as often as by chance
+- **[cream cheese](../ingredients/cream-cheese.md)**: 5 of our 29 recipes with pecan have it, 12.2 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 15 of our 29 recipes with pecan have it, 2.6 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 13 of our 29 recipes with pecan have it, 2.3 times as often as by chance
 - **[margarine](../ingredients/margarine.md)**: 5 of our 29 recipes with pecan have it, 5.2 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 6 of our 29 recipes with pecan have it, 3.9 times as often as by chance
+- **[raisin](../ingredients/raisin.md)**: 4 of our 29 recipes with pecan have it, 5.5 times as often as by chance
 - **[mace](../ingredients/mace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[caramel](../ingredients/caramel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); not in our own recipes
 - **[caramel sauce](../ingredients/caramel-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes

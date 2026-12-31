@@ -17,18 +17,18 @@ slice: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[cilantro](../ingredients/cilantro.md)**: 22 of our 60 recipes with lime have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[rice noodle](../ingredients/rice-noodle.md)**: 3 of our 60 recipes with lime have it, 77.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[avocado](../ingredients/avocado.md)**: 4 of our 60 recipes with lime have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[orange](../ingredients/orange.md)**: 5 of our 60 recipes with lime have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
-- **[bean sprout](../ingredients/bean-sprout.md)**: 4 of our 60 recipes with lime have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[fish sauce](../ingredients/fish-sauce.md)**: 4 of our 60 recipes with lime have it, 8.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 60 recipes with lime have it, 13.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[jalapeño](../ingredients/jalapeno.md)**: 4 of our 60 recipes with lime have it, 7.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[cilantro](../ingredients/cilantro.md)**: 22 of our 60 recipes with lime have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[rice noodle](../ingredients/rice-noodle.md)**: 3 of our 60 recipes with lime have it, 77.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[avocado](../ingredients/avocado.md)**: 4 of our 60 recipes with lime have it, 13.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[orange](../ingredients/orange.md)**: 5 of our 60 recipes with lime have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[bean sprout](../ingredients/bean-sprout.md)**: 4 of our 60 recipes with lime have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[fish sauce](../ingredients/fish-sauce.md)**: 4 of our 60 recipes with lime have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[lemongrass](../ingredients/lemongrass.md)**: 3 of our 60 recipes with lime have it, 13.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[jalapeño](../ingredients/jalapeno.md)**: 4 of our 60 recipes with lime have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[sparkling water](../ingredients/sparkling-water.md)**: 3 of our 60 recipes with lime have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[ginger](../ingredients/ginger.md)**: 11 of our 60 recipes with lime have it, 3.9 times as often as by chance
 - **[mint](../ingredients/mint.md)**: 6 of our 60 recipes with lime have it, 5.9 times as often as by chance
-- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 60 recipes with lime have it, 13.6 times as often as by chance
+- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 60 recipes with lime have it, 13.7 times as often as by chance
 - **[tequila](../ingredients/tequila.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[tonic water](../ingredients/tonic-water.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[orange liqueur](../ingredients/orange-liqueur.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes

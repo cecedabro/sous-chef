@@ -27,7 +27,7 @@ decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 - **[canned tomato](../ingredients/canned-tomato.md)**: 4 of our 13 recipes with kale have it, 12.1 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 7 of our 13 recipes with kale have it, 3.5 times as often as by chance
-- **[parmesan](../ingredients/parmesan.md)**: 3 of our 13 recipes with kale have it, 8.0 times as often as by chance
+- **[parmesan](../ingredients/parmesan.md)**: 3 of our 13 recipes with kale have it, 8.1 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 3 of our 13 recipes with kale have it, 6.7 times as often as by chance
 - **[chickpea](../ingredients/chickpea.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[cannellini bean](../ingredients/cannellini-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); in 1 of our own recipes

@@ -24,7 +24,7 @@ decilitre: about 35 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[olive oil](../ingredients/olive-oil.md)**: 7 of our 9 recipes with linguine have it, 5.1 times as often as by chance
-- **[white wine](../ingredients/white-wine.md)**: 3 of our 9 recipes with linguine have it, 17.7 times as often as by chance
+- **[white wine](../ingredients/white-wine.md)**: 3 of our 9 recipes with linguine have it, 17.8 times as often as by chance
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[clam juice](../ingredients/clam-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[chile flakes](../ingredients/chile-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 2 of our own recipes

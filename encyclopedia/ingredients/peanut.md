@@ -30,15 +30,15 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 ## Goes with
 
 - **[red chili pepper](../ingredients/red-chili-pepper.md)**: 5 of our 41 recipes with peanut have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[asafoetida](../ingredients/asafoetida.md)**: 6 of our 41 recipes with peanut have it, 25.1 times as often as by chance
+- **[asafoetida](../ingredients/asafoetida.md)**: 6 of our 41 recipes with peanut have it, 25.2 times as often as by chance
 - **[rice](../ingredients/rice.md)**: 8 of our 41 recipes with peanut have it, 4.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 21 of our 41 recipes with peanut have it, 3.0 times as often as by chance
-- **[corn syrup](../ingredients/corn-syrup.md)**: 3 of our 41 recipes with peanut have it, 16.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[corn syrup](../ingredients/corn-syrup.md)**: 3 of our 41 recipes with peanut have it, 17.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 41 recipes with peanut have it, 4.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 41 recipes with peanut have it, 14.1 times as often as by chance
+- **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 41 recipes with peanut have it, 14.2 times as often as by chance
 - **[cilantro](../ingredients/cilantro.md)**: 7 of our 41 recipes with peanut have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[coconut milk](../ingredients/coconut-milk.md)**: 3 of our 41 recipes with peanut have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 41 recipes with peanut have it, 12.1 times as often as by chance
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 3 of our 41 recipes with peanut have it, 12.2 times as often as by chance
 - **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 41 recipes with peanut have it, 8.3 times as often as by chance
 - **[sesame seed](../ingredients/sesame-seed.md)**: 3 of our 41 recipes with peanut have it, 7.9 times as often as by chance
 - **[thai chili](../ingredients/thai-chili.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes

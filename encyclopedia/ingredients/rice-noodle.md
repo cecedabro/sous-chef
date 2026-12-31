@@ -13,7 +13,7 @@ Noodles that are made from rice. [Wikipedia](https://en.wikipedia.org/wiki/Rice_
 
 ## Goes with
 
-- **[lime](../ingredients/lime.md)**: 3 of our 3 recipes with rice noodle have it, 77.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[lime](../ingredients/lime.md)**: 3 of our 3 recipes with rice noodle have it, 77.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[bean sprout](../ingredients/bean-sprout.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 2 of our own recipes
 - **[fish sauce](../ingredients/fish-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[dried shrimp](../ingredients/dried-shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes

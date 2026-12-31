@@ -13,10 +13,10 @@ Latin: *Ceratonia siliqua*. [Wikipedia](https://en.wikipedia.org/wiki/Carob) · 
 
 ## Goes with
 
-- **[palm oil](../ingredients/palm-oil.md)**: 9 of our 11 recipes with locust bean have it, 52.6 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 6 of our 11 recipes with locust bean have it, 63.1 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 7 of our 11 recipes with locust bean have it, 28.3 times as often as by chance
-- **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 11 recipes with locust bean have it, 40.1 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 9 of our 11 recipes with locust bean have it, 52.9 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 6 of our 11 recipes with locust bean have it, 63.5 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 7 of our 11 recipes with locust bean have it, 28.5 times as often as by chance
+- **[mixed meat](../ingredients/mixed-meat.md)**: 4 of our 11 recipes with locust bean have it, 40.3 times as often as by chance
 
 ## Choosing and keeping
 

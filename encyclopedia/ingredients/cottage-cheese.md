@@ -21,8 +21,8 @@ tablespoon: about 16 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[parmesan](../ingredients/parmesan.md)**: 6 of our 15 recipes with cottage cheese have it, 13.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
-- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 15 recipes with cottage cheese have it, 19.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[parmesan](../ingredients/parmesan.md)**: 6 of our 15 recipes with cottage cheese have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[mozzarella](../ingredients/mozzarella.md)**: 4 of our 15 recipes with cottage cheese have it, 20.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[egg](../ingredients/egg.md)**: 10 of our 15 recipes with cottage cheese have it, 3.4 times as often as by chance
 - **[sour cream](../ingredients/sour-cream.md)**: 3 of our 15 recipes with cottage cheese have it, 10.1 times as often as by chance
 - **[lasagna sheet](../ingredients/lasagna-sheet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes

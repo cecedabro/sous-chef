@@ -17,9 +17,9 @@ decilitre cubes: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../dat
 
 ## Goes with
 
-- **[palm oil](../ingredients/palm-oil.md)**: 5 of our 14 recipes with yam have it, 23.0 times as often as by chance
-- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 14 recipes with yam have it, 24.8 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 14 recipes with yam have it, 9.5 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 5 of our 14 recipes with yam have it, 23.1 times as often as by chance
+- **[ground crayfish](../ingredients/ground-crayfish.md)**: 3 of our 14 recipes with yam have it, 24.9 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 14 recipes with yam have it, 9.6 times as often as by chance
 
 ## Cuisines that use it most
 

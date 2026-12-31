@@ -22,8 +22,8 @@ fillet: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[capers](../ingredients/capers.md)**: 5 of our 13 recipes with anchovy have it, 65.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
-- **[parsley](../ingredients/parsley.md)**: 4 of our 13 recipes with anchovy have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
+- **[capers](../ingredients/capers.md)**: 5 of our 13 recipes with anchovy have it, 66.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[parsley](../ingredients/parsley.md)**: 4 of our 13 recipes with anchovy have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[olive oil](../ingredients/olive-oil.md)**: 6 of our 13 recipes with anchovy have it, 3.0 times as often as by chance
 - **[sardine](../ingredients/sardine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[romaine lettuce](../ingredients/romaine-lettuce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

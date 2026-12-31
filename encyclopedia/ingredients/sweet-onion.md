@@ -17,7 +17,7 @@ piece: about 160 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 9 recipes with sweet onion have it, 9.0 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 9 recipes with sweet onion have it, 9.1 times as often as by chance
 
 ## Cuisines that use it most
 

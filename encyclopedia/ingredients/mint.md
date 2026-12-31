@@ -17,16 +17,16 @@ decilitre: about 38.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[cucumber](../ingredients/cucumber.md)**: 12 of our 79 recipes with mint have it, 9.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[cucumber](../ingredients/cucumber.md)**: 12 of our 79 recipes with mint have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[yogurt](../ingredients/yogurt.md)**: 14 of our 79 recipes with mint have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[cumin](../ingredients/cumin.md)**: 22 of our 79 recipes with mint have it, 4.4 times as often as by chance
-- **[simple syrup](../ingredients/simple-syrup.md)**: 3 of our 79 recipes with mint have it, 35.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[bulgur](../ingredients/bulgur.md)**: 3 of our 79 recipes with mint have it, 17.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[parsley](../ingredients/parsley.md)**: 20 of our 79 recipes with mint have it, 3.1 times as often as by chance
+- **[simple syrup](../ingredients/simple-syrup.md)**: 3 of our 79 recipes with mint have it, 35.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[bulgur](../ingredients/bulgur.md)**: 3 of our 79 recipes with mint have it, 17.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[sparkling water](../ingredients/sparkling-water.md)**: 4 of our 79 recipes with mint have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
+- **[parsley](../ingredients/parsley.md)**: 20 of our 79 recipes with mint have it, 3.1 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 18 of our 79 recipes with mint have it, 3.1 times as often as by chance
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 79 recipes with mint have it, 16.7 times as often as by chance
-- **[dill](../ingredients/dill.md)**: 7 of our 79 recipes with mint have it, 6.8 times as often as by chance
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 4 of our 79 recipes with mint have it, 16.8 times as often as by chance
+- **[dill](../ingredients/dill.md)**: 7 of our 79 recipes with mint have it, 6.9 times as often as by chance
 - **[lemon](../ingredients/lemon.md)**: 9 of our 79 recipes with mint have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[coriander seed](../ingredients/coriander-seed.md)**: 11 of our 79 recipes with mint have it, 3.6 times as often as by chance
 - **[grape leaf](../ingredients/grape-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes

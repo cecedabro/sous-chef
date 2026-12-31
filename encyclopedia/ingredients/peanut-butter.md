@@ -29,17 +29,17 @@ tablespoon: about 17 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[puffed rice](../ingredients/puffed-rice.md)**: 3 of our 56 recipes with peanut butter have it, 49.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[puffed rice](../ingredients/puffed-rice.md)**: 3 of our 56 recipes with peanut butter have it, 49.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[chocolate chips](../ingredients/chocolate-chips.md)**: 5 of our 56 recipes with peanut butter have it, 10.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[sambal](../ingredients/sambal.md)**: 5 of our 56 recipes with peanut butter have it, 13.3 times as often as by chance
-- **[okra](../ingredients/okra.md)**: 4 of our 56 recipes with peanut butter have it, 12.2 times as often as by chance
-- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 4 of our 56 recipes with peanut butter have it, 11.8 times as often as by chance
-- **[banana](../ingredients/banana.md)**: 6 of our 56 recipes with peanut butter have it, 6.4 times as often as by chance
-- **[corn syrup](../ingredients/corn-syrup.md)**: 3 of our 56 recipes with peanut butter have it, 12.4 times as often as by chance
+- **[sambal](../ingredients/sambal.md)**: 5 of our 56 recipes with peanut butter have it, 13.4 times as often as by chance
+- **[okra](../ingredients/okra.md)**: 4 of our 56 recipes with peanut butter have it, 12.3 times as often as by chance
+- **[sweet soy sauce](../ingredients/sweet-soy-sauce.md)**: 4 of our 56 recipes with peanut butter have it, 11.9 times as often as by chance
+- **[banana](../ingredients/banana.md)**: 6 of our 56 recipes with peanut butter have it, 6.5 times as often as by chance
+- **[corn syrup](../ingredients/corn-syrup.md)**: 3 of our 56 recipes with peanut butter have it, 12.5 times as often as by chance
 - **[chicken](../ingredients/chicken.md)**: 7 of our 56 recipes with peanut butter have it, 3.7 times as often as by chance
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 18 of our 56 recipes with peanut butter have it, 1.9 times as often as by chance
 - **[bread](../ingredients/bread.md)**: 4 of our 56 recipes with peanut butter have it, 5.2 times as often as by chance
-- **[rolled oats](../ingredients/rolled-oats.md)**: 4 of our 56 recipes with peanut butter have it, 5.2 times as often as by chance
+- **[rolled oats](../ingredients/rolled-oats.md)**: 4 of our 56 recipes with peanut butter have it, 5.1 times as often as by chance
 - **[wheat berry](../ingredients/wheat-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[ice cream](../ingredients/ice-cream.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

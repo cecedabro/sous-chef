@@ -17,7 +17,7 @@ decilitre: about 50 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[feta](../ingredients/feta.md)**: 3 of our 5 recipes with kalamata olive have it, 115.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[feta](../ingredients/feta.md)**: 3 of our 5 recipes with kalamata olive have it, 116.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[olive oil](../ingredients/olive-oil.md)**: 5 of our 5 recipes with kalamata olive have it, 6.5 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 3 of our 5 recipes with kalamata olive have it, 7.3 times as often as by chance
 - **[capers](../ingredients/capers.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 2 of our own recipes

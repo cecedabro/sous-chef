@@ -17,13 +17,13 @@ decilitre: about 87.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[asafoetida](../ingredients/asafoetida.md)**: 3 of our 9 recipes with urad dal have it, 57.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 9 recipes with urad dal have it, 48.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
-- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 9 recipes with urad dal have it, 18.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[cilantro](../ingredients/cilantro.md)**: 4 of our 9 recipes with urad dal have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[asafoetida](../ingredients/asafoetida.md)**: 3 of our 9 recipes with urad dal have it, 57.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.64)
+- **[curry leaf](../ingredients/curry-leaf.md)**: 3 of our 9 recipes with urad dal have it, 48.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
+- **[green chili pepper](../ingredients/green-chili-pepper.md)**: 3 of our 9 recipes with urad dal have it, 18.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[cilantro](../ingredients/cilantro.md)**: 4 of our 9 recipes with urad dal have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
 - **[rice](../ingredients/rice.md)**: 4 of our 9 recipes with urad dal have it, 10.6 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 4 of our 9 recipes with urad dal have it, 9.3 times as often as by chance
-- **[cumin](../ingredients/cumin.md)**: 3 of our 9 recipes with urad dal have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[ginger](../ingredients/ginger.md)**: 4 of our 9 recipes with urad dal have it, 9.4 times as often as by chance
+- **[cumin](../ingredients/cumin.md)**: 3 of our 9 recipes with urad dal have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[vegetable oil](../ingredients/vegetable-oil.md)**: 6 of our 9 recipes with urad dal have it, 3.9 times as often as by chance
 - **[chana dal](../ingredients/chana-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.74); in 1 of our own recipes
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); not in our own recipes

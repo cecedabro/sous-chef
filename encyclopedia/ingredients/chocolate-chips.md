@@ -24,18 +24,18 @@ decilitre: about 71 g ([USDA FoodData Central, SR Legacy 2018](../../data/source
 
 ## Goes with
 
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 25 of our 41 recipes with chocolate chips have it, 10.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 25 of our 41 recipes with chocolate chips have it, 10.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[baking soda](../ingredients/baking-soda.md)**: 11 of our 41 recipes with chocolate chips have it, 8.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[puffed rice](../ingredients/puffed-rice.md)**: 3 of our 41 recipes with chocolate chips have it, 67.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[rolled oats](../ingredients/rolled-oats.md)**: 6 of our 41 recipes with chocolate chips have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[puffed rice](../ingredients/puffed-rice.md)**: 3 of our 41 recipes with chocolate chips have it, 68.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[rolled oats](../ingredients/rolled-oats.md)**: 6 of our 41 recipes with chocolate chips have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[peanut butter](../ingredients/peanut-butter.md)**: 5 of our 41 recipes with chocolate chips have it, 10.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[mixed nuts](../ingredients/mixed-nuts.md)**: 4 of our 41 recipes with chocolate chips have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[mixed nuts](../ingredients/mixed-nuts.md)**: 4 of our 41 recipes with chocolate chips have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[cocoa powder](../ingredients/cocoa-powder.md)**: 5 of our 41 recipes with chocolate chips have it, 8.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[egg](../ingredients/egg.md)**: 23 of our 41 recipes with chocolate chips have it, 2.8 times as often as by chance
-- **[pecan](../ingredients/pecan.md)**: 5 of our 41 recipes with chocolate chips have it, 19.5 times as often as by chance
+- **[pecan](../ingredients/pecan.md)**: 5 of our 41 recipes with chocolate chips have it, 19.6 times as often as by chance
 - **[banana](../ingredients/banana.md)**: 7 of our 41 recipes with chocolate chips have it, 10.3 times as often as by chance
-- **[corn syrup](../ingredients/corn-syrup.md)**: 4 of our 41 recipes with chocolate chips have it, 22.6 times as often as by chance
-- **[brown sugar](../ingredients/brown-sugar.md)**: 10 of our 41 recipes with chocolate chips have it, 4.9 times as often as by chance
+- **[corn syrup](../ingredients/corn-syrup.md)**: 4 of our 41 recipes with chocolate chips have it, 22.7 times as often as by chance
+- **[brown sugar](../ingredients/brown-sugar.md)**: 10 of our 41 recipes with chocolate chips have it, 5.0 times as often as by chance
 - **[butterscotch chips](../ingredients/butterscotch-chips.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[caramel](../ingredients/caramel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[marshmallow](../ingredients/marshmallow.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes

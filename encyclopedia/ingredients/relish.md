@@ -18,8 +18,8 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 ## Goes with
 
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 4 recipes with relish have it, 34.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[white vinegar](../ingredients/white-vinegar.md)**: 3 of our 4 recipes with relish have it, 96.4 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 4 recipes with relish have it, 34.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[white vinegar](../ingredients/white-vinegar.md)**: 3 of our 4 recipes with relish have it, 97.0 times as often as by chance
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
 - **[mustard](../ingredients/mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[bread roll](../ingredients/bread-roll.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes

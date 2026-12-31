@@ -17,7 +17,7 @@ decilitre chopped: about 44.4 g ([USDA FoodData Central, SR Legacy 2018](../../d
 
 ## Goes with
 
-- **[cilantro](../ingredients/cilantro.md)**: 6 of our 10 recipes with serrano chili have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cilantro](../ingredients/cilantro.md)**: 6 of our 10 recipes with serrano chili have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[tomatillo](../ingredients/tomatillo.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 2 of our own recipes
 - **[epazote](../ingredients/epazote.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[lime juice](../ingredients/lime-juice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 2 of our own recipes

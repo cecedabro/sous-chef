@@ -24,15 +24,15 @@ decilitre: about 101.4 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 - **[chicken](../ingredients/chicken.md)**: 31 of our 160 recipes with chicken stock have it, 5.7 times as often as by chance
 - **[risotto rice](../ingredients/risotto-rice.md)**: 6 of our 160 recipes with chicken stock have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[celery](../ingredients/celery.md)**: 25 of our 160 recipes with chicken stock have it, 4.5 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 25 of our 160 recipes with chicken stock have it, 4.3 times as often as by chance
 - **[chicken breast](../ingredients/chicken-breast.md)**: 18 of our 160 recipes with chicken stock have it, 4.9 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 24 of our 160 recipes with chicken stock have it, 3.6 times as often as by chance
+- **[spring onion](../ingredients/spring-onion.md)**: 19 of our 160 recipes with chicken stock have it, 3.5 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 26 of our 160 recipes with chicken stock have it, 2.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[spring onion](../ingredients/spring-onion.md)**: 19 of our 160 recipes with chicken stock have it, 3.4 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 22 of our 160 recipes with chicken stock have it, 3.1 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 22 of our 160 recipes with chicken stock have it, 3.0 times as often as by chance
 - **[tomato paste](../ingredients/tomato-paste.md)**: 19 of our 160 recipes with chicken stock have it, 3.2 times as often as by chance
 - **[white wine](../ingredients/white-wine.md)**: 13 of our 160 recipes with chicken stock have it, 4.3 times as often as by chance
-- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 4 of our 160 recipes with chicken stock have it, 19.3 times as often as by chance
+- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 4 of our 160 recipes with chicken stock have it, 19.4 times as often as by chance
 - **[canned tomato](../ingredients/canned-tomato.md)**: 15 of our 160 recipes with chicken stock have it, 3.7 times as often as by chance
 - **[parboiled rice](../ingredients/parboiled-rice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[half and half](../ingredients/half-and-half.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes

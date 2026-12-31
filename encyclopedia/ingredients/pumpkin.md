@@ -25,15 +25,15 @@ decilitre: about 55 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[ground ginger](../ingredients/ground-ginger.md)**: 5 of our 26 recipes with pumpkin have it, 12.2 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 5 of our 26 recipes with pumpkin have it, 7.4 times as often as by chance
+- **[ground ginger](../ingredients/ground-ginger.md)**: 5 of our 26 recipes with pumpkin have it, 12.3 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 5 of our 26 recipes with pumpkin have it, 7.3 times as often as by chance
 - **[cinnamon](../ingredients/cinnamon.md)**: 6 of our 26 recipes with pumpkin have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[curry powder](../ingredients/curry-powder.md)**: 4 of our 26 recipes with pumpkin have it, 8.3 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 4 of our 26 recipes with pumpkin have it, 8.2 times as often as by chance
 - **[nutmeg](../ingredients/nutmeg.md)**: 4 of our 26 recipes with pumpkin have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[eggplant](../ingredients/eggplant.md)**: 3 of our 26 recipes with pumpkin have it, 11.9 times as often as by chance
 - **[cloves](../ingredients/cloves.md)**: 3 of our 26 recipes with pumpkin have it, 3.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[palm oil](../ingredients/palm-oil.md)**: 3 of our 26 recipes with pumpkin have it, 7.4 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 10 of our 26 recipes with pumpkin have it, 2.2 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 3 of our 26 recipes with pumpkin have it, 7.5 times as often as by chance
+- **[vegetable oil](../ingredients/vegetable-oil.md)**: 10 of our 26 recipes with pumpkin have it, 2.3 times as often as by chance
 - **[pumpkin pie spice](../ingredients/pumpkin-pie-spice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 2 of our own recipes
 - **[evaporated milk](../ingredients/evaporated-milk.md)**: a strong pair in FlavorGraph, from about a million recipes (0.28); in 1 of our own recipes

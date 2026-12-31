@@ -23,10 +23,10 @@ piece: about 8 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[mussel](../ingredients/mussel.md)**: 3 of our 9 recipes with scallop have it, 192.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
-- **[white wine](../ingredients/white-wine.md)**: 3 of our 9 recipes with scallop have it, 17.7 times as often as by chance
+- **[mussel](../ingredients/mussel.md)**: 3 of our 9 recipes with scallop have it, 194.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.40)
+- **[white wine](../ingredients/white-wine.md)**: 3 of our 9 recipes with scallop have it, 17.8 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 4 of our 9 recipes with scallop have it, 5.4 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 9 recipes with scallop have it, 7.4 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 9 recipes with scallop have it, 7.3 times as often as by chance
 - **[shrimp](../ingredients/shrimp.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 2 of our own recipes
 - **[oyster sauce](../ingredients/oyster-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes

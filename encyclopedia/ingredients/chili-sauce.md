@@ -20,15 +20,14 @@ Condiment prepared with chili peppers. [Wikipedia](https://en.wikipedia.org/wiki
 
 ## Goes with
 
-- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 18 recipes with chili sauce have it, 10.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 18 recipes with chili sauce have it, 8.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 18 recipes with chili sauce have it, 8.0 times as often as by chance
-- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 4 of our 18 recipes with chili sauce have it, 8.6 times as often as by chance
-- **[shrimp](../ingredients/shrimp.md)**: 3 of our 18 recipes with chili sauce have it, 13.5 times as often as by chance
-- **[vegetable oil](../ingredients/vegetable-oil.md)**: 8 of our 18 recipes with chili sauce have it, 2.6 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 18 recipes with chili sauce have it, 7.2 times as often as by chance
-- **[ginger](../ingredients/ginger.md)**: 3 of our 18 recipes with chili sauce have it, 3.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 18 recipes with chili sauce have it, 6.9 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 19 recipes with chili sauce have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 3 of our 19 recipes with chili sauce have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[spring onion](../ingredients/spring-onion.md)**: 5 of our 19 recipes with chili sauce have it, 7.7 times as often as by chance
+- **[green bell pepper](../ingredients/green-bell-pepper.md)**: 4 of our 19 recipes with chili sauce have it, 8.0 times as often as by chance
+- **[shrimp](../ingredients/shrimp.md)**: 3 of our 19 recipes with chili sauce have it, 12.9 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 19 recipes with chili sauce have it, 6.9 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 19 recipes with chili sauce have it, 6.6 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 3 of our 19 recipes with chili sauce have it, 3.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[ketchup](../ingredients/ketchup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); in 2 of our own recipes
 - **[wheat starch](../ingredients/wheat-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); in 1 of our own recipes
@@ -85,16 +84,16 @@ Chilli sauce (as-sold; same food).
 
 Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)](../../data/sources/cofid/source.yaml), food 17-719. A nutrient that is not listed is not known.
 
-## Recipes (18)
+## Recipes (19)
 
 - [Spicy Mayo](../../catalogue/public-domain/spicy-mayo.md)
 - [Chicken Barbecue Sauce](../../catalogue/recipes/c/chicken-barbecue-sauce.md)
 - [California Fusion Peach Salsa](../../catalogue/recipes/c/california-fusion-peach-salsa.md)
 - [Seafood Cocktail Sauce](../../catalogue/recipes/s/seafood-cocktail-sauce.md)
+- [Baked Bean Soup](../../catalogue/boston/baked-bean-soup.md)
 - [Sweet Beef](../../catalogue/recipes/s/sweet-beef.md)
 - [Beef and Mushroom Burger](../../catalogue/recipes/b/beef-and-mushroom-burger.md)
 - [Quinoa Vegetable Slaw With Peanut Dressing (Gluten-Free)](../../catalogue/recipes/q/quinoa-vegetable-slaw-with-peanut-dressing-gluten-free.md)
-- [Tuna Fish Cakes](../../catalogue/recipes/t/tuna-fish-cakes.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

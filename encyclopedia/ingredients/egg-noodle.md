@@ -21,7 +21,7 @@ decilitre: about 16.1 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: 3 of our 7 recipes with egg noodle have it, 198.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cream of mushroom soup](../ingredients/cream-of-mushroom-soup.md)**: 3 of our 7 recipes with egg noodle have it, 199.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[bamboo shoot](../ingredients/bamboo-shoot.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[beef chuck](../ingredients/beef-chuck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes

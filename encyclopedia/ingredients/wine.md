@@ -22,11 +22,11 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[cider](../ingredients/cider.md)**: 3 of our 13 recipes with wine have it, 152.5 times as often as by chance
-- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 13 recipes with wine have it, 53.4 times as often as by chance
-- **[mace](../ingredients/mace.md)**: 3 of our 13 recipes with wine have it, 46.4 times as often as by chance
-- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 13 recipes with wine have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[apple](../ingredients/apple.md)**: 3 of our 13 recipes with wine have it, 13.2 times as often as by chance
+- **[cider](../ingredients/cider.md)**: 3 of our 13 recipes with wine have it, 153.5 times as often as by chance
+- **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: 3 of our 13 recipes with wine have it, 53.7 times as often as by chance
+- **[mace](../ingredients/mace.md)**: 3 of our 13 recipes with wine have it, 38.4 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 3 of our 13 recipes with wine have it, 7.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[apple](../ingredients/apple.md)**: 3 of our 13 recipes with wine have it, 13.1 times as often as by chance
 - **[nutmeg](../ingredients/nutmeg.md)**: 4 of our 13 recipes with wine have it, 7.4 times as often as by chance
 - **[spring onion](../ingredients/spring-onion.md)**: 3 of our 13 recipes with wine have it, 6.7 times as often as by chance
 - **[dark soy sauce](../ingredients/dark-soy-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes

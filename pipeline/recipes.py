@@ -15,7 +15,7 @@ from . import dutchcookbook
 from .cards import LINKS, ROOT, SOURCES
 from .link import read
 
-INDEX = ROOT/'catalogue/recipes/index.jsonl', ROOT/'catalogue/recipes/nl/index.jsonl', ROOT/'catalogue/public-domain/index.jsonl'      # English, Dutch, public domain
+INDEX = ROOT/'catalogue/recipes/index.jsonl', ROOT/'catalogue/recipes/nl/index.jsonl', ROOT/'catalogue/public-domain/index.jsonl', ROOT/'catalogue/boston/index.jsonl'      # English, Dutch, public domain, an old book
 OWN = ROOT/'catalogue/own'                                   # recipes in our own words, written by hand; the text is the only file
 AT_LEAST = 3                                                   # recipes with both. Fewer is noise
 

@@ -18,10 +18,10 @@ Salt-cured pork, usually prepared from pork belly, or, more rarely, fatback.. [W
 
 ## Goes with
 
-- **[clam](../ingredients/clam.md)**: 3 of our 7 recipes with salt pork have it, 198.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 7 recipes with salt pork have it, 12.7 times as often as by chance
-- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 7 recipes with salt pork have it, 11.6 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 7 recipes with salt pork have it, 6.7 times as often as by chance
+- **[clam](../ingredients/clam.md)**: 3 of our 7 recipes with salt pork have it, 199.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 7 recipes with salt pork have it, 12.5 times as often as by chance
+- **[tomato paste](../ingredients/tomato-paste.md)**: 3 of our 7 recipes with salt pork have it, 11.7 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 7 recipes with salt pork have it, 6.6 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 3 of our 7 recipes with salt pork have it, 6.0 times as often as by chance
 - **[navy bean](../ingredients/navy-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[turnip greens](../ingredients/turnip-greens.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes

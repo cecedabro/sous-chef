@@ -22,8 +22,8 @@ piece: about 170 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[sushi rice](../ingredients/sushi-rice.md)**: 3 of our 5 recipes with wasabi have it, 462.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[nori](../ingredients/nori.md)**: 3 of our 5 recipes with wasabi have it, 308.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[sushi rice](../ingredients/sushi-rice.md)**: 3 of our 5 recipes with wasabi have it, 465.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[nori](../ingredients/nori.md)**: 3 of our 5 recipes with wasabi have it, 310.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
 - **[pickled ginger](../ingredients/pickled-ginger.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes
 - **[eel](../ingredients/eel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[tobiko](../ingredients/tobiko.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); not in our own recipes

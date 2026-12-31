@@ -19,28 +19,28 @@ decilitre: about 60 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 - **[soy sauce](../ingredients/soy-sauce.md)**: 19 of our 111 recipes with cornstarch have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[sesame oil](../ingredients/sesame-oil.md)**: 10 of our 111 recipes with cornstarch have it, 10.2 times as often as by chance
-- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 3 of our 111 recipes with cornstarch have it, 20.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[bamboo shoot](../ingredients/bamboo-shoot.md)**: 3 of our 111 recipes with cornstarch have it, 21.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[spring onion](../ingredients/spring-onion.md)**: 12 of our 111 recipes with cornstarch have it, 3.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[rice vinegar](../ingredients/rice-vinegar.md)**: 7 of our 111 recipes with cornstarch have it, 10.4 times as often as by chance
-- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 111 recipes with cornstarch have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[rice vinegar](../ingredients/rice-vinegar.md)**: 7 of our 111 recipes with cornstarch have it, 10.5 times as often as by chance
+- **[oyster sauce](../ingredients/oyster-sauce.md)**: 3 of our 111 recipes with cornstarch have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[light soy sauce](../ingredients/light-soy-sauce.md)**: 5 of our 111 recipes with cornstarch have it, 11.0 times as often as by chance
 - **[egg yolk](../ingredients/egg-yolk.md)**: 12 of our 111 recipes with cornstarch have it, 3.8 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 14 of our 111 recipes with cornstarch have it, 2.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.35)
-- **[kirsch](../ingredients/kirsch.md)**: 3 of our 111 recipes with cornstarch have it, 17.9 times as often as by chance
-- **[water chestnut](../ingredients/water-chestnut.md)**: 3 of our 111 recipes with cornstarch have it, 13.9 times as often as by chance
-- **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 111 recipes with cornstarch have it, 6.5 times as often as by chance
+- **[kirsch](../ingredients/kirsch.md)**: 3 of our 111 recipes with cornstarch have it, 18.0 times as often as by chance
+- **[water chestnut](../ingredients/water-chestnut.md)**: 3 of our 111 recipes with cornstarch have it, 14.0 times as often as by chance
+- **[ginger](../ingredients/ginger.md)**: 14 of our 111 recipes with cornstarch have it, 2.7 times as often as by chance
 - **[caster sugar](../ingredients/caster-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 2 of our own recipes
 - **[soy flour](../ingredients/soy-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[custard powder](../ingredients/custard-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[pork tenderloin](../ingredients/pork-tenderloin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[peanut sauce](../ingredients/peanut-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[rump steak](../ingredients/rump-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[flour](../ingredients/flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 26 of our own recipes
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[chicken thigh](../ingredients/chicken-thigh.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[white pepper](../ingredients/white-pepper.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 2 of our own recipes
 - **[vanilla bean](../ingredients/vanilla-bean.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes
 - **[beef steak](../ingredients/beef-steak.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[lamb](../ingredients/lamb.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
 
 ## Choosing and keeping
 

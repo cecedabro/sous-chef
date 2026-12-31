@@ -17,18 +17,18 @@ decilitre: about 36.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[paprika](../ingredients/paprika.md)**: 83 of our 241 recipes with cayenne pepper have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[garlic powder](../ingredients/garlic-powder.md)**: 41 of our 241 recipes with cayenne pepper have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[cumin](../ingredients/cumin.md)**: 57 of our 241 recipes with cayenne pepper have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[smoked paprika](../ingredients/smoked-paprika.md)**: 35 of our 241 recipes with cayenne pepper have it, 12.2 times as often as by chance
-- **[coriander seed](../ingredients/coriander-seed.md)**: 41 of our 241 recipes with cayenne pepper have it, 4.4 times as often as by chance
-- **[cilantro](../ingredients/cilantro.md)**: 44 of our 241 recipes with cayenne pepper have it, 3.3 times as often as by chance
-- **[lemon pepper](../ingredients/lemon-pepper.md)**: 12 of our 241 recipes with cayenne pepper have it, 13.6 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 54 of our 241 recipes with cayenne pepper have it, 2.7 times as often as by chance
-- **[onion powder](../ingredients/onion-powder.md)**: 10 of our 241 recipes with cayenne pepper have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 22 of our 241 recipes with cayenne pepper have it, 5.0 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 26 of our 241 recipes with cayenne pepper have it, 4.2 times as often as by chance
-- **[berbere](../ingredients/berbere.md)**: 11 of our 241 recipes with cayenne pepper have it, 9.6 times as often as by chance
+- **[paprika](../ingredients/paprika.md)**: 83 of our 243 recipes with cayenne pepper have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[garlic powder](../ingredients/garlic-powder.md)**: 41 of our 243 recipes with cayenne pepper have it, 6.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[cumin](../ingredients/cumin.md)**: 57 of our 243 recipes with cayenne pepper have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[smoked paprika](../ingredients/smoked-paprika.md)**: 35 of our 243 recipes with cayenne pepper have it, 12.2 times as often as by chance
+- **[coriander seed](../ingredients/coriander-seed.md)**: 41 of our 243 recipes with cayenne pepper have it, 4.4 times as often as by chance
+- **[cilantro](../ingredients/cilantro.md)**: 44 of our 243 recipes with cayenne pepper have it, 3.3 times as often as by chance
+- **[lemon pepper](../ingredients/lemon-pepper.md)**: 12 of our 243 recipes with cayenne pepper have it, 13.5 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 55 of our 243 recipes with cayenne pepper have it, 2.7 times as often as by chance
+- **[onion powder](../ingredients/onion-powder.md)**: 10 of our 243 recipes with cayenne pepper have it, 5.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 22 of our 243 recipes with cayenne pepper have it, 5.0 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 26 of our 243 recipes with cayenne pepper have it, 4.2 times as often as by chance
+- **[berbere](../ingredients/berbere.md)**: 11 of our 243 recipes with cayenne pepper have it, 9.6 times as often as by chance
 - **[crayfish](../ingredients/crayfish.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## In threes
@@ -103,7 +103,7 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica topic/cayenne-pepper](https://www.britannica.com/topic/cayenne-pepper) · [GBIF 3799280](https://www.gbif.org/species/3799280) · [World Flora Online wfo-0001019989](https://www.worldfloraonline.org/taxon/wfo-0001019989)
 
-## Recipes (241)
+## Recipes (243)
 
 - [Cayenne Hot Sauce](../../catalogue/recipes/c/cayenne-hot-sauce.md)
 - [Sauce Mornay](../../catalogue/recipes/s/sauce-mornay.md)

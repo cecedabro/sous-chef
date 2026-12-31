@@ -8,7 +8,7 @@ decilitre: about 15.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[turmeric](../ingredients/turmeric.md)**: 3 of our 7 recipes with dried red chili have it, 12.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[turmeric](../ingredients/turmeric.md)**: 3 of our 7 recipes with dried red chili have it, 12.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
 - **[curry leaf](../ingredients/curry-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); in 2 of our own recipes
 - **[urad dal](../ingredients/urad-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes
 - **[toor dal](../ingredients/toor-dal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); not in our own recipes

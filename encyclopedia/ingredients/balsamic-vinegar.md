@@ -22,7 +22,7 @@ teaspoon: about 5 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 17 of our 28 recipes with balsamic vinegar have it, 3.9 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 17 of our 28 recipes with balsamic vinegar have it, 4.0 times as often as by chance
 - **[red wine](../ingredients/red-wine.md)**: 3 of our 28 recipes with balsamic vinegar have it, 8.0 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 4 of our 28 recipes with balsamic vinegar have it, 5.1 times as often as by chance
 - **[arugula](../ingredients/arugula.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes

@@ -67,7 +67,7 @@ def surprise(k, start, seed=None):
     n = k.names; because = []
     for a, b in ((start, bridge), (bridge, c)):
         p = k.pair(a, b); both = sorted(k.used_in[a] & k.used_in[b]); where = _where(k, a, b); proof = []
-        if both: proof.append(f'in {p.recipes} of our recipes, by chance {p.expected:.1f}, for example "{k.titles[both[0]]}" (catalogue/{'' if both[0].startswith(('own/', 'public-domain/')) else 'recipes/'}{both[0]}.md)')
+        if both: proof.append(f'in {p.recipes} of our recipes, by chance {p.expected:.1f}, for example "{k.titles[both[0]]}" (catalogue/{'' if both[0].startswith(('own/', 'public-domain/', 'boston/')) else 'recipes/'}{both[0]}.md)')
         if where: proof.append(f'most at home in {where} cooking')
         if p.flavorgraph: proof.append(f'FlavorGraph link {p.flavorgraph:.2f}, strong from {STRONG_LINK}')
         because.append(f'{n[a]} + {n[b]}: ' + '; '.join(proof))

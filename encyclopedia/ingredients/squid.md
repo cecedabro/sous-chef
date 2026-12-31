@@ -19,7 +19,7 @@ Order of mollusks. Latin: *Teuthida*. [Wikipedia](https://en.wikipedia.org/wiki/
 
 ## Goes with
 
-- **[shrimp](../ingredients/shrimp.md)**: 3 of our 5 recipes with squid have it, 48.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[shrimp](../ingredients/shrimp.md)**: 3 of our 5 recipes with squid have it, 49.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[olive oil](../ingredients/olive-oil.md)**: 3 of our 5 recipes with squid have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
 - **[lemon juice](../ingredients/lemon-juice.md)**: 3 of our 5 recipes with squid have it, 8.2 times as often as by chance
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.49); in 1 of our own recipes

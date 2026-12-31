@@ -14,8 +14,8 @@
 
 ## Goes with
 
-- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 6 recipes with venison have it, 11.1 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 3 of our 6 recipes with venison have it, 7.8 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 3 of our 6 recipes with venison have it, 10.9 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 3 of our 6 recipes with venison have it, 7.7 times as often as by chance
 - **[juniper berry](../ingredients/juniper-berry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[liquid smoke](../ingredients/liquid-smoke.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

@@ -21,17 +21,16 @@ decilitre: about 101 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Goes with
 
-- **[egg yolk](../ingredients/egg-yolk.md)**: 12 of our 95 recipes with cream have it, 4.5 times as often as by chance
-- **[gelatin](../ingredients/gelatin.md)**: 5 of our 95 recipes with cream have it, 13.5 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 9 of our 95 recipes with cream have it, 4.1 times as often as by chance
-- **[oyster](../ingredients/oyster.md)**: 3 of our 95 recipes with cream have it, 12.2 times as often as by chance
-- **[croutons](../ingredients/croutons.md)**: 3 of our 95 recipes with cream have it, 10.4 times as often as by chance
-- **[chile powder](../ingredients/chile-powder.md)**: 5 of our 95 recipes with cream have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[strawberry](../ingredients/strawberry.md)**: 4 of our 95 recipes with cream have it, 5.6 times as often as by chance
-- **[chocolate](../ingredients/chocolate.md)**: 4 of our 95 recipes with cream have it, 5.3 times as often as by chance
-- **[date](../ingredients/date.md)**: 3 of our 95 recipes with cream have it, 7.3 times as often as by chance
-- **[powdered sugar](../ingredients/powdered-sugar.md)**: 8 of our 95 recipes with cream have it, 2.8 times as often as by chance
-- **[cheese](../ingredients/cheese.md)**: 7 of our 95 recipes with cream have it, 3.1 times as often as by chance
+- **[gelatin](../ingredients/gelatin.md)**: 5 of our 102 recipes with cream have it, 12.7 times as often as by chance
+- **[egg yolk](../ingredients/egg-yolk.md)**: 12 of our 102 recipes with cream have it, 4.2 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 9 of our 102 recipes with cream have it, 3.8 times as often as by chance
+- **[oyster](../ingredients/oyster.md)**: 3 of our 102 recipes with cream have it, 10.5 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 8 of our 102 recipes with cream have it, 3.5 times as often as by chance
+- **[croutons](../ingredients/croutons.md)**: 3 of our 102 recipes with cream have it, 9.8 times as often as by chance
+- **[chile powder](../ingredients/chile-powder.md)**: 5 of our 102 recipes with cream have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[strawberry](../ingredients/strawberry.md)**: 4 of our 102 recipes with cream have it, 5.2 times as often as by chance
+- **[date](../ingredients/date.md)**: 3 of our 102 recipes with cream have it, 6.8 times as often as by chance
+- **[chocolate](../ingredients/chocolate.md)**: 4 of our 102 recipes with cream have it, 4.9 times as often as by chance
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.54); not in our own recipes
 - **[fenugreek leaf](../ingredients/fenugreek-leaf.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 1 of our own recipes
 - **[garam masala](../ingredients/garam-masala.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); in 1 of our own recipes
@@ -95,7 +94,7 @@ That table has no number for these, so they come from another one: Folate (vitam
 
 [Britannica topic/cream-dairy-product](https://www.britannica.com/topic/cream-dairy-product)
 
-## Recipes (95)
+## Recipes (102)
 
 - [Chocolate Icing](../../catalogue/recipes/c/chocolate-icing.md)
 - [White Russian](../../catalogue/recipes/nl/white-russian.md)

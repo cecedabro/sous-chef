@@ -17,7 +17,8 @@ Herb mixture used in cooking. [Wikipedia](https://en.wikipedia.org/wiki/Bouquet_
 
 ## Goes with
 
-- **[shallot](../ingredients/shallot.md)**: 3 of our 7 recipes with bouquet garni have it, 22.8 times as often as by chance
+- **[shallot](../ingredients/shallot.md)**: 3 of our 7 recipes with bouquet garni have it, 22.9 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes
 - **[pork rind](../ingredients/pork-rind.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[pearl onion](../ingredients/pearl-onion.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[duck leg](../ingredients/duck-leg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -29,7 +30,6 @@ Herb mixture used in cooking. [Wikipedia](https://en.wikipedia.org/wiki/Bouquet_
 - **[turnip](../ingredients/turnip.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[stewing beef](../ingredients/stewing-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[duck](../ingredients/duck.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
-- **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.29); in 1 of our own recipes
 
 ## Cuisines that use it most
 

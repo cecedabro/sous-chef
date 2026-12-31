@@ -12,7 +12,7 @@ decilitre: about 66.8 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[coconut milk](../ingredients/coconut-milk.md)**: 3 of our 9 recipes with glutinous rice flour have it, 23.0 times as often as by chance
+- **[coconut milk](../ingredients/coconut-milk.md)**: 3 of our 9 recipes with glutinous rice flour have it, 23.2 times as often as by chance
 - **[potato starch](../ingredients/potato-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.60); in 2 of our own recipes
 - **[guar gum](../ingredients/guar-gum.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes
 - **[tapioca starch](../ingredients/tapioca-starch.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); in 1 of our own recipes

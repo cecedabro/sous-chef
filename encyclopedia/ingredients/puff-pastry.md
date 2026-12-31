@@ -32,10 +32,10 @@ piece: about 85 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 5 of our 28 recipes with puff pastry have it, 8.1 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 5 of our 28 recipes with puff pastry have it, 8.0 times as often as by chance
 - **[egg yolk](../ingredients/egg-yolk.md)**: 5 of our 28 recipes with puff pastry have it, 6.3 times as often as by chance
-- **[egg](../ingredients/egg.md)**: 13 of our 28 recipes with puff pastry have it, 2.3 times as often as by chance
-- **[ham](../ingredients/ham.md)**: 3 of our 28 recipes with puff pastry have it, 10.3 times as often as by chance
+- **[egg](../ingredients/egg.md)**: 13 of our 28 recipes with puff pastry have it, 2.4 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 3 of our 28 recipes with puff pastry have it, 10.4 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 5 of our 28 recipes with puff pastry have it, 4.3 times as often as by chance
 - **[liver pâté](../ingredients/liver-pate.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[brie](../ingredients/brie.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); in 1 of our own recipes

@@ -30,7 +30,7 @@ slice: about 7 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../.
 
 ## Goes with
 
-- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 8 recipes with salami have it, 20.2 times as often as by chance
+- **[curry powder](../ingredients/curry-powder.md)**: 3 of our 8 recipes with salami have it, 20.1 times as often as by chance
 - **[coppa](../ingredients/coppa.md)**: a strong pair in FlavorGraph, from about a million recipes (0.69); not in our own recipes
 - **[mortadella](../ingredients/mortadella.md)**: a strong pair in FlavorGraph, from about a million recipes (0.65); in 1 of our own recipes
 - **[provolone](../ingredients/provolone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.59); in 1 of our own recipes

@@ -19,8 +19,8 @@ Boneless cut of fatty meat from the belly of a pig. [Wikipedia](https://en.wikip
 ## Goes with
 
 - **[potato](../ingredients/potato.md)**: 5 of our 10 recipes with pork belly have it, 6.9 times as often as by chance
-- **[leek](../ingredients/leek.md)**: 3 of our 10 recipes with pork belly have it, 18.8 times as often as by chance
-- **[carrot](../ingredients/carrot.md)**: 4 of our 10 recipes with pork belly have it, 6.3 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 3 of our 10 recipes with pork belly have it, 18.9 times as often as by chance
+- **[carrot](../ingredients/carrot.md)**: 4 of our 10 recipes with pork belly have it, 6.2 times as often as by chance
 - **[curing salt](../ingredients/curing-salt.md)**: a strong pair in FlavorGraph, from about a million recipes (0.46); not in our own recipes
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[rock sugar](../ingredients/rock-sugar.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes

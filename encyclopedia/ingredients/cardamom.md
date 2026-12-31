@@ -17,18 +17,18 @@ teaspoon: about 3 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[cloves](../ingredients/cloves.md)**: 30 of our 82 recipes with cardamom have it, 12.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[cloves](../ingredients/cloves.md)**: 30 of our 82 recipes with cardamom have it, 12.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[cinnamon](../ingredients/cinnamon.md)**: 41 of our 82 recipes with cardamom have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.53)
-- **[ghee](../ingredients/ghee.md)**: 22 of our 82 recipes with cardamom have it, 18.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
-- **[cashew](../ingredients/cashew.md)**: 12 of our 82 recipes with cardamom have it, 26.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 21 of our 82 recipes with cardamom have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
+- **[ghee](../ingredients/ghee.md)**: 22 of our 82 recipes with cardamom have it, 18.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.57)
+- **[cashew](../ingredients/cashew.md)**: 12 of our 82 recipes with cardamom have it, 26.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 21 of our 82 recipes with cardamom have it, 6.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.50)
 - **[cumin](../ingredients/cumin.md)**: 25 of our 82 recipes with cardamom have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[turmeric](../ingredients/turmeric.md)**: 18 of our 82 recipes with cardamom have it, 6.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[jaggery](../ingredients/jaggery.md)**: 6 of our 82 recipes with cardamom have it, 33.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[garam masala](../ingredients/garam-masala.md)**: 8 of our 82 recipes with cardamom have it, 12.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
-- **[black cardamom](../ingredients/black-cardamom.md)**: 4 of our 82 recipes with cardamom have it, 37.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
-- **[saffron](../ingredients/saffron.md)**: 7 of our 82 recipes with cardamom have it, 12.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 5 of our 82 recipes with cardamom have it, 20.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
+- **[turmeric](../ingredients/turmeric.md)**: 18 of our 82 recipes with cardamom have it, 6.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[jaggery](../ingredients/jaggery.md)**: 6 of our 82 recipes with cardamom have it, 34.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[garam masala](../ingredients/garam-masala.md)**: 8 of our 82 recipes with cardamom have it, 13.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.55)
+- **[black cardamom](../ingredients/black-cardamom.md)**: 4 of our 82 recipes with cardamom have it, 37.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.63)
+- **[saffron](../ingredients/saffron.md)**: 7 of our 82 recipes with cardamom have it, 12.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[ginger garlic paste](../ingredients/ginger-garlic-paste.md)**: 5 of our 82 recipes with cardamom have it, 20.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.52)
 - **[khoya](../ingredients/khoya.md)**: a strong pair in FlavorGraph, from about a million recipes (0.66); in 1 of our own recipes
 - **[mutton](../ingredients/mutton.md)**: a strong pair in FlavorGraph, from about a million recipes (0.56); not in our own recipes
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); not in our own recipes

@@ -27,17 +27,17 @@ Finely chopped beef. [Wikipedia](https://en.wikipedia.org/wiki/Ground_beef) · [
 ## Goes with
 
 - **[chili powder](../ingredients/chili-powder.md)**: 13 of our 122 recipes with ground beef have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[hamburger bun](../ingredients/hamburger-bun.md)**: 7 of our 122 recipes with ground beef have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[canned tomato](../ingredients/canned-tomato.md)**: 15 of our 122 recipes with ground beef have it, 4.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[lasagna sheet](../ingredients/lasagna-sheet.md)**: 3 of our 122 recipes with ground beef have it, 22.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[hamburger bun](../ingredients/hamburger-bun.md)**: 7 of our 122 recipes with ground beef have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[canned tomato](../ingredients/canned-tomato.md)**: 15 of our 122 recipes with ground beef have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[lasagna sheet](../ingredients/lasagna-sheet.md)**: 3 of our 122 recipes with ground beef have it, 22.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[mozzarella](../ingredients/mozzarella.md)**: 8 of our 122 recipes with ground beef have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
 - **[tomato paste](../ingredients/tomato-paste.md)**: 18 of our 122 recipes with ground beef have it, 4.0 times as often as by chance
 - **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 13 of our 122 recipes with ground beef have it, 5.5 times as often as by chance
-- **[beef stock](../ingredients/beef-stock.md)**: 7 of our 122 recipes with ground beef have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
 - **[ground pork](../ingredients/ground-pork.md)**: 4 of our 122 recipes with ground beef have it, 7.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[ketchup](../ingredients/ketchup.md)**: 7 of our 122 recipes with ground beef have it, 4.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[rice](../ingredients/rice.md)**: 17 of our 122 recipes with ground beef have it, 3.3 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 12 of our 122 recipes with ground beef have it, 4.5 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 7 of our 122 recipes with ground beef have it, 3.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 12 of our 122 recipes with ground beef have it, 4.4 times as often as by chance
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.45); not in our own recipes
 - **[ground veal](../ingredients/ground-veal.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[breakfast sausage](../ingredients/breakfast-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

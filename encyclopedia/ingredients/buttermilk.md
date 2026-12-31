@@ -29,15 +29,14 @@ decilitre: about 102 g ([Swiss Food Composition Database 7.1](../../data/sources
 
 ## Goes with
 
-- **[baking soda](../ingredients/baking-soda.md)**: 24 of our 48 recipes with buttermilk have it, 16.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[baking powder](../ingredients/baking-powder.md)**: 16 of our 48 recipes with buttermilk have it, 6.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[flour](../ingredients/flour.md)**: 34 of our 48 recipes with buttermilk have it, 3.6 times as often as by chance
-- **[vanilla extract](../ingredients/vanilla-extract.md)**: 13 of our 48 recipes with buttermilk have it, 4.4 times as often as by chance
-- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 3 of our 48 recipes with buttermilk have it, 10.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[onion powder](../ingredients/onion-powder.md)**: 4 of our 48 recipes with buttermilk have it, 11.3 times as often as by chance
+- **[baking soda](../ingredients/baking-soda.md)**: 24 of our 48 recipes with buttermilk have it, 16.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[baking powder](../ingredients/baking-powder.md)**: 16 of our 48 recipes with buttermilk have it, 6.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[vanilla extract](../ingredients/vanilla-extract.md)**: 13 of our 48 recipes with buttermilk have it, 4.5 times as often as by chance
+- **[whole wheat flour](../ingredients/whole-wheat-flour.md)**: 3 of our 48 recipes with buttermilk have it, 10.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
+- **[onion powder](../ingredients/onion-powder.md)**: 4 of our 48 recipes with buttermilk have it, 11.4 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 20 of our 48 recipes with buttermilk have it, 2.1 times as often as by chance
 - **[milk](../ingredients/milk.md)**: 13 of our 48 recipes with buttermilk have it, 2.3 times as often as by chance
-- **[mustard powder](../ingredients/mustard-powder.md)**: 3 of our 48 recipes with buttermilk have it, 8.5 times as often as by chance
+- **[mustard powder](../ingredients/mustard-powder.md)**: 3 of our 48 recipes with buttermilk have it, 8.6 times as often as by chance
 - **[applesauce](../ingredients/applesauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[wheat gluten](../ingredients/wheat-gluten.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes
 - **[bread flour](../ingredients/bread-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes

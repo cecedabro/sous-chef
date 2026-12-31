@@ -17,18 +17,18 @@ piece: about 1150 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[carrot](../ingredients/carrot.md)**: 25 of our 52 recipes with cabbage have it, 7.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[carrot](../ingredients/carrot.md)**: 25 of our 52 recipes with cabbage have it, 7.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
 - **[potato](../ingredients/potato.md)**: 19 of our 52 recipes with cabbage have it, 5.1 times as often as by chance
-- **[bonito flakes](../ingredients/bonito-flakes.md)**: 4 of our 52 recipes with cabbage have it, 59.3 times as often as by chance
-- **[beetroot](../ingredients/beetroot.md)**: 5 of our 52 recipes with cabbage have it, 26.2 times as often as by chance
-- **[gochujang](../ingredients/gochujang.md)**: 3 of our 52 recipes with cabbage have it, 53.4 times as often as by chance
+- **[bonito flakes](../ingredients/bonito-flakes.md)**: 4 of our 52 recipes with cabbage have it, 59.7 times as often as by chance
+- **[beetroot](../ingredients/beetroot.md)**: 5 of our 52 recipes with cabbage have it, 26.3 times as often as by chance
+- **[gochujang](../ingredients/gochujang.md)**: 3 of our 52 recipes with cabbage have it, 53.7 times as often as by chance
 - **[rice](../ingredients/rice.md)**: 8 of our 52 recipes with cabbage have it, 3.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[spring onion](../ingredients/spring-onion.md)**: 10 of our 52 recipes with cabbage have it, 5.6 times as often as by chance
-- **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 52 recipes with cabbage have it, 13.9 times as often as by chance
+- **[bean sprout](../ingredients/bean-sprout.md)**: 5 of our 52 recipes with cabbage have it, 14.0 times as often as by chance
 - **[canned tomato](../ingredients/canned-tomato.md)**: 7 of our 52 recipes with cabbage have it, 5.3 times as often as by chance
 - **[pork](../ingredients/pork.md)**: 3 of our 52 recipes with cabbage have it, 6.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[sour cream](../ingredients/sour-cream.md)**: 6 of our 52 recipes with cabbage have it, 5.8 times as often as by chance
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 52 recipes with cabbage have it, 14.0 times as often as by chance
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 52 recipes with cabbage have it, 14.1 times as often as by chance
 - **[corned beef](../ingredients/corned-beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[caraway](../ingredients/caraway.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[beef bone](../ingredients/beef-bone.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

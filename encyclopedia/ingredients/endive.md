@@ -22,9 +22,9 @@ decilitre: about 20 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[cheese](../ingredients/cheese.md)**: 4 of our 11 recipes with endive have it, 15.3 times as often as by chance
-- **[ham](../ingredients/ham.md)**: 3 of our 11 recipes with endive have it, 26.3 times as often as by chance
-- **[stock](../ingredients/stock.md)**: 3 of our 11 recipes with endive have it, 10.5 times as often as by chance
+- **[cheese](../ingredients/cheese.md)**: 4 of our 11 recipes with endive have it, 15.2 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 3 of our 11 recipes with endive have it, 26.4 times as often as by chance
+- **[stock](../ingredients/stock.md)**: 3 of our 11 recipes with endive have it, 10.3 times as often as by chance
 - **[radicchio](../ingredients/radicchio.md)**: a strong pair in FlavorGraph, from about a million recipes (0.52); not in our own recipes
 - **[curly endive](../ingredients/curly-endive.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); not in our own recipes
 - **[walnut oil](../ingredients/walnut-oil.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes

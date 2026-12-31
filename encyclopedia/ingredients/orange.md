@@ -25,16 +25,16 @@ piece: about 195 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](..
 
 ## Goes with
 
-- **[lemon](../ingredients/lemon.md)**: 22 of our 48 recipes with orange have it, 11.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
-- **[sparkling water](../ingredients/sparkling-water.md)**: 5 of our 48 recipes with orange have it, 17.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[pineapple](../ingredients/pineapple.md)**: 4 of our 48 recipes with orange have it, 16.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[lime](../ingredients/lime.md)**: 5 of our 48 recipes with orange have it, 8.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
+- **[lemon](../ingredients/lemon.md)**: 22 of our 48 recipes with orange have it, 11.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.60)
+- **[sparkling water](../ingredients/sparkling-water.md)**: 5 of our 48 recipes with orange have it, 17.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[pineapple](../ingredients/pineapple.md)**: 4 of our 48 recipes with orange have it, 16.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[lime](../ingredients/lime.md)**: 5 of our 48 recipes with orange have it, 8.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.46)
 - **[cinnamon](../ingredients/cinnamon.md)**: 11 of our 48 recipes with orange have it, 2.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[cloves](../ingredients/cloves.md)**: 6 of our 48 recipes with orange have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[red wine](../ingredients/red-wine.md)**: 6 of our 48 recipes with orange have it, 9.3 times as often as by chance
+- **[red wine](../ingredients/red-wine.md)**: 6 of our 48 recipes with orange have it, 9.4 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 6 of our 48 recipes with orange have it, 4.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[raisin](../ingredients/raisin.md)**: 7 of our 48 recipes with orange have it, 5.8 times as often as by chance
-- **[star anise](../ingredients/star-anise.md)**: 3 of our 48 recipes with orange have it, 16.1 times as often as by chance
-- **[peach](../ingredients/peach.md)**: 3 of our 48 recipes with orange have it, 13.8 times as often as by chance
+- **[star anise](../ingredients/star-anise.md)**: 3 of our 48 recipes with orange have it, 16.2 times as often as by chance
+- **[peach](../ingredients/peach.md)**: 3 of our 48 recipes with orange have it, 13.9 times as often as by chance
 - **[honey](../ingredients/honey.md)**: 7 of our 48 recipes with orange have it, 4.3 times as often as by chance
 - **[strawberry](../ingredients/strawberry.md)**: 3 of our 48 recipes with orange have it, 8.3 times as often as by chance
 - **[grenadine](../ingredients/grenadine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); in 1 of our own recipes

@@ -22,14 +22,14 @@ decilitre crumbled: about 63.4 g ([USDA FoodData Central, SR Legacy 2018](../../
 ## Goes with
 
 - **[oregano](../ingredients/oregano.md)**: 8 of our 24 recipes with feta have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[kalamata olive](../ingredients/kalamata-olive.md)**: 3 of our 24 recipes with feta have it, 115.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[kalamata olive](../ingredients/kalamata-olive.md)**: 3 of our 24 recipes with feta have it, 116.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[olive oil](../ingredients/olive-oil.md)**: 15 of our 24 recipes with feta have it, 4.1 times as often as by chance
 - **[cucumber](../ingredients/cucumber.md)**: 4 of our 24 recipes with feta have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[olive](../ingredients/olive.md)**: 3 of our 24 recipes with feta have it, 34.0 times as often as by chance
-- **[parsley](../ingredients/parsley.md)**: 9 of our 24 recipes with feta have it, 4.6 times as often as by chance
-- **[spinach](../ingredients/spinach.md)**: 3 of our 24 recipes with feta have it, 8.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[dill](../ingredients/dill.md)**: 3 of our 24 recipes with feta have it, 9.6 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 4 of our 24 recipes with feta have it, 5.9 times as often as by chance
+- **[olive](../ingredients/olive.md)**: 3 of our 24 recipes with feta have it, 34.2 times as often as by chance
+- **[parsley](../ingredients/parsley.md)**: 9 of our 24 recipes with feta have it, 4.5 times as often as by chance
+- **[spinach](../ingredients/spinach.md)**: 3 of our 24 recipes with feta have it, 8.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[dill](../ingredients/dill.md)**: 3 of our 24 recipes with feta have it, 9.7 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 4 of our 24 recipes with feta have it, 6.0 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 6 of our 24 recipes with feta have it, 3.4 times as often as by chance
 - **[hummus](../ingredients/hummus.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
 - **[phyllo dough](../ingredients/phyllo-dough.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 1 of our own recipes

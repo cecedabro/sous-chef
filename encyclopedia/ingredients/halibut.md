@@ -20,7 +20,7 @@ Common name, for edible fishes. [Wikipedia](https://en.wikipedia.org/wiki/Halibu
 
 ## Goes with
 
-- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 3 recipes with halibut have it, 6.5 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 3 of our 4 recipes with halibut have it, 4.9 times as often as by chance
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[fish stock](../ingredients/fish-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); in 1 of our own recipes
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -63,9 +63,10 @@ Source: [McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (C
 
 [Britannica animal/halibut](https://www.britannica.com/animal/halibut)
 
-## Recipes (3)
+## Recipes (4)
 
 - [Baked Lemon Thyme Halibut](../../catalogue/recipes/b/baked-lemon-thyme-halibut.md)
+- [Halibut Soup](../../catalogue/boston/halibut-soup.md)
 - [Garlic Seared Halibut](../../catalogue/recipes/g/garlic-seared-halibut.md)
 - [Tempura Baked Halibut with Cilantro Aioli](../../catalogue/recipes/t/tempura-baked-halibut-with-cilantro-aioli.md)
 

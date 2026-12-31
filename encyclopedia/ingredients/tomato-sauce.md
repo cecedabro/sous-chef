@@ -24,14 +24,14 @@ decilitre: about 103.6 g ([USDA FoodData Central, SR Legacy 2018](../../data/sou
 
 - **[mozzarella](../ingredients/mozzarella.md)**: 8 of our 53 recipes with tomato sauce have it, 11.3 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 23 of our 53 recipes with tomato sauce have it, 2.8 times as often as by chance
-- **[basil](../ingredients/basil.md)**: 10 of our 53 recipes with tomato sauce have it, 6.7 times as often as by chance
+- **[basil](../ingredients/basil.md)**: 10 of our 53 recipes with tomato sauce have it, 6.8 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 7 of our 53 recipes with tomato sauce have it, 4.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[kidney bean](../ingredients/kidney-bean.md)**: 3 of our 53 recipes with tomato sauce have it, 11.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[kidney bean](../ingredients/kidney-bean.md)**: 3 of our 53 recipes with tomato sauce have it, 11.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[parmesan](../ingredients/parmesan.md)**: 9 of our 53 recipes with tomato sauce have it, 5.9 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 5 of our 53 recipes with tomato sauce have it, 3.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[chili powder](../ingredients/chili-powder.md)**: 3 of our 53 recipes with tomato sauce have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[celery](../ingredients/celery.md)**: 7 of our 53 recipes with tomato sauce have it, 3.8 times as often as by chance
-- **[cabbage](../ingredients/cabbage.md)**: 4 of our 53 recipes with tomato sauce have it, 6.7 times as often as by chance
+- **[chili powder](../ingredients/chili-powder.md)**: 3 of our 53 recipes with tomato sauce have it, 5.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[cabbage](../ingredients/cabbage.md)**: 4 of our 53 recipes with tomato sauce have it, 6.8 times as often as by chance
+- **[celery](../ingredients/celery.md)**: 7 of our 53 recipes with tomato sauce have it, 3.7 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 11 of our 53 recipes with tomato sauce have it, 2.5 times as often as by chance
 - **[red bell pepper](../ingredients/red-bell-pepper.md)**: 5 of our 53 recipes with tomato sauce have it, 4.4 times as often as by chance
 - **[ground turkey](../ingredients/ground-turkey.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes

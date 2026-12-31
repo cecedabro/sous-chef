@@ -17,14 +17,14 @@ decilitre: about 90 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[white wine](../ingredients/white-wine.md)**: 7 of our 12 recipes with risotto rice have it, 31.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
-- **[parmesan](../ingredients/parmesan.md)**: 7 of our 12 recipes with risotto rice have it, 20.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[white wine](../ingredients/white-wine.md)**: 7 of our 12 recipes with risotto rice have it, 31.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[parmesan](../ingredients/parmesan.md)**: 7 of our 12 recipes with risotto rice have it, 20.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
 - **[chicken stock](../ingredients/chicken-stock.md)**: 6 of our 12 recipes with risotto rice have it, 14.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 12 recipes with risotto rice have it, 17.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[stock](../ingredients/stock.md)**: 3 of our 12 recipes with risotto rice have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[shallot](../ingredients/shallot.md)**: 3 of our 12 recipes with risotto rice have it, 13.3 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 12 recipes with risotto rice have it, 10.8 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 12 recipes with risotto rice have it, 3.2 times as often as by chance
+- **[vegetable stock](../ingredients/vegetable-stock.md)**: 3 of our 12 recipes with risotto rice have it, 17.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[stock](../ingredients/stock.md)**: 3 of our 12 recipes with risotto rice have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[shallot](../ingredients/shallot.md)**: 3 of our 12 recipes with risotto rice have it, 13.4 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 12 recipes with risotto rice have it, 10.9 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 6 of our 12 recipes with risotto rice have it, 3.3 times as often as by chance
 - **[saffron](../ingredients/saffron.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 1 of our own recipes
 - **[veal shank](../ingredients/veal-shank.md)**: a strong pair in FlavorGraph, from about a million recipes (0.37); not in our own recipes
 - **[squid ink](../ingredients/squid-ink.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes

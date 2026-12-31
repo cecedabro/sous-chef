@@ -23,14 +23,14 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 5 recipes with madeira have it, 11.5 times as often as by chance
+- **[cayenne pepper](../ingredients/cayenne-pepper.md)**: 3 of our 6 recipes with madeira have it, 9.6 times as often as by chance
 - **[foie gras](../ingredients/foie-gras.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[morel](../ingredients/morel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.41); not in our own recipes
 - **[truffle](../ingredients/truffle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[beef](../ingredients/beef.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[mushroom](../ingredients/mushroom.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[veal stock](../ingredients/veal-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
-- **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); not in our own recipes
+- **[beef stock](../ingredients/beef-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.32); in 2 of our own recipes
 - **[demi-glace](../ingredients/demi-glace.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes
 - **[dried porcini](../ingredients/dried-porcini.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
 - **[chicken liver](../ingredients/chicken-liver.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes
@@ -74,13 +74,14 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 [Britannica topic/Madeira-wine](https://www.britannica.com/topic/Madeira-wine)
 
-## Recipes (5)
+## Recipes (6)
 
 - [Demi-glace](../../catalogue/recipes/d/demi-glace.md)
 - [Roasted Oysters with Madeira](../../catalogue/recipes/r/roasted-oysters-with-madeira.md)
 - [Giblet Soup](../../catalogue/recipes/g/giblet-soup.md)
 - [Green Turtle Soup](../../catalogue/recipes/g/green-turtle-soup.md)
 - [Madeira Honey Cake](../../catalogue/recipes/m/madeira-honey-cake.md)
+- [Ox-tail Soup](../../catalogue/boston/ox-tail-soup.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

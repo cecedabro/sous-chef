@@ -13,12 +13,12 @@ Herb from Trigonella foenum-graecum. [Wikidata Q104054829](https://www.wikidata.
 
 ## Goes with
 
-- **[chile powder](../ingredients/chile-powder.md)**: 6 of our 8 recipes with fenugreek leaf have it, 40.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
-- **[turmeric](../ingredients/turmeric.md)**: 6 of our 8 recipes with fenugreek leaf have it, 22.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
-- **[garlic paste](../ingredients/garlic-paste.md)**: 3 of our 8 recipes with fenugreek leaf have it, 108.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
-- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 8 recipes with fenugreek leaf have it, 38.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[ginger](../ingredients/ginger.md)**: 4 of our 8 recipes with fenugreek leaf have it, 10.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 8 recipes with fenugreek leaf have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
+- **[chile powder](../ingredients/chile-powder.md)**: 6 of our 8 recipes with fenugreek leaf have it, 41.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.54)
+- **[turmeric](../ingredients/turmeric.md)**: 6 of our 8 recipes with fenugreek leaf have it, 22.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.49)
+- **[garlic paste](../ingredients/garlic-paste.md)**: 3 of our 8 recipes with fenugreek leaf have it, 109.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.48)
+- **[mustard seed](../ingredients/mustard-seed.md)**: 3 of our 8 recipes with fenugreek leaf have it, 38.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[ginger](../ingredients/ginger.md)**: 4 of our 8 recipes with fenugreek leaf have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[coriander seed](../ingredients/coriander-seed.md)**: 3 of our 8 recipes with fenugreek leaf have it, 9.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.51)
 - **[cumin](../ingredients/cumin.md)**: 3 of our 8 recipes with fenugreek leaf have it, 5.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[tomato](../ingredients/tomato.md)**: 4 of our 8 recipes with fenugreek leaf have it, 5.7 times as often as by chance
 - **[kashmiri chili powder](../ingredients/kashmiri-chili-powder.md)**: a strong pair in FlavorGraph, from about a million recipes (0.57); not in our own recipes

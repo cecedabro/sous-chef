@@ -17,10 +17,10 @@ decilitre: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026]
 
 ## Goes with
 
-- **[leek](../ingredients/leek.md)**: 4 of our 10 recipes with brown bean have it, 25.0 times as often as by chance
-- **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: 3 of our 10 recipes with brown bean have it, 39.7 times as often as by chance
+- **[leek](../ingredients/leek.md)**: 4 of our 10 recipes with brown bean have it, 25.2 times as often as by chance
+- **[mixed minced meat](../ingredients/mixed-minced-meat.md)**: 3 of our 10 recipes with brown bean have it, 39.9 times as often as by chance
 - **[rice](../ingredients/rice.md)**: 4 of our 10 recipes with brown bean have it, 9.5 times as often as by chance
-- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 10 recipes with brown bean have it, 13.3 times as often as by chance
+- **[stock cube](../ingredients/stock-cube.md)**: 3 of our 10 recipes with brown bean have it, 13.4 times as often as by chance
 - **[cheese](../ingredients/cheese.md)**: 3 of our 10 recipes with brown bean have it, 12.6 times as often as by chance
 - **[ground beef](../ingredients/ground-beef.md)**: 3 of our 10 recipes with brown bean have it, 11.4 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 4 of our 10 recipes with brown bean have it, 5.6 times as often as by chance

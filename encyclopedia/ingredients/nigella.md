@@ -8,7 +8,7 @@ Latin: *Nigella*. [Wikipedia](https://en.wikipedia.org/wiki/Nigella) · [Nederla
 
 ## Goes with
 
-- **[sesame seed](../ingredients/sesame-seed.md)**: 3 of our 5 recipes with nigella have it, 64.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[sesame seed](../ingredients/sesame-seed.md)**: 3 of our 5 recipes with nigella have it, 65.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[fenugreek](../ingredients/fenugreek.md)**: a strong pair in FlavorGraph, from about a million recipes (0.53); in 1 of our own recipes
 - **[mustard seed](../ingredients/mustard-seed.md)**: a strong pair in FlavorGraph, from about a million recipes (0.44); not in our own recipes
 - **[cumin](../ingredients/cumin.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes

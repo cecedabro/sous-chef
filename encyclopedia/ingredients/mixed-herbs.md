@@ -11,12 +11,12 @@
 
 - **[ground beef](../ingredients/ground-beef.md)**: 5 of our 38 recipes with mixed herbs have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
 - **[cheese](../ingredients/cheese.md)**: 6 of our 38 recipes with mixed herbs have it, 6.6 times as often as by chance
-- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 5 of our 38 recipes with mixed herbs have it, 6.0 times as often as by chance
+- **[breadcrumbs](../ingredients/breadcrumbs.md)**: 5 of our 38 recipes with mixed herbs have it, 5.9 times as often as by chance
 - **[crème fraîche](../ingredients/creme-fraiche.md)**: 3 of our 38 recipes with mixed herbs have it, 12.2 times as often as by chance
 - **[lard](../ingredients/lard.md)**: 3 of our 38 recipes with mixed herbs have it, 12.2 times as often as by chance
-- **[ricotta](../ingredients/ricotta.md)**: 3 of our 38 recipes with mixed herbs have it, 11.4 times as often as by chance
+- **[ricotta](../ingredients/ricotta.md)**: 3 of our 38 recipes with mixed herbs have it, 11.5 times as often as by chance
 - **[mustard](../ingredients/mustard.md)**: 4 of our 38 recipes with mixed herbs have it, 7.3 times as often as by chance
-- **[ham](../ingredients/ham.md)**: 3 of our 38 recipes with mixed herbs have it, 7.6 times as often as by chance
+- **[ham](../ingredients/ham.md)**: 3 of our 38 recipes with mixed herbs have it, 7.7 times as often as by chance
 - **[yeast extract](../ingredients/yeast-extract.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
 - **[breakfast sausage](../ingredients/breakfast-sausage.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[tomato purée](../ingredients/tomato-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.30); not in our own recipes

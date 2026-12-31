@@ -23,11 +23,12 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 ## Goes with
 
 - **[ginger](../ingredients/ginger.md)**: 5 of our 21 recipes with sherry have it, 5.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 21 recipes with sherry have it, 8.8 times as often as by chance
-- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 21 recipes with sherry have it, 16.1 times as often as by chance
-- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 21 recipes with sherry have it, 7.9 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 3 of our 21 recipes with sherry have it, 10.0 times as often as by chance
+- **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 21 recipes with sherry have it, 8.9 times as often as by chance
+- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 21 recipes with sherry have it, 16.2 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 4 of our 21 recipes with sherry have it, 8.0 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 3 of our 21 recipes with sherry have it, 10.1 times as often as by chance
 - **[heavy cream](../ingredients/heavy-cream.md)**: 4 of our 21 recipes with sherry have it, 5.5 times as often as by chance
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 3 of our 21 recipes with sherry have it, 6.6 times as often as by chance
 - **[hoisin sauce](../ingredients/hoisin-sauce.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[pork](../ingredients/pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
 - **[chile flakes](../ingredients/chile-flakes.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
@@ -86,8 +87,8 @@ Source: [Bundeslebensmittelschlüssel (BLS) 4.0](../../data/sources/german-food-
 
 ## Recipes (21)
 
-- [Demi-glace](../../catalogue/recipes/d/demi-glace.md)
 - [Trifle](../../catalogue/recipes/t/trifle.md)
+- [Demi-glace](../../catalogue/recipes/d/demi-glace.md)
 - [Babi Panggang Sauce](../../catalogue/recipes/b/babi-panggang-sauce.md)
 - [Gambas al Ajillo (Garlic Shrimp)](../../catalogue/recipes/g/gambas-al-ajillo-garlic-shrimp.md)
 - [Broccoli with Ginger and Garlic Sauce](../../catalogue/public-domain/ginger-garlic-broccoli.md)

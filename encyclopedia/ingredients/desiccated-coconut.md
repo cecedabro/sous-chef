@@ -21,17 +21,17 @@ decilitre: about 39.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[mustard seed](../ingredients/mustard-seed.md)**: 5 of our 34 recipes with desiccated coconut have it, 15.1 times as often as by chance
-- **[cashew](../ingredients/cashew.md)**: 4 of our 34 recipes with desiccated coconut have it, 20.9 times as often as by chance
+- **[mustard seed](../ingredients/mustard-seed.md)**: 5 of our 34 recipes with desiccated coconut have it, 15.2 times as often as by chance
+- **[cashew](../ingredients/cashew.md)**: 4 of our 34 recipes with desiccated coconut have it, 21.1 times as often as by chance
 - **[vanilla extract](../ingredients/vanilla-extract.md)**: 7 of our 34 recipes with desiccated coconut have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.36)
-- **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 34 recipes with desiccated coconut have it, 17.0 times as often as by chance
+- **[curry leaf](../ingredients/curry-leaf.md)**: 4 of our 34 recipes with desiccated coconut have it, 17.1 times as often as by chance
 - **[baking powder](../ingredients/baking-powder.md)**: 8 of our 34 recipes with desiccated coconut have it, 4.5 times as often as by chance
-- **[rice flour](../ingredients/rice-flour.md)**: 3 of our 34 recipes with desiccated coconut have it, 16.3 times as often as by chance
-- **[asafoetida](../ingredients/asafoetida.md)**: 3 of our 34 recipes with desiccated coconut have it, 15.1 times as often as by chance
-- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 34 recipes with desiccated coconut have it, 5.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[ghee](../ingredients/ghee.md)**: 4 of our 34 recipes with desiccated coconut have it, 8.2 times as often as by chance
-- **[cardamom](../ingredients/cardamom.md)**: 4 of our 34 recipes with desiccated coconut have it, 6.6 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 34 recipes with desiccated coconut have it, 7.4 times as often as by chance
+- **[rice flour](../ingredients/rice-flour.md)**: 3 of our 34 recipes with desiccated coconut have it, 16.4 times as often as by chance
+- **[asafoetida](../ingredients/asafoetida.md)**: 3 of our 34 recipes with desiccated coconut have it, 15.2 times as often as by chance
+- **[caster sugar](../ingredients/caster-sugar.md)**: 3 of our 34 recipes with desiccated coconut have it, 5.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[ghee](../ingredients/ghee.md)**: 4 of our 34 recipes with desiccated coconut have it, 8.3 times as often as by chance
+- **[cardamom](../ingredients/cardamom.md)**: 4 of our 34 recipes with desiccated coconut have it, 6.7 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 34 recipes with desiccated coconut have it, 7.5 times as often as by chance
 - **[golden syrup](../ingredients/golden-syrup.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[self rising flour](../ingredients/self-rising-flour.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 1 of our own recipes
 - **[candied cherry](../ingredients/candied-cherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); in 2 of our own recipes

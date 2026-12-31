@@ -13,9 +13,9 @@ Seed cone produced by various species of juniper (genus Juniperus), used as a sp
 
 ## Goes with
 
-- **[cloves](../ingredients/cloves.md)**: 5 of our 8 recipes with juniper berry have it, 20.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 8 recipes with juniper berry have it, 11.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
-- **[stock](../ingredients/stock.md)**: 4 of our 8 recipes with juniper berry have it, 19.3 times as often as by chance
+- **[cloves](../ingredients/cloves.md)**: 5 of our 8 recipes with juniper berry have it, 20.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[bay leaf](../ingredients/bay-leaf.md)**: 4 of our 8 recipes with juniper berry have it, 10.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.34)
+- **[stock](../ingredients/stock.md)**: 4 of our 8 recipes with juniper berry have it, 18.9 times as often as by chance
 - **[sauerkraut](../ingredients/sauerkraut.md)**: a strong pair in FlavorGraph, from about a million recipes (0.50); in 2 of our own recipes
 - **[allspice](../ingredients/allspice.md)**: a strong pair in FlavorGraph, from about a million recipes (0.48); not in our own recipes
 - **[duck leg](../ingredients/duck-leg.md)**: a strong pair in FlavorGraph, from about a million recipes (0.42); not in our own recipes

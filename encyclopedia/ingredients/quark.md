@@ -29,9 +29,8 @@ tablespoon: about 18 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 3 of our 10 recipes with quark have it, 35.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[vanilla sugar](../ingredients/vanilla-sugar.md)**: 3 of our 10 recipes with quark have it, 35.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
 - **[powdered sugar](../ingredients/powdered-sugar.md)**: 5 of our 10 recipes with quark have it, 16.9 times as often as by chance
-- **[flour](../ingredients/flour.md)**: 6 of our 10 recipes with quark have it, 3.0 times as often as by chance
 - **[egg](../ingredients/egg.md)**: 6 of our 10 recipes with quark have it, 3.0 times as often as by chance
 
 ## Cuisines that use it most

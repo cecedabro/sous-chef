@@ -11,15 +11,15 @@ decilitre: about 36.5 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 - **[olive oil](../ingredients/olive-oil.md)**: 27 of our 67 recipes with chile flakes have it, 2.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
 - **[garlic powder](../ingredients/garlic-powder.md)**: 14 of our 67 recipes with chile flakes have it, 7.6 times as often as by chance
 - **[basil](../ingredients/basil.md)**: 13 of our 67 recipes with chile flakes have it, 6.9 times as often as by chance
-- **[oregano](../ingredients/oregano.md)**: 12 of our 67 recipes with chile flakes have it, 5.8 times as often as by chance
+- **[oregano](../ingredients/oregano.md)**: 12 of our 67 recipes with chile flakes have it, 5.9 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 10 of our 67 recipes with chile flakes have it, 5.8 times as often as by chance
 - **[parmesan](../ingredients/parmesan.md)**: 10 of our 67 recipes with chile flakes have it, 5.2 times as often as by chance
 - **[canned tomato](../ingredients/canned-tomato.md)**: 8 of our 67 recipes with chile flakes have it, 4.7 times as often as by chance
 - **[rice vinegar](../ingredients/rice-vinegar.md)**: 4 of our 67 recipes with chile flakes have it, 9.9 times as often as by chance
 - **[coriander seed](../ingredients/coriander-seed.md)**: 7 of our 67 recipes with chile flakes have it, 2.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[pecorino](../ingredients/pecorino.md)**: 3 of our 67 recipes with chile flakes have it, 12.9 times as often as by chance
-- **[spaghetti](../ingredients/spaghetti.md)**: 4 of our 67 recipes with chile flakes have it, 8.1 times as often as by chance
-- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 67 recipes with chile flakes have it, 12.2 times as often as by chance
+- **[pecorino](../ingredients/pecorino.md)**: 3 of our 67 recipes with chile flakes have it, 13.0 times as often as by chance
+- **[spaghetti](../ingredients/spaghetti.md)**: 4 of our 67 recipes with chile flakes have it, 8.2 times as often as by chance
+- **[flour tortilla](../ingredients/flour-tortilla.md)**: 3 of our 67 recipes with chile flakes have it, 12.3 times as often as by chance
 - **[tomato purée](../ingredients/tomato-puree.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes
 - **[sherry](../ingredients/sherry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); in 1 of our own recipes
 - **[broccoli rabe](../ingredients/broccoli-rabe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes

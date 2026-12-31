@@ -30,18 +30,18 @@ decilitre: about 93.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[lettuce](../ingredients/lettuce.md)**: 14 of our 101 recipes with mayonnaise have it, 16.0 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 14 of our 101 recipes with mayonnaise have it, 16.1 times as often as by chance
 - **[mustard](../ingredients/mustard.md)**: 14 of our 101 recipes with mayonnaise have it, 9.6 times as often as by chance
 - **[hard boiled egg](../ingredients/hard-boiled-egg.md)**: 8 of our 101 recipes with mayonnaise have it, 7.8 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[relish](../ingredients/relish.md)**: 3 of our 101 recipes with mayonnaise have it, 34.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[ketchup](../ingredients/ketchup.md)**: 12 of our 101 recipes with mayonnaise have it, 8.3 times as often as by chance
+- **[relish](../ingredients/relish.md)**: 3 of our 101 recipes with mayonnaise have it, 34.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
+- **[ketchup](../ingredients/ketchup.md)**: 12 of our 101 recipes with mayonnaise have it, 8.4 times as often as by chance
 - **[mustard powder](../ingredients/mustard-powder.md)**: 8 of our 101 recipes with mayonnaise have it, 10.8 times as often as by chance
-- **[hamburger bun](../ingredients/hamburger-bun.md)**: 6 of our 101 recipes with mayonnaise have it, 14.5 times as often as by chance
+- **[hamburger bun](../ingredients/hamburger-bun.md)**: 6 of our 101 recipes with mayonnaise have it, 14.6 times as often as by chance
 - **[lemon juice](../ingredients/lemon-juice.md)**: 22 of our 101 recipes with mayonnaise have it, 3.0 times as often as by chance
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 10 of our 101 recipes with mayonnaise have it, 5.5 times as often as by chance
-- **[pickle](../ingredients/pickle.md)**: 4 of our 101 recipes with mayonnaise have it, 7.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[pickle](../ingredients/pickle.md)**: 4 of our 101 recipes with mayonnaise have it, 7.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
 - **[yogurt](../ingredients/yogurt.md)**: 8 of our 101 recipes with mayonnaise have it, 3.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
-- **[panko](../ingredients/panko.md)**: 4 of our 101 recipes with mayonnaise have it, 18.3 times as often as by chance
+- **[panko](../ingredients/panko.md)**: 4 of our 101 recipes with mayonnaise have it, 18.4 times as often as by chance
 - **[whole grain mustard](../ingredients/whole-grain-mustard.md)**: a strong pair in FlavorGraph, from about a million recipes (0.51); not in our own recipes
 - **[cornichon](../ingredients/cornichon.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[oregano](../ingredients/oregano.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); in 1 of our own recipes

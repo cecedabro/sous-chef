@@ -19,15 +19,15 @@ Condiment. [Wikipedia](https://en.wikipedia.org/wiki/Oyster_sauce) · [Nederland
 
 ## Goes with
 
-- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 4 of our 13 recipes with oyster sauce have it, 79.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
-- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 13 recipes with oyster sauce have it, 13.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 13 recipes with oyster sauce have it, 56.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
-- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 13 recipes with oyster sauce have it, 26.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
+- **[hoisin sauce](../ingredients/hoisin-sauce.md)**: 4 of our 13 recipes with oyster sauce have it, 79.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.37)
+- **[spring onion](../ingredients/spring-onion.md)**: 6 of our 13 recipes with oyster sauce have it, 13.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[light soy sauce](../ingredients/light-soy-sauce.md)**: 3 of our 13 recipes with oyster sauce have it, 56.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.39)
+- **[sesame oil](../ingredients/sesame-oil.md)**: 3 of our 13 recipes with oyster sauce have it, 26.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.47)
 - **[soy sauce](../ingredients/soy-sauce.md)**: 4 of our 13 recipes with oyster sauce have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.38)
-- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 13 recipes with oyster sauce have it, 9.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[pickle](../ingredients/pickle.md)**: 3 of our 13 recipes with oyster sauce have it, 41.1 times as often as by chance
-- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 13 recipes with oyster sauce have it, 19.4 times as often as by chance
-- **[cucumber](../ingredients/cucumber.md)**: 3 of our 13 recipes with oyster sauce have it, 15.0 times as often as by chance
+- **[cornstarch](../ingredients/cornstarch.md)**: 3 of our 13 recipes with oyster sauce have it, 9.7 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[pickle](../ingredients/pickle.md)**: 3 of our 13 recipes with oyster sauce have it, 41.3 times as often as by chance
+- **[red chili pepper](../ingredients/red-chili-pepper.md)**: 3 of our 13 recipes with oyster sauce have it, 19.5 times as often as by chance
+- **[cucumber](../ingredients/cucumber.md)**: 3 of our 13 recipes with oyster sauce have it, 15.1 times as often as by chance
 - **[ginger](../ingredients/ginger.md)**: 3 of our 13 recipes with oyster sauce have it, 4.9 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.32)
 - **[chicken](../ingredients/chicken.md)**: 3 of our 13 recipes with oyster sauce have it, 6.8 times as often as by chance
 - **[shaoxing wine](../ingredients/shaoxing-wine.md)**: a strong pair in FlavorGraph, from about a million recipes (0.47); in 1 of our own recipes

@@ -27,14 +27,14 @@ piece: about 80 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](../
 
 ## Goes with
 
-- **[ground beef](../ingredients/ground-beef.md)**: 7 of our 19 recipes with hamburger bun have it, 14.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
-- **[pepper jack](../ingredients/pepper-jack.md)**: 4 of our 19 recipes with hamburger bun have it, 139.2 times as often as by chance
-- **[lettuce](../ingredients/lettuce.md)**: 3 of our 19 recipes with hamburger bun have it, 18.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
-- **[mayonnaise](../ingredients/mayonnaise.md)**: 6 of our 19 recipes with hamburger bun have it, 14.5 times as often as by chance
-- **[beef chuck](../ingredients/beef-chuck.md)**: 3 of our 19 recipes with hamburger bun have it, 60.9 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 19 recipes with hamburger bun have it, 17.4 times as often as by chance
-- **[dijon mustard](../ingredients/dijon-mustard.md)**: 3 of our 19 recipes with hamburger bun have it, 13.3 times as often as by chance
-- **[olive oil](../ingredients/olive-oil.md)**: 8 of our 19 recipes with hamburger bun have it, 2.7 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 7 of our 19 recipes with hamburger bun have it, 14.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.42)
+- **[pepper jack](../ingredients/pepper-jack.md)**: 4 of our 19 recipes with hamburger bun have it, 140.0 times as often as by chance
+- **[lettuce](../ingredients/lettuce.md)**: 3 of our 19 recipes with hamburger bun have it, 18.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.41)
+- **[mayonnaise](../ingredients/mayonnaise.md)**: 6 of our 19 recipes with hamburger bun have it, 14.6 times as often as by chance
+- **[beef chuck](../ingredients/beef-chuck.md)**: 3 of our 19 recipes with hamburger bun have it, 61.2 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 19 recipes with hamburger bun have it, 17.5 times as often as by chance
+- **[dijon mustard](../ingredients/dijon-mustard.md)**: 3 of our 19 recipes with hamburger bun have it, 13.4 times as often as by chance
+- **[olive oil](../ingredients/olive-oil.md)**: 8 of our 19 recipes with hamburger bun have it, 2.8 times as often as by chance
 - **[cheese](../ingredients/cheese.md)**: 3 of our 19 recipes with hamburger bun have it, 6.6 times as often as by chance
 - **[hamburger patty](../ingredients/hamburger-patty.md)**: a strong pair in FlavorGraph, from about a million recipes (0.40); not in our own recipes
 - **[pickle](../ingredients/pickle.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); not in our own recipes

@@ -18,17 +18,17 @@ Meat from cattle. [Wikipedia](https://en.wikipedia.org/wiki/Beef) · [Nederlands
 
 ## Goes with
 
-- **[beef stock](../ingredients/beef-stock.md)**: 15 of our 97 recipes with beef have it, 11.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
-- **[tomato paste](../ingredients/tomato-paste.md)**: 18 of our 97 recipes with beef have it, 5.0 times as often as by chance
+- **[beef stock](../ingredients/beef-stock.md)**: 15 of our 97 recipes with beef have it, 10.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.33)
+- **[tomato paste](../ingredients/tomato-paste.md)**: 18 of our 97 recipes with beef have it, 5.1 times as often as by chance
 - **[parsley](../ingredients/parsley.md)**: 24 of our 97 recipes with beef have it, 3.0 times as often as by chance
 - **[paprika](../ingredients/paprika.md)**: 19 of our 97 recipes with beef have it, 3.6 times as often as by chance
 - **[potato](../ingredients/potato.md)**: 22 of our 97 recipes with beef have it, 3.2 times as often as by chance
 - **[bell pepper](../ingredients/bell-pepper.md)**: 12 of our 97 recipes with beef have it, 5.5 times as often as by chance
 - **[stock cube](../ingredients/stock-cube.md)**: 12 of our 97 recipes with beef have it, 5.5 times as often as by chance
-- **[palm oil](../ingredients/palm-oil.md)**: 10 of our 97 recipes with beef have it, 6.6 times as often as by chance
+- **[palm oil](../ingredients/palm-oil.md)**: 10 of our 97 recipes with beef have it, 6.7 times as often as by chance
 - **[carrot](../ingredients/carrot.md)**: 20 of our 97 recipes with beef have it, 3.2 times as often as by chance
-- **[berbere](../ingredients/berbere.md)**: 6 of our 97 recipes with beef have it, 13.0 times as often as by chance
-- **[bay leaf](../ingredients/bay-leaf.md)**: 16 of our 97 recipes with beef have it, 3.7 times as often as by chance
+- **[berbere](../ingredients/berbere.md)**: 6 of our 97 recipes with beef have it, 13.1 times as often as by chance
+- **[bay leaf](../ingredients/bay-leaf.md)**: 16 of our 97 recipes with beef have it, 3.6 times as often as by chance
 - **[tomato](../ingredients/tomato.md)**: 23 of our 97 recipes with beef have it, 2.7 times as often as by chance
 - **[suet](../ingredients/suet.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 1 of our own recipes
 - **[pork](../ingredients/pork.md)**: a strong pair in FlavorGraph, from about a million recipes (0.38); in 2 of our own recipes

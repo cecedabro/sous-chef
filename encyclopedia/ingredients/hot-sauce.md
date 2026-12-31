@@ -17,13 +17,13 @@ decilitre: about 95.3 g ([USDA FoodData Central, SR Legacy 2018](../../data/sour
 
 ## Goes with
 
-- **[chicken wing](../ingredients/chicken-wing.md)**: 8 of our 38 recipes with hot sauce have it, 51.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
-- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 7 of our 38 recipes with hot sauce have it, 9.5 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
-- **[lime juice](../ingredients/lime-juice.md)**: 6 of our 38 recipes with hot sauce have it, 9.0 times as often as by chance
-- **[ketchup](../ingredients/ketchup.md)**: 5 of our 38 recipes with hot sauce have it, 9.2 times as often as by chance
+- **[chicken wing](../ingredients/chicken-wing.md)**: 8 of our 38 recipes with hot sauce have it, 51.6 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.29)
+- **[worcestershire sauce](../ingredients/worcestershire-sauce.md)**: 7 of our 38 recipes with hot sauce have it, 9.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.30)
+- **[lime juice](../ingredients/lime-juice.md)**: 6 of our 38 recipes with hot sauce have it, 9.1 times as often as by chance
+- **[ketchup](../ingredients/ketchup.md)**: 5 of our 38 recipes with hot sauce have it, 9.3 times as often as by chance
 - **[soy sauce](../ingredients/soy-sauce.md)**: 6 of our 38 recipes with hot sauce have it, 4.9 times as often as by chance
 - **[peanut oil](../ingredients/peanut-oil.md)**: 3 of our 38 recipes with hot sauce have it, 9.9 times as often as by chance
-- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 38 recipes with hot sauce have it, 8.7 times as often as by chance
+- **[barbecue rub](../ingredients/barbecue-rub.md)**: 3 of our 38 recipes with hot sauce have it, 8.8 times as often as by chance
 - **[apple cider vinegar](../ingredients/apple-cider-vinegar.md)**: 4 of our 38 recipes with hot sauce have it, 5.8 times as often as by chance
 - **[cornmeal](../ingredients/cornmeal.md)**: 3 of our 38 recipes with hot sauce have it, 6.9 times as often as by chance
 - **[remoulade](../ingredients/remoulade.md)**: a strong pair in FlavorGraph, from about a million recipes (0.31); not in our own recipes

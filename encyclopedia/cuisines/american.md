@@ -15,7 +15,7 @@ Counted in our own 492 open recipes, so this shows what those cooks do, not a wh
 - [mustard powder](../ingredients/mustard-powder.md): in 11 recipes, 3 times as often as in all recipes
 - [italian seasoning](../ingredients/italian-seasoning.md): in 6 recipes, 2.7 times as often as in all recipes
 - [garlic powder](../ingredients/garlic-powder.md): in 32 recipes, 2.4 times as often as in all recipes
-- [barbecue rub](../ingredients/barbecue-rub.md): in 10 recipes, 2.2 times as often as in all recipes
+- [barbecue rub](../ingredients/barbecue-rub.md): in 10 recipes, 2.3 times as often as in all recipes
 
 ## Other ingredients that stand out
 
@@ -48,7 +48,7 @@ Counted in our own 492 open recipes, so this shows what those cooks do, not a wh
 ## Methods
 
 - [bake](../methods/bake.md): 41% of the recipes (29% overall)
-- [boil](../methods/boil.md): 24% of the recipes (34% overall)
+- [boil](../methods/boil.md): 24% of the recipes (35% overall)
 - [fry](../methods/fry.md): 23% of the recipes (32% overall)
 - [simmer](../methods/simmer.md): 21% of the recipes (19% overall)
 - [reduce](../methods/reduce.md): 18% of the recipes (15% overall)

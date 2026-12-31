@@ -27,7 +27,7 @@ tablespoon: about 10 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 - **[parsley](../ingredients/parsley.md)**: 134 of our 712 recipes with olive oil have it, 2.3 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
 - **[basil](../ingredients/basil.md)**: 76 of our 712 recipes with olive oil have it, 3.8 times as often as by chance
-- **[rosemary](../ingredients/rosemary.md)**: 56 of our 712 recipes with olive oil have it, 3.0 times as often as by chance
+- **[rosemary](../ingredients/rosemary.md)**: 56 of our 712 recipes with olive oil have it, 3.1 times as often as by chance
 - **[oregano](../ingredients/oregano.md)**: 61 of our 712 recipes with olive oil have it, 2.8 times as often as by chance
 - **[parmesan](../ingredients/parmesan.md)**: 57 of our 712 recipes with olive oil have it, 2.8 times as often as by chance
 - **[thyme](../ingredients/thyme.md)**: 71 of our 712 recipes with olive oil have it, 2.4 times as often as by chance

@@ -17,8 +17,8 @@ Counted in our own 37 open recipes, so this shows what those cooks do, not a who
 - [palm sugar](../ingredients/palm-sugar.md): in 7 recipes, 63 times as often as in all recipes
 - [kaffir lime leaf](../ingredients/kaffir-lime-leaf.md): in 4 recipes, 50 times as often as in all recipes
 - [lemongrass](../ingredients/lemongrass.md): in 6 recipes, 44 times as often as in all recipes
-- [sweet soy sauce](../ingredients/sweet-soy-sauce.md): in 7 recipes, 31 times as often as in all recipes
 - [shrimp paste](../ingredients/shrimp-paste.md): in 4 recipes, 31 times as often as in all recipes
+- [sweet soy sauce](../ingredients/sweet-soy-sauce.md): in 7 recipes, 31 times as often as in all recipes
 - [sambal](../ingredients/sambal.md): in 7 recipes, 28 times as often as in all recipes
 - [white cabbage](../ingredients/white-cabbage.md): in 3 recipes, 21 times as often as in all recipes
 - [bean sprout](../ingredients/bean-sprout.md): in 4 recipes, 16 times as often as in all recipes
@@ -41,7 +41,7 @@ Counted in our own 37 open recipes, so this shows what those cooks do, not a who
 
 ## Methods
 
-- [boil](../methods/boil.md): 57% of the recipes (34% overall)
+- [boil](../methods/boil.md): 57% of the recipes (35% overall)
 - [fry](../methods/fry.md): 51% of the recipes (32% overall)
 - [simmer](../methods/simmer.md): 14% of the recipes (19% overall)
 - [bake](../methods/bake.md): 11% of the recipes (29% overall)

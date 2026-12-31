@@ -30,17 +30,17 @@ decilitre: about 100 g ([Norwegian Food Composition Table (Matvaretabellen) 2026
 
 ## Goes with
 
-- **[shallot](../ingredients/shallot.md)**: 18 of our 87 recipes with white wine have it, 11.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
-- **[risotto rice](../ingredients/risotto-rice.md)**: 7 of our 87 recipes with white wine have it, 31.0 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
+- **[shallot](../ingredients/shallot.md)**: 18 of our 87 recipes with white wine have it, 11.1 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.31)
+- **[risotto rice](../ingredients/risotto-rice.md)**: 7 of our 87 recipes with white wine have it, 31.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.43)
 - **[parsley](../ingredients/parsley.md)**: 27 of our 87 recipes with white wine have it, 3.8 times as often as by chance
 - **[lemon](../ingredients/lemon.md)**: 14 of our 87 recipes with white wine have it, 4.1 times as often as by chance
 - **[chicken stock](../ingredients/chicken-stock.md)**: 13 of our 87 recipes with white wine have it, 4.3 times as often as by chance
 - **[olive oil](../ingredients/olive-oil.md)**: 29 of our 87 recipes with white wine have it, 2.2 times as often as by chance
 - **[mushroom](../ingredients/mushroom.md)**: 9 of our 87 recipes with white wine have it, 4.5 times as often as by chance
-- **[heavy cream](../ingredients/heavy-cream.md)**: 11 of our 87 recipes with white wine have it, 3.7 times as often as by chance
 - **[parmesan](../ingredients/parmesan.md)**: 10 of our 87 recipes with white wine have it, 4.0 times as often as by chance
-- **[linguine](../ingredients/linguine.md)**: 3 of our 87 recipes with white wine have it, 17.7 times as often as by chance
-- **[scallop](../ingredients/scallop.md)**: 3 of our 87 recipes with white wine have it, 17.7 times as often as by chance
+- **[heavy cream](../ingredients/heavy-cream.md)**: 11 of our 87 recipes with white wine have it, 3.7 times as often as by chance
+- **[linguine](../ingredients/linguine.md)**: 3 of our 87 recipes with white wine have it, 17.8 times as often as by chance
+- **[scallop](../ingredients/scallop.md)**: 3 of our 87 recipes with white wine have it, 17.8 times as often as by chance
 - **[rosemary](../ingredients/rosemary.md)**: 9 of our 87 recipes with white wine have it, 4.0 times as often as by chance
 - **[mussel](../ingredients/mussel.md)**: a strong pair in FlavorGraph, from about a million recipes (0.43); in 2 of our own recipes
 - **[clam](../ingredients/clam.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); in 1 of our own recipes
@@ -112,11 +112,11 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 - [Sabayon](../../catalogue/recipes/nl/sabayon.md)
 - [Risotto](../../catalogue/recipes/nl/risotto.md)
 - [Angels on Horseback (Bacon-wrapped Oysters)](../../catalogue/recipes/a/angels-on-horseback-bacon-wrapped-oysters.md)
-- [French mustard sauce porkchops (Côtes de porc charcutières)](../../catalogue/public-domain/french-mustard-sauce-porkchops.md)
 - [Risotto (Basic)](../../catalogue/recipes/r/risotto-basic.md)
 - [Kandeel](../../catalogue/recipes/nl/kandeel.md)
 - [Oesterveloutésoep](../../catalogue/recipes/nl/oesterveloutesoep.md)
 - [Fondue](../../catalogue/public-domain/fondue.md)
+- [French mustard sauce porkchops (Côtes de porc charcutières)](../../catalogue/public-domain/french-mustard-sauce-porkchops.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

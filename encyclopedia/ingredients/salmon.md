@@ -33,8 +33,8 @@ fillet: about 125 g ([Norwegian Food Composition Table (Matvaretabellen) 2026](.
 
 ## Goes with
 
-- **[lemon](../ingredients/lemon.md)**: 5 of our 29 recipes with salmon have it, 4.4 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
-- **[olive oil](../ingredients/olive-oil.md)**: 12 of our 29 recipes with salmon have it, 2.7 times as often as by chance
+- **[lemon](../ingredients/lemon.md)**: 5 of our 30 recipes with salmon have it, 4.2 times as often as by chance; also a strong pair in FlavorGraph, from about a million recipes (0.28)
+- **[olive oil](../ingredients/olive-oil.md)**: 12 of our 30 recipes with salmon have it, 2.6 times as often as by chance
 - **[sake](../ingredients/sake.md)**: a strong pair in FlavorGraph, from about a million recipes (0.39); not in our own recipes
 - **[salmon roe](../ingredients/salmon-roe.md)**: a strong pair in FlavorGraph, from about a million recipes (0.36); not in our own recipes
 - **[shiso](../ingredients/shiso.md)**: a strong pair in FlavorGraph, from about a million recipes (0.33); not in our own recipes
@@ -95,16 +95,16 @@ Averages with wide margins. RIVM asks not to use them to compare one food with a
 
 [Britannica animal/salmon](https://www.britannica.com/animal/salmon)
 
-## Recipes (29)
+## Recipes (30)
 
 - [Acorn Crusted Salmon](../../catalogue/recipes/a/acorn-crusted-salmon.md)
 - [Honey Mustard Salmon](../../catalogue/recipes/h/honey-mustard-salmon.md)
 - [Steamed Salmon](../../catalogue/recipes/s/steamed-salmon.md)
 - [Gestoofde zalm](../../catalogue/recipes/nl/gestoofde-zalm.md)
 - [Saumon du Chef Léon](../../catalogue/recipes/nl/saumon-du-chef-leon.md)
+- [Salmon Soup](../../catalogue/boston/salmon-soup.md)
 - [Onigiri](../../catalogue/recipes/o/onigiri.md)
 - [Plank-Grilled Salmon](../../catalogue/recipes/p/plank-grilled-salmon.md)
-- [Gravlax](../../catalogue/recipes/g/gravlax.md)
 
 ---
 *Built from the data by `tools/build_encyclopedia.py`. Do not edit.*

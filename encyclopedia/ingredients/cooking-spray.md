@@ -12,9 +12,9 @@ Edible oil delivered as an aerosol. [Wikipedia](https://en.wikipedia.org/wiki/Co
 
 ## Goes with
 
-- **[ground beef](../ingredients/ground-beef.md)**: 4 of our 17 recipes with cooking spray have it, 8.9 times as often as by chance
+- **[ground beef](../ingredients/ground-beef.md)**: 4 of our 17 recipes with cooking spray have it, 9.0 times as often as by chance
 - **[mozzarella](../ingredients/mozzarella.md)**: 3 of our 17 recipes with cooking spray have it, 13.2 times as often as by chance
-- **[mushroom](../ingredients/mushroom.md)**: 3 of our 17 recipes with cooking spray have it, 7.6 times as often as by chance
+- **[mushroom](../ingredients/mushroom.md)**: 3 of our 17 recipes with cooking spray have it, 7.7 times as often as by chance
 - **[whipped topping](../ingredients/whipped-topping.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[shortcrust pastry](../ingredients/shortcrust-pastry.md)**: a strong pair in FlavorGraph, from about a million recipes (0.35); not in our own recipes
 - **[vegetable stock](../ingredients/vegetable-stock.md)**: a strong pair in FlavorGraph, from about a million recipes (0.34); not in our own recipes
