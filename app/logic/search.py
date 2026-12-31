@@ -15,16 +15,16 @@ import yaml
 from engine import dutch
 from engine.matching import words
 from engine.recipe_text import SOUP_WORDS
+from . import avoid
 from .filters import DIETS, DISHES, LEVELS
-from .find import NOISE
+from .find import NOISE, WITHOUT
 
 WORDS = yaml.safe_load(Path(__file__).with_name('search-words.yaml').read_text(encoding='utf-8'))
 SOURCED = Path(__file__).resolve().parents[2]/'knowledge/search-words.yaml'       # the list of the sources chat: dishes with their names, and everyday words
 FACTS = ('minutes', 'meal', 'cuisine', 'diet', 'effort', 'dish')                # what a word can say: a filter of Wish, or the meal
 JOIN = {'with', 'and', 'alla', 'al', 'ai', 'met', 'en', 'con', 'de', 'the', 'a', 'an', 'la', 'le', 'in', 'van'}      # these do not part the words of a name
-NEGATE = ('zonder', 'without')
 TOKEN = re.compile(r"[^\W\d_]+(?:'[^\W\d_]+)?")
-MINUTES = re.compile(r'(?i)\b(\d{1,3})\s*(?:min|mins|minutes|minuten)\b\.?')
+MINUTES = re.compile(r'(?i)\b(?:(?:under|within|in|max|maximaal|onder|binnen)\s+)?(\d{1,3})\s*(?:min|mins|minutes|minuten)\b\.?')
 
 
 @dataclass(frozen=True)
@@ -44,7 +44,8 @@ class Asked:
     out: tuple = ()             # ingredients that must not be in it
     allergens: tuple = ()
     unknown: tuple = ()         # words after "zonder" that we do not know
-    meant: str = ''             # a word looks like "zonder" or "without": the text as we think it was meant. Ask, never guess, and show no dishes
+    stop: bool = False          # something sounds like "leave this out" and we do not understand it: show no dishes
+    meant: str = ''             # then: the text as we think it was meant, to ask. Never searched by itself
     want: tuple = ()
     words: tuple = ()
     either: bool = False
@@ -64,7 +65,8 @@ class Search:
         shown = [(r, [w.removesuffix("'s").rstrip("'") for w in words(x['title'])]) for r, x in finder.info.items() if x['quality'] != 'C']
         self.titles = [(r, ' '.join(w for w in t if w not in JOIN)) for r, t in shown]
         self.count = collections.Counter(w for _, t in shown for w in set(t))
-        self.same = [[tuple(words(x)) for x in row] for row in WORDS['same']]
+        self.pairs = {pair for _, t in self.titles for pair in zip(t.split(), t.split()[1:])}
+        self.same = [[tuple(w for w in words(x) if w not in JOIN) for x in row] for row in WORDS['same']]
         self.tags = {w: (name, value) for name, some in WORDS['tags'].items() for value, typed in some.items() for w in typed}
         every = [*sourced.get('dishes', ()), *sourced.get('words', ())]
         self.facts, self.dishes = [], {}            # [(name as typed, filter, value)], {words of a name: the recipes that are that}
@@ -77,7 +79,7 @@ class Search:
                     self.dishes[tuple(words(n))] = self.dishes.get(tuple(words(n)), frozenset()) | found
         self.facts.sort(key=lambda x: -len(x[0]))                              # "snelle hap" before "snel"
         self.spelled = set(self.count) | {w for name, _ in self.k.aliases for w in name.split()} | {w for row in self.same for x in row for w in x} | {w for x in self.tags for w in words(x)} | {w for e in every for n in e['names'] for w in words(n)}
-        self.known = self.spelled | NOISE | JOIN | SOUP_WORDS | {w for part in ('cuisines', 'diets', 'leave out', 'dishes') for x in dutch.WORDS[part] for w in words(x)} | {w for c in self.k.every_cuisine for w in words(c)} | set(NEGATE) | {'geen', 'no', 'or', 'of', 'free', 'vrij', 'minute', 'minutes', 'minuten', 'mins'}
+        self.known = self.spelled | NOISE | JOIN | SOUP_WORDS | {w for part in ('cuisines', 'diets', 'leave out', 'dishes') for x in dutch.WORDS[part] for w in words(x)} | {w for c in self.k.every_cuisine for w in words(c)} | {'zonder', 'without', 'geen', 'no', 'or', 'of', 'free', 'vrij', 'minute', 'minutes', 'minuten', 'mins'}
         self.ends = {w[-n:] for w in self.count for n in range(4, len(w) + 1)}      # soep in tomatensoep
 
     def fact(self, key, value):
@@ -101,33 +103,57 @@ class Search:
     def strange(self, word):
         return len(word) >= 4 and word not in self.known and word not in self.ends and not self.finder.words.find(word)
 
-    def guess(self, word):
+    def guess(self, word, among=None):
         """The known word that is closest: one letter off, or two in a long word. A short word must begin the same. None = no idea"""
         most, best = 1 if len(word) <= 5 else 2, None
-        for other in self.spelled:
-            if abs(len(other) - len(word)) <= most and (len(word) > 5 or other[0] == word[0]) and other not in NEGATE:
+        for other in among or self.spelled:
+            if abs(len(other) - len(word)) <= most and (len(word) > 5 or other[0] == word[0]) and other not in avoid.MARKS:
                 off = distance(word, other, most)
                 if off <= most and (best is None or (off, -self.count[other], other) < best):
                     best = off, -self.count[other], other
         return best and best[2]
 
     def spell(self, text):
-        """-> (the text with the unknown words put right, what was changed, the text with "zonder" put right when a word looks like it)"""
-        changed, meant = [], ''
+        """-> (the text with the unknown words put right, what was changed)"""
+        changed = []
 
         def one(m):
-            nonlocal meant
             said = words(m[0])
-            if len(said) != 1 or not self.strange(said[0]):
-                return m[0]
-            if near := next((x for x in NEGATE if distance(said[0], x, 1) <= 1), None):
-                meant = f'{m.string[:m.start()]}{near}{m.string[m.end():]}'
-                return m[0]
-            if not (other := self.guess(said[0])):
+            if len(said) != 1 or not self.strange(said[0]) or not (other := self.guess(said[0])):
                 return m[0]
             changed.append((m[0], other))
             return other
-        return TOKEN.sub(one, text), tuple(changed), meant
+        return TOKEN.sub(one, text), tuple(changed)
+
+    # ---- what must not be in it
+    def known_word(self, word):
+        said = words(word)
+        return all(w in self.known or w in self.ends for w in said) or bool(self.finder.words.find(word))
+
+    def beside(self, first, second):
+        """Do these two stand side by side in one of our titles?"""
+        said = words(f'{first} {second}') if first and second else []
+        return len(said) > 1 and all(pair in self.pairs for pair in zip(said, said[1:]))
+
+    def doubtful(self, text, typed):
+        """text: after avoid.plain. typed: as it was. -> None when what must be left out is clear, else what we think was meant ('' = no idea)"""
+        rest, out, allergens, unknown = self.finder.without(text)
+        marks = avoid.doubt(rest, self.known_word, self.beside, lambda a, b: distance(a, b, 1) <= 1)
+        if not (marks or unknown and avoid.ALONE.search(typed)) and not (WITHOUT.search(text) and rest != text.strip() and not (out or allergens or unknown)):     # "zonder i": read, and nothing came of it
+            return None
+        better = rest
+        for a, b, now in reversed(marks):
+            better = better[:a] + now + better[b:]
+
+        def one(m):                                                                 # also the food next to it: penut -> peanut
+            w = m[0].lower()
+            end = next((x for x in avoid.SUFFIX if w.endswith(x) and len(w) > len(x)), '')
+            food = w.removesuffix(end)
+            if food in avoid.LEAVE or food in avoid.SAID or self.known_word(food) or len(food) < 3:
+                return m[0]
+            return (self.guess(food, avoid.LEAVE) or self.guess(food) or food) + end
+        better = TOKEN.sub(one, better)
+        return better if marks and better != rest and not (WITHOUT.search(better) is None and avoid.doubt(better, self.known_word, self.beside, lambda a, b: False)) else ''
 
     # ---- the name of a dish
     def variants(self, said):
@@ -147,8 +173,12 @@ class Search:
     # ---- all of it
     def read(self, text, exact=False):
         """text: as typed. exact: do not touch the spelling. -> Asked"""
-        rest, out, allergens, unknown = self.finder.without(text)
-        rest, changed, meant = (rest, (), '') if exact else self.spell(rest)
+        text_ = avoid.plain(text)
+        meant = self.doubtful(text_, text)
+        if meant is not None:
+            return Asked(text, text, stop=True, meant=meant)
+        rest, out, allergens, unknown = self.finder.without(text_)
+        rest, changed = (rest, ()) if exact else self.spell(rest)
         said = tuple(w for w in words(rest) if w not in JOIN)
         named = bool(self.together(self.variants(said)))                       # "french toast" is a dish, not something French
         tags, used = [], []
@@ -183,15 +213,16 @@ class Search:
         names = () if either or not content else self.variants(content)
         soup = bool(SOUP_WORDS & set(content)) or 'soup' in other          # "tomato soup" stays every soup with tomato
         only = bool(names) and not soup and bool(self.together(names))
+        said_or = self.variants(content) if content else ()                    # also with another name: "spagetti bolognaise" -> "spagetti bolognese"
         for size in range(len(content), 0, -1):                                # a dish of the list, the longest run of words first
-            runs = [(content[at:at + size], content[:at] + content[at + size:]) for at in range(len(content) - size + 1)]
+            runs = [(x[at:at + size], x[:at] + x[at + size:]) for x in said_or for at in range(len(x) - size + 1)]
             if found := next((self.dishes[x] for x, over in runs if x in self.dishes and not (over and self.finder.read(' '.join(over))[0])), None):      # "pizza dough salami" asks for salami too
                 names, only = (*names, found), only or size == len(content) > 1 and not either and not soup        # one word: its titles first, then the rest
                 break
         meals = [self.finder.meal[r] for r, _ in self.titles if any(self.finder.called(r, n) for n in names)]
         if (not want or len(names) > 1) and meals and 2 * meals.count('dinner') < len(meals) and not any(t.name == 'meal' for t in tags):
             tags.append(Tag('', 'meal', ''))                                    # a dish that is mostly eaten at another time: look everywhere
-        return Asked(text, ' '.join(left.split()), changed, tuple(tags), tuple(out), tuple(allergens), tuple(unknown), meant, tuple(want), tuple(other), either, names, only)
+        return Asked(text, ' '.join(left.split()), changed, tuple(tags), tuple(out), tuple(allergens), tuple(unknown), False, '', tuple(want), tuple(other), either, names, only)
 
 
 def distance(a, b, most):

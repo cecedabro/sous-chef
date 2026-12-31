@@ -11,6 +11,7 @@ from app.logic.find import Finder
 from app.logic.kitchen import Kitchen
 from app.logic.search import Search as Reader
 from app.web import create
+from engine import dutch
 from engine.answer import YES
 from engine.knowledge import Knowledge
 from fastapi.testclient import TestClient
@@ -100,6 +101,48 @@ class Search(unittest.TestCase):
         self.assertTrue(search.read('zondagse hap').only)
         self.assertEqual(search.read('zuiders').tag('cuisine'), ('italian', 'greek'))       # also more than one, and what we do not have is left out
         self.assertIsNone(search.read('raar').tag('effort'))
+
+    def test_what_must_not_be_in_it_is_never_silently_ignored(self):
+        """Every word that can be left out, in every way of saying it, with one typing error in the word or in the way of saying it"""
+        finder = Finder(Knowledge())
+        search = Reader(finder)
+
+        def mistakes(w):
+            some = [w[:i] + w[i + 1:] for i in range(len(w))] + [w[:i] + w[i + 1] + w[i] + w[i + 2:] for i in range(len(w) - 1)] + [w[:i] + w[i] + w[i:] for i in range(len(w))]
+            return sorted({x for x in some if len(x) > 1 and x != w})
+        ways = (('{} free cookies', 'free'), ('{}-free cookies', 'free'), ('{} vrij brood', 'vrij'), ('{}vrij brood', 'vrij'), ('{}vrije koekjes', 'vrije'), ('curry zonder {}', 'zonder'), ('curry without {}', 'without'),
+                ('curry geen {}', 'geen'), ('curry free of {}', 'free'), ('allergic to {}', 'allergic'), ('allergisch voor {}', 'allergisch'), ('curry -{}', ''))
+        silent = []
+        for word, allergen in dutch.WORDS['leave out'].items():
+            for way, mark in ways:
+                template = way.replace(mark, '<>', 1) if mark else way
+                put = lambda w, m: template.replace('<>', m).format(w)
+                typed = [(put(word, mark), True), *((put(x, mark), False) for x in mistakes(word)), *((put(word, x), True) for x in (mistakes(mark) if mark else ()))]
+                for text, word_is_right in typed:
+                    a = search.read(text)
+                    there = a.allergens + tuple(x for i in a.out for x in finder.allergens_in[i])
+                    good = a.stop or bool(a.unknown) or (allergen in there if word_is_right else bool(a.out or a.allergens))
+                    if not good:
+                        silent.append(text)
+        self.assertEqual(silent[:30], [], f'{len(silent)} times silent')
+
+    def test_the_cases_of_the_main_chat(self):
+        page = Page()
+        for typed, meant in (('penut free cookies', 'peanut free cookies'), ('glutenvrj brood', 'glutenvrij brood'), ('notenvrje koekjes', 'notenvrij'), ('pinda vrye curry', ''), ('nut fre cake', ''), ('free of penut curry', ''),
+                             ('geeen pinda curry', ''), ('wihtout pinda curry', '')):
+            five, text = page.get(typed)
+            self.assertEqual(five, [], typed)
+            self.assertIn('we show no dishes', text, typed)
+            self.assertIn(meant.replace(' ', '%20'), text, typed)
+        for typed in ('curry -pinda', 'allergic to nuts', 'allergisch voor noten', 'pinda vrij'):
+            a = Reader(page.finder).read(typed)
+            self.assertTrue(a.allergens and not a.stop, typed)
+        for typed in ('green curry', 'no bake cheesecake', 'free range chicken', 'under 20 minutes', 'spagetti bolognaise', 'chilli concarne'):
+            self.assertTrue(page.get(typed)[0], typed)
+        self.assertTrue(all('arne' in page.finder.info[r]['title'] for r in page.get('chilli concarne')[0]))
+        for typed, way_on in (('vegetarische lasagne', 'lasagne'), ('snelle vegan curry', 'vegan%20curry')):
+            five, text = page.get(typed)
+            self.assertTrue(five or f'/cook?q={way_on}' in text, typed)
 
 
 if __name__ == '__main__':

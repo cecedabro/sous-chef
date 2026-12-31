@@ -22,6 +22,8 @@ same:
   - [fried rice, nasi goreng]
   - [chocolate mousse, chocolademousse]
   - [cheesecake, kwarktaart]
+  - [bolognese, bolognaise]
+  - [chili con carne, chilli con carne, chili concarne, chilli concarne]
 # tags: a word that is a fact we can filter on. It becomes the filter, with its label.
 tags:
   minutes:
