@@ -67,7 +67,10 @@ A list of about 200 searches, half Dutch, with for each the dishes that must be 
 - It is an **estimate**, and it says so: "about 5 days, estimate". The date on the pack always wins, and a tap changes it.
 - For food with a **use-by** date (raw meat, minced meat, fish) the card asks for the date on the pack. An estimate never becomes a use-by date, and never says that something is still safe.
 - The kitchen knows `use_by` and `best_before` now. An estimate needs its own kind: engine, with the same care as E38 (the table is written again).
-- Days per food need a source: how long, where, opened or not. Candidates: the American FoodKeeper list (the catalogue says CC0; check) and facts of the Voedingscentrum in our own words with a link (S13).
+- Days per food need a source: how long, where, opened or not. No source is settled yet:
+  - Voedingscentrum: the best one, but its terms allow personal, non-commercial use. Its list stays out of this repo unless they give permission. Single facts in our own words with a link are fine (S13).
+  - The American FoodKeeper list: no clear licence found, and the site refuses automated downloads. Not used until both are solved.
+  - The Wikibooks Cookbook, which we have already: "choose and keep" for 293 foods, of which some name a number of days.
 
 ### Rules
 
