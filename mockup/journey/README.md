@@ -232,8 +232,8 @@ The app itself, with a made-up round of pictures that are in the app already. Fr
 
 ## 30. A photo of your groceries, and a search that forgives (31 December 2026)
 
-Two mock-ups for [wave 4](https://github.com/cecedabro/sous-chef/pull/66), nothing is built: [clickable](30-photo-and-search/index.html). The groceries, the receipt and **all numbers of days are pretend**; the dishes and how many there are come from the app. **Photo:** a camera next to Add. First the few that need you: raw meat and fish (tap the date on the pack), a line that is not known, a doubt. Then all the others in one look, with one yes, or one by one if you like. A receipt with 23 foods is 5 taps when nothing is wrong. **Search:** what it made of your words stands right below the box, with a way back; a page without results always offers a way on; an unknown word after "without" stops the search.
+Two mock-ups for [wave 4](https://github.com/cecedabro/sous-chef/pull/66), nothing is built: [clickable](30-photo-and-search/index.html). The groceries, the receipt and **all numbers of days are pretend**; the dishes and how many there are come from the app. **Photo:** a camera next to Add. Every food gets its own card, "human in the loop" (Cédric, 31 December, decision 119). First the ones that need you: raw meat and fish (tap the date on the pack), a doubt, a line that is not known. Yes is always in the same place and the next card comes at once: 23 foods are 23 taps when nothing is wrong. You can step back, or stop and go on later. The first version had one yes for all the sure ones; that page is gone. **Search:** what it made of your words stands right below the box, with a way back; a page without results always offers a way on; an unknown word after "without" stops the search.
 
 ![Photo, the start and the cards](30-photo-and-search/photo-1.png)
-![Photo, not known, the rest, the list, look-alikes, the PC is off](30-photo-and-search/photo-2.png)
+![Photo, a doubt, not known, look-alikes, the list, the PC is off, not readable](30-photo-and-search/photo-2.png)
 ![Search](30-photo-and-search/search.png)
