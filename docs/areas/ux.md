@@ -49,6 +49,42 @@ The one place for what this chat still has to do. Numbers in brackets are the po
 | 14 | Judging new pictures on the phone (Cédric, 31 December, through the main chat): "a sort of subpage which I can find from my profile, where I can validate the recipe and ingredient images" | Built, not seen by him yet: [phone](../../mockup/journey/29-pictures-to-judge/phone.png). Proposed: Keep is always in the same place, straight below the picture; the question before "keep all the rest" shows those pictures; after changing an answer you stay with that picture. Not tried on a real iPhone |
 | 15 | A photo of your groceries or a receipt, and a search that forgives spelling and understands tags (wave 4) | [Mock-up 30](../../mockup/journey/30-photo-and-search/index.html), waits for his yes. Nothing is built |
 
+## The design round
+
+Cédric is not happy with the design of the pages yet (28 December 2026). He goes through this list, says what to rework, keep or drop, and then we do them one by one. **He has not answered yet: build nothing from it.**
+
+| # | What | Where it stands |
+|---|---|---|
+| 1 | Learn: a better order | Mock-up 14, waits for his answer |
+| 2 | Me: allergies without the long list, no save button, sex and age | Mock-up 14, waits for his answer |
+| 3 | Idea page: the "why" without the wall of text | Mock-up 14, waits for his answer |
+| 4 | Overall look: letters, colours, spacing, cards, buttons | Built |
+| 5 | Kitchen: places, food cards, the "Show, sort" box | Built |
+| 6 | Cook: quick picks, dish cards, "Tonight" | Built |
+| 7 | Filter on Cook: four parts, numbers behind every choice | Built, new in 0.14.0 |
+| 8 | Recipe page: the calmer version | Built, new in 0.14.0 |
+| 9 | Cooking step by step | Built, new in 0.14.0 |
+| 10 | Filter in Learn: still has the names on the left | Built |
+| 11 | Login, invites and account | Built. The login pages: "that side looks great" |
+| 12 | Shop | No design round of its own yet |
+| 13 | Week | No design round of its own yet |
+| 14 | Smaller pages: ingredient, nutrient, saved, surprise, taste, sources | No design round of their own yet |
+| 15 | Weekly goals that fill themselves in, and a recipe's share of your week | Later, needs engine |
+| 16 | A real map for cuisines | Later |
+| 17 | "Mediterranean" as a quick pick | Later, waits for D18 |
+| 18 | Choosing which pasta a recipe uses | Later, needs engine |
+| 19 | A test on a real iPhone: smoothness, Face ID, the screen staying on | Later, by Cédric |
+
+Proposed order: 4, 6, 8, 5, 1, 2, 3, then 12 and 13.
+
+How we do one page, to save tokens (proposed):
+
+1. Cédric sends one iPhone screenshot with 3 to 5 remarks: what annoys, what must stay, what he wants to do first there. An example of an app he likes helps.
+2. A proposal in words, about 10 lines. No code yet.
+3. One mock-up, phone size only, two versions next to each other.
+4. One round of corrections, all remarks in one message.
+5. Build it, with one full check and one set of pictures at the end.
+
 ## How going from page to page works
 
 Every page is a plain link and every button a plain form. Without the script, or in an older browser, all of it still works, only less softly.
