@@ -4,6 +4,7 @@
 2. Read [docs/decisions.md](docs/decisions.md): what is decided, what is open, where we are.
 3. Read [docs/08-app.md](docs/08-app.md): what the app is now, and which file does what. For the engine also [docs/06-engine.md](docs/06-engine.md): the data model. The plans 02 to 05 are from before the app.
 4. Read [docs/areas/README.md](docs/areas/README.md): which chat works on which part, and how work is handed over. Then the guide of your part.
+5. Read [docs/issues.md](docs/issues.md): how we write issues. What is still to do stands in the [issues on GitHub](https://github.com/cecedabro/sous-chef/issues), and nowhere else.
 
 Rules:
 
